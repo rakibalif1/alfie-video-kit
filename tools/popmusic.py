@@ -46,6 +46,28 @@ for name in names:
             if mood != "minor": add(S_thud() * .35, t + k * B, .5 * vol)
             if mood != "minor": add(noise(.05, .02) * .25, t + k * B + B / 2, vol)         # hat on the off-beat
         t += 2 * B; bar += 1
+
+# ---- optional street ambience (env AMB=json {scene: level}): traffic rumble, crowd murmur, birds, a bus passing now and then
+import os
+if os.environ.get("AMB"):
+    lev = json.load(open(os.environ["AMB"]))
+    for name in names:
+        L = lev.get(name, 0.0)
+        if L <= 0: continue
+        t0, t1 = S[name]["t0"], S[name]["t1"]; dur = t1 - t0; m = int(dur * SR)
+        tr = lp(noise(dur, 1e9), 160); tr = tr[:m] if len(tr) >= m else np.pad(tr, (0, m - len(tr)))
+        swell = 0.6 + 0.4 * np.sin(2 * np.pi * np.arange(m) / SR / rng.uniform(6, 11) + rng.uniform(0, 6))
+        add((tr * swell * 5.0).astype(np.float32), t0, 0.5 * L)                                   # traffic bed
+        fit = lambda x: x[:m] if len(x) >= m else np.pad(x, (0, m - len(x))); cr = fit(lp(noise(dur, 1e9), 14)) - fit(lp(noise(dur, 1e9), 90))
+        add((cr * (0.5 + 0.5 * np.sin(2 * np.pi * np.arange(m) / SR / 4.3))).astype(np.float32), t0, 1.2 * L)   # crowd murmur
+        t = t0 + rng.uniform(1, 4)
+        while t < t1 - 1:                                                                          # birds
+            f0 = rng.uniform(2400, 4200)
+            for k in range(int(rng.integers(2, 5))): add(tone(f0 * (1 + 0.08 * k), 0.09, (1, .3), 0.05, 0.003), t + k * 0.11, 0.22 * L)
+            t += rng.uniform(2.5, 7)
+        t = t0 + rng.uniform(8, 20)
+        while t < t1 - 3:                                                                          # a bus or car passing
+            w = lp(noise(2.6, 0.9), 40); add((w * 2.0).astype(np.float32), t, 0.5 * L); t += rng.uniform(18, 34)
 for nm, tt, v in sfxl:
     f = SFX.get(nm)
     if f: add(f().astype(np.float32), float(tt), float(v) * 0.55)
