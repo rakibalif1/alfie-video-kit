@@ -2,7 +2,9 @@
 # Differences from two_voice.py: slower base pace, clause-level phrasing, pauses that follow punctuation and story weight,
 # long hangs around short punchy lines, a longer breath at each new scene, and a warm "storyteller" audio chain.
 # Writes audio/vo.wav + audio/lines.json (same format as two_voice.py, so timing.py and the scene page work unchanged).
-import json, os, re, shutil, subprocess, tempfile
+import json, os, re, shutil, subprocess, tempfile, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pron import say_text
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro, EspeakConfig
 import espeakng_loader
@@ -56,7 +58,7 @@ os.makedirs("audio/cache", exist_ok=True)
 lines = ep["lines"]; wav, meta, t, prev_scene = [], [], 0.0, None
 for i, l in enumerate(lines):
     who, emo, text = l["who"], l.get("emotion") or "calm", l["text"]
-    v = VOICES[who]; e = EMO.get(emo, EMO["calm"]); words = len(text.split()); speak = l.get("say", text); pitch = e[1] + (v[3] if len(v) > 3 else 0)
+    v = VOICES[who]; e = EMO.get(emo, EMO["calm"]); words = len(text.split()); speak = say_text(l.get("say", text)); pitch = e[1] + (v[3] if len(v) > 3 else 0)
     ck = "audio/cache/%d_%08x.npy" % (i, int(__import__("hashlib").md5(repr((speak, v[0], v[1], emo, pitch)).encode()).hexdigest()[:8], 16))
     if os.path.exists(ck): s = np.load(ck)
     else:
