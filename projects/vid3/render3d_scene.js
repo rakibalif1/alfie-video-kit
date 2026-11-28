@@ -8,9 +8,13 @@ srv.listen(0, async () => {
   await p.goto(`http://127.0.0.1:${srv.address().port}/`); await p.waitForFunction('window.READY===true', null, { timeout: 120000 });
   const dur = await p.evaluate('DUR'), N = Math.ceil(dur * FPS), snaps = (process.env.SNAPS || '').split(',').filter(Boolean).map(Number);
   if (snaps.length) { for (const t of snaps) { await p.evaluate(`window.renderAt(${t})`); await p.screenshot({ path: path.join(D, `snap_${t}.jpg`), type: 'jpeg', quality: 90 }); } await b.close(); srv.close(); return; }
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-crf', '20', path.join(D, 'silent.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
-  const t0 = Date.now(); for (let i = 0; i < N; i++) { await p.evaluate(`window.renderAt(${i / FPS})`); const buf = await p.screenshot({ type: 'jpeg', quality: 92 }); if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r)); if (i % 120 === 0) console.log('frame', i, '/', N, Math.round((Date.now() - t0) / 1000) + 's'); }
-  ff.stdin.end(); await new Promise((r) => ff.on('close', r)); await b.close(); srv.close();
+  const CH = 240, parts = []; fs.mkdirSync(path.join(D, 'parts'), { recursive: true }); const t0 = Date.now();
+  for (let c0 = 0; c0 < N; c0 += CH) { const pf = path.join(D, 'parts', `p${String(c0).padStart(6, '0')}.mp4`); parts.push(pf); if (fs.existsSync(pf)) continue;
+    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-crf', '20', pf + '.tmp.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
+    for (let i = c0; i < Math.min(N, c0 + CH); i++) { await p.evaluate(`window.renderAt(${i / FPS})`); const buf = await p.screenshot({ type: 'jpeg', quality: 92 }); if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r)); if (i % 120 === 0) console.log('frame', i, '/', N, Math.round((Date.now() - t0) / 1000) + 's'); }
+    ff.stdin.end(); await new Promise((r) => ff.on('close', r)); fs.renameSync(pf + '.tmp.mp4', pf); }
+  await b.close(); srv.close(); fs.writeFileSync(path.join(D, 'parts.txt'), parts.map((x) => `file '${x}'`).join('\n'));
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', path.join(D, 'parts.txt'), '-c', 'copy', path.join(D, 'silent.mp4')]);
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', path.join(D, 'silent.mp4'), '-i', path.join(D, 'assets/vo.wav'), '-i', path.join(D, 'assets/music.wav'), '-filter_complex', '[1:a]volume=1[v];[2:a]volume=0.5[m];[v][m]amix=inputs=2:normalize=0[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', path.join(D, 'out.mp4')]);
-  console.log('done', D);
+  console.log('frame', N, '/', N); console.log('done', D);
 });
