@@ -57,10 +57,10 @@
     hosp0();
     SCN.children.forEach((o) => {
       if (o.isMesh && o.geometry && o.geometry.parameters) { const gp = o.geometry.parameters; if (gp.radius === 10 && gp.thetaLength === 1.2) o.visible = false; if (gp.width === 46 && gp.height === 0.3 && gp.depth === 24) o.visible = false; }
-      if (o.isGroup && Math.abs(o.position.y - 7.2) < 0.01 && Math.abs(o.position.z + 1) < 0.01) { o.position.y = 5.0; o.scale.setScalar(1.55); }
-      if (o.isSprite && Math.abs(o.position.y - 6.4) < 0.01) o.position.y = 3.9;
-      if (o.isLight && o.position && Math.abs(o.position.y - 6.4) < 0.01) o.position.y = 3.9;
+      if (o.isGroup && Math.abs(o.position.y - 7.2) < 0.01 && Math.abs(o.position.z + 1) < 0.01) { o.position.y = 5.2; o.scale.setScalar(1.2); }
+      if (o.isSprite && Math.abs(o.position.y - 6.4) < 0.01) o.visible = false;
     });
+    const gw = spr3(0xffd890, 0.2, 5, 4, 0, 4.4, -1, true);
     const domeT = cv(1024, 256, (c, w, h) => { const g = c.createLinearGradient(0, h, 0, 0); g.addColorStop(0, '#e8d8a8'); g.addColorStop(0.45, '#c9972e'); g.addColorStop(1, '#2a3a7a'); c.fillStyle = g; c.fillRect(0, 0, w, h); for (let i = 0; i < 24; i++) { c.fillStyle = i % 2 ? 'rgba(160,40,30,.55)' : 'rgba(255,230,140,.45)'; c.fillRect(i * w / 24, 0, w / 24 / 2.2, h); } c.strokeStyle = '#f4d878'; c.lineWidth = 5; for (let r = 1; r < 5; r++) { c.beginPath(); c.moveTo(0, r * h / 5); c.lineTo(w, r * h / 5); c.stroke(); } c.fillStyle = '#fff1b0'; for (let i = 0; i < 70; i++) { c.beginPath(); c.arc(rnd3() * w, rnd3() * h * 0.5, 2 + rnd3() * 2, 0, 7); c.fill(); } });
     const dome = mesh(new THREE.SphereGeometry(7.5, 40, 18, 0, 6.2832, 0, 1.5708), toon({ map: domeT, side: THREE.BackSide }), [0, 5.7, -1], false); dome.scale.set(1.7, 0.7, 1.0); SCN.add(dome);
     const rim = new THREE.Mesh(new THREE.TorusGeometry(7.5, 0.18, 8, 48), toon({ color: 0xe8c35a })); rim.rotation.x = Math.PI / 2; rim.scale.set(1.7, 1.0, 1.0); rim.position.set(0, 5.7, -1); rim.scale.y = 1; SCN.add(rim); rim.scale.set(1.7, 1, 1); rim.rotation.z = 0;
