@@ -11,9 +11,9 @@ cap = [("forty-one thousand, seven hundred pounds", "£41,700"), ("thirty-three 
        ("three hundred and twenty-four", "324"), ("U.K.", "UK")]
 # spoken text (after pron.say_text) - tuned for Kokoro
 say = [("gov dot you kay", "gov dot U K"), ("GOV.UK", "gov dot U K"), ("jobs.nhs.uk", "jobs dot N H S dot U K"), ("NMC", "N M C"), ("HCPC", "H C P C"), ("IRCC", "I R C C"), ("CQC", "C Q C"),
-       ("PhD", "P H D"), ("GP", "G P"), ("6131", "six one three one"), ("485", "four eight five"), ("Rahim", "Rah heem"), ("Kiran", "Kih rahn"), ("Chidi", "Chee dee"),
+       ("PhD", "P H D"), ("GP", "G P"), ("6131", "six one three one"), ("485", "four eight five"), ("Rahim", "Rah heem"), ("Kiran", "Keeran"),
        ("Dhaka", "Dah ka"), ("Lagos", "Lay goss"), ("Accra", "Uh krah"), ("Kathmandu", "Kat man doo"), ("Colombo", "Kuh lum bo"), ("Karachi", "Kuh rah chee"), ("Delhi", "Del ee"),
-       ("Ontario", "On tair ee oh"), ("Germany", "Jer muh nee"), ("Indeed", "In deed"), ("Skilled Worker", "Skilled Worker"), ("going rate", "going rate"),
+       ("Ontario", "On tair ee oh"), ("Indeed", "In deed"), ("Skilled Worker", "Skilled Worker"), ("going rate", "going rate"),
        ("Graduate visa", "Graduate visa"), ("eVisa", "ee Visa")]
 scene = None; lines = []
 for ln in t.splitlines():

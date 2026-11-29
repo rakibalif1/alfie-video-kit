@@ -48,64 +48,64 @@
    0.35
   ],
   "cheer": [
-   1.08,
-   0.5,
+   1.04,
+   0.2,
    1,
    0.3
   ],
   "excited": [
-   1.12,
-   1.0,
    1.05,
-   0.25
+   0.3,
+   1.02,
+   0.28
   ],
   "surprised": [
-   1.06,
-   1.0,
-   1,
-   0.35
-  ],
-  "worried": [
-   1.0,
+   1.03,
    0.3,
    1,
    0.35
   ],
+  "worried": [
+   0.98,
+   0.1,
+   1,
+   0.35
+  ],
   "sad": [
-   0.9,
-   -0.8,
-   0.95,
-   0.5
+   0.94,
+   -0.3,
+   0.96,
+   0.45
   ],
   "angry": [
-   1.06,
-   -0.8,
-   1.1,
+   1.02,
+   -0.3,
+   1.05,
    0.35
   ],
   "sly": [
-   0.95,
-   -0.5,
+   0.97,
+   -0.2,
    1,
    0.3
   ],
   "hush": [
-   0.92,
-   -0.8,
-   0.92,
-   0.45
-  ],
-  "panic": [
-   1.12,
-   1.5,
-   1.1,
-   0.25
-  ],
-  "story": [
    0.95,
    -0.3,
+   0.94,
+   0.4
+  ],
+  "panic": [
+   1.06,
+   0.4,
+   1.04,
+   0.28
+  ],
+  "story": [
+   0.97,
+   -0.1,
    1,
-   0.5
+   0.45
   ]
  },
  "pace": {
@@ -140,7 +140,7 @@
    "emotion": "hush",
    "text": "Someone offered Chidi a sponsored job in a hospital.",
    "scene": "hook",
-   "say": "Someone offered Chee dee a sponsored job in a hospital."
+   "say": "Someone offered Chidi a sponsored job in a hospital."
   },
   {
    "who": "N",
@@ -154,14 +154,14 @@
    "emotion": "excited",
    "text": "Kiran! A job! I only need to pay!",
    "scene": "hook",
-   "say": "Kih rahn! A job! I only need to pay!"
+   "say": "Keeran! A job! I only need to pay!"
   },
   {
    "who": "K",
    "emotion": "angry",
    "text": "Chidi. Phone down. Slowly.",
    "scene": "hook",
-   "say": "Chee dee. Phone down. Slowly."
+   "say": "Chidi. Phone down. Slowly."
   },
   {
    "who": "N",
@@ -553,7 +553,7 @@
    "emotion": "sly",
    "text": "Then climb through, Chidi. Carefully.",
    "scene": "window",
-   "say": "Then climb through, Chee dee. Carefully."
+   "say": "Then climb through, Chidi. Carefully."
   },
   {
    "who": "N",
@@ -742,7 +742,7 @@
    "emotion": "calm",
    "text": "Germany. The Opportunity Card lets you look for a skilled job there. The EU Blue Card is for graduates with a job offer above a salary level. Check the official Make it in Germany site for the numbers.",
    "scene": "priority4",
-   "say": "Jer muh nee. The Opportunity Card lets you look for a skilled job there. The EU Blue Card is for graduates with a job offer above a salary level. Check the official Make it in Jer muh nee site for the numbers."
+   "say": "Germany. The Opportunity Card lets you look for a skilled job there. The EU Blue Card is for graduates with a job offer above a salary level. Check the official Make it in Germany site for the numbers."
   },
   {
    "who": "N",
@@ -812,7 +812,7 @@
    "emotion": "sly",
    "text": "Napkin, Chidi. The napkin.",
    "scene": "plan",
-   "say": "Napkin, Chee dee. The napkin."
+   "say": "Napkin, Chidi. The napkin."
   },
   {
    "who": "N",
@@ -833,7 +833,7 @@
    "emotion": "surprised",
    "text": "Guaranteed? Kiran, he said guaranteed!",
    "scene": "scams",
-   "say": "Guaranteed? Kih rahn, he said guaranteed!"
+   "say": "Guaranteed? Keeran, he said guaranteed!"
   },
   {
    "who": "K",
@@ -861,7 +861,7 @@
    "emotion": "angry",
    "text": "Chidi. Wallet in the pocket.",
    "scene": "scams",
-   "say": "Chee dee. Wallet in the pocket."
+   "say": "Chidi. Wallet in the pocket."
   },
   {
    "who": "K",
