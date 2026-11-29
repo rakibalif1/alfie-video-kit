@@ -42,8 +42,8 @@ function makeChar(o) {
   const legC = o.legs || 0x4a4e69;
   P.legs = [];
   for (const s of [-1, 1]) { const hp = new THREE.Group(); hp.position.set(s * 0.1, 0, 0); P.hips.add(hp); hp.add(mesh(new THREE.CapsuleGeometry(0.068, 0.3, 4, 8), toon({ color: legC }), [0, -0.21, 0]));
-    const kn = new THREE.Group(); kn.position.set(0, -0.42, 0); hp.add(kn); kn.add(mesh(new THREE.SphereGeometry(0.072, 10, 8), toon({ color: legC }), [0, 0, 0.005]));
-    kn.add(mesh(new THREE.CapsuleGeometry(0.06, 0.3, 4, 8), toon({ color: legC }), [0, -0.22, 0])); kn.add(mesh(new THREE.BoxGeometry(0.13, 0.07, 0.24), toon({ color: o.shoe || 0x2a1f2d }), [0, -0.41, 0.05])); P.legs.push({ hp, kn, s }); }
+    const kn = new THREE.Group(); kn.position.set(0, -0.42, 0); hp.add(kn); kn.add(mesh(new THREE.SphereGeometry(0.072, 10, 8), (o.shorts ? skin : toon({ color: legC })), [0, 0, 0.005]));
+    kn.add(mesh(new THREE.CapsuleGeometry(0.06, 0.3, 4, 8), (o.shorts ? skin : toon({ color: legC })), [0, -0.22, 0])); kn.add(mesh(new THREE.BoxGeometry(0.13, 0.07, 0.24), toon({ color: o.bareFeet ? o.skin : (o.shoe || 0x2a1f2d) }), [0, -0.41, 0.05])); if (o.puttee) kn.add(mesh(new THREE.CylinderGeometry(0.068, 0.062, 0.24, 10), toon({ color: o.puttee }), [0, -0.25, 0], false)); P.legs.push({ hp, kn, s }); }
   P.torso = new THREE.Group(); P.hips.add(P.torso);
   const topCol = (o.long && o.long[0]) || (o.saree && o.saree[2]) || o.top || 0x888888;
   const torsoM = toon(o.pattern ? { map: ankara3('#1d3557', '#f4a261', '#e63946') } : { color: o.bare ? o.skin : topCol }); const tb = mesh(new THREE.CylinderGeometry(0.19, 0.17, 0.6, 14), torsoM, [0, 0.3, 0]); tb.scale.set(1.18, 1, 0.82); P.torso.add(tb);
@@ -75,7 +75,7 @@ function makeChar(o) {
     const sleeveM = o.barearms ? skin : (o.hijab || o.long || o.saree && false) ? toon({ color: topCol }) : (o.top ? toon({ color: o.top }) : skin);
     sh.add(mesh(new THREE.CapsuleGeometry(0.058, 0.26, 4, 8), sleeveM, [0, -0.17, 0])); const el = new THREE.Group(); el.position.set(0, -0.32, 0); sh.add(el);
     el.add(mesh(new THREE.CapsuleGeometry(0.05, 0.24, 4, 8), (o.top || o.long) && !o.saree ? sleeveM : skin, [0, -0.15, 0])); el.add(mesh(new THREE.SphereGeometry(0.06, 10, 8), skin, [0, -0.31, 0])); el.add(mesh(new THREE.SphereGeometry(0.062, 10, 8), sleeveM, [0, 0, 0])); P.arms.push({ sh, el, s }); }
-  P.faceC = faceC; P.faceT = faceT; P.root = g; if (o.still) drawFace(P, 0, 0, 0.1, 0, 0.8, 0); return P;
+  P.faceC = faceC; P.faceT = faceT; P.root = g; if (typeof wwProps === 'function') wwProps(P, o); if (o.still) drawFace(P, 0, 0, 0.1, 0, 0.8, 0); return P;
 }
 function drawFace(P, open, round, brow, blink, smile, look) {
   const c = P.faceC.getContext('2d'), o = P.o; c.clearRect(0, 0, 256, 256);
@@ -690,7 +690,7 @@ function pose(k, t) {
   P.head.rotation.z = Math.sin(t * 0.9 + ph) * 0.04; let hy = 0; if (sp && !speaking && POSX[KEY3[sp.who]] !== undefined) { const dir = POSX[KEY3[sp.who]] > POSX[k] ? -1 : 1; hy = -dir * 0.35 * eo3((t - sp.start) / 0.5); } P.head.rotation.y = hy; P.head.rotation.x = speaking ? -0.03 + Math.sin(t * 2.2) * 0.02 : 0;
   if (speaking) P.head.position.y = 0.2 - 0.012 * Math.max(0, Math.sin(t * 7)); if (P.plait) P.plait.rotation.z = Math.sin(t * 1.3 + ph) * 0.06; if (P.plait2) P.plait2.rotation.z = -Math.sin(t * 1.3 + ph + 1) * 0.06;
   P.legs.forEach((L, i) => { L.kn.rotation.x = 0.12 + Math.sin(t * 0.6 + ph + i * 1.5) * 0.04; L.hp.rotation.x = -0.06 + (i ? 0.05 : -0.03) + Math.sin(t * 0.5 + ph) * 0.01; });
-  for (const A of P.arms) { const g = gestureAt(k, t, A.s > 0 ? 1 : -1), idle = Math.sin(t * 0.9 + ph + A.s) * 0.03; A.sh.rotation.z = A.s * (0.09 + idle + g[0] * 0.35); A.sh.rotation.x = -g[1] * 1.0; A.el.rotation.x = -0.45 - g[2] * 0.9 + Math.sin(t * 0.7 + ph + A.s) * 0.05; }
+  for (const A of P.arms) { const g = gestureAt(k, t, A.s > 0 ? 1 : -1), idle = Math.sin(t * 0.9 + ph + A.s) * 0.03; A.sh.rotation.z = A.s * (0.09 + idle + g[0] * 0.35); A.sh.rotation.x = -g[1] * 1.0; A.el.rotation.x = -0.45 - g[2] * 0.9 + Math.sin(t * 0.7 + ph + A.s) * 0.05; if ((P.o.hold || P.o.headLoad) && window.holdPose) window.holdPose(P, A, t); }
   const [open, round, stress] = mouthAt(k, t), cyc = (t * 0.3 + ph) % 3.7, blink = cyc > 3.45 ? Math.sin((cyc - 3.45) / 0.25 * Math.PI) : 0;
   const el = sp && speaking ? sp : LINES.find((l) => KEY3[l.who] === k && t >= l.start - 0.3 && t <= l.start + l.dur + 0.5), em = (el && EMO3[el.emo]) || [0, 0.25];
   drawFace(P, open, round, em[0] * 0.9 + stress * 0.5, Math.max(0, blink), speaking ? Math.max(em[1], 0.1) : 0.2 + em[1] * 0.2, sp && !speaking ? ((POSX[KEY3[sp.who]] > POSX[k]) ? 1 : -1) * 0.6 : 0);

@@ -1,4 +1,4 @@
-// WW animated map layer. Spec beat: {t:'map', l, dt, until, dur, view:'world'|'europe'|'africa'|'asia'|[x0,y0,w,h in map px],
+// WW animated map layer. Spec beat: {t:'map', l, dt, until, dur, view:'world'|'europe'|'westfront'|'africa'|'asia'|'mediterranean'|'easteurope'|[x0,y0,w,h in map px],
 //   groups: MAP1914 | {name:{countries:[ISO numeric|name], color}}, only:[group names], legend:true, title, counter:{from,to,sub},
 //   arrows:[{from:[lon,lat], to:[lon,lat], color, label, dt, bend}], pins:[{at:[lon,lat], label, dt}], front:{pts:[[lon,lat]..], dt, label} or [[lon,lat]..],
 //   zoom:[{dt, view, d}], inset:{x,y,w,h} (default full area 1280x590, bottom 130 px stay free for captions)}.
@@ -19,11 +19,11 @@ const MAP1914 = {
 window.MAP1914 = MAP1914;
 window.BEATX = window.BEATX || {};
 (function () {
-  const MD = window.MAPDATA, RAD = Math.PI / 180, PW = 1280, PH = 590;
+  let MD, RAD = Math.PI / 180, PW = 1280, PH = 590;
   const raw = (l, p) => { const p2 = p * p, p4 = p2 * p2; return [l * (0.8707 - 0.131979 * p2 + p4 * (-0.013791 + p4 * (0.003971 * p2 - 0.001529 * p4))), p * (1.007226 + p2 * (0.015085 + p4 * (-0.044475 + 0.028874 * p2 - 0.005916 * p4)))]; };
   const LL = (lon, lat) => { const r = raw(lon * RAD, lat * RAD); return [MD.tx + MD.S * r[0], MD.ty - MD.S * r[1]]; };
   window.MAPLL = LL;
-  const BOX = { world: [-180, -57, 180, 84], europe: [-13, 35, 46, 61], africa: [-20, -36, 56, 38], asia: [26, -12, 150, 62] };
+  const BOX = { world: [-180, -57, 180, 84], europe: [-13, 35, 46, 61], africa: [-20, -36, 80, 50], westfront: [-5, 44.5, 14, 54], mediterranean: [-8, 28, 45, 48], easteurope: [8, 40, 60, 62], asia: [26, -12, 150, 62] };
   const fit = (cx, cy, w, h, A) => { if (w / h < A) w = h * A; else h = w / A; return [cx - w / 2, cy - h / 2, w, h]; };
   function viewOf(v, A) {
     if (Array.isArray(v)) return fit(v[0] + v[2] / 2, v[1] + v[3] / 2, v[2], v[3], A);
@@ -33,10 +33,11 @@ window.BEATX = window.BEATX || {};
   }
   const F = 'Georgia, "Times New Roman", serif', INK = '#4a3622', PAPER = '#f3e6c4';
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  const byKey = {}; Object.keys(MD.c).forEach((id) => { byKey[String(+id || id)] = id; byKey[MD.c[id][0].toLowerCase()] = id; });
-  const findC = (c) => byKey[typeof c === 'number' ? String(c) : (/^\d+$/.test(c) ? String(+c) : String(c).toLowerCase())];
+  let byKey = null;
+  const findC = (c) => (byKey || (byKey = (() => { const o = {}; Object.keys(MD.c).forEach((id) => { o[String(+id || id)] = id; o[MD.c[id][0].toLowerCase()] = id; }); return o; })())) [typeof c === 'number' ? String(c) : (/^\d+$/.test(c) ? String(+c) : String(c).toLowerCase())];
   let UID = 0;
   function buildMap(name, b, sc) {
+    MD = window.MAPDATA;
     const id = 'mp' + (UID++), w = win(name), L = LS(name), st = (i) => L[i].start, en = (i) => L[i].start + L[i].dur;
     const T = (b.l === undefined ? w.T : st(b.l)) + (b.dt || 0), out = b.until === undefined ? T + (b.dur || 8) : (b.until === 'end' ? w.T + w.D - 0.4 : en(b.until) + 0.4);
     const ins = Object.assign({ x: 0, y: 0, w: PW, h: PH }, b.inset || {}), A = ins.w / ins.h, vb = viewOf(b.view, A), k = vb[2] / ins.w;   // k = map px per screen px
