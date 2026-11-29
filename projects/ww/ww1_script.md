@@ -1,7 +1,7 @@
-# World War 1, Simplified: The First Shots Weren't Fired in Europe (draft v1)
+# World War 1, Simplified: The First Shots Weren't Fired in Europe (v1.1, APPROVED by owner Nov 29 2026, full length)
 
 Format: 3D hand-painted storybook explainer, about 11 minutes, about 1,700 spoken words, about 150 words per minute.
-Cast: N Narrator (Isabella, warm storyteller). K Kiran (calm, curious host). C Chidi (cheeky, asks the viewer's questions).
+Cast: N Narrator (Isabella, warm storyteller). K Kiran (calm, curious host). B Ben (cheeky, asks the viewer's questions; uses the 3D cast model key 'chidi', renamed for easy pronunciation).
 Witnesses (FICTIONAL COMPOSITES built from documented letters and oral histories; an on-screen label says so):
 - J Jaswant Singh, a Sikh soldier from Punjab, wounded in France and treated in Brighton (built from censored Indian soldiers' letters, Omissi).
 - M Kamau, a carrier from British East Africa (built from Hodges 1978, the Karuga oral history and the NAM letters).
@@ -21,7 +21,7 @@ N (hush): Not France. Not Belgium.
 N (story): A red dirt road in West Africa, in a German colony called Togoland.
 N (story): A patrol from the Gold Coast, today's Ghana, meets German-led police. Shots ring out.
 N (story): A sergeant named Alhaji Grunshi fires back. It is often called the first shot fired by a soldier in British service in the whole of the First World War. [SOURCE: https://africaresearchinstitute.org/insights/the-great-war-and-the-butchers-bill-in-africa] [SOURCE: https://commonwealth-opinion.blogs.sas.ac.uk/2018/africa-and-world-war-one/] (F1, "often called")
-C (surprised): Wait. The First World War started in Africa?
+B (surprised): Wait. The First World War started in Africa?
 K (calm): It started in Europe. But one of its first shots for Britain was fired here.
 N (story): So here is the real question.
 N (story): How did a quarrel between a few kings in Europe pull in farmers from Punjab, porters from Kenya, and volunteers from Jamaica?
@@ -35,19 +35,19 @@ BACKGROUND DETAILS:
 ---
 
 ## SCENE 2 [Why the world, not just Europe] — LOCATION: map_room (war-room table, brass lamps, a huge 1914 world map)
-CAMERA: top-down on the map; slow crane down to Kiran and Chidi at the table; map close-ups as colours fill.
+CAMERA: top-down on the map; slow crane down to Kiran and Ben at the table; map close-ups as colours fill.
 ON SCREEN: MAP LAYER: empires fill with colour (British, French, German, Russian, Ottoman, Austro-Hungarian); counter "1914"; card "Empires = the war's wiring"
 
 K (calm): To see why, look at a map of 1914.
 N (story): A few European empires ruled huge parts of the world. Britain and France ruled much of Africa and Asia. Germany had colonies too. [CHECK]
-C (sly): So it's like a group chat where everyone is in everyone else's business.
+B (sly): So it's like a group chat where everyone is in everyone else's business.
 K (calm): And when the main members fight, the whole chat explodes.
 N (story): So when Europe went to war, the colonies went to war with it. Nobody in Lagos or Lahore was asked.
 N (story): Within days, Britain and France invaded Togoland. The Germans blew up their own giant radio station, and by late August the colony had surrendered. [SOURCE: https://api.parliament.uk/historic-hansard/written_answers/1914/aug/26/destruction-of-german-wireless-station] [SOURCE: https://www.nam.ac.uk/explore/west-africa-campaign] (F2, say "late August")
 N (story): That was one of the first Allied victories of the whole war. Weeks before the famous battles in France.
 
 BACKGROUND DETAILS:
-- A map pin falls over every time Chidi leans on the table; he quietly props it back up.
+- A map pin falls over every time Ben leans on the table; he quietly props it back up.
 - A cat sleeps on the "Pacific Ocean" end of the map and refuses to move.
 - Through the window, a telegraph boy runs past with an armful of envelopes.
 
@@ -60,7 +60,7 @@ ON SCREEN: "28 June 1914 · Sarajevo" card · domino row with flags: Austria-Hun
 N (story): Rewind to the 28th of June, 1914. In Sarajevo, a young Bosnian Serb shoots Archduke Franz Ferdinand, heir to the throne of Austria-Hungary. [SOURCE: https://www.nam.ac.uk/explore/to-arms-1914] [SOURCE: https://history.blog.gov.uk/2019/06/27/forward-or-backward-looking-the-treaty-of-versailles/] (S1)
 N (story): Austria-Hungary blames Serbia. Russia backs Serbia. Germany backs Austria. France is tied to Russia.
 N (story): And when Germany marches through neutral Belgium, Britain declares war. The fourth of August. [SOURCE: https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-treaty-of-versailles/] [SOURCE: https://www.nam.ac.uk/explore/to-arms-1914] (S2)
-C (worried): That's five countries in about a week!
+B (worried): That's five countries in about a week!
 K (calm): Alliances were meant to keep the peace. Instead they pulled everyone in, like dominoes.
 N (story): Crowds cheered in the streets. Many believed it would be over by Christmas.
 N (hush): It would last more than four years.
@@ -79,7 +79,7 @@ ON SCREEN: MAP: German arrows sweep into France, stop at the Marne (Sept 1914); 
 N (story): Germany had a plan for a quick win: knock out France fast, then turn east to fight Russia.
 N (story): In September 1914 the plan stalled at the river Marne, close to Paris. [SOURCE: https://www.nam.ac.uk/explore/1914-mons-christmas] [CHECK independent second source] (S3)
 N (story): Both sides dug in. Within months, a line of trenches ran from the Channel coast to the Swiss border. [SOURCE: https://www.nam.ac.uk/explore/1914-mons-christmas] (S3; length disputed 600-750 km, not stated)
-C (worried): So, everyone just... stopped?
+B (worried): So, everyone just... stopped?
 K (calm): They stopped moving. Not fighting.
 N (story): And Britain's small professional army was being worn down fast. It needed men. Quickly.
 N (story): The nearest big trained army it could call on was not in Europe at all. It was in India.
@@ -99,7 +99,7 @@ J (calm): My name is Jaswant. I am a farmer's son from Punjab. I am not a real p
 J (story): In 1914 the army came to our district. My father said: our family has always served.
 N (story): In late September 1914, Indian soldiers stepped off the ships at Marseille in France. Less than six weeks after Britain joined the war. [SOURCE: https://www.westernfrontassociation.com/world-war-i-articles/2008/may/the-indian-army-on-the-western-front/] [SOURCE: https://www.nam.ac.uk/whats-on/british-indian-army-soldiers-first-world-war] (F2)
 N (story): By the end of 1914, men from India were almost a third of the British force in France. [SOURCE: https://brightonmuseums.org.uk/discovery/history-stories/ww1-royal-pavilion/] [CHECK second source]
-C (surprised): A third? I've never seen that in a war film.
+B (surprised): A third? I've never seen that in a war film.
 K (calm): Most war films never show it.
 N (story): Over the whole war, well over a million men from India served. Volunteers. From what is now India, Pakistan, Bangladesh, and beyond. [SOURCE: https://www.nam.ac.uk/whats-on/british-indian-army-soldiers-first-world-war] [SOURCE: https://commonwealth-opinion.blogs.sas.ac.uk/2018/world-war-1-india-and-memorialisation] (F1, served 1.2 to 1.5 million)
 
@@ -132,7 +132,7 @@ CAMERA: wide reveal of the impossible room (beds under chandeliers); medium on J
 ON SCREEN: "Royal Pavilion, Brighton · December 1914" · card "Separate kitchens for Hindus, Muslims and Sikhs" · letter text appears in handwriting, word by word
 
 N (story): Wounded Indian soldiers were sent to England. And one of their hospitals was a royal palace by the sea, the Royal Pavilion in Brighton. [SOURCE: https://brightonmuseums.org.uk/discovery/history-stories/ww1-royal-pavilion/] [SOURCE: https://blogs.sussex.ac.uk/snapshotsofempire/2024/02/07/when-the-raj-came-to-brighton/] (F4)
-C (excited): A palace hospital? With chandeliers?
+B (excited): A palace hospital? With chandeliers?
 K (calm): Chandeliers, dragons on the walls, and separate kitchens for Hindus, Muslims and Sikhs.
 J (calm): I woke up under a glass sun. I thought I had died and gone somewhere very strange.
 N (story): The soldiers wrote home. The army censors read every letter and copied out parts of them. That is why, a hundred years later, we can still hear their voices. [SOURCE: https://caravanmagazine.in/vantage/what-indian-soldiers-first-world-war-wrote-home-about] [SOURCE: https://www.bcu.ac.uk/english/research/stories-of-sacrifice/virtual-tour/letters] (F14)
@@ -149,7 +149,7 @@ BACKGROUND DETAILS:
 ---
 
 ## SCENE 8 [The world catches fire] — LOCATION: map_room (map layer, full screen)
-CAMERA: fast map tour; each region zooms in with a whoosh; return to Kiran and Chidi at the table.
+CAMERA: fast map tour; each region zooms in with a whoosh; return to Kiran and Ben at the table.
 ON SCREEN: MAP: China (Tsingtao, Nov 1914), Turkey (Gallipoli 1915), Iraq (Kut 1916), East Africa, Cameroon (to Feb 1916) · date counter running 1914 to 1916
 
 K (calm): Meanwhile, the war was spreading. Fast.
@@ -159,7 +159,7 @@ N (story): Nepal was never ruled by Britain. Yet it sent around a hundred thousa
 N (story): In Iraq, a mostly Indian army was trapped for nearly five months at Kut, and surrendered in April 1916. [SOURCE: https://historynet.com/learned-siege-kut/] [SOURCE: https://ebsco.com/research-starters/military-history-and-science/battle-kut-al-amara] (F5)
 N (story): Volunteers from Bengal, told they could serve as medics, ran a field hospital in Iraq. They treated nearly eight thousand soldiers. [SOURCE: https://en.banglapedia.org/index.php/Bengal_Ambulance_Corps] [CHECK wording; second source Daily Star] (F8)
 N (story): Volunteers from Ceylon, today's Sri Lanka, landed at Gallipoli too. And in Cameroon, soldiers from Nigeria and the Gold Coast fought through rain and jungle until February 1916. [SOURCE: https://blogs.fcdo.gov.uk/lauradavies/2015/04/28/gallipoli-ceylons-role-remembered] [SOURCE: https://www.nam.ac.uk/explore/west-africa-campaign] (F9, F3)
-C (worried): Is there anywhere this war DIDN'T go?
+B (worried): Is there anywhere this war DIDN'T go?
 K (calm): Antarctica, maybe.
 
 BACKGROUND DETAILS:
@@ -170,16 +170,16 @@ BACKGROUND DETAILS:
 ---
 
 ## SCENE 9 [A navy of two tiny boats] — LOCATION: lake_tanganyika (vast blue lake, hills, a beach, steam tractor and oxen dragging a boat)
-CAMERA: comic wide shot of oxen pulling a motorboat over hills; medium on Chidi reading a telegram; cut to two small boats on a huge lake.
+CAMERA: comic wide shot of oxen pulling a motorboat over hills; medium on Ben reading a telegram; cut to two small boats on a huge lake.
 ON SCREEN: card "Mimi and Toutou" · crossed-out card "CAT and DOG" with an "Admiralty: NO" stamp (placed clear of text) · map line Cape Town to Lake Tanganyika
 
 K (cheer): Here's a story that sounds made up. It isn't.
 N (story): Germany controlled Lake Tanganyika with armed steamers. Britain had no boats there at all.
 N (story): So in 1915 two small motorboats were shipped to Africa and dragged overland, by train, by river, by steam tractors and oxen, all the way to the lake. [SOURCE: https://navyhistory.au/occasional-paper-171-tasmanian-leads-the-african-naval-expedition-1915-18/] [CHECK second source] (F6 Africa)
 N (story): Their commander named them Cat and Dog. The Admiralty said no.
-C (sly): Fair. You can't scare an enemy with a boat called Dog.
+B (sly): Fair. You can't scare an enemy with a boat called Dog.
 N (story): So he renamed them Mimi and Toutou. French baby talk for... cat and dog. [SOURCE: navyhistory.au above]
-C (excited): Ha! He won!
+B (excited): Ha! He won!
 N (story): In late December 1915 the two little boats captured a German vessel. The lake changed hands. (date: one newspaper page + search summaries; say 'late December' only)
 
 BACKGROUND DETAILS:
@@ -218,7 +218,7 @@ N (story): By 1917, everyone was exhausted. Then two things changed the war.
 N (story): British codebreakers decoded a secret German telegram offering Mexico an alliance against the United States. When it was published, America was furious. [SOURCE: https://www.archives.gov/education/lessons/zimmermann] [SOURCE: https://history.state.gov/milestones/1914-1920/wwi] (S7)
 N (story): On the 6th of April 1917, the United States declared war on Germany. [SOURCE: archives.gov above] [SOURCE: history.state.gov above] (S7)
 N (story): But in Russia, revolution broke out. By early 1918 Russia had left the war. [SOURCE: https://www.nam.ac.uk/explore/1918-victory] [SOURCE: https://history.state.gov/milestones/1914-1920/wwi] (S8)
-C (worried): So one side gets a giant new friend, and the other side gets its back free.
+B (worried): So one side gets a giant new friend, and the other side gets its back free.
 K (calm): Exactly. And in 1918 Germany gambled everything on one last huge attack, before the Americans arrived in force.
 N (story): The attack failed. From August the Allies pushed forward, day after day. Germany's partners gave up one by one. [SOURCE: https://www.nam.ac.uk/explore/1918-victory] [SOURCE: https://encyclopedia.ushmm.org/content/en/article/world-war-i] (S9)
 
@@ -237,7 +237,7 @@ N (story): Early on the morning of the 11th of November 1918, in a railway carri
 N (story): But it would only begin at eleven o'clock. The eleventh hour of the eleventh day of the eleventh month.
 N (hush): And until eleven, the fighting went on. Thousands of men were killed or wounded that very morning. Some died in the last minute. [SOURCE: https://www.voanews.com/a/in-the-final-hours-of-worldwi-a-terrible-toll/4650039.html] [SOURCE: https://www.archives.gov/news/articles/last-american-death-wwi] (S10/S11; no exact number: Persico estimate is one historian)
 N (story): Then, at eleven, silence.
-C (sad): Imagine hearing that silence.
+B (sad): Imagine hearing that silence.
 N (story): In Europe, bells rang and crowds poured into the streets. The war was over.
 N (hush): Or was it?
 
@@ -295,7 +295,7 @@ N (story): By the end, around nine to ten million soldiers were dead, and millio
 N (story): Four great empires collapsed: Russia, Germany, Austria-Hungary and the Ottoman Empire. [SOURCE: https://www.nam.ac.uk/explore/first-world-war] [SOURCE: https://history.state.gov/milestones/1914-1920/paris-peace] (S15)
 N (story): The peace treaty was signed at Versailles on the 28th of June 1919. Five years to the day after the shots in Sarajevo. [SOURCE: https://history.blog.gov.uk/2019/06/27/forward-or-backward-looking-the-treaty-of-versailles/] [SOURCE: https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-treaty-of-versailles/] (S12)
 K (calm): And in India, Africa and the Caribbean, people who had served began asking a simple question.
-C (calm): If we were good enough to fight for freedom... why weren't we free?
+B (calm): If we were good enough to fight for freedom... why weren't we free?
 N (story): That question would shape the next fifty years. [CHECK wording: framed as question, not a claim]
 
 BACKGROUND DETAILS:
@@ -318,7 +318,7 @@ M (calm): We were there.
 S (calm): We were there.
 N (hush): The first shots weren't fired in Europe. And the people who fired them deserve to be remembered.
 K (calm): If your family comes from Lahore, Lagos, Kathmandu, Kingston, Dhaka, Accra or Colombo... this war is part of your story too.
-C (calm): Tell us in the comments where your family's story begins. And next time: the war that refused to end.
+B (calm): Tell us in the comments where your family's story begins. And next time: the war that refused to end.
 
 BACKGROUND DETAILS:
 - In the museum, a grandmother explains a case to a small boy, who presses his nose to the glass.
@@ -333,6 +333,6 @@ BACKGROUND DETAILS:
 - Re-hooks: "Or was it?", "In East Africa, nobody had told the armies", "Here's a story that sounds made up", "Most war films never show it", spaced about every 60 to 90 seconds.
 - Pacing: 16 scenes, about 40 seconds each. Map moments in scenes 2, 3, 4, 8, 11 and 15. A new location roughly every 1 to 2 minutes. On-screen card or map change at least every 20 seconds.
 - Fair coverage: India and Pakistan (Khudadad Khan), Bangladesh (Bengal medics), Nepal (Gurkhas), Sri Lanka (Ceylon at Gallipoli), Nigeria and Ghana (Togoland, Cameroon, East Africa), Kenya and East Africa (carriers), Caribbean (BWIR). Europe's story is told simply, not skipped. Germany's African soldiers are described neutrally.
-- Humour: only Chidi's and Kiran's lines and the animals (group chat, Cat and Dog, Antarctica). Nothing about victims.
+- Humour: only Ben's and Kiran's lines and the animals (group chat, Cat and Dog, Antarctica). Nothing about victims.
 - Spine lines now sourced from facts/ww1_spine.md. Weak spots still open: second sources needed for Khudadad Khan, Mimi and Toutou date, Tsingtao, the Abercorn breakdown and the 1964 back pay; Marne second source (NAM only). The unsourced 'line held' claim in Scene 6 was cut.
 - Word count about 1,900 spoken words: about 12.5 to 13.5 minutes with pauses (over the 10-12 target; trims offered to the owner).
