@@ -18,7 +18,16 @@ for ln in t.splitlines():
         txt = re.sub(r"\s*\[[^\]]*\]", "", txt)
         txt = re.sub(r"\s*\((?:F\d|S\d|real |date:)[^)]*\)", "", txt).strip()
         lines.append({"who": who, "emotion": emo, "text": txt, "scene": scene})
-for d in lines: d["say"] = say_text(d["text"])
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = {2: "twenty", 3: "thirty", 4: "forty", 5: "fifty", 6: "sixty", 7: "seventy", 8: "eighty", 9: "ninety"}
+def two(n): return ONES[n] if n < 20 else TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+def years(t): return re.sub(r"\b(1[89])(\d\d)\b", lambda m: two(int(m.group(1))) + " " + (two(int(m.group(2))) if int(m.group(2)) >= 10 else "oh " + ONES[int(m.group(2))]), t)
+# fixes found by tools/asr_check.py (Nov 29): years read as "nineteen hundred and ...", patrol heard as petrol, name run-together, garbled laugh
+FIX = [("A patrol", "A puh trole"), ("Machine-gunner Khoo dah dad Khan,", "Machine gunner, Khoo dah dad Khan,"), ("Ha! He won!", "Hah! He won!")]
+for d in lines:
+    s = years(say_text(d["text"]))
+    for a, b in FIX: s = s.replace(a, b)
+    d["say"] = s
 voices = {"N": ["bf_isabella", 1.0, "en-gb", -0.4], "K": ["bm_lewis", 1.05, "en-gb"], "B": ["am_puck", 1.08, "en-us"],
           "J": ["bm_daniel", 0.95, "en-gb"], "M": ["am_onyx", 0.95, "en-us"], "S": ["bm_george", 0.98, "en-gb"]}
 # gentle emotions: pitch shifts within about +-0.4 semitones (owner rule); (speed, semitones, volume, pause after)

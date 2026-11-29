@@ -28,7 +28,7 @@ for idx, n in enumerate(names):
     data = f"const SC = {json.dumps({n: {'t0': 0, 't1': D}})};\nconst LINES = {json.dumps(lines)};\nconst DUR = {D};\nconst OFF = {OFF};\nconst MONTH = {json.dumps(ep.get('month', ''))};\nconst EPCHECKS = {json.dumps(ep.get('checks', {}))};\nconst EPNEXT = {json.dumps(ep.get('next', ''))};\nconst FLAGS = {json.dumps(flags)};\n"
     page = head + data + common + spec + '\n' + js('final2.js') + '\n    </script>\n  </body>\n</html>\n'
     d = f'{V}/{SEG}/{n}'; os.makedirs(d + '/assets', exist_ok=True); open(d + '/index.html', 'w').write(page)
-    for f in ['hyperframes.json', 'meta.json', 'package.json']: open(f'{d}/{f}', 'w').write(open(f'/home/user/jobguide/project/{f}').read())
+    for f in ['hyperframes.json', 'meta.json', 'package.json']: open(f'{d}/{f}', 'w').write((open(f'/home/user/jobguide/project/{f}').read() if os.path.exists(f'/home/user/jobguide/project/{f}') else (open(f'/home/user/alfie-video-kit/projects/hyperframes-queue/{f}').read() if os.path.exists(f'/home/user/alfie-video-kit/projects/hyperframes-queue/{f}') else '{}')))
     manifest.append({'scene': n, 't0': t0, 't1': t1, 'dur': D})
 json.dump({'SC': {k: {'t0': v[0], 't1': v[1]} for k, v in SC.items()}, 'DUR': DUR, 'order': names}, open(V + '/scenes_i.json', 'w'), indent=1)
 json.dump(manifest, open(V + f'/{SEG}/manifest.json', 'w'), indent=1); print('built', len(manifest), 'pages; DUR', DUR)
