@@ -2,6 +2,17 @@
 
 This repo is public. It holds decisions and preferences for the owner's video project. No personal details belong here.
 
+## CURRENT STATE (Nov 29 2026) — read first
+- Main style now: **3D hand-painted Ghibli look** (three.js toon + painted canvas textures + ink outlines), 1280x720, 24 fps, Kokoro voices, overlay cards/lists/stamps/captions from pop.js. Pipeline in projects/vid3 (see projects/vid3/README.md). New sessions: install.sh runs projects/vid3/bootstrap.sh (links /home/user/vid3 and /tmp/alfie-test, downloads Rhubarb, faster-whisper venv).
+- Videos finished: Part 1 "Your First 30 Days in the UK" (3D, 14:11), Part 2 "How to Get a Job in the UK" (3D, 11:57), Part 3 "Sponsored jobs / health and care" (3D, 10:23). Packs + SRT in packs3d/. Owner accepted small flaws in Parts 1-2.
+- Part 3 re-render requested (Nov 29): background people had no faces/weird walk (FIXED in world3d.js: folk()/walkPose()), giant window-wave person on the wall (FIXED), voice words/expressions (to fix: run tools/asr_check.py, add fixes to tools/pron_map.json or say text, soften emotion pitch shifts in episode emo, re-voice, re-prep, re-render). Video data lives in /home/user/part3video (not in repo; rebuild from projects/part3).
+- Pyramids video ("How Were the Pyramids Actually Built? Myths vs Facts", ~10:22, 3D Egypt envs, cast Kiran, Chidi, Merer, Baker) rendering Nov 29; script/research/episode/specs/outro.json in projects/pyramids. No GOV.UK badge (episode "badge": false); per-video outro.json.
+- NEXT: World War 1 and World War 2 "simplified" videos with unique hooks and rare verified facts (owner request). Research done in projects/ww/research (WW1 strongest hook: "The war that did not end at 11:00"; WW2: "The war that started twice"). Owner has NOT yet chosen hooks; scripts NOT written. Steps: confirm hooks -> verify facts on full pages -> script (show for approval) -> episode/specs/envs -> voice -> prep -> render.
+- Topic research (Nov 29): pyramids/mysteries 7/10 best; wars, countries, South Asia, famous people 6/10 each (projects/topics/research).
+- Render reliability: the cloud container pauses when the chat is idle and kills renders. render3d_scene.js saves 10-second chunks (resumable); projects/vid3/queue_watch.sh (run inside a Monitor) renders queue.txt one video at a time and auto-restarts. Two chats = two separate machines = two renders in parallel (shared usage limit).
+- gov.uk pages: fetch with curl (www.gov.uk/api/content/<path>); subagent WebFetch is often blocked, so fetch in the shell and give agents local files.
+- Reply style: owner asked for ONE short sentence per reply earlier; long answers only when asked for detail (e.g. prompts, comparisons).
+
 ## The project
 - Series format: **MONEY STORIES** = 60 to 90 second animated retellings of real UK money events (Northern Rock bank run done as episode 1). Always: a busy colourful screen (live news screens, tickers, infographic cards, crowd that reacts), the same cast (Alfie the viewer's stand-in, the posh Narrator, supporting characters), a real fact behind every story, a motivating end and "This is not financial advice." Idea list: Black Wednesday 1992, South Sea Bubble 1720, Barings 1995, inflation, compound interest, Bank of England rates.
 - Faceless YouTube / Shorts channel. Topics: money, banking and trading explained simply (UK context), plus short story-style videos.

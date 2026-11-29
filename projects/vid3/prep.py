@@ -6,7 +6,7 @@ run(PY, K + '/timing.py', V)
 ep = json.load(open(V + '/episode.json'))['lines']; tl = json.load(open(V + '/tl.json'))['lines']
 idx = [i for i, l in enumerate(ep) if l['who'] != 'N']
 json.dump({'lines': [{'who': ep[i]['who'], 'text': ep[i].get('say', ep[i]['text']), 'start': tl[i]['start'], 'dur': tl[i]['dur']} for i in idx]}, open(V + '/lip_in.json', 'w'))
-run(PY, '/home/user/illus2-job/out/lipsync.py', V + '/audio/vo.wav', V + '/lip_in.json', V + '/lip_out.json', '--threads', '2')
+run(PY, '/home/user/alfie-video-kit/tools/lipsync.py', V + '/audio/vo.wav', V + '/lip_in.json', V + '/lip_out.json', '--threads', '2')
 out = json.load(open(V + '/lip_out.json'))['lines']; json.dump({str(i): o['cues'] for i, o in zip(idx, out)}, open(V + '/lip.json', 'w'))
 run(PY, '/home/user/vid3/build_illus.py', V)
 man = json.load(open(V + '/segs/manifest.json')); sc = json.load(open(V + '/scenes_i.json')); DUR = sc['DUR']

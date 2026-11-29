@@ -1,6 +1,6 @@
 // global layer for ONE scene segment: captions, corner badge, GOV.UK check tags, scene pop-in, end card (outro)
 (function () {
-  const caps = document.getElementById('caps'), COL = { N: '#3a86ff', K: '#2a9d8f', C: '#ff7b00', S: '#d00000', A: '#7b2cbf', L: '#6c757d', P: '#1d3557' }, NAME = { N: '', K: 'KIRAN', C: 'CHIDI', S: 'MR DEAL', A: 'SLICK SID', L: 'MR RUSH', P: 'OFFICER FAKE' };
+  const caps = document.getElementById('caps'), COL = { N: '#3a86ff', K: '#2a9d8f', C: '#ff7b00', S: '#d00000', A: '#7b2cbf', L: '#6c757d', P: '#1d3557', M: '#1f6fb2', B: '#c2760f' }, NAME = { N: '', K: 'KIRAN', C: 'CHIDI', S: 'MR DEAL', A: 'SLICK SID', L: 'MR RUSH', P: 'OFFICER FAKE', M: 'MERER', B: 'BAKER' };
   LINES.forEach((l) => {
     const raw = l.text.match(/[^,.;:!?…]+[,.;:!?…"]*\s*/g) || [l.text], chunks = []; let cur = '';
     raw.forEach((p) => { cur += p; if (cur.split(/\s+/).filter(Boolean).length >= 5) { chunks.push(cur.trim()); cur = ''; } });
@@ -20,5 +20,6 @@ else (function () { const c = S('outro'); bgPop(c, { color: PP.yellow, T: 0, D: 
     tl.to(p.P.af, { rotation: -150, duration: 0.5, ease: 'back.out(1.4)' }, 1 + i * 0.25); tl.to(p.P.af, { rotation: -125, duration: 0.35, yoyo: true, repeat: 9, ease: 'sine.inOut' }, 1.6 + i * 0.25); p.emote('happy', 1 + i * 0.25); });
   card(c, { x: 640, y: 290, w: 880, h: 78, html: EPNEXT, size: 30, bg: PP.white, T: 1.2 });
   box(c, { left: 90, top: 662, width: 1100, textAlign: 'center', font: '700 17px/1.3 Arial', color: INK, background: 'rgba(255,255,255,.85)', border: `3px solid ${INK}`, borderRadius: 12, padding: '6px 14px' }, `Information correct as of ${MONTH} · General information, not legal advice · Always check GOV.UK`); })();
+if (FLAGS.v3) tl.to(document.getElementById('grain'), { x: -60, y: 40, duration: 0.7, ease: 'steps(7)', repeat: Math.floor(DUR / 0.7) }, 0);
 tl.to(document.getElementById('fade'), { opacity: 1, duration: 0.8 }, DUR - 0.9);
 tl.set({}, {}, DUR);

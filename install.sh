@@ -9,4 +9,5 @@ R=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s "$HOME_DIR/models/$f" ] || curl -fsSL -o "$HOME_DIR/models/$f" "$R/$f"; done
 SK="${CLAUDE_SKILLS_DIR:-$HOME/.claude/skills}"; mkdir -p "$SK"; for n in alfie-video team cinematic; do [ -L "$SK/$n" ] || rm -rf "$SK/$n"; ln -sfn "$ROOT/skills/$n" "$SK/$n"; done
 for d in "$ROOT"/skills-mattpocock/*/; do n=$(basename "$d"); [ -e "$SK/$n" ] || ln -sfn "${d%/}" "$SK/$n"; done
+bash "$ROOT/projects/vid3/bootstrap.sh" || echo "vid3 bootstrap failed; continuing"
 echo "alfie-video-kit ready (use: $ROOT/make.sh <episode-folder>)"
