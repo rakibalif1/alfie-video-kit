@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;font-family:"Arial Black",Arial,sans-serif;background:#000}
+.bg{position:absolute;inset:0;background-size:cover;filter:saturate(1.25) contrast(1.08)}
+.t{position:absolute;color:#fff;-webkit-text-stroke:10px #14101c;paint-order:stroke fill;text-shadow:8px 8px 0 #14101c;line-height:.95;font-weight:900}
+.tag{position:absolute;padding:10px 22px;border:7px solid #14101c;border-radius:18px;font-weight:900;box-shadow:8px 8px 0 #14101c}
+.stamp{position:absolute;border:12px solid #e63946;color:#e63946;background:rgba(255,255,255,.92);padding:6px 30px;border-radius:20px;font-size:92px;font-weight:900;transform:rotate(-10deg)}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45))}
+</style></head><body><div class="bg" id="bg"></div><div class="vig"></div><div id="c"></div>
+<script>const q=new URLSearchParams(location.search), k=q.get('k'), bg=document.getElementById('bg'), c=document.getElementById('c');
+if(k==='1'){bg.style.backgroundImage='url(c_deal.png)';bg.style.transform='scale(1.9) translate(-17%,8%)';
+ c.innerHTML=`<div class="t" style="left:40px;top:40px;font-size:118px;color:#ffe066">DON'T<br>BUY THIS!</div>
+ <div style="position:absolute;left:90px;top:330px;width:240px;height:300px;border:9px solid #14101c;border-radius:30px;background:#cfe8ff;box-shadow:10px 10px 0 #14101c"></div>
+ <div class="t" style="left:104px;top:352px;font-size:52px;-webkit-text-stroke:7px #14101c">£1,100</div>
+ <div class="t" style="left:115px;top:395px;font-size:230px;color:#e63946;-webkit-text-stroke:12px #14101c">✕</div>
+ <div class="tag" style="left:40px;bottom:36px;background:#2a9d8f;color:#fff;font-size:44px">NEW TO THE UK? WAIT 30 DAYS</div>`;}
+if(k==='2'){bg.style.backgroundImage='url(c_wide.png)';bg.style.transform='scale(1.35) translate(-3%,-12%)';
+ c.innerHTML=`<div class="t" style="left:40px;top:34px;font-size:96px">YOUR FIRST</div><div class="t" style="left:40px;top:128px;font-size:150px;color:#ffe066">30 DAYS</div><div class="t" style="left:40px;top:272px;font-size:96px">IN THE UK</div>
+ <div class="tag" style="right:40px;top:60px;background:#fff;color:#14101c;font-size:40px;line-height:1.35">✔ SIM<br>✔ BANK<br>✔ NI NUMBER<br>✔ DOCTOR</div>
+ <div class="tag" style="left:40px;bottom:36px;background:#e63946;color:#fff;font-size:46px">DO THIS FIRST</div>`;}
+if(k==='3'){bg.style.backgroundImage='url(c_fake.png)';bg.style.transform='scale(1.75) translate(-17%,10%)';
+ c.innerHTML=`<div class="t" style="left:40px;top:40px;font-size:104px;color:#fff">"PAY NOW OR<br>BE DEPORTED"</div><div class="stamp" style="left:120px;top:330px">SCAM!</div>
+ <div class="tag" style="left:40px;bottom:36px;background:#ffe066;color:#14101c;font-size:40px">THE HOME OFFICE NEVER CALLS LIKE THIS</div>`;}
+window.DONE=true;</script></body></html>
