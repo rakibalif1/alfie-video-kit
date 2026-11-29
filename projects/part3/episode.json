@@ -1,0 +1,965 @@
+{
+ "title": "Sponsored Jobs in the UK: Health and Care (NHS)",
+ "series": "UK SURVIVAL GUIDE · PART 3",
+ "format": "landscape",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb",
+   -1.0
+  ],
+  "K": [
+   "bm_lewis",
+   1.05,
+   "en-gb"
+  ],
+  "C": [
+   "am_puck",
+   1.1,
+   "en-us"
+  ],
+  "S": [
+   "am_michael",
+   1.08,
+   "en-us"
+  ],
+  "A": [
+   "bm_fable",
+   0.97,
+   "en-gb"
+  ],
+  "L": [
+   "bm_george",
+   1.15,
+   "en-gb"
+  ],
+  "P": [
+   "bm_daniel",
+   0.97,
+   "en-gb"
+  ]
+ },
+ "emo": {
+  "calm": [
+   1.0,
+   0,
+   1,
+   0.35
+  ],
+  "cheer": [
+   1.08,
+   0.5,
+   1,
+   0.3
+  ],
+  "excited": [
+   1.12,
+   1.0,
+   1.05,
+   0.25
+  ],
+  "surprised": [
+   1.06,
+   1.0,
+   1,
+   0.35
+  ],
+  "worried": [
+   1.0,
+   0.3,
+   1,
+   0.35
+  ],
+  "sad": [
+   0.9,
+   -0.8,
+   0.95,
+   0.5
+  ],
+  "angry": [
+   1.06,
+   -0.8,
+   1.1,
+   0.35
+  ],
+  "sly": [
+   0.95,
+   -0.5,
+   1,
+   0.3
+  ],
+  "hush": [
+   0.92,
+   -0.8,
+   0.92,
+   0.45
+  ],
+  "panic": [
+   1.12,
+   1.5,
+   1.1,
+   0.25
+  ],
+  "story": [
+   0.95,
+   -0.3,
+   1,
+   0.5
+  ]
+ },
+ "pace": {
+  "scene_lead": 0.7,
+  "short_gap": 0.2,
+  "short_lead": 0.0,
+  "q_gap": 0.15,
+  "ell_gap": 0.2
+ },
+ "chain": "highpass=f=65,equalizer=f=150:t=q:w=1:g=4.5,equalizer=f=3000:t=q:w=1.2:g=0.4,equalizer=f=7500:t=q:w=1:g=-3.5,acompressor=threshold=-26dB:ratio=3.5:attack=10:release=350:makeup=6,aecho=0.9:0.5:34|80:0.09|0.05,alimiter=limit=0.95",
+ "month": "November 2026",
+ "checks": {
+  "hook": "TIP: a job that costs money is a scam",
+  "safety": "CHECK: GOV.UK before you act",
+  "priority1": "CHECK: GOV.UK (Graduate visa dates and fees)",
+  "salary": "CHECK: GOV.UK (Skilled Worker salary rules and going rates)",
+  "problem": "TIP: ask early about sponsor licence, pay and first review",
+  "priority2": "CHECK: GOV.UK (Health and Care Worker visa)",
+  "window": "CHECK: GOV.UK (care worker switching rules and dates)",
+  "howto": "TIP: apply on jobs.nhs.uk and employer sites",
+  "register": "CHECK: Register of Licensed Sponsors (GOV.UK) · NMC or HCPC if regulated",
+  "priority3": "CHECK: GOV.UK (study visas and dependants)",
+  "priority4": "CHECK: official sites (IRCC, Make it in Germany, Home Affairs)",
+  "plan": "CHECK: your visa dates in GOV.UK today",
+  "scams": "REPORT: Report Fraud (police) · FREE HELP: Citizens Advice",
+  "close": "CHECK: GOV.UK before every big move"
+ },
+ "next": "Next: Part 4",
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "Someone offered Chidi a sponsored job in a hospital.",
+   "scene": "hook",
+   "say": "Someone offered Chee dee a sponsored job in a hospital."
+  },
+  {
+   "who": "N",
+   "emotion": "sly",
+   "text": "The price? £500. In cash. In a car park.",
+   "scene": "hook",
+   "say": "The price? Five hundred pounds. In cash. In a car park."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Kiran! A job! I only need to pay!",
+   "scene": "hook",
+   "say": "Kih rahn! A job! I only need to pay!"
+  },
+  {
+   "who": "K",
+   "emotion": "angry",
+   "text": "Chidi. Phone down. Slowly.",
+   "scene": "hook",
+   "say": "Chee dee. Phone down. Slowly."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Welcome to Part 3. How to get a sponsored job in the UK, with a focus on health and care, and the NHS.",
+   "scene": "hook",
+   "say": "Welcome to Part 3. How to get a sponsored job in the U K, with a focus on health and care, and the N H S."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "We will go through four priorities, in order. Then a four step plan. And one very good scam story.",
+   "scene": "hook",
+   "say": "We will go through four priorities, in order. Then a four step plan. And one very good scam story."
+  },
+  {
+   "who": "C",
+   "emotion": "worried",
+   "text": "Am I in the story?",
+   "scene": "hook",
+   "say": "Am I in the story?"
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "You are the star.",
+   "scene": "hook",
+   "say": "You are the star."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "First, the safety note. Everything here is correct as of November 2026.",
+   "scene": "safety",
+   "say": "First, the safety note. Everything here is correct as of November 2026."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "Rules change often. So before you act, check GOV.UK.",
+   "scene": "safety",
+   "say": "Rules change often. So before you act, check gov dot U K."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Sponsorship is given, and paid for, by the company. The company applies for the licence. The company pays the licence fee.",
+   "scene": "safety",
+   "say": "Sponsorship is given, and paid for, by the company. The company applies for the licence. The company pays the licence fee."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "You never pay anyone for a job. Not for sponsorship. Not for a visa.",
+   "scene": "safety",
+   "say": "You never pay anyone for a job. Not for sponsorship. Not for a visa."
+  },
+  {
+   "who": "C",
+   "emotion": "sly",
+   "text": "What about a small thank you?",
+   "scene": "safety",
+   "say": "What about a small thank you?"
+  },
+  {
+   "who": "K",
+   "emotion": "angry",
+   "text": "No thank you.",
+   "scene": "safety",
+   "say": "No thank you."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "A job for sale is a scam. Every time.",
+   "scene": "safety",
+   "say": "A job for sale is a scam. Every time."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "One more rule. Never claim asylum because someone told you it will help you get work. That is not honest advice. For real advice, use a free, trusted service.",
+   "scene": "safety",
+   "say": "One more rule. Never claim asylum because someone told you it will help you get work. That is not honest advice. For real advice, use a free, trusted service."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "So everything is free, except the tea?",
+   "scene": "safety",
+   "say": "So everything is free, except the tea?"
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Even the tea. At work.",
+   "scene": "safety",
+   "say": "Even the tea. At work."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority one. Finish your course. Then look first for a job linked to your degree.",
+   "scene": "priority1",
+   "say": "Priority one. Finish your course. Then look first for a job linked to your degree."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Why? A sponsor must offer a skilled job. A job that matches your degree is the easiest one to explain.",
+   "scene": "priority1",
+   "say": "Why? A sponsor must offer a skilled job. A job that matches your degree is the easiest one to explain."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Good news. You can apply for a Graduate visa once your university tells the Home Office you passed. You do not have to wait for the graduation hat.",
+   "scene": "priority1",
+   "say": "Good news. You can apply for a Graduate visa once your university tells the Home Office you passed. You do not have to wait for the graduation hat."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "I want the hat.",
+   "scene": "priority1",
+   "say": "I want the hat."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Get the hat. But apply on time.",
+   "scene": "priority1",
+   "say": "Get the hat. But apply on time."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The Graduate visa is two years if you apply on or before 31 December 2026. It is eighteen months if you apply on or after 1 January 2027. After a PhD, it is three years.",
+   "scene": "priority1",
+   "say": "The Graduate visa is two years if you apply on or before 31 December 2026. It is eighteen months if you apply on or after 1 January 2027. After a P H D, it is three years."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "You cannot extend it. But you may switch to a Skilled Worker visa, if a sponsor hires you.",
+   "scene": "priority1",
+   "say": "You cannot extend it. But you may switch to a Skilled Worker visa, if a sponsor hires you."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "So start your job search early. Not on the last month.",
+   "scene": "priority1",
+   "say": "So start your job search early. Not on the last month."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Now, the salary rule. Three ideas.",
+   "scene": "salary",
+   "say": "Now, the salary rule. Three ideas."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One. The standard rule. At least £41,700 a year, or the job's going rate. Whichever is higher.",
+   "scene": "salary",
+   "say": "One. The standard rule. At least forty-one thousand, seven hundred pounds a year, or the job's going rate. Whichever is higher."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The going rate is a set pay level for each type of job.",
+   "scene": "salary",
+   "say": "The going rate is a set pay level for each type of job."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Example. Your offer is £42,000. But the going rate is £45,000. That is not enough.",
+   "scene": "salary",
+   "say": "Example. Your offer is forty-two thousand. But the going rate is forty-five thousand. That is not enough."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "The job pays well, and I still fail?",
+   "scene": "salary",
+   "say": "The job pays well, and I still fail?"
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Maths is cruel.",
+   "scene": "salary",
+   "say": "Maths is cruel."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Two. The new entrant rate. You can be paid 70% of the going rate, but never under £33,400.",
+   "scene": "salary",
+   "say": "Two. The new entrant rate. You can be paid seventy percent of the going rate, but never under thirty-three thousand, four hundred pounds."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Who gets it? Anyone under twenty-six on the day they apply. Or someone on a Student visa at degree level, or who was in the last two years. Or someone on a Graduate visa, or who was in the last two years. Or someone training for a UK regulated profession.",
+   "scene": "salary",
+   "say": "Who gets it? Anyone under twenty-six on the day they apply. Or someone on a Student visa at degree level, or who was in the last two years. Or someone on a Graduate visa, or who was in the last two years. Or someone training for a U K regulated profession."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "Three, the catch. Your total stay on this rule is four years at most. That includes time on your Graduate visa.",
+   "scene": "salary",
+   "say": "Three, the catch. Your total stay on this rule is four years at most. That includes time on your Graduate visa."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Now, a real life problem. Meet Rahim. A fresher, in his first graduate job.",
+   "scene": "problem",
+   "say": "Now, a real life problem. Meet Rah heem. A fresher, in his first graduate job."
+  },
+  {
+   "who": "N",
+   "emotion": "sad",
+   "text": "His starting salary is under the threshold. A promotion may come, but not yet.",
+   "scene": "problem",
+   "say": "His starting salary is under the threshold. A promotion may come, but not yet."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "Meanwhile his Graduate visa is ticking. From 2027, it is only eighteen months.",
+   "scene": "problem",
+   "say": "Meanwhile his Graduate visa is ticking. From 2027, it is only eighteen months."
+  },
+  {
+   "who": "C",
+   "emotion": "worried",
+   "text": "So the visa is a train. And the promotion is a late train.",
+   "scene": "problem",
+   "say": "So the visa is a train. And the promotion is a late train."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Exactly. And only one of them has a deadline.",
+   "scene": "problem",
+   "say": "Exactly. And only one of them has a deadline."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "But there is hope. The new entrant rate exists for people like Rahim. And a company can still promote and sponsor talented staff, if it truly needs them. There is no promise. But it happens.",
+   "scene": "problem",
+   "say": "But there is hope. The new entrant rate exists for people like Rah heem. And a company can still promote and sponsor talented staff, if it truly needs them. There is no promise. But it happens."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "So ask early. Do you hold a sponsor licence? What is the pay on the day I start? When is my first review?",
+   "scene": "problem",
+   "say": "So ask early. Do you hold a sponsor licence? What is the pay on the day I start? When is my first review?"
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "I will bring a calendar.",
+   "scene": "problem",
+   "say": "I will bring a calendar."
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Bring a calculator too.",
+   "scene": "problem",
+   "say": "Bring a calculator too."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority two. No relevant job, and you want to stay? Then think about switching your career into health and care.",
+   "scene": "priority2",
+   "say": "Priority two. No relevant job, and you want to stay? Then think about switching your career into health and care."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "There is a shortage, and many sponsors. The salary rules are also lower.",
+   "scene": "priority2",
+   "say": "There is a shortage, and many sponsors. The salary rules are also lower."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "On the Health and Care Worker route, you usually need at least £25,000, or the going rate if it is higher. Many NHS jobs follow national pay scales, by pay band.",
+   "scene": "priority2",
+   "say": "On the Health and Care Worker route, you usually need at least twenty-five thousand pounds, or the going rate if it is higher. Many N H S jobs follow national pay scales, by pay band."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The visa fee is also lower. It is £324 for up to three years. And there is no healthcare surcharge.",
+   "scene": "priority2",
+   "say": "The visa fee is also lower. It is three hundred and twenty-four pounds for up to three years. And there is no healthcare surcharge."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "And if you already paid the surcharge on a Graduate visa, then get a public sector healthcare job, you may get a refund.",
+   "scene": "priority2",
+   "say": "And if you already paid the surcharge on a Graduate visa, then get a public sector healthcare job, you may get a refund."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Hospital! I will be a surgeon by Tuesday.",
+   "scene": "priority2",
+   "say": "Hospital! I will be a surgeon by Tuesday."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Start with support roles. Nursing auxiliaries and assistants, code 6131, are on the list.",
+   "scene": "priority2",
+   "say": "Start with support roles. Nursing auxiliaries and assistants, code six one three one, are on the list."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "Now, a real window. Care workers and senior care workers. Codes 6135 and 6136.",
+   "scene": "window",
+   "say": "Now, a real window. Care workers and senior care workers. Codes six-one-three-five and six-one-three-six."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "People can no longer be recruited from overseas for these jobs.",
+   "scene": "window",
+   "say": "People can no longer be recruited from overseas for these jobs."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "But people already in the UK can still switch into them, until 22 July 2028.",
+   "scene": "window",
+   "say": "But people already in the U K can still switch into them, until 22 July 2028."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The rule. You must have worked legally for that sponsor for at least three months.",
+   "scene": "window",
+   "say": "The rule. You must have worked legally for that sponsor for at least three months."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "And in England, a care employer must be registered with the Care Quality Commission.",
+   "scene": "window",
+   "say": "And in England, a care employer must be registered with the Care Quality Commission."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "One more point. If you switch as a care worker, your partner and children cannot switch with you as dependants.",
+   "scene": "window",
+   "say": "One more point. If you switch as a care worker, your partner and children cannot switch with you as dependants."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "That date is kept under review. So check GOV.UK, not a rumour.",
+   "scene": "window",
+   "say": "That date is kept under review. So check gov dot U K, not a rumour."
+  },
+  {
+   "who": "C",
+   "emotion": "sad",
+   "text": "A window. Not a door.",
+   "scene": "window",
+   "say": "A window. Not a door."
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Then climb through, Chidi. Carefully.",
+   "scene": "window",
+   "say": "Then climb through, Chee dee. Carefully."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "So how do you do it? Step by step.",
+   "scene": "howto",
+   "say": "So how do you do it? Step by step."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "First, tailor your CV. Use words from the job advert. Show relevant experience. Caring for family, volunteering, customer service. All real. All true.",
+   "scene": "howto",
+   "say": "First, tailor your C V. Use words from the job advert. Show relevant experience. Caring for family, volunteering, customer service. All real. All true."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Second, apply on jobs.nhs.uk, on Indeed, and on employer websites.",
+   "scene": "howto",
+   "say": "Second, apply on jobs dot N H S dot U K, on In deed, and on employer websites."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Third, check the employer is a licensed sponsor. More on that next.",
+   "scene": "howto",
+   "say": "Third, check the employer is a licensed sponsor. More on that next."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "Fourth, be relentless. Many applications. Then interviews. Then more interviews.",
+   "scene": "howto",
+   "say": "Fourth, be relentless. Many applications. Then interviews. Then more interviews."
+  },
+  {
+   "who": "C",
+   "emotion": "worried",
+   "text": "I sent two hundred last time.",
+   "scene": "howto",
+   "say": "I sent two hundred last time."
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Ten good ones. Then ten more.",
+   "scene": "howto",
+   "say": "Ten good ones. Then ten more."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Do not stop at the first no. Almost everyone gets many no's before one yes.",
+   "scene": "howto",
+   "say": "Do not stop at the first no. Almost everyone gets many no's before one yes."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Now, the sponsor check. Open the Register of Licensed Sponsors: Workers, on GOV.UK. It was updated on 27 November 2026.",
+   "scene": "register",
+   "say": "Now, the sponsor check. Open the Register of Licensed Sponsors: Workers, on gov dot U K. It was updated on 27 November 2026."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Search the exact name of the employer. If they are not there, they cannot sponsor you. Then ask the employer straight out.",
+   "scene": "register",
+   "say": "Search the exact name of the employer. If they are not there, they cannot sponsor you. Then ask the employer straight out."
+  },
+  {
+   "who": "N",
+   "emotion": "angry",
+   "text": "And now the warning. Some care employers exploit workers. They charge fees. They take money back. They promise hours that never come. Real employers do not charge you to be hired.",
+   "scene": "register",
+   "say": "And now the warning. Some care employers exploit workers. They charge fees. They take money back. They promise hours that never come. Real employers do not charge you to be hired."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If something feels wrong, ask Citizens Advice, and report it to Report Fraud.",
+   "scene": "register",
+   "say": "If something feels wrong, ask Citizens Advice, and report it to Report Fraud."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One line more. Regulated jobs, like nurses and some therapists, also need registration with the NMC or the HCPC.",
+   "scene": "register",
+   "say": "One line more. Regulated jobs, like nurses and some therapists, also need registration with the N M C or the H C P C."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Sponsor on the register. No fees. Registration if the job needs it.",
+   "scene": "register",
+   "say": "Sponsor on the register. No fees. Registration if the job needs it."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "Three things. I can count.",
+   "scene": "register",
+   "say": "Three things. I can count."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority three. A second Masters, or a PhD.",
+   "scene": "priority3",
+   "say": "Priority three. A second Masters, or a P H D."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "UK education has a strong reputation. And a qualification can open doors in other countries too.",
+   "scene": "priority3",
+   "say": "U K education has a strong reputation. And a qualification can open doors in other countries too."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "But think about your family. A partner and children can come only in some cases. One is a government-sponsored course longer than six months. The other is a full-time postgraduate course of nine months or more. And for courses starting after 1 January 2024, that must be a PhD, or a research-based higher degree.",
+   "scene": "priority3",
+   "say": "But think about your family. A partner and children can come only in some cases. One is a government-sponsored course longer than six months. The other is a full-time postgraduate course of nine months or more. And for courses starting after 1 January 2024, that must be a P H D, or a research-based higher degree."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "So a normal Masters? No dependants.",
+   "scene": "priority3",
+   "say": "So a normal Masters? No dependants."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "After a PhD, the Graduate visa is three years. And a PhD that fits your job can lower the salary you need.",
+   "scene": "priority3",
+   "say": "After a P H D, the Graduate visa is three years. And a P H D that fits your job can lower the salary you need."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "But hear this. It is not a guaranteed job. More study costs time and money. You still need a sponsor.",
+   "scene": "priority3",
+   "say": "But hear this. It is not a guaranteed job. More study costs time and money. You still need a sponsor."
+  },
+  {
+   "who": "C",
+   "emotion": "sly",
+   "text": "So the hat is not a job.",
+   "scene": "priority3",
+   "say": "So the hat is not a job."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "The hat is just a hat.",
+   "scene": "priority3",
+   "say": "The hat is just a hat."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority four. Other countries. Briefly.",
+   "scene": "priority4",
+   "say": "Priority four. Other countries. Briefly."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Canada. Some small communities run job-offer pilots. A community recommends you, with a job offer from a local employer. It is a government scheme.",
+   "scene": "priority4",
+   "say": "Canada. Some small communities run job-offer pilots. A community recommends you, with a job offer from a local employer. It is a government scheme."
+  },
+  {
+   "who": "N",
+   "emotion": "worried",
+   "text": "But the news changes fast. A pilot is closing, and a new program is coming. So check IRCC. And never pay an agent.",
+   "scene": "priority4",
+   "say": "But the news changes fast. A pilot is closing, and a new program is coming. So check I R C C. And never pay an agent."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Germany. The Opportunity Card lets you look for a skilled job there. The EU Blue Card is for graduates with a job offer above a salary level. Check the official Make it in Germany site for the numbers.",
+   "scene": "priority4",
+   "say": "Jer muh nee. The Opportunity Card lets you look for a skilled job there. The EU Blue Card is for graduates with a job offer above a salary level. Check the official Make it in Jer muh nee site for the numbers."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Australia. The Temporary Graduate 485 needs Australian study. A UK degree alone is not enough. For skilled visas, check Home Affairs.",
+   "scene": "priority4",
+   "say": "Australia. The Temporary Graduate four eight five needs Australian study. A U K degree alone is not enough. For skilled visas, check Home Affairs."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Canada! Snow! Moose!",
+   "scene": "priority4",
+   "say": "Canada! Snow! Moose!"
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "And a job offer. First.",
+   "scene": "priority4",
+   "say": "And a job offer. First."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Now, the four step plan. Write it on a napkin.",
+   "scene": "plan",
+   "say": "Now, the four step plan. Write it on a napkin."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step one. Check your visa dates today. Put them in your calendar. Include the Graduate visa date.",
+   "scene": "plan",
+   "say": "Step one. Check your visa dates today. Put them in your calendar. Include the Graduate visa date."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step two. Look first for a job linked to your degree. Check the salary rule. Ask every employer if they sponsor.",
+   "scene": "plan",
+   "say": "Step two. Look first for a job linked to your degree. Check the salary rule. Ask every employer if they sponsor."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step three. If nothing fits, search health and care. Use jobs.nhs.uk, Indeed and employer sites. Check the register every time.",
+   "scene": "plan",
+   "say": "Step three. If nothing fits, search health and care. Use jobs dot N H S dot U K, In deed and employer sites. Check the register every time."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step four. Keep going. Many applications. Many interviews. And check GOV.UK before every big move.",
+   "scene": "plan",
+   "say": "Step four. Keep going. Many applications. Many interviews. And check gov dot U K before every big move."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Done. I wrote it on my hand.",
+   "scene": "plan",
+   "say": "Done. I wrote it on my hand."
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Napkin, Chidi. The napkin.",
+   "scene": "plan",
+   "say": "Napkin, Chee dee. The napkin."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "The colours go cold. Here come the villains.",
+   "scene": "scams",
+   "say": "The colours go cold. Here come the villains."
+  },
+  {
+   "who": "A",
+   "emotion": "sly",
+   "text": "Psst. Guaranteed sponsorship. Pay me today. Cash is best.",
+   "scene": "scams",
+   "say": "Psst. Guaranteed sponsorship. Pay me today. Cash is best."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "Guaranteed? Kiran, he said guaranteed!",
+   "scene": "scams",
+   "say": "Guaranteed? Kih rahn, he said guaranteed!"
+  },
+  {
+   "who": "K",
+   "emotion": "angry",
+   "text": "Nobody can guarantee sponsorship. A company decides.",
+   "scene": "scams",
+   "say": "Nobody can guarantee sponsorship. A company decides."
+  },
+  {
+   "who": "P",
+   "emotion": "sly",
+   "text": "Officer Fake here. You must pay me now, or you will be deported.",
+   "scene": "scams",
+   "say": "Officer Fake here. You must pay me now, or you will be deported."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "Deported? Take my wallet!",
+   "scene": "scams",
+   "say": "Deported? Take my wallet!"
+  },
+  {
+   "who": "K",
+   "emotion": "angry",
+   "text": "Chidi. Wallet in the pocket.",
+   "scene": "scams",
+   "say": "Chee dee. Wallet in the pocket."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Companies pay. You never pay. Sponsorship is paid for by the company.",
+   "scene": "scams",
+   "say": "Companies pay. You never pay. Sponsorship is paid for by the company."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If someone scares you, stop. Check GOV.UK. Ask Citizens Advice. And report it to Report Fraud.",
+   "scene": "scams",
+   "say": "If someone scares you, stop. Check gov dot U K. Ask Citizens Advice. And report it to Report Fraud."
+  },
+  {
+   "who": "A",
+   "emotion": "sad",
+   "text": "Is it too late to learn to be honest?",
+   "scene": "scams",
+   "say": "Is it too late to learn to be honest?"
+  },
+  {
+   "who": "K",
+   "emotion": "sly",
+   "text": "Yes. Walk away.",
+   "scene": "scams",
+   "say": "Yes. Walk away."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Let us put it together.",
+   "scene": "close",
+   "say": "Let us put it together."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority one. Finish your course and look for a job linked to it.",
+   "scene": "close",
+   "say": "Priority one. Finish your course and look for a job linked to it."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority two. If not, think about health and care. There is a real window for some care roles.",
+   "scene": "close",
+   "say": "Priority two. If not, think about health and care. There is a real window for some care roles."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority three. More study, but not as a shortcut.",
+   "scene": "close",
+   "say": "Priority three. More study, but not as a shortcut."
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Priority four. Other countries, with official sites only.",
+   "scene": "close",
+   "say": "Priority four. Other countries, with official sites only."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "This is general information, correct as of November 2026. It is not legal advice. Rules change, so always check GOV.UK.",
+   "scene": "close",
+   "say": "This is general information, correct as of November 2026. It is not legal advice. Rules change, so always check gov dot U K."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "And I never pay anyone.",
+   "scene": "close",
+   "say": "And I never pay anyone."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "You never pay anyone. You have got this.",
+   "scene": "close",
+   "say": "You never pay anyone. You have got this."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Thank you for watching. Take the first step today. See you in the next one.",
+   "scene": "close",
+   "say": "Thank you for watching. Take the first step today. See you in the next one."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Next: Part 4.",
+   "scene": "close",
+   "say": "Next: Part 4."
+  }
+ ]
+}
