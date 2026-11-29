@@ -10,7 +10,7 @@ PY = sys.executable
 if '--regen' in sys.argv or not os.path.exists(A + '/bgm.wav'):
     subprocess.run([PY, HERE + '/ww_bgm.py', 'cues'], check=True); subprocess.run([PY, HERE + '/ww_bgm.py', 'music'], check=True); subprocess.run([PY, HERE + '/ww_bgm.py', 'sfx'], check=True)
 g = lambda k, d: os.environ.get(k, d)
-MUS, AMB, SFXG, THR, RATIO = g('MUS', '1.0'), g('AMB', '0.5'), g('SFX', '1.0'), g('THR', '0.02'), g('RATIO', '9')
+MUS, AMB, SFXG, THR, RATIO = g('MUS', '1.0'), g('AMB', '0.5'), g('SFX', '1.0'), g('THR', '0.015'), g('RATIO', '12')
 HOT = 2.0  # compensates render volume 0.5
 fc = (f"[0:a]volume={MUS}[m];"
       f"[m][2:a]sidechaincompress=threshold={THR}:ratio={RATIO}:attack=20:release=400:makeup=1:knee=2[md];"

@@ -18,6 +18,6 @@
   const t0 = ENVX.trench_line;
   if (t0) ENVX.trench_line = function () {
     t0(); if (window.SPVAR !== 'night') return;
-    SCN.add(new THREE.HemisphereLight(0x8a9ad8, 0x4a5a6a, 1.1)); const f = new THREE.DirectionalLight(0xb8c4ff, 0.9); f.position.set(3, 9, 12); SCN.add(f);
+    SCN.add(new THREE.HemisphereLight(0x9aaae6, 0x5a6a7a, 1.9)); const f = new THREE.DirectionalLight(0xc0ccff, 1.3); f.position.set(3, 9, 12); SCN.add(f);
   };
 })();
