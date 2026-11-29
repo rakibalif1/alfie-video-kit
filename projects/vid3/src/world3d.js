@@ -102,8 +102,8 @@ let SCN, RDR, CAM, CHARS = {}, POSX = {}, ANIM = {}, ENVTYPE = 'street', HIDE = 
 function worldX(px) { return (px - 640) / 118; }
 function init3d(name, sp) {
   SCN = new THREE.Scene(); rnd3 = R3(7 + name.length * 13);
-  const ENVS = { giza_desert: envGiza, quarry: envQuarry, nile_river: envNile, workers_town: envTown, pyramid_inside: envInside, museum: envMuseum, night_desert: envNight, sky_view: envSky, street: () => envStreet({}), dark: () => envStreet({}, true), room: () => envRoom({}, sp.wall), park: envPark, plain: envPark, hospital: envHospital, campus: envCampus, office: envOffice, kitchen: envKitchen, airport: envAirport, station: envStation, library: envLibrary };
-  const set = ENVS[sp.set] ? sp.set : 'street'; ENVTYPE = set === 'plain' ? 'park' : set; ENVIN = ['room', 'hospital', 'office', 'kitchen', 'airport', 'library', 'pyramid_inside', 'museum'].includes(set);
+  const ENVS = { giza_desert: envGiza, quarry: envQuarry, nile_river: envNile, workers_town: envTown, pyramid_inside: envInside, museum: envMuseum, night_desert: envNight, sky_view: envSky, street: () => envStreet({}), dark: () => envStreet({}, true), room: () => envRoom({}, sp.wall), park: envPark, plain: envPark, hospital: envHospital, campus: envCampus, office: envOffice, kitchen: envKitchen, airport: envAirport, station: envStation, library: envLibrary, ...(window.ENVX || {}) };
+  const set = ENVS[sp.set] ? sp.set : 'street'; ENVTYPE = set === 'plain' ? 'park' : set; ENVIN = ['room', 'hospital', 'office', 'kitchen', 'airport', 'library', 'pyramid_inside', 'museum', ...(window.ENVX_IN || [])].includes(set);
   const canvas = document.getElementById('c3d'); RDR = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true }); RDR.setSize(W3, H3, false); RDR.shadowMap.enabled = true; RDR.shadowMap.type = THREE.PCFSoftShadowMap;
   CAM = new THREE.PerspectiveCamera(38, W3 / H3, 0.1, 220);
   ENVS[set]();
