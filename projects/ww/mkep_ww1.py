@@ -1,0 +1,38 @@
+# projects/ww/ww1_script.md -> /home/user/ww1video/episode.json (strips [SOURCE]/[CHECK] tags and (F../S../real ...) notes; say text via tools/pron_map.json)
+import re, json, sys, os
+sys.path.insert(0, "/home/user/alfie-video-kit/tools")
+from pron import say_text
+HERE = os.path.dirname(os.path.abspath(__file__)); OUT = "/home/user/ww1video"
+MONTH = "November 2026"
+NAMES = ["hook", "empires", "spark", "stuck", "india", "khudadad", "letters", "world", "boats", "carriers", "turning", "eleven", "kept", "taranto", "cost", "payoff"]
+t = open(HERE + "/ww1_script.md").read(); scene = None; lines = []
+for ln in t.splitlines():
+    m = re.match(r"^## SCENE (\d+) \[", ln)
+    if m: scene = NAMES[int(m.group(1)) - 1]; continue
+    if ln.startswith("BACKGROUND DETAILS") or ln.startswith("## SELF-REVIEW"): scene = None; continue
+    m = re.match(r"^([NKBJMS]) \((\w+)\):\s*(.+)$", ln)
+    if m and scene:
+        who, emo, txt = m.groups()
+        txt = re.sub(r"\s*\[[^\]]*\]", "", txt)
+        txt = re.sub(r"\s*\((?:F\d|S\d|real |date:)[^)]*\)", "", txt).strip()
+        lines.append({"who": who, "emotion": emo, "text": txt, "scene": scene})
+for d in lines: d["say"] = say_text(d["text"])
+voices = {"N": ["bf_isabella", 1.0, "en-gb", -0.4], "K": ["bm_lewis", 1.05, "en-gb"], "B": ["am_puck", 1.08, "en-us"],
+          "J": ["bm_daniel", 0.95, "en-gb"], "M": ["am_onyx", 0.95, "en-us"], "S": ["bm_george", 0.98, "en-gb"]}
+# gentle emotions: pitch shifts within about +-0.4 semitones (owner rule); (speed, semitones, volume, pause after)
+emo = {"calm": [1.0, 0, 1, 0.35], "story": [0.96, -0.2, 1, 0.5], "hush": [0.9, -0.4, 0.92, 0.7], "sad": [0.88, -0.4, 0.95, 0.75],
+       "cheer": [1.05, 0.3, 1, 0.3], "excited": [1.08, 0.4, 1.03, 0.25], "surprised": [1.04, 0.4, 1, 0.35], "worried": [1.0, 0.2, 1, 0.35],
+       "sly": [0.96, -0.2, 1, 0.3], "panic": [1.08, 0.4, 1.05, 0.25], "angry": [1.03, -0.3, 1.05, 0.35]}
+P = json.load(open("/home/user/alfie-video-kit/projects/pyramids/episode.json"))
+CHECKS = {"hook": "SOURCE: Africa Research Institute (E. Paice) · Univ. of London SAS", "empires": "SOURCE: Hansard, 26 Aug 1914 · National Army Museum",
+  "spark": "SOURCE: National Army Museum · UK National Archives", "stuck": "SOURCE: National Army Museum", "india": "SOURCE: Western Front Association · National Army Museum",
+  "khudadad": "SOURCE: GOV.UK (FCDO) · VC citation", "letters": "SOURCE: Brighton & Hove Museums · Omissi, Indian Voices of the Great War", "world": "SOURCE: NAM · Gurkha Museum · Banglapedia",
+  "boats": "SOURCE: Naval Historical Society of Australia", "carriers": "SOURCE: Hodges, J. African History (1978) · NAM", "turning": "SOURCE: US National Archives · NAM",
+  "eleven": "SOURCE: NAM · US National Archives", "kept": "SOURCE: Western Front Association · NAM · CWGC", "taranto": "SOURCE: NAM · West India Committee",
+  "cost": "SOURCE: USHMM · NAM · UK National Archives", "payoff": "Witnesses are fictional composites; all facts are sourced in the description"}
+ep = {"title": "World War 1, Simplified: The First Shots Weren't Fired in Europe", "series": "SIMPLIFIED HISTORY", "format": "landscape", "badge": False,
+      "voices": voices, "emo": emo, "pace": P["pace"], "chain": P["chain"], "month": MONTH, "checks": CHECKS,
+      "next": "Next: World War 2, the war that refused to end", "lines": lines}
+os.makedirs(OUT, exist_ok=True); json.dump(ep, open(OUT + "/episode.json", "w"), indent=1, ensure_ascii=False)
+from collections import Counter
+print(len(lines), "lines;", dict(Counter(l["scene"] for l in lines)), Counter(l["who"] for l in lines))
