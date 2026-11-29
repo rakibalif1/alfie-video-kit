@@ -28,7 +28,7 @@ Show me 2 to 3 hook options per video with one line each, and let me choose befo
 - Use the /team playbook (4 workers on a shared queue) for research, script, environments and specs. Workers get self-contained briefs, write to files and reply in 3 lines.
 - Renders: one video at a time on this machine. Put each video in `/home/user/vid3/queue.txt` and keep `projects/vid3/queue_watch.sh` running inside a Monitor, so renders auto-restart after the container pauses. Renders save 10-second chunks.
 - Every status update includes a text progress bar. Be honest: you cannot watch or listen to video, only check frames and files (contact sheets, ffprobe, volume, speech-to-text check).
-- Name delivered files after the tools used (for example `ww1_simplified_3D_ghibli_threejs_kokoro-isabella.mp4`). Send a small copy (crf 31) plus a YouTube pack (titles, description with sources, chapters, tags, pinned comment) and an English SRT.
+- Name delivered files after the tools used (for example `ww1_simplified_3D_ghibli_threejs_kokoro-isabella.mp4`). Send the FULL-quality file (and a small copy only as an extra) plus a YouTube pack (titles, description with sources, chapters, tags, pinned comment) and an English SRT.
 - Keep replies short. Save every new decision, file and lesson to the repo (MEMORY.md and projects/ww/) and push to `kit-v1` as you go.
 - Stop at about 90% of my usage limit and leave a 10% buffer. If I install something, also add it to the cloud environment setup script.
 
