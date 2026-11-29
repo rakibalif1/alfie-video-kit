@@ -32,7 +32,8 @@ CHECKS = {"hook": "SOURCE: Africa Research Institute (E. Paice) · Univ. of Lond
   "cost": "SOURCE: USHMM · NAM · UK National Archives", "payoff": "Witnesses are fictional composites; all facts are sourced in the description"}
 ep = {"title": "World War 1, Simplified: The First Shots Weren't Fired in Europe", "series": "SIMPLIFIED HISTORY", "format": "landscape", "badge": False,
       "voices": voices, "emo": emo, "pace": P["pace"], "chain": P["chain"], "month": MONTH, "checks": CHECKS,
-      "next": "Next: World War 2, the war that refused to end", "lines": lines}
+      "next": "Next: World War 2, the war that refused to end",
+      "keymap": {"K": "kiran", "B": "chidi", "J": "jaswant", "M": "kamau", "S": "samuel"}, "names": {"chidi": "BEN"}, "lines": lines}
 os.makedirs(OUT, exist_ok=True); json.dump(ep, open(OUT + "/episode.json", "w"), indent=1, ensure_ascii=False)
 from collections import Counter
 print(len(lines), "lines;", dict(Counter(l["scene"] for l in lines)), Counter(l["who"] for l in lines))
