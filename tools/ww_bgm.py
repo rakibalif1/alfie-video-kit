@@ -1,0 +1,398 @@
+#!/usr/bin/env python3
+"""WW1 background music + SFX, all synthesised (numpy + soundfile, no samples, deterministic).
+Usage (python: /tmp/alfie-test/venv/bin/python):
+  ww_bgm.py music [out.wav]     # whole-video music from scenes_i.json + moods_bgm.json -> assets/bgm.wav
+  ww_bgm.py sfx   [out.wav]     # sfx bed from sfx_ww.json [[type, sec, vol(, dur)]] -> assets/sfx_bed.wav
+  ww_bgm.py preview [out.mp3]   # 60 s, 10 s of each mood -> assets/bgm_preview.mp3
+  ww_bgm.py cues                # (re)write moods_bgm.json and sfx_ww.json from the scene list
+Moods: march tension sad hope bright anthem. Each is a 4/8-bar loop at a fixed tempo; loops continue across scenes of the same mood,
+2 s crossfade between different moods."""
+import json, os, subprocess, sys, re
+import numpy as np, soundfile as sf
+
+SR = 24000
+V = os.environ.get('WWV', '/home/user/ww1video')
+_rng = [0]
+
+
+def noise(n):
+    _rng[0] += 1
+    return np.random.default_rng(1000 + _rng[0]).uniform(-1, 1, n)
+
+
+def hz(m): return 440.0 * 2 ** ((m - 69) / 12)
+def tt(n): return np.arange(n) / SR
+
+
+def adsr(n, a, r, hold=None):
+    e = np.ones(n); na = max(1, int(a * SR)); nr = max(1, int(r * SR))
+    e[:na] *= np.linspace(0, 1, min(na, n)) if na <= n else 1
+    if nr < n: e[-nr:] *= np.linspace(1, 0, nr)
+    return e
+
+
+def harm(f, n, amps, vib=0.0, vf=5.5):
+    t = tt(n); ph = 2 * np.pi * f * t + (vib * np.sin(2 * np.pi * vf * t) if vib else 0)
+    return sum(a * np.sin((k + 1) * ph) for k, a in enumerate(amps) if a)
+
+
+# ---- instruments: each returns an array
+def piano(f, dur):
+    n = int((dur + 0.9) * SR); t = tt(n); y = np.zeros(n)
+    for k, a in enumerate([1, .5, .3, .16, .08]):
+        y += a * np.sin(2 * np.pi * f * (k + 1) * t) * np.exp(-t * (1.6 + k * 1.8))
+    return y * np.minimum(1, t / 0.004) * 0.7
+
+
+def pluck(f, dur, dec=7.0):
+    n = int(max(dur, 0.25) * SR + 0.2 * SR); t = tt(n)
+    return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 18)) * np.exp(-t * dec) * np.minimum(1, t / 0.002)
+
+
+def harp(f, dur):
+    n = int((dur + 1.2) * SR); t = tt(n)
+    return (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(4 * np.pi * f * t) * np.exp(-t * 3) + 0.15 * np.sin(6 * np.pi * f * t)) * np.exp(-t * 2.6) * np.minimum(1, t / 0.003)
+
+
+def brass(f, dur, a=0.04):
+    n = int((dur + 0.08) * SR); y = harm(f, n, [1, .8, .6, .5, .38, .28, .2, .14], vib=0.0)
+    return y * adsr(n, a, 0.08) * 0.35
+
+
+def horn(f, dur):
+    n = int((dur + 0.15) * SR); y = harm(f, n, [1, .75, .4, .22, .1], vib=0.35, vf=5)
+    return y * adsr(n, 0.14, 0.2) * 0.5
+
+
+def fife(f, dur):
+    n = int((dur + 0.04) * SR); y = harm(f, n, [1, .22, .08], vib=0.5, vf=5.8) + 0.04 * noise(n)
+    return y * adsr(n, 0.02, 0.05) * 0.55
+
+
+def strings(f, dur, trem=0.0, a=0.05, r=0.08):
+    n = int((dur + r) * SR); t = tt(n); y = 0
+    for d in (-0.004, 0.004):
+        y = y + harm(f * (1 + d), n, [1, .5, .33, .25, .16, .1])
+    if trem: y = y * (1 - trem + trem * np.sin(2 * np.pi * 6.5 * t) ** 2)
+    return y * adsr(n, a, r) * 0.2
+
+
+def pad(fs, dur, a=0.7, r=0.9):
+    n = int((dur + r) * SR); y = 0
+    for f in fs:
+        for d in (-0.003, 0.0, 0.003):
+            y = y + harm(f * (1 + d), n, [1, .35, .15])
+    return y * adsr(n, a, r) * 0.07
+
+
+def bass(f, dur):
+    n = int((dur + 0.1) * SR); t = tt(n)
+    return (np.sin(2 * np.pi * f * t) + .5 * np.sin(4 * np.pi * f * t)) * adsr(n, 0.01, 0.1) * np.exp(-t * 1.5) * 0.7
+
+
+def pizz_bass(f):
+    n = int(0.45 * SR); t = tt(n); return (np.sin(2 * np.pi * f * t) + .3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 9) * 0.9
+
+
+def kick(vol=1.0):
+    n = int(0.3 * SR); t = tt(n); ph = 2 * np.pi * (45 * t + 75 * (1 - np.exp(-t * 28)) / 28)
+    return np.sin(ph) * np.exp(-t * 11) * vol
+
+
+def snare(vol=1.0):
+    n = int(0.22 * SR); t = tt(n); return (noise(n) * np.exp(-t * 20) * 0.8 + 0.35 * np.sin(2 * np.pi * 190 * t) * np.exp(-t * 28)) * vol
+
+
+def timp(vol=1.0, f0=98):
+    n = int(2.0 * SR); t = tt(n); ph = 2 * np.pi * (f0 * 0.7 * t + f0 * 0.3 * (1 - np.exp(-t * 20)) / 20)
+    return (np.sin(ph) + 0.4 * np.sin(2 * ph * 1.5)) * np.exp(-t * 2.2) * vol + 0.3 * noise(n) * np.exp(-t * 40) * vol
+
+
+def tick(vol=1.0):
+    n = int(0.03 * SR); t = tt(n); return noise(n) * np.exp(-t * 180) * vol
+
+
+def chord(root, q):
+    return [root + i for i in {'M': (0, 4, 7), 'm': (0, 3, 7), '5': (0, 7, 12)}[q]]
+
+
+def new_loop(bars, bpm): return np.zeros(int(round(bars * 4 * 60 / bpm * SR)))
+
+
+def put(buf, t, snd, vol=1.0):
+    n = len(buf); i = int(round(t * SR)); L = len(snd)
+    idx = (np.arange(L) + i) % n  # wrap so loops are seamless
+    np.add.at(buf, idx, snd * vol)
+
+
+# ---- mood loops: each returns (loop array, bpm)
+def loop_march():
+    bpm = 104; b = 60 / bpm; L = new_loop(8, bpm)
+    motif = [(0, 74, .5), (.5, 74, .5), (1, 77, 1), (2, 74, .5), (2.5, 76, .5), (3, 77, 1), (4, 81, .75), (4.75, 79, .25), (5, 77, .5), (5.5, 76, .5), (6, 74, 1.5)]
+    end2 = [(0, 74, .5), (.5, 74, .5), (1, 77, 1), (2, 79, .5), (2.5, 81, .5), (3, 82, 1), (4, 81, .75), (4.75, 79, .25), (5, 77, 1), (6, 74, 1), (7, 69, 1)]
+    roots = [38, 38, 34, 34, 36, 36, 33, 33]; ch = [(50, 57), (50, 57), (46, 53), (46, 53), (48, 55), (48, 55), (45, 52), (45, 52)]
+    for blk in range(4):
+        for (p, m, d) in (motif if blk < 3 else end2):
+            put(L, (blk * 8 + p) * b, fife(hz(m), d * b), 1.0)
+    for bar in range(8):
+        t0 = bar * 4 * b
+        for beat in (0, 2): put(L, t0 + beat * b, kick(0.95)); put(L, t0 + beat * b, bass(hz(roots[bar] + (7 if beat else 0)), 0.9 * b), 0.9)
+        for beat in (1, 3):
+            for m in ch[bar]: put(L, t0 + beat * b, brass(hz(m), 0.3 * b), 0.8)
+            put(L, t0 + beat * b, snare(0.55))
+        for k in range(4): put(L, t0 + (3 + k * .25) * b, snare(0.35 + k * 0.15))  # roll into next bar
+        for k in (0.5, 1.5, 2.5): put(L, t0 + k * b, snare(0.22))
+    return L, bpm
+
+
+def loop_tension():
+    bpm = 76; b = 60 / bpm; L = new_loop(4, bpm); roots = [45, 45, 41, 40]; thirds = [3, 3, 4, 4]
+    for bar in range(4):
+        t0 = bar * 4 * b; r = roots[bar]
+        for k, off in enumerate([0, 0, thirds[bar], 0, 0, 7, 0, thirds[bar]]):
+            put(L, t0 + k * .5 * b, strings(hz(r + 12 + off), 0.4 * b, trem=0.0, a=0.01, r=0.08), 1.0 if k % 2 == 0 else 0.7)
+        put(L, t0, pad([hz(r), hz(r + 7)], 4 * b), 1.0)
+    put(L, 0, timp(1.0, 98)); put(L, 8 * b, timp(0.55, 87)); put(L, 14.5 * b, timp(0.4, 98)); put(L, 15 * b, timp(0.5, 110)); put(L, 15.5 * b, timp(0.6, 110))
+    for k, m in enumerate([69, 72, 76]): put(L, (8 + k * 1.2) * b, pad([hz(m)], 1.1 * b, a=0.25, r=0.4), 1.6)
+    return L, bpm
+
+
+def arp_pat(ch, pat, t0, b, L, inst, step=.5, vol=1.0):
+    for k, i in enumerate(pat): put(L, t0 + k * step * b, inst(hz(ch[i % len(ch)] + (12 if i >= len(ch) else 0)), step * b), vol)
+
+
+def loop_sad():
+    bpm = 66; b = 60 / bpm; L = new_loop(4, bpm)
+    chs = [[57, 60, 64, 69], [53, 57, 60, 65], [55, 60, 64, 67], [55, 59, 62, 67]]; roots = [45, 41, 36, 43]
+    mel = [[(0, 76, 3), (3, 74, 1)], [(0, 72, 2), (2, 74, 1), (3, 72, 1)], [(0, 76, 2), (2, 79, 1.5), (3.5, 76, .5)], [(0, 74, 3), (3, 71, 1)]]
+    for bar in range(4):
+        t0 = bar * 4 * b
+        arp_pat(chs[bar], [0, 1, 2, 3, 2, 1, 2, 1], t0, b, L, piano, .5, 0.8)
+        put(L, t0, bass(hz(roots[bar]), 3.5 * b), 1.0)
+        put(L, t0, pad([hz(m - 12) for m in chs[bar][:3]], 4 * b, a=1.0, r=1.0), 1.0)
+        for (p, m, d) in mel[bar]: put(L, t0 + p * b, piano(hz(m), d * b), 1.15)
+    return L, bpm
+
+
+def loop_hope():
+    bpm = 84; b = 60 / bpm; L = new_loop(4, bpm)
+    chs = [[60, 64, 67, 72], [55, 59, 62, 67], [57, 60, 64, 69], [53, 57, 60, 65]]; roots = [36, 43, 45, 41]
+    mel = [[(0, 76, 1), (1, 79, 1), (2, 84, 2)], [(0, 83, 1), (1, 79, 1), (2, 74, 2)], [(0, 81, 1), (1, 76, 1), (2, 72, 2)], [(0, 77, 1), (1, 74, 1), (2, 72, 1), (3, 67, 1)]]
+    for bar in range(4):
+        t0 = bar * 4 * b
+        arp_pat(chs[bar], [0, 1, 2, 3, 2, 1, 2, 3], t0, b, L, harp, .5, 0.8)
+        put(L, t0, bass(hz(roots[bar]), 3.5 * b), 0.9)
+        put(L, t0, pad([hz(m) for m in chs[bar][:3]], 4 * b, a=0.8, r=0.9), 1.1)
+        for beat in (0, 2): put(L, t0 + beat * b, kick(0.4))
+        for (p, m, d) in mel[bar]: put(L, t0 + p * b, harp(hz(m), d * b), 1.0); put(L, t0 + p * b, pluck(hz(m + 12), d * b, 4), 0.3)
+    return L, bpm
+
+
+def loop_bright():
+    bpm = 112; b = 60 / bpm; L = new_loop(4, bpm)
+    chs = [[72, 76, 79, 84], [65, 69, 72, 77], [67, 71, 74, 79], [72, 76, 79, 84]]; roots = [36, 41, 43, 36]
+    pats = [[0, 1, 2, 1, 0, 1, 2, 3], [0, 1, 2, 1, 0, 2, 1, 0], [0, 1, 2, 3, 2, 1, 0, 1], [0, 2, 1, 2, 3, 2, 1, 3]]
+    for bar in range(4):
+        t0 = bar * 4 * b; ch = chs[bar]
+        for k, i in enumerate(pats[bar]):
+            if bar == 3 and k >= 6: continue
+            put(L, t0 + k * .5 * b, pluck(hz(ch[i]), .5 * b, 9), 1.0)
+        if bar == 3: put(L, t0 + 3 * b, pluck(hz(84), b, 6), 1.1); put(L, t0 + 3 * b, pluck(hz(79), b, 6), 0.8)
+        for k, o in enumerate([0, 7, 0, 7]): put(L, t0 + k * b, pizz_bass(hz(roots[bar] + o)), 1.0)
+        for k in (0.5, 1.5, 2.5, 3.5): put(L, t0 + k * b, tick(0.6))
+        put(L, t0 + 1 * b, snare(0.25)); put(L, t0 + 3 * b, snare(0.25))
+    return L, bpm
+
+
+def loop_anthem():
+    bpm = 72; b = 60 / bpm; L = new_loop(8, bpm)
+    roots = [38, 33, 35, 31, 38, 33, 31, 38]; qs = ['M', 'M', 'm', 'M', 'M', 'M', 'M', 'M']
+    mel = [[(0, 74, 2), (2, 69, 1), (3, 71, 1)], [(0, 73, 2), (2, 76, 1), (3, 73, 1)], [(0, 74, 2), (2, 78, 1), (3, 74, 1)], [(0, 71, 2), (2, 74, 2)],
+           [(0, 74, 2), (2, 69, 1), (3, 71, 1)], [(0, 73, 2), (2, 76, 1), (3, 73, 1)], [(0, 71, 1), (1, 74, 1), (2, 79, 2)], [(0, 78, 3), (3, 74, 1)]]
+    for bar in range(8):
+        t0 = bar * 4 * b; ch = chord(roots[bar] + 24, qs[bar])
+        put(L, t0, pad([hz(m) for m in ch], 4 * b, a=0.9, r=1.0), 1.4)
+        put(L, t0, bass(hz(roots[bar]), 3.8 * b), 1.0)
+        for k, m in enumerate(chord(roots[bar] + 24, qs[bar])): put(L, t0 + k * b, harp(hz(m), b), 0.5)
+        for (p, m, d) in mel[bar]:
+            put(L, t0 + p * b, horn(hz(m), d * b - 0.05), 1.0); put(L, t0 + p * b, horn(hz(m - 12), d * b - 0.05), 0.5)
+        if bar in (0, 4): put(L, t0, timp(0.9, 73))
+        if bar == 7: put(L, t0 + 3 * b, timp(0.6, 73))
+    return L, bpm
+
+
+LOOPS = {'march': loop_march, 'tension': loop_tension, 'sad': loop_sad, 'hope': loop_hope, 'bright': loop_bright, 'anthem': loop_anthem}
+_cache = {}
+LEVEL = {'march': 0.17, 'tension': 0.17, 'sad': 0.17, 'hope': 0.17, 'bright': 0.17, 'anthem': 0.17}  # loop RMS target (before mixing)
+
+
+def get_loop(mood):
+    if mood not in _cache:
+        L, bpm = LOOPS[mood]()
+        L = L * (LEVEL[mood] / (np.sqrt(np.mean(L ** 2)) + 1e-9))
+        _cache[mood] = np.tanh(L * 1.1) / 1.1 * 1.0  # gentle saturation = loud and present, no clipping
+    return _cache[mood]
+
+
+def tile(mood, n):
+    L = get_loop(mood); return np.tile(L, n // len(L) + 1)[:n]
+
+
+def render_music(scenes, moods, dur, xf=2.0):
+    """scenes: {name:(t0,t1)} in order; moods: {name:mood}. Runs of equal moods share one continuing loop."""
+    names = list(scenes); runs = []
+    for nme in names:
+        m = moods.get(nme, 'tension'); t0, t1 = scenes[nme]
+        if runs and runs[-1][0] == m: runs[-1][2] = t1
+        else: runs.append([m, t0, t1])
+    out = np.zeros(int(dur * SR) + 1)
+    for k, (m, t0, t1) in enumerate(runs):
+        a = max(0, t0 - (xf / 2 if k else 0)); z = min(dur, t1 + (xf / 2 if k < len(runs) - 1 else 0)); n = int((z - a) * SR)
+        y = tile(m, n); g = np.ones(n); nx = int(xf * SR)
+        if k: g[:nx] *= np.sin(np.linspace(0, np.pi / 2, nx)) ** 1
+        if k < len(runs) - 1: g[-nx:] *= np.cos(np.linspace(0, np.pi / 2, nx))
+        out[int(a * SR):int(a * SR) + n] += (y * g)[:len(out) - int(a * SR)]
+    return out[:int(dur * SR)]
+
+
+# ---- SFX
+def band(x, lo, hi):
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR); X[(f < lo) | (f > hi)] = 0; return np.fft.irfft(X, len(x))
+
+
+def s_telegraph(dur):
+    n = int(dur * SR); y = np.zeros(n); r = np.random.default_rng(7); t = 0.0
+    while t < dur - 0.3:
+        for _ in range(r.integers(2, 6)):
+            d = 0.07 if r.random() < 0.55 else 0.2; i = int(t * SR); m = int(d * SR)
+            if i + m >= n: break
+            e = np.minimum(1, np.arange(m) / (0.004 * SR)) * np.minimum(1, (m - np.arange(m)) / (0.004 * SR))
+            y[i:i + m] += np.sin(2 * np.pi * 640 * np.arange(m) / SR) * e * 0.5; t += d + 0.07
+        t += 0.35
+    return y
+
+
+def s_typewriter(dur):
+    n = int(dur * SR); y = np.zeros(n); t = 0.0; r = np.random.default_rng(3)
+    while t < dur - 0.05:
+        i = int(t * SR); k = tick(1.0) * 1.5 + 0.4 * np.sin(2 * np.pi * 1800 * tt(len(tick())) ) * np.exp(-tt(len(tick())) * 150)
+        y[i:i + len(k)] += k[:n - i]; t += 0.07 + r.random() * 0.06
+    y[int((dur - 0.2) * SR):int((dur - 0.2) * SR) + int(.12 * SR)] += np.sin(2 * np.pi * 2600 * tt(int(.12 * SR))) * np.exp(-tt(int(.12 * SR)) * 25) * 0.3  # bell
+    return y
+
+
+def s_waves(dur):
+    n = int(dur * SR); x = band(noise(n), 80, 1400); t = tt(n)
+    sw = 0.55 + 0.45 * np.sin(2 * np.pi * t / 7.0 - 1) * np.sin(2 * np.pi * t / 11.0 + 2)
+    return x * sw * 0.9
+
+
+def s_gulls(dur=3.0):
+    n = int(dur * SR); y = np.zeros(n); r = np.random.default_rng(11); t = 0.2
+    while t < dur - .6:
+        m = int(r.uniform(.25, .5) * SR); tr = tt(m); f = r.uniform(1500, 2100) * (1 + 0.35 * np.sin(np.pi * tr / (m / SR)) ** 1)
+        ph = 2 * np.pi * np.cumsum(f) / SR; i = int(t * SR); y[i:i + m] += (np.sin(ph) + .4 * np.sin(2 * ph)) * np.sin(np.pi * np.arange(m) / m) ** 1.5 * 0.35 * (1 + .3 * np.sin(2 * np.pi * 30 * tr))
+        t += r.uniform(.5, 1.0)
+    return y
+
+
+def s_horn(dur=3.0):
+    n = int(dur * SR); t = tt(n); y = harm(98, n, [1, .6, .5, .3], 0) + 0.8 * harm(147, n, [1, .4, .2], 0)
+    return y * np.minimum(1, t / 0.15) * np.minimum(1, (dur - t) / 0.9) * 0.35
+
+
+def s_bells(dur=7.0):
+    n = int(dur * SR); y = np.zeros(n)
+    for k in range(10):
+        t0 = k * 0.62; f0 = [392, 330, 262][k % 3]; i = int(t0 * SR)
+        m = n - i; t = tt(m); b = sum(a * np.sin(2 * np.pi * f0 * r * t) * np.exp(-t * d) for r, a, d in [(1, 1, 1.0), (2.0, .5, 1.6), (2.76, .35, 2.4), (5.4, .2, 3.5), (.5, .6, .7)])
+        y[i:] += b * 0.35
+    return y * np.minimum(1, (dur - tt(n)) / 1.0)
+
+
+def s_clock(dur):
+    n = int(dur * SR); y = np.zeros(n); k = 0
+    t = 0.0
+    while t < dur - .1:
+        m = int(.06 * SR); tr = tt(m); c = (np.sin(2 * np.pi * (1500 if k % 2 == 0 else 1250) * tr) * np.exp(-tr * 70) + 0.3 * noise(m) * np.exp(-tr * 110)) * 0.9
+        i = int(t * SR); y[i:i + m] += c[:n - i]; t += 1.0; k += 1
+    return y
+
+
+def s_rain(dur):
+    n = int(dur * SR); x = band(noise(n), 2500, 9000) * 0.35 + band(noise(n), 300, 1200) * 0.12; y = x.copy(); r = np.random.default_rng(5)
+    for _ in range(int(dur * 3)):
+        m = int(.05 * SR); i = int(r.uniform(0, dur - .1) * SR); y[i:i + m] += np.sin(2 * np.pi * r.uniform(900, 1600) * tt(m)) * np.exp(-tt(m) * 70) * 0.25
+    return y
+
+
+def s_whoosh(dur=1.2):
+    n = int(dur * SR); x = noise(n); t = tt(n); c = 400 + 3000 * np.sin(np.pi * t / dur)
+    out = np.zeros(n); seg = 2400
+    for i in range(0, n - seg, seg): out[i:i + seg] = band(x[i:i + seg], max(150, c[i] - 300), c[i] + 800)
+    return out * np.sin(np.pi * t / dur) ** 1.4 * 1.2
+
+
+def s_cheer(dur=6.0):
+    n = int(dur * SR); t = tt(n); x = band(noise(n), 300, 3200); x2 = band(noise(n), 500, 1800) * (0.6 + 0.4 * np.sin(2 * np.pi * 3.1 * t))
+    return (x * .6 + x2 * .5) * np.minimum(1, t / 1.2) * np.minimum(1, (dur - t) / 2.0) * 0.8
+
+
+SFX = {'telegraph_morse': (s_telegraph, 6.0), 'typewriter': (s_typewriter, 2.5), 'waves_harbour': (s_waves, 30.0), 'gulls': (s_gulls, 3.0), 'ship_horn': (s_horn, 3.0),
+       'church_bells': (s_bells, 7.0), 'clock_tick': (s_clock, 20.0), 'rain_tent': (s_rain, 40.0), 'map_whoosh': (s_whoosh, 1.2), 'crowd_cheer': (s_cheer, 6.0)}
+
+
+def render_sfx(cues, dur):
+    out = np.zeros(int(dur * SR) + 1)
+    for c in cues:
+        typ, t0, vol = c[0], c[1], c[2]; fn, d0 = SFX[typ]; d = c[3] if len(c) > 3 else d0
+        y = fn(d) if typ in ('telegraph_morse', 'typewriter', 'waves_harbour', 'clock_tick', 'rain_tent', 'map_whoosh', 'crowd_cheer', 'gulls', 'ship_horn', 'church_bells') else fn()
+        if typ in ('waves_harbour', 'rain_tent', 'clock_tick', 'telegraph_morse'):
+            f = np.minimum(1, tt(len(y)) / 1.0) * np.minimum(1, (len(y) / SR - tt(len(y))) / 1.5); y = y * f
+        y = y / (np.max(np.abs(y)) + 1e-9) * 0.5 * vol; i = int(t0 * SR)
+        if i < len(out): out[i:i + len(y)] += y[:len(out) - i]
+    return out[:int(dur * SR)]
+
+
+# ---- cue files
+MOODS = {'hook': 'tension', 'empires': 'march', 'spark': 'march', 'stuck': 'tension', 'india': 'hope', 'india_quay': 'hope', 'khudadad': 'tension', 'letters': 'sad', 'world': 'march',
+         'boats': 'bright', 'carriers': 'sad', 'turning': 'tension', 'turning_quay': 'march', 'eleven': 'sad', 'eleven_bells': 'hope', 'kept': 'sad', 'taranto': 'sad', 'cost': 'sad', 'payoff': 'anthem', 'outro': 'anthem'}
+
+
+def write_cues():
+    sc = json.load(open(f'{V}/scenes_i.json'))['SC']; T = {k: (v['t0'], v['t1']) for k, v in sc.items()}
+    json.dump(MOODS, open(f'{V}/moods_bgm.json', 'w'), indent=1)
+    cues = []; tl = json.load(open(f'{V}/tl.json'))['lines']
+    for l in tl:
+        if l['who'] == 'N' and re.search(r'(January|February|March|April|May|June|July|August|September|October|November|December)\b.{0,12}19(1[4-9]|20)', l['text'][:50]):
+            cues.append(['typewriter', round(l['start'] + 0.1, 2), 0.5, 2.0])
+    cues += [['map_whoosh', round(T['empires'][0] + 1.0, 2), 0.5], ['map_whoosh', round(T['world'][0] + 0.8, 2), 0.5], ['map_whoosh', round(T['stuck'][0] + 1.5, 2), 0.4]]
+    for s in ('india_quay', 'turning_quay'):
+        a, z = T[s]; cues += [['waves_harbour', a, 0.55, round(z - a, 2)], ['gulls', a + 2.0, 0.5], ['gulls', a + 14.0, 0.4]]
+    cues += [['ship_horn', T['india_quay'][0] + 5.0, 0.5], ['ship_horn', T['boats'][0] + 1.0, 0.45]]
+    a, z = T['turning']; cues += [['telegraph_morse', a + 1.0, 0.5, round(z - a - 2, 2)]]
+    a, z = T['eleven']; cues += [['clock_tick', a + 1.0, 0.6, round(z - a - 1, 2)]]
+    a, z = T['eleven_bells']; cues += [['church_bells', a, 0.7, round(z - a + 0.5, 2)], ['crowd_cheer', a + 1.5, 0.35, 6.0]]
+    a, z = T['taranto']; cues += [['rain_tent', a, 0.5, round(z - a, 2)]]
+    cues.sort(key=lambda c: c[1]); json.dump(cues, open(f'{V}/sfx_ww.json', 'w'))
+    return cues
+
+
+def load_scenes():
+    d = json.load(open(f'{V}/scenes_i.json')); return {k: (v['t0'], v['t1']) for k, v in d['SC'].items()}, d['DUR']
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'music'; out = sys.argv[2] if len(sys.argv) > 2 else None
+    if cmd == 'cues': c = write_cues(); print(len(c), 'sfx cues; moods written')
+    elif cmd == 'music':
+        sc, dur = load_scenes(); mo = json.load(open(f'{V}/moods_bgm.json')); y = render_music(sc, mo, dur)
+        sf.write(out or f'{V}/assets/bgm.wav', y.astype(np.float32), SR, subtype='PCM_16'); print('music', len(y) / SR, 's rms', round(float(np.sqrt(np.mean(y ** 2))), 3), 'peak', round(float(np.abs(y).max()), 3))
+    elif cmd == 'sfx':
+        sc, dur = load_scenes(); cues = json.load(open(f'{V}/sfx_ww.json')); y = render_sfx(cues, dur)
+        sf.write(out or f'{V}/assets/sfx_bed.wav', y.astype(np.float32), SR, subtype='PCM_16'); print('sfx', len(cues), 'cues')
+    elif cmd == 'preview':
+        seq = ['march', 'tension', 'sad', 'hope', 'bright', 'anthem']; sc = {m: (i * 10.0, i * 10.0 + 10.0) for i, m in enumerate(seq)}
+        y = render_music(sc, {m: m for m in seq}, 60.0, xf=0.6); wav = '/tmp/bgm_preview.wav'
+        sf.write(wav, (y * 0.9).astype(np.float32), SR, subtype='PCM_16'); o = out or f'{V}/assets/bgm_preview.mp3'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '128k', o], check=True); print('preview', o)

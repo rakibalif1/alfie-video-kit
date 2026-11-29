@@ -23,7 +23,7 @@ window.BEATX = window.BEATX || {};
   const raw = (l, p) => { const p2 = p * p, p4 = p2 * p2; return [l * (0.8707 - 0.131979 * p2 + p4 * (-0.013791 + p4 * (0.003971 * p2 - 0.001529 * p4))), p * (1.007226 + p2 * (0.015085 + p4 * (-0.044475 + 0.028874 * p2 - 0.005916 * p4)))]; };
   const LL = (lon, lat) => { const r = raw(lon * RAD, lat * RAD); return [MD.tx + MD.S * r[0], MD.ty - MD.S * r[1]]; };
   window.MAPLL = LL;
-  const BOX = { world: [-180, -57, 180, 84], europe: [-13, 35, 46, 61], africa: [-20, -36, 80, 50], westfront: [-5, 44.5, 14, 54], mediterranean: [-8, 28, 45, 48], easteurope: [8, 40, 60, 62], asia: [26, -12, 150, 62] };
+  const BOX = { world: [-180, -57, 180, 84], europe: [-13, 35, 46, 61], africa: [-20, -36, 80, 50], westfront: [-5, 44.5, 14, 54], versailles: [3, 36, 50, 62], mediterranean: [-8, 28, 45, 48], easteurope: [8, 40, 60, 62], asia: [26, -12, 150, 62] };
   const fit = (cx, cy, w, h, A) => { if (w / h < A) w = h * A; else h = w / A; return [cx - w / 2, cy - h / 2, w, h]; };
   function viewOf(v, A) {
     if (Array.isArray(v)) return fit(v[0] + v[2] / 2, v[1] + v[3] / 2, v[2], v[3], A);
@@ -55,8 +55,10 @@ window.BEATX = window.BEATX || {};
     svg += `<g>${land}</g>`;
     gnames.forEach((n, gi) => { fills += `<g class="${id}g${gi}" filter="url(#${id}w)" style="mix-blend-mode:multiply">`; Object.keys(used).forEach((cid) => { if (used[cid] === n) fills += `<path class="${id}c" data-g="${gi}" d="${MD.c[cid][1]}" fill="${groups[n].color}" stroke="${groups[n].color}" stroke-width="${(1.2 * k).toFixed(2)}" opacity="0"/>`; }); fills += '</g>'; });
     svg += fills;
+    let used2 = {}, g2 = [], groups2 = null; if (b.then) { groups2 = typeof b.then.groups === 'string' ? (window[b.then.groups] || MAP1914) : b.then.groups; g2 = Object.keys(groups2); g2.forEach((n) => (groups2[n].countries || []).forEach((c) => { const f = findC(c); if (f !== undefined) used2[f] = n; }));
+      g2.forEach((n, gi) => { svg += `<g filter="url(#${id}w)" style="mix-blend-mode:multiply">`; Object.keys(used2).forEach((cid) => { if (used2[cid] === n) svg += `<path class="${id}t" data-g="${gi}" d="${MD.c[cid][1]}" fill="${groups2[n].color}" stroke="${groups2[n].color}" stroke-width="${(1.2 * k).toFixed(2)}" opacity="0"/>`; }); svg += '</g>'; }); }
     // borders drawn again lightly over fills
-    let bord = ''; Object.keys(used).forEach((cid) => { bord += `<path d="${MD.c[cid][1]}" fill="none" stroke="${INK}" stroke-width="${(0.8 * k).toFixed(2)}" stroke-opacity="0.55"/>`; }); svg += `<g>${bord}</g>`;
+    let bord = ''; Object.keys(Object.assign({}, used, used2)).forEach((cid) => { bord += `<path d="${MD.c[cid][1]}" fill="none" stroke="${INK}" stroke-width="${(0.8 * k).toFixed(2)}" stroke-opacity="0.55"/>`; }); svg += `<g>${bord}</g>`;
     // front line
     let fr = b.front; if (fr && Array.isArray(fr)) fr = { pts: fr }; let frD = '';
     if (fr) { frD = fr.pts.map((q, i) => { const p = LL(q[0], q[1]); return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' '); svg += `<path id="${id}f0" d="${frD}" fill="none" stroke="${PAPER}" stroke-width="${(11 * k).toFixed(2)}" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/><path id="${id}f" d="${frD}" fill="none" stroke="#7b2417" stroke-width="${(5.5 * k).toFixed(2)}" stroke-linejoin="round" stroke-linecap="round"/><path id="${id}f2" d="${frD}" fill="none" stroke="${PAPER}" stroke-width="${(1.6 * k).toFixed(2)}" stroke-dasharray="${(6 * k).toFixed(1)} ${(7 * k).toFixed(1)}"/>`; if (fr.label) { const p = LL(fr.pts[Math.floor(fr.pts.length / 2)][0], fr.pts[Math.floor(fr.pts.length / 2)][1]); svg += `<text id="${id}fl" x="${(p[0] + 14 * k).toFixed(1)}" y="${(p[1] + 6 * k).toFixed(1)}" font-family='${F}' font-style="italic" font-weight="700" font-size="${(19 * k).toFixed(1)}" fill="#7b2417" stroke="${PAPER}" stroke-width="${(4 * k).toFixed(1)}" paint-order="stroke" opacity="0">${esc(fr.label)}</text>`; } }
@@ -95,6 +97,12 @@ window.BEATX = window.BEATX || {};
     if (LG.box) tl.to(LG.box, { opacity: 1, duration: 0.3 }, T + 0.4);
     const svgEl = root.querySelector('svg');
     gnames.forEach((n, gi) => { const t0 = T + 0.7 + gi * (b.gstep || 0.55), cs = root.querySelectorAll(`.${id}c[data-g="${gi}"]`); tl.to(cs, { opacity: 0.82, duration: 0.55, stagger: 0.03, ease: 'sine.out' }, t0); if (LG[gi]) tl.to(LG[gi], { opacity: 1, duration: 0.3 }, t0); if (gi < 6) sfx('pop', t0, 0.25); });
+    const TC = T + (b.then ? b.then.dt : 0);
+    if (b.cracks) { const cr = [[[0.30, 0.0], [0.34, 0.2], [0.29, 0.38], [0.36, 0.6], [0.32, 0.8], [0.37, 1.0]], [[0.0, 0.45], [0.2, 0.5], [0.4, 0.44], [0.62, 0.52], [0.8, 0.47], [1.0, 0.55]], [[0.66, 0.0], [0.62, 0.25], [0.68, 0.5], [0.63, 0.75], [0.7, 1.0]], [[0.12, 0.0], [0.16, 0.3], [0.1, 0.62], [0.17, 1.0]]];
+      const c = box(root, { left: 0, top: 0, width: ins.w, height: ins.h, pointerEvents: 'none', opacity: 0 }, `<svg xmlns="http://www.w3.org/2000/svg" width="${ins.w}" height="${ins.h}">` + cr.map((p, i) => `<path class="${id}k" d="${p.map((q, j) => (j ? 'L' : 'M') + (q[0] * ins.w).toFixed(0) + ' ' + (q[1] * ins.h).toFixed(0)).join(' ')}" fill="none" stroke="#2a1608" stroke-width="5" stroke-linejoin="bevel"/><path class="${id}k" d="${p.map((q, j) => (j ? 'L' : 'M') + (q[0] * ins.w).toFixed(0) + ' ' + (q[1] * ins.h).toFixed(0)).join(' ')}" fill="none" stroke="#f3e6c4" stroke-width="1.6"/>`).join('') + '</svg>');
+      tl.set(c, { opacity: 1 }, TC + 0.3); c.querySelectorAll('path').forEach((p, i) => { const Ln = p.getTotalLength(); p.style.strokeDasharray = Ln + ' ' + Ln; tl.fromTo(p, { strokeDashoffset: Ln }, { strokeDashoffset: 0, duration: 0.45, ease: 'power2.out' }, TC + 0.3 + (i >> 1) * 0.08); }); tl.to(c, { opacity: 0, duration: 0.5 }, TC + 1.5);
+      for (let q = 0; q < 8; q++) tl.to(root, { x: (q % 2 ? 1 : -1) * (7 - q), duration: 0.05 }, TC + 0.3 + q * 0.05); tl.to(root, { x: 0, duration: 0.05 }, TC + 0.75); }
+    if (b.then) { const tt = T + b.then.dt + 0.9; tl.to(root.querySelectorAll('.' + id + 'c'), { opacity: 0, duration: 0.7, stagger: 0.012 }, T + b.then.dt + 0.45); g2.forEach((n, gi) => tl.to(root.querySelectorAll(`.${id}t[data-g="${gi}"]`), { opacity: 0.82, duration: 0.55, stagger: 0.04, ease: 'sine.out' }, tt + gi * 0.35)); sfx('thud', T + b.then.dt + 0.3, 0.6); }
     const tFill = T + 0.7 + gnames.length * (b.gstep || 0.55);
     AR.forEach((a, i) => { const t0 = T + (a.dt === undefined ? 0.8 + i * 1.1 : a.dt), pa = root.querySelector(`#${id}a${i}`), pu = root.querySelector(`#${id}a${i}u`), Ln = pa.getTotalLength(), du = a.d || 1.5;
       [pa, pu].forEach((p) => { p.style.strokeDasharray = Ln + ' ' + Ln; tl.fromTo(p, { strokeDashoffset: Ln }, { strokeDashoffset: 0, duration: du, ease: 'power1.inOut' }, t0); });
