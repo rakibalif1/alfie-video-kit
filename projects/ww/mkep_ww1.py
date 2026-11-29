@@ -29,7 +29,7 @@ for d in lines:
     for a, b in FIX: s = s.replace(a, b)
     d["say"] = s
 voices = {"N": ["bf_isabella", 1.0, "en-gb", -0.4], "K": ["bm_lewis", 1.05, "en-gb"], "B": ["am_puck", 1.08, "en-us"],
-          "J": ["bm_daniel", 0.95, "en-gb"], "M": ["am_onyx", 0.95, "en-us"], "S": ["bm_george", 0.98, "en-gb"]}
+          "J": ["hm_psi", 0.95, "en-gb"], "M": ["bm_fable", 0.95, "en-gb"], "S": ["am_adam", 0.98, "en-us"]}
 # gentle emotions: pitch shifts within about +-0.4 semitones (owner rule); (speed, semitones, volume, pause after)
 emo = {"calm": [1.0, 0, 1, 0.35], "story": [0.96, -0.2, 1, 0.5], "hush": [0.9, -0.4, 0.92, 0.7], "sad": [0.88, -0.4, 0.95, 0.75],
        "cheer": [1.05, 0.3, 1, 0.3], "excited": [1.08, 0.4, 1.03, 0.25], "surprised": [1.04, 0.4, 1, 0.35], "worried": [1.0, 0.2, 1, 0.35],
