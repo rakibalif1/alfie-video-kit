@@ -97,6 +97,7 @@ ON SCREEN: label "Jaswant Singh · fictional composite, based on real soldiers' 
 
 J (calm): My name is Jaswant. I am a farmer's son from Punjab. I am not a real person, but every word of my story happened to someone.
 J (story): In 1914 the army came to our district. My father said: our family has always served.
+CUT TO: india_quay (LOCATION: harbour, Marseille quay)
 N (story): In late September 1914, Indian soldiers stepped off the ships at Marseille in France. Less than six weeks after Britain joined the war. [SOURCE: https://www.westernfrontassociation.com/world-war-i-articles/2008/may/the-indian-army-on-the-western-front/] [SOURCE: https://www.nam.ac.uk/whats-on/british-indian-army-soldiers-first-world-war] (F2)
 N (story): By the end of 1914, men from India were almost a third of the British force in France. [SOURCE: https://brightonmuseums.org.uk/discovery/history-stories/ww1-royal-pavilion/] [CHECK second source]
 B (surprised): A third? I've never seen that in a war film.
@@ -216,6 +217,7 @@ ON SCREEN: card "Zimmermann Telegram · decoded by Room 40" · MAP: US enters (6
 
 N (story): By 1917, everyone was exhausted. Then two things changed the war.
 N (story): British codebreakers decoded a secret German telegram offering Mexico an alliance against the United States. When it was published, America was furious. [SOURCE: https://www.archives.gov/education/lessons/zimmermann] [SOURCE: https://history.state.gov/milestones/1914-1920/wwi] (S7)
+CUT TO: turning_quay (LOCATION: harbour, variant atlantic)
 N (story): On the 6th of April 1917, the United States declared war on Germany. [SOURCE: archives.gov above] [SOURCE: history.state.gov above] (S7)
 N (story): But in Russia, revolution broke out. By early 1918 Russia had left the war. [SOURCE: https://www.nam.ac.uk/explore/1918-victory] [SOURCE: https://history.state.gov/milestones/1914-1920/wwi] (S8)
 B (worried): So one side gets a giant new friend, and the other side gets its back free.
@@ -238,6 +240,7 @@ N (story): But it would only begin at eleven o'clock. The eleventh hour of the e
 N (hush): And until eleven, the fighting went on. Thousands of men were killed or wounded that very morning. Some died in the last minute. [SOURCE: https://www.voanews.com/a/in-the-final-hours-of-worldwi-a-terrible-toll/4650039.html] [SOURCE: https://www.archives.gov/news/articles/last-american-death-wwi] (S10/S11; no exact number: Persico estimate is one historian)
 N (story): Then, at eleven, silence.
 B (sad): Imagine hearing that silence.
+CUT TO: eleven_bells (LOCATION: city1914, variant bells)
 N (story): In Europe, bells rang and crowds poured into the streets. The war was over.
 N (hush): Or was it?
 

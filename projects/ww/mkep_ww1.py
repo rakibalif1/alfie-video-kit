@@ -9,6 +9,8 @@ t = open(HERE + "/ww1_script.md").read(); scene = None; lines = []
 for ln in t.splitlines():
     m = re.match(r"^## SCENE (\d+) \[", ln)
     if m: scene = NAMES[int(m.group(1)) - 1]; continue
+    m2 = re.match(r"^CUT TO: (\w+)", ln)
+    if m2 and scene: scene = m2.group(1); continue
     if ln.startswith("BACKGROUND DETAILS") or ln.startswith("## SELF-REVIEW"): scene = None; continue
     m = re.match(r"^([NKBJMS]) \((\w+)\):\s*(.+)$", ln)
     if m and scene:
