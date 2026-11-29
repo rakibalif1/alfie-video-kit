@@ -57,7 +57,7 @@ Use the music and sound-effect generator: a different mood per act, gentle perio
 - QA before delivery: ffprobe, loudness, a contact sheet (one frame every 25 seconds), and the speech-to-text check. Be honest: you cannot watch or listen, only inspect frames and files. Say what was not checked.
 
 ## 8. Delivery
-Name each file after the tools used (for example `ww1_simplified_3D_ghibli_threejs_kokoro-isabella.mp4`). Send a small copy (crf 31) plus a YouTube pack (5 title options, description with sources, chapters, tags, pinned comment, 3 thumbnail ideas, 3 Shorts cut ideas) and an English SRT.
+Name each file after the tools used (for example `ww1_simplified_3D_ghibli_threejs_kokoro-isabella.mp4`). Send the FULL-quality file (and a small copy only as an extra) plus a YouTube pack (5 title options, description with sources, chapters, tags, pinned comment, 3 thumbnail ideas, 3 Shorts cut ideas) and an English SRT.
 
 ## 9. Working rules
 Ask me whenever in doubt; never guess. Keep replies short. Save every decision, file and lesson to the repo (MEMORY.md and projects/ww/) and push to `kit-v1` as you go. Stop at about 90% of my usage limit. If I install anything, also add it to the cloud environment setup script.
