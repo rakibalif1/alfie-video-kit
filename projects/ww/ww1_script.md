@@ -116,7 +116,7 @@ ON SCREEN: name card "Khudadad Khan · 129th Baluchis · born in today's Pakista
 
 N (hush): The 31st of October 1914. Near Ypres, in Belgium.
 N (story): The Germans are trying to break through to the sea. Outnumbered, a small Indian machine-gun crew holds a gap in the line.
-N (story): One by one, his comrades fall. Machine-gunner Khudadad Khan, from what is now Pakistan, keeps his gun firing until he is the last man left. [SOURCE: https://www.gov.uk/government/case-studies/ww1-pakistani-vc-recipient-khudadad-khan] [CHECK second source: London Gazette citation] (F3)
+N (story): One by one, his comrades fall. Machine-gunner Khudadad Khan, from what is now Pakistan, keeps his gun firing until he is the last man left. [SOURCE: https://www.gov.uk/government/case-studies/ww1-pakistani-vc-recipient-khudadad-khan] (F3; second source: Ashcroft VC page + 1923 VC list, see facts/ww1_second_sources.md)
 N (hush): Wounded, he waits for the dark, then crawls back to his own lines.
 N (story): He became the first soldier from India to win the Victoria Cross, Britain's highest award for bravery. [SOURCE: https://www.gov.uk/government/case-studies/ww1-pakistani-vc-recipient-khudadad-khan]
 
@@ -180,7 +180,7 @@ N (story): Their commander named them Cat and Dog. The Admiralty said no.
 C (sly): Fair. You can't scare an enemy with a boat called Dog.
 N (story): So he renamed them Mimi and Toutou. French baby talk for... cat and dog. [SOURCE: navyhistory.au above]
 C (excited): Ha! He won!
-N (story): In late December 1915 the two little boats captured a German vessel. The lake changed hands. [CHECK date]
+N (story): In late December 1915 the two little boats captured a German vessel. The lake changed hands. (date: one newspaper page + search summaries; say 'late December' only)
 
 BACKGROUND DETAILS:
 - One ox keeps stopping to eat the grass at the edge of the track, holding up the whole convoy.
