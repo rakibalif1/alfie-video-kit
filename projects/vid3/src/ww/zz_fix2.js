@@ -48,8 +48,9 @@
     // lotus-shaped lamps
     [-2.8, 2.8, -9.9, 9.9].forEach((x) => lotusLamp(x, -4.6));
     // dragon chandelier, warm gold
-    SCN.children.forEach((o) => { if (o.isGroup && Math.abs(o.position.y - 5.2) < 0.01 && Math.abs(o.position.z + 1) < 0.01) { let i = 0; o.traverse((m) => { if (m.isMesh && m.material && m.material.transparent) { m.material.color.setHex([0xf2c14e, 0xffd98a, 0xe8a24a][i++ % 3]); m.material.opacity = 0.85; } }); dragon(o); }
-      if (o.isPointLight) o.color.setHex(0xffb060); });
+    SCN.children.forEach((o) => { if (o.isGroup && Math.abs(o.position.y - 5.2) < 0.01 && Math.abs(o.position.z + 1) < 0.01) { let i = 0; o.traverse((m) => { if (m.isMesh && m.material && m.material.transparent) { m.material.color.setHex([0xd9a02e, 0xe8b84a, 0xc98a2a][i++ % 3]); m.material.opacity = 0.9; } }); dragon(o); }
+      if (o.isPointLight) { o.color.setHex(0xffb060); A3((t) => { o.intensity = 4 * (0.95 + 0.05 * Math.sin(t * 3.3)); }); }
+      if (o.isSprite && Math.abs(o.position.y - 4.4) < 0.01) o.material.opacity = 0.07; });
     // warm afternoon light and window shafts
     const sun = new THREE.DirectionalLight(0xffc880, 1.5); sun.position.set(-6, 9, 8); SCN.add(sun);
     [-8.5, 8.5].forEach((x) => { const sh = mk(new THREE.PlaneGeometry(2.2, 8), new THREE.MeshBasicMaterial({ color: 0xffd890, transparent: true, opacity: 0.12, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }), [x + 0.8, 3.2, -2.2], false); sh.rotation.x = -0.6; SCN.add(sh); A3((t) => { sh.material.opacity = 0.1 + 0.03 * Math.sin(t * 0.5 + x); }); });

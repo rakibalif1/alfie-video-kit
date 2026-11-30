@@ -55,7 +55,7 @@ write('hook', dict(set='westafrica_road', cast=[dict(key='grunshi', x=560)] + ho
 write('empires', dict(set='map_room', cast=host(190, 400), gags=['map_pin_falls', 'cat_on_map', 'telegraph_boy'],
   cam=[CAM(0, 'top', x=0, z=2, y=9, dur=0.01), CAM(0, 'wide', dt=3.5, dur=1.8), CAM(1, 'wide'), CAM(2, 'medium', key='chidi'), CAM(3, 'medium', key='kiran'), CAM(4, 'wide'), CAM(5, 'top', x=0, z=2, y=8, dur=1.2), CAM(6, 'wide', dt=0.5)],
   beats=[M(1, 0.0, until=1, view='world', title="Empires = the war's wiring", counter=dict(**{'from': 1914, 'to': 1914, 'sub': 'Simplified map'})),
-    H(2, "EMPIRES = THE WAR'S WIRING", until=3, dt=0.2),
+    H(2, "EMPIRES = THE WAR'S WIRING", until=3, dt=0.2, x=640, y=60, size=42, w=1100),
     M(4, 0.0, until=6, view='africa', title='Togoland, August 1914', counter=dict(**{'from': 1914, 'to': 1914, 'sub': 'Simplified map'}), legend=False,
       pins=[{'at': [3.4, 6.5], 'label': 'Lagos', 'dt': 0.8}, {'at': [74.3, 31.5], 'label': 'Lahore', 'dt': 1.6}, {'at': [1.2, 6.5], 'label': 'Togoland', 'dt': 5.0}, {'at': [0.6, 7.2], 'label': 'Kamina radio station', 'dt': 7.5}],
       arrows=[{'from': [-0.2, 5.6], 'to': [1.0, 6.4], 'color': '#a8332a', 'label': 'Gold Coast patrol', 'dt': 5.5, 'bend': 0.1}])]))
@@ -89,7 +89,7 @@ write('india_quay', dict(set='harbour', cast=host(190, 400), gags=['child_sweet_
   cam=[CAM(0, 'establish', len=8, dur=0.01), CAM(1, 'pan', len=8), CAM(2, 'medium', key='chidi'), CAM(3, 'medium', key='kiran'), CAM(4, 'wide', dt=0.3)],
   beats=[C(0, 'Late September 1914', until=0, dt=0.3, y=200, w=520, h=90, size=34),
     M(0, 3.0, until=0, view='world', legend=False, title='Punjab to Marseille', arrows=[{'from': [74.3, 31.0], 'to': [5.4, 43.3], 'color': '#c4574a', 'label': 'India to Marseille', 'dt': 0.8, 'bend': 0.15}], pins=[{'at': [5.4, 43.3], 'label': 'Marseille', 'dt': 2.0}]),
-    C(1, 'Almost a third<br><span style="font-size:22px">of the British force in France, end of 1914</span>', until=1, dt=0.5, y=250, w=640, h=130, size=34),
+    C(1, 'Almost a third<br><span style="font-size:22px">of the British force in France, end of 1914</span>', until=1, dt=0.5, y=150, w=640, h=130, size=34),
     H(4, 'WELL OVER 1,000,000 SERVED', until=4, dt=0.3, size=46),
     S(4, 'VOLUNTEERS', until=4, dt=2.0, x=800, y=300, w=420, size=40)]), var='')
 
@@ -145,7 +145,7 @@ write('turning', dict(set='map_room', cast=host(190, 400), gags=['cat_on_map', '
   beats=[H(0, 'TWO THINGS CHANGED THE WAR', until=0, dt=0.8, size=46),
     C(1, 'Zimmermann Telegram<br><span style="font-size:22px">decoded by Room 40</span>', until=1, dt=0.4, y=250, w=620, h=130, size=34)]), var='')
 write('turning_quay', dict(set='harbour', cast=host(190, 400), gags=['cook_vs_gull'],
-  cam=[CAM(0, 'wide', dur=0.01), CAM(1, 'pan', len=8), CAM(2, 'medium', key='chidi'), CAM(3, 'medium', key='kiran'), CAM(4, 'wide', dt=0.5)],
+  cam=[CAM(0, 'wide', dur=0.01), CAM(1, 'pan', len=8), CAM(2, 'wide'), CAM(3, 'wide', dt=0.3), CAM(4, 'wide', dt=0.5)],
   beats=[M(0, 0.2, until=0, view='world', title='US enters the war · 6 April 1917', counter=cnt(1917, 1918), legend=False, arrows=[{'from': [-74, 40.7], 'to': [-4.5, 48.4], 'color': '#7aa6cf', 'label': 'US troops to France', 'dt': 1.0, 'bend': 0.2}], pins=[{'at': [-77, 38.9], 'label': '6 April 1917', 'dt': 0.6}]),
     M(1, 0.0, until=1, view='easteurope', title='Russia leaves the war · early 1918', counter=cnt(1917, 1918), legend=False, pins=[{'at': [23.7, 52.1], 'label': 'Brest-Litovsk, March 1918', 'dt': 1.0}]),
     H(3, 'ONE LAST HUGE ATTACK', until=3, dt=0.3, size=48),
@@ -190,8 +190,8 @@ NEW = {'Poland': {'color': '#c4574a', 'countries': [616]}, 'Czechoslovakia': {'c
 write('cost', dict(set='city1914', cast=host(190, 400), gags=['child_flower_memorial', 'posters_peel', 'sweeper_cap'],
   cam=[CAM(0, 'establish', len=9, dur=0.01), CAM(1, 'wide'), CAM(2, 'pan', len=7), CAM(3, 'medium', key='kiran'), CAM(4, 'medium', key='chidi'), CAM(5, 'close', x=3.9, y=0.95, z=-0.6, tx=3.9, ty=0.8, tz=-2.15, dur=2.5)],
   beats=[C(0, 'About 9 to 10 million soldiers died<br><span style="font-size:22px">civilians: millions more (estimates vary)</span>', until=0, dt=0.8, x=800, y=250, w=700, h=140, size=32, bg=SOFT),
-    M(1, 0.0, until=1, view='easteurope', title='Four empires collapse', counter={'from': 1914, 'to': 1919, 'sub': 'Simplified map'}),
-    M(2, 0.0, until=2, view='europe', groups=NEW, title='28 June 1919 · Treaty of Versailles', legend=False, counter={'from': 1919, 'to': 1919, 'sub': 'Simplified map'}),
+    M(1, 0.0, until=2, view='versailles', groups='MAP1914', only=['Russian Empire', 'German Empire', 'Austro-Hungarian Empire', 'Ottoman Empire'], legend=False, title='Four empires collapse', counter={'from': 1914, 'to': 1919, 'sub': 'Simplified map'}, cracks=True, gstep=0.5,
+      then={'dt': 3.6, 'groups': NEW}, pins=[{'at': [21, 52.2], 'label': 'Poland', 'dt': 6.5}, {'at': [32.8, 39.9], 'label': 'Turkey', 'dt': 7.2}]),
     H(4, "WHY WEREN'T WE FREE?", until=4, dt=0.3, size=50, color='#f4efe0')]), var='1919')
 
 # 16 payoff (red road, today) -------------------------------------------------------------
