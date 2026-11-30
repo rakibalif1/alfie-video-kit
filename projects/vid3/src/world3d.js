@@ -1,5 +1,8 @@
 // world3d.js: hand-painted Ghibli-style 3D world (three.js: toon shading + painted canvas textures + ink hulls).
 // Needs globals THREE, LINES (scene-relative), FLAGS, DUR. init3d(name, spec, extra) builds one scene; window.draw3d(t) renders a time.
+// FX upgrades ported (plain JS, simplified) from the 'claude-animated-shorts' skill, MIT licence: lens blur (lensblur.ts), grade+vignette (grade.ts),
+// pen ink (ink.ts), painted textures (paint.ts), eased story camera (story.ts). Every effect is switchable here; all are pure functions of t.
+const FX = { lens: true, grade: true, ink: true, paint: true, camera: true, vignette: true, rim: true, lensPx: 4.5, inkPx: 2.6 };
 const W3 = 1280, H3 = 720;
 function R3(seed) { let a = seed; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const KEY3 = { K: 'kiran', C: 'chidi', S: 'mrdeal', A: 'slick', L: 'mrrush', P: 'fake', M: 'merer', B: 'baker' };
@@ -21,7 +24,13 @@ const C3 = {
   emma: { skin: 0xf4d3bc, hs: 'bob', hair: 0x6b4423, top: 0x1d3557, lapel: 1, legs: 0x4a4e69, lip: '#c4545f' },
 };
 let rnd3 = R3(7), cvN = 0;
-function brush(c, w, h, n, seed, dark) { const r = R3(seed); for (let i = 0; i < n; i++) { c.save(); c.translate(r() * w, r() * h); c.rotate((r() - 0.5) * 1.2); c.globalAlpha = 0.04 + r() * 0.08; c.fillStyle = r() < 0.5 ? (dark || '#2a1f3d') : '#ffffff'; c.fillRect(-r() * 14, -1 - r() * 2, 8 + r() * 26, 1 + r() * 3); c.restore(); } }
+function brush(c, w, h, n, seed, dark) { const r = R3(seed), P = FX.paint; if (P) n = Math.round(n * 1.7);
+  for (let i = 0; i < n; i++) { c.save(); c.translate(r() * w, r() * h); c.rotate((r() - 0.5) * 1.2); c.globalAlpha = 0.04 + r() * 0.08; const q = r(); c.fillStyle = q < 0.4 ? (dark || '#2a1f3d') : q < 0.8 ? '#ffffff' : (P ? (r() < 0.5 ? '#ffd9a0' : '#9fb4e0') : '#ffffff'); c.fillRect(-r() * 14, -1 - r() * 2, 8 + r() * 26, 1 + r() * 3); c.restore(); }
+  if (!P) return;
+  for (let i = 0; i < Math.round(w * h / 2400); i++) { c.save(); c.translate(r() * w, r() * h); c.rotate((r() - 0.5) * 0.8); c.globalAlpha = 0.03 + r() * 0.05; c.fillStyle = r() < 0.5 ? '#ffffff' : (dark || '#2a1f3d'); c.fillRect(0, 0, 30 + r() * 60, 3 + r() * 6); c.restore(); } // broad strokes
+  c.save(); const eb = Math.max(2, Math.round(Math.min(w, h) / 22)); for (const [x0, y0, gx, gy] of [[0, 0, 0, eb], [0, h, 0, -eb], [0, 0, eb, 0], [w, 0, -eb, 0]]) { const g = c.createLinearGradient(x0, y0, x0 + gx, y0 + gy); g.addColorStop(0, 'rgba(42,31,61,.16)'); g.addColorStop(1, 'rgba(42,31,61,0)'); c.fillStyle = g; c.fillRect(Math.min(x0, x0 + gx), Math.min(y0, y0 + gy), gx ? Math.abs(gx) : w, gy ? Math.abs(gy) : h); } c.restore(); // painted edge darkening
+  const hh = Math.floor(r() * 360); c.save(); c.globalAlpha = 0.07; c.globalCompositeOperation = 'soft-light'; c.fillStyle = `hsl(${hh},60%,55%)`; c.fillRect(0, 0, w, h); c.restore(); // per-object colour drift
+  if (w >= 64) { const im = c.getImageData(0, 0, w, h), d = im.data; for (let k = 0; k < d.length; k += 4) { const v = (r() - 0.5) * 10; d[k] += v; d[k + 1] += v; d[k + 2] += v; } c.putImageData(im, 0, 0); } } // paper grain
 function cv(w, h, f, paint = true) { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); if (paint) brush(c.getContext('2d'), w, h, Math.round(w * h / 260), 100 + (cvN++)); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; }
 const gradMap = new THREE.DataTexture(new Uint8Array([140, 128, 170, 255, 214, 204, 226, 255, 255, 252, 244, 255]), 3, 1, THREE.RGBAFormat); gradMap.minFilter = gradMap.magFilter = THREE.NearestFilter; gradMap.needsUpdate = true;
 const PCOL = {};
@@ -30,7 +39,15 @@ const toon = (o) => { if (o.color !== undefined && !o.map) o = Object.assign({},
 const mesh = (g, m, p = [0, 0, 0], sh = true) => { const x = new THREE.Mesh(g, m); x.position.set(p[0], p[1], p[2]); x.castShadow = sh; x.receiveShadow = true; return x; };
 const clamp3 = (x) => Math.max(0, Math.min(1, x)), eo3 = (x) => 1 - Math.pow(1 - clamp3(x), 3);
 const eb3 = (x) => { const c1 = 1.7, c3 = c1 + 1, u = clamp3(x) - 1; return 1 + c3 * u * u * u + c1 * u * u; };
-const inkMat = new THREE.ShaderMaterial({ vertexShader: 'void main(){ vec3 p = position + normal * 0.02; gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }', fragmentShader: 'void main(){ gl_FragColor = vec4(0.10, 0.07, 0.14, 1.0); }', side: THREE.BackSide });
+const inkU = { uPx: { value: 2.6 / 720 }, uOn: { value: 0 } };
+const inkMat = new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `uniform float uPx; uniform float uOn;
+float h3(vec3 p){ return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }
+void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); vec4 c = projectionMatrix * mv;
+ if (uOn < 0.5) { gl_Position = projectionMatrix * modelViewMatrix * vec4(position + normal * 0.02, 1.0); return; }
+ vec3 n = normalize(normalMatrix * normal); vec2 d = normalize(n.xy + 1e-5) * vec2(0.5625, 1.0);
+ float dist = -mv.z, taper = clamp(1.7 - dist * 0.07, 0.45, 1.5); // thicker near, thinner far
+ float pen = 0.72 + 0.56 * h3(floor(position * 6.0)); // pen pressure varies along the stroke (object space: stable in time)
+ c.xy += d * (uPx * taper * pen * c.w * 2.0); gl_Position = c; }`, fragmentShader: 'void main(){ gl_FragColor = vec4(0.10, 0.07, 0.14, 1.0); }', side: THREE.BackSide });
 function inkAll(root) { const L = []; root.traverse((o) => { if (o.isMesh && o.castShadow && o.geometry.attributes.normal && o.geometry.type !== 'PlaneGeometry' && !o.userData.noink) L.push(o); }); for (const o of L) { const k = new THREE.Mesh(o.geometry, inkMat); k.castShadow = false; k.receiveShadow = false; k.userData.noink = 1; o.add(k); } }
 function ankara3(c1, c2, c3) { return cv(256, 256, (c, w, h) => { c.fillStyle = c1; c.fillRect(0, 0, w, h); for (let y = 0; y < 256; y += 64) for (let x = 0; x < 256; x += 64) { c.fillStyle = c2; c.beginPath(); c.arc(x + 32, y + 32, 22, 0, 7); c.fill(); c.fillStyle = c3; c.beginPath(); c.arc(x + 32, y + 32, 9, 0, 7); c.fill(); } }); }
 
@@ -119,13 +136,15 @@ function init3d(name, sp) {
   const ENVS = { giza_desert: envGiza, quarry: envQuarry, nile_river: envNile, workers_town: envTown, pyramid_inside: envInside, museum: envMuseum, night_desert: envNight, sky_view: envSky, street: () => envStreet({}), dark: () => envStreet({}, true), room: () => envRoom({}, sp.wall), park: envPark, plain: envPark, hospital: envHospital, campus: envCampus, office: envOffice, kitchen: envKitchen, airport: envAirport, station: envStation, library: envLibrary };
   const set = ENVS[sp.set] ? sp.set : 'street'; ENVTYPE = set === 'plain' ? 'park' : set; ENVIN = ['room', 'hospital', 'office', 'kitchen', 'airport', 'library', 'pyramid_inside', 'museum'].includes(set);
   const canvas = document.getElementById('c3d'); RDR = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true }); RDR.setSize(W3, H3, false); RDR.shadowMap.enabled = true; RDR.shadowMap.type = THREE.PCFSoftShadowMap;
-  CAM = new THREE.PerspectiveCamera(38, W3 / H3, 0.1, 220);
+  CAM = new THREE.PerspectiveCamera(38, W3 / H3, 0.1, 220); initPost();
   ENVS[set]();
   const cast = sp.cast || [];
   cast.forEach((o, i) => { const def = C3[o.key]; if (!def) return; const P = makeChar(def); P.root.position.set(worldX(Math.min(1120, Math.max(160, o.x))), 0, [0.2, 0.45, 0.0, 0.35][i % 4]); P.root.rotation.y = o.flip ? -0.25 : 0.12; P.base = P.root.position.x; SCN.add(P.root); CHARS[o.key] = P; POSX[o.key] = P.root.position.x; if (o.hide) HIDE[o.key] = [[-1, 0]]; });
   (sp.beats || []).forEach((b) => { if ((b.t === 'show' || b.t === 'hide') && CHARS[b.key]) { const L = LINES; const t = (b.l === undefined ? 0 : (L[b.l] ? L[b.l].start : 0)) + (b.dt || 0); (HIDE[b.key] = HIDE[b.key] || []).push([t, b.t === 'hide' ? 1 : 0]); } });
   (sp.gags || []).forEach(addGag);
+  if (FX.rim) for (const k in CHARS) addRim(CHARS[k].root);
   inkAll(SCN);
+  inkU.uOn.value = FX.ink ? 1 : 0; inkU.uPx.value = FX.inkPx / 720;
 }
 function envLights(dark, warm) { const sun = new THREE.DirectionalLight(dark ? 0x9db4ff : (warm ? 0xffe0b0 : 0xfff1d6), dark ? 1.1 : 2.4); sun.position.set(-9, 16, 10); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -24, right: 24, top: 14, bottom: -10, near: 1, far: 60 }); SCN.add(sun); SCN.add(new THREE.HemisphereLight(dark ? 0x4a5a9a : 0xcfe6ff, dark ? 0x2a2438 : 0xe8d5b0, dark ? 0.9 : 1.1)); }
 function skyTex(dark) { return cv(2, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); if (dark) { g.addColorStop(0, '#10183a'); g.addColorStop(0.7, '#2c3a6e'); g.addColorStop(1, '#6a6f9e'); } else { g.addColorStop(0, '#6aaee6'); g.addColorStop(0.6, '#cfe6f2'); g.addColorStop(1, '#f6e7c8'); } c.fillStyle = g; c.fillRect(0, 0, w, h); }, false); }
@@ -740,10 +759,74 @@ function pose(k, t) {
   const el = sp && speaking ? sp : LINES.find((l) => KEY3[l.who] === k && t >= l.start - 0.3 && t <= l.start + l.dur + 0.5), em = (el && EMO3[el.emo]) || [0, 0.25];
   drawFace(P, open, round, em[0] * 0.9 + stress * 0.5, Math.max(0, blink), speaking ? Math.max(em[1], 0.1) : 0.2 + em[1] * 0.2, sp && !speaking ? ((POSX[KEY3[sp.who]] > POSX[k]) ? 1 : -1) * 0.6 : 0);
 }
-function camAt(t) {
+function camAtOld(t) {
   let sp = null; for (const l of LINES) if (t >= l.start - 0.1 && t <= l.start + l.dur + 0.15 && KEY3[l.who] && CHARS[KEY3[l.who]]) sp = l;
   const room = ENVIN, zc = room ? 8.2 : 9.4, yc = room ? 2.2 : 2.1;
   if (!sp) { const d = Math.sin(t * 0.25) * 0.8, k = t * 0.03; CAM.position.set(d, yc, zc - k); CAM.lookAt(d * 0.4, 1.9, 0); }
   else { const x = POSX[KEY3[sp.who]], u = clamp3((t - sp.start) / 3.5), sd = (sp.start * 7 % 2 > 1 ? 1 : -1); const cs = (window.CARDS3 || []).filter((c) => t >= c.t && t <= (c.out === undefined ? c.t + 6 : c.out)), cx = cs.length ? cs.reduce((a, c) => a + c.x, 0) / cs.length : 640, sh = cs.length ? (cx > 640 ? 1.15 : -1.15) : 0; CAM.position.set(x - sh + sd * 0.25 + Math.sin(t * 0.3) * 0.15, 1.55, 3.9 - u * 0.3); CAM.lookAt(x - sh, 1.5, 0); }
 }
-window.draw3d = (t) => { if (!SCN) return; for (const f of ANIM.list) f(t); for (const k in CHARS) pose(k, t); (window.extra3d || (() => {}))(t); camAt(t); RDR.render(SCN, CAM); };
+
+// ---- FX: soft-light rim on characters (cheap fresnel in the toon shader)
+function addRim(root) { const seen = new Set(); root.traverse((o) => { const m = o.material; if (!o.isMesh || !m || seen.has(m) || !m.isMeshToonMaterial) return; seen.add(m); m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace('#include <opaque_fragment>', 'float rimF = pow(1.0 - clamp(dot(normalize(normal), normalize(vViewPosition)), 0.0, 1.0), 2.6); outgoingLight += vec3(1.0, 0.82, 0.62) * rimF * 0.20;\n#include <opaque_fragment>'); }; m.customProgramCacheKey = () => 'rim1'; m.needsUpdate = true; }); }
+// ---- FX: post pipeline (scene -> RT with depth -> half-res separable bokeh-ish blur by CoC -> grade/vignette/depth-edge ink -> canvas)
+let POST = null;
+function initPost() {
+  if (!(FX.lens || FX.grade || FX.vignette || FX.ink)) return;
+  const rt = new THREE.WebGLRenderTarget(W3, H3, { samples: 4, depthTexture: new THREE.DepthTexture(W3, H3), colorSpace: THREE.SRGBColorSpace }); rt.depthTexture.type = THREE.UnsignedIntType;
+  const hb = new THREE.WebGLRenderTarget(W3 >> 1, H3 >> 1, { depthBuffer: false }), vb = new THREE.WebGLRenderTarget(W3 >> 1, H3 >> 1, { depthBuffer: false });
+  const vs = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
+  const Z = 'float linZ(float d){ float n = 0.1, f = 220.0; return 2.0 * n * f / (f + n - (d * 2.0 - 1.0) * (f - n)); }\nuniform sampler2D tDepth; uniform float uFocus; uniform float uLens;\nfloat cocPx(vec2 uv){ float z = linZ(texture2D(tDepth, uv).x); return uLens * smoothstep(0.10, 0.85, abs(uFocus / z - 1.0)); }\n';
+  const blurFS = (dir) => `varying vec2 vUv; uniform sampler2D tCol; uniform vec2 uPx; ${Z}
+void main(){ float r = cocPx(vUv); vec3 acc = texture2D(tCol, vUv).rgb; float ws = 1.0; vec2 dd = ${dir} * uPx;
+ for (int i = 1; i <= 6; i++) { float fi = float(i); float g = exp(-fi * fi / 22.0); for (int s = -1; s <= 1; s += 2) { vec2 o = dd * (fi * float(s) * max(r, 0.0001) / 6.0 * 1.6); vec2 uv = vUv + o; float tc = cocPx(uv); float w = g * smoothstep(0.0, 1.0, tc * 2.0 / max(abs(fi) * max(r, 0.0001) / 6.0 * 1.6, 0.5) + 0.35); acc += texture2D(tCol, uv).rgb * w; ws += w; } }
+ gl_FragColor = vec4(acc / ws, 1.0); }`;
+  const mk = (fs, u) => new THREE.ShaderMaterial({ uniforms: u, vertexShader: vs, fragmentShader: fs, depthTest: false, depthWrite: false });
+  const common = { tDepth: { value: rt.depthTexture }, uFocus: { value: 6 }, uLens: { value: 0 } };
+  const mH = mk(blurFS('vec2(1.0, 0.0)'), Object.assign({ tCol: { value: rt.texture }, uPx: { value: new THREE.Vector2(1 / W3, 1 / H3) } }, common));
+  const mV = mk(blurFS('vec2(0.0, 1.0)'), Object.assign({ tCol: { value: hb.texture }, uPx: { value: new THREE.Vector2(1 / W3, 1 / H3) } }, common));
+  const fin = mk(`varying vec2 vUv; uniform sampler2D tCol; uniform sampler2D tBlur; ${Z} uniform vec2 uPx; uniform float uBlur, uGrade, uVig, uEdge;
+ vec3 enc(vec3 c){ c = clamp(c, 0.0, 1.0); return mix(c * 12.92, 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, step(vec3(0.0031308), c)); }
+ void main(){ vec3 c = texture2D(tCol, vUv).rgb;
+  if (uBlur > 0.5) { float r = cocPx(vUv); c = mix(c, texture2D(tBlur, vUv).rgb, smoothstep(0.4, 2.5, r)); }
+  c = enc(c);
+  if (uEdge > 0.5) { float z0 = linZ(texture2D(tDepth, vUv).x); float e = 0.0; vec2 q = uPx;
+   float z1 = linZ(texture2D(tDepth, vUv + vec2(q.x, 0.0)).x), z2 = linZ(texture2D(tDepth, vUv - vec2(q.x, 0.0)).x), z3 = linZ(texture2D(tDepth, vUv + vec2(0.0, q.y)).x), z4 = linZ(texture2D(tDepth, vUv - vec2(0.0, q.y)).x);
+   e = max(max(abs(z1 - z0), abs(z2 - z0)), max(abs(z3 - z0), abs(z4 - z0))) / z0; float nearK = 1.0 - smoothstep(10.0, 40.0, z0); // thin interior line, fades with distance
+   c = mix(c, vec3(0.10, 0.07, 0.14), 0.55 * smoothstep(0.035, 0.12, e) * nearK); }
+  if (uGrade > 0.5) { float y = dot(c, vec3(0.2126, 0.7152, 0.0722));
+   c = c * vec3(1.035, 1.0, 0.94) * (1.0 + 0.0) + vec3(0.010, 0.016, 0.040) * (1.0 - c); // gain warm, lift cool
+   c = pow(clamp(c, 0.0, 1.0), vec3(1.0 / 1.04));
+   float y2 = dot(c, vec3(0.2126, 0.7152, 0.0722)); c = mix(c, c * (0.96 + 0.1 * smoothstep(0.0, 1.0, y2)) , 0.5);
+   c = mix(vec3(y2), c, 1.10 + 0.0 * y);
+   c = mix(c, c * vec3(0.96, 0.99, 1.06), 1.0 - smoothstep(0.1, 0.45, y2)); // cool shadows
+   c = mix(c, c * vec3(1.05, 1.0, 0.92), smoothstep(0.55, 0.95, y2)); } // warm highlights
+  if (uVig > 0.5) { vec2 p = vUv * 2.0 - 1.0; float rr = length(p) * 0.7071; c *= 1.0 - 0.14 * smoothstep(0.45, 1.0, rr); }
+  gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0); }`, { tCol: { value: rt.texture }, tBlur: { value: vb.texture }, tDepth: { value: rt.depthTexture }, uFocus: common.uFocus, uLens: common.uLens, uPx: { value: new THREE.Vector2(1 / W3, 1 / H3) }, uBlur: { value: 0 }, uGrade: { value: FX.grade ? 1 : 0 }, uVig: { value: FX.vignette ? 1 : 0 }, uEdge: { value: FX.ink ? 1 : 0 } });
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), mH); quad.frustumCulled = false; const sc = new THREE.Scene(); sc.add(quad);
+  POST = { rt, hb, vb, quad, sc, mH, mV, fin, common, cam: new THREE.Camera() };
+}
+function renderPost() {
+  const P = POST; RDR.setRenderTarget(P.rt); RDR.clear(); RDR.render(SCN, CAM);
+  const blur = FX.lens && P.common.uLens.value > 0.05; P.fin.uniforms.uBlur.value = blur ? 1 : 0;
+  if (blur) { P.quad.material = P.mH; RDR.setRenderTarget(P.hb); RDR.render(P.sc, P.cam); P.quad.material = P.mV; RDR.setRenderTarget(P.vb); RDR.render(P.sc, P.cam); }
+  P.quad.material = P.fin; RDR.setRenderTarget(null); RDR.render(P.sc, P.cam);
+}
+// ---- FX: story camera: eased glides between wide and speaker shots (0.6 s), push-ins, tiny handheld drift; focus plane follows the speaker
+let CSEG = null;
+function camTarget(t) { let sp = null; for (const l of LINES) if (t >= l.start - 0.1 && t <= l.start + l.dur + 0.15 && KEY3[l.who] && CHARS[KEY3[l.who]]) sp = l; return sp; }
+function camPose(sp, t) {
+  const room = ENVIN, zc = room ? 8.2 : 9.4, yc = room ? 2.2 : 2.1; let p, l;
+  if (!sp) { const d = Math.sin(t * 0.25) * 0.8, k = t * 0.03; p = [d, yc, zc - k]; l = [d * 0.4, 1.9, 0]; }
+  else { const x = POSX[KEY3[sp.who]], u = clamp3((t - sp.start) / 3.5), su = u * u * (3 - 2 * u), sd = (sp.start * 7 % 2 > 1 ? 1 : -1); const cs = (window.CARDS3 || []).filter((c) => t >= c.t && t <= (c.out === undefined ? c.t + 6 : c.out)), cx = cs.length ? cs.reduce((a, c) => a + c.x, 0) / cs.length : 640, sh = cs.length ? (cx > 640 ? 1.15 : -1.15) : 0; p = [x - sh + sd * 0.25 + Math.sin(t * 0.3) * 0.15, 1.55, 3.9 - su * 0.3]; l = [x - sh, 1.5, 0]; }
+  p[0] += Math.sin(t * 1.3 + 0.4) * 0.012 + Math.sin(t * 2.9) * 0.005; p[1] += Math.sin(t * 1.1) * 0.01; p[2] += Math.sin(t * 0.9 + 1) * 0.012; l[0] += Math.sin(t * 1.7 + 2) * 0.01; l[1] += Math.sin(t * 1.4) * 0.008; // handheld
+  return { p, l, f: Math.hypot(p[0] - l[0], p[1] - l[1], p[2] - l[2]), a: sp ? 1 : 0 };
+}
+function camAt(t) {
+  if (!FX.camera) { camAtOld(t); if (POST) { POST.common.uFocus.value = 4.4; POST.common.uLens.value = FX.lensPx * 0.8; } return; }
+  if (!CSEG) { CSEG = [{ t0: -1, id: null }]; let last = null; for (let i = 0; i <= DUR * 48; i++) { const sp = camTarget(i / 48); if (sp !== last) { CSEG.push({ t0: i / 48, sp }); last = sp; } } CSEG[0].sp = null; }
+  let k = 0; while (k + 1 < CSEG.length && CSEG[k + 1].t0 <= t) k++;
+  const cur = camPose(CSEG[k].sp, t), pre = k > 0 ? camPose(CSEG[k - 1].sp, t) : cur, u = clamp3((t - CSEG[k].t0) / 0.6), e = u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2, M = (a, b) => a + (b - a) * e;
+  CAM.position.set(M(pre.p[0], cur.p[0]), M(pre.p[1], cur.p[1]), M(pre.p[2], cur.p[2])); CAM.lookAt(M(pre.l[0], cur.l[0]), M(pre.l[1], cur.l[1]), M(pre.l[2], cur.l[2]));
+  if (POST) { POST.common.uFocus.value = M(pre.f, cur.f); POST.common.uLens.value = FX.lensPx * M(pre.a, cur.a); }
+}
+window.draw3d = (t) => { if (!SCN) return; for (const f of ANIM.list) f(t); for (const k in CHARS) pose(k, t); (window.extra3d || (() => {}))(t); camAt(t); if (POST) renderPost(); else RDR.render(SCN, CAM); };
