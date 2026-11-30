@@ -1,7 +1,7 @@
 # How Were the Pyramids Actually Built? Myths vs Facts
 
 Format: animated explainer, faceless, about 10 minutes, about 1,550 spoken words.
-Cast: N Narrator (warm storyteller). K Kiran (calm, curious host). C Chidi (funny, cheeky, believes myths, learns the truth). M Merer (boat crew leader, Egypt, 2600 BCE, cheerful). B Baker (workers' town baker, jokes about beer rations).
+Cast: N Narrator (warm storyteller). K Kiran (calm, curious host). C Sam (funny, cheeky, believes myths, learns the truth). M Merer (boat crew leader, Egypt, 2600 BCE, cheerful). B Baker (workers' town baker, jokes about beer rations).
 Tags: [SOURCE: url] marks a factual line. [CHECK] marks a line to re-check before upload. Tags are not spoken.
 
 ---
@@ -9,7 +9,7 @@ Tags: [SOURCE: url] marks a factual line. [CHECK] marks a line to re-check befor
 ## SCENE 1 [Hook: four myths] — LOCATION: giza_desert
 
 C (excited): Aliens built the pyramids! Obviously!
-K (calm): Chidi. No.
+K (calm): Sam. No.
 C (sly): Fine. Then slaves with whips. Lost laser machines. A secret room full of gold.
 N (story): Four big myths. Four quick checks.
 N (story): Myth one. Aliens. But we have a human logbook, written by a boat crew leader. [SOURCE: https://en.wikipedia.org/wiki/Diary_of_Merer]
@@ -24,7 +24,7 @@ C (panic): Do I at least get a refund on my alien hat?
 BACKGROUND GAGS:
 - A camel photobombs the title card and looks very pleased with itself.
 - A tourist with a selfie stick tries to hold up the pyramid tip in the photo.
-- A sand cat sits on Chidi's alien hat and refuses to move.
+- A sand cat sits on Sam's alien hat and refuses to move.
 
 ---
 
@@ -159,7 +159,7 @@ N (story): So the core was rough. The skill was in the planning and the teamwork
 
 BACKGROUND GAGS:
 - A bat hangs upside down and rates the corridor with a tiny sign: five stars.
-- Chidi's torch flickers and he whispers "spooky" to a stone block.
+- Sam's torch flickers and he whispers "spooky" to a stone block.
 - A tourist with a selfie stick gets stuck at a low doorway and pretends it was planned.
 
 ---
@@ -225,7 +225,7 @@ K (cheer): Science waits for evidence.
 N (story): And Khufu's stone sarcophagus is still here. His body was never found. [SOURCE: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
 
 BACKGROUND GAGS:
-- A cartoon muon zooms past Chidi's ear and he swats at it like a fly.
+- A cartoon muon zooms past Sam's ear and he swats at it like a fly.
 - A tourist with a selfie stick takes a selfie with the dark void and gets a black square.
 - A bat hangs a tiny "Closed for Science" sign.
 
@@ -261,7 +261,7 @@ N (story): Myth: lost technology. Fact: dolerite pounders, sledges, ramps and bo
 N (story): Myth: too precise for humans. Fact: a level base and fine casing, but a rough core. [SOURCE: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
 N (story): Myth: secret treasure rooms. Fact: real voids, unknown purpose, no treasure found. [SOURCE: https://arxiv.org/pdf/1711.01576]
 C (excited): Score! Humans, five. Aliens, zero.
-K (calm): Chidi, you have changed.
+K (calm): Sam, you have changed.
 C (cheer): I came for aliens. I stayed for the bread.
 K (calm): Ordinary people. Extraordinary teamwork.
 N (story): The pyramids were not magic. They were people, planning and patience.

@@ -8,7 +8,7 @@ t = open('/home/user/pyramids/script.md').read()
 cap = [("U.K.", "UK")]
 say = [("Akhet-Khufu", "Ah khet Koo foo"), ("Khnum-Khufu", "Kuh noom Koo foo"), ("Khufu", "Koo foo"), ("Giza", "Gee zuh"), ("Tura", "Toor uh"),
        ("Aswan", "As wahn"), ("Merer", "Meh rer"), ("Wadi al-Jarf", "Wah dee al Jarf"), ("Djoser", "Joe ser"), ("Hatnub", "Hat noob"),
-       ("Sphinx", "Sfinks"), ("Kiran", "Kih rahn"), ("Chidi", "Chee dee"), ("Tallet", "Tah lay"), ("Pierre", "Pee air"), ("Ankhhaf", "Ankh haff"),
+       ("Sphinx", "Sfinks"), ("Kiran", "Keeran"), ("Tallet", "Tah lay"), ("Pierre", "Pee air"), ("Ankhhaf", "Ankh haff"),
        ("Hawass", "Hah wass"), ("Herodotus", "Heh rod uh tus"), ("Menkaure", "Men kow ray"), ("Khnum", "Kuh noom"), ("muons", "mew onz"),
        ("dolerite", "doll uh rite"), ("BCE", "B C E"), ("Nile", "Nile"), ("pharaoh", "fair oh"), ("Pharaoh", "Fair oh"), ("papyri", "pa pie rye"),
        ("papyrus", "pa pie russ"), ("equinox", "ee kwih nocks"), ("sarcophagus", "sar koff uh gus"), ("alabaster", "al uh bas ter"),
