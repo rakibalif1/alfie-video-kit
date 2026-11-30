@@ -11,5 +11,6 @@ SK="${CLAUDE_SKILLS_DIR:-$HOME/.claude/skills}"; mkdir -p "$SK"; for n in alfie-
 for d in "$ROOT"/skills-mattpocock/*/; do n=$(basename "$d"); [ -e "$SK/$n" ] || ln -sfn "${d%/}" "$SK/$n"; done
 mkdir -p "$HOME/.claude/agents"; for f in "$ROOT"/agents-extra/*.md; do ln -sfn "$f" "$HOME/.claude/agents/$(basename "$f")"; done
 ln -sfn "$ROOT/vendor/line-art-animation" "$SK/line-art-animation"
+ln -sfn "$ROOT/vendor/claude-animated-shorts" "$SK/cartoon-3d-short"
 bash "$ROOT/projects/vid3/bootstrap.sh" || echo "vid3 bootstrap failed; continuing"
 echo "alfie-video-kit ready (use: $ROOT/make.sh <episode-folder>)"

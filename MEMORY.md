@@ -147,3 +147,4 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Installed from msitarzewski/agency-agents (MIT): video-optimization-specialist and visual-storyteller agents (agents-extra/, linked by install.sh). Use as /team reviewers for titles, thumbnails, retention, scene storytelling.
 - Reviewed and SKIPPED (Nov 30): Anil-matcha/Open-Generative-AI (front-end for paid MuAPI credits; free local mode needs a GPU; inconsistent AI clips). agency-agents: only 2 agents taken.
 - Installed JDhruv14/line-art-animation (MIT) at vendor/line-art-animation, linked as skill by install.sh: ink line-art SVG scenes, gait.ts walk solver, motion.ts springs/wind, daynight.ts, deterministic capture.
+- Installed mromidev/claude-animated-shorts (MIT) at vendor/claude-animated-shorts, linked as skill cartoon-3d-short (lens blur, grade, ink, paint textures, camera, audio duck, reference reports). Reference frames = style study only.
