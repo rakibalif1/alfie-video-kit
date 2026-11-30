@@ -24,11 +24,15 @@ TENS = {2: "twenty", 3: "thirty", 4: "forty", 5: "fifty", 6: "sixty", 7: "sevent
 def two(n): return ONES[n] if n < 20 else TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
 def years(t): return re.sub(r"\b(1[89])(\d\d)\b", lambda m: two(int(m.group(1))) + " " + (two(int(m.group(2))) if int(m.group(2)) >= 10 else "oh " + ONES[int(m.group(2))]), t)
 # fixes found by tools/asr_check.py (Nov 29): years read as "nineteen hundred and ...", patrol heard as petrol, name run-together, garbled laugh
+FIX_CB = [("at Taranto in Italy", "at Taranto, in Italy"), ("called askari.", "called askaree."), ("\"We were there.\"", "")]
 FIX = [("A patrol", "A puh trole"), ("Machine-gunner Khoo dah dad Khan,", "Machine gunner, Khoo dah dad Khan,"), ("Ha! He won!", "Hah! He won!")]
 for d in lines:
     s = years(say_text(d["text"]))
+    if os.environ.get("WW_ENGINE", "chatterbox") != "kokoro":
+        for a, b in FIX_CB: s = s.replace(a, b) if b else s
     if os.environ.get("WW_ENGINE", "chatterbox") == "kokoro":
         for a, b in FIX: s = s.replace(a, b)
+    if d["who"] == "J" and d["text"] == "We were there.": s = "Yes. We were there."
     d["say"] = s
 voices = {"N": ["bf_isabella", 1.0, "en-gb", -0.4], "K": ["bm_lewis", 1.05, "en-gb"], "B": ["am_puck", 1.08, "en-us"],
           "J": ["hm_psi", 0.95, "en-gb"], "M": ["bm_fable", 0.95, "en-gb"], "S": ["am_adam", 0.98, "en-us"]}
