@@ -37,7 +37,7 @@ CHECKS = {"hook": "TIP: four myths, four quick checks", "basics": "SOURCE: Great
   "lifting": "SOURCE: Great Pyramid of Giza (casing and graffiti)", "town": "SOURCE: AERA Giza workers' town", "tombs": "SOURCE: workers' cemeteries at Giza",
   "finds_in": "SOURCE: ScanPyramids (muon scans, 2017-2025)", "finds_out": "SOURCE: Nile branch study (2024) · Hatnub ramp", "scoreboard": "SCORE: humans 5, aliens 0"}
 ep = {"title": "How Were the Pyramids Actually Built? Myths vs Facts", "series": "MYTHS VS FACTS", "format": "landscape",
- "voices": voices, "emo": J["emo"], "pace": J["pace"], "chain": J["chain"], "month": MONTH, "checks": CHECKS,
+ "voices": voices, "emo": J["emo"], "pace": J["pace"], "chain": J["chain"], "month": MONTH, "badge": False, "checks": CHECKS,
  "next": "Next: The Great Sphinx. What do we really know?", "lines": lines}
 json.dump(ep, open('/home/user/pyramidsvideo/episode.json', 'w'), indent=1, ensure_ascii=False)
 from collections import OrderedDict
