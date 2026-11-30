@@ -12,5 +12,6 @@ for d in "$ROOT"/skills-mattpocock/*/; do n=$(basename "$d"); [ -e "$SK/$n" ] ||
 mkdir -p "$HOME/.claude/agents"; for f in "$ROOT"/agents-extra/*.md; do ln -sfn "$f" "$HOME/.claude/agents/$(basename "$f")"; done
 ln -sfn "$ROOT/vendor/line-art-animation" "$SK/line-art-animation"
 ln -sfn "$ROOT/vendor/claude-animated-shorts" "$SK/cartoon-3d-short"
+ln -sfn "$ROOT/vendor/ffmpeg-skill" "$SK/ffmpeg-skill"
 bash "$ROOT/projects/vid3/bootstrap.sh" || echo "vid3 bootstrap failed; continuing"
 echo "alfie-video-kit ready (use: $ROOT/make.sh <episode-folder>)"
