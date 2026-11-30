@@ -5,7 +5,7 @@
 # Narrator (who == ep.get("narrator","N")) uses the default Chatterbox voice. Other speakers clone a ~9 s reference clip made once
 # with that speaker's Kokoro voice (ep["voices"]) into audio/refs/<letter>.wav. ep["cbvoices"] = {letter: "path.wav" | "default"} overrides.
 # ep["cbemo"] = {emotion: [exaggeration, cfg_weight, gain, gap_after]} overrides/adds emotion presets (ep["emo"] gain/gap also honoured).
-import json, os, re, subprocess, sys, hashlib
+import json, os, re, subprocess, sys, hashlib, time
 os.environ.setdefault("HF_HUB_ENABLE_HF_TRANSFER", "0")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pron import say_text
@@ -112,7 +112,7 @@ for i, l in enumerate(lines):
     ck = "audio/cache/cb_%d_%s.npy" % (i, h[:8]); seed = int(h[8:16], 16) % (2 ** 31)
     if os.path.exists(ck): s = np.load(ck)
     else:
-        segs = []
+        segs = []; t0 = time.time()
         for ph, pause in clauses(speak):
             subs = split_long(ph)
             for j, sub in enumerate(subs):
@@ -120,6 +120,7 @@ for i, l in enumerate(lines):
                 segs.append(np.zeros(int((pause if j == len(subs) - 1 else 0.25) * GS * SR), dtype=np.float32))
         s = np.concatenate(segs[:-1]) if len(segs) > 1 else segs[0]
         s = np.clip(fx(s, emo in ECHO) * e[2], -1, 1); np.save(ck, s)
+        print('line %d synth %.1fs audio %.1fs rtf %.1f' % (i, time.time() - t0, len(s) / SR, (time.time() - t0) / max(len(s) / SR, 0.1)), file=sys.stderr, flush=True)
     gap = e[3] + (PACE["q_gap"] if text.rstrip().endswith("?") else 0) + (PACE["short_gap"] if words <= 6 else 0) + (PACE["ell_gap"] if text.rstrip().endswith("...") else 0)
     gap = (gap + float(l.get("pause", 0))) * GS
     lead = 0.0
