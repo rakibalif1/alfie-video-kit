@@ -10,13 +10,20 @@ PY = sys.executable
 if '--regen' in sys.argv or not os.path.exists(A + '/bgm.wav'):
     subprocess.run([PY, HERE + '/ww_bgm.py', 'cues'], check=True); subprocess.run([PY, HERE + '/ww_bgm.py', 'music'], check=True); subprocess.run([PY, HERE + '/ww_bgm.py', 'sfx'], check=True)
 g = lambda k, d: os.environ.get(k, d)
-MUS, AMB, SFXG, THR, RATIO = g('MUS', '1.0'), g('AMB', '0.5'), g('SFX', '1.0'), g('THR', '0.015'), g('RATIO', '12')
+if g('BURST', '1') == '1':   # music in bursts: shape bgm.wav with the plan from ww_burst.py (silence between bursts, ambience + sfx stay)
+    subprocess.run([PY, HERE + '/ww_burst.py', V], check=True)
+    bg0, sr0 = sf.read(A + '/bgm.wav'); env = np.zeros(len(bg0), np.float32); tt = np.arange(len(bg0)) / sr0
+    for a, b, gn, fi, fo, _ in json.load(open(V + '/music_plan.json')):
+        e = np.clip(np.minimum((tt - a) / fi, (b - tt) / fo), 0, 1); env = np.maximum(env, gn * (e * e * (3 - 2 * e)))   # smoothstep fades
+    sf.write(A + '/bgm_burst.wav', (bg0 * env).astype(np.float32), sr0); MUSIC = '/bgm_burst.wav'
+else: MUSIC = '/bgm.wav'
+MUS, AMB, SFXG, THR, RATIO = g('MUS', '1.0'), g('AMB', '0.5'), g('SFX', '1.0'), g('THR', '0.015'), g('RATIO', '7')
 HOT = 2.0  # compensates render volume 0.5
 fc = (f"[0:a]volume={MUS}[m];"
       f"[m][2:a]sidechaincompress=threshold={THR}:ratio={RATIO}:attack=20:release=400:makeup=1:knee=2[md];"
       f"[1:a]volume={AMB}[am];[3:a]volume={SFXG}[sx];"
       f"[md][am][sx]amix=inputs=3:normalize=0:duration=first,volume={HOT},alimiter=limit=0.95:level=disabled[o]")
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', A + '/bgm.wav', '-i', A + '/amb_nature.wav', '-i', A + '/vo.wav', '-i', A + '/sfx_bed.wav', '-filter_complex', fc, '-map', '[o]', '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', A + '/music_full.wav'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', A + MUSIC, '-i', A + '/amb_nature.wav', '-i', A + '/vo.wav', '-i', A + '/sfx_bed.wav', '-filter_complex', fc, '-map', '[o]', '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', A + '/music_full.wav'], check=True)
 # measure: music-only vs voice level while speaking / in gaps
 vo, sr = sf.read(A + '/vo.wav'); mf, _ = sf.read(A + '/music_full.wav'); bg, _ = sf.read(A + '/bgm.wav'); n = min(len(vo), len(mf), len(bg))
 w = sr // 20; k = n // w; ve = np.sqrt((vo[:k * w].reshape(k, w) ** 2).mean(1)); me = np.sqrt(((mf[:k * w] * 0.5).reshape(k, w) ** 2).mean(1))
