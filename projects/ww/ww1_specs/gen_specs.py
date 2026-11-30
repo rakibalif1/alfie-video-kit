@@ -62,12 +62,12 @@ write('empires', dict(set='map_room', cast=host(190, 400), gags=['map_pin_falls'
 
 # 3 spark -----------------------------------------------------------------
 write('spark', dict(set='city1914', cast=host(190, 430), gags=['pigeon_cap', 'waiter_glass', 'kids_sticks_called_in'],
-  cam=[CAM(0, 'establish', len=7, dur=0.01), CAM(0, 'medium', dt=7, x=1.8, y=1.7, z=-0.2, tx=1.8, ty=1.5, tz=-5, dur=1.2), CAM(1, 'wide'), CAM(3, 'medium', key='chidi'), CAM(4, 'push', key='kiran', len=5), CAM(5, 'wide', dt=0.3), CAM(6, 'low', len=6)],
+  cam=[CAM(0, 'establish', len=7, dur=0.01), CAM(0, 'medium', dt=7, x=1.8, y=1.7, z=-0.2, tx=1.8, ty=1.5, tz=-5, dur=1.2), CAM(1, 'wide'), CAM(3, 'wide', dur=1.0), CAM(4, 'push', key='kiran', len=5), CAM(5, 'wide', dt=0.3), CAM(6, 'low', len=6)],
   beats=[C(0, '28 June 1914 · Sarajevo', until=0, dt=0.6, y=200, w=560, h=100, size=34),
     M(1, 0.5, until=2, view='europe', title='Alliances: the dominoes fall', counter={'from': 1914, 'to': 1914, 'sub': '28 July to 4 August'}, legend=False,
       pins=[{'at': [16.4, 48.2], 'label': 'Austria-Hungary', 'dt': 0.5}, {'at': [20.5, 44.8], 'label': 'Serbia', 'dt': 1.5}, {'at': [30.3, 59.9], 'label': 'Russia', 'dt': 3.0}, {'at': [13.4, 52.5], 'label': 'Germany', 'dt': 4.5}, {'at': [2.35, 48.9], 'label': 'France', 'dt': 6.0}, {'at': [-0.1, 51.5], 'label': 'Britain', 'dt': 8.5}],
       arrows=[{'from': [16.4, 48.2], 'to': [20.5, 44.8], 'color': '#9d75ab', 'dt': 1.5, 'bend': 0.1}, {'from': [30.3, 59.9], 'to': [20.5, 44.8], 'color': '#6c9a58', 'dt': 3.0, 'bend': 0.15}, {'from': [13.4, 52.5], 'to': [16.4, 48.2], 'color': '#6b6f68', 'dt': 4.5, 'bend': 0.1}, {'from': [2.35, 48.9], 'to': [30.3, 59.9], 'color': '#5b80b8', 'dt': 6.0, 'bend': 0.2}, {'from': [-0.1, 51.5], 'to': [4.35, 50.85], 'color': '#c4574a', 'dt': 8.5, 'bend': 0.1}]),
-    L(3, 'ALLIANCES = DOMINOES', ['Austria-Hungary', 'Serbia', 'Russia', 'Germany', 'France', 'Britain'], until=4, dt=0.8, x=900, stagger=1.3, rowh=44, size=24),
+    L(3, 'ALLIANCES = DOMINOES', ['Austria-Hungary', 'Serbia', 'Russia', 'Germany', 'France', 'Britain'], until=4, dt=0.8, x=330, w=520, y=215, stagger=1.3, rowh=44, size=24),
     S(5, 'OVER BY CHRISTMAS?', until=5, dt=1.0, x=800, y=440, w=520, size=40),
     H(6, 'IT LASTED MORE THAN FOUR YEARS', until=6, dt=0.3, size=44)]), var='1914')
 
@@ -101,13 +101,14 @@ write('khudadad', dict(set='trench_line', cast=[dict(key='khudadad', x=470)], ga
     C(4, 'VICTORIA CROSS<br><span style="font-size:22px">first soldier from India to win it</span>', until=4, dt=0.6, x=830, y=250, w=600, h=130, size=34, bg=SOFT)]), var='night')
 
 # 7 letters -------------------------------------------------------------------
-write('letters', dict(set='field_hospital', cast=[dict(key='jaswant_letter', x=520)] + host(190, 360), gags=['nurse_tea_trolley', 'turban_lesson', 'gulls_pier'],
-  cam=[CAM(0, 'wide', x=0, y=2.6, z=9.5, tx=0, ty=3.6, tz=-2, dur=0.01), CAM(0, 'medium', dt=6, key='jaswant_letter', dur=1.5), CAM(1, 'medium', key='chidi'), CAM(2, 'medium', key='kiran'), CAM(3, 'medium', key='jaswant_letter', dur=1.3), CAM(4, 'wide', dur=1.2), CAM(5, 'pan', len=6), CAM(6, 'medium', key='jaswant_letter'), CAM(7, 'close', key='jaswant_letter', dur=1.5), CAM(8, 'wide', dur=1.8)],
-  beats=[C(0, 'Royal Pavilion, Brighton · December 1914', until=0, dt=0.8, y=200, w=700, h=90, size=30, bg=SOFT),
-    C(2, 'Separate kitchens for<br>Hindus, Muslims and Sikhs', until=2, dt=0.8, y=250, w=620, h=130, size=32, bg=SOFT),
+write('letters', dict(set='field_hospital', cast=[dict(key='jaswant_letter', x=900)] + host(150, 320), gags=['nurse_tea_trolley', 'turban_lesson', 'gulls_pier'],
+  cam=[CAM(0, 'wide', x=0, y=2.6, z=9.5, tx=0, ty=3.6, tz=-2, dur=0.01), CAM(0, 'medium', dt=6, key='jaswant_letter', dur=1.5), CAM(1, 'medium', key='chidi'), CAM(2, 'medium', key='kiran'), CAM(3, 'medium', key='jaswant_letter', dur=1.3), CAM(4, 'wide', dur=1.2), CAM(5, 'pan', len=6), CAM(6, 'medium', key='jaswant_letter'), CAM(7, 'wide', dur=1.5), CAM(8, 'wide', dur=1.8)],
+  beats=[C(0, 'Royal Pavilion, Brighton · December 1914', until=0, dt=0.8, x=420, y=200, w=700, h=90, size=30, bg=SOFT),
+    C(2, 'Separate kitchens for<br>Hindus, Muslims and Sikhs', until=2, dt=0.8, x=420, y=85, w=620, h=110, size=32, bg=SOFT),
     H(5, 'A BATTLE BECAME A "WEDDING"', until=5, dt=0.3, size=44, color='#f4efe0'),
-    C(7, 'Real letter, Brighton hospital, 18 Jan 1915', until=8, dt=0.1, y=130, w=700, h=70, size=24, bg=SOFT),
-    C(7, '"Tell my mother not to go wandering madly because her son, my brother, is dead. To be born and to die is God\'s order."', until=8, dt=0.5, y=300, w=720, h=210, size=28, bg=SOFT)]), var='', pre="window.KEYMAP = { K: 'kiran', B: 'chidi', J: 'jaswant_letter', M: 'kamau', S: 'samuel' };\n")
+    {'t': 'hide', 'key': 'kiran', 'l': 7, 'dt': 0.0}, {'t': 'hide', 'key': 'chidi', 'l': 7, 'dt': 0.0},
+    C(7, 'Real letter, Brighton hospital, 18 Jan 1915', until=8, dt=0.1, x=400, y=130, w=700, h=70, size=24, bg=SOFT),
+    C(7, '"Tell my mother not to go wandering madly because her son, my brother, is dead. To be born and to die is God\'s order."', until=8, dt=0.5, x=400, y=330, w=720, h=210, size=28, bg=SOFT)]), var='', pre="window.KEYMAP = { K: 'kiran', B: 'chidi', J: 'jaswant_letter', M: 'kamau', S: 'samuel' };\n")
 
 # 8 world ---------------------------------------------------------------------
 cnt = lambda a, b: {'from': a, 'to': b, 'sub': 'Simplified map'}
@@ -156,8 +157,8 @@ write('eleven', dict(set='trench_line', cast=[dict(key='civ1914_watch', x=560)] 
   cam=[CAM(0, 'close', x=-0.5, y=1.2, z=1.3, tx=-0.55, ty=1.1, tz=0.1, dur=0.01), CAM(0, 'wide', dt=6, dur=1.5), CAM(2, 'establish', len=9), CAM(3, 'wide', dt=0.5), CAM(4, 'medium', key='chidi')],
   beats=[SHOW(4, 'chidi'), SHOW(4, 'kiran'),
     C(0, '11 November 1918 · about 5 am: armistice signed', until=0, dt=0.8, y=200, w=760, h=100, size=30, bg=SOFT),
-    L(1, 'THE CLOCK', ['10:30', '10:45', '10:59', '11:00'], until=1, dt=0.4, x=900, y=250, stagger=1.2, rowh=52),
-    C(2, 'The fighting continued until then', until=2, dt=1.5, x=500, y=450, w=600, h=90, size=30, bg=SOFT),
+    {'t': 'watch', 'l': 1, 'dt': 0.2, 'until': 2, 'from': '10:55', 'to': '11:00', 'x': 930, 'y': 300, 'size': 290},
+    C(2, 'The fighting continued until then', until=2, dt=1.0, x=420, y=450, w=560, h=90, size=30, bg=SOFT),
     H(3, 'SILENCE', until=3, dt=0.6, size=72, color='#f4efe0')]), var='dawn11')
 write('eleven_bells', dict(set='city1914', cast=host(190, 430), gags=['baker_rolls'],
   cam=[CAM(0, 'establish', len=6, dur=0.01), CAM(1, 'low', len=5, dur=1.0)],
