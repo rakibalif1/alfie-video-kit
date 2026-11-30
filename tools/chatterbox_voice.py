@@ -7,6 +7,7 @@
 # ep["cbemo"] = {emotion: [exaggeration, cfg_weight, gain, gap_after]} overrides/adds emotion presets (ep["emo"] gain/gap also honoured).
 import json, os, re, subprocess, sys, hashlib, time
 os.environ.setdefault("HF_HUB_ENABLE_HF_TRANSFER", "0")
+os.environ.setdefault("TTS_ENGINE", "chatterbox")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pron import say_text
 import numpy as np, soundfile as sf

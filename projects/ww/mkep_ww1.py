@@ -1,6 +1,7 @@
 # projects/ww/ww1_script.md -> /home/user/ww1video/episode.json (strips [SOURCE]/[CHECK] tags and (F../S../real ...) notes; say text via tools/pron_map.json)
 import re, json, sys, os
 sys.path.insert(0, "/home/user/alfie-video-kit/tools")
+os.environ.setdefault("TTS_ENGINE", os.environ.get("WW_ENGINE", "chatterbox"))  # pron.py picks plain spellings for chatterbox
 from pron import say_text
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = "/home/user/ww1video"
 MONTH = "November 2026"
@@ -26,7 +27,8 @@ def years(t): return re.sub(r"\b(1[89])(\d\d)\b", lambda m: two(int(m.group(1)))
 FIX = [("A patrol", "A puh trole"), ("Machine-gunner Khoo dah dad Khan,", "Machine gunner, Khoo dah dad Khan,"), ("Ha! He won!", "Hah! He won!")]
 for d in lines:
     s = years(say_text(d["text"]))
-    for a, b in FIX: s = s.replace(a, b)
+    if os.environ.get("WW_ENGINE", "chatterbox") == "kokoro":
+        for a, b in FIX: s = s.replace(a, b)
     d["say"] = s
 voices = {"N": ["bf_isabella", 1.0, "en-gb", -0.4], "K": ["bm_lewis", 1.05, "en-gb"], "B": ["am_puck", 1.08, "en-us"],
           "J": ["hm_psi", 0.95, "en-gb"], "M": ["bm_fable", 0.95, "en-gb"], "S": ["am_adam", 0.98, "en-us"]}
@@ -41,10 +43,11 @@ CHECKS = {"hook": "SOURCE: Africa Research Institute (E. Paice) · Univ. of Lond
   "boats": "SOURCE: Naval Historical Society of Australia", "carriers": "SOURCE: Hodges, J. African History (1978) · NAM", "turning": "SOURCE: US National Archives · NAM",
   "eleven": "SOURCE: NAM · US National Archives", "kept": "SOURCE: Western Front Association · NAM · CWGC", "taranto": "SOURCE: NAM · West India Committee",
   "cost": "SOURCE: USHMM · NAM · UK National Archives", "payoff": "Witnesses are fictional composites; all facts are sourced in the description"}
+CBEMO = {"surprised": [0.6, 0.4, 1.0, 0.4], "cheer": [0.6, 0.35, 1.0, 0.5], "excited": [0.65, 0.35, 1.03, 0.45], "sad": [0.35, 0.4, 0.9, 0.85], "angry": [0.65, 0.35, 1.05, 0.5], "panic": [0.7, 0.35, 1.05, 0.45]}  # gentler than the tool defaults
 ep = {"title": "World War 1, Simplified: The First Shots Weren't Fired in Europe", "series": "SIMPLIFIED HISTORY", "format": "landscape", "badge": False,
       "voices": voices, "emo": emo, "pace": P["pace"], "chain": P["chain"], "month": MONTH, "checks": CHECKS,
       "next": "Next: World War 2, the war that refused to end",
-      "keymap": {"K": "kiran", "B": "chidi", "J": "jaswant", "M": "kamau", "S": "samuel"}, "names": {"chidi": "BEN"}, "lines": lines}
+      "cbemo": CBEMO, "keymap": {"K": "kiran", "B": "chidi", "J": "jaswant", "M": "kamau", "S": "samuel"}, "names": {"chidi": "BEN"}, "lines": lines}
 os.makedirs(OUT, exist_ok=True); json.dump(ep, open(OUT + "/episode.json", "w"), indent=1, ensure_ascii=False)
 from collections import Counter
 print(len(lines), "lines;", dict(Counter(l["scene"] for l in lines)), Counter(l["who"] for l in lines))

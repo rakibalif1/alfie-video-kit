@@ -372,7 +372,7 @@ def write_cues():
     cues += [['ship_horn', T['india_quay'][0] + 5.0, 0.5], ['ship_horn', T['boats'][0] + 1.0, 0.45]]
     a, z = T['turning']; cues += [['telegraph_morse', a + 1.0, 0.5, round(z - a - 2, 2)]]
     a, z = T['eleven']; cues += [['clock_tick', a + 1.0, 0.6, round(z - a - 1, 2)]]
-    a, z = T['eleven_bells']; cues += [['church_bells', a, 0.7, round(z - a + 0.5, 2)], ['crowd_cheer', a + 1.5, 0.35, 6.0]]
+    a, z = T['eleven_bells']; cues += [['church_bells', round(a - 1.6, 2), 0.7, round(z - a + 2.1, 2)], ['crowd_cheer', a + 1.5, 0.35, 6.0]]   # bells start 1.6 s BEFORE the cut to the city (J-cut)
     a, z = T['taranto']; cues += [['rain_tent', a, 0.5, round(z - a, 2)]]
     cues.sort(key=lambda c: c[1]); json.dump(cues, open(f'{V}/sfx_ww.json', 'w'))
     return cues
