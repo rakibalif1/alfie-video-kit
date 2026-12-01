@@ -74,11 +74,18 @@ Figures animate on twos (12 fps poses) with fixed-step springs for follow-throug
 words (Rhubarb stress cues), listeners react after about 0.6 s, glances away and held stillness in the pauses (`pause` = "ma"), blinks, breathing, weight shift, a cheeky shrug for `sly`.
 Faces: neutral worried shocked relieved sly happy angry (+ sad, thinking), sweat drop / vein / puff / blush marks.
 
-## Proof: sample15 rebuilt (examples/sample15, working copy /home/user/sample15_la)
-Video: `/home/user/sample15_la/out/sample15_lineart_engine_v2.mp4` (15.3 s, 1920x1080, 24 fps, -14.1 LUFS); sheet `examples/sample15/contact_sheet_v2.png`; old: `/home/user/sample15_lineart/sample15_lineart_sheet.png`.
-Improved: hosts 41 % of frame height in the wide, about 50 % in the medium, close-up on Sam's panic, single on Alif; card/stamp/tick/caption times come from whisper word times ("nine hundred" -> 5.70 s);
-7-face expression set, tilts, brow pulses, sweat, hands-up panic, point; Rhubarb mouths; background folk and the cyclist stop at a keep-out zone around the hosts, turn round and leave (bike rings its bell) instead of crossing them.
-Remaining weaknesses (honest): faces are tiny dots in 3/4 view and the close-up shows the same simple face bigger; hands are mittens (no finger poses beyond open/point); whisper gave a few too-short word spans
-(highlight follows the last started word); elbows use a simple rule and can look stiff on big arcs; seated figure is a one-pose approximation; no night/lamp lighting beyond a tone wash; stubs are generic;
-the `doc`/`strip`/`chat` overlays and several locations/gags named in /home/user/student/script_A.md and script_B.md (house cross-section "doll's house", three students under one umbrella,
-Sid's growing icon, graduation gown, banana bookmark etc.) are NOT built or only approximated; nothing was listened to or watched as video, only frames and loudness numbers were checked; the long-render watcher was syntax-checked and the one-video render ran, but the full voice->final watcher loop was not run end to end.
+## Polish pass 2 (Dec 1): what changed
+- Hosts are 2.55 units (about 45 % of frame height); the default shot is the medium two-shot (about 47 %); the wide (zoom 0.9, about 41 %) is only used to establish a new location (first ~2 s). Scene art extends past the frame so the zoomed-out wide shows no edges.
+- Overlays avoid the speaking cast's FACES (screen rects follow the camera), other overlays' text and the caption band, and stay fully on screen (stamp slams from 1.4x, not 2.6x). Cards carry their own tick (`"mark":"tick","markAt":{...}`) on the paper; a stand-alone tick has a paper disc. Put cards in the sky band (screen y 20 to 150) or let the layout move them.
+- Tight shots (single / ots / close, zoom >= 1.6) cull all background folk, so no huge half figure stands in front of a speaker; in wide/medium they keep their depth scale and still stop at the keep-out zone around the hosts.
+- Every shot gets a slow push-in (set `"move":"static"` to stop it) plus tiny handheld drift; hosts breathe and bob their heads continuously.
+- End-to-end proof: `pipeline_watch_lineart.sh /home/user/sample15_la2 sample15_lineart_engine_v3.mp4` ran from an empty dir (episode.json + specs + voice reference clips only): voice 5 min, timing 1 min, build 1 min, audio 1 min, render 1 min, DONE after about 9 min, output 15.3 s, -14.0 LUFS, no build warnings. No stage needed a restart (the stall/restart branch itself was not triggered, so it is untested).
+
+## Proof: sample15 rebuilt (examples/sample15, working copies /home/user/sample15_la and /home/user/sample15_la2)
+Video: `/home/user/sample15_la2/out/sample15_lineart_engine_v3.mp4` (15.3 s, 1920x1080, 24 fps, -14.0 LUFS); sheet `examples/sample15/contact_sheet_v3.png` (v2 = before polish); old: `/home/user/sample15_lineart/sample15_lineart_sheet.png`.
+Improved: bigger hosts, close-up on Sam's panic, single on Alif; card/stamp/tick/caption times from whisper word times ("nine hundred"); 7-face expression set, tilts, brow pulses, sweat, hands-up panic, point; Rhubarb mouths;
+background folk and the cyclist stop at a keep-out zone instead of crossing the hosts.
+Remaining weaknesses (honest): faces are simple dots in 3/4 view (the close-up is the same face, bigger); hands are mittens (open/point only); whisper gives a few too-short word spans (highlight follows the last started word);
+elbows use a simple rule and can look stiff; seated figure is a one-pose approximation; no lamp lighting beyond a tone wash; background figures vanish in tight shots (a pop at the cut, hidden by the cut itself, but a slow push past zoom 1.6 would pop);
+stubs are generic; the `doc`/`strip`/`chat` overlays and several locations/gags named in /home/user/student/script_A.md and script_B.md (house cross-section, three students under one umbrella, Sid's growing icon, graduation gown,
+banana bookmark etc.) are NOT built or only approximated; only frames and loudness numbers were checked, nothing was watched or listened to as video.

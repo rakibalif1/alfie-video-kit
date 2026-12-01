@@ -844,13 +844,15 @@
       const e = this.exprAt(tq);
       const [lx, ly] = this.lookAt(tq);
       const trem = this.tremAt(tq);
-      const breathe = Math.sin(tq * 2 * Math.PI * 0.27 + hash(this.key) % 5);
+      const ph = hash(this.key) % 5;
+      const breathe = Math.sin(tq * 2 * Math.PI * 0.27 + ph) * 1.6;
+      const bob = Math.sin(tq * 2 * Math.PI * 0.62 + ph * 1.7) * 0.28 + Math.sin(tq * 2 * Math.PI * 0.23 + ph) * 0.2;
       const tw2 = Math.sin(tq * 41) * 0.7 * trem;
       return {
         ...base,
         expr: e,
         tilt: this.sp.tilt.x,
-        nod: this.sp.nod.x * 0.5,
+        nod: this.sp.nod.x * 0.5 + bob,
         lookX: lx,
         lookY: ly,
         sway: this.sp.sway.x,
@@ -958,8 +960,8 @@
     if (A.pkeys.some((p) => p.t > t0 && p.t < t1)) return;
     A.pkeys.push(...keys);
   }
-  function planCamera(lines2, cast2, dur, acts2) {
-    const out = [{ t: 0, shot: "wide", on: null, move: "push" }];
+  function planCamera(lines2, cast2, dur, acts2, establish = true) {
+    const out = [{ t: 0, shot: establish ? "wide" : "medium", on: null, move: "push" }];
     const hosts = cast2.filter((k) => k === "alif" || k === "sam");
     const partner = (k) => cast2.find((c) => c !== k) || k;
     let lastCut = 0, closeRun = 0;
@@ -976,7 +978,8 @@
       const strong = STRONG.has(l.emotion);
       const len = l.end - l.start;
       if (!sk) {
-        if (l.start > 2.5) push(l.start, "medium", null, "pan");
+        if (establish && out.length === 1 && l.end > 2.6) push(2, "medium", null, "pan");
+        if (l.start > 1.8 || !establish) push(Math.max(l.start, establish ? 2 : 0), "medium", null, "pan");
         continue;
       }
       if (strong && closeRun < 2) {
@@ -1647,7 +1650,7 @@
 
   // src/locations.ts
   var HERO_Y = 468;
-  var HERO_S = 2.3;
+  var HERO_S = 2.55;
   var laneS = (y, horizon) => HERO_S * (y - horizon) / (HERO_Y - horizon);
   var mkLanes = (horizon, far, mid) => ({ far: { y: far, s: laneS(far, horizon) }, mid: { y: mid, s: laneS(mid, horizon) } });
   var GAGS = {
@@ -1787,8 +1790,8 @@
     pen(g, PS * 1.2).setAttribute("d", `M-4 ${S0} L${W + 4} ${S0} M-4 ${S1} L${W + 4} ${S1}`);
     tufts(g, R2, S1 + 6, H, 190, [380, 700]);
     const b = L.bg, T = 186;
-    bricks(b, -4, 646, T, BASE, "#c2705a", R2);
-    box(b, -8, T - 12, 650, T - 7, "#e6dfd0", 0.3);
+    bricks(b, -70, 646, T, BASE, "#c2705a", R2);
+    box(b, -74, T - 12, 650, T - 7, "#e6dfd0", 0.3);
     for (let r = 0; r < 3; r++) for (let c = 0; c < 15; c++) {
       const cx = 22 + c * 42;
       if (cx > 395 && cx < 470 && r === 2) continue;
@@ -1810,11 +1813,11 @@
     windowP(b, tx, tT + 52, 14, 24, 1, 3);
     const lx0 = 648, T2 = 214;
     const lib = shape(b, PS);
-    setD(lib, rectD(lx0, T2 - 5, W + 4, BASE));
+    setD(lib, rectD(lx0, T2 - 5, W + 90, BASE));
     wash(lib, "#bcd6e4", 0.5);
     d = "";
-    for (let x = lx0 + 40; x < W; x += 40) d += `M${x} ${T2 - 5} L${x} ${BASE} `;
-    for (let y = T2 + 14; y < BASE; y += 14) d += `M${lx0} ${y} L${W + 4} ${y} `;
+    for (let x = lx0 + 40; x < W + 90; x += 40) d += `M${x} ${T2 - 5} L${x} ${BASE} `;
+    for (let y = T2 + 14; y < BASE; y += 14) d += `M${lx0} ${y} L${W + 90} ${y} `;
     pen(b, PD * 1.1).setAttribute("d", d);
     box(b, lx0 + 96, T2 + 10, lx0 + 204, T2 + 30, "#e6dfd0", 0.25);
     label(b, "LIBRARY", lx0 + 150, T2 + 25, 14);
@@ -1972,7 +1975,7 @@
     let sl = "";
     for (let x = 0; x < W + 60; x += 70) sl += `M${x} 436 l-10 120 `;
     pen(g, PD * 0.6).setAttribute("d", sl);
-    const shops = [{ x0: -10, x1: 230, col: "#c2705a", name: "BOOKS & BEANS", aw: "#4c7399" }, { x0: 230, x1: 470, col: "#8fa59c", name: "UMBRELLAS", aw: "#c4574f" }, { x0: 470, x1: 720, col: "#d9b27a", name: "CHIP SHOP", aw: "#e0a43e" }, { x0: 720, x1: 980, col: "#9aa7c0", name: "PHONE FIX", aw: "#6f9a8e" }];
+    const shops = [{ x0: -80, x1: 230, col: "#c2705a", name: "BOOKS & BEANS", aw: "#4c7399" }, { x0: 230, x1: 470, col: "#8fa59c", name: "UMBRELLAS", aw: "#c4574f" }, { x0: 470, x1: 720, col: "#d9b27a", name: "CHIP SHOP", aw: "#e0a43e" }, { x0: 720, x1: 1060, col: "#9aa7c0", name: "PHONE FIX", aw: "#6f9a8e" }];
     shops.forEach((s, i) => {
       const top = 120 + i % 2 * 14;
       bricks(L.bg, s.x0, s.x1, top, 296, s.col, R2);
@@ -2065,12 +2068,12 @@
           label(g, "BUS STOP", 580, 100, 9);
         }
         if (ft === "houses") {
-          for (let i = 0; i < 4; i++) {
+          for (let i = -1; i < 5; i++) {
             const x0 = i * 250 - 10;
-            bricks(g, x0, x0 + 240, 110, 300, ["#c2705a", "#b9644f", "#d29a7a", "#a8624f"][i], R2);
+            bricks(g, x0, x0 + 240, 110, 300, ["#c2705a", "#b9644f", "#d29a7a", "#a8624f", "#c2705a", "#b9644f"][i + 1], R2);
             windowP(g, x0 + 60, 140, 28, 34);
             windowP(g, x0 + 180, 140, 28, 34);
-            doorP(g, x0 + 120, 300, 36, 70, ["#4c7399", "#c4574f", "#6f9a8e", "#e0a43e"][i]);
+            doorP(g, x0 + 120, 300, 36, 70, ["#4c7399", "#c4574f", "#6f9a8e", "#e0a43e", "#4c7399", "#c4574f"][i + 1]);
             windowP(g, x0 + 60, 230, 28, 36);
             windowP(g, x0 + 180, 230, 28, 36);
           }
@@ -2234,7 +2237,8 @@
       const subSize = b.subSize ?? size * 1.5;
       const hasSub = !!b.sub;
       const contentH = lines2.length * size * 1.22 + (hasSub ? subSize * 1.35 : 0);
-      const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines2.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0));
+      const markW = b.mark ? 44 : 0;
+      const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines2.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0)) + markW;
       const h = b.h ?? contentH + 34;
       paper(inner, w, h, seed, col);
       const cl = clipRev(inner, w, h);
@@ -2244,8 +2248,14 @@
         text(cl.c, b.sub, 0, sy, subSize, b.subColor || "#d4552b");
         squig(cl.c, -tw(b.sub, subSize) / 2, tw(b.sub, subSize) / 2, sy + 7, b.subColor || "#d4552b");
       }
+      let markRun = null;
+      if (b.mark) {
+        const mk2 = b.mark === "cross" ? cross(inner, w / 2 - 28, 0, 1.6) : tick(inner, w / 2 - 28, 0, 1.6);
+        markRun = drawn(mk2);
+      }
       at(X2, Y, w, h);
       upd = (t) => {
+        if (markRun) markRun(easeOut(prog(t, b.markAt ?? b.t + 1.2, 0.4)));
         cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9)));
         if (b.shake) {
           const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t));
@@ -2337,7 +2347,7 @@
       at(X2, Y, w, h);
       upd = (t) => {
         const u = prog(t, b.t, 0.28);
-        const s = lerp(2.6, 1, Math.min(1, u)) + Math.max(0, Math.sin(u * Math.PI * 3)) * 0;
+        const s = lerp(1.4, 1, easeOut(Math.min(1, u)));
         setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s);
       };
     } else if (T === "number") {
@@ -2370,6 +2380,7 @@
     } else if (T === "tick" || T === "cross") {
       isText = false;
       const s = (b.size ?? 60) / 12;
+      el("circle", { r: 7.5 * s, fill: "#fffbec", stroke: INK, "stroke-width": 1.2 }, inner);
       const m = T === "tick" ? tick(inner, 0, 0, s) : cross(inner, 0, 0, s);
       const run = drawn(m);
       at(X2, Y, 12 * s, 12 * s);
@@ -2543,12 +2554,21 @@
   }
   var hit = (a, r, m = 14) => a[0] < r[2] + m && a[2] > r[0] - m && a[1] < r[3] + m && a[3] > r[1] - m;
   var CAP_BAND = [0, 452, W, H];
-  function layout(items, warn2) {
+  function layout(items, warn2, faces = () => []) {
     const placed = [];
     for (const it of items) {
       const w = it.rect[2] - it.rect[0], h = it.rect[3] - it.rect[1];
       const others = placed.filter((o) => o.t0 < it.t1 && it.t0 < o.t1 && (it.b.type === "stamp" || it.b.type === "tick" || it.b.type === "cross" ? true : o.text && it.text));
-      const bad = (rc) => others.some((o) => hit(rc, o.rect)) || it.b.type !== "arrow" && rc[3] > CAP_BAND[1] && it.b.type !== "doc" || rc[0] < 4 || rc[2] > W - 4 || rc[1] < 4;
+      const inflate = it.b.type === "stamp" ? Math.max(w, h) * 0.2 : 0;
+      const bad = (rc0) => {
+        const rc = [rc0[0] - inflate, rc0[1] - inflate, rc0[2] + inflate, rc0[3] + inflate];
+        return badRc(rc);
+      };
+      const badRc = (rc) => others.some((o) => hit(rc, o.rect)) || it.b.type !== "arrow" && (() => {
+        const tEnd = Math.min(it.t1, it.t0 + 8);
+        for (let tt = it.t0; tt <= tEnd; tt += 0.5) for (const fr of faces(tt)) if (hit(rc, fr, 10)) return true;
+        return false;
+      })() || it.b.type !== "arrow" && rc[3] > CAP_BAND[1] && it.b.type !== "doc" || rc[0] < 10 || rc[2] > W - 10 || rc[1] < 10;
       if (it.b.type !== "arrow" && it.b.type !== "doc" && !it.b.pin && bad(it.rect)) {
         let done = false;
         for (let r = 12; r <= 360 && !done; r += 12) for (let a = 0; a < 16 && !done; a++) {
@@ -2572,9 +2592,9 @@
     if (calls) calls.forEach((c) => c.g.setAttribute("transform", `translate(${f(dx)} ${f(dy)})`));
     it.shifted = true;
   }
-  function createOverlays(beats2, warn2) {
+  function createOverlays(beats2, warn2, faces = () => []) {
     const items = beats2.map((b) => build(b));
-    layout(items, warn2);
+    layout(items, warn2, faces);
     const tl = gsap.timeline({ paused: true });
     for (const it of items) {
       const T = it.b.type;
@@ -2674,7 +2694,7 @@
   loc.sortables.forEach((s) => bg.push({ draw() {
   }, y: s.y, g: s.g }));
   var beats = (D.beats || []).map((b) => ({ ...b, until: b.until ?? 1e9 }));
-  var ov = createOverlays(beats, warn);
+  var ov;
   var tagOf = (l) => ({ name: l.name || "NARRATOR", col: TAGS[l.speaker || "narrator"] || "#8a8f98" });
   var chunks = [];
   for (const l of lines) {
@@ -2774,12 +2794,12 @@
       const o = k.on;
       return { cx: o.x, cy: o.y, z: o.z ?? 2.5 };
     }
-    if (k.shot === "wide" || visible.length === 0) return { cx: 480, cy: 270, z: 1 };
+    if (k.shot === "wide" || visible.length === 0) return { cx: 480, cy: 270, z: D.wideZoom ?? 0.9 };
     const xs = visible.map((c) => c.spec.x);
     const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
-    if (k.shot === "medium" || !on && k.shot !== "wide") return { cx: mid, cy: 296, z: clamp(W * 0.8 / (span + 220), 1.08, 1.32) };
+    if (k.shot === "medium" || !on && k.shot !== "wide") return { cx: mid, cy: 292, z: clamp(W * 0.8 / (span + 220), 1, 1.06) };
     const dir = on.base.dir;
-    if (k.shot === "single") return { cx: on.spec.x + dir * 24, cy: 312, z: 1.95 };
+    if (k.shot === "single") return { cx: on.spec.x + dir * 24, cy: 318, z: 1.8 };
     if (k.shot === "ots") {
       const partner = visible.find((c) => c !== on);
       const px = partner ? partner.spec.x : on.spec.x;
@@ -2787,7 +2807,7 @@
     }
     return { cx: on.spec.x + dir * 6, cy: headY(on) + 22, z: D.closeZoom ?? 3.5 };
   };
-  var camKeys = D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts);
+  var camKeys = D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false);
   camKeys.sort((a, b) => a.t - b.t);
   window.__CAMERA = camKeys;
   var camAt = (t) => {
@@ -2809,14 +2829,25 @@
       cx += dr[0] * u;
       cy += dr[1] * u;
       z *= 1 + dr[2] * u;
-    } else if (k.move === "push") z *= 1 + 0.05 * u;
+    } else if (k.move === "push") z *= 1 + 0.06 * u;
     else if (k.move === "pull") z *= 1 - 0.04 * u;
     else if (k.move === "crane") {
       cy -= 30 * u;
       z *= 1 - 0.03 * u;
-    }
+    } else if (k.move !== "static") z *= 1 + 0.035 * u;
+    const tt = t;
+    cx += Math.sin(tt * 0.55) * 1.6 / z;
+    cy += Math.cos(tt * 0.41) * 1.1 / z;
     return { cx, cy, z, shot: k.shot };
   };
+  var faceRects = (t) => {
+    const c = camAt(t);
+    return visible.map((E) => {
+      const sx = W / 2 + (E.spec.x - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z;
+      return [sx - h, sy - h, sx + h, sy + h];
+    });
+  };
+  ov = createOverlays(beats, warn, faceRects);
   var gt = gait({ kind: "walk", period: 1, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
   var swingArm = (a) => {
     const r = a * Math.PI / 180;
@@ -2874,7 +2905,15 @@
       st = E.a.state(t, tq, base);
       E.a.fig.draw(st);
     }
-    for (const b of bg) b.draw(t, tq);
+    const tight = c.z >= 1.6;
+    for (const b of bg) {
+      if (tight) {
+        b.g.setAttribute("opacity", "0");
+        continue;
+      }
+      b.g.setAttribute("opacity", "1");
+      b.draw(t, tq);
+    }
     if (tq !== lastTq) {
       lastTq = tq;
     }

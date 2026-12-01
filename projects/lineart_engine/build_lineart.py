@@ -121,6 +121,7 @@ for k, sc in enumerate(order):
     for b in spec.get('beats', []):
         ta = resolve(b['at'], sc); bb = {kk: vv for kk, vv in b.items() if kk not in ('at', 'until')}
         bb['t'] = rel(ta, sc); bb['until'] = until_of(b, sc, ta)
+        for kk in [k2 for k2 in bb if k2.endswith('At') and isinstance(bb[k2], (dict, int, float))]: bb[kk] = R(bb[kk])
         for it in bb.get('items', []) if isinstance(bb.get('items'), list) else []:
             if isinstance(it, dict) and 'at' in it: it['t'] = R(it.pop('at'))
         for it in bb.get('pins', []) if isinstance(bb.get('pins'), list) else []:

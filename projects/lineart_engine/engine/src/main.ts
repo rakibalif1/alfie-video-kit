@@ -63,7 +63,7 @@ loc.sortables.forEach((s) => bg.push({ draw() {}, y: s.y, g: s.g }));
 
 // ---------------------------------------------------------------- overlays, captions, badge
 const beats: Beat[] = (D.beats || []).map((b: any) => ({ ...b, until: b.until ?? 1e9 }));
-const ov = createOverlays(beats, warn);
+let ov: any;
 const tagOf = (l: Line) => ({ name: l.name || 'NARRATOR', col: TAGS[l.speaker || 'narrator'] || '#8a8f98' });
 interface Chunk { t0: number; t1: number; words: any[]; line: Line }
 const chunks: Chunk[] = [];
@@ -110,15 +110,15 @@ const visible = Object.values(cast).filter((c) => !c.spec.hide);
 const camTarget = (k: CamKey): { cx: number; cy: number; z: number } => {
   const on = k.on && cast[k.on] ? cast[k.on] : null;
   if (typeof k.on === 'object' && k.on) { const o: any = k.on; return { cx: o.x, cy: o.y, z: o.z ?? 2.5 }; }
-  if (k.shot === 'wide' || visible.length === 0) return { cx: 480, cy: 270, z: 1 };
+  if (k.shot === 'wide' || visible.length === 0) return { cx: 480, cy: 270, z: D.wideZoom ?? 0.9 };
   const xs = visible.map((c) => c.spec.x); const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
-  if (k.shot === 'medium' || (!on && k.shot !== 'wide')) return { cx: mid, cy: 296, z: clamp(W * 0.8 / (span + 220), 1.08, 1.32) };
+  if (k.shot === 'medium' || (!on && k.shot !== 'wide')) return { cx: mid, cy: 292, z: clamp(W * 0.8 / (span + 220), 1.0, 1.06) };
   const dir = on!.base.dir;
-  if (k.shot === 'single') return { cx: on!.spec.x + dir * 24, cy: 312, z: 1.95 };
+  if (k.shot === 'single') return { cx: on!.spec.x + dir * 24, cy: 318, z: 1.8 };
   if (k.shot === 'ots') { const partner = visible.find((c) => c !== on); const px = partner ? partner.spec.x : on!.spec.x; return { cx: (on!.spec.x * 0.4 + px * 0.6), cy: headY(on!) + 30, z: 2.7 }; }
   return { cx: on!.spec.x + dir * 6, cy: headY(on!) + 22, z: D.closeZoom ?? 3.5 };    // close
 };
-const camKeys: CamKey[] = (D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts)) as CamKey[];
+const camKeys: CamKey[] = (D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false)) as CamKey[];
 camKeys.sort((a, b) => a.t - b.t);
 (window as any).__CAMERA = camKeys;
 const camAt = (t: number) => {
@@ -127,9 +127,19 @@ const camAt = (t: number) => {
   let { cx, cy, z } = tg;
   if (k.move === 'pan' && i > 0) { const pv = camTarget(camKeys[i - 1]); const e = ease(clamp((t - k.t) / 0.9, 0, 1)); cx = lerp(pv.cx, cx, e); cy = lerp(pv.cy, cy, e); z = lerp(pv.z, z, e); }
   const dr = (k as any).drift as number[] | undefined;
-  if (dr) { cx += dr[0] * u; cy += dr[1] * u; z *= 1 + dr[2] * u; } else if (k.move === 'push') z *= 1 + 0.05 * u; else if ((k.move as string) === 'pull') z *= 1 - 0.04 * u; else if ((k.move as string) === 'crane') { cy -= 30 * u; z *= 1 - 0.03 * u; }
+  if (dr) { cx += dr[0] * u; cy += dr[1] * u; z *= 1 + dr[2] * u; }
+  else if (k.move === 'push') z *= 1 + 0.06 * u;
+  else if ((k.move as string) === 'pull') z *= 1 - 0.04 * u;
+  else if ((k.move as string) === 'crane') { cy -= 30 * u; z *= 1 - 0.03 * u; }
+  else if ((k.move as string) !== 'static') z *= 1 + 0.035 * u;                    // every shot gets a subtle slow push-in
+  const tt = t;                                                                    // tiny handheld drift so the frame never freezes
+  cx += Math.sin(tt * 0.55) * 1.6 / z; cy += Math.cos(tt * 0.41) * 1.1 / z;
   return { cx, cy, z, shot: k.shot };
 };
+
+// overlays avoid the faces of the cast (screen rects at time t) as well as each other's text and the caption band
+const faceRects = (t: number): number[][] => { const c = camAt(t); return visible.map((E) => { const sx = W / 2 + (E.spec.x - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z; return [sx - h, sy - h, sx + h, sy + h]; }); };
+ov = createOverlays(beats, warn, faceRects);
 
 // ---------------------------------------------------------------- the frame function
 const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
@@ -164,7 +174,8 @@ let lastTq = -1;
     }
     st = E.a.state(t, tq, base); E.a.fig.draw(st);
   }
-  for (const b of bg) b.draw(t, tq);
+  const tight = c.z >= 1.6;                                   // single / ots / close: background folk are culled so nobody huge blocks a speaker
+  for (const b of bg) { if (tight) { b.g.setAttribute('opacity', '0'); continue; } b.g.setAttribute('opacity', '1'); b.draw(t, tq); }
   if (tq !== lastTq) { lastTq = tq; }
   ov.update(t); setCaption(t);
   fade.setAttribute('opacity', f(Math.max(D.fadeIn === false ? 0 : 1 - t / 0.35, D.fadeOut === false ? 0 : (t - (D.dur - 0.35)) / 0.35, 0)));

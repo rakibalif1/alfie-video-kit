@@ -150,10 +150,10 @@ export class Actor {
     const e = this.exprAt(tq);
     const [lx, ly] = this.lookAt(tq);
     const trem = this.tremAt(tq);
-    const breathe = Math.sin(tq * 2 * Math.PI * 0.27 + hash(this.key) % 5);
+    const ph = hash(this.key) % 5; const breathe = Math.sin(tq * 2 * Math.PI * 0.27 + ph) * 1.6; const bob = Math.sin(tq * 2 * Math.PI * 0.62 + ph * 1.7) * 0.28 + Math.sin(tq * 2 * Math.PI * 0.23 + ph) * 0.2;
     const tw = Math.sin(tq * 41) * 0.7 * trem;
     return {
-      ...base, expr: e, tilt: this.sp.tilt.x, nod: this.sp.nod.x * 0.5, lookX: lx, lookY: ly,
+      ...base, expr: e, tilt: this.sp.tilt.x, nod: this.sp.nod.x * 0.5 + bob, lookX: lx, lookY: ly,
       sway: this.sp.sway.x, lean: p.lean, shLift: this.sp.lift.x, breathe, trem,
       near: [this.sp.nx.x + tw, this.sp.ny.x], far: [this.sp.fx.x, this.sp.fy.x], nearHand: p.nh, farHand: p.fh,
       mouth: m.shape, mouthOpen: m.energy, blink: this.blinkAt(tq),
@@ -237,8 +237,9 @@ export function addGesture(A: Actor, name: string, at: number) {
 
 // ---------------------------------------------------------------- shot planner (auto director) --------------------
 export interface CamKey { t: number; shot: 'wide' | 'medium' | 'single' | 'close'; on: string | null; move: 'cut' | 'push' | 'pan' }
-export function planCamera(lines: Line[], cast: string[], dur: number, acts: Act[]): CamKey[] {
-  const out: CamKey[] = [{ t: 0, shot: 'wide', on: null, move: 'push' }];
+export function planCamera(lines: Line[], cast: string[], dur: number, acts: Act[], establish = true): CamKey[] {
+  // the default shot is the medium two-shot; a wide is only used to establish a new location (first ~2 s)
+  const out: CamKey[] = [{ t: 0, shot: establish ? 'wide' : 'medium', on: null, move: 'push' }];
   const hosts = cast.filter((k) => k === 'alif' || k === 'sam');
   const partner = (k: string) => cast.find((c) => c !== k) || k;
   let lastCut = 0, closeRun = 0;
@@ -253,8 +254,9 @@ export function planCamera(lines: Line[], cast: string[], dur: number, acts: Act
     const strong = STRONG.has(l.emotion);
     const len = l.end - l.start;
     if (!sk) {
+      if (establish && out.length === 1 && l.end > 2.6) push(2.0, 'medium', null, 'pan');
       // narrator: establish or two-shot
-      if (l.start > 2.5) push(l.start, 'medium', null, 'pan');
+      if (l.start > 1.8 || !establish) push(Math.max(l.start, establish ? 2.0 : 0), 'medium', null, 'pan');
       continue;
     }
     if (strong && closeRun < 2) {

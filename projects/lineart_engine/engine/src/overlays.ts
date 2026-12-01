@@ -52,13 +52,15 @@ function build(b: Beat): Item {
     const size = b.size ?? 24; const lines = wrapText(b.text || '', b.wrap ?? Math.max(14, Math.floor((b.w ?? 300) / (size * 0.52))));
     const subSize = b.subSize ?? size * 1.5; const hasSub = !!b.sub;
     const contentH = lines.length * size * 1.22 + (hasSub ? subSize * 1.35 : 0);
-    const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0)); const h = b.h ?? contentH + 34;
+    const markW = b.mark ? 44 : 0; const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0)) + markW; const h = b.h ?? contentH + 34;
     paper(inner, w, h, seed, col);
     const cl = clipRev(inner, w, h);
     lines.forEach((l, i) => text(cl.c, l, 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size));
     if (hasSub) { const sy = -contentH / 2 + lines.length * size * 1.22 + subSize * 0.95; text(cl.c, b.sub, 0, sy, subSize, b.subColor || '#d4552b'); squig(cl.c, -tw(b.sub, subSize) / 2, tw(b.sub, subSize) / 2, sy + 7, b.subColor || '#d4552b'); }
+    let markRun: any = null;
+    if (b.mark) { const mk = b.mark === 'cross' ? cross(inner, w / 2 - 28, 0, 1.6) : tick(inner, w / 2 - 28, 0, 1.6); markRun = drawn(mk); }
     at(X, Y, w, h);
-    upd = (t) => { cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9))); if (b.shake) { const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t)); setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a); } else setT(inner, 0, Math.sin(t * 1.3 + seed) * 1.2, Math.sin(t * 0.9 + seed) * 0.4); };
+    upd = (t) => { if (markRun) markRun(easeOut(prog(t, b.markAt ?? b.t + 1.2, 0.4))); cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9))); if (b.shake) { const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t)); setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a); } else setT(inner, 0, Math.sin(t * 1.3 + seed) * 1.2, Math.sin(t * 0.9 + seed) * 0.4); };
   } else if (T === 'note') {
     const size = b.size ?? 19; const lines = wrapText(b.text || '', b.wrap ?? 16); const w = b.w ?? Math.max(120, Math.max(...lines.map((l) => tw(l, size))) + 36), h = b.h ?? lines.length * size * 1.25 + 30;
     paper(inner, w, h, seed, '#fff1a8'); const cl = clipRev(inner, w, h); lines.forEach((l, i) => text(cl.c, l, 0, -h / 2 + 26 + i * size * 1.25, size));
@@ -86,7 +88,7 @@ function build(b: Beat): Item {
     const size = b.size ?? 34, w = (b.text || 'STAMP').length * size * 0.56 + 36, h = size * 1.5; const c = b.color || '#c4574f'; isText = false;
     if (b.round) { const r = Math.max(w, h) * 0.5; el('circle', { r, fill: 'none', stroke: c, 'stroke-width': 4 }, inner); el('circle', { r: r - 7, fill: 'none', stroke: c, 'stroke-width': 1.4 }, inner); } else { el('path', { d: wob(w, h, seed, 1.2), fill: 'rgba(255,255,255,0.0)', stroke: c, 'stroke-width': 4 }, inner); el('path', { d: wob(w - 10, h - 10, seed + 1, 1), fill: 'none', stroke: c, 'stroke-width': 1.2 }, inner); }
     text(inner, b.text, 0, size * 0.36, size, c, 'middle', { 'letter-spacing': size * 0.06 }); at(X, Y, w, h);
-    upd = (t) => { const u = prog(t, b.t, 0.28); const s = lerp(2.6, 1, Math.min(1, u)) + Math.max(0, Math.sin(u * Math.PI * 3)) * 0.0; setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s); };
+    upd = (t) => { const u = prog(t, b.t, 0.28); const s = lerp(1.4, 1, easeOut(Math.min(1, u))); setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s); };
   } else if (T === 'number') {
     const size = b.size ?? 96; const from = b.from ?? 0, to = b.to ?? 0, dec = b.dec ?? 0; const n = text(inner, '', 0, 0, size, b.color || '#d4552b', 'middle', { stroke: INK, 'stroke-width': 1.2, 'paint-order': 'stroke' });
     const w = tw(`${b.prefix || ''}${to.toFixed(dec)}${b.suffix || ''}`, size) + 30, h = size * 1.3; if (b.label) text(inner, b.label, 0, size * 0.62, size * 0.28);
@@ -100,7 +102,7 @@ function build(b: Beat): Item {
     rect = [Math.min(X, x2) - 6, Math.min(Y, y2) - 6, Math.max(X, x2) + 6, Math.max(Y, y2) + 6];
     upd = (t) => { run(easeOut(prog(t, b.t, b.dur ?? 0.6))); head.setAttribute('opacity', f(prog(t, b.t + 0.45, 0.15))); };
   } else if (T === 'tick' || T === 'cross') {
-    isText = false; const s = (b.size ?? 60) / 12; const m = T === 'tick' ? tick(inner, 0, 0, s) : cross(inner, 0, 0, s); const run = drawn(m); at(X, Y, 12 * s, 12 * s); upd = (t) => run(easeOut(prog(t, b.t, 0.4)));
+    isText = false; const s = (b.size ?? 60) / 12; el('circle', { r: 7.5 * s, fill: '#fffbec', stroke: INK, 'stroke-width': 1.2 }, inner); const m = T === 'tick' ? tick(inner, 0, 0, s) : cross(inner, 0, 0, s); const run = drawn(m); at(X, Y, 12 * s, 12 * s); upd = (t) => run(easeOut(prog(t, b.t, 0.4)));
   } else if (T === 'tag') {
     const size = b.size ?? 15, w = tw(b.text, size) + 24, h = size * 1.8; el('path', { d: wob(w, h, seed, 1), fill: b.color || '#fff1a8', stroke: INK, 'stroke-width': 1.1 }, inner); text(inner, b.text, 0, size * 0.35, size); at(X, Y, w, h); upd = (t) => setT(inner, 0, 0, b.rot ?? 1);
   } else if (T === 'banner') {
@@ -145,12 +147,14 @@ function build(b: Beat): Item {
 // ---------------------------------------------------------------- layout: stamps never over text; cards never on each other; nothing in the caption band
 const hit = (a: number[], r: number[], m = 14) => a[0] < r[2] + m && a[2] > r[0] - m && a[1] < r[3] + m && a[3] > r[1] - m;
 export const CAP_BAND = [0, 452, W, H];
-export function layout(items: Item[], warn: (s: string) => void) {
+export function layout(items: Item[], warn: (s: string) => void, faces: (t: number) => number[][] = () => []) {
   const placed: Item[] = [];
   for (const it of items) {
     const w = it.rect[2] - it.rect[0], h = it.rect[3] - it.rect[1];
     const others = placed.filter((o) => o.t0 < it.t1 && it.t0 < o.t1 && (it.b.type === 'stamp' || it.b.type === 'tick' || it.b.type === 'cross' ? true : o.text && it.text));
-    const bad = (rc: number[]) => others.some((o) => hit(rc, o.rect)) || (it.b.type !== 'arrow' && rc[3] > CAP_BAND[1] && it.b.type !== 'doc') || rc[0] < 4 || rc[2] > W - 4 || rc[1] < 4;
+    const inflate = it.b.type === 'stamp' ? Math.max(w, h) * 0.2 : 0;
+    const bad = (rc0: number[]) => { const rc = [rc0[0] - inflate, rc0[1] - inflate, rc0[2] + inflate, rc0[3] + inflate]; return badRc(rc); };
+    const badRc = (rc: number[]) => others.some((o) => hit(rc, o.rect)) || (it.b.type !== 'arrow' && (() => { const tEnd = Math.min(it.t1, it.t0 + 8); for (let tt = it.t0; tt <= tEnd; tt += 0.5) for (const fr of faces(tt)) if (hit(rc, fr, 10)) return true; return false; })()) || (it.b.type !== 'arrow' && rc[3] > CAP_BAND[1] && it.b.type !== 'doc') || rc[0] < 10 || rc[2] > W - 10 || rc[1] < 10;
     if (it.b.type !== 'arrow' && it.b.type !== 'doc' && !it.b.pin && bad(it.rect)) {
       let done = false;
       for (let r = 12; r <= 360 && !done; r += 12) for (let a = 0; a < 16 && !done; a++) {
@@ -168,8 +172,8 @@ function shift(it: Item, dx: number, dy: number) {
   (it as any).shifted = true;
 }
 
-export function createOverlays(beats: Beat[], warn: (s: string) => void) {
-  const items = beats.map((b) => build(b)); layout(items, warn);
+export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: (t: number) => number[][] = () => []) {
+  const items = beats.map((b) => build(b)); layout(items, warn, faces);
   const tl = gsap.timeline({ paused: true });
   for (const it of items) {
     const T = it.b.type;

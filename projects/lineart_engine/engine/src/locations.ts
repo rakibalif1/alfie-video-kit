@@ -9,7 +9,7 @@ import * as P from './props';
 import { label, box, rectD, Prop } from './props';
 import type { BgSpec, Lane } from './extras';
 
-export const HERO_Y = 468, HERO_S = 2.3;
+export const HERO_Y = 468, HERO_S = 2.55;
 export interface Loc {
   name: string; stub: boolean; lanes: Record<string, Lane>; horizon: number; crowd: BgSpec[]; props: Prop[];
   ambience: string; gagSlots: Record<string, any>; sortables: Array<{ g: any; y: number }>; sitY?: number; tod?: string;
@@ -94,8 +94,8 @@ function campus(o: Opts): Loc {
   pen(g, PS * 1.2).setAttribute('d', `M-4 ${S0} L${W + 4} ${S0} M-4 ${S1} L${W + 4} ${S1}`);
   tufts(g, R, S1 + 6, H, 190, [380, 700]);
   const b = L.bg, T = 186;
-  P.bricks(b, -4, 646, T, BASE, '#c2705a', R);
-  box(b, -8, T - 12, 650, T - 7, '#e6dfd0', 0.3);
+  P.bricks(b, -70, 646, T, BASE, '#c2705a', R);
+  box(b, -74, T - 12, 650, T - 7, '#e6dfd0', 0.3);
   for (let r = 0; r < 3; r++) for (let c = 0; c < 15; c++) { const cx = 22 + c * 42; if (cx > 395 && cx < 470 && r === 2) continue; if (cx > 105 && cx < 200) continue; P.windowP(b, cx, T + 12 + r * 30, 21, r === 2 ? 15 : 17); }
   pen(b, PS).setAttribute('d', `M-4 ${T + 33} L646 ${T + 33} M-4 ${T + 63} L646 ${T + 63}`);
   const ex = 432; box(b, ex - 44, BASE - 44, ex + 44, BASE - 40, '#e6dfd0', 0.3); box(b, ex - 32, BASE - 38, ex + 32, BASE, '#b8d0df', 0.5);
@@ -105,8 +105,8 @@ function campus(o: Opts): Loc {
   const cap = shape(b, PS); setD(cap, `M${tx - tw / 2 - 2} ${tT - 5} L${tx} ${tT - 40} L${tx + tw / 2 + 2} ${tT - 5}Z`); wash(cap, '#8fa59c', 0.45);
   props.push(P.clock(b, tx, tT + 22, 17));
   P.windowP(b, tx, tT + 52, 14, 24, 1, 3);
-  const lx0 = 648, T2 = 214; const lib = shape(b, PS); setD(lib, rectD(lx0, T2 - 5, W + 4, BASE)); wash(lib, '#bcd6e4', 0.5);
-  d = ''; for (let x = lx0 + 40; x < W; x += 40) d += `M${x} ${T2 - 5} L${x} ${BASE} `; for (let y = T2 + 14; y < BASE; y += 14) d += `M${lx0} ${y} L${W + 4} ${y} `; pen(b, PD * 1.1).setAttribute('d', d);
+  const lx0 = 648, T2 = 214; const lib = shape(b, PS); setD(lib, rectD(lx0, T2 - 5, W + 90, BASE)); wash(lib, '#bcd6e4', 0.5);
+  d = ''; for (let x = lx0 + 40; x < W + 90; x += 40) d += `M${x} ${T2 - 5} L${x} ${BASE} `; for (let y = T2 + 14; y < BASE; y += 14) d += `M${lx0} ${y} L${W + 90} ${y} `; pen(b, PD * 1.1).setAttribute('d', d);
   box(b, lx0 + 96, T2 + 10, lx0 + 204, T2 + 30, '#e6dfd0', 0.25); label(b, 'LIBRARY', lx0 + 150, T2 + 25, 14);
   d = `M-4 ${BASE + 1}`; for (let x = -4; x < W + 8; x += 14) d += ` q7 ${-11 - R(0, 4)} 14 0`;
   const hedge = shape(b, PS); setD(hedge, d + ` L${W + 8} ${BASE + 14} L-4 ${BASE + 14}Z`); wash(hedge, '#8db279', 0.5);
@@ -201,7 +201,7 @@ function highStreet(o: Opts): Loc {
   pen(g, PS * 1.2).setAttribute('d', `M-4 372 L${W + 4} 372 M-4 436 L${W + 4} 436`);
   box(g, -4, 436, W + 4, H + 300, '#e6dfd0', 0.35);                                                      // near pavement (cast stand here)
   let sl = ''; for (let x = 0; x < W + 60; x += 70) sl += `M${x} 436 l-10 120 `; pen(g, PD * 0.6).setAttribute('d', sl);
-  const shops = [{ x0: -10, x1: 230, col: '#c2705a', name: 'BOOKS & BEANS', aw: '#4c7399' }, { x0: 230, x1: 470, col: '#8fa59c', name: 'UMBRELLAS', aw: '#c4574f' }, { x0: 470, x1: 720, col: '#d9b27a', name: 'CHIP SHOP', aw: '#e0a43e' }, { x0: 720, x1: 980, col: '#9aa7c0', name: 'PHONE FIX', aw: '#6f9a8e' }];
+  const shops = [{ x0: -80, x1: 230, col: '#c2705a', name: 'BOOKS & BEANS', aw: '#4c7399' }, { x0: 230, x1: 470, col: '#8fa59c', name: 'UMBRELLAS', aw: '#c4574f' }, { x0: 470, x1: 720, col: '#d9b27a', name: 'CHIP SHOP', aw: '#e0a43e' }, { x0: 720, x1: 1060, col: '#9aa7c0', name: 'PHONE FIX', aw: '#6f9a8e' }];
   shops.forEach((s, i) => {
     const top = 120 + (i % 2) * 14; P.bricks(L.bg, s.x0, s.x1, top, 296, s.col, R); box(L.bg, s.x0 - 4, top - 8, s.x1 + 4, top, '#e6dfd0', 0.3);
     for (let k = 0; k < 3; k++) P.windowP(L.bg, s.x0 + 40 + k * ((s.x1 - s.x0 - 80) / 2), top + 18, 24, 26);
@@ -244,7 +244,7 @@ function stubBuilder(name: string, d: StubDef) {
       if (ft === 'laptop') { const lp = shape(g, PS); setD(lp, 'M640 262 L700 262 L706 226 L646 226Z'); wash(lp, '#9db7d8', 0.8); box(g, 636, 262, 712, 266, '#8a8f98', 0.7); }
       if (ft === 'lamp') { pen(g, PS * 1.3).setAttribute('d', 'M780 262 L780 228 L800 214'); const sh = paint(g, '#e0a43e', PS); setD(sh, 'M794 210 L812 218 L806 230 L788 222Z'); }
       if (ft === 'shelter') { box(g, 140, 150, 460, 160, '#8a8f98', 0.5); pen(g, PS * 1.6).setAttribute('d', 'M150 160 L150 380 M450 160 L450 380'); box(g, 150, 160, 450, 290, '#b8d0df', 0.3); box(g, 160, 330, 440, 340, '#c9a77c', 0.5); box(g, 560, 120, 600, 380, '#c4574f', 0.7); label(g, 'BUS STOP', 580, 100, 9); }
-      if (ft === 'houses') { for (let i = 0; i < 4; i++) { const x0 = i * 250 - 10; P.bricks(g, x0, x0 + 240, 110, 300, ['#c2705a', '#b9644f', '#d29a7a', '#a8624f'][i], R); P.windowP(g, x0 + 60, 140, 28, 34); P.windowP(g, x0 + 180, 140, 28, 34); P.doorP(g, x0 + 120, 300, 36, 70, ['#4c7399', '#c4574f', '#6f9a8e', '#e0a43e'][i]); P.windowP(g, x0 + 60, 230, 28, 36); P.windowP(g, x0 + 180, 230, 28, 36); } }
+      if (ft === 'houses') { for (let i = -1; i < 5; i++) { const x0 = i * 250 - 10; P.bricks(g, x0, x0 + 240, 110, 300, ['#c2705a', '#b9644f', '#d29a7a', '#a8624f', '#c2705a', '#b9644f'][i + 1], R); P.windowP(g, x0 + 60, 140, 28, 34); P.windowP(g, x0 + 180, 140, 28, 34); P.doorP(g, x0 + 120, 300, 36, 70, ['#4c7399', '#c4574f', '#6f9a8e', '#e0a43e', '#4c7399', '#c4574f'][i + 1]); P.windowP(g, x0 + 60, 230, 28, 36); P.windowP(g, x0 + 180, 230, 28, 36); } }
       if (ft === 'doorstep') { P.bricks(g, -4, W + 4, 60, 300, '#c2705a', R); P.doorP(g, 480, 330, 130, 250, '#4c7399'); box(g, 420, 330, 540, 344, '#e6dfd0', 0.3); const pb = paint(g, '#c4574f', PS); setD(pb, rectD(740, 250, 780, 340)); wash(pb, '#c4574f', 0.8); pen(g, PS).setAttribute('d', 'M748 275 l24 0'); box(g, 440, 340, 520, 352, '#b99f84', 0.5); label(g, 'Welcome (probably)', 480, 349, 6, 700); }
       if (ft === 'banners') { ['#4c7399', '#e6853a', '#6f9a8e', '#c4574f'].forEach((c, i) => { const bn = paint(g, c, PS); setD(bn, `M${100 + i * 220} 20 l80 0 l0 120 l-40 -16 l-40 16Z`); wash(bn, c, 0.7); label(g, ['CAREERS', 'JOBS', 'PLACEMENTS', 'HIRING'][i], 140 + i * 220, 70, 11, 700, '#fff'); }); }
       if (ft === 'stalls') { [160, 480, 800].forEach((x, i) => { box(g, x - 90, 250, x + 90, 340, ['#e0a43e', '#6f9a8e', '#7a6aa8'][i], 0.6, PS * 1.2); box(g, x - 100, 228, x + 100, 250, ['#c4574f', '#4c7399', '#e6853a'][i], 0.7); label(g, ['CAREERS', 'FREE PENS', 'GRAD JOBS'][i], x, 244, 11, 700); }); }
