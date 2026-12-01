@@ -141,7 +141,7 @@
   };
 
   FX.spin = (e, u, t, Pc, b) => {
-    if (e.en) { const q = eo3(u), k = cl(u / 0.5); Pc.root.position.x = b.x - e.dir * 3.2 * (1 - q); Pc.root.rotation.y = b.ry + 6 * PI * (1 - q) * (1 - q); Pc.root.scale.setScalar(b.s * (0.25 + 0.75 * eo3(k)));
+    if (e.en) { const q = eo3(u), k = cl(u / 0.5); Pc.root.position.x = b.x - e.dir * e.D * (1 - q); Pc.root.rotation.y = b.ry + 6 * PI * (1 - q) * (1 - q); Pc.root.scale.setScalar(b.s * (0.25 + 0.75 * eo3(k)));
       Pc.root.position.y = 0.3 * Math.max(0, SN(cl((u - 0.84) / 0.16) * PI)); const sp = 1 - sm3(0.7, 0.95, u); Pc.arms.forEach((A) => { if (free(Pc, A)) { A.sh.rotation.z = A.s * 1.35 * sp; A.sh.rotation.x = 0; A.el.rotation.x = -0.1; } }); legsSet(Pc, -0.25 * sp, 0.5 * sp, 0.3 * sp); Pc.head.rotation.z = (1 - sm3(0.8, 1, u)) * 0.05 + Math.max(0, SN(t * 5)) * 0.0; return 1 - sm3(0.9, 1, u) * 0.0; }
     const k = u * u, sc = 1 - sm3(0.55, 1, u); Pc.root.rotation.y = b.ry + 10 * PI * k; Pc.root.scale.setScalar(b.s * Math.max(0.02, sc)); Pc.root.position.y = 0.5 * SN(u * PI) * (1 - u); Pc.root.position.x = b.x + e.dir * 1.8 * u * u; Pc.root.visible = u < 0.98;
     Pc.arms.forEach((A) => { if (free(Pc, A)) { A.sh.rotation.z = A.s * 1.3 * sm3(0, 0.3, u); A.sh.rotation.x = 0; } }); return 1;
@@ -211,22 +211,24 @@
     const k = b.key, Pc = CHARS[k]; if (!Pc) return; hook();
     if (!REG[k]) { delete HIDE[k]; REG[k] = { ev: [], b: { x: Pc.root.position.x, z: Pc.root.position.z, ry: Pc.root.rotation.y, s: Pc.root.scale.x }, ch: rig(Pc) }; }
     const R = REG[k], en = type === 'enter', how = en ? (ALIAS_EN[b.how] || 'pop') : (ALIAS_EX[b.how] || 'walk'), fx = how === 'balloon' ? 'balloon' : how;
-    const d = b.d || (en ? DEF[how][0] : (how === 'balloon' ? 2.8 : DEF[how][1])); let t0;
+    const base = R.b, side = b.from || b.to || (en ? 'left' : 'right'), dir = en ? (side === 'left' ? 1 : -1) : (side === 'left' ? -1 : 1);   // dir = direction of travel (+1 = towards +x)
+    const EDGE = 9.2, Dside = b.D || Math.max(3.5, (en === (dir > 0)) ? base.x + EDGE : EDGE - base.x);                                      // travel to just beyond the screen edge
+    const hopN = b.n || Math.max(3, Math.min(7, Math.round(Dside / 1.6)));
+    const d = b.d || (how === 'walk' ? Math.max(2, Math.min(4.6, Dside / 2.7)) : how === 'hop' ? hopN * 0.62 : (en ? DEF[how][0] : (how === 'balloon' ? 2.8 : DEF[how][1]))); let t0;
     if (b.at !== undefined) t0 = b.at; else if (b.l !== undefined && LINES[b.l]) { const ln = LINES[b.l]; t0 = en ? ln.start - d - 0.1 : ln.start + ln.dur + 0.35; } else t0 = 0;
     t0 += b.dt || 0; if (t0 < 0) t0 = 0;
-    const base = R.b, side = b.from || b.to || (en ? 'left' : 'right'), dir = en ? (side === 'left' ? 1 : -1) : (side === 'left' ? -1 : 1);   // dir = direction of travel (+1 = towards +x)
-    const e = { type, en, how, fx, t0, d, dir, k, D: b.D || 5.5, sc: 1.3, uf: 0.36, H: 9 };
-    if (how === 'walk') { e.D = b.D || (en ? 5.5 : 6.5); e.sc = Math.max(1, Math.min(1.9, (e.D / (0.9 * d)) / 1.55)); }
-    if (how === 'hop') { e.n = b.n || 3; e.D = b.D || 4.5; e.amp = b.amp || 0.9; for (let i = 0; i < e.n; i++) snd('boing', t0 + d * (i + (en ? 1 : 0.5)) / e.n, 0.55); }
+    const e = { type, en, how, fx, t0, d, dir, k, D: Dside, sc: 1.3, uf: 0.36, H: 9 };
+    if (how === 'walk') e.sc = Math.max(1, Math.min(1.9, (e.D / (0.9 * d)) / 1.55));
+    if (how === 'hop') { e.n = hopN; e.amp = b.amp || 0.9; for (let i = 0; i < e.n; i++) snd('boing', t0 + d * (i + (en ? 1 : 0.5)) / e.n, 0.55); }
     const gx = base.x, gz = base.z, ch = 1.1 * base.s;
     const S = (n, f, v) => snd(n, t0 + f * d, v);
     if (en) {
       if (how === 'pop') { poof(k, t0 + 0.02, gx + (b.cover === 'crate' ? -1.15 : 0), ch, gz + 0.25, 1); S('poof', 0.02, 0.8); }
       if (how === 'drop') { e.H = b.H || 9; dustRing(k, t0 + e.uf * d, gx, gz, 1.2); S('whoosh', 0, 0.5); S('thud', e.uf, 0.9); }
-      if (how === 'rocket') { e.uf = 0.72; e.H = 7.5; const X0 = 7, p = (u) => { const q = sm3(0, 0.72, u); return [gx - dir * X0 * (1 - q), 7.5 * Math.pow(1 - q, 1.4)]; }; e.path = p;
+      if (how === 'rocket') { e.uf = 0.72; e.H = 7.5; const X0 = Math.min(Dside, 12), p = (u) => { const q = sm3(0, 0.72, u); return [gx - dir * X0 * (1 - q), 7.5 * Math.pow(1 - q, 1.4)]; }; e.path = p;
         for (let i = 0; i < 12; i++) { const uu = 0.04 + i * 0.058, q = p(uu); spark(k, t0 + uu * d, q[0], q[1] + 0.8, gz, i % 3 === 0); }
         dustRing(k, t0 + 0.72 * d, gx, gz, 1.2); S('whoosh', 0.02, 0.6); S('thud', 0.72, 0.9); }
-      if (how === 'spin') { S('whoosh', 0, 0.45); for (let i = 0; i < 3; i++) dustRing(k, t0 + (0.1 + i * 0.22) * d, gx - dir * 3.2 * (1 - eo3(0.1 + i * 0.22)), gz, 0.5); for (let i = 0; i < 3; i++) P({ kind: 'orbit', who: k, t0: t0 + 0.9 * d, life: 1.1, p: [0, 0, 0], ph: i * 2.1, s0: 0.3, s1: 0.28, col: 0xffd23f, fade: 0.7 }); S('boing', 0.9, 0.4); }
+      if (how === 'spin') { S('whoosh', 0, 0.45); for (let i = 0; i < 3; i++) dustRing(k, t0 + (0.1 + i * 0.22) * d, gx - dir * Dside * (1 - eo3(0.1 + i * 0.22)), gz, 0.5); for (let i = 0; i < 3; i++) P({ kind: 'orbit', who: k, t0: t0 + 0.9 * d, life: 1.1, p: [0, 0, 0], ph: i * 2.1, s0: 0.3, s1: 0.28, col: 0xffd23f, fade: 0.7 }); S('boing', 0.9, 0.4); }
       if (how === 'dig') { const M = mkMound(gx, gz); e.mound = M; addObj({ type: 'mound', e, m: M });
         S('dig', 0.02, 0.9); dustCloud(k, t0 + 0.2 * d, gx, 0.2, gz, 6, 1.0); clumps(k, t0 + 0.3 * d, gx, 0.7, gz, 7); S('dig', 0.4, 0.8); clumps(k, t0 + 0.45 * d, gx, 1.0, gz, 9); dustCloud(k, t0 + 0.5 * d, gx, 0.6, gz, 7, 1.0); dustRing(k, t0 + 0.75 * d, gx, gz, 0.8); }
       if (b.cover) { const cr = b.cover === 'crate' ? mkCrate(gx - 1.15, gz) : mkBlanket(gx, gz); OBJS.push({ type: b.cover === 'crate' ? 'crate' : 'blanket', e, m: cr });

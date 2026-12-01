@@ -14,11 +14,11 @@ for idx, m in enumerate(man):
     t0, D = m['t0'], m['dur']; outro = n == 'outro'; lines = []
     for gi, (l, q) in enumerate(zip(ep['lines'], tl['lines'])):
         if l['scene'] == n: lines.append({'who': l['who'], 'text': l['text'], 'emo': l.get('emotion', 'calm'), 'start': round(q['start'] + OFF - t0, 2), 'dur': round(q['dur'], 2), 'scene': n, 'cues': lip.get(str(gi), [])})
-    flags = {'scene': n, 'badge': (idx >= 2 and not outro and ep.get('badge', True)), 'last': idx == len(names) - 2, 'outro': outro, 'v3': True}
+    flags = {'scene': n, 'badge': (idx >= 2 and not outro and ep.get('badge', True)), 'first': idx == 0, 'last': idx == len(names) - 2, 'outro': outro, 'v3': True}
     spec = '' if outro else open(f'{V}/specs/{n}.js').read()
     head = js('head3.html').replace('{{DUR}}', str(D)).replace('{{SCENES}}', f'      <div id="s_{n}" class="scene clip" data-start="0" data-duration="{D}" data-track-index="1"></div>')
     data = f"const SC = {json.dumps({n: {'t0': 0, 't1': D}})};\nconst LINES = {json.dumps(lines)};\nconst DUR = {D};\nconst OFF = {OFF};\nconst MONTH = {json.dumps(ep.get('month', ''))};\nconst EPCHECKS = {json.dumps(ep.get('checks', {}))};\nconst EPNEXT = {json.dumps(ep.get('next', ''))};\nconst FLAGS = {json.dumps(flags)};\nwindow.KEYMAP = {json.dumps(ep.get('keymap', {}))};\nwindow.LNAMES = {json.dumps(ep.get('lnames', {}))};\nwindow.LCOLS = {json.dumps(ep.get('lcols', {}))};\nconst OUTRO = {json.dumps(json.load(open(V + '/outro.json')) if os.path.exists(V + '/outro.json') else None)};\nwindow.KEYMAP = {json.dumps(ep.get('keymap'))};\nwindow.NAMES = {json.dumps(ep.get('names', {}))};\nwindow.COLS = {json.dumps(ep.get('cols', {}))};\n"
-    tail = "\nwindow.renderAt = (t) => { window.__timelines.main.time(t, false); draw3d(t); };\nwindow.READY = true;\n"
+    tail = "\nif (window.__finishInit) window.__finishInit();\nwindow.renderAt = (t) => { window.__timelines.main.time(t, false); draw3d(t); };\nwindow.READY = true;\n"
     page = head + data + common + spec + '\n' + js('final3.js') + tail + '\n    </script>\n  </body>\n</html>\n'
     d = f'{V}/segs3d/{n}'; os.makedirs(d + '/assets', exist_ok=True); open(d + '/index.html', 'w').write(page)
     for f in ['gsap.min.js', 'three.iife.js']: shutil.copy(f'{SRC}/{f}', f'{d}/{f}')
