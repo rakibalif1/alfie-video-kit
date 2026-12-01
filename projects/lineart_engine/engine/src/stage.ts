@@ -1,0 +1,24 @@
+// stage.ts: the one svg a scene page owns. Layer order (back to front):
+//   sky, bg (buildings, walls), ground, mid (trees, furniture), bgActors (depth-lane extras), veil (paper wash that
+//   calms the background in close-ups), fgActors (the cast), air (leaves, steam), then screen-space overlays + captions.
+import { el, W, H, PAPER } from './core';
+
+export const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', height: '100%', preserveAspectRatio: 'xMidYMid meet' });
+svg.style.color = '#1c1c1c';
+svg.style.setProperty('--k', '1');
+export const defs = el('defs', {}, svg);
+const flt = el('filter', { id: 'ink-edge', x: '-1%', y: '-1%', width: '102%', height: '102%' }, defs);
+el('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.55', numOctaves: 1, seed: 7, result: 'n' }, flt);
+el('feDisplacementMap', { in: 'SourceGraphic', in2: 'n', scale: 0.55, xChannelSelector: 'R', yChannelSelector: 'G' }, flt);
+
+export const scene = el('g', { filter: 'url(#ink-edge)' }, svg);
+export const cam = el('g', {}, scene);
+export const L: Record<string, any> = {};
+for (const k of ['sky', 'bg', 'ground', 'mid', 'bgActors', 'veil', 'fgActors', 'air']) L[k] = el('g', {}, cam);
+export const veilRect = el('rect', { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
+export const ui = el('g', {}, svg);                        // screen-space overlays (no camera)
+export const uiCards = el('g', {}, ui);
+export const uiCaps = el('g', {}, ui);
+export const fade = el('rect', { x: 0, y: 0, width: W, height: H, fill: PAPER, opacity: 0, 'pointer-events': 'none' }, svg);
+
+export function mount() { document.getElementById('stage')!.appendChild(svg); }
