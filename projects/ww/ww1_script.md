@@ -259,10 +259,10 @@ N (story): In East Africa, nobody had told the armies.
 N (story): The last German force still in the field was led by Paul von Lettow-Vorbeck. And most of his soldiers were Africans, called askari.
 N (story): The day after the armistice, they were still fighting. The news reached them only days later, under a white flag. [SOURCE: https://www.westernfrontassociation.com/world-war-i-articles/november-1918-in-east-africa/] [SOURCE: https://www.nam.ac.uk/explore/east-africa-campaign] (F7, say "days later")
 N (story): On the 25th of November 1918, two weeks after the war ended in Europe, they laid down their weapons at Abercorn, in today's Zambia. [SOURCE: same two] (F7)
-N (story): Over a thousand African soldiers. Over fifteen hundred porters. And more than eight hundred women who had walked with them. [SOURCE: https://www.westernfrontassociation.com/world-war-i-articles/november-1918-in-east-africa/] [CHECK second source for the breakdown]
-K (calm): So the first shots weren't fired in Europe. And neither were the last.
+N (story): More than a thousand African soldiers laid down their rifles that day, along with the porters and women who had walked with them. [SOURCE: https://www.westernfrontassociation.com/world-war-i-articles/november-1918-in-east-africa/] [CHECK second source for the breakdown]
+K (calm): So some of Britain's first shots were fired in Africa. And so was one of the war's last surrenders.
 N (story): Many of those askari had not been paid in cash for almost two years. [SOURCE: WFA above] [CHECK second source]
-N (story): In 1964, nearly fifty years later, West Germany finally sent their back pay. Over three hundred old soldiers came to collect it. [SOURCE: WFA above] [CHECK second source; drop if not found]
+N (story): In 1964, nearly fifty years later, West Germany reportedly sent back pay to the old soldiers who were still alive. [SOURCE: WFA above] [CHECK second source; drop if not found]
 
 BACKGROUND DETAILS:
 - A tortoise crosses the parade ground very slowly during the whole ceremony.

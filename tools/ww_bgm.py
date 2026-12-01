@@ -338,8 +338,33 @@ def s_cheer(dur=6.0):
     return (x * .6 + x2 * .5) * np.minimum(1, t / 1.2) * np.minimum(1, (dur - t) / 2.0) * 0.8
 
 
+def s_poof(dur=0.7):
+    n = int(dur * SR); t = tt(n); x = band(noise(n), 200, 2500) * np.exp(-t * 7) * 1.0 + np.sin(2 * np.pi * 70 * t) * np.exp(-t * 18) * 0.8
+    return x * np.minimum(1, t / 0.01)
+
+
+def s_dig(dur=1.2):
+    n = int(dur * SR); y = np.zeros(n); r = np.random.default_rng(21); t = 0.05
+    while t < dur - 0.2:
+        m = int(r.uniform(.12, .22) * SR); tr = tt(m); i = int(t * SR)
+        y[i:i + m] += (band(noise(m), 600, 4500) * np.sin(np.pi * np.arange(m) / m) ** 2)[:n - i] * 0.8 + np.sin(2 * np.pi * 110 * tr)[:n - i] * np.exp(-tr * 30) * 0.3 * (np.arange(m)[:n - i] < 800)
+        t += r.uniform(.28, .42)
+    return y
+
+
+def s_thud(dur=0.5):
+    n = int(dur * SR); t = tt(n); f = 55 + 60 * np.exp(-t * 25)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 11) + band(noise(n), 100, 900) * np.exp(-t * 40) * 0.4
+
+
+def s_boing(dur=0.7):
+    n = int(dur * SR); t = tt(n); f = 300 + 260 * np.sin(2 * np.pi * 6 * t) * np.exp(-t * 4) + 120 * np.exp(-t * 3)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 4.5) * np.minimum(1, t / 0.005)
+
+
 SFX = {'telegraph_morse': (s_telegraph, 6.0), 'typewriter': (s_typewriter, 2.5), 'waves_harbour': (s_waves, 30.0), 'gulls': (s_gulls, 3.0), 'ship_horn': (s_horn, 3.0),
-       'church_bells': (s_bells, 7.0), 'clock_tick': (s_clock, 20.0), 'rain_tent': (s_rain, 40.0), 'map_whoosh': (s_whoosh, 1.2), 'crowd_cheer': (s_cheer, 6.0)}
+       'church_bells': (s_bells, 7.0), 'clock_tick': (s_clock, 20.0), 'rain_tent': (s_rain, 40.0), 'map_whoosh': (s_whoosh, 1.2), 'crowd_cheer': (s_cheer, 6.0),
+       'poof': (s_poof, 0.7), 'dig': (s_dig, 1.2), 'thud': (s_thud, 0.5), 'whoosh': (s_whoosh, 1.0), 'boing': (s_boing, 0.7)}
 
 
 def render_sfx(cues, dur):
@@ -359,14 +384,58 @@ MOODS = {'hook': 'tension', 'empires': 'march', 'spark': 'march', 'stuck': 'tens
          'boats': 'bright', 'carriers': 'sad', 'turning': 'tension', 'turning_quay': 'march', 'eleven': 'sad', 'eleven_bells': 'hope', 'kept': 'sad', 'taranto': 'sad', 'cost': 'sad', 'payoff': 'anthem', 'outro': 'anthem'}
 
 
+MONTH = r'(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Apr|Aug|Sept|Sep|Oct|Nov|Dec)\b'
+YEAR = r'\b1[89]\d\d\b'
+
+
+def spec_beats(T):
+    """Real on-screen beats from specs/*.js: absolute start (line start + 0.5 offset + dt), same maths as scene3d.js buildSceneI. Returns [(scene, beat, start, end)]."""
+    tl = json.load(open(f'{V}/tl.json'))['lines']; out = []
+    for sc, (t0, t1) in T.items():
+        f = f'{V}/specs/{sc}.js'
+        if not os.path.exists(f): continue
+        L = [l for l in tl if t0 - 0.01 <= l['start'] + 0.5 < t1]
+        for m in re.finditer(r'buildSceneI\("[^"]+", (\{.*\})\);', open(f).read()):
+            for b in json.loads(m.group(1)).get('beats', []):
+                try:
+                    t = (t0 if b.get('l') is None else L[b['l']]['start'] + 0.5) + b.get('dt', 0); u = b.get('until')
+                    e = None if u is None else (t1 - 0.4 if u == 'end' else L[u]['start'] + 0.5 + L[u]['dur'] + 0.4)
+                except IndexError: continue
+                out.append((sc, b, t, e))
+    return out
+
+
+def date_cues(T):
+    """typewriter + bell only where a date card/headline/stamp/list title is really on screen (same start time as the card pop, which lands ~0.1 s after beat start)."""
+    cues = []
+    for sc, b, t, e in spec_beats(T):
+        if b.get('t') == 'card' or b.get('t') == 'head' or b.get('t') == 'stamp': txt = b.get('html') or b.get('text') or ''
+        elif b.get('t') == 'list': txt = b.get('title') or ''
+        elif b.get('t') == 'map': txt = b.get('title') or ''
+        else: continue
+        txt = re.sub(r'<[^>]+>', ' ', txt)
+        if not (re.search(YEAR, txt) or re.search(MONTH, txt)): continue
+        if b.get('t') == 'map' and not (re.search(YEAR, txt) and re.search(MONTH, txt)): continue   # maps: only full dates in the title plate
+        if e is not None and e - t < 3.0: print('WARN date card shorter than 3 s', sc, txt, round(e - t, 2))
+        cues.append(['typewriter', round(t + 0.1, 2), 0.5, 2.0])
+    cues.sort(key=lambda c: c[1]); keep = []
+    for c in cues:
+        if not keep or c[1] - keep[-1][1] >= 3.0: keep.append(c)     # no overlapping typewriters
+    return keep
+
+
+def map_cues(T):
+    """one soft whoosh at the start of every map beat (map root fades in at beat start)."""
+    seen = set(); cues = []
+    for sc, b, t, e in spec_beats(T):
+        if b.get('t') == 'map' and sc not in seen: seen.add(sc); cues.append(['map_whoosh', round(t, 2), 0.4])
+    return cues
+
+
 def write_cues():
     sc = json.load(open(f'{V}/scenes_i.json'))['SC']; T = {k: (v['t0'], v['t1']) for k, v in sc.items()}
     json.dump(MOODS, open(f'{V}/moods_bgm.json', 'w'), indent=1)
-    cues = []; tl = json.load(open(f'{V}/tl.json'))['lines']
-    for l in tl:
-        if l['who'] == 'N' and re.search(r'(January|February|March|April|May|June|July|August|September|October|November|December)\b.{0,12}19(1[4-9]|20)', l['text'][:50]):
-            cues.append(['typewriter', round(l['start'] + 0.1, 2), 0.5, 2.0])
-    cues += [['map_whoosh', round(T['empires'][0] + 1.0, 2), 0.5], ['map_whoosh', round(T['world'][0] + 0.8, 2), 0.5], ['map_whoosh', round(T['stuck'][0] + 1.5, 2), 0.4]]
+    cues = date_cues(T) + map_cues(T)
     for s in ('india_quay', 'turning_quay'):
         a, z = T[s]; cues += [['waves_harbour', a, 0.55, round(z - a, 2)], ['gulls', a + 2.0, 0.5], ['gulls', a + 14.0, 0.4]]
     cues += [['ship_horn', T['india_quay'][0] + 5.0, 0.5], ['ship_horn', T['boats'][0] + 1.0, 0.45]]
@@ -374,6 +443,10 @@ def write_cues():
     a, z = T['eleven']; cues += [['clock_tick', a + 1.0, 0.6, round(z - a - 1, 2)]]
     a, z = T['eleven_bells']; cues += [['church_bells', round(a - 1.6, 2), 0.7, round(z - a + 2.1, 2)], ['crowd_cheer', a + 1.5, 0.35, 6.0]]   # bells start 1.6 s BEFORE the cut to the city (J-cut)
     a, z = T['taranto']; cues += [['rain_tent', a, 0.5, round(z - a, 2)]]
+    for ef in (f'{V}/sfx_extra.json', '/home/user/ww1-fix/review/2_entrances_sfx.json'):   # entrance effects written by the entrances task: [[type, t, vol(, dur)], ...]
+        if os.path.exists(ef):
+            ex = json.load(open(ef)); ex = ex.get('cues', ex) if isinstance(ex, dict) else ex
+            cues += [c for c in ex if c[0] in SFX]; print('extra cues from', ef, len(ex)); break
     cues.sort(key=lambda c: c[1]); json.dump(cues, open(f'{V}/sfx_ww.json', 'w'))
     return cues
 

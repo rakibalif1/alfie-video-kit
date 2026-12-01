@@ -6,6 +6,7 @@ function buildSceneI(name, sp) {
   init3d(name, sp); const RECTS = [];
   const ov = box(c, { left: 0, top: 0, width: W, height: H, zIndex: 60 });
   (sp.beats || []).forEach((b) => { const t = (b.l === undefined ? T : st(b.l)) + (b.dt || 0), out = b.until === undefined ? undefined : (b.until === 'end' ? T + D - 0.4 : en(b.until) + 0.4), a = Object.assign({}, b, { T: t, out });
+    if (['card', 'head'].includes(b.t) && a.out !== undefined && a.out < t + 3.0) a.out = t + 3.0;   // date cards stay readable for at least 3 s
     if (['card', 'list', 'phone', 'icon'].includes(b.t)) (window.CARDS3 = window.CARDS3 || []).push({ t, out, x: (b.x || 640) + (b.w || 300) / 2 * (b.t === 'list' ? 0 : 0) });
     if (b.t === 'stamp' && a.out === undefined) a.out = t + 3.4;
     if (['card', 'list', 'phone', 'head'].includes(b.t)) { const bw = b.w || (b.t === 'phone' ? 200 : 420), bh = b.h || (b.t === 'list' ? ((b.title ? 64 : 20) + (b.items || []).length * 60 + 18) : (b.t === 'phone' ? 360 : 110)); RECTS.push({ t, out: out === undefined ? t + 6 : out, x0: b.x - bw / 2 - 10, x1: b.x + bw / 2 + 14, y0: (b.t === 'head' ? b.y : b.y - bh / 2) - 8, y1: (b.t === 'head' ? b.y + (b.size || 64) * 1.2 : b.y + bh / 2) + 12 }); }

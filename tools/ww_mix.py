@@ -2,7 +2,7 @@
 """Mix WW1 bed: music (ducked under narration) + nature ambience + sfx -> assets/music_full.wav (24 kHz mono).
 Run: /tmp/alfie-test/venv/bin/python tools/ww_mix.py [--regen]   (--regen re-renders bgm.wav and sfx_bed.wav first)
 Render pages mix  vo*1.0 + music*0.5  (render3d_scene.js), so the bed is built 2x hotter than wanted; final loudnorm -16 follows.
-Tune with env: MUS (music gain, default 1.0) AMB (0.5) SFX (1.0) THR (sidechain threshold 0.02) RATIO (9)."""
+Tune with env: MUS (music gain, default 0.5 = -6 dB vs the Dec 1 mix) AMB (0.5) SFX (1.0) THR (sidechain threshold 0.02) RATIO (9)."""
 import os, subprocess, sys, json
 import numpy as np, soundfile as sf
 V = '/home/user/ww1video'; A = V + '/assets'; HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,7 +17,7 @@ if g('BURST', '1') == '1':   # music in bursts: shape bgm.wav with the plan from
         e = np.clip(np.minimum((tt - a) / fi, (b - tt) / fo), 0, 1); env = np.maximum(env, gn * (e * e * (3 - 2 * e)))   # smoothstep fades
     sf.write(A + '/bgm_burst.wav', (bg0 * env).astype(np.float32), sr0); MUSIC = '/bgm_burst.wav'
 else: MUSIC = '/bgm.wav'
-MUS, AMB, SFXG, THR, RATIO = g('MUS', '1.0'), g('AMB', '0.5'), g('SFX', '1.0'), g('THR', '0.015'), g('RATIO', '7')
+MUS, AMB, SFXG, THR, RATIO = g('MUS', '0.5'), g('AMB', '0.5'), g('SFX', '1.0'), g('THR', '0.015'), g('RATIO', '7')
 HOT = 2.0  # compensates render volume 0.5
 fc = (f"[0:a]volume={MUS}[m];"
       f"[m][2:a]sidechaincompress=threshold={THR}:ratio={RATIO}:attack=20:release=400:makeup=1:knee=2[md];"
