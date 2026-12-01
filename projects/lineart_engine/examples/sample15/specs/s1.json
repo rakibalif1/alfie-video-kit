@@ -1,0 +1,19 @@
+{
+  "location": "campus_quad",
+  "gags": ["pigeons", "squirrel", "frisbee"],
+  "cast": [
+    {"key": "sam", "x": 330, "held": "letter", "rest": "hold"},
+    {"key": "alif", "x": 620}
+  ],
+  "acts": [
+    {"at": {"line": 0, "text": "panicking"}, "who": "sam", "expr": "worried", "dur": 2.4},
+    {"at": {"line": 2, "text": "Ask your university"}, "who": "alif", "gesture": "point"}
+  ],
+  "beats": [
+    {"at": {"line": 1, "text": "nine hundred"}, "type": "letter", "x": 760, "y": 205, "w": 230, "h": 250, "head": "CITY COUNCIL", "lines": ["COUNCIL TAX BILL", "Amount due:"], "sub": "£900", "shake": true, "until": {"line": 2, "text": "Relax"}},
+    {"at": {"line": 1, "text": "nine hundred"}, "type": "stamp", "x": 770, "y": 360, "text": "DUE NOW", "color": "#c4574f", "until": {"line": 2, "text": "Relax"}},
+    {"at": {"line": 2, "text": "exempt"}, "type": "card", "x": 700, "y": 90, "text": "FULL-TIME STUDENT", "sub": "= EXEMPT", "subColor": "#2f8f55", "until": "end"},
+    {"at": {"line": 2, "text": "exempt", "offset": 0.7}, "type": "tick", "x": 880, "y": 112, "size": 54, "until": "end"},
+    {"at": {"line": 2, "text": "Ask your university"}, "type": "note", "x": 215, "y": 140, "text": "Ask your university for a council tax letter", "until": "end"}
+  ]
+}

@@ -1,0 +1,2888 @@
+(() => {
+  var __defProp = Object.defineProperty;
+  var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+  var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
+
+  // src/core.ts
+  var NS = "http://www.w3.org/2000/svg";
+  var PAPER = "#fdfcf8";
+  var W = 960;
+  var H = 540;
+  function el(tag, attrs = {}, parent) {
+    const n = document.createElementNS(NS, tag);
+    for (const k in attrs) n.setAttribute(k, String(attrs[k]));
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  var f = (n) => (Math.round(n * 100) / 100).toString();
+  var pt = (p) => `${f(p[0])} ${f(p[1])}`;
+  function setD(n, d) {
+    if (n.__d !== d) {
+      n.setAttribute("d", d);
+      n.__d = d;
+    }
+  }
+  function setA(n, k, v) {
+    const key = "__" + k;
+    const s = String(v);
+    if (n[key] !== s) {
+      n.setAttribute(k, s);
+      n[key] = s;
+    }
+  }
+  var sw = (w) => `stroke-width:calc(var(--k,1)*var(--ps,1)*${w}px)`;
+  var pen = (parent, w = 0.8, col = "currentColor") => el("path", { fill: "none", stroke: col, style: sw(w), "stroke-linecap": "round", "stroke-linejoin": "round" }, parent);
+  var shape = (parent, w = 0.8, fill = PAPER) => el("path", { fill, stroke: "currentColor", style: sw(w), "stroke-linejoin": "round", "stroke-linecap": "round" }, parent);
+  var paint = (parent, colour, w = 0.8) => shape(parent, w, colour);
+  var blot = (parent, col = "currentColor") => el("path", { fill: col }, parent);
+  var clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  var lerp = (a, b, t) => a + (b - a) * t;
+  var smooth = (e0, e1, x) => {
+    const t = clamp((x - e0) / (e1 - e0), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  var ease = (t) => smooth(0, 1, t);
+  var easeOut = (t) => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+  var backOut = (t, s = 1.7) => {
+    t = clamp(t, 0, 1) - 1;
+    return t * t * ((s + 1) * t + s) + 1;
+  };
+  function seeded(seed = 11) {
+    let s = (seed * 9301 + 49297) % 2147483647 || 7;
+    return (a = 0, b = 1) => {
+      s = s * 16807 % 2147483647;
+      return a + (s - 1) / 2147483646 * (b - a);
+    };
+  }
+  var hash = (s) => {
+    let h = 2166136261;
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0) % 1e5;
+  };
+  var TWOS = 12;
+  var onTwos = (t) => Math.floor(t * TWOS + 1e-6) / TWOS;
+  var Spring = class {
+    constructor(k = 60, c = 9, x = 0) {
+      __publicField(this, "k", k);
+      __publicField(this, "c", c);
+      __publicField(this, "x");
+      __publicField(this, "v", 0);
+      this.x = x;
+    }
+    step(target, dt) {
+      this.v += (this.k * (target - this.x) - this.c * this.v) * dt;
+      this.x += this.v * dt;
+      return this.x;
+    }
+    reset(x) {
+      this.x = x;
+      this.v = 0;
+    }
+  };
+  function taperPath(P, w0, w1, bulge = 1) {
+    const n = P.length;
+    if (n < 2) return "";
+    const L2 = [], R2 = [];
+    for (let i = 0; i < n; i++) {
+      const a = P[Math.max(0, i - 1)], b = P[Math.min(n - 1, i + 1)];
+      let dx = b[0] - a[0], dy = b[1] - a[1];
+      const l = Math.hypot(dx, dy) || 1;
+      dx /= l;
+      dy /= l;
+      const u = i / (n - 1);
+      const w = (lerp(w0, w1, u) + Math.sin(Math.PI * u) * bulge * Math.max(w0, w1) * 0.5) / 2;
+      L2.push([P[i][0] - dy * w, P[i][1] + dx * w]);
+      R2.push([P[i][0] + dy * w, P[i][1] - dx * w]);
+    }
+    return "M" + L2.map(pt).join("L") + "L" + R2.reverse().map(pt).join("L") + "Z";
+  }
+  function quad(a, c, b, n = 8) {
+    const o = [];
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, u = 1 - t;
+      o.push([u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]]);
+    }
+    return o;
+  }
+  function limb(parent, width, w = 0.8) {
+    const g = el("g", {}, parent);
+    const fill = el("path", { fill: PAPER }, g);
+    const a = pen(g, w), b = pen(g, w);
+    const half = width / 2;
+    return {
+      g,
+      fillNode: fill,
+      draw(joints, endGap = [0.4, 0.9]) {
+        const s = joints[0], e = joints[joints.length - 1];
+        let c = [(s[0] + e[0]) / 2, (s[1] + e[1]) / 2];
+        if (joints.length === 3) {
+          const m = joints[1];
+          c = [m[0] + 0.55 * (m[0] - c[0]), m[1] + 0.55 * (m[1] - c[1])];
+        }
+        const P = quad(s, c, e, 14);
+        const side = (sg) => P.map((p, i) => {
+          const q = P[Math.min(P.length - 1, i + 1)], o = P[Math.max(0, i - 1)];
+          const dx = q[0] - o[0], dy = q[1] - o[1], l = Math.hypot(dx, dy) || 1;
+          return [p[0] - dy / l * half * sg, p[1] + dx / l * half * sg];
+        });
+        const Lf = side(1), Rt = side(-1);
+        setD(fill, "M" + Lf.map(pt).join("L") + "L" + Rt.slice().reverse().map(pt).join("L") + "Z");
+        const cut = (arr, gap) => arr.slice(0, arr.length - Math.round(gap * 2));
+        setD(a, "M" + cut(Lf, endGap[0]).map(pt).join("L"));
+        setD(b, "M" + cut(Rt, endGap[1]).map(pt).join("L"));
+      }
+    };
+  }
+  function solid(l, colour) {
+    l.fillNode.setAttribute("fill", colour);
+    return l;
+  }
+  function joint(a, b, l1, l2, bend = 1) {
+    const dx = b[0] - a[0], dy = b[1] - a[1];
+    const d = Math.min(Math.hypot(dx, dy), l1 + l2 - 0.01) || 0.01;
+    const th = Math.atan2(dy, dx);
+    const al = Math.acos(clamp((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1));
+    const c1 = [a[0] + l1 * Math.cos(th - al), a[1] + l1 * Math.sin(th - al)];
+    const c2 = [a[0] + l1 * Math.cos(th + al), a[1] + l1 * Math.sin(th + al)];
+    return (c1[0] - c2[0]) * bend > 0 ? c1 : c2;
+  }
+  function shoe(node, ankle, toe = 0) {
+    const r = toe * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
+    const S = (x, y) => [ankle[0] + x * c - y * s, ankle[1] + x * s + y * c];
+    setD(node, `M${pt(S(-1.6, -0.6))} L${pt(S(4.6, -0.2))} Q${pt(S(6.6, 0.4))} ${pt(S(5.6, 1.6))} L${pt(S(-1.4, 1.5))} Q${pt(S(-2.2, 0.5))} ${pt(S(-1.6, -0.6))}Z`);
+  }
+  var toRGB = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  var hex = (c) => "#" + c.map((v) => Math.round(clamp(v, 0, 255)).toString(16).padStart(2, "0")).join("");
+  var mixHex = (a, b, t) => {
+    const A = toRGB(a), B = toRGB(b);
+    return hex(A.map((v, i) => v + (B[i] - v) * t));
+  };
+  var wash = (n, colour, k = 0.3) => {
+    n.setAttribute("fill", mixHex(PAPER, colour, k));
+    return n;
+  };
+  var PS = 0.82;
+  var PD = 0.5;
+
+  // src/stage.ts
+  var svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", height: "100%", preserveAspectRatio: "xMidYMid meet" });
+  svg.style.color = "#1c1c1c";
+  svg.style.setProperty("--k", "1");
+  var defs = el("defs", {}, svg);
+  var flt = el("filter", { id: "ink-edge", x: "-1%", y: "-1%", width: "102%", height: "102%" }, defs);
+  el("feTurbulence", { type: "fractalNoise", baseFrequency: "0.55", numOctaves: 1, seed: 7, result: "n" }, flt);
+  el("feDisplacementMap", { in: "SourceGraphic", in2: "n", scale: 0.55, xChannelSelector: "R", yChannelSelector: "G" }, flt);
+  var scene = el("g", { filter: "url(#ink-edge)" }, svg);
+  var cam = el("g", {}, scene);
+  var L = {};
+  for (const k of ["sky", "bg", "ground", "mid", "bgActors", "veil", "fgActors", "air"]) L[k] = el("g", {}, cam);
+  var veilRect = el("rect", { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
+  var ui = el("g", {}, svg);
+  var uiCards = el("g", {}, ui);
+  var uiCaps = el("g", {}, ui);
+  var fade = el("rect", { x: 0, y: 0, width: W, height: H, fill: PAPER, opacity: 0, "pointer-events": "none" }, svg);
+  function mount() {
+    document.getElementById("stage").appendChild(svg);
+  }
+
+  // src/figure.ts
+  var EXPR_KEYS = ["bL", "bR", "ang", "lid", "big", "ring", "curve", "skew", "mo", "gape", "happy", "blush", "sweat", "vein", "puff"];
+  var X = (o) => ({ bL: 0, bR: 0, ang: 0, lid: 1, big: 1, ring: 0, curve: 0.08, skew: 0, mo: 1, gape: 0, happy: 0, blush: 0, sweat: 0, vein: 0, puff: 0, ...o });
+  var EXPRESSIONS = {
+    neutral: X({}),
+    worried: X({ bL: 0.45, bR: 0.55, ang: 0.95, curve: -0.55, sweat: 1, mo: 0.9, lid: 1.05 }),
+    shocked: X({ bL: 1, bR: 1, big: 1.55, ring: 1, curve: 0, mo: 1.5, gape: 0.85, lid: 1.1 }),
+    relieved: X({ bL: 0.35, bR: 0.4, ang: 0.55, lid: 0.55, curve: 0.85, puff: 1, mo: 0.85 }),
+    sly: X({ bL: 0.95, bR: -0.25, ang: -0.25, lid: 0.55, curve: 0.5, skew: 1, mo: 0.85 }),
+    happy: X({ bL: 0.45, bR: 0.45, happy: 1, curve: 1, blush: 1, mo: 1.25 }),
+    angry: X({ bL: -0.65, bR: -0.65, ang: -1, lid: 0.78, curve: -0.75, vein: 1, mo: 1.2 }),
+    sad: X({ bL: 0.25, bR: 0.3, ang: 1, lid: 0.8, curve: -0.85, mo: 0.8 }),
+    thinking: X({ bL: 0.5, bR: -0.1, ang: -0.1, lid: 0.85, curve: -0.1, skew: -0.6, mo: 0.8 })
+  };
+  var blendExpr = (a, b, u) => {
+    const o = {};
+    for (const k of EXPR_KEYS) o[k] = lerp(a[k], b[k], u);
+    return o;
+  };
+  var A1 = 17;
+  var A2 = 16;
+  var hairCol = (l) => l.hair.color;
+  function createFigure(parent, look, opts = {}) {
+    const pw = 0.82;
+    const g = el("g", {}, parent);
+    const shadow = el("path", { d: "M8 120 Q40 124 74 120 Q40 117 8 120Z", fill: "#1c1c1c", opacity: 0.16 }, g);
+    const lowerSkirt = look.lower === "skirt";
+    const legs = [limb(g, lowerSkirt ? 3.4 : 4.6, pw), limb(g, lowerSkirt ? 3.4 : 4.6, pw)];
+    if (!lowerSkirt) legs.forEach((l) => solid(l, look.trousers));
+    const shoes = [blot(g, look.shoes || "#1c1c1c"), blot(g, look.shoes || "#1c1c1c")];
+    const skirt = lowerSkirt ? paint(g, look.trousers, pw) : null;
+    const ug = el("g", {}, g);
+    const topCol = look.top.color;
+    const farArm = limb(ug, 3.8, pw);
+    solid(farArm, topCol);
+    const farHand = el("g", {}, ug);
+    const farHandP = shape(farHand, pw * 0.9);
+    const farHandF = pen(farHand, pw * 0.7);
+    const neck = pen(ug, pw);
+    const body = paint(ug, topCol, pw);
+    const accent = look.top.accent ? paint(ug, look.top.accent, pw * 0.7) : null;
+    const shirt = shape(ug, pw * 0.7, look.top.shirt || "#f4f1ea");
+    const lapel = pen(ug, pw * 0.7);
+    const detail = pen(ug, pw * 0.6);
+    const stripesP = look.stripes ? pen(ug, pw * 0.35, "rgba(255,255,255,0.45)") : null;
+    const tie = look.tie ? paint(ug, look.tie, pw * 0.6) : null;
+    const lany = look.lanyard ? pen(ug, pw * 0.9, look.lanyard) : null;
+    const badge = look.lanyard ? paint(ug, "#fffdf4", pw * 0.5) : null;
+    const pocketSq = look.pocketSquare ? paint(ug, look.pocketSquare, pw * 0.5) : null;
+    const hg = el("g", {}, ug);
+    const hairB = blot(hg, hairCol(look));
+    const hairBun = look.hair.style === "bun" || look.hair.style === "pony" ? blot(hg, hairCol(look)) : null;
+    const head = el("ellipse", { rx: 4.9, ry: 5.8, fill: look.skin || PAPER, stroke: "currentColor", style: `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw}px)` }, hg);
+    const ear = pen(hg, pw * 0.8);
+    const beard = look.facial === "beard" ? blot(hg, hairCol(look)) : null;
+    const stache = look.facial === "stache" ? blot(hg, hairCol(look)) : null;
+    const stub = look.facial === "stubble" ? pen(hg, pw * 0.45) : null;
+    const hairF = blot(hg, hairCol(look));
+    const hairLine = pen(hg, pw * 0.5, "rgba(255,255,255,0.55)");
+    const nose = pen(hg, pw * 0.8);
+    const eyeSc = [el("path", { fill: PAPER, stroke: "currentColor", style: `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw * 0.7}px)` }, hg), el("path", { fill: PAPER, stroke: "currentColor", style: `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw * 0.7}px)` }, hg)];
+    const eyes = [blot(hg), blot(hg)];
+    const eyeLine = pen(hg, pw * 0.8);
+    const brows = [blot(hg, look.browCol || "#1c1c1c"), blot(hg, look.browCol || "#1c1c1c")];
+    const glasses = look.glasses ? pen(hg, pw * (look.glasses === "shades" ? 1.2 : 0.85)) : null;
+    const shades = look.glasses === "shades" ? blot(hg, "rgba(20,20,20,0.88)") : null;
+    const mouth = el("path", { fill: "none", stroke: "currentColor", style: `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw * 0.9}px)`, "stroke-linecap": "round", "stroke-linejoin": "round" }, hg);
+    const blushP = pen(hg, pw * 0.5, "#c4574f");
+    const hat = look.hat ? paint(hg, look.hat.color, pw) : null;
+    const hatLine = look.hat ? pen(hg, pw * 0.5) : null;
+    const headset = look.headset ? pen(hg, pw * 0.9) : null;
+    const fxSweat = [0, 1].map(() => el("path", { fill: "#cfe6f2", stroke: "currentColor", style: `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw * 0.7}px)`, opacity: 0 }, ug));
+    const fxVein = pen(ug, pw * 0.9, "#c4574f");
+    const fxPuff = pen(ug, pw * 0.8);
+    const nearArm = limb(ug, 3.8, pw);
+    solid(nearArm, topCol);
+    const nearHand = el("g", {}, ug);
+    const nearHandP = shape(nearHand, pw * 0.9);
+    const nearHandF = pen(nearHand, pw * 0.7);
+    const heldG = el("g", {}, ug);
+    const heldKinds = {};
+    function makeHeld(kind) {
+      const h = el("g", { opacity: 0 }, heldG);
+      const pw2 = pw * 0.8;
+      if (kind === "letter") {
+        paint(h, "#fffdf4", pw2).setAttribute("d", "M-6.5 -9 L6.5 -9 L6.5 6 L-6.5 6Z");
+        pen(h, pw * 0.5).setAttribute("d", "M-4.5 -6 L4.5 -6 M-4.5 -3.4 L4.5 -3.4 M-4.5 -0.8 L4.5 -0.8 M-4.5 1.8 L1 1.8");
+        el("path", { d: "M1.4 -9.4 l3.6 0 l0 3.6Z", fill: "#e6853a" }, h);
+      } else if (kind === "clipboard") {
+        paint(h, "#c9a77c", pw2).setAttribute("d", "M-6 -10 L6 -10 L6 8 L-6 8Z");
+        shape(h, pw * 0.5, "#fffdf4").setAttribute("d", "M-4.6 -7.6 L4.6 -7.6 L4.6 6.6 L-4.6 6.6Z");
+        pen(h, pw * 0.45).setAttribute("d", "M-3.2 -4.6 L3.2 -4.6 M-3.2 -2.2 L3.2 -2.2 M-3.2 0.2 L3.2 0.2 M-3.2 2.6 L0.6 2.6");
+        paint(h, "#8a8f98", pw * 0.5).setAttribute("d", "M-2.4 -11.4 L2.4 -11.4 L2.4 -8.6 L-2.4 -8.6Z");
+      } else if (kind === "mug") {
+        paint(h, "#e8e2d2", pw2).setAttribute("d", "M-3.6 -5 L3.6 -5 L3.2 3.6 Q0 4.6 -3.2 3.6Z");
+        pen(h, pw2).setAttribute("d", "M3.6 -3.4 q3.2 0.2 2.6 2.4 q-0.6 1.6 -3 1.4");
+        pen(h, pw * 0.4).setAttribute("d", "M-1 -9 q1.4 -1.4 0 -2.8 M1.4 -8.6 q1.2 -1.2 0 -2.4");
+      } else if (kind === "phone") {
+        paint(h, "#2d303b", pw2).setAttribute("d", "M-2.6 -4.6 L2.6 -4.6 L2.6 4.6 L-2.6 4.6Z");
+        el("path", { d: "M-1.8 -3.6 L1.8 -3.6 L1.8 3 L-1.8 3Z", fill: "#bcd6e4" }, h);
+      } else if (kind === "folder") {
+        paint(h, "#e0c27a", pw2).setAttribute("d", "M-6 -8 L6 -8 L6 6 L-6 6Z");
+        pen(h, pw * 0.5).setAttribute("d", "M-6 -5 L6 -5 M-4 -2 L3 -2");
+      } else if (kind === "tablet") {
+        paint(h, "#2d303b", pw2).setAttribute("d", "M-6 -7 L6 -7 L6 6 L-6 6Z");
+        el("path", { d: "M-5 -6 L5 -6 L5 5 L-5 5Z", fill: "#cfdbe4" }, h);
+        pen(h, pw * 0.4).setAttribute("d", "M-3.4 -3.4 L3.4 -3.4 M-3.4 -1 L3.4 -1 M-3.4 1.4 L0 1.4");
+      } else if (kind === "keys") {
+        pen(h, pw * 0.8, "#8a7a3c").setAttribute("d", "M0 -4 l0 3 M-2 -1 l4 0 M-1.6 1 l0 3 M1.6 1 l0 3");
+        el("circle", { cx: 0, cy: -5, r: 1.8, fill: "none", stroke: "#8a7a3c", "stroke-width": 0.6 }, h);
+      }
+      return h;
+    }
+    const getHeld = (k) => heldKinds[k] || (heldKinds[k] = makeHeld(k));
+    const hairPaths = (hc, style) => {
+      const [cx, cy] = hc;
+      let back = "", front = "", bun = "", line = "";
+      switch (style) {
+        case "short":
+          back = `M${f(cx - 5.4)} ${f(cy + 2)} Q${f(cx - 6.4)} ${f(cy - 6)} ${f(cx + 0.4)} ${f(cy - 6.6)} Q${f(cx + 5.8)} ${f(cy - 6.2)} ${f(cx + 5.4)} ${f(cy - 2.2)} Q${f(cx + 2.6)} ${f(cy - 4.6)} ${f(cx - 0.6)} ${f(cy - 4)} Q${f(cx - 3.8)} ${f(cy - 3.4)} ${f(cx - 4.2)} ${f(cy + 2.4)}Z`;
+          break;
+        case "curly": {
+          const n = 9, pts = [];
+          for (let i = 0; i <= n; i++) {
+            const th = (205 - i * (185 / n)) * Math.PI / 180;
+            pts.push([cx + 6.9 * Math.cos(th), cy - 7.4 * Math.sin(th)]);
+          }
+          back = `M${pt(pts[0])}`;
+          for (let i = 1; i < pts.length; i++) back += ` A2.6 2.6 0 0 1 ${pt(pts[i])}`;
+          back += ` Q${f(cx + 3.6)} ${f(cy - 3.4)} ${f(cx - 0.4)} ${f(cy - 3.4)} Q${f(cx - 4.2)} ${f(cy - 2.4)} ${f(cx - 4.4)} ${f(cy + 2.4)}Z`;
+          front = `M${f(cx - 1)} ${f(cy - 6.4)} A2.2 2.2 0 0 1 ${f(cx + 3.2)} ${f(cy - 5.8)} A2 2 0 0 1 ${f(cx + 5)} ${f(cy - 4.2)} Q${f(cx + 2.6)} ${f(cy - 5.3)} ${f(cx - 1)} ${f(cy - 5.1)}Z`;
+          break;
+        }
+        case "slick":
+          back = `M${f(cx - 5.6)} ${f(cy + 3)} Q${f(cx - 7.2)} ${f(cy - 5.6)} ${f(cx + 1)} ${f(cy - 7.4)} Q${f(cx + 7)} ${f(cy - 6.4)} ${f(cx + 5.6)} ${f(cy - 1.6)} Q${f(cx + 3)} ${f(cy - 5.4)} ${f(cx - 1)} ${f(cy - 4.8)} Q${f(cx - 3.6)} ${f(cy - 3.8)} ${f(cx - 4.2)} ${f(cy + 2.6)}Z`;
+          line = `M${f(cx - 3)} ${f(cy - 5.6)} Q${f(cx)} ${f(cy - 6.8)} ${f(cx + 3.6)} ${f(cy - 5.6)}`;
+          break;
+        case "bald":
+          back = `M${f(cx - 5)} ${f(cy + 1.2)} Q${f(cx - 5.8)} ${f(cy - 1.4)} ${f(cx - 4.6)} ${f(cy - 2.6)} Q${f(cx - 4.4)} ${f(cy - 0.6)} ${f(cx - 3.8)} ${f(cy + 2)}Z`;
+          break;
+        case "grey":
+          back = `M${f(cx - 5.2)} ${f(cy + 2.6)} Q${f(cx - 6.4)} ${f(cy - 4.6)} ${f(cx - 1)} ${f(cy - 5.6)} Q${f(cx + 3.6)} ${f(cy - 5.8)} ${f(cx + 4)} ${f(cy - 3.4)} Q${f(cx + 0.6)} ${f(cy - 4)} ${f(cx - 2.4)} ${f(cy - 2.6)} Q${f(cx - 3.8)} ${f(cy - 1.4)} ${f(cx - 4.2)} ${f(cy + 2.6)}Z`;
+          break;
+        case "bun":
+          back = `M${f(cx - 5.4)} ${f(cy + 2)} Q${f(cx - 6.4)} ${f(cy - 6)} ${f(cx + 0.4)} ${f(cy - 6.8)} Q${f(cx + 5.6)} ${f(cy - 6.4)} ${f(cx + 5.2)} ${f(cy - 2)} Q${f(cx + 1.4)} ${f(cy - 4.6)} ${f(cx - 4.2)} ${f(cy - 1.6)}Z`;
+          bun = `M${f(cx - 6.6)} ${f(cy - 4.6)} a3 3 0 1 1 6 0 a3 3 0 1 1 -6 0Z`;
+          break;
+        case "bob":
+          back = `M${f(cx - 6.4)} ${f(cy + 5.8)} Q${f(cx - 8)} ${f(cy - 6)} ${f(cx + 0.4)} ${f(cy - 7.2)} Q${f(cx + 6.4)} ${f(cy - 6.6)} ${f(cx + 5.6)} ${f(cy - 2)} Q${f(cx + 1.4)} ${f(cy - 4.8)} ${f(cx - 3.6)} ${f(cy - 2.4)} Q${f(cx - 4.2)} ${f(cy + 2)} ${f(cx - 3)} ${f(cy + 5.8)}Z`;
+          break;
+        case "pony":
+          back = `M${f(cx - 5.4)} ${f(cy + 2)} Q${f(cx - 6.6)} ${f(cy - 6)} ${f(cx + 0.4)} ${f(cy - 7)} Q${f(cx + 6)} ${f(cy - 6.6)} ${f(cx + 5.4)} ${f(cy - 2)} Q${f(cx + 2)} ${f(cy - 5)} ${f(cx - 1)} ${f(cy - 4.4)} Q${f(cx - 3.8)} ${f(cy - 3.4)} ${f(cx - 4.2)} ${f(cy + 2.4)}Z`;
+          bun = `M${f(cx - 5.2)} ${f(cy - 3.6)} Q${f(cx - 12)} ${f(cy - 2)} ${f(cx - 10.4)} ${f(cy + 6.4)} Q${f(cx - 8.4)} ${f(cy + 1)} ${f(cx - 4.6)} ${f(cy - 1.4)}Z`;
+          break;
+      }
+      return { back, front, bun, line };
+    };
+    const mouthShape = (m, shapeLetter, E, energy, dir = 1) => {
+      const [mx, my] = m, w = 2.6 + (shapeLetter === "D" ? 0.4 : 0), c = E.curve, sk = E.skew;
+      const cl = [mx - w / 2, my - 0.15 - c * 0.7 + sk * 0.2], cr = [mx + w / 2, my - 0.15 - c * 0.7 - sk * 0.9];
+      const sag = 0.4 + c * 0.9;
+      if (shapeLetter === "A" && E.gape < 0.05) return { d: `M${pt(cl)} Q${f(mx)} ${f(my + sag + 0.2 + sk * 0.2)} ${pt(cr)}`, open: false };
+      const open = shapeLetter === "A" ? E.gape : shapeLetter === "B" ? 0.32 : shapeLetter === "C" ? 0.62 : shapeLetter === "D" ? 0.95 : shapeLetter === "E" ? 0.8 : 0.5;
+      const hh = (0.2 + open * 2.4) * E.mo * (0.7 + energy * 0.5) + (shapeLetter === "A" ? E.gape * 2 : 0);
+      const ww = shapeLetter === "E" ? 1.8 : shapeLetter === "F" ? 1.3 : w * (0.9 + open * 0.15);
+      const l = [mx - ww / 2, my - 0.2 - c * 0.5], r = [mx + ww / 2, my - 0.2 - c * 0.5 - sk * 0.5];
+      return { d: `M${pt(l)} Q${f(mx)} ${f(my - 0.9 - c * 0.4)} ${pt(r)} Q${f(mx + ww * 0.34)} ${f(my + hh)} ${f(mx)} ${f(my + hh + 0.25)} Q${f(mx - ww * 0.34)} ${f(my + hh)} ${pt(l)}Z`, open: true };
+    };
+    const self = { g, look, ug, heldKinds, pw };
+    const getHandNode = (n) => n;
+    const handShape = (G, P, F, style, pos, ang) => {
+      setA(G, "transform", `translate(${f(pos[0])} ${f(pos[1])}) rotate(${f(ang)})`);
+      let pd = "M-1.8 0 a2 2.3 0 1 0 4 0 a2 2.3 0 1 0 -4 0Z", fd = "";
+      if (style === "open") {
+        pd = "M-1.6 0 a2 2.6 0 1 0 3.6 0 a2 2.6 0 1 0 -3.6 0Z";
+        fd = "M1.6 -1.6 l2.4 -1 M2.1 -0.2 l2.7 0 M1.7 1.4 l2.4 1.1";
+      } else if (style === "point") {
+        fd = "M1.4 -0.8 L6.2 -1.1";
+      } else if (style === "rest") {
+        pd = "M-1.6 0 a1.8 2.2 0 1 0 3.6 0 a1.8 2.2 0 1 0 -3.6 0Z";
+      }
+      setD(P, pd);
+      setD(F, fd);
+    };
+    self.draw = (S) => {
+      const E = S.expr;
+      const dir = S.dir;
+      g.setAttribute("opacity", S.hidden ? 0 : S.alpha ?? 1);
+      const sc = S.s * (look.hgt ?? 1);
+      g.setAttribute("transform", `translate(${f(S.x)} ${f(S.y)}) scale(${f(dir * sc)} ${f(sc)}) translate(-40 -120)`);
+      g.style.setProperty("--ps", String(1 / sc));
+      if (S.hidden) return;
+      const tx = Math.sin(S.trem * 0 + 0) * 0;
+      let hip = [40 + S.sway * 0.4, 72], ank = [[35.2, 118.4], [46.4, 118.4]], knees = null;
+      if (S.pose === "sit") {
+        hip = [37 + S.sway * 0.3, 92];
+        ank = [[57, 118.4], [62, 118.4]];
+      } else if (S.pose === "walk" && S.walk) {
+        hip = S.walk.hip;
+        ank = [S.walk.feet[0].ankle, S.walk.feet[1].ankle];
+        knees = [S.walk.feet[0].knee, S.walk.feet[1].knee];
+      }
+      const dy = hip[1] - 72, dx = hip[0] - 40;
+      for (let i = 0; i < 2; i++) {
+        const k = knees ? knees[i] : joint(hip, ank[i], 24.2, 24.2, 1);
+        legs[i].draw([hip, k, ank[i]], [0.3, 0.8]);
+        shoe(shoes[i], ank[i], S.pose === "walk" && S.walk ? S.walk.feet[i].pitch : 0);
+      }
+      const front = S.pose === "walk" && S.walk ? S.walk.front : 0;
+      const backI = 1 - front;
+      g.insertBefore(legs[backI].g, ug);
+      g.insertBefore(shoes[backI], ug);
+      g.insertBefore(legs[front].g, ug);
+      g.insertBefore(shoes[front], ug);
+      if (skirt) {
+        const kneeY = S.pose === "sit" ? hip[1] + 8 : hip[1] + 18;
+        setD(skirt, `M${f(hip[0] - 6.4)} ${f(hip[1] - 4)} L${f(hip[0] + 6.4)} ${f(hip[1] - 4)} L${f(hip[0] + 8.6)} ${f(kneeY)} Q${f(hip[0])} ${f(kneeY + 2)} ${f(hip[0] - 8.6)} ${f(kneeY)}Z`);
+        g.insertBefore(skirt, ug);
+      }
+      const leanA = S.lean + (S.pose === "walk" ? 2 : 0);
+      const sx = S.sway * 0.8 + dx;
+      ug.setAttribute("transform", `translate(${f(sx)} ${f(dy)}) rotate(${f(leanA)} ${f(hip[0])} ${f(hip[1])})`);
+      const tr = S.trem;
+      const jx = Math.sin(S.x * 0 + (tr ? _clock : 0) * 41) * 0.45 * tr, jy = Math.sin(_clock * 53 + 1) * 0.3 * tr;
+      const shy = 43.5 - S.shLift + S.breathe * 0.35 + jy;
+      const sh = [41 + jx, shy];
+      const sw2 = look.sw ?? 7.6, hemY = look.top.kind === "jumper" || look.top.kind === "polo" ? 83 : look.top.kind === "shirt" ? 82 : 88;
+      const wL = sw2 + 0.4 + S.breathe * 0.2, wR = sw2 - 0.6 + S.breathe * 0.2, spread = look.hem ?? 0;
+      const hemL = 30.8 - spread, hemR = 50.2 + spread;
+      const edgeL = (y) => lerp(sh[0] - wL, hemL, (y - sh[1]) / (hemY - sh[1]));
+      const edgeR = (y) => lerp(sh[0] + wR, hemR, (y - sh[1]) / (hemY - sh[1]));
+      setD(body, `M${f(sh[0] - wL)} ${f(sh[1] + 1)} Q${f(sh[0] - 1)} ${f(sh[1] - 2.8)} ${f(sh[0] + wR)} ${f(sh[1] + 1)} Q${f(edgeR(66) + 0.6)} ${f(66)} ${f(hemR)} ${f(hemY)} Q${f((hemL + hemR) / 2)} ${f(hemY + 1.6)} ${f(hemL)} ${f(hemY)} Q${f(edgeL(66) - 0.4)} ${f(66)} ${f(sh[0] - wL)} ${f(sh[1] + 1)}Z`);
+      setD(neck, `M${f(sh[0] - 1.8)} ${f(sh[1] - 3.2)} L${f(sh[0] - 1.8)} ${f(sh[1] + 0.6)} M${f(sh[0] + 2.6)} ${f(sh[1] - 3.2)} L${f(sh[0] + 2.6)} ${f(sh[1] + 0.8)}`);
+      const kind = look.top.kind;
+      let det = "", lap = "", shd = "", acc = "";
+      if (kind === "jumper") {
+        if (accent) {
+          const y1 = 62, y2 = 68;
+          acc = `M${f(edgeL(y1) - 0.2)} ${y1} L${f(edgeR(y1) + 0.2)} ${y1} L${f(edgeR(y2) + 0.2)} ${y2} L${f(edgeL(y2) - 0.2)} ${y2}Z`;
+        }
+        det = `M${f(sh[0] - 3.4)} ${f(sh[1] + 1.2)} Q${f(sh[0] + 0.4)} ${f(sh[1] + 4)} ${f(sh[0] + 3.6)} ${f(sh[1] + 1.2)} M${f(edgeL(hemY - 2.4) + 0.4)} ${f(hemY - 2.4)} Q${f((hemL + hemR) / 2)} ${f(hemY - 0.8)} ${f(edgeR(hemY - 2.4) - 0.4)} ${f(hemY - 2.4)}`;
+      } else if (kind === "blazer" || kind === "suit" || kind === "coat") {
+        shd = `M${f(sh[0] - 2.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 3.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 1.4)} ${f(sh[1] + 19)}Z`;
+        lap = `M${f(sh[0] - 2.4)} ${f(sh[1] - 0.8)} L${f(sh[0] - 0.4)} ${f(sh[1] + 12)} L${f(sh[0] + 1.4)} ${f(sh[1] + 19)} M${f(sh[0] + 3.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 5.2)} ${f(sh[1] + 11)} L${f(sh[0] + 1.6)} ${f(sh[1] + 19)}`;
+        det = `M${f(sh[0] + 5.2)} 76 L${f(sh[0] + 8.6)} 76.8`;
+        if (kind === "suit") det += ` M${f(sh[0] - 5.4)} ${f(sh[1] + 11)} L${f(sh[0] - 2.4)} ${f(sh[1] + 11.6)}`;
+      } else if (kind === "cardigan") {
+        shd = `M${f(sh[0] - 3)} ${f(sh[1] - 0.8)} L${f(sh[0] + 3.6)} ${f(sh[1] - 0.8)} L${f(sh[0] + 2.4)} ${f(hemY - 4)} L${f(sh[0] - 1.2)} ${f(hemY - 4)}Z`;
+        lap = `M${f(sh[0] - 3)} ${f(sh[1] - 0.8)} L${f(sh[0] - 1.2)} ${f(hemY - 3)} M${f(sh[0] + 3.6)} ${f(sh[1] - 0.8)} L${f(sh[0] + 2.4)} ${f(hemY - 3)}`;
+        det = [58, 66, 74].map((y) => `M${f(sh[0] + 3)} ${y} l0.1 0`).join(" ");
+      } else if (kind === "polo") {
+        shd = `M${f(sh[0] - 2.6)} ${f(sh[1] - 0.6)} L${f(sh[0] + 3.2)} ${f(sh[1] - 0.6)} L${f(sh[0] + 0.4)} ${f(sh[1] + 5)}Z`;
+        det = `M${f(sh[0] + 0.4)} ${f(sh[1] + 4)} l0 4 M${f(sh[0] + 0.2)} ${f(sh[1] + 6)} l0.2 0`;
+      } else if (kind === "vest") {
+        acc = `M${f(edgeL(58) - 0.2)} 58 L${f(edgeR(58) + 0.2)} 58 L${f(edgeR(61.4) + 0.2)} 61.4 L${f(edgeL(61.4) - 0.2)} 61.4Z M${f(edgeL(73) - 0.2)} 73 L${f(edgeR(73) + 0.2)} 73 L${f(edgeR(76.4) + 0.2)} 76.4 L${f(edgeL(76.4) - 0.2)} 76.4Z`;
+        lap = `M${f(sh[0] - 3)} ${f(sh[1] - 0.8)} L${f(sh[0] - 2)} ${f(hemY)} M${f(sh[0] + 3.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 3)} ${f(hemY)}`;
+        shd = "";
+      } else if (kind === "shirt") {
+        shd = `M${f(sh[0] - 2.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 3.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 1.4)} ${f(sh[1] + 5)}Z`;
+        det = `M${f(sh[0] + 1)} ${f(sh[1] + 4)} L${f(sh[0] + 1)} ${f(hemY)}`;
+      }
+      if (accent) setD(accent, acc);
+      setD(shirt, shd);
+      setD(lapel, lap);
+      setD(detail, det);
+      if (stripesP) {
+        let sd = "";
+        for (let x = sh[0] - wL + 2; x < sh[0] + wR + 8; x += 3) {
+          const y0 = sh[1] + 3, y1b = hemY - 1;
+          const xl = edgeL(y1b) + 1, xr = edgeR(y1b) - 1;
+          if (x > xl && x < xr) sd += `M${f(x)} ${f(y0)} L${f(x - 0.4)} ${f(y1b)} `;
+        }
+        setD(stripesP, sd);
+      }
+      if (tie) setD(tie, `M${f(sh[0] + 0.4)} ${f(sh[1] + 1)} l1.6 0 l0.7 3 l1.2 10.5 l-2.6 2.4 l-2.4 -2.4 l1.2 -10.5 l0.7 -3Z`);
+      if (lany) setD(lany, `M${f(sh[0] - 2.2)} ${f(sh[1] - 1.8)} Q${f(sh[0] - 0.8)} ${f(sh[1] + 12)} ${f(sh[0] + 1.4)} ${f(sh[1] + 18)} M${f(sh[0] + 3.2)} ${f(sh[1] - 1.8)} Q${f(sh[0] + 3.4)} ${f(sh[1] + 12)} ${f(sh[0] + 1.4)} ${f(sh[1] + 18)}`);
+      if (badge) setD(badge, `M${f(sh[0] - 1.4)} ${f(sh[1] + 17.5)} l5.6 0 l0 5.4 l-5.6 0Z`);
+      if (pocketSq) setD(pocketSq, `M${f(sh[0] + 4.6)} ${f(sh[1] + 9.6)} l2.6 -1.8 l1.4 1.8 l0 1.4 l-4 0Z`);
+      const hc = [42 + jx * 1.4, 31.4 + jy * 1.4 + S.nod];
+      const sc2 = 1.2;
+      setA(hg, "transform", `rotate(${f(S.tilt)} ${f(sh[0])} ${f(sh[1] - 1)}) translate(${f(sh[0] + 0.5)} ${f(sh[1] - 3)}) scale(${sc2}) translate(${f(-(sh[0] + 0.5))} ${f(-(sh[1] - 3))})`);
+      setA(head, "cx", f(hc[0]));
+      setA(head, "cy", f(hc[1]));
+      setD(ear, `M${f(hc[0] - 1.2)} ${f(hc[1] - 0.4)} q-2.2 -0.4 -1.8 2.2 q0.4 1.4 1.8 1`);
+      const hp = hairPaths(hc, look.hair.style);
+      setD(hairB, hp.back);
+      setD(hairF, hp.front);
+      setD(hairLine, hp.line);
+      if (hairBun) setD(hairBun, hp.bun);
+      setD(nose, `M${f(hc[0] + 4.8)} ${f(hc[1] - 0.6)} Q${f(hc[0] + 6.4)} ${f(hc[1] + 1.4)} ${f(hc[0] + 4.6)} ${f(hc[1] + 2)}`);
+      const eyeY = hc[1] - 0.2 + (S.lookY || 0) * 0.3;
+      const ex = [hc[0] + 0.9 + S.lookX * 0.5, hc[0] + 3.7 + S.lookX * 0.6];
+      const open = E.lid * S.blink;
+      const r = 0.82 * E.big;
+      eyes.forEach((e, i) => {
+        const happy = E.happy > 0.5, ring = E.ring > 0.5;
+        eyeSc[i].setAttribute("opacity", ring ? 1 : 0);
+        if (ring) {
+          const rr = 1.5;
+          setD(eyeSc[i], `M${f(ex[i] - rr)} ${f(eyeY)} a${rr} ${rr * Math.max(0.15, S.blink)} 0 1 0 ${f(2 * rr)} 0 a${rr} ${rr * Math.max(0.15, S.blink)} 0 1 0 ${f(-2 * rr)} 0Z`);
+        } else setD(eyeSc[i], "");
+        if (happy) {
+          setD(e, "");
+        } else if (ring) {
+          const pr = 0.42;
+          setD(e, `M${f(ex[i] + S.lookX * 0.4 - pr)} ${f(eyeY)} a${pr} ${f(pr * Math.max(0.2, S.blink))} 0 1 0 ${f(2 * pr)} 0 a${pr} ${f(pr * Math.max(0.2, S.blink))} 0 1 0 ${f(-2 * pr)} 0Z`);
+        } else {
+          const ry = Math.max(0.05, r * open);
+          setD(e, `M${f(ex[i] - r)} ${f(eyeY)} a${f(r)} ${f(ry)} 0 1 0 ${f(2 * r)} 0 a${f(r)} ${f(ry)} 0 1 0 ${f(-2 * r)} 0Z`);
+        }
+      });
+      let el_ = "";
+      if (E.happy > 0.5) for (const x of ex) el_ += `M${f(x - 1.1)} ${f(eyeY + 0.5)} Q${f(x)} ${f(eyeY - 1.4)} ${f(x + 1.1)} ${f(eyeY + 0.5)} `;
+      else if (E.lid < 0.7) for (const x of ex) el_ += `M${f(x - 1.1)} ${f(eyeY - r * E.lid * 0.9)} L${f(x + 1.1)} ${f(eyeY - r * E.lid * 0.9 - E.skew * 0.1)} `;
+      if (S.blink < 0.2 && E.happy <= 0.5 && E.ring < 0.5) for (const x of ex) el_ += `M${f(x - 1)} ${f(eyeY)} L${f(x + 1)} ${f(eyeY)} `;
+      setD(eyeLine, el_);
+      const bh = [E.bL, E.bR];
+      for (let i = 0; i < 2; i++) {
+        const cxx = ex[i], by = eyeY - 2.2 - bh[i] * 1.6;
+        const inner = i === 0 ? 1 : -1;
+        const tilt = E.ang * 0.9;
+        const a = [cxx - inner * 1.5, by + inner * tilt * -0 + (E.ang > 0 ? 0 : 0) - tilt * 0];
+        const innerY = by - tilt * 0.9, outerY = by + tilt * 0.5;
+        const pIn = [cxx + (i === 0 ? 1.5 : -1.5), innerY], pOut = [cxx - (i === 0 ? 1.5 : -1.5), outerY];
+        const mid = [cxx, (innerY + outerY) / 2 - 0.5 - Math.max(0, bh[i]) * 0.4];
+        setD(brows[i], taperPath(quad(pOut, mid, pIn, 6), 0.1, 0.9 + (look.hair.style === "grey" ? 0.3 : 0), 0.6));
+      }
+      if (glasses) {
+        const gr = look.glasses === "square" ? 2.2 : 2.2;
+        const ring = (x) => look.glasses === "square" ? `M${f(x - gr)} ${f(eyeY - gr * 0.8)} L${f(x + gr)} ${f(eyeY - gr * 0.8)} L${f(x + gr)} ${f(eyeY + gr * 0.8)} L${f(x - gr)} ${f(eyeY + gr * 0.8)}Z` : `M${f(x - gr)} ${f(eyeY)} a${gr} ${gr} 0 1 0 ${f(2 * gr)} 0 a${gr} ${gr} 0 1 0 ${f(-2 * gr)} 0Z`;
+        setD(glasses, ring(ex[0]) + " " + ring(ex[1]) + ` M${f(ex[0] + gr)} ${f(eyeY - 0.3)} Q${f((ex[0] + ex[1]) / 2)} ${f(eyeY - 1)} ${f(ex[1] - gr)} ${f(eyeY - 0.3)} M${f(ex[0] - gr)} ${f(eyeY - 0.4)} L${f(hc[0] - 3.8)} ${f(eyeY - 0.8)}`);
+        if (shades) setD(shades, `M${f(ex[0] - gr)} ${f(eyeY - gr * 0.7)} L${f(ex[0] + gr)} ${f(eyeY - gr * 0.7)} L${f(ex[0] + gr)} ${f(eyeY + gr * 0.7)} L${f(ex[0] - gr)} ${f(eyeY + gr * 0.7)}Z M${f(ex[1] - gr)} ${f(eyeY - gr * 0.7)} L${f(ex[1] + gr)} ${f(eyeY - gr * 0.7)} L${f(ex[1] + gr)} ${f(eyeY + gr * 0.7)} L${f(ex[1] - gr)} ${f(eyeY + gr * 0.7)}Z`);
+      }
+      const mx = hc[0] + 2.9, my = hc[1] + 2.9;
+      const ms = mouthShape([mx, my], S.mouth, E, S.mouthOpen);
+      setD(mouth, ms.d);
+      setA(mouth, "fill", ms.open ? "#5a2424" : "none");
+      if (stache) setD(stache, `M${f(mx - 2.4)} ${f(my - 1.1)} Q${f(mx)} ${f(my - 2.4)} ${f(mx + 2.8)} ${f(my - 1.2)} Q${f(mx)} ${f(my - 0.6)} ${f(mx - 2.4)} ${f(my - 1.1)}Z`);
+      if (beard) setD(beard, `M${f(hc[0] - 4.2)} ${f(hc[1] + 1.4)} Q${f(hc[0] - 3.6)} ${f(hc[1] + 6.8)} ${f(hc[0] + 1)} ${f(hc[1] + 6.6)} Q${f(hc[0] + 4.6)} ${f(hc[1] + 6)} ${f(hc[0] + 4.6)} ${f(hc[1] + 1.6)} Q${f(hc[0] + 3)} ${f(hc[1] + 3.4)} ${f(mx)} ${f(my + 0.2)} Q${f(hc[0] - 1)} ${f(hc[1] + 3.4)} ${f(hc[0] - 4.2)} ${f(hc[1] + 1.4)}Z`);
+      if (stub) {
+        let d = "";
+        for (let i = 0; i < 9; i++) d += `M${f(hc[0] - 2.4 + i % 5 * 1.5)} ${f(hc[1] + 3.4 + (i > 4 ? 1.6 : 0))} l0.2 0.3 `;
+        setD(stub, d);
+      }
+      setD(blushP, E.blush > 0.4 ? `M${f(hc[0] + 0.4)} ${f(hc[1] + 2.4)} l1 0.4 M${f(hc[0] - 0.1)} ${f(hc[1] + 3.2)} l1 0.4 M${f(hc[0] + 3.4)} ${f(hc[1] + 2.4)} l1 0.4` : "");
+      if (hat) {
+        const k = look.hat.kind;
+        setD(hat, k === "hardhat" ? `M${f(hc[0] - 6.2)} ${f(hc[1] - 3.2)} Q${f(hc[0] - 6.6)} ${f(hc[1] - 9.8)} ${f(hc[0])} ${f(hc[1] - 10.4)} Q${f(hc[0] + 6.4)} ${f(hc[1] - 9.8)} ${f(hc[0] + 6)} ${f(hc[1] - 3.4)} L${f(hc[0] + 8.2)} ${f(hc[1] - 3)} L${f(hc[0] + 8)} ${f(hc[1] - 2)} L${f(hc[0] - 6.8)} ${f(hc[1] - 2.2)}Z` : `M${f(hc[0] - 5.6)} ${f(hc[1] - 3.6)} Q${f(hc[0] - 6.4)} ${f(hc[1] - 9.4)} ${f(hc[0])} ${f(hc[1] - 10.2)} Q${f(hc[0] + 6)} ${f(hc[1] - 9.8)} ${f(hc[0] + 5.8)} ${f(hc[1] - 4.2)} L${f(hc[0] + 9.4)} ${f(hc[1] - 3.4)} L${f(hc[0] + 9.2)} ${f(hc[1] - 2)} Q${f(hc[0] + 2)} ${f(hc[1] - 3)} ${f(hc[0] - 5.6)} ${f(hc[1] - 3.6)}Z`);
+        setD(hatLine, k === "hardhat" ? `M${f(hc[0])} ${f(hc[1] - 10.4)} L${f(hc[0])} ${f(hc[1] - 3)}` : "");
+      }
+      if (headset) setD(headset, `M${f(hc[0] - 3.6)} ${f(hc[1] - 1)} Q${f(hc[0] - 4)} ${f(hc[1] - 7)} ${f(hc[0] + 2)} ${f(hc[1] - 6.6)} M${f(hc[0] - 4.2)} ${f(hc[1] + 0.6)} l0 2 M${f(hc[0] - 4.2)} ${f(hc[1] + 2.6)} Q${f(hc[0] - 1)} ${f(hc[1] + 5)} ${f(mx - 0.6)} ${f(my + 0.4)}`);
+      fxSweat.forEach((d, i) => {
+        const k = clamp(E.sweat, 0, 1), ph = S.heldRot * 0 + (_clock * 1.3 + i * 0.5) % 1;
+        const x0 = hc[0] - 5.4 + i * 1.7 - ph * 0.6, y0 = hc[1] - 6 + ph * 12 + i * 3;
+        d.setAttribute("transform", `translate(0 0)`);
+        setD(d, `M${f(x0)} ${f(y0 - 2.4)} Q${f(x0 + 1.5)} ${f(y0)} ${f(x0)} ${f(y0 + 1)} Q${f(x0 - 1.5)} ${f(y0)} ${f(x0)} ${f(y0 - 2.4)}Z`);
+        setA(d, "opacity", f(k * Math.min(1, ph * 6) * (1 - clamp((ph - 0.7) / 0.3, 0, 1))));
+      });
+      setD(fxVein, E.vein > 0.5 ? `M${f(hc[0] + 3)} ${f(hc[1] - 7.4)} q1 1 0 2 M${f(hc[0] + 4.4)} ${f(hc[1] - 6.8)} q-1 0.4 -2.4 0 M${f(hc[0] + 3.2)} ${f(hc[1] - 8.8)} q1.2 0.2 1.6 1.2` : "");
+      setD(fxPuff, E.puff > 0.5 ? `M${f(hc[0] + 7)} ${f(hc[1] + 3)} q2 -2 4 0 q2 -2 3.4 0.8 q1.4 2.4 -1 2.6 q-2 0.8 -3.4 -0.4 q-2 1 -3 -1.4` : "");
+      const shF = [sh[0] - 1.6, sh[1] + 2.4], shN = [sh[0] + 2, sh[1] + 2.6];
+      const nt = S.near, ft = S.far;
+      const bendN = S.nearBend ?? -1;
+      const elbow = (sp, h, bend) => {
+        const a = joint(sp, h, A1, A2, 1), b = joint(sp, h, A1, A2, -1);
+        if (h[1] > sp[1] + 18) return bend < 0 ? a[0] < b[0] ? a : b : a[0] > b[0] ? a : b;
+        return a[1] > b[1] ? a : b;
+      };
+      const elbN = elbow(shN, nt, bendN), elbF = elbow(shF, ft, -1);
+      farArm.draw([shF, elbF, ft], [0.2, 0.5]);
+      nearArm.draw([shN, elbN, nt], [0.2, 0.4]);
+      const angN = Math.atan2(nt[1] - elbN[1], nt[0] - elbN[0]) * 180 / Math.PI, angF = Math.atan2(ft[1] - elbF[1], ft[0] - elbF[0]) * 180 / Math.PI;
+      const hN = [nt[0] + Math.cos(angN * Math.PI / 180) * 1.2, nt[1] + Math.sin(angN * Math.PI / 180) * 1.2];
+      const hF = [ft[0] + Math.cos(angF * Math.PI / 180) * 1.2, ft[1] + Math.sin(angF * Math.PI / 180) * 1.2];
+      handShape(farHand, farHandP, farHandF, S.farHand, hF, angF);
+      handShape(nearHand, nearHandP, nearHandF, S.nearHand, hN, angN);
+      for (const k in heldKinds) heldKinds[k].setAttribute("opacity", 0);
+      if (S.held && S.held !== "none") {
+        const h = getHeld(S.held);
+        h.setAttribute("opacity", 1);
+        setA(heldG, "transform", `translate(${f(hN[0] + 1.6)} ${f(hN[1] - 4.2)}) rotate(${f(S.heldRot)})`);
+      }
+      if (nt[1] < 44) {
+        ug.insertBefore(nearArm.g, hg);
+        ug.insertBefore(nearHand, hg);
+      } else {
+        ug.appendChild(nearArm.g);
+        ug.appendChild(nearHand);
+      }
+      ug.appendChild(heldG);
+    };
+    self.shadow = shadow;
+    return self;
+  }
+  var _clock = 0;
+  var setFigureClock = (t) => {
+    _clock = t;
+  };
+
+  // src/cast.ts
+  var HOSTS = {
+    // ALIF: calm, dark short hair, glasses, dark blazer. Pronounced "Aleef", always spelled ALIF.
+    alif: { id: "alif", name: "ALIF", top: { kind: "blazer", color: "#2d303b", shirt: "#f4f1ea" }, trousers: "#35363e", shoes: "#1c1c1c", hair: { style: "short", color: "#1e1a1a" }, glasses: "round", sw: 7.4 },
+    // SAM: curly dark hair, light jumper with an orange band.
+    sam: { id: "sam", name: "SAM", top: { kind: "jumper", color: "#efe8d6", accent: "#e6853a" }, trousers: "#3c4b66", shoes: "#1c1c1c", hair: { style: "curly", color: "#2a1f1c" }, sw: 7.8 }
+  };
+  var EXTRAS = {
+    uni_admin: { id: "uni_admin", name: "ADMIN", top: { kind: "cardigan", color: "#8a7aa8", shirt: "#f4f1ea" }, trousers: "#4a4d57", hair: { style: "bun", color: "#6b6b70" }, glasses: "round", lanyard: "#4c7399", held: "folder", hem: 1 },
+    landlord: { id: "landlord", name: "LANDLORD", hgt: 1, sw: 8.6, hem: 2.2, top: { kind: "polo", color: "#8a9a62" }, trousers: "#6b5a44", hair: { style: "grey", color: "#b9b6ae" }, facial: "beard", held: "keys" },
+    council_officer: { id: "council_officer", name: "COUNCIL", top: { kind: "blazer", color: "#4c7399", shirt: "#f4f1ea" }, lower: "skirt", trousers: "#3d5875", hair: { style: "bob", color: "#3a2a22" }, lanyard: "#c4574f", held: "tablet", sw: 6.8 },
+    slick_sid: { id: "slick_sid", name: "SLICK SID", sw: 7, top: { kind: "suit", color: "#4a3b66", shirt: "#f4f1ea" }, trousers: "#3a2f52", shoes: "#5a2424", hair: { style: "slick", color: "#1a1a1a" }, glasses: "shades", facial: "stache", tie: "#c4574f", pocketSquare: "#e6853a", stripes: true, held: "clipboard" },
+    warehouse_supervisor: { id: "warehouse_supervisor", name: "SUPERVISOR", sw: 8.4, hem: 1.6, top: { kind: "vest", color: "#e0a43e", accent: "#e8e8dc", shirt: "#f4f1ea" }, trousers: "#33363f", shoes: "#4a3a2a", hair: { style: "short", color: "#3a2a22" }, hat: { kind: "hardhat", color: "#f2d24a" }, facial: "stubble", held: "clipboard" },
+    recruiter: { id: "recruiter", name: "RECRUITER", top: { kind: "shirt", color: "#5f9ea0", shirt: "#f4f1ea" }, trousers: "#33363f", hair: { style: "pony", color: "#7a4a2a" }, lanyard: "#e6853a", headset: true, held: "tablet", sw: 6.9 },
+    // plain background folk
+    student_a: { id: "student_a", name: "", top: { kind: "jumper", color: "#c4574f" }, trousers: "#33363f", hair: { style: "short", color: "#3a2a22" } },
+    student_b: { id: "student_b", name: "", top: { kind: "jumper", color: "#4c7399" }, trousers: "#40434c", hair: { style: "bun", color: "#2a1f1c" } },
+    shopper: { id: "shopper", name: "", top: { kind: "coat", color: "#e0a43e" }, trousers: "#40434c", hair: { style: "bob", color: "#2a1f1c" } }
+  };
+  var COATS = ["#c4574f", "#4c7399", "#8a9a62", "#e0a43e", "#7a6aa8", "#5b5b60", "#6f9a8e", "#d27a3a", "#9a5b7a"];
+  var TROUS = ["#33363f", "#40434c", "#3b4256", "#4a4d57", "#5a4a3a"];
+  var HAIRS = [["short", "#3a2a22"], ["curly", "#1e1a1a"], ["bun", "#2a1f1c"], ["bob", "#6b4a2c"], ["pony", "#2a1f1c"], ["grey", "#a8a6a0"], ["short", "#6b4a2c"], ["bald", "#1e1a1a"]];
+  var KINDS = ["jumper", "coat", "shirt", "cardigan", "polo", "blazer"];
+  function randomExtra(seed) {
+    const R2 = seeded(seed + 101);
+    const pick = (a) => a[Math.floor(R2(0, a.length - 1e-3))];
+    const h = pick(HAIRS);
+    return { id: "bg" + seed, name: "", hgt: R2(0.9, 1.05), sw: R2(6.8, 8.2), top: { kind: pick(KINDS), color: pick(COATS), shirt: "#f4f1ea" }, trousers: pick(TROUS), hair: { style: h[0], color: h[1] }, glasses: R2() < 0.2 ? "round" : null, held: R2() < 0.25 ? pick(["phone", "mug", "folder"]) : void 0 };
+  }
+  function resolveLook(key, override = {}) {
+    const base = HOSTS[key] || EXTRAS[key];
+    if (!base) throw new Error("unknown cast key: " + key + " (hosts: " + Object.keys(HOSTS) + "; extras: " + Object.keys(EXTRAS) + ")");
+    return { ...base, ...override, top: { ...base.top, ...override.top || {} }, hair: { ...base.hair, ...override.hair || {} } };
+  }
+  var TAGS = { alif: "#4c7399", sam: "#e6853a", narrator: "#8a8f98", slick_sid: "#7a3b66", landlord: "#8a9a62", council_officer: "#3d5875", uni_admin: "#8a7aa8", warehouse_supervisor: "#e0a43e", recruiter: "#5f9ea0" };
+
+  // src/acting.ts
+  var EMO_FACE = {
+    calm: "neutral",
+    story: "neutral",
+    hush: "neutral",
+    cheer: "happy",
+    excited: "happy",
+    happy: "happy",
+    surprised: "shocked",
+    shocked: "shocked",
+    worried: "worried",
+    panic: "worried",
+    sad: "sad",
+    angry: "angry",
+    sly: "sly",
+    relieved: "relieved",
+    thinking: "thinking",
+    neutral: "neutral"
+  };
+  var REACT = { worried: "worried", panic: "shocked", angry: "worried", surprised: "shocked", shocked: "shocked", excited: "happy", cheer: "happy", sad: "sad", sly: "thinking", happy: "happy", calm: "neutral", story: "neutral", relieved: "happy" };
+  var STRONG = /* @__PURE__ */ new Set(["worried", "panic", "angry", "surprised", "shocked", "excited", "cheer", "happy", "sly", "relieved", "sad"]);
+  var POSES = {
+    down: { near: [46.5, 77], far: [37.5, 76], nh: "rest", fh: "rest" },
+    clasp: { near: [47, 67], far: [43, 68], nh: "rest", fh: "rest" },
+    hold: { near: [56, 57], far: [38, 72], nh: "rest", fh: "rest" },
+    crossed: { near: [47, 58], far: [36, 60], nh: "rest", fh: "rest" },
+    hip: { near: [52, 69], far: [38, 74], nh: "rest", fh: "rest" },
+    open: { near: [61, 58], far: [39, 71], nh: "open", fh: "rest", tilt: -2 },
+    open2: { near: [62, 60], far: [24, 61], nh: "open", fh: "open", tilt: -3 },
+    point: { near: [67, 46], far: [38, 72], nh: "point", fh: "rest", tilt: -3, nod: 0.5 },
+    count: { near: [58, 52], far: [40, 64], nh: "point", fh: "open" },
+    up: { near: [57, 29], far: [26, 31], nh: "open", fh: "open", tilt: 4, lift: 1.2 },
+    head: { near: [48, 30], far: [34, 32], nh: "open", fh: "open", tilt: 6, nod: 0.8 },
+    chin: { near: [50, 38.5], far: [40, 62], nh: "rest", fh: "rest", tilt: 5 },
+    shrug: { near: [58, 62], far: [26, 62], nh: "open", fh: "open", tilt: 8, lift: 2.6, nod: 0.4 },
+    wave: { near: [59, 33], far: [38, 74], nh: "open", fh: "rest" },
+    fist: { near: [59, 54], far: [38, 70], nh: "rest", fh: "rest", tilt: -4, lean: 2 },
+    present: { near: [64, 61], far: [18, 61], nh: "open", fh: "open", lift: 0.6 },
+    facepalm: { near: [47, 30], far: [38, 74], nh: "open", fh: "rest", tilt: 8, nod: 1.4 },
+    tremble_hold: { near: [57, 31], far: [33, 34], nh: "rest", fh: "rest", tilt: -4 }
+  };
+  var REST = { alif: "clasp", sam: "down" };
+  var GESTURES = {
+    explain: [[-0.34, "clasp"], [-0.04, "open"], [0.5, "open"], [0.95, "rest"]],
+    point: [[-0.36, "clasp"], [-0.04, "point"], [0.55, "point"], [1, "rest"]],
+    count: [[-0.3, "hold"], [-0.02, "count"], [0.6, "count"], [1, "rest"]],
+    big: [[-0.36, "open"], [-0.04, "open2"], [0.55, "open2"], [1, "rest"]],
+    panic: [[-0.3, "hold"], [-0.04, "up"], [0.9, "up"], [1.3, "rest"]],
+    headhold: [[-0.3, "hold"], [-0.04, "head"], [1.1, "head"], [1.5, "rest"]],
+    fist: [[-0.32, "hold"], [-0.04, "fist"], [0.6, "fist"], [1, "rest"]],
+    think: [[-0.4, "down"], [0, "chin"], [1, "chin"], [1.4, "rest"]],
+    shrug: [[-0.34, "hold"], [-0.05, "shrug"], [0.7, "shrug"], [1.1, "rest"]],
+    present: [[-0.35, "clasp"], [-0.04, "present"], [0.7, "present"], [1.1, "rest"]],
+    facepalm: [[-0.3, "hold"], [-0.04, "facepalm"], [1.2, "facepalm"], [1.6, "rest"]],
+    wave: [[-0.3, "hold"], [-0.04, "wave"], [0.4, "wave"], [0.8, "rest"]],
+    hold: [[-0.3, "down"], [0, "hold"], [10, "hold"]]
+  };
+  var PERSONA = {
+    alif: { calm: ["explain", "point", "count"], strong: { sly: ["shrug"], worried: ["explain"], angry: ["fist"], happy: ["present"], relieved: ["present"], excited: ["present"], sad: ["think"] }, gapMin: 1.5 },
+    sam: { calm: ["explain", "big"], strong: { worried: ["panic", "headhold"], panic: ["panic", "headhold"], angry: ["fist"], happy: ["big", "present"], excited: ["big", "present"], cheer: ["big"], sly: ["shrug"], surprised: ["panic"], sad: ["headhold"], relieved: ["present"] }, gapMin: 1.1 },
+    default: { calm: ["explain", "point"], strong: { sly: ["shrug"], worried: ["panic"], angry: ["fist"], happy: ["big"], excited: ["big"] }, gapMin: 1.4 }
+  };
+  var Actor = class {
+    constructor(o) {
+      __publicField(this, "key");
+      __publicField(this, "fig");
+      __publicField(this, "x");
+      __publicField(this, "y");
+      __publicField(this, "dir");
+      __publicField(this, "s");
+      __publicField(this, "pose");
+      __publicField(this, "segs", []);
+      __publicField(this, "pulses", []);
+      __publicField(this, "nods", []);
+      __publicField(this, "pkeys", []);
+      __publicField(this, "blinks", []);
+      __publicField(this, "glances", []);
+      __publicField(this, "speakLines", []);
+      __publicField(this, "rest");
+      __publicField(this, "held", "");
+      __publicField(this, "heldAt", []);
+      __publicField(this, "trembleSpans", []);
+      __publicField(this, "sp", { nx: new Spring(70, 9), ny: new Spring(70, 9), fx: new Spring(70, 9), fy: new Spring(70, 9), tilt: new Spring(80, 10), lift: new Spring(90, 10), sway: new Spring(14, 5), nod: new Spring(120, 11) });
+      __publicField(this, "simN", 0);
+      __publicField(this, "alwaysHeld", "");
+      Object.assign(this, o);
+      this.rest = o.rest || REST[o.key] || "down";
+    }
+    // ---- pure functions of (quantised) time
+    exprAt(t) {
+      let cur = EXPRESSIONS.neutral;
+      for (const sg of this.segs) {
+        const w = smooth(sg.t0, sg.t0 + sg.ri, t) * (1 - smooth(sg.t1, sg.t1 + sg.ro, t)) * (sg.k ?? 1);
+        if (w > 1e-3) cur = blendExpr(cur, EXPRESSIONS[sg.name] || EXPRESSIONS.neutral, w);
+      }
+      let p = 0;
+      for (const pt3 of this.pulses) {
+        const u = t - pt3;
+        if (u >= 0 && u < 0.5) p = Math.max(p, Math.sin(Math.PI * Math.min(1, u / 0.5)) ** 0.8);
+      }
+      if (p > 0) cur = { ...cur, bL: cur.bL + 0.45 * p, bR: cur.bR + 0.45 * p };
+      return cur;
+    }
+    blinkAt(t) {
+      for (const b of this.blinks) {
+        const u = t - b;
+        if (u >= 0 && u < 0.26) return [1, 0.45, 0.05, 0.05, 0.45, 1][Math.min(5, Math.floor(u * 24 / 1))] ?? 1;
+      }
+      return 1;
+    }
+    poseAt(t) {
+      const K = this.pkeys;
+      const rest = POSES[this.rest] || POSES.down;
+      const P = (n) => n === "rest" ? rest : POSES[n] || rest;
+      let a = rest, b = rest, u = 0, ta = -1e9, tb = 1e9;
+      for (let i = 0; i < K.length; i++) {
+        if (K[i].t <= t) {
+          a = P(K[i].pose);
+          ta = K[i].t;
+          if (K[i + 1]) {
+            b = P(K[i + 1].pose);
+            tb = K[i + 1].t;
+          } else {
+            b = a;
+            tb = 1e9;
+          }
+        }
+      }
+      if (ta < -1e8 && K.length) {
+        a = rest;
+        b = P(K[0].pose);
+        ta = K[0].t - 0.4;
+        tb = K[0].t;
+      }
+      u = tb >= 1e9 ? 0 : smooth(ta, tb, t);
+      const m = (p, q) => [lerp(p[0], q[0], u), lerp(p[1], q[1], u)];
+      return { near: m(a.near, b.near), far: m(a.far, b.far), nh: u > 0.5 ? b.nh : a.nh, fh: u > 0.5 ? b.fh : a.fh, tilt: lerp(a.tilt || 0, b.tilt || 0, u), nod: lerp(a.nod || 0, b.nod || 0, u), lift: lerp(a.lift || 0, b.lift || 0, u), lean: lerp(a.lean || 0, b.lean || 0, u) };
+    }
+    mouthAt(t) {
+      for (const L2 of this.speakLines) {
+        if (t < L2.start - 0.05 || t > L2.end + 0.25) continue;
+        let cur = "A", en = 0.55;
+        for (const c of L2.cues) {
+          if (c.t <= t) {
+            cur = c.shape;
+            en = c.s ? 1 : 0.6;
+          } else break;
+        }
+        if (t > L2.end + 0.05) cur = "A";
+        return { shape: cur, energy: en };
+      }
+      return { shape: "A", energy: 0 };
+    }
+    lookAt(t) {
+      for (const [a, b, lx, ly] of this.glances) if (t >= a && t < b) {
+        const k = Math.min(smooth(a, a + 0.12, t), 1 - smooth(b - 0.12, b, t));
+        return [lerp(0.5, lx, k), ly * k];
+      }
+      return [0.5, 0];
+    }
+    nodAt(t) {
+      let n = 0;
+      for (const nt of this.nods) {
+        const u = t - nt;
+        if (u >= 0 && u < 0.45) n = Math.max(n, Math.sin(Math.PI * u / 0.45) * 1.2);
+      }
+      return n;
+    }
+    swayTarget(t) {
+      return Math.sin(t * 0.37 + hash(this.key) % 7) * 0.9;
+    }
+    tremAt(t) {
+      for (const [a, b] of this.trembleSpans) if (t >= a - 0.2 && t <= b + 0.2) return smooth(a - 0.2, a + 0.2, t) * (1 - smooth(b, b + 0.2, t));
+      return 0;
+    }
+    heldAt_(t) {
+      let h = this.alwaysHeld;
+      for (const [a, n] of this.heldAt) if (t >= a) h = n;
+      return h;
+    }
+    /** advance the follow-through springs by fixed 1/48 s steps up to time t (deterministic) */
+    simTo(t) {
+      const target = Math.round(t * 48);
+      if (target < this.simN) this.simReset();
+      while (this.simN < target) {
+        const ts = onTwos(this.simN / 48);
+        const p = this.poseAt(ts);
+        const dt = 1 / 48;
+        this.sp.nx.step(p.near[0], dt);
+        this.sp.ny.step(p.near[1], dt);
+        this.sp.fx.step(p.far[0], dt);
+        this.sp.fy.step(p.far[1], dt);
+        this.sp.tilt.step(p.tilt + this.exprTilt(ts), dt);
+        this.sp.lift.step(p.lift, dt);
+        this.sp.sway.step(this.swayTarget(ts), dt);
+        this.sp.nod.step(p.nod + this.nodAt(ts), dt);
+        this.simN++;
+      }
+    }
+    exprTilt(t) {
+      const e = this.exprAt(t);
+      return (e.skew > 0.5 ? 5 : 0) + (e.ang > 0.5 ? -3 : 0) + (e.ang < -0.5 ? -2 : 0) + e.happy * 2;
+    }
+    simReset() {
+      const p = this.poseAt(0);
+      this.sp.nx.reset(p.near[0]);
+      this.sp.ny.reset(p.near[1]);
+      this.sp.fx.reset(p.far[0]);
+      this.sp.fy.reset(p.far[1]);
+      this.sp.tilt.reset(0);
+      this.sp.lift.reset(0);
+      this.sp.sway.reset(0);
+      this.sp.nod.reset(0);
+      this.simN = 0;
+    }
+    state(t, tq, base) {
+      const p = this.poseAt(tq);
+      const m = this.mouthAt(t);
+      const e = this.exprAt(tq);
+      const [lx, ly] = this.lookAt(tq);
+      const trem = this.tremAt(tq);
+      const breathe = Math.sin(tq * 2 * Math.PI * 0.27 + hash(this.key) % 5);
+      const tw2 = Math.sin(tq * 41) * 0.7 * trem;
+      return {
+        ...base,
+        expr: e,
+        tilt: this.sp.tilt.x,
+        nod: this.sp.nod.x * 0.5,
+        lookX: lx,
+        lookY: ly,
+        sway: this.sp.sway.x,
+        lean: p.lean,
+        shLift: this.sp.lift.x,
+        breathe,
+        trem,
+        near: [this.sp.nx.x + tw2, this.sp.ny.x],
+        far: [this.sp.fx.x, this.sp.fy.x],
+        nearHand: p.nh,
+        farHand: p.fh,
+        mouth: m.shape,
+        mouthOpen: m.energy,
+        blink: this.blinkAt(tq),
+        pose: this.pose,
+        held: this.heldAt_(tq),
+        heldRot: this.heldAt_(tq) === "letter" ? 8 + Math.sin(tq * 34) * 6 * trem : 0
+      };
+    }
+  };
+  function directCast(actors2, lines2, acts2, dur) {
+    const keys = Object.keys(actors2);
+    const R2 = seeded(77);
+    for (const k of keys) {
+      actors2[k].speakLines = lines2.filter((l) => l.speaker === k);
+    }
+    for (const k of keys) {
+      const A = actors2[k], r = seeded(hash(k) + 5);
+      let t = r(0.6, 2.2);
+      while (t < dur) {
+        A.blinks.push(+t.toFixed(3));
+        t += r(2.3, 4.8);
+      }
+      for (const l of lines2) {
+        A.blinks.push(l.end + 0.18);
+        if (r() < 0.5) A.blinks.push(l.start - 0.05);
+      }
+      A.blinks.sort((a, b) => a - b);
+    }
+    const speakerKeys = (l) => l.speaker && actors2[l.speaker] ? [l.speaker] : [];
+    for (const l of lines2) {
+      const face = EMO_FACE[l.emotion] || "neutral";
+      const sk = speakerKeys(l)[0];
+      if (sk) {
+        const A = actors2[sk];
+        A.segs.push({ t0: l.start - 0.2, t1: l.end + 0.3, name: face, ri: 0.22, ro: 0.6, k: face === "neutral" ? 1 : 1 });
+        if (l.emotion === "panic" || l.emotion === "worried" || l.emotion === "surprised") A.trembleSpans.push([l.start + 0.3, l.end]);
+        const stress = l.cues.filter((c) => c.s).map((c) => c.t);
+        const pts = stress.length ? stress : l.words.filter((w, i) => i === 0 || w.t0 - l.words[i - 1].t1 > 0.18).map((w) => w.t0);
+        for (const tt of pts) {
+          A.pulses.push(tt);
+          if (R2() < 0.6) A.nods.push(tt + 0.02);
+        }
+        const pers = PERSONA[sk] || PERSONA.default;
+        const strong = STRONG.has(l.emotion);
+        let last = -9;
+        const cand = pts.concat(l.words.filter((w) => /[0-9]|£|pounds|nine|hundred|exempt|never|always|only|free|must|stop/i.test(w.w)).map((w) => w.t0)).sort((a, b) => a - b);
+        let n = 0;
+        for (const tt of cand) {
+          if (tt - last < pers.gapMin || tt > l.end - 0.35) continue;
+          const pool = strong ? pers.strong[l.emotion] || pers.calm : pers.calm;
+          const g = pool[Math.floor(R2(0, pool.length - 1e-3))];
+          addGesture(A, g, tt);
+          last = tt;
+          n++;
+        }
+        if (l.emotion === "sly" && !A.pkeys.some((p) => p.pose === "shrug" && Math.abs(p.t - (l.end - 0.5)) < 0.8)) addGesture(A, "shrug", Math.max(l.start + 0.6, l.end - 0.55));
+        if (l.pause >= 0.4 || true) {
+          const g0 = l.end + 0.15;
+          A.glances.push([g0, g0 + 0.7 + R2(0, 0.4), -0.3, 0.6]);
+        }
+      }
+      const react = REACT[l.emotion] || "neutral";
+      for (const k of keys) {
+        if (k === sk) continue;
+        if (react !== "neutral") {
+          const dly = 0.55 + hash(k + l.i) % 20 / 100;
+          const A = actors2[k];
+          A.segs.push({ t0: l.start + dly, t1: l.end + 0.1, name: react, ri: 0.25, ro: 0.6, k: react === "worried" && l.emotion === "worried" ? 0.7 : 0.85 });
+          A.nods.push(l.end - 0.1);
+        } else if (sk) {
+          actors2[k].nods.push(l.start + 1.1, l.end - 0.2);
+        }
+      }
+    }
+    for (const a of acts2) {
+      const A = actors2[a.who];
+      if (!A) continue;
+      if (a.expr) A.segs.push({ t0: a.t - 0.1, t1: a.t + (a.dur ?? 1.6), name: a.expr, ri: 0.2, ro: 0.5 });
+      if (a.gesture) addGesture(A, a.gesture, a.t);
+      if (a.held !== void 0) A.heldAt.push([a.t, a.held === "none" ? "" : a.held]);
+      if (a.expr === "worried" || a.expr === "shocked") A.trembleSpans.push([a.t, a.t + (a.dur ?? 1.6)]);
+    }
+    for (const k of keys) {
+      actors2[k].pkeys.sort((a, b) => a.t - b.t);
+      actors2[k].segs.sort((a, b) => a.t0 - b.t0);
+      actors2[k].heldAt.sort((a, b) => a[0] - b[0]);
+      actors2[k].simReset();
+    }
+  }
+  function addGesture(A, name, at) {
+    const g = GESTURES[name] || GESTURES.explain;
+    const keys = g.map(([dt, pose]) => ({ t: at + dt, pose }));
+    const t0 = keys[0].t - 0.1, t1 = keys[keys.length - 1].t + 0.1;
+    if (A.pkeys.some((p) => p.t > t0 && p.t < t1)) return;
+    A.pkeys.push(...keys);
+  }
+  function planCamera(lines2, cast2, dur, acts2) {
+    const out = [{ t: 0, shot: "wide", on: null, move: "push" }];
+    const hosts = cast2.filter((k) => k === "alif" || k === "sam");
+    const partner = (k) => cast2.find((c) => c !== k) || k;
+    let lastCut = 0, closeRun = 0;
+    const push = (t, shot, on, move = "cut") => {
+      const prev = out[out.length - 1];
+      if (t - prev.t < 1.25 && out.length > 1) return;
+      if (prev.shot === shot && prev.on === on) return;
+      out.push({ t, shot, on, move });
+      lastCut = t;
+      closeRun = shot === "close" ? closeRun + 1 : 0;
+    };
+    for (const l of lines2) {
+      const sk = l.speaker && cast2.includes(l.speaker) ? l.speaker : null;
+      const strong = STRONG.has(l.emotion);
+      const len = l.end - l.start;
+      if (!sk) {
+        if (l.start > 2.5) push(l.start, "medium", null, "pan");
+        continue;
+      }
+      if (strong && closeRun < 2) {
+        push(l.start + 0.25, "close", sk);
+        if (len > 4.2) push(l.start + len * 0.62, "medium", null);
+      } else if (len > 4.5) {
+        push(l.start, "medium", null);
+        push(l.start + len * 0.45, "single", sk, "push");
+      } else push(l.start, len > 2.2 ? "single" : "medium", len > 2.2 ? sk : null);
+      const other = partner(sk);
+      if (strong && other !== sk && len > 1.6 && l.pause >= 0.3 && closeRun < 3) push(Math.max(l.start + 0.4, l.end - 0.35), "close", other);
+      if (closeRun >= 2) closeRun = 0;
+    }
+    const last = lines2[lines2.length - 1];
+    if (last) push(Math.max(last.end + 0.2, dur - 1.4), "medium", null, "push");
+    return out;
+  }
+
+  // src/gait.ts
+  var clamp3 = (x, a, b) => Math.max(a, Math.min(b, x));
+  var smooth2 = (e0, e1, x) => {
+    const t = clamp3((x - e0) / (e1 - e0), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  var minJerk = (s) => s * s * s * (10 - 15 * s + 6 * s * s);
+  function knee(hip, ankle, l1, l2) {
+    const dx = ankle[0] - hip[0], dy = ankle[1] - hip[1];
+    const d = Math.min(Math.hypot(dx, dy), l1 + l2 - 0.01);
+    const th = Math.atan2(dy, dx);
+    const al = Math.acos(clamp3((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1));
+    const c1 = [hip[0] + l1 * Math.cos(th - al), hip[1] + l1 * Math.sin(th - al)];
+    const c2 = [hip[0] + l1 * Math.cos(th + al), hip[1] + l1 * Math.sin(th + al)];
+    return c1[0] > c2[0] ? c1 : c2;
+  }
+  var GAIT_PRESETS = {
+    // natural adult walk, ~2 steps/s
+    walk: { period: 1, duty: 0.62, stride: 24, lift: 3.4, heelOff: 15, heelKick: 0, thigh: 23, shin: 23, ankleY: 118.4, ground: 120, toe: 4.2 },
+    // kimono, tight skirt, geta: shorter stride, very low lift
+    shuffle: { period: 0.9, duty: 0.64, stride: 18, lift: 2.4, heelOff: 12, heelKick: 0, thigh: 23, shin: 23, ankleY: 116, ground: 120, toe: 4.2 },
+    // child's or adult's run: short ground contact, flight phase, heel kick
+    run: { period: 0.5, duty: 0.36, stride: 16, lift: 12, heelOff: 10, heelKick: 3.5, thigh: 13, shin: 13, ankleY: 118, ground: 120, toe: 3 }
+  };
+  function gait(opts = {}) {
+    const kind = opts.kind ?? "walk";
+    const o = { ...GAIT_PRESETS[kind], ...opts, kind };
+    const { period, duty, stride: S, lift, heelOff, heelKick, thigh, shin, ankleY, ground, toe } = o;
+    const reach = (thigh + shin) * 0.983;
+    const restHip = ankleY - reach;
+    const speed = S / (duty * period);
+    const foot = (u) => {
+      u = (u % 1 + 1) % 1;
+      if (u < duty) {
+        const x2 = 40 + S / 2 - S * u / duty;
+        const peel = smooth2(duty - 0.14, duty, u);
+        const th = heelOff * peel * Math.PI / 180;
+        const px = x2 + toe, py = ground, ox = -toe, oy = ankleY - ground;
+        return { ankle: [px + ox * Math.cos(th) - oy * Math.sin(th), py + ox * Math.sin(th) + oy * Math.cos(th)], pitch: heelOff * peel, stance: true };
+      }
+      const s = (u - duty) / (1 - duty);
+      const x = 40 - S / 2 + S * minJerk(s) - heelKick * Math.sin(Math.PI * Math.min(1, s * 1.6));
+      const y = ankleY - lift * Math.pow(Math.sin(Math.PI * Math.pow(s, heelKick ? 0.7 : 1)), 1.2);
+      return { ankle: [x, y], pitch: heelOff * Math.pow(1 - smooth2(0, 0.55, s), 1.4), stance: false };
+    };
+    return {
+      ...o,
+      speed,
+      pose(phase, go = 1) {
+        const raw = [foot(phase), foot(phase + 0.5)];
+        if (go < 1) raw.forEach((fo, i) => {
+          const rest = 40 + (i ? -2 : 2);
+          fo.ankle = [rest + (fo.ankle[0] - rest) * go, ankleY + (fo.ankle[1] - ankleY) * go];
+          fo.pitch *= go;
+          fo.stance = true;
+        });
+        let hipY = restHip;
+        const half = (phase % 0.5 + 0.5) % 0.5;
+        if (heelKick && go >= 1) {
+          hipY = half < duty ? restHip + 1.4 * Math.sin(Math.PI * half / duty) : restHip - 2.6 * Math.sin(Math.PI * (half - duty) / (0.5 - duty));
+        } else {
+          for (const fo of raw) if (fo.stance) {
+            const dx = fo.ankle[0] - 40;
+            hipY = Math.max(hipY, fo.ankle[1] - Math.sqrt(Math.max(1, reach * reach - dx * dx)));
+          }
+        }
+        const hip = [40, hipY];
+        const feet = raw.map((fo) => ({ ...fo, knee: knee(hip, fo.ankle, thigh, shin) }));
+        const front = feet[0].ankle[0] >= feet[1].ankle[0] ? 0 : 1;
+        return { hip, feet, front, bob: hipY - restHip };
+      }
+    };
+  }
+
+  // src/extras.ts
+  var CYCLE = (S, duty) => S / duty;
+  function plan(x0, x1, t0, v, zones2, ri0 = 0, wait = 1.1) {
+    const segs = [];
+    let pos = x0, t = t0, dirv = x1 >= x0 ? 1 : -1, target = x1, ri = ri0;
+    const exitFor = (d) => d > 0 ? W + 90 : -90;
+    for (let iter = 0; iter < 3; iter++) {
+      for (const [a, b] of zones2) if (pos > a && pos < b) {
+        pos = dirv > 0 ? a - 4 : b + 4;
+      }
+      let stop = null;
+      for (const [a, b] of zones2) {
+        if (dirv > 0 && a >= pos - 0.5 && a < target) stop = stop === null ? a : Math.min(stop, a);
+        if (dirv < 0 && b <= pos + 0.5 && b > target) stop = stop === null ? b : Math.max(stop, b);
+      }
+      const end = stop === null ? target : stop;
+      const D2 = Math.abs(end - pos);
+      if (D2 > 1) {
+        const ro = stop === null ? 0 : 0.3;
+        const T = D2 / v + (ri + ro) / 2;
+        segs.push({ kind: "walk", x0: pos, x1: end, ta: t, tb: t + T, dir: dirv, ri, ro });
+        t += T;
+        pos = end;
+      }
+      if (stop === null) break;
+      segs.push({ kind: "stand", x0: pos, x1: pos, ta: t, tb: t + wait, dir: dirv });
+      t += wait;
+      dirv = dirv > 0 ? -1 : 1;
+      target = exitFor(dirv);
+      ri = 0.3;
+      wait = 1;
+    }
+    return segs;
+  }
+  var BgFigure = class {
+    constructor(parent, spec, lanes, zones2, idx) {
+      __publicField(this, "fig");
+      __publicField(this, "y");
+      __publicField(this, "g");
+      __publicField(this, "segs", []);
+      __publicField(this, "gt");
+      __publicField(this, "s");
+      __publicField(this, "phase0");
+      __publicField(this, "look");
+      __publicField(this, "lane");
+      __publicField(this, "spec");
+      __publicField(this, "actor", null);
+      __publicField(this, "v", 62);
+      __publicField(this, "yBase");
+      __publicField(this, "x", 0);
+      this.spec = spec;
+      this.lane = lanes[spec.lane || "mid"] || lanes.mid;
+      const seed = typeof spec.look === "number" ? spec.look : spec.seed ?? idx * 7 + 3;
+      this.look = typeof spec.look === "string" ? resolveLook(spec.look, spec.lookOverride || {}) : { ...randomExtra(seed), ...spec.lookOverride || {} };
+      if (spec.held) this.look = { ...this.look, held: spec.held };
+      this.s = this.lane.s * (this.look.hgt ?? 1);
+      this.y = this.lane.y + (spec.y ?? 0);
+      this.yBase = this.y;
+      this.fig = createFigure(parent, this.look);
+      this.g = this.fig.g;
+      this.phase0 = hash(String(seed)) % 100 / 100;
+      const r = seeded(seed + 9);
+      const period = 0.92 + r(0, 0.28);
+      this.gt = gait({ kind: "walk", period, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
+      this.v = this.gt.speed * this.lane.s * 0.95;
+      const halfW = 12 * this.s + 4;
+      const zn = zones2.map(([a, b]) => [a - halfW, b + halfW]);
+      if (spec.kind === "walker") {
+        const x0 = spec.from ?? (r() < 0.5 ? -60 : W + 60), x1 = spec.to ?? (x0 < W / 2 ? W + 90 : -90);
+        this.segs = plan(x0, x1, spec.at ?? 0, this.v, zn, x0 < 0 || x0 > W ? 0.3 : 0, spec.wait ?? 1.1);
+      }
+    }
+    posAt(t) {
+      const S = this.segs;
+      if (!S.length) return { x: this.spec.x ?? 0, dir: this.spec.dir ?? 1, go: 0, dist: 0 };
+      let dist = 0;
+      for (const sg of S) {
+        if (sg.kind === "walk") {
+          if (t < sg.ta) return { x: sg.x0, dir: sg.dir, go: 0, dist };
+          const T = sg.tb - sg.ta, u = Math.min(t - sg.ta, T);
+          const ri = Math.max(1e-6, sg.ri), ro = Math.max(1e-6, sg.ro);
+          let G;
+          if (sg.ri > 0 && u < ri) G = u * u / (2 * ri);
+          else if (sg.ro > 0 && u > T - ro) G = T - (sg.ri + sg.ro) / 2 - (T - u) * (T - u) / (2 * ro) + (sg.ro > 0 ? 0 : 0);
+          else G = u - sg.ri / 2;
+          const d = this.v * G;
+          const go = sg.ri > 0 && u < ri ? u / ri : sg.ro > 0 && u > T - ro ? (T - u) / ro : 1;
+          if (t <= sg.tb) return { x: sg.x0 + sg.dir * d, dir: sg.dir, go: t >= sg.tb ? 0 : go, dist: dist + d };
+          dist += this.v * (T - (sg.ri + sg.ro) / 2);
+        } else {
+          if (t <= sg.tb) return { x: sg.x0, dir: sg.dir, go: 0, dist };
+        }
+      }
+      const last = S[S.length - 1];
+      return { x: last.x1, dir: last.dir, go: 0, dist };
+    }
+    draw(t, tq) {
+      const p = this.posAt(tq);
+      const cyc = CYCLE(this.gt.stride, this.gt.duty) * this.lane.s;
+      const phase = this.phase0 + p.dist / cyc;
+      const pose = this.gt.pose(phase, p.go);
+      const holds = !!this.look.held;
+      const sw2 = Math.sin(phase * Math.PI * 2) * p.go;
+      const sh = [41, 46];
+      const swing = (a) => {
+        const r = a * Math.PI / 180;
+        return [sh[0] + 31 * Math.sin(r), sh[1] + 31 * Math.cos(r)];
+      };
+      const standing = p.go < 0.05;
+      const st = {
+        x: p.x,
+        y: this.y,
+        dir: p.dir,
+        s: this.lane.s,
+        expr: EXPRESSIONS.neutral,
+        tilt: standing ? 3 : 0,
+        nod: 0,
+        lookX: 0.5,
+        lookY: standing ? 0.4 : 0,
+        sway: 0,
+        lean: 1.5 * p.go,
+        shLift: 0,
+        breathe: Math.sin(tq * 1.7),
+        trem: 0,
+        near: holds ? standing && this.look.held === "phone" ? [53, 41] : [56, 57] : swing(-sw2 * 32),
+        far: swing(sw2 * 32),
+        nearHand: "rest",
+        farHand: "rest",
+        mouth: "A",
+        mouthOpen: 0,
+        blink: blinkOf(tq, this.phase0),
+        pose: "walk",
+        walk: pose,
+        held: this.look.held || "",
+        heldRot: 0
+      };
+      this.fig.draw(st);
+      this.x = p.x;
+    }
+  };
+  var blinkOf = (t, ph) => {
+    const c = (t + ph * 3.1) % 3.7;
+    return c < 0.16 ? [1, 0.4, 0.05, 0.4][Math.floor(c / 0.04)] ?? 1 : 1;
+  };
+  var Cyclist = class {
+    constructor(parent, spec, lanes, zones2, idx) {
+      __publicField(this, "g");
+      __publicField(this, "y");
+      __publicField(this, "segs", []);
+      __publicField(this, "v");
+      __publicField(this, "s");
+      __publicField(this, "look");
+      __publicField(this, "fig");
+      __publicField(this, "bike");
+      __publicField(this, "wheels", []);
+      __publicField(this, "spokes", []);
+      __publicField(this, "frame");
+      __publicField(this, "bells", []);
+      __publicField(this, "x", 0);
+      __publicField(this, "rings");
+      __publicField(this, "bellG");
+      __publicField(this, "rings2", 0);
+      const lane = lanes[spec.lane || "mid"] || lanes.mid;
+      this.s = lane.s * 0.95;
+      this.y = lane.y + (spec.y ?? 0);
+      this.look = typeof spec.look === "string" ? resolveLook(spec.look, spec.lookOverride || {}) : { ...randomExtra(spec.seed ?? idx * 11 + 5), top: { kind: "jumper", color: "#d27a3a" } };
+      this.v = 80 * lane.s;
+      const halfW = 36 * this.s;
+      const zn = zones2.map(([a, b]) => [a - halfW, b + halfW]);
+      const x0 = spec.from ?? -140, x1 = spec.to ?? W + 160;
+      this.segs = plan(x0, x1, spec.at ?? 0, this.v, zn, 0, 1.2);
+      this.g = el("g", {}, parent);
+      this.bike = el("g", {}, this.g);
+      this.fig = createFigure(this.g, this.look);
+      this.g.appendChild(this.fig.g);
+      const bg2 = this.bike;
+      this.wheels = [0, 1].map(() => pen(bg2, 0.9));
+      this.spokes = [0, 1].map(() => pen(bg2, 0.35));
+      this.frame = pen(bg2, 1.1);
+      const tire = (k) => this.wheels[k];
+      this.rings = pen(bg2, 0.5);
+      this.bellG = el("path", { fill: "none", stroke: "#e6853a", "stroke-width": 0.6, opacity: 0 }, bg2);
+    }
+    draw(t, tq) {
+      const tmp = this;
+      const S = this.segs;
+      let x = S[0]?.x0 ?? 0, dir = S[0]?.dir ?? 1, go = 0, dist = 0, braking = 0, stillT = 0;
+      for (const sg of S) {
+        if (sg.kind === "walk") {
+          if (tq < sg.ta) break;
+          const T = sg.tb - sg.ta, u = Math.min(tq - sg.ta, T), ri = Math.max(1e-6, sg.ri), ro = Math.max(1e-6, sg.ro);
+          let G;
+          if (sg.ri > 0 && u < ri) G = u * u / (2 * ri);
+          else if (sg.ro > 0 && u > T - ro) G = T - (sg.ri + sg.ro) / 2 - (T - u) * (T - u) / (2 * ro);
+          else G = u - sg.ri / 2;
+          const d = this.v * G;
+          x = sg.x0 + sg.dir * d;
+          dir = sg.dir;
+          dist += d;
+          go = sg.ri > 0 && u < ri ? u / ri : sg.ro > 0 && u > T - ro ? (T - u) / ro : 1;
+          braking = sg.ro > 0 && u > T - ro ? 1 : 0;
+          if (tq <= sg.tb) break;
+          dist += this.v * (T - (sg.ri + sg.ro) / 2) - d;
+          go = 0;
+        } else {
+          x = sg.x0;
+          dir = sg.dir;
+          go = 0;
+          if (tq <= sg.tb) {
+            stillT = tq - sg.ta;
+            break;
+          }
+        }
+      }
+      const sc = this.s;
+      const wr = 12.5, bx0 = 28, bx1 = 66, by = 120 - wr;
+      const rot = dist / (wr * sc) * 1;
+      const wheel = (k, cx) => {
+        setD(this.wheels[k], `M${f(cx - wr)} ${by} a${wr} ${wr} 0 1 0 ${f(2 * wr)} 0 a${wr} ${wr} 0 1 0 ${f(-2 * wr)} 0Z`);
+        let d = "";
+        for (let i = 0; i < 6; i++) {
+          const a = rot + i * Math.PI / 3;
+          d += `M${f(cx)} ${by} L${f(cx + wr * Math.cos(a))} ${f(by + wr * Math.sin(a))} `;
+        }
+        setD(this.spokes[k], d);
+      };
+      wheel(0, bx0);
+      wheel(1, bx1);
+      const seat = [36, 84], bars = [60, 80], crank = [46, 106];
+      setD(this.frame, `M${pt([bx0, by])} L${pt(crank)} L${pt(seat)} L${pt([bx0, by])} M${pt(seat)} L${pt([bars[0] - 2, bars[1] + 2])} L${pt(crank)} M${pt([bx1, by])} L${pt([bars[0] + 2, bars[1] + 6])} L${pt([bars[0] - 1, bars[1] - 3])} l5 -1 M${pt([seat[0] - 2, seat[1] - 1.5])} l6 0`);
+      const pa = rot * 0.9;
+      const ped = (a) => [crank[0] + 7 * Math.cos(a), crank[1] + 7 * Math.sin(a)];
+      const hip = [seat[0], seat[1] - 2];
+      const f0 = ped(pa), f1 = ped(pa + Math.PI);
+      const feet = [f0, f1].map((a) => ({ ankle: a, knee: joint(hip, a, 23, 23, 1), pitch: 0, stance: true }));
+      const near = [bars[0] - 1, bars[1] - 3], far = [bars[0] - 3, bars[1] - 2];
+      const st = { x, y: this.y, dir, s: sc, expr: EXPRESSIONS.neutral, tilt: 0, nod: 0, lookX: 0.6, lookY: 0, sway: 0, lean: 8, shLift: 0, breathe: 0, trem: 0, near, far, nearHand: "rest", farHand: "rest", mouth: "A", mouthOpen: 0, blink: 1, pose: "walk", walk: { hip, feet, front: 0 }, held: "", heldRot: 0 };
+      this.fig.draw(st);
+      const tr = `translate(${f(x)} ${f(this.y)}) scale(${f(dir * sc)} ${f(sc)}) translate(-40 -120)`;
+      setA(this.bike, "transform", tr);
+      this.bike.style.setProperty("--ps", String(1 / sc));
+      const ring = braking || stillT > 0 && stillT < 0.5;
+      setA(this.bellG, "opacity", ring ? 1 : 0);
+      setD(this.bellG, ring ? `M${pt([bars[0] + 5, bars[1] - 6])} l2 -2 M${pt([bars[0] + 7, bars[1] - 3])} l3 0 M${pt([bars[0] + 4, bars[1] - 8])} l0.6 -3` : "");
+      this.g.insertBefore(this.bike, this.fig.g);
+      this.x = x;
+    }
+  };
+  function makeStander(parent, spec, lanes, idx, partner) {
+    const lane = lanes[spec.lane || "mid"] || lanes.mid;
+    const seed = typeof spec.look === "number" ? spec.look : spec.seed ?? idx * 5 + 2;
+    const look = typeof spec.look === "string" ? resolveLook(spec.look, spec.lookOverride || {}) : { ...randomExtra(seed), ...spec.lookOverride || {} };
+    const fig = createFigure(parent, spec.held ? { ...look, held: spec.held } : look);
+    const key = "bg_" + idx;
+    const A = new Actor({ key, fig, x: spec.x ?? 100, y: lane.y + (spec.y ?? 0), dir: spec.dir ?? 1, s: lane.s * (look.hgt ?? 1), pose: spec.kind === "sitter" ? "sit" : "stand", rest: look.held ? "hold" : "down" });
+    if (look.held) A.alwaysHeld = look.held;
+    const r = seeded(seed + 3);
+    let t = r(0.3, 1.5);
+    while (t < 120) {
+      if (spec.kind === "chat" && !look.held) addGesture(A, ["explain", "point", "big"][Math.floor(r(0, 2.99))], t);
+      A.nods.push(t + 0.3);
+      t += r(2.2, 4.2);
+    }
+    A.blinks = [];
+    let b = r(0.5, 2.5);
+    while (b < 120) {
+      A.blinks.push(b);
+      b += r(2.4, 4.6);
+    }
+    A.pkeys.sort((a, b2) => a.t - b2.t);
+    A.simReset();
+    return A;
+  }
+
+  // src/props.ts
+  var R = seeded(31);
+  var rectD = (x0, y0, x1, y1) => `M${f(x0)} ${f(y0)} L${f(x1)} ${f(y0)} L${f(x1)} ${f(y1)} L${f(x0)} ${f(y1)}Z`;
+  var box = (g, x0, y0, x1, y1, col, k = 0.4, w = PS) => {
+    const n = shape(g, w);
+    n.setAttribute("d", rectD(x0, y0, x1, y1));
+    wash(n, col, k);
+    return n;
+  };
+  var label = (g, txt, x, y, size, weight = 700, col = "#1c1c1c", anchor = "middle") => {
+    const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill: col, "font-family": 'Kalam, "Patrick Hand", sans-serif', "font-weight": weight }, g);
+    t.textContent = txt;
+    return t;
+  };
+  var still = (g) => ({ draw() {
+  }, g });
+  var bricks = (g, x0, x1, y0, y1, col, r = R) => {
+    const b = box(g, x0, y0, x1, y1, col, 0.55);
+    let d = "";
+    for (let y = y0 + 4, k = 0; y < y1; y += 4.4, k++) {
+      d += `M${x0} ${f(y)} L${x1} ${f(y)} `;
+      for (let x = x0 + k % 2 * 4.5 + r(0, 6); x < x1; x += 9 + r(0, 7)) d += `M${f(x)} ${f(y)} l0 4.4 `;
+    }
+    const p = pen(g, PD * 0.5);
+    setD(p, d);
+    p.setAttribute("opacity", "0.5");
+    return b;
+  };
+  var windowP = (g, cx, top, w, h, cols = 2, rows = 2) => {
+    const x0 = cx - w / 2;
+    shape(g, PS).setAttribute("d", rectD(x0 - 2, top - 2, x0 + w + 2, top + h + 2));
+    const pane = el("path", { d: rectD(x0, top, x0 + w, top + h) }, g);
+    wash(pane, "#b8d0df", 0.55);
+    let d = "";
+    for (let i = 1; i < cols; i++) d += `M${f(x0 + w * i / cols)} ${f(top)} l0 ${h} `;
+    for (let j = 1; j < rows; j++) d += `M${f(x0)} ${f(top + h * j / rows)} l${w} 0 `;
+    pen(g, PD * 1.1).setAttribute("d", d);
+    pen(g, PD * 0.7).setAttribute("d", `M${f(x0 + w * 0.15)} ${f(top + h * 0.8)} l${f(w * 0.2)} ${f(-h * 0.35)} M${f(x0 + w * 0.3)} ${f(top + h * 0.85)} l${f(w * 0.18)} ${f(-h * 0.3)}`);
+    pen(g, PS * 1.2).setAttribute("d", `M${f(x0 - 3.5)} ${f(top + h + 3)} L${f(x0 + w + 3.5)} ${f(top + h + 3)}`);
+  };
+  var doorP = (g, x, base, w = 34, h = 62, col = "#8a5a3c") => {
+    box(g, x - w / 2, base - h, x + w / 2, base, col, 0.55);
+    pen(g, PD).setAttribute("d", `M${x - w / 2 + 5} ${base - h + 6} l${w - 10} 0 l0 ${h * 0.4} l${-(w - 10)} 0Z M${x - w / 2 + 5} ${base - h * 0.45} l${w - 10} 0 l0 ${h * 0.38} l${-(w - 10)} 0Z`);
+    el("circle", { cx: x + w / 2 - 6, cy: base - h * 0.45, r: 1.6, fill: "#c9a24a", stroke: "#1c1c1c", "stroke-width": 0.4 }, g);
+  };
+  function steam(g, x, y, n = 3, big = 1) {
+    const ps = Array.from({ length: n }, () => pen(g, PD * 1.1));
+    return { draw(t) {
+      ps.forEach((p, i) => {
+        const u = (t * 0.5 + i / n) % 1;
+        const yy = y - u * 26 * big, xx = x + Math.sin(u * 6 + i * 2) * 3 * big + (i - 1) * 4;
+        setD(p, `M${f(xx)} ${f(yy)} q${f(3 * big)} ${f(-4)} 0 ${f(-8)} q${f(-3 * big)} ${f(-4)} 0 ${f(-8)}`);
+        p.setAttribute("opacity", f(Math.sin(u * Math.PI) * 0.8));
+      });
+    } };
+  }
+  function plant(g, x, base, s = 1, col = "#8db279") {
+    const pot = paint(g, "#c9704f", PS);
+    setD(pot, `M${x - 7 * s} ${base - 14 * s} L${x + 7 * s} ${base - 14 * s} L${x + 5 * s} ${base} L${x - 5 * s} ${base}Z`);
+    wash(pot, "#c9704f", 0.6);
+    const lv = Array.from({ length: 6 }, (_, i) => {
+      const p = paint(g, col, PS * 0.9);
+      wash(p, col, 0.6);
+      return p;
+    });
+    return { draw(t, wd = 0) {
+      lv.forEach((p, i) => {
+        const a = -60 + i * 24 + Math.sin(t * 1.2 + i) * 2.5 + wd * 2, r = a * Math.PI / 180, L2 = (26 + i % 2 * 8) * s;
+        const tx = x + Math.sin(r) * L2, ty = base - 14 * s - Math.cos(r) * L2;
+        setD(p, `M${f(x)} ${f(base - 14 * s)} Q${f(x + Math.sin(r) * L2 * 0.4 + 6 * s * (i % 2 ? 1 : -1))} ${f(ty + L2 * 0.3)} ${f(tx)} ${f(ty)} Q${f(x + Math.sin(r) * L2 * 0.5 - 5 * s * (i % 2 ? 1 : -1))} ${f(ty + L2 * 0.5)} ${f(x)} ${f(base - 14 * s)}Z`);
+      });
+    } };
+  }
+  function clock(g, x, y, r = 11, stuckAt) {
+    el("circle", { cx: x, cy: y, r, fill: PAPER, stroke: "#1c1c1c", "stroke-width": PS * 1.2 }, g);
+    let d = "";
+    for (let i = 0; i < 12; i++) {
+      const a = i / 12 * Math.PI * 2;
+      d += `M${f(x + (r - 2.2) * Math.sin(a))} ${f(y - (r - 2.2) * Math.cos(a))} L${f(x + (r - 0.8) * Math.sin(a))} ${f(y - (r - 0.8) * Math.cos(a))} `;
+    }
+    pen(g, PD).setAttribute("d", d);
+    const hh = pen(g, PS * 1.3), mh = pen(g, PS);
+    if (stuckAt) label(g, stuckAt, x, y + r + 8, 7, 700);
+    return { draw(t) {
+      const m = stuckAt ? 0 : 52 + t * 0.6;
+      const am = m / 60 * Math.PI * 2, ah = (10 + m / 60) / 12 * Math.PI * 2;
+      setD(mh, `M${x} ${y} L${f(x + (r - 3) * Math.sin(am))} ${f(y - (r - 3) * Math.cos(am))}`);
+      setD(hh, `M${x} ${y} L${f(x + (r - 5.5) * Math.sin(ah))} ${f(y - (r - 5.5) * Math.cos(ah))}`);
+    } };
+  }
+  function cat(g, x, base, s = 1, sleeping = false) {
+    const body = shape(g, PS * 0.9, "#e8c9a0");
+    const head = shape(g, PS * 0.9, "#e8c9a0");
+    const tail = pen(g, PS * 2.2, "#c9996a");
+    const face = pen(g, PD);
+    return { draw(t) {
+      const br = Math.sin(t * 1.6) * 0.7 * s;
+      setD(body, `M${f(x - 14 * s)} ${f(base)} Q${f(x - 15 * s)} ${f(base - 14 * s + br)} ${f(x)} ${f(base - 15 * s + br)} Q${f(x + 15 * s)} ${f(base - 14 * s)} ${f(x + 14 * s)} ${f(base)}Z`);
+      const hx = x + 12 * s, hy = base - 15 * s + br;
+      setD(head, `M${f(hx - 6 * s)} ${f(hy + 4 * s)} Q${f(hx - 7 * s)} ${f(hy - 5 * s)} ${f(hx - 4 * s)} ${f(hy - 8 * s)} L${f(hx - 2 * s)} ${f(hy - 5 * s)} Q${f(hx + 1 * s)} ${f(hy - 6 * s)} ${f(hx + 3 * s)} ${f(hy - 5 * s)} L${f(hx + 5 * s)} ${f(hy - 8 * s)} Q${f(hx + 8 * s)} ${f(hy - 3 * s)} ${f(hx + 6 * s)} ${f(hy + 4 * s)}Z`);
+      setD(face, sleeping ? `M${f(hx - 2 * s)} ${f(hy)} q1.4 1 2.8 0 M${f(hx + 2 * s)} ${f(hy)} q1.4 1 2.8 0` : `M${f(hx - 1 * s)} ${f(hy)} l0.1 0 M${f(hx + 3.4 * s)} ${f(hy)} l0.1 0`);
+      const sw2 = sleeping ? Math.sin(t * 0.9) * 1.5 : Math.sin(t * 2.4) * 7;
+      setD(tail, `M${f(x - 13 * s)} ${f(base - 2 * s)} Q${f(x - 24 * s)} ${f(base - 4 * s)} ${f(x - 26 * s)} ${f(base - 14 * s + sw2 * s)}`);
+    } };
+  }
+  function zzz(g, x, y) {
+    const ps = [0, 1, 2].map(() => el("text", { "font-family": "Kalam, sans-serif", "font-weight": 700, fill: "#1c1c1c", "text-anchor": "middle" }, g));
+    ps.forEach((p) => p.textContent = "z");
+    return { draw(t) {
+      ps.forEach((p, i) => {
+        const u = (t * 0.4 + i / 3) % 1;
+        p.setAttribute("x", f(x + u * 14 + i * 2));
+        p.setAttribute("y", f(y - u * 26));
+        p.setAttribute("font-size", f(6 + u * 6));
+        p.setAttribute("opacity", f(Math.sin(u * Math.PI)));
+      });
+    } };
+  }
+  function bird(g, x, y, s = 1, dir = 1, seed = 1, mode = "peck") {
+    const body = paint(g, "#a7a9b0", PS * 0.8), head = paint(g, "#8f9199", PS * 0.8), legs = pen(g, PS * 0.7), beak = blot(g, "#e6853a"), eye = blot(g);
+    return { draw(t) {
+      const pk = mode === "peck" ? Math.max(0, Math.sin(t * 4.2 + seed * 2.1)) ** 3 : 0, wob2 = Math.sin(t * 3 + seed) * 0.6;
+      const X2 = (v) => x + dir * v * s, Y = (v) => y + v * s;
+      setD(body, `M${f(X2(-8))} ${f(Y(-6))} Q${f(X2(-2))} ${f(Y(-13))} ${f(X2(7))} ${f(Y(-8))} Q${f(X2(8))} ${f(Y(-2))} ${f(X2(0))} ${f(Y(-1))} Q${f(X2(-8))} ${f(Y(-1))} ${f(X2(-8))} ${f(Y(-6))}Z`);
+      const hx = 7 + pk * 3, hy = -10 + pk * 7;
+      setD(head, `M${f(X2(hx - 3))} ${f(Y(hy))} a${f(3 * s)} ${f(3 * s)} 0 1 1 ${f(dir * 6 * s)} 0 a${f(3 * s)} ${f(3 * s)} 0 1 1 ${f(-dir * 6 * s)} 0Z`);
+      setD(beak, `M${f(X2(hx + 2.6))} ${f(Y(hy - 0.6))} L${f(X2(hx + 6.4))} ${f(Y(hy + 0.6))} L${f(X2(hx + 2.6))} ${f(Y(hy + 1.4))}Z`);
+      setD(eye, `M${f(X2(hx + 1))} ${f(Y(hy - 1))} a0.7 0.7 0 1 0 0.1 0Z`);
+      setD(legs, `M${f(X2(-1))} ${f(Y(-1))} l${f(-wob2)} 0 ${f(0)} ${f(1)} M${f(X2(2))} ${f(Y(-1))} l0 1.8`);
+    } };
+  }
+  function toaster(g, x, base) {
+    box(g, x - 13, base - 14, x + 13, base, "#c9ccd2", 0.55);
+    const toast = paint(g, "#d9b27a", PS * 0.8);
+    const sl = pen(g, PD);
+    setD(sl, `M${x - 8} ${base - 14} l16 0`);
+    return { draw(t) {
+      const c = t % 6, up = c > 4.6 ? Math.sin(Math.min(1, (c - 4.6) / 0.25) * Math.PI / 2) : c < 0.6 ? 1 - c / 0.6 : 0;
+      setD(toast, `M${f(x - 7)} ${f(base - 14 - up * 12)} q0 -4 3.5 -4 q3.5 0 3.5 4 l0 ${f(8 + (1 - up) * 0)} l-7 0Z M${f(x + 1)} ${f(base - 14 - up * 12)} q0 -4 3.5 -4 q3.5 0 3.5 4 l0 8 l-7 0Z`);
+      toast.setAttribute("opacity", f(up > 0.02 ? 1 : 0));
+    } };
+  }
+  function kettle(g, x, base) {
+    const k = paint(g, "#c9ccd2", PS);
+    setD(k, `M${x - 9} ${base} L${x - 8} ${base - 16} Q${x} ${base - 22} ${x + 8} ${base - 16} L${x + 9} ${base}Z`);
+    wash(k, "#b8bcc6", 0.7);
+    pen(g, PS).setAttribute("d", `M${x + 9} ${base - 12} q8 -2 6 -9 M${x - 9} ${base - 14} q-6 -1 -9 -6 l4 -3`);
+    const lid = pen(g, PS * 1.3);
+    const st = steam(g, x - 17, base - 24, 3, 1);
+    return { draw(t) {
+      const r = Math.sin(t * 22) * (t % 7 > 5 ? 0.9 : 0);
+      setD(lid, `M${f(x - 3)} ${f(base - 20.4 + r)} l6 0`);
+      st.draw(t);
+    } };
+  }
+  function noteBoard(g, x, y, w = 70, h = 50, notes = ["milk?", "RENT", "bins!"]) {
+    box(g, x - w / 2, y - h / 2, x + w / 2, y + h / 2, "#c9a77c", 0.5);
+    const cols = ["#fff1a8", "#ffd1c1", "#c9e7c0"];
+    const ns = notes.map((tx, i) => {
+      const gg = el("g", {}, g);
+      const px = x - w / 2 + 6 + i % 2 * (w / 2 - 2), py = y - h / 2 + 5 + Math.floor(i / 2) * (h / 2 - 2);
+      paint(gg, cols[i % 3], PD).setAttribute("d", rectD(0, 0, w / 2 - 8, h / 2 - 8));
+      label(gg, tx, (w / 2 - 8) / 2, (h / 2 - 8) / 2 + 3, 7, 700);
+      return { gg, px, py, i };
+    });
+    return { draw(t, wd = 0) {
+      ns.forEach((n) => setA(n.gg, "transform", `translate(${f(n.px)} ${f(n.py)}) rotate(${f(Math.sin(t * 1.1 + n.i) * 1.2 + (n.i % 2 ? 2 : -2))})`));
+    } };
+  }
+  function sandwichBoard(g, x, base, txt) {
+    const gg = el("g", {}, g);
+    paint(gg, "#f4efe0", PS).setAttribute("d", `M-14 0 L-11 -34 L11 -34 L14 0Z`);
+    pen(gg, PS * 1.2).setAttribute("d", "M-12 0 l-4 5 M12 0 l4 5");
+    txt.forEach((s, i) => label(gg, s, 0, -24 + i * 8, 6.4 - i * 0.2, 700));
+    return { draw(t, wd = 0) {
+      setA(gg, "transform", `translate(${x} ${base}) rotate(${f(Math.sin(t * 2.3) * 1.4 + wd * 1.5)} 0 0)`);
+    } };
+  }
+  function dog(g, x, base, s = 1, dir = 1) {
+    const body = paint(g, "#d9b27a", PS), head = paint(g, "#d9b27a", PS), ear = paint(g, "#a6783f", PS * 0.8), tail = pen(g, PS * 1.8, "#a6783f"), legs = pen(g, PS * 1.3), eye = blot(g), nose = blot(g);
+    return { draw(t) {
+      const X2 = (v) => x + dir * v * s, Y = (v) => base + v * s, wag = Math.sin(t * 11) * 6, pant = Math.sin(t * 2.2) * 0.8;
+      setD(body, `M${f(X2(-14))} ${f(Y(-12))} Q${f(X2(0))} ${f(Y(-20 + pant))} ${f(X2(12))} ${f(Y(-14))} L${f(X2(12))} ${f(Y(-4))} L${f(X2(-14))} ${f(Y(-4))}Z`);
+      setD(head, `M${f(X2(10))} ${f(Y(-20))} Q${f(X2(16))} ${f(Y(-26))} ${f(X2(22))} ${f(Y(-20))} L${f(X2(27))} ${f(Y(-16))} L${f(X2(21))} ${f(Y(-11))} Q${f(X2(12))} ${f(Y(-9))} ${f(X2(10))} ${f(Y(-20))}Z`);
+      setD(ear, `M${f(X2(13))} ${f(Y(-24))} q${f(dir * -4 * s)} ${f(8 * s)} ${f(dir * 1 * s)} ${f(10 * s)}`);
+      setD(tail, `M${f(X2(-14))} ${f(Y(-12))} q${f(dir * -8 * s)} ${f(-4 * s + wag * 0.2)} ${f(dir * -9 * s)} ${f(-12 * s + wag * s * 0.4)}`);
+      setD(legs, `M${f(X2(-10))} ${f(Y(-4))} L${f(X2(-10))} ${f(Y(0))} M${f(X2(-5))} ${f(Y(-4))} L${f(X2(-5))} ${f(Y(0))} M${f(X2(6))} ${f(Y(-4))} L${f(X2(6))} ${f(Y(0))} M${f(X2(10))} ${f(Y(-4))} L${f(X2(10))} ${f(Y(0))}`);
+      setD(eye, `M${f(X2(19))} ${f(Y(-19))} a0.9 0.9 0 1 0 0.1 0Z`);
+      setD(nose, `M${f(X2(26))} ${f(Y(-17))} a1.4 1.2 0 1 0 0.1 0Z`);
+    } };
+  }
+  function bus(g, lane, dur = 26) {
+    const gg = el("g", {}, g);
+    paint(gg, "#c4574f", PS).setAttribute("d", "M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z");
+    wash(gg.lastChild, "#c4574f", 0.75);
+    pen(gg, PS).setAttribute("d", "M0 -22 L100 -22 M0 -3 L100 -3");
+    for (let i = 0; i < 6; i++) {
+      const wx = 6 + i * 15;
+      const r = shape(gg, PD);
+      r.setAttribute("d", rectD(wx, -44, wx + 11, -27));
+      wash(r, "#b8d0df", 0.6);
+      const r2 = shape(gg, PD);
+      r2.setAttribute("d", rectD(wx, -20, wx + 11, -6));
+      wash(r2, "#b8d0df", 0.6);
+    }
+    [18, 80].forEach((wx) => {
+      el("circle", { cx: wx, cy: 0, r: 6, fill: "#2d303b", stroke: "#1c1c1c", "stroke-width": 0.6 }, gg);
+    });
+    label(gg, "23 TOWN CENTRE", 50, -49.5, 5.5, 700);
+    return { draw(t) {
+      const u = (t + lane) % dur / dur, x = -130 + u * (W + 260);
+      setA(gg, "transform", `translate(${f(x)} ${lane}) scale(0.9)`);
+      gg.setAttribute("opacity", f(1));
+    } };
+  }
+  function lampPost(g, x, base, h = 70) {
+    pen(g, PS * 1.5).setAttribute("d", `M${x} ${base} L${x} ${base - h} Q${x} ${base - h - 8} ${x + 8} ${base - h - 8}`);
+    const hd = shape(g, PS);
+    hd.setAttribute("d", `M${x + 3} ${base - h - 10} L${x + 16} ${base - h - 10} L${x + 14} ${base - h - 5} L${x + 5} ${base - h - 5}Z`);
+    wash(hd, "#d9d6cc", 0.4);
+    pen(g, PS).setAttribute("d", `M${x - 3} ${base} L${x + 3} ${base}`);
+  }
+  function tree(g, x, base, cy, r, seed, col = "#a9ca8a") {
+    const Rr = seeded(seed), gg = el("g", {}, g);
+    const trunk = shape(gg, PS);
+    setD(trunk, `M${x - 7} ${base} Q${x - 5} ${(base + cy) / 2} ${x - 3.4} ${cy + r * 0.3} L${x + 3.4} ${cy + r * 0.3} Q${x + 5.5} ${(base + cy) / 2} ${x + 7.5} ${base}Z`);
+    wash(trunk, "#b99f84", 0.5);
+    pen(gg, PD).setAttribute("d", `M${x - 2} ${base - 4} q1 -22 -1 -44 M${x + 3} ${base - 6} q0 -20 1 -36`);
+    const N = 15, pts = Array.from({ length: N }, (_, i) => {
+      const th = i / N * Math.PI * 2, rr = r * (0.88 + Rr(0, 0.22));
+      return { th, x: x + rr * 1.1 * Math.cos(th), y: cy + rr * 0.86 * Math.sin(th) };
+    });
+    const can = shape(gg, PS);
+    wash(can, col, 0.5);
+    const curls = Array.from({ length: 11 }, () => {
+      const a = Rr(0, 6.28), rr = Rr(0.1, 0.78) * r;
+      return { x: x + rr * 1.05 * Math.cos(a), y: cy + rr * 0.8 * Math.sin(a) - 4, p: Rr(0, 6) };
+    });
+    const cp = pen(gg, PD * 1.2);
+    return { g: gg, draw(t, wv = 0) {
+      const P2 = pts.map((p, i) => {
+        const k = (1 - Math.sin(p.th)) / 2;
+        return [p.x + (wv * 3.4 + Math.sin(t * 2.3 + i * 1.7) * 0.7) * k, p.y + Math.sin(t * 1.9 + i * 2.1) * 0.7 * k];
+      });
+      const mid = (a, b) => {
+        const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = mx - x, dy = my - cy, l = Math.hypot(dx, dy) || 1;
+        return [mx + dx / l * r * 0.18, my + dy / l * r * 0.18];
+      };
+      let d = `M${f(P2[0][0])} ${f(P2[0][1])}`;
+      for (let i = 1; i <= P2.length; i++) {
+        const a = P2[i - 1], b = P2[i % P2.length], m = mid(a, b);
+        d += ` Q${f(m[0])} ${f(m[1])} ${f(b[0])} ${f(b[1])}`;
+      }
+      setD(can, d + "Z");
+      let cd = "";
+      for (const c of curls) {
+        const k = clamp((cy - c.y) / r * 0.5 + 0.5, 0, 1);
+        cd += `M${f(c.x + (wv * 3.4 + Math.sin(t * 2.6 + c.p) * 0.9) * k)} ${f(c.y)} q4 -5 8 0 q-3 -1.5 -5.5 2 `;
+      }
+      setD(cp, cd);
+    } };
+  }
+  function bench(g, x, y, back = 1) {
+    const w = 54, sy = y - 20;
+    box(g, back > 0 ? x + 14 : x - 18, sy - 22, back > 0 ? x + 18 : x - 14, sy, "#c9a77c", 0.5, PS);
+    box(g, x - w / 2, sy, x + w / 2, sy + 3.6, "#c9a77c", 0.5);
+    pen(g, PS * 1.3).setAttribute("d", `M${x - w / 2 + 6} ${sy + 3.6} L${x - w / 2 + 6} ${y - 1} M${x + w / 2 - 6} ${sy + 3.6} L${x + w / 2 - 6} ${y - 1}`);
+  }
+  function shelf(g, x0, x1, y, rows = 3, rowH = 26, seed = 4) {
+    const r = seeded(seed);
+    const cols = ["#c4574f", "#4c7399", "#8a9a62", "#e0a43e", "#7a6aa8", "#6f9a8e", "#d27a3a"];
+    box(g, x0, y - rows * rowH, x1, y, "#b99f84", 0.45);
+    for (let k = 0; k < rows; k++) {
+      const by = y - k * rowH - 2;
+      let x = x0 + 3;
+      while (x < x1 - 6) {
+        const w = r(3.2, 6.4), h = r(14, 22);
+        const b = paint(g, cols[Math.floor(r(0, 6.99))], PD * 1.1);
+        wash(b, cols[Math.floor(r(0, 6.99))], 0.7);
+        setD(b, rectD(x, by - h, x + w, by));
+        x += w + 0.6;
+        if (r() < 0.12) x += 7;
+      }
+      pen(g, PS).setAttribute("d", `M${x0} ${by + 2} L${x1} ${by + 2}`);
+    }
+    return still(g);
+  }
+  function rain(g, n = 70) {
+    const p = pen(g, 0.5, "#7a8a9a");
+    const r = seeded(9);
+    const D2 = Array.from({ length: n }, () => [r(0, W), r(0, H), r(0.7, 1.3)]);
+    return { draw(t) {
+      let d = "";
+      for (const [x, y, k] of D2) {
+        const yy = (y + t * 520 * k) % (H + 30) - 15, xx = (x - t * 90 * k + W * 2) % (W + 20);
+        d += `M${f(xx)} ${f(yy)} l-3 10 `;
+      }
+      setD(p, d);
+      p.setAttribute("opacity", "0.55");
+    } };
+  }
+
+  // src/locations.ts
+  var HERO_Y = 468;
+  var HERO_S = 2.3;
+  var laneS = (y, horizon) => HERO_S * (y - horizon) / (HERO_Y - horizon);
+  var mkLanes = (horizon, far, mid) => ({ far: { y: far, s: laneS(far, horizon) }, mid: { y: mid, s: laneS(mid, horizon) } });
+  var GAGS = {
+    cat: (g, o) => cat(g, o.x, o.y, o.s ?? 1, true),
+    cat_awake: (g, o) => cat(g, o.x, o.y, o.s ?? 1, false),
+    plant: (g, o) => plant(g, o.x, o.y, o.s ?? 1),
+    clock: (g, o) => clock(g, o.x, o.y, o.r ?? 11, o.stuck),
+    clock_tea: (g, o) => clock(g, o.x, o.y, o.r ?? 11, "TEA"),
+    kettle: (g, o) => kettle(g, o.x, o.y),
+    toaster: (g, o) => toaster(g, o.x, o.y),
+    notes: (g, o) => noteBoard(g, o.x, o.y, o.w ?? 70, o.h ?? 50, o.notes),
+    sandwich_board: (g, o) => sandwichBoard(g, o.x, o.y, o.text ?? ["SALE!", "everything", "must go"]),
+    dog: (g, o) => dog(g, o.x, o.y, o.s ?? 1, o.dir ?? 1),
+    pigeon: (g, o) => bird(g, o.x, o.y, o.s ?? 1, o.dir ?? 1, o.seed ?? 3, "peck"),
+    pigeons: (g, o) => {
+      const bs = [0, 1, 2].map((i) => bird(g, o.x + i * 26, o.y + i % 2 * 4, o.s ?? 1, i % 2 ? 1 : -1, i + 2, "peck"));
+      return { draw: (t, w) => bs.forEach((b) => b.draw(t, w)) };
+    },
+    sleeper_zzz: (g, o) => zzz(g, o.x, o.y),
+    bus: (g, o) => bus(g, o.y ?? 400, o.dur ?? 26),
+    steam: (g, o) => steam(g, o.x, o.y, 3, o.s ?? 1),
+    squirrel: (g, o) => squirrel(g, o.x, o.y, o.s ?? 1),
+    frisbee: (g, o) => frisbee(g, o.x, o.y),
+    banana_mark: (g, o) => {
+      const p = paint(g, "#f2d24a", PD * 1.2);
+      setD(p, `M${o.x} ${o.y} q8 -2 14 -10 q-2 8 -14 12Z`);
+      return { draw() {
+      } };
+    },
+    fishbowl: (g, o) => fishbowl(g, o.x, o.y),
+    party_hat: (g, o) => {
+      const p = paint(g, "#e6853a", PD * 1.2);
+      setD(p, `M${o.x - 5} ${o.y} L${o.x} ${o.y - 12} L${o.x + 5} ${o.y}Z`);
+      el("circle", { cx: o.x, cy: o.y - 13, r: 1.6, fill: "#c4574f" }, g);
+      return { draw() {
+      } };
+    }
+  };
+  function squirrel(g, x, y, s) {
+    const body = paint(g, "#b9825a", PS * 0.8), tail = paint(g, "#b9825a", PS * 0.8), head = paint(g, "#b9825a", PS * 0.8), book = paint(g, "#4c7399", PD), eye = blot(g);
+    return { draw(t) {
+      const hop = Math.abs(Math.sin(t * 5)) * 3 * s * (t % 6 < 3 ? 1 : 0), X2 = (v) => x + v * s - (t % 6 < 3 ? t % 6 : 3) * 14 % 60, Y = (v) => y + v * s - hop;
+      setD(body, `M${f(X2(0))} ${f(Y(0))} Q${f(X2(-2))} ${f(Y(-10))} ${f(X2(8))} ${f(Y(-12))} Q${f(X2(14))} ${f(Y(-8))} ${f(X2(12))} ${f(Y(0))}Z`);
+      setD(tail, `M${f(X2(0))} ${f(Y(-3))} Q${f(X2(-14))} ${f(Y(-8))} ${f(X2(-8))} ${f(Y(-24))} Q${f(X2(0))} ${f(Y(-18))} ${f(X2(3))} ${f(Y(-8))}Z`);
+      setD(head, `M${f(X2(9))} ${f(Y(-10))} a4 4 0 1 1 8 0 a4 4 0 1 1 -8 0Z`);
+      setD(eye, `M${f(X2(14))} ${f(Y(-11))} a0.8 0.8 0 1 0 0.1 0Z`);
+      setD(book, rectD(X2(6), Y(-9), X2(14), Y(-3)));
+    } };
+  }
+  function frisbee(g, x, y) {
+    const d = paint(g, "#e6853a", PS * 0.8);
+    return { draw(t) {
+      setD(d, `M${f(x - 9)} ${f(y)} Q${f(x)} ${f(y - 4 + Math.sin(t * 1.3) * 0.6)} ${f(x + 9)} ${f(y)} Q${f(x)} ${f(y + 3)} ${f(x - 9)} ${f(y)}Z`);
+    } };
+  }
+  function fishbowl(g, x, y) {
+    const b = paint(g, "#cfe6f2", PS);
+    setD(b, `M${x - 9} ${y - 12} Q${x - 12} ${y} ${x} ${y} Q${x + 12} ${y} ${x + 9} ${y - 12}Z`);
+    b.setAttribute("opacity", "0.8");
+    const fish = paint(g, "#e6853a", PD);
+    return { draw(t) {
+      const fx = x + Math.sin(t * 0.9) * 4;
+      setD(fish, `M${f(fx - 3)} ${f(y - 6)} q3 -3 6 0 q-3 3 -6 0Z M${f(fx - 3)} ${f(y - 6)} l-3 -2 l0 4Z`);
+    } };
+  }
+  var clouds = (g) => {
+    const cs = [[40, 52, 1.1], [330, 24, 0.8], [620, 100, 1], [860, 40, 0.8]].map(([x, y, k]) => ({ n: pen(g, PD, "#1c1c1c"), x, y, k }));
+    cs.forEach((c) => c.n.setAttribute("opacity", "0.45"));
+    return { draw(t) {
+      cs.forEach((c, i) => {
+        const x = c.x + t * (0.8 + i * 0.2), k = c.k;
+        setD(c.n, `M${f(x)} ${f(c.y)} q${f(18 * k)} ${f(-10 * k)} ${f(38 * k)} ${f(-4 * k)} q${f(14 * k)} ${f(-13 * k)} ${f(36 * k)} ${f(-2 * k)} q${f(20 * k)} ${f(-3 * k)} ${f(28 * k)} ${f(6 * k)} M${f(x + 10 * k)} ${f(c.y + 6 * k)} q${f(30 * k)} ${f(3 * k)} ${f(70 * k)} 0`);
+      });
+    } };
+  };
+  var sky = (top = "#d9e7f1", bot = "#fbf7ea", h = 292) => {
+    const gr = el("linearGradient", { id: "sky" + top.slice(1), x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+    el("stop", { offset: 0, "stop-color": top }, gr);
+    el("stop", { offset: 1, "stop-color": bot }, gr);
+    el("rect", { x: -400, y: -300, width: W + 800, height: h + 300, fill: `url(#sky${top.slice(1)})` }, L.sky);
+  };
+  var groundRect = (y0, col, k = 0.36) => {
+    const n = shape(L.ground, PS);
+    setD(n, `M-400 ${y0} L${W + 400} ${y0} L${W + 400} ${H + 300} L-400 ${H + 300}Z`);
+    wash(n, col, k);
+    return n;
+  };
+  var tufts = (g, R2, y0, y1, n, skipX) => {
+    let d = "";
+    for (let i = 0; i < n; i++) {
+      const x = R2(0, W), y = R2(y0, y1);
+      if (skipX && x > skipX[0] && x < skipX[1] && y > 400) continue;
+      const s = 2.2 + (y - y0) * 0.012;
+      d += `M${f(x)} ${f(y)} l${f(-s * 0.5)} ${f(-s * 1.6)} M${f(x)} ${f(y)} l${f(s * 0.1)} ${f(-s * 2)} M${f(x)} ${f(y)} l${f(s * 0.6)} ${f(-s * 1.5)} `;
+    }
+    pen(g, PD * 0.9).setAttribute("d", d);
+  };
+  function finish(name, o, base, slots, stub = false) {
+    const props = base.props || [];
+    const loc2 = { name, stub, lanes: base.lanes, horizon: base.horizon, crowd: base.crowd || [], props, ambience: base.ambience || "room", gagSlots: slots, sortables: base.sortables || [], sitY: base.sitY, draw(t, wd) {
+      props.forEach((p) => p.draw(t, wd));
+    } };
+    for (const gg of o.gags) {
+      const nm = typeof gg === "string" ? gg : gg.name, over = typeof gg === "string" ? {} : gg;
+      const slot = { ...slots[nm] || {}, ...over };
+      const b = GAGS[nm];
+      if (!b) {
+        console.warn("unknown gag", nm);
+        continue;
+      }
+      if (slot.x === void 0) {
+        console.warn("gag has no slot here, give x,y:", nm, "at", name);
+        continue;
+      }
+      const p = b(L.mid, slot, loc2);
+      if (p) props.push(p);
+    }
+    return loc2;
+  }
+  function campus(o) {
+    const R2 = seeded(23);
+    const BASE = 284, S0 = 306, S1 = 372;
+    const props = [];
+    const golden = o.tod === "golden";
+    sky(golden ? "#f3d9b8" : "#d9e7f1", golden ? "#fbeedd" : "#fbf7ea", BASE + 6);
+    props.push(clouds(L.sky));
+    groundRect(BASE, "#cfe4b4");
+    const g = L.ground;
+    box(g, -4, BASE, W + 4, BASE + 9, "#e6dfd0", 0.3);
+    const cp = shape(g, PS);
+    setD(cp, `M404 ${BASE + 9} L462 ${BASE + 9} L${W - 300} ${H + 40} L330 ${H + 40}Z`);
+    wash(cp, "#efe8d8", 0.3);
+    box(g, -4, S0, W + 4, S1, "#ece5d5", 0.32);
+    let d = "";
+    for (let x = -4; x < W + 40; x += 30) d += `M${x} ${S0} L${x - 5} ${S1} `;
+    pen(g, PD * 0.6).setAttribute("d", d);
+    pen(g, PS * 1.2).setAttribute("d", `M-4 ${S0} L${W + 4} ${S0} M-4 ${S1} L${W + 4} ${S1}`);
+    tufts(g, R2, S1 + 6, H, 190, [380, 700]);
+    const b = L.bg, T = 186;
+    bricks(b, -4, 646, T, BASE, "#c2705a", R2);
+    box(b, -8, T - 12, 650, T - 7, "#e6dfd0", 0.3);
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 15; c++) {
+      const cx = 22 + c * 42;
+      if (cx > 395 && cx < 470 && r === 2) continue;
+      if (cx > 105 && cx < 200) continue;
+      windowP(b, cx, T + 12 + r * 30, 21, r === 2 ? 15 : 17);
+    }
+    pen(b, PS).setAttribute("d", `M-4 ${T + 33} L646 ${T + 33} M-4 ${T + 63} L646 ${T + 63}`);
+    const ex = 432;
+    box(b, ex - 44, BASE - 44, ex + 44, BASE - 40, "#e6dfd0", 0.3);
+    box(b, ex - 32, BASE - 38, ex + 32, BASE, "#b8d0df", 0.5);
+    pen(b, PD * 1.2).setAttribute("d", `M${ex} ${BASE - 38} L${ex} ${BASE} M${ex - 16} ${BASE - 38} L${ex - 16} ${BASE} M${ex + 16} ${BASE - 38} L${ex + 16} ${BASE}`);
+    label(b, "UNIVERSITY", ex, BASE - 49, 6.6);
+    const tx = 152, tw2 = 60, tT = 78;
+    bricks(b, tx - tw2 / 2, tx + tw2 / 2, tT, T - 6, "#b9644f", R2);
+    const cap = shape(b, PS);
+    setD(cap, `M${tx - tw2 / 2 - 2} ${tT - 5} L${tx} ${tT - 40} L${tx + tw2 / 2 + 2} ${tT - 5}Z`);
+    wash(cap, "#8fa59c", 0.45);
+    props.push(clock(b, tx, tT + 22, 17));
+    windowP(b, tx, tT + 52, 14, 24, 1, 3);
+    const lx0 = 648, T2 = 214;
+    const lib = shape(b, PS);
+    setD(lib, rectD(lx0, T2 - 5, W + 4, BASE));
+    wash(lib, "#bcd6e4", 0.5);
+    d = "";
+    for (let x = lx0 + 40; x < W; x += 40) d += `M${x} ${T2 - 5} L${x} ${BASE} `;
+    for (let y = T2 + 14; y < BASE; y += 14) d += `M${lx0} ${y} L${W + 4} ${y} `;
+    pen(b, PD * 1.1).setAttribute("d", d);
+    box(b, lx0 + 96, T2 + 10, lx0 + 204, T2 + 30, "#e6dfd0", 0.25);
+    label(b, "LIBRARY", lx0 + 150, T2 + 25, 14);
+    d = `M-4 ${BASE + 1}`;
+    for (let x = -4; x < W + 8; x += 14) d += ` q7 ${-11 - R2(0, 4)} 14 0`;
+    const hedge = shape(b, PS);
+    setD(hedge, d + ` L${W + 8} ${BASE + 14} L-4 ${BASE + 14}Z`);
+    wash(hedge, "#8db279", 0.5);
+    const trees = [tree(L.mid, 34, BASE + 22, 205, 64, 5), tree(L.mid, 542, BASE + 20, 232, 44, 9), tree(L.mid, 902, BASE + 20, 196, 58, 13)];
+    props.push(...trees);
+    bench(L.mid, 150, 440, -1);
+    bench(L.mid, 830, 424, 1);
+    lampPost(L.mid, 268, S0 + 4);
+    lampPost(L.mid, 742, S0 + 4);
+    const slots = { pigeons: { x: 720, y: 492, s: 0.9 }, pigeon: { x: 250, y: 395, s: 0.7 }, squirrel: { x: 590, y: 500, s: 1.3 }, frisbee: { x: 520, y: 215 }, cat: { x: 0, y: 0 } };
+    delete slots.cat;
+    const crowd = [
+      { kind: "walker", lane: "mid", from: -60, at: 0, seed: 11 },
+      { kind: "walker", lane: "far", from: W + 60, at: 0.3, seed: 12 },
+      { kind: "walker", lane: "far", from: 520, to: W + 90, at: 0, seed: 13 },
+      { kind: "chat", lane: "far", x: 790, dir: -1, seed: 14 },
+      { kind: "chat", lane: "far", x: 822, dir: 1, seed: 15 },
+      { kind: "cyclist", lane: "mid", from: -160, at: 2.2, seed: 16 },
+      { kind: "sitter", lane: "mid", x: 838, y: 430 - 366, seed: 17, held: "folder", dir: -1 }
+    ];
+    const lanes = { far: { y: 322, s: laneS(322, 210) }, mid: { y: 366, s: laneS(366, 210) } };
+    return finish("campus_quad", o, { lanes, horizon: 210, crowd, props, ambience: "outdoor" }, slots);
+  }
+  function lecture(o) {
+    const R2 = seeded(41);
+    const props = [];
+    const g = L.bg;
+    box(g, -400, -300, W + 400, 330, "#e8dfcf", 0.35);
+    const fl = groundRect(330, "#cdb89a", 0.4);
+    let d = "";
+    for (let i = 0; i < 12; i++) {
+      const y = 330 + i * i * 1.9;
+      d += `M-4 ${f(y)} L${W + 4} ${f(y)} `;
+    }
+    pen(L.ground, PD * 0.6).setAttribute("d", d);
+    box(g, 60, 36, 900, 232, "#26302c", 0.82, PS * 1.4);
+    box(g, 54, 232, 906, 238, "#c9a77c", 0.55);
+    let ch = "";
+    for (let k = 0; k < 7; k++) ch += `M${130 + k * 82} 232 l0 6 `;
+    pen(g, PD).setAttribute("d", ch);
+    box(g, 320, 14, 640, 30, "#d9d2c0", 0.55);
+    const scr = shape(g, PS);
+    setD(scr, rectD(620, 44, 860, 190));
+    scr.setAttribute("fill", "#f8f6ee");
+    label(g, "WEEK 7: MONEY, LAW", 740, 64, 11, 700);
+    pen(g, PS * 1.4).setAttribute("d", "M650 78 L830 78");
+    const chartLines = pen(g, PD * 1.2);
+    setD(chartLines, "M650 175 L650 95 M650 175 L840 175 M660 160 L690 140 L720 150 L760 112 L800 124 L836 100");
+    const chalk = pen(g, PD * 1.4, "#e8e6dc");
+    setD(chalk, "M90 70 q20 -10 40 0 M90 100 l120 0 M90 130 q30 -14 60 0 q30 14 60 0 M90 190 l80 0");
+    box(g, 14, 118, 52, 232 + 6, "#8a5a3c", 0.55);
+    el("circle", { cx: 44, cy: 190, r: 1.6, fill: "#c9a24a" }, g);
+    const tiers = [{ y: 392, h: 8 }, { y: 356, h: 7 }];
+    const slots = { sleeper_zzz: { x: 318, y: 332 }, plant: { x: 930, y: 332, s: 1.5 }, cat: { x: 0, y: 0 }, clock: { x: 470, y: 12, r: 10 } };
+    delete slots.cat;
+    const mug = { x: 884, y: 322 };
+    const mugG = el("g", {}, g);
+    box(mugG, mug.x - 5, mug.y - 9, mug.x + 4, mug.y, "#e8e2d2", 0.8, PD * 1.2);
+    label(mugG, "WORLD'S OKAYEST", mug.x - 1, mug.y - 12, 3.6, 700);
+    label(mugG, "LECTURER", mug.x - 1, mug.y - 8, 3.6, 700);
+    const pr = box(g, 862, 322, 906, 329, "#b99f84", 0.5);
+    const proj2 = el("g", {}, g);
+    const beam = pen(proj2, PD * 0.8, "#b8c6d0");
+    setD(beam, "M470 -6 L720 190 M470 -6 L862 150");
+    beam.setAttribute("opacity", "0.35");
+    const fly = el("circle", { r: 1.1, fill: "#1c1c1c" }, proj2);
+    props.push({ draw(t) {
+      const u = t * 0.17 % 1;
+      setA(fly, "cx", f(500 + u * 330 + Math.sin(t * 9) * 3));
+      setA(fly, "cy", f(20 + u * 150 + Math.cos(t * 7) * 3));
+      setA(fly, "opacity", f(Math.sin(u * Math.PI) > 0.1 ? 1 : 0));
+    } });
+    const sortables = [];
+    const crowd = [];
+    const rowsY = [{ y: 372, k: "far" }];
+    const seats = [60, 150, 240, 330, 420, 510, 600, 690, 780, 870];
+    seats.forEach((x, i) => {
+      if (i === 4 || i === 5) return;
+      crowd.push({ kind: "sitter", lane: "far", x, dir: i % 3 === 0 ? 1 : -1, seed: 100 + i, held: i % 4 === 1 ? "tablet" : void 0 });
+    });
+    crowd.push({ kind: "walker", lane: "far", from: 90, to: 130, at: 3, seed: 301, wait: 1.5 });
+    const lanes = { far: { y: 372, s: laneS(372, 240) }, mid: { y: 412, s: laneS(412, 240) } };
+    const frontDesk = el("g", {}, L.veil);
+    box(frontDesk, -10, 362, W + 10, 372, "#c9a77c", 0.5);
+    pen(frontDesk, PS).setAttribute("d", "M-10 372 L" + (W + 10) + " 372");
+    for (let x = 30; x < W; x += 120) pen(frontDesk, PS * 1.3).setAttribute("d", `M${x} 372 l0 20`);
+    return finish("lecture_hall", o, { lanes, horizon: 240, crowd, props, ambience: "hall", sitY: 372 }, slots);
+  }
+  function kitchen(o) {
+    const props = [];
+    const R2 = seeded(52);
+    const g = L.bg;
+    const morning = o.tod !== "night";
+    box(g, -400, -300, W + 400, 340, "#e9e1c8", 0.4);
+    groundRect(340, "#b99f84", 0.4);
+    let d = "";
+    for (let x = -40; x < W + 80; x += 62) d += `M${x} 340 L${x - (x - 480) * 0.4} ${H + 40} `;
+    pen(L.ground, PD * 0.7).setAttribute("d", d);
+    let td = "";
+    for (let y = 150; y < 260; y += 16) td += `M-4 ${y} L${W + 4} ${y} `;
+    for (let x = 0; x < W; x += 16) td += `M${x} 150 L${x} 260 `;
+    const tl = pen(g, PD * 0.5);
+    setD(tl, td);
+    tl.setAttribute("opacity", "0.4");
+    box(g, 130, 36, 460, 134, "#c9a77c", 0.55, PS * 1.1);
+    let cd = "M210 36 l0 98 M295 36 l0 98 M380 36 l0 98";
+    pen(g, PD).setAttribute("d", cd);
+    [[170, 80], [252, 80], [337, 80], [420, 80]].forEach(([x, y]) => el("circle", { cx: x + 14, cy: y, r: 1.4, fill: "#1c1c1c" }, g));
+    windowP(g, 650, 70, 120, 100, 3, 2);
+    const curt = paint(g, "#e0a43e", PS * 0.8);
+    setD(curt, "M582 62 Q600 120 590 176 L606 176 Q614 120 606 62Z M718 62 Q700 120 710 176 L694 176 Q686 120 694 62Z");
+    wash(curt, "#e0a43e", 0.55);
+    box(g, -4, 262, 560, 340, "#c9c2b0", 0.45, PS * 1.1);
+    box(g, -4, 250, 560, 264, "#7a8a95", 0.5, PS);
+    pen(g, PS).setAttribute("d", "M120 262 l0 78 M240 262 l0 78 M360 262 l0 78 M480 262 l0 78");
+    const sink = shape(g, PS);
+    setD(sink, "M300 252 L380 252 L372 262 L308 262Z");
+    wash(sink, "#b8bcc6", 0.7);
+    pen(g, PS * 1.2).setAttribute("d", "M340 252 l0 -14 q8 0 8 6");
+    box(g, 800, 70, 910, 340, "#dfe3e6", 0.65, PS * 1.2);
+    pen(g, PS).setAttribute("d", "M800 150 L910 150 M810 100 l0 28 M810 170 l0 40");
+    props.push(noteBoard(g, 855, 215, 70, 50, ["NAMES ON MILK!!", "BINS = TUES", "sorry about the pan"]));
+    const mg = paint(g, "#c4574f", PD);
+    setD(mg, "M880 190 a3 3 0 1 0 0.1 0Z");
+    const mg2 = paint(g, "#4c7399", PD);
+    setD(mg2, "M822 182 l7 0 l0 6 l-7 0Z");
+    label(g, "I \u2665 DIRECT DEBIT", 855, 266, 4.8, 700);
+    const slots = { kettle: { x: 60, y: 250 }, toaster: { x: 190, y: 250 }, cat_awake: { x: 855, y: 66, s: 1.1 }, steam: { x: 70, y: 226 }, clock_tea: { x: 600, y: 24, r: 11 }, plant: { x: 760, y: 340, s: 1.2 } };
+    const lanes = { far: { y: 345, s: laneS(345, 220) }, mid: { y: 385, s: laneS(385, 220) } };
+    const crowd = [{ kind: "walker", lane: "mid", from: 910, to: 40, at: 4, seed: 61, wait: 1 }];
+    const gagDefault = ["kettle", "toaster", "cat_awake"];
+    if (!o.gags.length) o.gags = gagDefault;
+    return finish("kitchen", o, { lanes, horizon: 220, crowd, props, ambience: "kitchen" }, slots);
+  }
+  function highStreet(o) {
+    const R2 = seeded(63);
+    const props = [];
+    const rainy = o.weather === "rain";
+    sky(rainy ? "#c9d3dc" : "#d9e7f1", rainy ? "#e8ebec" : "#fbf7ea", 300);
+    props.push(clouds(L.sky));
+    groundRect(296, "#d9d4c6", 0.4);
+    const g = L.ground;
+    box(g, -4, 296, W + 4, 372, "#e6dfd0", 0.35);
+    box(g, -4, 372, W + 4, 436, "#8f949c", 0.3);
+    let rd = "";
+    for (let x = -10; x < W + 40; x += 60) rd += `M${x} 404 l30 0 `;
+    pen(g, PS * 1.2, "#f2efe4").setAttribute("d", rd);
+    pen(g, PS * 1.2).setAttribute("d", `M-4 372 L${W + 4} 372 M-4 436 L${W + 4} 436`);
+    box(g, -4, 436, W + 4, H + 300, "#e6dfd0", 0.35);
+    let sl = "";
+    for (let x = 0; x < W + 60; x += 70) sl += `M${x} 436 l-10 120 `;
+    pen(g, PD * 0.6).setAttribute("d", sl);
+    const shops = [{ x0: -10, x1: 230, col: "#c2705a", name: "BOOKS & BEANS", aw: "#4c7399" }, { x0: 230, x1: 470, col: "#8fa59c", name: "UMBRELLAS", aw: "#c4574f" }, { x0: 470, x1: 720, col: "#d9b27a", name: "CHIP SHOP", aw: "#e0a43e" }, { x0: 720, x1: 980, col: "#9aa7c0", name: "PHONE FIX", aw: "#6f9a8e" }];
+    shops.forEach((s, i) => {
+      const top = 120 + i % 2 * 14;
+      bricks(L.bg, s.x0, s.x1, top, 296, s.col, R2);
+      box(L.bg, s.x0 - 4, top - 8, s.x1 + 4, top, "#e6dfd0", 0.3);
+      for (let k = 0; k < 3; k++) windowP(L.bg, s.x0 + 40 + k * ((s.x1 - s.x0 - 80) / 2), top + 18, 24, 26);
+      box(L.bg, s.x0 + 20, 214, s.x1 - 20, 296, "#b8d0df", 0.5);
+      pen(L.bg, PD * 1.2).setAttribute("d", `M${(s.x0 + s.x1) / 2} 214 l0 82 M${s.x0 + 20} 255 l${s.x1 - s.x0 - 40} 0`);
+      const aw = shape(L.bg, PS);
+      setD(aw, `M${s.x0 + 10} 214 L${s.x1 - 10} 214 L${s.x1 - 2} 196 L${s.x0 + 2} 196Z`);
+      wash(aw, s.aw, 0.7);
+      let st = "";
+      for (let x = s.x0 + 6; x < s.x1 - 4; x += 20) st += `M${x} 196 L${x - 3} 214 `;
+      pen(L.bg, PD).setAttribute("d", st);
+      box(L.bg, (s.x0 + s.x1) / 2 - 50, 172, (s.x0 + s.x1) / 2 + 50, 192, "#f4efe0", 0.4);
+      label(L.bg, s.name, (s.x0 + s.x1) / 2, 187, 11);
+    });
+    label(L.bg, "Umbrellas: 3 for 1, rain not included", 350, 284, 6, 700);
+    lampPost(L.mid, 232, 372, 90);
+    lampPost(L.mid, 700, 372, 90);
+    lampPost(L.mid, 470, 440, 100);
+    const slots = { dog: { x: 150, y: 462, s: 1.5, dir: 1 }, sandwich_board: { x: 860, y: 470, text: ["SALE!", "everything", "must go*", "*not stairs"] }, bus: { y: 424, dur: 24 }, pigeon: { x: 600, y: 440, s: 1.1 }, pigeons: { x: 600, y: 444, s: 1.1 } };
+    const sortables = [];
+    const lanes = { far: { y: 332, s: laneS(332, 215) }, mid: { y: 358, s: laneS(358, 215) } };
+    const crowd = [{ kind: "walker", lane: "mid", from: -60, at: 0, seed: 71 }, { kind: "walker", lane: "far", from: W + 60, at: 0.5, seed: 72 }, { kind: "chat", lane: "far", x: 580, dir: 1, seed: 73 }, { kind: "chat", lane: "far", x: 612, dir: -1, seed: 74 }, { kind: "walker", lane: "far", from: 300, to: W + 90, at: 0, seed: 75 }];
+    if (!o.gags.length) o.gags = ["dog", "sandwich_board", "bus"];
+    if (rainy) props.push(rain(L.air));
+    const loc2 = finish("high_street", o, { lanes, horizon: 215, crowd, props, ambience: "street" }, slots);
+    return loc2;
+  }
+  function stubBuilder(name, d) {
+    return (o) => {
+      const props = [];
+      const R2 = seeded(name.length * 13);
+      const g = L.bg;
+      if (d.kind === "room") {
+        box(g, -400, -300, W + 400, 340, d.wall, 0.4);
+        groundRect(340, d.floor, 0.45);
+        let dd = "";
+        for (let x = -40; x < W + 80; x += 62) dd += `M${x} 340 L${x - (x - 480) * 0.4} ${H + 40} `;
+        pen(L.ground, PD * 0.7).setAttribute("d", dd);
+        pen(g, PS * 1.5).setAttribute("d", `M-4 340 L${W + 4} 340`);
+        box(g, -4, 328, W + 4, 340, "#e6dfd0", 0.3);
+      } else {
+        sky(d.sky || "#d9e7f1");
+        props.push(clouds(L.sky));
+        groundRect(300, d.floor, 0.4);
+        box(L.ground, -4, 300, W + 4, 380, "#e6dfd0", 0.35);
+        pen(L.ground, PS).setAttribute("d", `M-4 380 L${W + 4} 380`);
+      }
+      for (const ft of d.features) {
+        if (ft === "window") windowP(g, 700, 80, 150, 120, 3, 2);
+        if (ft === "door") doorP(g, 90, 340, 50, 110);
+        if (ft === "counter") {
+          box(g, 120, 250, 840, 346, "#c9a77c", 0.5, PS * 1.2);
+          box(g, 110, 240, 850, 254, "#8a6a4a", 0.5);
+        }
+        if (ft === "glass") {
+          box(g, 300, 150, 700, 250, "#b8d0df", 0.4);
+          pen(g, PD).setAttribute("d", "M400 150 l0 100 M500 150 l0 100 M600 150 l0 100");
+        }
+        if (ft === "shelves") {
+          props.push(shelf(g, 20, 300, 340, 4));
+          props.push(shelf(g, 660, 940, 340, 4, 9));
+        }
+        if (ft === "desk") {
+          box(g, 560, 262, 900, 276, "#8a6a4a", 0.55);
+          pen(g, PS * 1.3).setAttribute("d", "M580 276 l0 64 M880 276 l0 64");
+        }
+        if (ft === "bed") {
+          box(g, 560, 258, 940, 340, "#9aa7c0", 0.5, PS * 1.2);
+          box(g, 560, 236, 640, 262, "#f4efe0", 0.5);
+        }
+        if (ft === "laptop") {
+          const lp = shape(g, PS);
+          setD(lp, "M640 262 L700 262 L706 226 L646 226Z");
+          wash(lp, "#9db7d8", 0.8);
+          box(g, 636, 262, 712, 266, "#8a8f98", 0.7);
+        }
+        if (ft === "lamp") {
+          pen(g, PS * 1.3).setAttribute("d", "M780 262 L780 228 L800 214");
+          const sh = paint(g, "#e0a43e", PS);
+          setD(sh, "M794 210 L812 218 L806 230 L788 222Z");
+        }
+        if (ft === "shelter") {
+          box(g, 140, 150, 460, 160, "#8a8f98", 0.5);
+          pen(g, PS * 1.6).setAttribute("d", "M150 160 L150 380 M450 160 L450 380");
+          box(g, 150, 160, 450, 290, "#b8d0df", 0.3);
+          box(g, 160, 330, 440, 340, "#c9a77c", 0.5);
+          box(g, 560, 120, 600, 380, "#c4574f", 0.7);
+          label(g, "BUS STOP", 580, 100, 9);
+        }
+        if (ft === "houses") {
+          for (let i = 0; i < 4; i++) {
+            const x0 = i * 250 - 10;
+            bricks(g, x0, x0 + 240, 110, 300, ["#c2705a", "#b9644f", "#d29a7a", "#a8624f"][i], R2);
+            windowP(g, x0 + 60, 140, 28, 34);
+            windowP(g, x0 + 180, 140, 28, 34);
+            doorP(g, x0 + 120, 300, 36, 70, ["#4c7399", "#c4574f", "#6f9a8e", "#e0a43e"][i]);
+            windowP(g, x0 + 60, 230, 28, 36);
+            windowP(g, x0 + 180, 230, 28, 36);
+          }
+        }
+        if (ft === "doorstep") {
+          bricks(g, -4, W + 4, 60, 300, "#c2705a", R2);
+          doorP(g, 480, 330, 130, 250, "#4c7399");
+          box(g, 420, 330, 540, 344, "#e6dfd0", 0.3);
+          const pb = paint(g, "#c4574f", PS);
+          setD(pb, rectD(740, 250, 780, 340));
+          wash(pb, "#c4574f", 0.8);
+          pen(g, PS).setAttribute("d", "M748 275 l24 0");
+          box(g, 440, 340, 520, 352, "#b99f84", 0.5);
+          label(g, "Welcome (probably)", 480, 349, 6, 700);
+        }
+        if (ft === "banners") {
+          ["#4c7399", "#e6853a", "#6f9a8e", "#c4574f"].forEach((c, i) => {
+            const bn = paint(g, c, PS);
+            setD(bn, `M${100 + i * 220} 20 l80 0 l0 120 l-40 -16 l-40 16Z`);
+            wash(bn, c, 0.7);
+            label(g, ["CAREERS", "JOBS", "PLACEMENTS", "HIRING"][i], 140 + i * 220, 70, 11, 700, "#fff");
+          });
+        }
+        if (ft === "stalls") {
+          [160, 480, 800].forEach((x, i) => {
+            box(g, x - 90, 250, x + 90, 340, ["#e0a43e", "#6f9a8e", "#7a6aa8"][i], 0.6, PS * 1.2);
+            box(g, x - 100, 228, x + 100, 250, ["#c4574f", "#4c7399", "#e6853a"][i], 0.7);
+            label(g, ["CAREERS", "FREE PENS", "GRAD JOBS"][i], x, 244, 11, 700);
+          });
+        }
+        if (ft === "ticket") {
+          box(g, 870, 190, 920, 290, "#4c7399", 0.7);
+          label(g, "TAKE A", 895, 215, 6, 700, "#fff");
+          label(g, "TICKET", 895, 224, 6, 700, "#fff");
+        }
+        if (ft === "pillars") {
+          [100, 330, 630, 860].forEach((x) => {
+            box(g, x - 16, 60, x + 16, 340, "#e6dfd0", 0.5, PS * 1.2);
+          });
+          box(g, -4, 40, W + 4, 62, "#d9d2c0", 0.5);
+        }
+        if (ft === "menu") {
+          box(g, 120, 80, 340, 170, "#26302c", 0.85, PS * 1.2);
+          label(g, "MENU", 230, 104, 12, 700, "#f4efe0");
+          label(g, "Soup of the day:", 230, 128, 7.5, 700, "#f4efe0");
+          label(g, "ask nicely", 230, 140, 7.5, 700, "#f4efe0");
+        }
+        if (ft === "sign") box(g, 400, 36, 560, 70, "#f4efe0", 0.4), label(g, d.sign || "", 480, 60, 12);
+        if (ft === "poster") {
+          box(g, 780, 70, 860, 150, "#c9e7c0", 0.7);
+          label(g, "Hang in there,", 820, 120, 5.4, 700);
+          label(g, "exam week", 820, 128, 5.4, 700);
+        }
+      }
+      const horizon = d.horizon ?? (d.kind === "room" ? 240 : 215);
+      const lanes = d.kind === "room" ? mkLanes(horizon, 372, 408) : mkLanes(horizon, 336, 366);
+      const crowd = d.kind === "street" ? [{ kind: "walker", lane: "mid", from: -60, at: 0, seed: 91 }, { kind: "walker", lane: "far", from: W + 60, at: 0.4, seed: 92 }] : [];
+      if (!o.gags.length) o.gags = d.defaultGags;
+      return finish(name, o, { lanes, horizon, crowd, props, ambience: d.amb }, d.slots, true);
+    };
+  }
+  var LOCATIONS = {
+    campus_quad: campus,
+    lecture_hall: lecture,
+    kitchen,
+    high_street: highStreet,
+    student_house: stubBuilder("student_house", { kind: "room", wall: "#e3d6b8", floor: "#b8a07c", features: ["window", "shelves", "desk", "door"], slots: { cat: { x: 800, y: 270, s: 1 }, notes: { x: 480, y: 130, notes: ["Whose milk?", "rent due", "bins"] }, plant: { x: 40, y: 340, s: 1.3 } }, amb: "room", defaultGags: ["cat", "notes", "plant"] }),
+    student_house_street: stubBuilder("student_house_street", { kind: "street", wall: "", floor: "#cfe4b4", features: ["houses"], slots: { pigeon: { x: 700, y: 420, s: 1 }, dog: { x: 200, y: 450, s: 1.4 }, sandwich_board: { x: 860, y: 470 } }, amb: "street", defaultGags: ["pigeon", "dog", "sandwich_board"] }),
+    council_office: stubBuilder("council_office", { kind: "room", wall: "#dfe6e8", floor: "#aab3b8", features: ["counter", "glass", "ticket", "window"], slots: { plant: { x: 60, y: 340, s: 1.4 }, clock_tea: { x: 480, y: 120, r: 14 }, notes: { x: 180, y: 140, notes: ["QUEUE HERE", "ask nicely"] } }, amb: "office", defaultGags: ["plant", "clock_tea", "notes"] }),
+    library: stubBuilder("library", { kind: "room", wall: "#e8dcc2", floor: "#b8a07c", features: ["shelves", "window", "desk"], slots: { banana_mark: { x: 300, y: 300 }, plant: { x: 480, y: 340, s: 1.2 }, cat: { x: 800, y: 276 } }, amb: "library", defaultGags: ["plant", "banana_mark", "cat"] }),
+    job_fair: stubBuilder("job_fair", { kind: "room", wall: "#e8e2d2", floor: "#b8b0a0", features: ["banners", "stalls"], slots: { plant: { x: 40, y: 340, s: 1.2 }, pigeon: { x: 900, y: 440, s: 1 }, party_hat: { x: 480, y: 232 } }, amb: "hall", defaultGags: ["plant", "pigeon", "party_hat"] }),
+    cafe_workplace: stubBuilder("cafe_workplace", { kind: "room", wall: "#ead9bd", floor: "#9a7c5c", features: ["counter", "menu", "window"], slots: { steam: { x: 500, y: 238 }, plant: { x: 60, y: 340, s: 1.2 }, party_hat: { x: 700, y: 238 } }, amb: "cafe", defaultGags: ["steam", "plant", "party_hat"] }),
+    bus_stop: stubBuilder("bus_stop", { kind: "street", wall: "", floor: "#cdd2d6", sky: "#c9d3dc", features: ["shelter"], slots: { pigeon: { x: 620, y: 440, s: 1.1 }, bus: { y: 392, dur: 18 }, dog: { x: 820, y: 460, s: 1.4, dir: -1 } }, amb: "street", defaultGags: ["pigeon", "bus", "dog"] }),
+    bedroom_laptop: stubBuilder("bedroom_laptop", { kind: "room", wall: "#c9d0e0", floor: "#8a7a68", features: ["window", "bed", "desk", "laptop", "lamp", "poster"], slots: { cat: { x: 760, y: 258, s: 0.9 }, plant: { x: 40, y: 340, s: 1.2 }, notes: { x: 300, y: 120, notes: ["EXAMS", "sleep??"] } }, amb: "night_room", defaultGags: ["cat", "plant", "notes"] }),
+    bank: stubBuilder("bank", { kind: "room", wall: "#e3e6df", floor: "#a9afa0", features: ["pillars", "counter", "glass", "ticket"], slots: { fishbowl: { x: 150, y: 150 }, plant: { x: 60, y: 340, s: 1.4 }, party_hat: { x: 895, y: 188 } }, amb: "office", defaultGags: ["fishbowl", "plant", "party_hat"] }),
+    doorstep: stubBuilder("doorstep", { kind: "street", wall: "", floor: "#d9d4c6", features: ["doorstep"], slots: { pigeon: { x: 760, y: 252, s: 0.8 }, plant: { x: 360, y: 345, s: 1.4 }, cat: { x: 600, y: 348, s: 1 } }, amb: "street", defaultGags: ["pigeon", "plant", "cat"] })
+  };
+  LOCATIONS.post_box_doorstep = LOCATIONS.doorstep;
+  LOCATIONS.student_house_street = LOCATIONS.student_house_street;
+
+  // src/overlays.ts
+  var FONT = 'Kalam, "Patrick Hand", "Comic Sans MS", cursive';
+  var INK = "#1c1c1c";
+  var wob = (w, h, seed, j = 1.6) => {
+    const R2 = seeded(seed);
+    const c = [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2]].map(([x, y]) => [x + R2(-j, j), y + R2(-j, j)]);
+    let d = `M${f(c[0][0])} ${f(c[0][1])}`;
+    for (let i = 1; i <= 4; i++) {
+      const a = c[i - 1], b = c[i % 4];
+      d += ` Q${f((a[0] + b[0]) / 2 + R2(-j, j))} ${f((a[1] + b[1]) / 2 + R2(-j, j))} ${f(b[0])} ${f(b[1])}`;
+    }
+    return d + "Z";
+  };
+  var text = (p, s, x, y, size, fill = INK, anchor = "middle", extra = {}) => {
+    const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill, "font-family": FONT, "font-weight": 700, ...extra }, p);
+    t.textContent = s;
+    return t;
+  };
+  var wrapText = (s, max) => {
+    const out = [];
+    let cur = "";
+    for (const w of s.split(/\s+/)) {
+      if ((cur + " " + w).trim().length > max && cur) {
+        out.push(cur);
+        cur = w;
+      } else cur = (cur + " " + w).trim();
+    }
+    if (cur) out.push(cur);
+    return out;
+  };
+  var tw = (s, size) => s.length * size * 0.6;
+  var prog = (t, t0, d) => clamp((t - t0) / d, 0, 1);
+  var uid = 0;
+  var paper = (g, w, h, seed, fill = "#fffbec", tape = true) => {
+    el("path", { d: wob(w, h, seed), fill: INK, opacity: 0.12, transform: "translate(3.5 4.5)" }, g);
+    el("path", { d: wob(w, h, seed), fill, stroke: INK, "stroke-width": 1.3, "stroke-linejoin": "round" }, g);
+    el("path", { d: wob(w - 3, h - 3, seed + 5, 1.2), fill: "none", stroke: INK, "stroke-width": 0.5, opacity: 0.5 }, g);
+    if (tape) for (const sx of [-1, 1]) el("path", { d: `M${f(sx * w * 0.36 - 14)} ${f(-h / 2 - 4)} L${f(sx * w * 0.36 + 12)} ${f(-h / 2 - 6)} L${f(sx * w * 0.36 + 15)} ${f(-h / 2 + 6)} L${f(sx * w * 0.36 - 11)} ${f(-h / 2 + 8)}Z`, fill: "#ead8a0", stroke: INK, "stroke-width": 0.5, opacity: 0.85 }, g);
+  };
+  var clipRev = (g, w, h) => {
+    const id = "cl" + uid++;
+    const defs2 = g.ownerSVGElement.querySelector("defs");
+    const cp = el("clipPath", { id }, defs2);
+    const r = el("rect", { x: -w / 2 - 8, y: -h / 2 - 14, width: 0, height: h + 28 }, cp);
+    const c = el("g", { "clip-path": `url(#${id})` }, g);
+    return { c, set: (u) => r.setAttribute("width", f((w + 16) * u)) };
+  };
+  var squig = (p, x0, x1, y, col, wd = 2.2) => {
+    let d = `M${f(x0)} ${f(y)}`;
+    const n = 6, dx = (x1 - x0) / n;
+    for (let i = 1; i <= n; i++) d += ` Q${f(x0 + dx * (i - 0.5))} ${f(y + (i % 2 ? 3 : -3))} ${f(x0 + dx * i)} ${f(y)}`;
+    return el("path", { d, fill: "none", stroke: col, "stroke-width": wd, "stroke-linecap": "round" }, p);
+  };
+  var drawn = (n, len = 1) => {
+    n.setAttribute("pathLength", "1");
+    n.setAttribute("stroke-dasharray", "1");
+    n.setAttribute("stroke-dashoffset", "1");
+    return (u) => n.setAttribute("stroke-dashoffset", f(1 - u));
+  };
+  var tick = (p, x, y, s, col = "#3a9a5c") => el("path", { d: `M${f(x - 5 * s)} ${f(y)} L${f(x - 1.5 * s)} ${f(y + 4.5 * s)} L${f(x + 6 * s)} ${f(y - 6 * s)}`, fill: "none", stroke: col, "stroke-width": 3 * Math.max(0.6, s * 0.9), "stroke-linecap": "round", "stroke-linejoin": "round" }, p);
+  var cross = (p, x, y, s, col = "#c4574f") => el("path", { d: `M${f(x - 5 * s)} ${f(y - 5 * s)} L${f(x + 5 * s)} ${f(y + 5 * s)} M${f(x + 5 * s)} ${f(y - 5 * s)} L${f(x - 5 * s)} ${f(y + 5 * s)}`, fill: "none", stroke: col, "stroke-width": 3 * Math.max(0.6, s * 0.9), "stroke-linecap": "round" }, p);
+  var GB = [[50.07, -5.72], [50.35, -4.2], [50.6, -2.45], [50.72, -1.3], [50.77, 0.28], [51.13, 1.35], [51.4, 1.4], [51.5, 0.6], [51.8, 1.15], [52.45, 1.75], [52.95, 1.3], [52.95, 0.4], [53.3, 0.3], [53.6, 0.1], [54.1, -0.08], [54.5, -0.6], [54.7, -1.2], [55, -1.4], [55.6, -1.65], [56, -2.5], [56, -3.2], [56.4, -2.8], [56.7, -2.45], [57.15, -2.05], [57.65, -1.8], [57.7, -3.3], [58.6, -3], [58.62, -5], [57.9, -5.2], [57.3, -5.7], [56.7, -5.9], [56.4, -5.5], [55.3, -5.7], [55.6, -4.9], [54.63, -4.85], [54.9, -3.5], [54.1, -3.2], [53.8, -3.05], [53.4, -3.1], [53.3, -4.6], [52.8, -4.6], [52.1, -4.7], [51.9, -5.3], [51.6, -4], [51.5, -3.2], [51.7, -2.6], [51.2, -3.3], [51.2, -4.2], [50.8, -4.5], [50.4, -5]];
+  var IE = [[51.5, -9.7], [52.2, -10.4], [53.5, -10.1], [54.3, -10], [55.2, -7.4], [55, -6.2], [54.6, -5.6], [53.8, -6.1], [53.3, -6.1], [52.2, -6.4], [51.8, -8.3]];
+  var CITIES = { london: [51.5, -0.12], manchester: [53.48, -2.24], birmingham: [52.48, -1.9], edinburgh: [55.95, -3.19], cardiff: [51.48, -3.18], leeds: [53.8, -1.55], glasgow: [55.86, -4.25], belfast: [54.6, -5.93], bristol: [51.45, -2.59] };
+  var proj = (lat, lon, k) => [(lon + 11) * k * 0.58, (59 - lat) * k];
+  function build(b) {
+    const wrap = el("g", { opacity: 0 }, uiCards);
+    const inner = el("g", {}, wrap);
+    const T = b.type;
+    const seed = Math.round(b.t * 100) + 7;
+    let rect = [0, 0, 0, 0], upd = (t) => {
+    }, isText = true, wrapPos = true;
+    const at = (cx, cy, w, h) => {
+      rect = [cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2];
+    };
+    const X2 = b.x ?? 480, Y = b.y ?? 140;
+    const col = b.color || "#fffbec";
+    if (T === "card") {
+      const size = b.size ?? 24;
+      const lines2 = wrapText(b.text || "", b.wrap ?? Math.max(14, Math.floor((b.w ?? 300) / (size * 0.52))));
+      const subSize = b.subSize ?? size * 1.5;
+      const hasSub = !!b.sub;
+      const contentH = lines2.length * size * 1.22 + (hasSub ? subSize * 1.35 : 0);
+      const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines2.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0));
+      const h = b.h ?? contentH + 34;
+      paper(inner, w, h, seed, col);
+      const cl = clipRev(inner, w, h);
+      lines2.forEach((l, i) => text(cl.c, l, 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size));
+      if (hasSub) {
+        const sy = -contentH / 2 + lines2.length * size * 1.22 + subSize * 0.95;
+        text(cl.c, b.sub, 0, sy, subSize, b.subColor || "#d4552b");
+        squig(cl.c, -tw(b.sub, subSize) / 2, tw(b.sub, subSize) / 2, sy + 7, b.subColor || "#d4552b");
+      }
+      at(X2, Y, w, h);
+      upd = (t) => {
+        cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9)));
+        if (b.shake) {
+          const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t));
+          setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a);
+        } else setT(inner, 0, Math.sin(t * 1.3 + seed) * 1.2, Math.sin(t * 0.9 + seed) * 0.4);
+      };
+    } else if (T === "note") {
+      const size = b.size ?? 19;
+      const lines2 = wrapText(b.text || "", b.wrap ?? 16);
+      const w = b.w ?? Math.max(120, Math.max(...lines2.map((l) => tw(l, size))) + 36), h = b.h ?? lines2.length * size * 1.25 + 30;
+      paper(inner, w, h, seed, "#fff1a8");
+      const cl = clipRev(inner, w, h);
+      lines2.forEach((l, i) => text(cl.c, l, 0, -h / 2 + 26 + i * size * 1.25, size));
+      at(X2, Y, w, h);
+      upd = (t) => {
+        cl.set(easeOut(prog(t, b.t + 0.1, 0.7)));
+        setT(inner, 0, Math.sin(t * 1.2) * 1, Math.sin(t) * 0.5);
+      };
+    } else if (T === "letter") {
+      const w = b.w ?? 250, h = b.h ?? 300;
+      paper(inner, w, h, seed, "#fffdf4", false);
+      el("path", { d: `M${w / 2 - 34} ${-h / 2} l34 0 l0 34Z`, fill: "#e6853a", stroke: INK, "stroke-width": 0.8 }, inner);
+      text(inner, b.head || "CITY COUNCIL", -w / 2 + 20, -h / 2 + 34, 18, INK, "start");
+      pen(inner, 1.4).setAttribute("d", `M${-w / 2 + 20} ${-h / 2 + 44} l${w - 70} 0`);
+      const lines2 = b.lines || wrapText(b.text || "", b.wrap ?? 22);
+      const cl = clipRev(inner, w, h);
+      lines2.forEach((l, i) => text(cl.c, l, -w / 2 + 20, -h / 2 + 78 + i * 24, b.size ?? 16, INK, "start", { "font-weight": 400 }));
+      if (b.sub) text(cl.c, b.sub, 0, h / 2 - 50, b.subSize ?? 40, "#d4552b");
+      at(X2, Y, w, h);
+      upd = (t) => {
+        cl.set(easeOut(prog(t, b.t + 0.2, 1.1)));
+        setT(inner, 0, Math.sin(t * 1.2) * 1.2, (b.rot ?? -2) + Math.sin(t * 0.8) * 0.4 + (b.shake ? Math.sin(t * 31) * 1.2 * smooth(b.t + 0.5, b.t + 0.9, t) : 0));
+      };
+    } else if (T === "list") {
+      const items = (b.items || []).map((it) => typeof it === "string" ? { text: it, mark: "tick" } : it);
+      const size = b.size ?? 22;
+      const stack = b.style === "stack";
+      if (stack) {
+        const w = b.w ?? 420, rh = size * 2.1, h = items.length * rh + 24;
+        const rows = items.map((it, i) => {
+          const g = el("g", { opacity: 0 }, inner);
+          const y = -h / 2 + 12 + i * rh + rh / 2;
+          el("path", { d: wob(w, rh - 8, seed + i, 1.2).replace(/^M/, "M"), fill: ["#fffbec", "#eaf4e0", "#e6eef6", "#f9e8dc"][i % 4], stroke: INK, "stroke-width": 1.1, transform: `translate(0 ${f(y)})` }, g);
+          text(g, it.text, 0, y + size * 0.35, size);
+          return { g, y, t: it.t ?? b.t + 0.2 + i * (b.step ?? 0.9) };
+        });
+        at(X2, Y, w, h);
+        upd = (t) => rows.forEach((r) => {
+          const u = prog(t, r.t, 0.45);
+          r.g.setAttribute("opacity", f(u > 0 ? 1 : 0));
+          r.g.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * -60)}) rotate(${f((1 - u) * -5)})`);
+        });
+      } else {
+        const rh = size * 1.6, w = b.w ?? Math.max(240, Math.max(...items.map((i) => tw(i.text, size))) + 90), h = items.length * rh + (b.title ? size * 1.8 : 0) + 30;
+        paper(inner, w, h, seed, col);
+        let y0 = -h / 2 + 22;
+        if (b.title) {
+          text(inner, b.title, 0, y0 + size * 0.7, size * 1.1);
+          squig(inner, -tw(b.title, size) / 2, tw(b.title, size) / 2, y0 + size * 0.95, "#d4552b", 1.8);
+          y0 += size * 1.7;
+        }
+        const marks = items.map((it, i) => {
+          const y = y0 + i * rh + rh * 0.6;
+          const row = el("g", {}, inner);
+          text(row, it.text, -w / 2 + 52, y, size, INK, "start");
+          el("rect", { x: -w / 2 + 16, y: y - size * 0.8, width: size * 0.9, height: size * 0.9, fill: "none", stroke: INK, "stroke-width": 1.3, rx: 2 }, row);
+          const m = it.mark === "cross" ? cross(row, -w / 2 + 16 + size * 0.45, y - size * 0.35, size / 18) : it.mark === "none" ? null : tick(row, -w / 2 + 16 + size * 0.45, y - size * 0.3, size / 18);
+          return { m, run: m ? drawn(m) : null, t: it.t ?? b.t + 0.7 + i * (b.step ?? 0.7), row, t0: b.t + 0.25 + i * 0.12 };
+        });
+        at(X2, Y, w, h);
+        upd = (t) => marks.forEach((m) => {
+          m.row.setAttribute("opacity", f(prog(t, m.t0, 0.3)));
+          if (m.run) m.run(easeOut(prog(t, m.t, 0.4)));
+        });
+      }
+    } else if (T === "stamp") {
+      const size = b.size ?? 34, w = (b.text || "STAMP").length * size * 0.56 + 36, h = size * 1.5;
+      const c = b.color || "#c4574f";
+      isText = false;
+      if (b.round) {
+        const r = Math.max(w, h) * 0.5;
+        el("circle", { r, fill: "none", stroke: c, "stroke-width": 4 }, inner);
+        el("circle", { r: r - 7, fill: "none", stroke: c, "stroke-width": 1.4 }, inner);
+      } else {
+        el("path", { d: wob(w, h, seed, 1.2), fill: "rgba(255,255,255,0.0)", stroke: c, "stroke-width": 4 }, inner);
+        el("path", { d: wob(w - 10, h - 10, seed + 1, 1), fill: "none", stroke: c, "stroke-width": 1.2 }, inner);
+      }
+      text(inner, b.text, 0, size * 0.36, size, c, "middle", { "letter-spacing": size * 0.06 });
+      at(X2, Y, w, h);
+      upd = (t) => {
+        const u = prog(t, b.t, 0.28);
+        const s = lerp(2.6, 1, Math.min(1, u)) + Math.max(0, Math.sin(u * Math.PI * 3)) * 0;
+        setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s);
+      };
+    } else if (T === "number") {
+      const size = b.size ?? 96;
+      const from = b.from ?? 0, to = b.to ?? 0, dec = b.dec ?? 0;
+      const n = text(inner, "", 0, 0, size, b.color || "#d4552b", "middle", { stroke: INK, "stroke-width": 1.2, "paint-order": "stroke" });
+      const w = tw(`${b.prefix || ""}${to.toFixed(dec)}${b.suffix || ""}`, size) + 30, h = size * 1.3;
+      if (b.label) text(inner, b.label, 0, size * 0.62, size * 0.28);
+      const un = squig(inner, -w / 2 + 10, w / 2 - 10, size * 0.18, "#d4552b", 3);
+      at(X2, Y, w, h + (b.label ? size * 0.3 : 0));
+      upd = (t) => {
+        const u = easeOut(prog(t, b.t + 0.1, b.count ?? 0.9));
+        n.textContent = `${b.prefix ?? ""}${(from + (to - from) * u).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g, b.comma ? "," : "")}${b.suffix ?? ""}`;
+        setT(inner, 0, 0, b.rot ?? -3, 0.9 + 0.1 * backOut(prog(t, b.t, 0.4)));
+      };
+    } else if (T === "arrow") {
+      isText = false;
+      const x2 = b.x2 ?? X2 + 120, y2 = b.y2 ?? Y + 60, cx = (X2 + x2) / 2 + (b.bend ?? -40), cy = (Y + y2) / 2 + (b.bend2 ?? -30);
+      const shaft = el("path", { d: `M${X2} ${Y} Q${cx} ${cy} ${x2} ${y2}`, fill: "none", stroke: b.color || INK, "stroke-width": 3.2, "stroke-linecap": "round" }, wrap);
+      const run = drawn(shaft);
+      const ang = Math.atan2(y2 - cy, x2 - cx);
+      const head = el("path", { d: `M${f(x2 - 15 * Math.cos(ang - 0.5))} ${f(y2 - 15 * Math.sin(ang - 0.5))} L${x2} ${y2} L${f(x2 - 15 * Math.cos(ang + 0.5))} ${f(y2 - 15 * Math.sin(ang + 0.5))}`, fill: "none", stroke: b.color || INK, "stroke-width": 3.2, "stroke-linecap": "round", "stroke-linejoin": "round" }, wrap);
+      if (b.label) text(wrap, b.label, cx, cy - 6, b.size ?? 20, b.color || INK);
+      wrapPos = false;
+      rect = [Math.min(X2, x2) - 6, Math.min(Y, y2) - 6, Math.max(X2, x2) + 6, Math.max(Y, y2) + 6];
+      upd = (t) => {
+        run(easeOut(prog(t, b.t, b.dur ?? 0.6)));
+        head.setAttribute("opacity", f(prog(t, b.t + 0.45, 0.15)));
+      };
+    } else if (T === "tick" || T === "cross") {
+      isText = false;
+      const s = (b.size ?? 60) / 12;
+      const m = T === "tick" ? tick(inner, 0, 0, s) : cross(inner, 0, 0, s);
+      const run = drawn(m);
+      at(X2, Y, 12 * s, 12 * s);
+      upd = (t) => run(easeOut(prog(t, b.t, 0.4)));
+    } else if (T === "tag") {
+      const size = b.size ?? 15, w = tw(b.text, size) + 24, h = size * 1.8;
+      el("path", { d: wob(w, h, seed, 1), fill: b.color || "#fff1a8", stroke: INK, "stroke-width": 1.1 }, inner);
+      text(inner, b.text, 0, size * 0.35, size);
+      at(X2, Y, w, h);
+      upd = (t) => setT(inner, 0, 0, b.rot ?? 1);
+    } else if (T === "banner") {
+      const size = b.size ?? 28, w = tw(b.text, size) + 70, h = size * 2;
+      const c = b.color || "#4c7399";
+      el("path", { d: `M${-w / 2} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2 - 18} 0 L${w / 2} ${h / 2} L${-w / 2} ${h / 2} L${-w / 2 + 18} 0Z`, fill: c, stroke: INK, "stroke-width": 1.4 }, inner);
+      text(inner, b.text, 0, size * 0.35, size, "#fffbec");
+      at(X2, Y, w, h);
+      upd = (t) => {
+        const g = b.glow ? 0.5 + 0.5 * Math.sin(t * 5) : 0;
+        setT(inner, 0, 0, (b.rot ?? -2) + Math.sin(t * 1.5) * 1, 1 + g * 0.02);
+      };
+    } else if (T === "search") {
+      const size = b.size ?? 22, full = b.text || "", w = b.w ?? Math.max(300, tw(full, size) + 90), h = size * 2.1;
+      el("path", { d: wob(w, h, seed, 1), fill: "#fff", stroke: INK, "stroke-width": 1.6 }, inner);
+      el("circle", { cx: -w / 2 + 26, cy: -2, r: 7, fill: "none", stroke: INK, "stroke-width": 2 }, inner);
+      pen(inner, 2).setAttribute("d", `M${-w / 2 + 31} 3 l8 8`);
+      const tx = text(inner, "", -w / 2 + 52, size * 0.3, size, INK, "start");
+      const cur = el("rect", { width: 2, height: size, fill: INK }, inner);
+      at(X2, Y, w, h);
+      upd = (t) => {
+        const n = Math.floor(clamp((t - b.t - 0.2) / (b.type_dur ?? Math.max(0.8, full.length * 0.055)), 0, 1) * full.length);
+        tx.textContent = full.slice(0, n);
+        cur.setAttribute("x", f(-w / 2 + 54 + n * size * 0.49));
+        cur.setAttribute("y", f(-size * 0.55));
+        cur.setAttribute("opacity", f(Math.floor(t * 3) % 2 ? 0.2 : 1));
+      };
+    } else if (T === "chat") {
+      const size = b.size ?? 17, msgs = b.items || [];
+      const w = b.w ?? 330;
+      let y = 0;
+      const rows = msgs.map((m, i) => {
+        const lines2 = wrapText(m.text, Math.floor((w - 60) / (size * 0.5)));
+        const hh = lines2.length * size * 1.2 + 16;
+        const r = { m, lines: lines2, y, hh, t: m.t ?? b.t + 0.2 + i * (b.step ?? 1.8), g: el("g", { opacity: 0 }, inner) };
+        y += hh + 10;
+        return r;
+      });
+      const H0 = y;
+      rows.forEach((r) => {
+        const left = r.m.from !== "me";
+        const bx = left ? -w / 2 : w / 2 - (w - 40), bw = w - 40;
+        el("path", { d: wob(bw, r.hh, seed + 3, 1), fill: left ? "#fff" : "#cfe8c6", stroke: INK, "stroke-width": 1.3, transform: `translate(${f(bx + bw / 2)} ${f(r.y - H0 / 2 + r.hh / 2)})` }, r.g);
+        if (left && r.m.name) text(r.g, r.m.name, bx + 8, r.y - H0 / 2 - 2, 11, "#7a3b66", "start");
+        r.words = r.lines.map((l, i) => text(r.g, "", bx + 12, r.y - H0 / 2 + 22 + i * size * 1.2, size, INK, "start"));
+      });
+      at(X2, Y, w, H0 + 10);
+      upd = (t) => rows.forEach((r) => {
+        const u = prog(t, r.t, 0.25);
+        r.g.setAttribute("opacity", f(u > 0 ? 1 : 0));
+        r.g.setAttribute("transform", `translate(0 ${f((1 - u) * 14)})`);
+        const words = r.lines.join(" ").split(" ");
+        const n = Math.floor(clamp((t - r.t - 0.15) / (r.m.dur ?? words.length * 0.16), 0, 1) * words.length + 1e-4);
+        let k = 0;
+        r.lines.forEach((l, i) => {
+          const lw = l.split(" ").length;
+          r.words[i].textContent = words.slice(k, Math.min(n, k + lw)).join(" ");
+          k += lw;
+        });
+      });
+    } else if (T === "strip") {
+      const items = (b.items || []).map((i) => typeof i === "string" ? { text: i } : i);
+      const size = b.size ?? 19, n = items.length, bw = b.bw ?? Math.max(...items.map((i) => tw(i.text, size))) + 28, bh = b.bh ?? size * 2.2, gap = b.style === "week" ? 6 : 38;
+      const w = n * bw + (n - 1) * gap, h = bh + 20;
+      const flow = b.style === "flow" || b.style === "timeline";
+      const cells = items.map((it, i) => {
+        const g = el("g", { opacity: 0 }, inner);
+        const cx = -w / 2 + bw / 2 + i * (bw + gap);
+        el("path", { d: wob(bw, bh, seed + i, 1), fill: it.hi ? "#fff1a8" : "#fffbec", stroke: INK, "stroke-width": 1.4, transform: `translate(${f(cx)} 0)` }, g);
+        text(g, it.text, cx, size * 0.34, size);
+        let ar = null;
+        if (flow && i < n - 1) {
+          ar = pen(g, 2.2);
+          ar.setAttribute("d", `M${f(cx + bw / 2 + 4)} 0 L${f(cx + bw / 2 + gap - 8)} 0 M${f(cx + bw / 2 + gap - 14)} -6 L${f(cx + bw / 2 + gap - 8)} 0 L${f(cx + bw / 2 + gap - 14)} 6`);
+        }
+        return { g, t: it.t ?? b.t + 0.2 + i * (b.step ?? 0.6), hiT: it.hiAt, cx, it };
+      });
+      at(X2, Y, w, h);
+      upd = (t) => cells.forEach((c) => {
+        const u = prog(t, c.t, 0.3);
+        c.g.setAttribute("opacity", f(u > 0 ? 1 : 0));
+        c.g.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * 16)})`);
+      });
+    } else if (T === "doc") {
+      const w = b.w ?? 300, h = b.h ?? 360, size = b.size ?? 14;
+      paper(inner, w, h, seed, "#fffdf4", false);
+      text(inner, b.title || "DOCUMENT", 0, -h / 2 + 30, b.titleSize ?? 22);
+      pen(inner, 1.3).setAttribute("d", `M${-w / 2 + 16} ${-h / 2 + 42} l${w - 32} 0`);
+      const rows = b.lines || [];
+      rows.forEach((r, i) => {
+        const y = -h / 2 + 72 + i * (size * 1.7);
+        text(inner, r[0], -w / 2 + 20, y, size, INK, "start", { "font-weight": 400 });
+        if (r[1]) text(inner, r[1], w / 2 - 20, y, size, INK, "end");
+      });
+      const calls = (b.callouts || []).map((c, i) => {
+        const g = el("g", { opacity: 0 }, wrap);
+        const ax = X2 + (c.ax - 0.5) * w, ay = Y + (c.ay - 0.5) * h, tx = X2 + c.dx, ty = Y + c.dy;
+        const ln = el("path", { d: `M${f(ax)} ${f(ay)} Q${f((ax + tx) / 2)} ${f(ay - 14)} ${f(tx)} ${f(ty)}`, fill: "none", stroke: "#d4552b", "stroke-width": 2, "stroke-linecap": "round" }, g);
+        const run = drawn(ln);
+        const lines2 = wrapText(c.text, c.wrap ?? 18);
+        const tw_ = Math.max(...lines2.map((l) => tw(l, 16))) + 20;
+        el("path", { d: wob(tw_, lines2.length * 19 + 12, seed + i, 1), fill: "#fff1a8", stroke: INK, "stroke-width": 1.1, transform: `translate(${f(tx)} ${f(ty)})` }, g);
+        lines2.forEach((l, k) => text(g, l, tx, ty - lines2.length * 9.5 + 15 + k * 19, 16));
+        return { g, run, t: c.t ?? b.t + 0.8 + i * 0.7, rect: [tx - tw_ / 2, ty - lines2.length * 10 - 6, tx + tw_ / 2, ty + lines2.length * 10 + 6] };
+      });
+      at(X2, Y, w, h);
+      wrapPos = false;
+      wrap.setAttribute("data-docpos", "1");
+      inner.setAttribute("transform", `translate(${X2} ${Y})`);
+      upd = (t) => {
+        calls.forEach((c) => {
+          const u = prog(t, c.t, 0.5);
+          c.g.setAttribute("opacity", f(u > 0.05 ? 1 : 0));
+          c.run(easeOut(u));
+        });
+      };
+      wrap.__extra = calls;
+    } else if (T === "map") {
+      const k = (b.size ?? 300) / 16, w = 11.2 * k, h = 15.2 * k;
+      paper(inner, w * 1.05, h * 1.04, seed, "#f6f1e0", false);
+      const g = el("g", { transform: `translate(${f(-w / 2)} ${f(-h / 2 + 4)})` }, inner);
+      const path = (pts) => "M" + pts.map(([la, lo]) => proj(la, lo, k).map(f).join(" ")).join("L") + "Z";
+      const gb = el("path", { d: path(GB), fill: "#e8dfc4", stroke: INK, "stroke-width": 1.6, "stroke-linejoin": "round" }, g);
+      const ie = el("path", { d: path(IE), fill: "#dfe8cf", stroke: INK, "stroke-width": 1.2, "stroke-linejoin": "round" }, g);
+      const r1 = drawn(gb), r2 = drawn(ie);
+      const pins = (b.pins || []).map((p, i) => {
+        const [lat, lon] = p.city ? CITIES[p.city] : [p.lat, p.lon];
+        const [px, py] = proj(lat, lon, k);
+        const pg = el("g", { opacity: 0 }, g);
+        el("circle", { cx: px, cy: py, r: 5, fill: p.color || "#c4574f", stroke: INK, "stroke-width": 1.2 }, pg);
+        if (p.label) text(pg, p.label, px + 9, py + 4, p.size ?? 14, INK, "start");
+        if (p.q) text(pg, "?", px - 1, py + 5, 18, "#d4552b");
+        return { pg, t: p.t ?? b.t + 0.9 + i * 0.6 };
+      });
+      at(X2, Y, w, h);
+      upd = (t) => {
+        r1(easeOut(prog(t, b.t + 0.1, 1)));
+        r2(easeOut(prog(t, b.t + 0.3, 0.8)));
+        pins.forEach((p) => {
+          const u = prog(t, p.t, 0.3);
+          p.pg.setAttribute("opacity", f(u > 0 ? 1 : 0));
+          p.pg.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * -20)})`);
+        });
+      };
+    } else {
+      console.warn("unknown beat type", T);
+    }
+    const item = { b, wrap, rect, text: isText, update: upd, t0: b.t, t1: b.until };
+    item.inner = inner;
+    item.wrapPos = wrapPos;
+    item.setPos = (dx, dy) => {
+      item.dx = dx;
+      item.dy = dy;
+    };
+    function setT(g, dx, dy, rot = 0, s = 1) {
+      g.setAttribute("transform", `translate(${f(dx)} ${f(dy)}) rotate(${f(rot)}) scale(${f(s)})`);
+    }
+    item.X = X2;
+    item.Y = Y;
+    if (!b.rot && T !== "stamp") {
+    }
+    return item;
+  }
+  var hit = (a, r, m = 14) => a[0] < r[2] + m && a[2] > r[0] - m && a[1] < r[3] + m && a[3] > r[1] - m;
+  var CAP_BAND = [0, 452, W, H];
+  function layout(items, warn2) {
+    const placed = [];
+    for (const it of items) {
+      const w = it.rect[2] - it.rect[0], h = it.rect[3] - it.rect[1];
+      const others = placed.filter((o) => o.t0 < it.t1 && it.t0 < o.t1 && (it.b.type === "stamp" || it.b.type === "tick" || it.b.type === "cross" ? true : o.text && it.text));
+      const bad = (rc) => others.some((o) => hit(rc, o.rect)) || it.b.type !== "arrow" && rc[3] > CAP_BAND[1] && it.b.type !== "doc" || rc[0] < 4 || rc[2] > W - 4 || rc[1] < 4;
+      if (it.b.type !== "arrow" && it.b.type !== "doc" && !it.b.pin && bad(it.rect)) {
+        let done = false;
+        for (let r = 12; r <= 360 && !done; r += 12) for (let a = 0; a < 16 && !done; a++) {
+          const th = a / 16 * Math.PI * 2, dx = Math.cos(th) * r, dy = Math.sin(th) * r * 0.8;
+          const rc = [it.rect[0] + dx, it.rect[1] + dy, it.rect[2] + dx, it.rect[3] + dy];
+          if (!bad(rc)) {
+            shift(it, dx, dy);
+            done = true;
+          }
+        }
+        if (!done) warn2(`overlay ${it.b.type} at ${it.b.t.toFixed(1)}s has no free spot`);
+      }
+      placed.push(it);
+    }
+  }
+  function shift(it, dx, dy) {
+    it.rect = [it.rect[0] + dx, it.rect[1] + dy, it.rect[2] + dx, it.rect[3] + dy];
+    it.dx = dx;
+    it.dy = dy;
+    const calls = it.wrap.__extra;
+    if (calls) calls.forEach((c) => c.g.setAttribute("transform", `translate(${f(dx)} ${f(dy)})`));
+    it.shifted = true;
+  }
+  function createOverlays(beats2, warn2) {
+    const items = beats2.map((b) => build(b));
+    layout(items, warn2);
+    const tl = gsap.timeline({ paused: true });
+    for (const it of items) {
+      const T = it.b.type;
+      const inT = it.b.t, outT = it.b.until;
+      if (T === "stamp") {
+        tl.set(it.wrap, { opacity: 0 }, 0);
+        tl.set(it.wrap, { opacity: 1 }, inT);
+      } else tl.fromTo(it.wrap, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power1.out" }, inT);
+      if (outT < 1e8) tl.to(it.wrap, { opacity: 0, duration: 0.4 }, outT);
+    }
+    return { items, update(t) {
+      tl.time(t);
+      for (const it of items) {
+        if (it.wrapPos) it.wrap.setAttribute("transform", `translate(${f(it.X + (it.dx || 0))} ${f(it.Y + (it.dy || 0))})`);
+        it.update(t);
+      }
+    } };
+  }
+
+  // src/main.ts
+  var D = window.__DATA;
+  mount();
+  var warnings = [];
+  var warn = (s) => {
+    warnings.push(s);
+    console.warn(s);
+  };
+  window.__WARN = warnings;
+  gsap.ticker.lagSmoothing(0);
+  var mk = LOCATIONS[D.location];
+  if (!mk) throw new Error("unknown location " + D.location + " (have: " + Object.keys(LOCATIONS).join(", ") + ")");
+  var loc = mk({ gags: JSON.parse(JSON.stringify(D.gags || [])), seed: D.seed || 1, tod: D.tod || "day", weather: D.weather || "clear" });
+  var cast = {};
+  var castSpec = D.cast || [];
+  castSpec.forEach((c, i) => {
+    const look = resolveLook(c.key, c.look || {});
+    const fig = createFigure(L.fgActors, look);
+    const others = castSpec.filter((o) => o !== c);
+    const nearest = others.length ? others.reduce((a, b) => Math.abs(a.x - c.x) < Math.abs(b.x - c.x) ? a : b) : null;
+    const dir = c.flip !== void 0 ? c.flip ? -1 : 1 : nearest ? nearest.x >= c.x ? 1 : -1 : 1;
+    const A = new Actor({ key: c.key, fig, x: c.x, y: c.y ?? HERO_Y, dir, s: c.s ?? HERO_S, pose: c.pose || "stand", rest: c.rest });
+    if (c.held) A.alwaysHeld = c.held;
+    else if (look.held && !(c.key in HOSTS)) A.alwaysHeld = look.held;
+    const gt2 = gait({ kind: "walk", period: 1, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
+    const moves = [];
+    let cx = c.x;
+    if (c.enter) {
+      const x0 = c.enter.from === "right" ? W + 120 : -120;
+      const v = gt2.speed * A.s * 0.9;
+      const dur = Math.abs(c.x - x0) / v + 0.3;
+      moves.push({ t0: c.enter.at ?? 0, t1: (c.enter.at ?? 0) + dur, x0, x1: c.x });
+      cx = x0;
+    }
+    (c.moves || []).forEach((m) => {
+      const v = gt2.speed * A.s * 0.9;
+      const startX = moves.length ? moves[moves.length - 1].x1 : c.x;
+      const dur = Math.abs(m.x - startX) / v + 0.3;
+      moves.push({ t0: m.t, t1: m.t + dur, x0: startX, x1: m.x });
+    });
+    cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt: gt2 };
+  });
+  var actors = {};
+  for (const k in cast) actors[k] = cast[k].a;
+  var lines = D.lines;
+  var acts = D.acts || [];
+  directCast(actors, lines, acts, D.dur);
+  for (const k in cast) {
+    if (cast[k].spec.hide) continue;
+  }
+  var zones = Object.values(cast).filter((c) => !c.spec.hide).map((c) => [c.spec.x - 72, c.spec.x + 72]).concat(D.keepOut || []);
+  var bg = [];
+  var crowdMode = D.crowd || "normal";
+  var specs = (crowdMode === "none" ? [] : loc.crowd.filter((_, i) => crowdMode !== "light" || i % 2 === 0)).concat(D.extras || []);
+  if (D.replaceCrowd) specs = D.extras || [];
+  specs.forEach((sp, i) => {
+    try {
+      if (sp.kind === "walker") {
+        const b = new BgFigure(L.bgActors, sp, loc.lanes, zones, i);
+        bg.push({ draw: (t, tq) => b.draw(t, tq), y: b.y, g: b.g });
+      } else if (sp.kind === "cyclist") {
+        const c = new Cyclist(L.bgActors, sp, loc.lanes, zones, i);
+        bg.push({ draw: (t, tq) => c.draw(t, tq), y: c.y, g: c.g });
+      } else {
+        const A = makeStander(L.bgActors, sp, loc.lanes, i);
+        const lane = loc.lanes[sp.lane || "mid"];
+        const y = A.y;
+        bg.push({ draw: (t, tq) => {
+          A.simTo(tq);
+          setFigureClock(tq);
+          A.fig.draw(A.state(t, tq, { x: A.x, y: A.y, dir: A.dir, s: A.s }));
+        }, y, g: A.fig.g });
+      }
+    } catch (e) {
+      warn("extra failed: " + e.message);
+    }
+  });
+  loc.sortables.forEach((s) => bg.push({ draw() {
+  }, y: s.y, g: s.g }));
+  var beats = (D.beats || []).map((b) => ({ ...b, until: b.until ?? 1e9 }));
+  var ov = createOverlays(beats, warn);
+  var tagOf = (l) => ({ name: l.name || "NARRATOR", col: TAGS[l.speaker || "narrator"] || "#8a8f98" });
+  var chunks = [];
+  for (const l of lines) {
+    let cur = [];
+    const flush = () => {
+      if (cur.length) {
+        chunks.push({ t0: cur[0].t0 - 0.05, t1: cur[cur.length - 1].t1 + 0.28, words: cur, line: l });
+        cur = [];
+      }
+    };
+    l.words.forEach((w, i) => {
+      cur.push(w);
+      const punct = /[.!?;:,]$/.test(w.w);
+      if (punct && cur.length >= 3 || cur.length >= 6 || /[.!?]$/.test(w.w)) flush();
+    });
+    flush();
+  }
+  for (let i = 0; i < chunks.length - 1; i++) chunks[i].t1 = Math.min(chunks[i].t1, chunks[i + 1].t0 - 0.02 > chunks[i].t0 ? Math.max(chunks[i].t1, chunks[i].t0 + 0.2) : chunks[i].t1);
+  var capG = el("g", { opacity: 0 }, uiCaps);
+  var capText = el("text", { x: 480, y: 506, "font-size": 27, "text-anchor": "middle", "font-family": 'Kalam, "Patrick Hand", sans-serif', "font-weight": 700, fill: "#1c1c1c", stroke: PAPER, "stroke-width": 6, "paint-order": "stroke", "stroke-linejoin": "round" }, capG);
+  var tagG = el("g", { opacity: 0 }, uiCaps);
+  var tagBg = el("rect", { x: 0, y: 0, height: 17, rx: 8.5, fill: "#fdfcf8", stroke: "#1c1c1c", "stroke-width": 1 }, tagG);
+  var tagDot = el("circle", { cy: 8.5, r: 4, fill: "#888" }, tagG);
+  var tagTx = el("text", { y: 12.5, "font-size": 11, "font-family": "Kalam, sans-serif", "font-weight": 700, fill: "#1c1c1c", "letter-spacing": 1 }, tagG);
+  var lastChunk = -2;
+  var lastHi = -2;
+  var tspans = [];
+  var setCaption = (t) => {
+    const i = chunks.findIndex((c) => t >= c.t0 && t < c.t1);
+    if (i !== lastChunk) {
+      lastChunk = i;
+      lastHi = -2;
+      capText.textContent = "";
+      tspans.length = 0;
+      if (i < 0) {
+        capG.setAttribute("opacity", "0");
+        tagG.setAttribute("opacity", "0");
+        return;
+      }
+      const c = chunks[i];
+      c.words.forEach((w, k) => {
+        const ts = el("tspan", {}, capText);
+        ts.textContent = (k ? " " : "") + w.w;
+        tspans.push(ts);
+      });
+      capG.setAttribute("opacity", "1");
+      const tg = tagOf(c.line);
+      tagTx.textContent = tg.name;
+      tagDot.setAttribute("fill", tg.col);
+      const tw_ = tg.name.length * 8.4 + 28;
+      tagBg.setAttribute("width", String(tw_));
+      tagDot.setAttribute("cx", "11");
+      tagTx.setAttribute("x", "20");
+      tagG.setAttribute("transform", `translate(${480 - tw_ / 2} 458)`);
+      tagG.setAttribute("opacity", "1");
+    }
+    if (i >= 0) {
+      const c = chunks[i];
+      let hh = -1;
+      c.words.forEach((w, k) => {
+        if (w.t0 <= t + 0.02) hh = k;
+      });
+      if (hh !== lastHi) {
+        lastHi = hh;
+        tspans.forEach((ts, k) => {
+          ts.setAttribute("fill", k === hh ? "#d4552b" : "#1c1c1c");
+        });
+      }
+    }
+  };
+  if (D.badge) {
+    const g = el("g", { transform: "translate(18 16)" }, ui);
+    el("path", { d: "M0 0 L150 0 L150 22 L0 22Z", fill: "#fff", stroke: "#1c1c1c", "stroke-width": 1.2 }, g);
+    el("rect", { x: 0, y: 0, width: 22, height: 22, fill: "#1c1c1c" }, g);
+    const t1 = el("text", { x: 11, y: 16, "font-size": 12, fill: "#fff", "text-anchor": "middle", "font-family": "Kalam, sans-serif", "font-weight": 700 }, g);
+    t1.textContent = "i";
+    const t2 = el("text", { x: 28, y: 15.5, "font-size": 11, fill: "#1c1c1c", "font-family": "Kalam, sans-serif", "font-weight": 700 }, g);
+    t2.textContent = "Info as of " + (D.month || "");
+  }
+  var toneCol = D.tod === "golden" ? "rgba(255,170,90,0.22)" : D.tod === "night" ? "rgba(25,40,95,0.42)" : "";
+  if (toneCol) {
+    const tone = el("rect", { x: 0, y: 0, width: W, height: H, fill: toneCol, style: "mix-blend-mode:multiply;pointer-events:none" });
+    svg.insertBefore(tone, ui);
+  }
+  if (D.tod === "night" && D.glow) {
+    const gl = el("radialGradient", { id: "glow" }, svg.querySelector("defs"));
+    el("stop", { offset: 0, "stop-color": "#9ec8ff", "stop-opacity": 0.55 }, gl);
+    el("stop", { offset: 1, "stop-color": "#9ec8ff", "stop-opacity": 0 }, gl);
+    const r = el("ellipse", { cx: D.glow[0], cy: D.glow[1], rx: 200, ry: 150, fill: "url(#glow)", style: "mix-blend-mode:screen;pointer-events:none" });
+    svg.insertBefore(r, ui);
+  }
+  var headY = (c) => c.base.y + c.base.s * (31.4 - 120) + (c.spec.pose === "sit" ? 16 * c.base.s : 0);
+  var visible = Object.values(cast).filter((c) => !c.spec.hide);
+  var camTarget = (k) => {
+    const on = k.on && cast[k.on] ? cast[k.on] : null;
+    if (typeof k.on === "object" && k.on) {
+      const o = k.on;
+      return { cx: o.x, cy: o.y, z: o.z ?? 2.5 };
+    }
+    if (k.shot === "wide" || visible.length === 0) return { cx: 480, cy: 270, z: 1 };
+    const xs = visible.map((c) => c.spec.x);
+    const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
+    if (k.shot === "medium" || !on && k.shot !== "wide") return { cx: mid, cy: 296, z: clamp(W * 0.8 / (span + 220), 1.08, 1.32) };
+    const dir = on.base.dir;
+    if (k.shot === "single") return { cx: on.spec.x + dir * 24, cy: 312, z: 1.95 };
+    if (k.shot === "ots") {
+      const partner = visible.find((c) => c !== on);
+      const px = partner ? partner.spec.x : on.spec.x;
+      return { cx: on.spec.x * 0.4 + px * 0.6, cy: headY(on) + 30, z: 2.7 };
+    }
+    return { cx: on.spec.x + dir * 6, cy: headY(on) + 22, z: D.closeZoom ?? 3.5 };
+  };
+  var camKeys = D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts);
+  camKeys.sort((a, b) => a.t - b.t);
+  window.__CAMERA = camKeys;
+  var camAt = (t) => {
+    let i = 0;
+    for (let j = 0; j < camKeys.length; j++) if (camKeys[j].t <= t + 1e-6) i = j;
+    const k = camKeys[i], tg = camTarget(k);
+    const end = camKeys[i + 1] ? camKeys[i + 1].t : D.dur;
+    const u = clamp((t - k.t) / Math.max(0.1, end - k.t), 0, 1);
+    let { cx, cy, z } = tg;
+    if (k.move === "pan" && i > 0) {
+      const pv = camTarget(camKeys[i - 1]);
+      const e = ease(clamp((t - k.t) / 0.9, 0, 1));
+      cx = lerp(pv.cx, cx, e);
+      cy = lerp(pv.cy, cy, e);
+      z = lerp(pv.z, z, e);
+    }
+    const dr = k.drift;
+    if (dr) {
+      cx += dr[0] * u;
+      cy += dr[1] * u;
+      z *= 1 + dr[2] * u;
+    } else if (k.move === "push") z *= 1 + 0.05 * u;
+    else if (k.move === "pull") z *= 1 - 0.04 * u;
+    else if (k.move === "crane") {
+      cy -= 30 * u;
+      z *= 1 - 0.03 * u;
+    }
+    return { cx, cy, z, shot: k.shot };
+  };
+  var gt = gait({ kind: "walk", period: 1, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
+  var swingArm = (a) => {
+    const r = a * Math.PI / 180;
+    return [41 + 31 * Math.sin(r), 46 + 31 * Math.cos(r)];
+  };
+  var bgOrder = bg.slice().sort((a, b) => a.y - b.y);
+  bgOrder.forEach((b) => L.bgActors.appendChild(b.g));
+  var CAMEO = { wide: 0, medium: 0.04, single: 0.14, ots: 0.2, close: 0.32 };
+  var lastTq = -1;
+  window.renderAt = (t) => {
+    const tq = onTwos(t);
+    setFigureClock(tq);
+    const c = camAt(t);
+    svg.style.setProperty("--k", f(Math.pow(c.z, -0.55)));
+    cam.setAttribute("transform", `translate(${W / 2} ${H / 2}) scale(${f(c.z)}) translate(${f(-c.cx)} ${f(-c.cy)})`);
+    veilRect.setAttribute("opacity", String(CAMEO[c.shot] ?? 0));
+    const wd = Math.sin(t * 0.8) * 0.4 + 0.3;
+    loc.draw(t, wd);
+    for (const k in cast) {
+      const E = cast[k];
+      if (E.spec.hide) {
+        E.a.fig.g.setAttribute("opacity", 0);
+        continue;
+      }
+      E.a.simTo(tq);
+      let base = E.base, st;
+      const mv = E.moves.find((m) => tq >= m.t0 && tq <= m.t1), done = E.moves.filter((m) => tq > m.t1);
+      if (E.moves.length) {
+        let x = E.base.x;
+        for (const m2 of E.moves) {
+          if (tq < m2.t0) break;
+          const u = clamp((tq - m2.t0) / (m2.t1 - m2.t0), 0, 1);
+          x = lerp(m2.x0, m2.x1, ease(u));
+        }
+        const m = mv;
+        base = { ...E.base, x, dir: mv ? mv.x1 >= mv.x0 ? 1 : -1 : E.base.dir };
+        if (!mv && done.length) base.dir = E.base.dir;
+        if (mv) {
+          const dist = Math.abs(x - mv.x0);
+          const phase = dist / (gt.stride / gt.duty * E.base.s);
+          const go = Math.min(1, (tq - mv.t0) / 0.3, (mv.t1 - tq) / 0.3);
+          st = E.a.state(t, tq, base);
+          st.pose = "walk";
+          st.walk = gt.pose(phase, clamp(go, 0, 1));
+          const sw2 = Math.sin(phase * Math.PI * 2) * clamp(go, 0, 1);
+          st.near = E.a.alwaysHeld ? [56, 57] : swingArm(-sw2 * 30);
+          st.far = swingArm(sw2 * 30);
+          st.nearHand = "rest";
+          st.farHand = "rest";
+          st.lean = 2;
+          E.a.fig.draw(st);
+          continue;
+        }
+      }
+      st = E.a.state(t, tq, base);
+      E.a.fig.draw(st);
+    }
+    for (const b of bg) b.draw(t, tq);
+    if (tq !== lastTq) {
+      lastTq = tq;
+    }
+    ov.update(t);
+    setCaption(t);
+    fade.setAttribute("opacity", f(Math.max(D.fadeIn === false ? 0 : 1 - t / 0.35, D.fadeOut === false ? 0 : (t - (D.dur - 0.35)) / 0.35, 0)));
+  };
+  window.DUR = D.dur;
+  window.READY = true;
+  document.fonts.ready.then(() => window.FONTS = true);
+})();

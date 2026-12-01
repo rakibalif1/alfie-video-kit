@@ -1,0 +1,174 @@
+// main.ts: boots one scene page from window.__DATA (written by build_lineart.py) and exposes window.renderAt(t).
+// renderAt is a pure function of t: figures run on twos, springs are fixed-step sims replayed from t=0 if time jumps back.
+import { el, pen, f, onTwos, lerp, clamp, smooth, ease, easeOut, hash, seeded, W, H, PAPER, V2 } from './core';
+import { svg, L, cam, veilRect, uiCaps, ui, fade, mount, scene } from './stage';
+import { createFigure, EXPRESSIONS, FigState, setFigureClock } from './figure';
+import { HOSTS, resolveLook, TAGS } from './cast';
+import { Actor, directCast, planCamera, Line, Act, CamKey, STRONG } from './acting';
+import { BgFigure, Cyclist, makeStander, BgSpec } from './extras';
+import { gait } from './gait';
+import { LOCATIONS, HERO_Y, HERO_S, Loc } from './locations';
+import { createOverlays, Beat, CAP_BAND } from './overlays';
+
+declare const gsap: any;
+const D: any = (window as any).__DATA;
+mount();
+const warnings: string[] = []; const warn = (s: string) => { warnings.push(s); console.warn(s); };
+(window as any).__WARN = warnings;
+gsap.ticker.lagSmoothing(0);
+
+// ---------------------------------------------------------------- location
+const mk = LOCATIONS[D.location]; if (!mk) throw new Error('unknown location ' + D.location + ' (have: ' + Object.keys(LOCATIONS).join(', ') + ')');
+const loc: Loc = mk({ gags: JSON.parse(JSON.stringify(D.gags || [])), seed: D.seed || 1, tod: D.tod || 'day', weather: D.weather || 'clear' });
+
+// ---------------------------------------------------------------- cast
+interface CastE { a: Actor; base: { x: number; y: number; dir: 1 | -1; s: number }; spec: any; moves: any[]; gt: any }
+const cast: Record<string, CastE> = {};
+const castSpec: any[] = D.cast || [];
+castSpec.forEach((c, i) => {
+  const look = resolveLook(c.key, c.look || {});
+  const fig = createFigure(L.fgActors, look);
+  const others = castSpec.filter((o) => o !== c);
+  const nearest = others.length ? others.reduce((a, b) => (Math.abs(a.x - c.x) < Math.abs(b.x - c.x) ? a : b)) : null;
+  const dir: 1 | -1 = c.flip !== undefined ? (c.flip ? -1 : 1) : nearest ? (nearest.x >= c.x ? 1 : -1) : 1;
+  const A = new Actor({ key: c.key, fig, x: c.x, y: c.y ?? HERO_Y, dir, s: c.s ?? HERO_S, pose: c.pose || 'stand', rest: c.rest });
+  if (c.held) A.alwaysHeld = c.held; else if (look.held && !(c.key in HOSTS)) A.alwaysHeld = look.held;
+  const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
+  // enter / moves -> list of {t0,t1,x0,x1}
+  const moves: any[] = []; let cx = c.x;
+  if (c.enter) { const x0 = c.enter.from === 'right' ? W + 120 : -120; const v = gt.speed * A.s * 0.9; const dur = Math.abs(c.x - x0) / v + 0.3; moves.push({ t0: c.enter.at ?? 0, t1: (c.enter.at ?? 0) + dur, x0, x1: c.x }); cx = x0; }
+  (c.moves || []).forEach((m: any) => { const v = gt.speed * A.s * 0.9; const startX = moves.length ? moves[moves.length - 1].x1 : c.x; const dur = Math.abs(m.x - startX) / v + 0.3; moves.push({ t0: m.t, t1: m.t + dur, x0: startX, x1: m.x }); });
+  cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt };
+});
+const actors: Record<string, Actor> = {}; for (const k in cast) actors[k] = cast[k].a;
+const lines: Line[] = D.lines;
+const acts: Act[] = D.acts || [];
+directCast(actors, lines, acts, D.dur);
+for (const k in cast) { if (cast[k].spec.hide) continue; }
+
+// ---------------------------------------------------------------- background: depth lanes, never crossing the cast
+const zones: Array<[number, number]> = Object.values(cast).filter((c) => !c.spec.hide).map((c) => [c.spec.x - 72, c.spec.x + 72] as [number, number]).concat((D.keepOut || []) as any);
+const bg: Array<{ draw: (t: number, tq: number) => void; y: number; g: any; x?: number }> = [];
+const crowdMode = D.crowd || 'normal';
+let specs: BgSpec[] = (crowdMode === 'none' ? [] : loc.crowd.filter((_, i) => crowdMode !== 'light' || i % 2 === 0)).concat(D.extras || []);
+if (D.replaceCrowd) specs = D.extras || [];
+specs.forEach((sp: BgSpec, i: number) => {
+  try {
+    if (sp.kind === 'walker') { const b = new BgFigure(L.bgActors, sp, loc.lanes, zones, i); bg.push({ draw: (t, tq) => b.draw(t, tq), y: b.y, g: b.g }); }
+    else if (sp.kind === 'cyclist') { const c = new Cyclist(L.bgActors, sp, loc.lanes, zones, i); bg.push({ draw: (t, tq) => c.draw(t, tq), y: c.y, g: c.g }); }
+    else { const A = makeStander(L.bgActors, sp, loc.lanes, i); const lane = loc.lanes[sp.lane || 'mid']; const y = A.y; bg.push({ draw: (t, tq) => { A.simTo(tq); setFigureClock(tq); A.fig.draw(A.state(t, tq, { x: A.x, y: A.y, dir: A.dir, s: A.s })); }, y, g: A.fig.g }); }
+  } catch (e: any) { warn('extra failed: ' + e.message); }
+});
+loc.sortables.forEach((s) => bg.push({ draw() {}, y: s.y, g: s.g }));
+
+// ---------------------------------------------------------------- overlays, captions, badge
+const beats: Beat[] = (D.beats || []).map((b: any) => ({ ...b, until: b.until ?? 1e9 }));
+const ov = createOverlays(beats, warn);
+const tagOf = (l: Line) => ({ name: l.name || 'NARRATOR', col: TAGS[l.speaker || 'narrator'] || '#8a8f98' });
+interface Chunk { t0: number; t1: number; words: any[]; line: Line }
+const chunks: Chunk[] = [];
+for (const l of lines) {
+  let cur: any[] = [];
+  const flush = () => { if (cur.length) { chunks.push({ t0: cur[0].t0 - 0.05, t1: cur[cur.length - 1].t1 + 0.28, words: cur, line: l }); cur = []; } };
+  l.words.forEach((w, i) => { cur.push(w); const punct = /[.!?;:,]$/.test(w.w); if ((punct && cur.length >= 3) || cur.length >= 6 || /[.!?]$/.test(w.w)) flush(); });
+  flush();
+}
+for (let i = 0; i < chunks.length - 1; i++) chunks[i].t1 = Math.min(chunks[i].t1, chunks[i + 1].t0 - 0.02 > chunks[i].t0 ? Math.max(chunks[i].t1, chunks[i].t0 + 0.2) : chunks[i].t1);
+const capG = el('g', { opacity: 0 }, uiCaps);
+const capText = el('text', { x: 480, y: 506, 'font-size': 27, 'text-anchor': 'middle', 'font-family': 'Kalam, "Patrick Hand", sans-serif', 'font-weight': 700, fill: '#1c1c1c', stroke: PAPER, 'stroke-width': 6, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }, capG);
+const tagG = el('g', { opacity: 0 }, uiCaps);
+const tagBg = el('rect', { x: 0, y: 0, height: 17, rx: 8.5, fill: '#fdfcf8', stroke: '#1c1c1c', 'stroke-width': 1 }, tagG);
+const tagDot = el('circle', { cy: 8.5, r: 4, fill: '#888' }, tagG); const tagTx = el('text', { y: 12.5, 'font-size': 11, 'font-family': 'Kalam, sans-serif', 'font-weight': 700, fill: '#1c1c1c', 'letter-spacing': 1 }, tagG);
+let lastChunk = -2, lastHi = -2;
+const tspans: any[] = [];
+const setCaption = (t: number) => {
+  const i = chunks.findIndex((c) => t >= c.t0 && t < c.t1);
+  if (i !== lastChunk) {
+    lastChunk = i; lastHi = -2; capText.textContent = ''; tspans.length = 0;
+    if (i < 0) { capG.setAttribute('opacity', '0'); tagG.setAttribute('opacity', '0'); return; }
+    const c = chunks[i];
+    c.words.forEach((w, k) => { const ts = el('tspan', {}, capText); ts.textContent = (k ? ' ' : '') + w.w; tspans.push(ts); });
+    capG.setAttribute('opacity', '1');
+    const tg = tagOf(c.line); tagTx.textContent = tg.name; tagDot.setAttribute('fill', tg.col);
+    const tw_ = tg.name.length * 8.4 + 28; tagBg.setAttribute('width', String(tw_)); tagDot.setAttribute('cx', '11'); tagTx.setAttribute('x', '20'); tagG.setAttribute('transform', `translate(${480 - tw_ / 2} 458)`); tagG.setAttribute('opacity', '1');
+  }
+  if (i >= 0) { const c = chunks[i]; let hh = -1; c.words.forEach((w, k) => { if (w.t0 <= t + 0.02) hh = k; }); if (hh !== lastHi) { lastHi = hh; tspans.forEach((ts, k) => { ts.setAttribute('fill', k === hh ? '#d4552b' : '#1c1c1c'); }); } }
+};
+if (D.badge) {
+  const g = el('g', { transform: 'translate(18 16)' }, ui); el('path', { d: 'M0 0 L150 0 L150 22 L0 22Z', fill: '#fff', stroke: '#1c1c1c', 'stroke-width': 1.2 }, g);
+  el('rect', { x: 0, y: 0, width: 22, height: 22, fill: '#1c1c1c' }, g); const t1 = el('text', { x: 11, y: 16, 'font-size': 12, fill: '#fff', 'text-anchor': 'middle', 'font-family': 'Kalam, sans-serif', 'font-weight': 700 }, g); t1.textContent = 'i';
+  const t2 = el('text', { x: 28, y: 15.5, 'font-size': 11, fill: '#1c1c1c', 'font-family': 'Kalam, sans-serif', 'font-weight': 700 }, g); t2.textContent = 'Info as of ' + (D.month || '');
+}
+// tone for time of day
+const toneCol = D.tod === 'golden' ? 'rgba(255,170,90,0.22)' : D.tod === 'night' ? 'rgba(25,40,95,0.42)' : '';
+if (toneCol) { const tone = el('rect', { x: 0, y: 0, width: W, height: H, fill: toneCol, style: 'mix-blend-mode:multiply;pointer-events:none' }); svg.insertBefore(tone, ui); }
+if (D.tod === 'night' && D.glow) { const gl = el('radialGradient', { id: 'glow' }, svg.querySelector('defs')); el('stop', { offset: 0, 'stop-color': '#9ec8ff', 'stop-opacity': 0.55 }, gl); el('stop', { offset: 1, 'stop-color': '#9ec8ff', 'stop-opacity': 0 }, gl); const r = el('ellipse', { cx: D.glow[0], cy: D.glow[1], rx: 200, ry: 150, fill: 'url(#glow)', style: 'mix-blend-mode:screen;pointer-events:none' }); svg.insertBefore(r, ui); }
+
+// ---------------------------------------------------------------- camera
+const headY = (c: CastE) => c.base.y + c.base.s * (31.4 - 120) + (c.spec.pose === 'sit' ? 16 * c.base.s : 0);
+const visible = Object.values(cast).filter((c) => !c.spec.hide);
+const camTarget = (k: CamKey): { cx: number; cy: number; z: number } => {
+  const on = k.on && cast[k.on] ? cast[k.on] : null;
+  if (typeof k.on === 'object' && k.on) { const o: any = k.on; return { cx: o.x, cy: o.y, z: o.z ?? 2.5 }; }
+  if (k.shot === 'wide' || visible.length === 0) return { cx: 480, cy: 270, z: 1 };
+  const xs = visible.map((c) => c.spec.x); const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
+  if (k.shot === 'medium' || (!on && k.shot !== 'wide')) return { cx: mid, cy: 296, z: clamp(W * 0.8 / (span + 220), 1.08, 1.32) };
+  const dir = on!.base.dir;
+  if (k.shot === 'single') return { cx: on!.spec.x + dir * 24, cy: 312, z: 1.95 };
+  if (k.shot === 'ots') { const partner = visible.find((c) => c !== on); const px = partner ? partner.spec.x : on!.spec.x; return { cx: (on!.spec.x * 0.4 + px * 0.6), cy: headY(on!) + 30, z: 2.7 }; }
+  return { cx: on!.spec.x + dir * 6, cy: headY(on!) + 22, z: D.closeZoom ?? 3.5 };    // close
+};
+const camKeys: CamKey[] = (D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts)) as CamKey[];
+camKeys.sort((a, b) => a.t - b.t);
+(window as any).__CAMERA = camKeys;
+const camAt = (t: number) => {
+  let i = 0; for (let j = 0; j < camKeys.length; j++) if (camKeys[j].t <= t + 1e-6) i = j;
+  const k = camKeys[i], tg = camTarget(k); const end = camKeys[i + 1] ? camKeys[i + 1].t : D.dur; const u = clamp((t - k.t) / Math.max(0.1, end - k.t), 0, 1);
+  let { cx, cy, z } = tg;
+  if (k.move === 'pan' && i > 0) { const pv = camTarget(camKeys[i - 1]); const e = ease(clamp((t - k.t) / 0.9, 0, 1)); cx = lerp(pv.cx, cx, e); cy = lerp(pv.cy, cy, e); z = lerp(pv.z, z, e); }
+  const dr = (k as any).drift as number[] | undefined;
+  if (dr) { cx += dr[0] * u; cy += dr[1] * u; z *= 1 + dr[2] * u; } else if (k.move === 'push') z *= 1 + 0.05 * u; else if ((k.move as string) === 'pull') z *= 1 - 0.04 * u; else if ((k.move as string) === 'crane') { cy -= 30 * u; z *= 1 - 0.03 * u; }
+  return { cx, cy, z, shot: k.shot };
+};
+
+// ---------------------------------------------------------------- the frame function
+const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
+const swingArm = (a: number): V2 => { const r = a * Math.PI / 180; return [41 + 31 * Math.sin(r), 46 + 31 * Math.cos(r)]; };
+let lastOrder = '';
+const sortLayer = (layer: any, items: Array<{ y: number; g: any }>) => { const key = items.slice().sort((a, b) => a.y - b.y).map((i) => i.g.__id ?? (i.g.__id = Math.random())).join(','); if (key !== lastOrder + layer.id) { items.slice().sort((a, b) => a.y - b.y).forEach((i) => layer.appendChild(i.g)); } };
+const bgOrder = bg.slice().sort((a, b) => a.y - b.y); bgOrder.forEach((b) => L.bgActors.appendChild(b.g));
+const CAMEO: Record<string, number> = { wide: 0, medium: 0.04, single: 0.14, ots: 0.2, close: 0.32 };
+
+let lastTq = -1;
+(window as any).renderAt = (t: number) => {
+  const tq = onTwos(t);
+  setFigureClock(tq);
+  // camera (ones: smooth moves)
+  const c = camAt(t);
+  svg.style.setProperty('--k', f(Math.pow(c.z, -0.55)));
+  cam.setAttribute('transform', `translate(${W / 2} ${H / 2}) scale(${f(c.z)}) translate(${f(-c.cx)} ${f(-c.cy)})`);
+  veilRect.setAttribute('opacity', String(CAMEO[c.shot] ?? 0));
+  const wd = Math.sin(t * 0.8) * 0.4 + 0.3;
+  loc.draw(t, wd);
+  for (const k in cast) {
+    const E = cast[k]; if (E.spec.hide) { E.a.fig.g.setAttribute('opacity', 0); continue; }
+    E.a.simTo(tq);
+    let base = E.base, st: FigState;
+    const mv = E.moves.find((m) => tq >= m.t0 && tq <= m.t1), done = E.moves.filter((m) => tq > m.t1);
+    if (E.moves.length) {
+      let x = E.base.x; for (const m of E.moves) { if (tq < m.t0) break; const u = clamp((tq - m.t0) / (m.t1 - m.t0), 0, 1); x = lerp(m.x0, m.x1, ease(u)); }
+      const m = mv; base = { ...E.base, x, dir: (mv ? (mv.x1 >= mv.x0 ? 1 : -1) : E.base.dir) as 1 | -1 };
+      if (!mv && done.length) base.dir = E.base.dir;
+      if (mv) { const dist = Math.abs(x - mv.x0); const phase = dist / ((gt.stride / gt.duty) * E.base.s); const go = Math.min(1, (tq - mv.t0) / 0.3, (mv.t1 - tq) / 0.3);
+        st = E.a.state(t, tq, base); st.pose = 'walk'; st.walk = gt.pose(phase, clamp(go, 0, 1)); const sw = Math.sin(phase * Math.PI * 2) * clamp(go, 0, 1); st.near = E.a.alwaysHeld ? [56, 57] : swingArm(-sw * 30); st.far = swingArm(sw * 30); st.nearHand = 'rest'; st.farHand = 'rest'; st.lean = 2; E.a.fig.draw(st); continue; }
+    }
+    st = E.a.state(t, tq, base); E.a.fig.draw(st);
+  }
+  for (const b of bg) b.draw(t, tq);
+  if (tq !== lastTq) { lastTq = tq; }
+  ov.update(t); setCaption(t);
+  fade.setAttribute('opacity', f(Math.max(D.fadeIn === false ? 0 : 1 - t / 0.35, D.fadeOut === false ? 0 : (t - (D.dur - 0.35)) / 0.35, 0)));
+};
+(window as any).DUR = D.dur;
+(window as any).READY = true;
+document.fonts.ready.then(() => ((window as any).FONTS = true));

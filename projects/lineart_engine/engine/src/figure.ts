@@ -217,7 +217,7 @@ export function createFigure(parent: Element, look: Look, opts: { scaleBoost?: n
     const tx = Math.sin(S.trem * 0 + 0) * 0;
     // legs
     let hip: V2 = [40 + S.sway * 0.4, 72], ank: V2[] = [[35.2, 118.4], [46.4, 118.4]], knees: V2[] | null = null;
-    if (S.pose === 'sit') { hip = [37 + S.sway * 0.3, 88]; ank = [[50, 118.4], [55, 118.4]]; }
+    if (S.pose === 'sit') { hip = [37 + S.sway * 0.3, 92]; ank = [[57, 118.4], [62, 118.4]]; }
     else if (S.pose === 'walk' && S.walk) { hip = S.walk.hip; ank = [S.walk.feet[0].ankle, S.walk.feet[1].ankle]; knees = [S.walk.feet[0].knee, S.walk.feet[1].knee]; }
     const dy = hip[1] - 72, dx = hip[0] - 40;
     for (let i = 0; i < 2; i++) {
@@ -368,7 +368,13 @@ export function createFigure(parent: Element, look: Look, opts: { scaleBoost?: n
     const shF: V2 = [sh[0] - 1.6, sh[1] + 2.4], shN: V2 = [sh[0] + 2.0, sh[1] + 2.6];
     const nt = S.near, ft = S.far;
     const bendN = S.nearBend ?? -1;
-    const elbN = joint(shN, nt, A1, A2, bendN), elbF = joint(shF, ft, A1, A2, -1);
+    const elbow = (sp: V2, h: V2, bend: 1 | -1): V2 => {
+      // elbow goes down/out for hands at or above shoulder height, back for hands low at the hip
+      const a = joint(sp, h, A1, A2, 1), b = joint(sp, h, A1, A2, -1);
+      if (h[1] > sp[1] + 18) return bend < 0 ? (a[0] < b[0] ? a : b) : (a[0] > b[0] ? a : b);
+      return a[1] > b[1] ? a : b;
+    };
+    const elbN = elbow(shN, nt, bendN), elbF = elbow(shF, ft, -1);
     farArm.draw([shF, elbF, ft], [0.2, 0.5]);
     nearArm.draw([shN, elbN, nt], [0.2, 0.4]);
     const angN = Math.atan2(nt[1] - elbN[1], nt[0] - elbN[0]) * 180 / Math.PI, angF = Math.atan2(ft[1] - elbF[1], ft[0] - elbF[0]) * 180 / Math.PI;
