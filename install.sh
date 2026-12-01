@@ -14,5 +14,6 @@ ln -sfn "$ROOT/vendor/line-art-animation" "$SK/line-art-animation"
 ln -sfn "$ROOT/vendor/claude-animated-shorts" "$SK/cartoon-3d-short"
 ln -sfn "$ROOT/vendor/ffmpeg-skill" "$SK/ffmpeg-skill"
 for d in "$ROOT"/vendor/gsap-skills/skills/*/; do ln -sfn "${d%/}" "$SK/$(basename "$d")"; done
+for d in "$ROOT"/vendor/skills-extra/*/; do [ -f "$d/SKILL.md" ] && ln -sfn "${d%/}" "$SK/$(basename "$d")"; done
 bash "$ROOT/projects/vid3/bootstrap.sh" || echo "vid3 bootstrap failed; continuing"
 echo "alfie-video-kit ready (use: $ROOT/make.sh <episode-folder>)"
