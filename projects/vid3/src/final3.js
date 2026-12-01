@@ -21,5 +21,5 @@ else (function () { const c = S('outro'); const OC = (OUTRO && OUTRO.cast) || ['
   card(c, { x: 640, y: 290, w: 880, h: 78, html: EPNEXT, size: 30, bg: PP.white, T: 1.2 });
   box(c, { left: 90, top: 662, width: 1100, textAlign: 'center', font: '700 17px/1.3 Arial', color: INK, background: 'rgba(255,255,255,.85)', border: `3px solid ${INK}`, borderRadius: 12, padding: '6px 14px' }, ((OUTRO && OUTRO.footer) || `Information correct as of ${MONTH} · General information, not legal advice · Always check GOV.UK`)); })();
 if (FLAGS.v3) tl.to(document.getElementById('grain'), { x: -60, y: 40, duration: 0.7, ease: 'steps(7)', repeat: Math.floor(DUR / 0.7) }, 0);
-tl.to(document.getElementById('fade'), { opacity: 1, duration: 0.8 }, DUR - 0.9);
+if (FLAGS.outro || !window.__finishInit) tl.to(document.getElementById('fade'), { opacity: 1, duration: 0.8 }, DUR - 0.9);
 tl.set({}, {}, DUR);

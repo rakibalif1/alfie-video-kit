@@ -3,7 +3,7 @@
 //   {t:'enter', key, how, l | at, dt, d, from:'left'|'right', cover:'blanket'|'crate', exit:{l | at, dt, how, d, to}}
 //   {t:'exit',  key, how, l | at, dt, d, to:'left'|'right'}
 // enter how: walk | pop | hop | drop | rocket | spin | dig        exit how: walk | pop | hop | spin | rocket | balloon (aliases: drop->balloon, dig->rocket)
-// Timing: enter with l = the entrance FINISHES 0.1 s before line l starts (t0 = start - d - 0.1, never before 0); exit with l = starts 0.35 s after line l ends. at = absolute scene seconds. dt shifts t0.
+// Timing: enter with l = walk/hop FINISH 0.1 s before line l starts; pop/drop/rocket/spin/dig have their arrival moment (KEYF) 0.15 s before it (never t0 < 0); exit with l = starts 0.35 s after line l ends. at = absolute scene seconds. dt shifts t0.
 // A character with events is invisible before its first enter and after its last exit. Sound cues go into window.SFX: poof dig thud whoosh boing.
 (function () {
   window.BEATX = window.BEATX || {};
@@ -206,6 +206,7 @@
 
   // ---------------------------------------------------------------- registration
   const ALIAS_EN = { walk: 'walk', pop: 'pop', hop: 'hop', drop: 'drop', rocket: 'rocket', spin: 'spin', dig: 'dig' }, ALIAS_EX = { walk: 'walk', pop: 'pop', hop: 'hop', spin: 'spin', rocket: 'rocket', balloon: 'balloon', drop: 'balloon', dig: 'rocket' };
+  const KEYF = { pop: 0.3, drop: 0.36, rocket: 0.72, spin: 0.85, dig: 0.6 };   // moment of arrival (fraction of the entrance): lands 0.15 s before the line starts, so the cut to the speaker shows the arrival
   const DEF = { walk: [2.4, 2.2], pop: [0.9, 0.8], hop: [1.8, 1.6], drop: [1.7, 2.8], rocket: [1.3, 1.9], spin: [1.3, 1.1], dig: [2.4, 1.9] };
   function reg(name, b, type) {
     const k = b.key, Pc = CHARS[k]; if (!Pc) return; hook();
@@ -215,7 +216,7 @@
     const EDGE = 9.2, Dside = b.D || Math.max(3.5, (en === (dir > 0)) ? base.x + EDGE : EDGE - base.x);                                      // travel to just beyond the screen edge
     const hopN = b.n || Math.max(3, Math.min(7, Math.round(Dside / 1.6)));
     const d = b.d || (how === 'walk' ? Math.max(2, Math.min(4.6, Dside / 2.7)) : how === 'hop' ? hopN * 0.62 : (en ? DEF[how][0] : (how === 'balloon' ? 2.8 : DEF[how][1]))); let t0;
-    if (b.at !== undefined) t0 = b.at; else if (b.l !== undefined && LINES[b.l]) { const ln = LINES[b.l]; t0 = en ? ln.start - d - 0.1 : ln.start + ln.dur + 0.35; } else t0 = 0;
+    if (b.at !== undefined) t0 = b.at; else if (b.l !== undefined && LINES[b.l]) { const ln = LINES[b.l]; t0 = en ? (KEYF[how] !== undefined ? ln.start - 0.15 - KEYF[how] * d : ln.start - d - 0.1) : ln.start + ln.dur + 0.35; } else t0 = 0;
     t0 += b.dt || 0; if (t0 < 0) t0 = 0;
     const e = { type, en, how, fx, t0, d, dir, k, D: Dside, sc: 1.3, uf: 0.36, H: 9 };
     if (how === 'walk') e.sc = Math.max(1, Math.min(1.9, (e.D / (0.9 * d)) / 1.55));
