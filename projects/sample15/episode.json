@@ -1,0 +1,135 @@
+{
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb",
+   -1.0
+  ],
+  "K": [
+   "bm_lewis",
+   1.05,
+   "en-gb"
+  ],
+  "C": [
+   "am_puck",
+   1.1,
+   "en-us"
+  ],
+  "M": [
+   "am_adam",
+   0.97,
+   "en-us"
+  ],
+  "B": [
+   "af_nicole",
+   1.05,
+   "en-us"
+  ]
+ },
+ "emo": {
+  "calm": [
+   1.0,
+   0,
+   1,
+   0.35
+  ],
+  "cheer": [
+   1.04,
+   0.2,
+   1,
+   0.3
+  ],
+  "excited": [
+   1.05,
+   0.3,
+   1.02,
+   0.28
+  ],
+  "surprised": [
+   1.03,
+   0.3,
+   1,
+   0.35
+  ],
+  "worried": [
+   0.98,
+   0.1,
+   1,
+   0.35
+  ],
+  "sad": [
+   0.94,
+   -0.3,
+   0.96,
+   0.45
+  ],
+  "angry": [
+   1.02,
+   -0.3,
+   1.05,
+   0.35
+  ],
+  "sly": [
+   0.97,
+   -0.2,
+   1,
+   0.3
+  ],
+  "hush": [
+   0.95,
+   -0.3,
+   0.94,
+   0.4
+  ],
+  "panic": [
+   1.06,
+   0.4,
+   1.04,
+   0.28
+  ],
+  "story": [
+   0.97,
+   -0.1,
+   1,
+   0.45
+  ]
+ },
+ "pace": {
+  "scene_lead": 0.7,
+  "short_gap": 0.2,
+  "short_lead": 0.0,
+  "q_gap": 0.15,
+  "ell_gap": 0.2
+ },
+ "chain": "highpass=f=65,equalizer=f=150:t=q:w=1:g=4.5,equalizer=f=3000:t=q:w=1.2:g=0.4,equalizer=f=7500:t=q:w=1:g=-3.5,acompressor=threshold=-26dB:ratio=3.5:attack=10:release=350:makeup=6,aecho=0.9:0.5:34|80:0.09|0.05,alimiter=limit=0.95",
+ "month": "November 2026",
+ "badge": false,
+ "title": "sample15",
+ "narrator": "N",
+ "checks": {},
+ "next": "",
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Council tax. Sam just opened a letter, and he is panicking.",
+   "scene": "s1",
+   "say": "Council tax. Sam just opened a letter, and he is panicking."
+  },
+  {
+   "who": "C",
+   "emotion": "worried",
+   "text": "Kiran! The council wants nine hundred pounds!",
+   "scene": "s1",
+   "say": "Keeran! The council wants nine hundred pounds!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Relax, Sam. Full-time students are usually exempt. Ask your university for a council tax letter.",
+   "scene": "s1",
+   "say": "Relax, Sam. Full-time students are usually exempt. Ask your university for a council tax letter."
+  }
+ ]
+}
