@@ -1,6 +1,6 @@
 // global layer for ONE scene segment: captions, corner badge, GOV.UK check tags, scene pop-in, end card (outro)
 (function () {
-  const caps = document.getElementById('caps'), COL = { N: '#3a86ff', K: '#2a9d8f', C: '#ff7b00', S: '#d00000', A: '#7b2cbf', L: '#6c757d', P: '#1d3557', M: '#1f6fb2', B: '#c2760f' }, NAME = { N: '', K: 'KIRAN', C: 'SAM', S: 'MR DEAL', A: 'SLICK SID', L: 'MR RUSH', P: 'OFFICER FAKE', M: 'MERER', B: 'BAKER' };
+  const caps = document.getElementById('caps'), COL = { N: '#3a86ff', K: '#2a9d8f', C: '#ff7b00', S: '#d00000', A: '#7b2cbf', L: '#6c757d', P: '#1d3557', M: '#1f6fb2', B: '#c2760f' }, NAME = { N: '', K: 'KIRAN', C: 'SAM', S: 'MR DEAL', A: 'SLICK SID', L: 'MR RUSH', P: 'OFFICER FAKE', M: 'MERER', B: 'BAKER' }; Object.assign(NAME, window.LNAMES || {}); Object.assign(COL, window.LCOLS || {});
   LINES.forEach((l) => {
     const raw = l.text.match(/[^,.;:!?…]+[,.;:!?…"]*\s*/g) || [l.text], chunks = []; let cur = '';
     raw.forEach((p) => { cur += p; if (cur.split(/\s+/).filter(Boolean).length >= 5) { chunks.push(cur.trim()); cur = ''; } });

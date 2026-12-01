@@ -51,7 +51,7 @@ CBEMO = {"surprised": [0.6, 0.4, 1.0, 0.4], "cheer": [0.6, 0.35, 1.0, 0.5], "exc
 ep = {"title": "World War 1, Simplified: The First Shots Weren't Fired in Europe", "series": "SIMPLIFIED HISTORY", "format": "landscape", "badge": False,
       "voices": voices, "emo": emo, "pace": P["pace"], "chain": P["chain"], "month": MONTH, "checks": CHECKS,
       "next": "Next: World War 2, the war that refused to end",
-      "cbemo": CBEMO, "keymap": {"K": "kiran", "B": "chidi", "J": "jaswant", "M": "kamau", "S": "samuel"}, "names": {"chidi": "BEN"}, "lines": lines}
+      "cbemo": CBEMO, "lnames": {"B": "BEN", "J": "JASWANT", "M": "KAMAU", "S": "SAMUEL", "K": "KIRAN"}, "lcols": {"B": "#ff7b00", "J": "#b5651d", "M": "#2d6a4f", "S": "#1b4965", "K": "#2a9d8f"}, "keymap": {"K": "kiran", "B": "chidi", "J": "jaswant", "M": "kamau", "S": "samuel"}, "names": {"chidi": "BEN"}, "lines": lines}
 os.makedirs(OUT, exist_ok=True); json.dump(ep, open(OUT + "/episode.json", "w"), indent=1, ensure_ascii=False)
 from collections import Counter
 print(len(lines), "lines;", dict(Counter(l["scene"] for l in lines)), Counter(l["who"] for l in lines))
