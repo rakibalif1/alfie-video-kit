@@ -108,7 +108,7 @@ This film is made with respect for everyone who served, suffered or was lost, on
 ```
 Unverified or soft items to keep OUT of the description: exact Togoland surrender day, Gazette date for Khudadad Khan, "first shot" as an absolute, Tsingtao as "first shots in Asia", Caribbean League date.
 
-## 3. Chapters (final, taken from the rendered video; also embedded in the MP4)
+## 3. Chapters (v2 final, from the rendered video; also embedded in the MP4)
 00:00 A red road in West Africa, 1914
 00:48 Why the whole world went to war
 01:29 Sarajevo to Britain: five countries in a week
@@ -124,9 +124,9 @@ Unverified or soft items to keep OUT of the description: exact Togoland surrende
 07:38 America joins, Russia leaves
 08:09 The last morning, and the silence at 11
 08:41 The army nobody told: Abercorn
-09:29 Samuel and the pay row at Taranto
-10:15 What it cost and what it changed
-10:49 Back to the road: "We were there"
+09:31 Samuel and the pay row at Taranto
+10:17 What it cost and what it changed
+10:51 Back to the road: "We were there"
 
 ## 4. Tags (18)
 world war 1, ww1, world war one, first world war, ww1 explained, ww1 simplified, ww1 in africa, togoland 1914, alhaji grunshi, indian army ww1, khudadad khan, gurkhas ww1, british west indies regiment, east africa campaign ww1, ww1 carriers, forgotten soldiers ww1, ww1 armistice 11 november 1918, ww1 history animated
