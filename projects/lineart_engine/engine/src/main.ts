@@ -1,7 +1,7 @@
 // main.ts: boots one scene page from window.__DATA (written by build_lineart.py) and exposes window.renderAt(t).
 // renderAt is a pure function of t: figures run on twos, springs are fixed-step sims replayed from t=0 if time jumps back.
 import { el, pen, f, onTwos, lerp, clamp, smooth, ease, easeOut, hash, seeded, W, H, PAPER, V2 } from './core';
-import { svg, L, cam, veilRect, uiCaps, ui, fade, mount, scene } from './stage';
+import { svg, L, cam, veilRect, uiCaps, ui, fade, flash, fx, hblur, mount, scene } from './stage';
 import { createFigure, EXPRESSIONS, FigState, setFigureClock } from './figure';
 import { HOSTS, resolveLook, TAGS } from './cast';
 import { Actor, directCast, planCamera, Line, Act, CamKey, STRONG } from './acting';
@@ -26,7 +26,7 @@ interface CastE { a: Actor; base: { x: number; y: number; dir: 1 | -1; s: number
 const cast: Record<string, CastE> = {};
 const castSpec: any[] = D.cast || [];
 castSpec.forEach((c, i) => {
-  const look = resolveLook(c.key, c.look || {});
+  const look = resolveLook(c.key, { ...(c.look || {}), ...(c.variant ? { variant: c.variant } : {}) });
   const fig = createFigure(L.fgActors, look);
   const others = castSpec.filter((o) => o !== c);
   const nearest = others.length ? others.reduce((a, b) => (Math.abs(a.x - c.x) < Math.abs(b.x - c.x) ? a : b)) : null;
@@ -119,10 +119,12 @@ const camTarget = (k: CamKey): { cx: number; cy: number; z: number } => {
   if (k.shot === 'ots') { const partner = visible.find((c) => c !== on); const px = partner ? partner.spec.x : on!.spec.x; return { cx: (on!.spec.x * 0.4 + px * 0.6), cy: headY(on!) + 30, z: 2.7 }; }
   return { cx: on!.spec.x + dir * 6, cy: headY(on!) + 22, z: D.closeZoom ?? 3.5 };    // close
 };
-const camKeys: CamKey[] = (D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false)) as CamKey[];
+const camKeys: CamKey[] = (D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false, D.pace === 'fast')) as CamKey[];
 camKeys.sort((a, b) => a.t - b.t);
 (window as any).__CAMERA = camKeys;
-const camAt = (t: number) => {
+const freezes: Array<{ t: number; dur: number }> = D.freezes || [];
+const punches: Array<{ t: number; amt: number }> = (D.punches || []).concat(camKeys.filter((k: any) => k.punch && k.t > 0.05).map((k: any) => ({ t: k.t, amt: 0.13 })));
+const camBase = (t: number) => {
   let i = 0; for (let j = 0; j < camKeys.length; j++) if (camKeys[j].t <= t + 1e-6) i = j;
   const k = camKeys[i], tg = camTarget(k); const end = camKeys[i + 1] ? camKeys[i + 1].t : D.dur; const u = clamp((t - k.t) / Math.max(0.1, end - k.t), 0, 1);
   let { cx, cy, z } = tg;
@@ -138,6 +140,18 @@ const camAt = (t: number) => {
   return { cx, cy, z, shot: k.shot };
 };
 
+// Gen Z moves layered on the base camera: zoom punches and whip pans (blur streak + sideways slide into the cut)
+const camAt = (t: number) => {
+  const r: any = camBase(t); r.blur = 0;
+  for (let i = 1; i < camKeys.length; i++) {
+    const k: any = camKeys[i]; if (!k.whip) continue; const a = k.t - 0.2, b = k.t + 0.14; const sg = k.whip === -1 ? -1 : 1;
+    if (t >= a && t < b) { if (t < k.t) { const e = Math.pow((t - a) / 0.2, 2); r.cx += sg * e * W * 0.9 / r.z; } else { const e = 1 - easeOut((t - k.t) / 0.14); r.cx -= sg * e * W * 0.9 / r.z; } r.blur = 18 * Math.sin(Math.PI * (t - a) / (b - a)); }
+  }
+  for (const p of punches) { const u = (t - p.t) / 0.34; if (u >= 0 && u < 1) r.z *= 1 + p.amt * (1 - easeOut(u)); }
+  return r;
+};
+(window as any).__screenOf = (key: string, t: number) => { const E = cast[key]; if (!E) return null; const c = camAt(t); return [W / 2 + (E.spec.x - c.cx) * c.z, H / 2 + (headY(E) + 28 * E.base.s * 0.5 - c.cy) * c.z]; };
+
 // overlays avoid the faces of the cast (screen rects at time t) as well as each other's text and the caption band
 const faceRects = (t: number): number[][] => { const c = camAt(t); return visible.map((E) => { const sx = W / 2 + (E.spec.x - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z; return [sx - h, sy - h, sx + h, sy + h]; }); };
 ov = createOverlays(beats, warn, faceRects);
@@ -151,7 +165,9 @@ const bgOrder = bg.slice().sort((a, b) => a.y - b.y); bgOrder.forEach((b) => L.b
 const CAMEO: Record<string, number> = { wide: 0, medium: 0.04, single: 0.14, ots: 0.2, close: 0.32 };
 
 let lastTq = -1;
-(window as any).renderAt = (t: number) => {
+(window as any).renderAt = (rt: number) => {
+  const fr = freezes.find((q) => rt >= q.t && rt < q.t + q.dur);          // freeze frame: the world holds, voice, captions and overlays carry on
+  const t = fr ? fr.t : rt;
   const tq = onTwos(t);
   setFigureClock(tq);
   // camera (ones: smooth moves)
@@ -178,8 +194,11 @@ let lastTq = -1;
   const tight = c.z >= 1.6;                                   // single / ots / close: background folk are culled so nobody huge blocks a speaker
   for (const b of bg) { if (tight) { b.g.setAttribute('opacity', '0'); continue; } b.g.setAttribute('opacity', '1'); b.draw(t, tq); }
   if (tq !== lastTq) { lastTq = tq; }
-  ov.update(t); setCaption(t);
-  fade.setAttribute('opacity', f(Math.max(D.fadeIn === false ? 0 : 1 - t / 0.35, D.fadeOut === false ? 0 : (t - (D.dur - 0.35)) / 0.35, 0)));
+  ov.update(rt); setCaption(rt);
+  fx.style.filter = fr ? 'grayscale(0.85) contrast(1.12)' : '';
+  if (c.blur > 0.4) { hblur.setAttribute('stdDeviation', `${f(c.blur)} 0`); fx.setAttribute('filter', 'url(#hblur)'); } else fx.removeAttribute('filter');
+  flash.setAttribute('opacity', f(fr ? 0.5 * (1 - clamp((rt - fr.t) / 0.14, 0, 1)) : 0));
+  fade.setAttribute('opacity', f(Math.max(D.fadeIn === false ? 0 : 1 - rt / 0.35, D.fadeOut === false ? 0 : (rt - (D.dur - 0.35)) / 0.35, 0)));
 };
 (window as any).DUR = D.dur;
 (window as any).READY = true;

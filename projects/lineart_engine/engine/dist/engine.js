@@ -175,7 +175,10 @@
   var flt = el("filter", { id: "ink-edge", x: "-1%", y: "-1%", width: "102%", height: "102%" }, defs);
   el("feTurbulence", { type: "fractalNoise", baseFrequency: "0.55", numOctaves: 1, seed: 7, result: "n" }, flt);
   el("feDisplacementMap", { in: "SourceGraphic", in2: "n", scale: 0.55, xChannelSelector: "R", yChannelSelector: "G" }, flt);
-  var scene = el("g", { filter: "url(#ink-edge)" }, svg);
+  var hb = el("filter", { id: "hblur", x: "-15%", y: "-5%", width: "130%", height: "110%" }, defs);
+  var hblur = el("feGaussianBlur", { stdDeviation: "0 0" }, hb);
+  var fx = el("g", {}, svg);
+  var scene = el("g", { filter: "url(#ink-edge)" }, fx);
   var cam = el("g", {}, scene);
   var L = {};
   for (const k of ["sky", "bg", "ground", "mid", "bgActors", "veil", "fgActors", "air"]) L[k] = el("g", {}, cam);
@@ -183,6 +186,7 @@
   var ui = el("g", {}, svg);
   var uiCards = el("g", {}, ui);
   var uiCaps = el("g", {}, ui);
+  var flash = el("rect", { x: 0, y: 0, width: W, height: H, fill: "#ffffff", opacity: 0, "pointer-events": "none" }, svg);
   var fade = el("rect", { x: 0, y: 0, width: W, height: H, fill: PAPER, opacity: 0, "pointer-events": "none" }, svg);
   function mount() {
     document.getElementById("stage").appendChild(svg);
@@ -1100,7 +1104,38 @@
     if (A.pkeys.some((p) => p.t > t0 && p.t < t1)) return;
     A.pkeys.push(...keys);
   }
-  function planCamera(lines2, cast2, dur, acts2, establish = true) {
+  function planCamera(lines2, cast2, dur, acts2, establish = true, fast = false) {
+    const keys = planCamera0(lines2, cast2, dur, acts2, establish);
+    return fast ? fastSplit(keys, lines2, cast2, dur) : keys;
+  }
+  function fastSplit(keys, lines2, cast2, dur, maxLen = 3.4) {
+    const out = [];
+    const cycle = ["single", "medium", "close", "ots"];
+    let ci = 0;
+    const speakerAt = (t) => {
+      const l = lines2.find((x) => t >= x.start - 0.1 && t <= x.end + 0.3);
+      return l && l.speaker && cast2.includes(l.speaker) ? l.speaker : null;
+    };
+    const starts = lines2.flatMap((l) => l.words.filter((w, j) => j > 0 && (w.t0 - l.words[j - 1].t1 > 0.1 || /[.,;!?]$/.test(l.words[j - 1].w))).map((w) => w.t0));
+    for (let i = 0; i < keys.length; i++) {
+      const k = keys[i];
+      const end = keys[i + 1] ? keys[i + 1].t : dur;
+      out.push(k);
+      let t0 = k.t;
+      while (end - t0 > maxLen + 0.9) {
+        const c = starts.filter((t) => t > t0 + 1.7 && t < t0 + maxLen + 0.4);
+        const ct = c.length ? c[Math.floor(c.length / 2)] : t0 + maxLen;
+        const sp = speakerAt(ct + 0.2);
+        let shot = cycle[ci++ % 4];
+        if (!sp && shot !== "medium") shot = "medium";
+        if (out[out.length - 1].shot === shot && out[out.length - 1].on === (shot === "medium" ? null : sp)) shot = shot === "single" ? "medium" : "single";
+        out.push({ t: ct, shot, on: shot === "medium" ? null : sp, move: "cut", punch: true });
+        t0 = ct;
+      }
+    }
+    return out.sort((a, b) => a.t - b.t);
+  }
+  function planCamera0(lines2, cast2, dur, acts2, establish = true) {
     const out = [{ t: 0, shot: establish ? "wide" : "medium", on: null, move: "push" }];
     const hosts = cast2.filter((k) => k === "alif" || k === "sam");
     const partner = (k) => cast2.find((c) => c !== k) || k;
@@ -2064,8 +2099,8 @@
     b.setAttribute("opacity", "0.8");
     const fish = paint(g, "#e6853a", PD);
     return { draw(t) {
-      const fx = x + Math.sin(t * 0.9) * 4;
-      setD(fish, `M${f(fx - 3)} ${f(y - 6)} q3 -3 6 0 q-3 3 -6 0Z M${f(fx - 3)} ${f(y - 6)} l-3 -2 l0 4Z`);
+      const fx2 = x + Math.sin(t * 0.9) * 4;
+      setD(fish, `M${f(fx2 - 3)} ${f(y - 6)} q3 -3 6 0 q-3 3 -6 0Z M${f(fx2 - 3)} ${f(y - 6)} l-3 -2 l0 4Z`);
     } };
   }
   var clouds = (g) => {
@@ -3049,6 +3084,65 @@
           p.pg.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * -20)})`);
         });
       };
+    } else if (T2 === "meme") {
+      const size = b.size ?? 34;
+      const lines2 = wrapText((b.text || "").toUpperCase() === b.text ? b.text : b.text, b.wrap ?? 18);
+      const w = Math.max(...lines2.map((l) => tw(l, size))) + 24, h = lines2.length * size * 1.05 + 12;
+      lines2.forEach((l, i) => {
+        text(inner, l, 0, -h / 2 + size * 0.88 + i * size * 1.05 + 4, size, "#fffbec", "middle", { stroke: INK, "stroke-width": size * 0.22, "paint-order": "stroke", "stroke-linejoin": "round", "letter-spacing": size * 0.03 });
+      });
+      const shaft = el("path", { fill: "none", stroke: INK, "stroke-width": 3.4, "stroke-linecap": "round" }, wrap);
+      const head = el("path", { fill: "none", stroke: INK, "stroke-width": 3.4, "stroke-linecap": "round", "stroke-linejoin": "round" }, wrap);
+      at(X2, Y, w, h);
+      wrapPos = true;
+      upd = (t) => {
+        const u = backOut(prog(t, b.t, 0.3));
+        setT(inner, 0, 0, (b.rot ?? -2) + (1 - u) * -6, 0.6 + 0.4 * u);
+        const ox = X2 + (item.dx || 0), oy = Y + (item.dy || 0);
+        let tx = b.x2 ?? X2, ty = b.y2 ?? Y + 100;
+        if (b.on && window.__screenOf) {
+          const p = window.__screenOf(b.on, t);
+          if (p) {
+            tx = p[0];
+            ty = p[1];
+          }
+        }
+        const sx = ox + clamp(tx - ox, -w * 0.3, w * 0.3) - ox, sy = h / 2 + 4, ex = tx - ox, ey = ty - oy - (b.gap ?? 30);
+        const cx = (sx + ex) / 2 + (b.bend ?? 28), cy = (sy + ey) / 2;
+        const vis = prog(t, b.t + 0.25, 0.4);
+        const px = (a) => sx + (ex - sx) * a;
+        const ex2 = lerp(sx, ex, easeOut(vis)), ey2 = lerp(sy, ey, easeOut(vis));
+        shaft.setAttribute("d", `M${f(sx)} ${f(sy)} Q${f(lerp(sx, cx, easeOut(vis)))} ${f(lerp(sy, cy, easeOut(vis)))} ${f(ex2)} ${f(ey2)}`);
+        const ang = Math.atan2(ey2 - lerp(sy, cy, easeOut(vis)), ex2 - lerp(sx, cx, easeOut(vis)));
+        head.setAttribute("d", vis > 0.8 ? `M${f(ex2 - 13 * Math.cos(ang - 0.5))} ${f(ey2 - 13 * Math.sin(ang - 0.5))} L${f(ex2)} ${f(ey2)} L${f(ex2 - 13 * Math.cos(ang + 0.5))} ${f(ey2 - 13 * Math.sin(ang + 0.5))}` : "");
+      };
+    } else if (T2 === "price") {
+      const size = b.size ?? 40, w = tw(b.text, size) + 60, h = size * 1.7;
+      el("path", { d: `M${-w / 2 + 26} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2} ${h / 2} L${-w / 2 + 26} ${h / 2} L${-w / 2} 0Z`, fill: b.color || "#fff1a8", stroke: INK, "stroke-width": 1.8, "stroke-linejoin": "round" }, inner);
+      el("circle", { cx: -w / 2 + 24, cy: 0, r: 5, fill: "#fdfcf8", stroke: INK, "stroke-width": 1.4 }, inner);
+      pen(inner, 1.6).setAttribute("d", `M${-w / 2 + 24} 0 Q${-w / 2 - 14} -26 ${-w / 2 - 34} -30`);
+      text(inner, b.text, 14, size * 0.34, size, b.textColor || INK);
+      const s1 = el("path", { d: `M${-w / 2 + 40} ${h / 2 - 6} L${w / 2 - 8} ${-h / 2 + 6}`, fill: "none", stroke: "#c4574f", "stroke-width": 6, "stroke-linecap": "round" }, inner);
+      const s2 = el("path", { d: `M${-w / 2 + 40} ${-h / 2 + 6} L${w / 2 - 8} ${h / 2 - 6}`, fill: "none", stroke: "#c4574f", "stroke-width": 6, "stroke-linecap": "round" }, inner);
+      const r1 = drawn(s1), r2 = drawn(s2);
+      at(X2, Y, w + 40, h + 20);
+      upd = (t) => {
+        const u = backOut(prog(t, b.t, 0.35));
+        setT(inner, 0, 0, (b.rot ?? -6) + (1 - u) * 10, 0.5 + 0.5 * u);
+        const sk = b.strike || b.strikeAt !== void 0;
+        if (sk) {
+          const t0 = b.strikeAt ?? b.t + 1.3;
+          r1(easeOut(prog(t, t0, 0.18)));
+          r2(easeOut(prog(t, t0 + 0.14, 0.18)));
+        } else {
+          r1(0);
+          r2(0);
+        }
+      };
+    } else if (T2 === "sfx") {
+      isText = false;
+      rect = [-99, -99, -99, -99];
+      wrapPos = false;
     } else {
       console.warn("unknown beat type", T2);
     }
@@ -3146,7 +3240,7 @@
   var cast = {};
   var castSpec = D.cast || [];
   castSpec.forEach((c, i) => {
-    const look = resolveLook(c.key, c.look || {});
+    const look = resolveLook(c.key, { ...c.look || {}, ...c.variant ? { variant: c.variant } : {} });
     const fig = createFigure(L.fgActors, look);
     const others = castSpec.filter((o) => o !== c);
     const nearest = others.length ? others.reduce((a, b) => Math.abs(a.x - c.x) < Math.abs(b.x - c.x) ? a : b) : null;
@@ -3324,10 +3418,12 @@
     }
     return { cx: on.spec.x + dir * 6, cy: headY(on) + 22, z: D.closeZoom ?? 3.5 };
   };
-  var camKeys = D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false);
+  var camKeys = D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false, D.pace === "fast");
   camKeys.sort((a, b) => a.t - b.t);
   window.__CAMERA = camKeys;
-  var camAt = (t) => {
+  var freezes = D.freezes || [];
+  var punches = (D.punches || []).concat(camKeys.filter((k) => k.punch && k.t > 0.05).map((k) => ({ t: k.t, amt: 0.13 })));
+  var camBase = (t) => {
     let i = 0;
     for (let j = 0; j < camKeys.length; j++) if (camKeys[j].t <= t + 1e-6) i = j;
     const k = camKeys[i], tg = camTarget(k);
@@ -3357,6 +3453,37 @@
     cy += Math.cos(tt * 0.41) * 1.1 / z;
     return { cx, cy, z, shot: k.shot };
   };
+  var camAt = (t) => {
+    const r = camBase(t);
+    r.blur = 0;
+    for (let i = 1; i < camKeys.length; i++) {
+      const k = camKeys[i];
+      if (!k.whip) continue;
+      const a = k.t - 0.2, b = k.t + 0.14;
+      const sg = k.whip === -1 ? -1 : 1;
+      if (t >= a && t < b) {
+        if (t < k.t) {
+          const e = Math.pow((t - a) / 0.2, 2);
+          r.cx += sg * e * W * 0.9 / r.z;
+        } else {
+          const e = 1 - easeOut((t - k.t) / 0.14);
+          r.cx -= sg * e * W * 0.9 / r.z;
+        }
+        r.blur = 18 * Math.sin(Math.PI * (t - a) / (b - a));
+      }
+    }
+    for (const p of punches) {
+      const u = (t - p.t) / 0.34;
+      if (u >= 0 && u < 1) r.z *= 1 + p.amt * (1 - easeOut(u));
+    }
+    return r;
+  };
+  window.__screenOf = (key, t) => {
+    const E = cast[key];
+    if (!E) return null;
+    const c = camAt(t);
+    return [W / 2 + (E.spec.x - c.cx) * c.z, H / 2 + (headY(E) + 28 * E.base.s * 0.5 - c.cy) * c.z];
+  };
   var faceRects = (t) => {
     const c = camAt(t);
     return visible.map((E) => {
@@ -3374,7 +3501,9 @@
   bgOrder.forEach((b) => L.bgActors.appendChild(b.g));
   var CAMEO = { wide: 0, medium: 0.04, single: 0.14, ots: 0.2, close: 0.32 };
   var lastTq = -1;
-  window.renderAt = (t) => {
+  window.renderAt = (rt) => {
+    const fr = freezes.find((q) => rt >= q.t && rt < q.t + q.dur);
+    const t = fr ? fr.t : rt;
     const tq = onTwos(t);
     setFigureClock(tq);
     const c = camAt(t);
@@ -3434,9 +3563,15 @@
     if (tq !== lastTq) {
       lastTq = tq;
     }
-    ov.update(t);
-    setCaption(t);
-    fade.setAttribute("opacity", f(Math.max(D.fadeIn === false ? 0 : 1 - t / 0.35, D.fadeOut === false ? 0 : (t - (D.dur - 0.35)) / 0.35, 0)));
+    ov.update(rt);
+    setCaption(rt);
+    fx.style.filter = fr ? "grayscale(0.85) contrast(1.12)" : "";
+    if (c.blur > 0.4) {
+      hblur.setAttribute("stdDeviation", `${f(c.blur)} 0`);
+      fx.setAttribute("filter", "url(#hblur)");
+    } else fx.removeAttribute("filter");
+    flash.setAttribute("opacity", f(fr ? 0.5 * (1 - clamp((rt - fr.t) / 0.14, 0, 1)) : 0));
+    fade.setAttribute("opacity", f(Math.max(D.fadeIn === false ? 0 : 1 - rt / 0.35, D.fadeOut === false ? 0 : (rt - (D.dur - 0.35)) / 0.35, 0)));
   };
   window.DUR = D.dur;
   window.READY = true;

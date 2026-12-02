@@ -11,7 +11,10 @@ const flt = el('filter', { id: 'ink-edge', x: '-1%', y: '-1%', width: '102%', he
 el('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.55', numOctaves: 1, seed: 7, result: 'n' }, flt);
 el('feDisplacementMap', { in: 'SourceGraphic', in2: 'n', scale: 0.55, xChannelSelector: 'R', yChannelSelector: 'G' }, flt);
 
-export const scene = el('g', { filter: 'url(#ink-edge)' }, svg);
+const hb = el('filter', { id: 'hblur', x: '-15%', y: '-5%', width: '130%', height: '110%' }, defs);
+export const hblur = el('feGaussianBlur', { stdDeviation: '0 0' }, hb);
+export const fx = el('g', {}, svg);                       // whip-pan blur / freeze-frame grade are applied here
+export const scene = el('g', { filter: 'url(#ink-edge)' }, fx);
 export const cam = el('g', {}, scene);
 export const L: Record<string, any> = {};
 for (const k of ['sky', 'bg', 'ground', 'mid', 'bgActors', 'veil', 'fgActors', 'air']) L[k] = el('g', {}, cam);
@@ -19,6 +22,7 @@ export const veilRect = el('rect', { x: -400, y: -300, width: W + 800, height: H
 export const ui = el('g', {}, svg);                        // screen-space overlays (no camera)
 export const uiCards = el('g', {}, ui);
 export const uiCaps = el('g', {}, ui);
+export const flash = el('rect', { x: 0, y: 0, width: W, height: H, fill: '#ffffff', opacity: 0, 'pointer-events': 'none' }, svg);
 export const fade = el('rect', { x: 0, y: 0, width: W, height: H, fill: PAPER, opacity: 0, 'pointer-events': 'none' }, svg);
 
 export function mount() { document.getElementById('stage')!.appendChild(svg); }

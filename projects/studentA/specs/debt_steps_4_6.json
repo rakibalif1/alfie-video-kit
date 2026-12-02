@@ -1,0 +1,377 @@
+{
+ "location": "student_house",
+ "tod": "day",
+ "crowd": "none",
+ "gags": [
+  "basket_cat",
+  "tv_static",
+  "pizza_tower"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 380,
+   "held": "letter",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 640
+  },
+  {
+   "key": "debt_collector",
+   "x": 150,
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 57,
+     "text": "Pay me"
+    }
+   },
+   "held": "folder"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 57
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "static"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Cash"
+   },
+   "shot": "close",
+   "on": "debt_collector",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "vouchers"
+   },
+   "shot": "close",
+   "on": {
+    "x": 250,
+    "y": 300,
+    "z": 3
+   },
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Sign here"
+   },
+   "shot": "close",
+   "on": "debt_collector",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 58
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "Step four"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "receipt"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 60
+   },
+   "shot": "close",
+   "on": {
+    "x": 480,
+    "y": 200,
+    "z": 2.4
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "Step five"
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "FCA"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "Step six"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 63
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 57,
+    "text": "Cash"
+   },
+   "who": "debt_collector",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Sign here"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "What do I do"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "Step four"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "Say it"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "Step six"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "finally"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 57,
+    "text": "Cash"
+   },
+   "type": "stamp",
+   "x": 170,
+   "y": 120,
+   "text": "CASH",
+   "color": "#c4574f",
+   "until": {
+    "line": 58
+   }
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "vouchers"
+   },
+   "type": "stamp",
+   "x": 480,
+   "y": 70,
+   "text": "VOUCHERS",
+   "color": "#c4574f",
+   "rot": 6,
+   "until": {
+    "line": 58
+   }
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "transfer"
+   },
+   "type": "stamp",
+   "x": 790,
+   "y": 120,
+   "text": "TRANSFER TO A STRANGER",
+   "size": 22,
+   "color": "#c4574f",
+   "until": {
+    "line": 58
+   }
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "Step four"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 95,
+   "text": "STEP 4: NO DEAL, NO SIGN, NO PAY AT THE DOOR",
+   "w": 340,
+   "size": 20,
+   "until": {
+    "line": 60
+   }
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "scam signal"
+   },
+   "type": "tag",
+   "x": 770,
+   "y": 190,
+   "text": "scam signal",
+   "color": "#ffd9d4",
+   "until": {
+    "line": 61
+   }
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "Step five"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 95,
+   "text": "STEP 5: WRITING OR EMAIL ONLY",
+   "w": 340,
+   "until": {
+    "line": 62
+   }
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "please contact me"
+   },
+   "type": "note",
+   "x": 140,
+   "y": 150,
+   "text": "Please contact me in writing or by email only.",
+   "wrap": 18,
+   "until": {
+    "line": 62
+   }
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "Step six"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 95,
+   "text": "STEP 6: KEEP A LOG",
+   "w": 320,
+   "until": {
+    "line": 63
+   }
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "Date"
+   },
+   "type": "list",
+   "x": 770,
+   "y": 215,
+   "title": "LOG",
+   "size": 17,
+   "w": 330,
+   "items": [
+    {
+     "text": "Date. Time.",
+     "mark": "tick",
+     "at": {
+      "line": 62,
+      "text": "Date"
+     }
+    },
+    {
+     "text": "Name. Company.",
+     "mark": "tick",
+     "at": {
+      "line": 62,
+      "text": "name"
+     }
+    },
+    {
+     "text": "What they said.",
+     "mark": "tick",
+     "at": {
+      "line": 62,
+      "text": "what they said"
+     }
+    }
+   ],
+   "until": {
+    "line": 63
+   }
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "notes app"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 80,
+   "text": "Notes app: finally useful.",
+   "until": "end"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "location": "council_office",
+ "tod": "day",
+ "crowd": "none",
+ "cast": [
+  {
+   "key": "fake_officer",
+   "x": 150,
+   "held": "clipboard"
+  },
+  {
+   "key": "alif",
+   "x": 450
+  },
+  {
+   "key": "council_officer",
+   "x": 780,
+   "flip": true,
+   "held": "idcard"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 29
+   },
+   "shot": "medium",
+   "on": "council_officer",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "Here is my ID"
+   },
+   "shot": "close",
+   "on": {
+    "x": 760,
+    "y": 300,
+    "z": 3.2
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "Pay on"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 30
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "£65"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Fakes are real"
+   },
+   "shot": "close",
+   "on": "fake_officer",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Brighton"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "red flag"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 29,
+    "text": "written notice"
+   },
+   "who": "council_officer",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "who": "fake_officer",
+   "expr": "worried",
+   "dur": 3.0
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "Check yours"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 31,
+    "text": "Give it"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Fakes"
+   },
+   "who": "alif",
+   "expr": "worried",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 29,
+    "text": "Here is my ID"
+   },
+   "type": "card",
+   "x": 150,
+   "y": 90,
+   "w": 250,
+   "size": 18,
+   "text": "FAKE: cash, now, no paper",
+   "color": "#ffd9d4",
+   "mark": "cross",
+   "until": {
+    "line": 30
+   }
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "written notice"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 90,
+   "w": 250,
+   "size": 18,
+   "text": "REAL: ID, paper, 14 days",
+   "mark": "tick",
+   "markAt": {
+    "line": 29,
+    "text": "written notice"
+   },
+   "until": {
+    "line": 30
+   }
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "£65"
+   },
+   "type": "number",
+   "x": 780,
+   "y": 100,
+   "prefix": "£",
+   "from": 0,
+   "to": 500,
+   "size": 62,
+   "label": "England: £65 to £500, set by each council",
+   "until": {
+    "line": 31
+   }
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "Check yours"
+   },
+   "type": "tag",
+   "x": 780,
+   "y": 190,
+   "text": "[CHECK]",
+   "color": "#ffd9d4",
+   "until": {
+    "line": 31
+   }
+  },
+  {
+   "at": {
+    "line": 31,
+    "text": "refusing"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 110,
+   "text": "GIVE YOUR NAME",
+   "color": "#2f8f55",
+   "size": 28,
+   "until": {
+    "line": 32
+   }
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Brighton"
+   },
+   "type": "tag",
+   "x": 780,
+   "y": 110,
+   "text": "Brighton + Bridgend: warnings",
+   "until": {
+    "line": 33
+   }
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "Rushed"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 320,
+   "size": 20,
+   "text": "Police 101",
+   "sub": "Report Fraud 0300 123 2040",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "red flag"
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 110,
+   "text": "RED FLAG",
+   "color": "#c4574f",
+   "until": "end"
+  }
+ ]
+}

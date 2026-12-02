@@ -134,6 +134,34 @@ function build(b: Beat): Item {
     const gb = el('path', { d: path(GB), fill: '#e8dfc4', stroke: INK, 'stroke-width': 1.6, 'stroke-linejoin': 'round' }, g); const ie = el('path', { d: path(IE), fill: '#dfe8cf', stroke: INK, 'stroke-width': 1.2, 'stroke-linejoin': 'round' }, g); const r1 = drawn(gb), r2 = drawn(ie);
     const pins = (b.pins || []).map((p: any, i: number) => { const [lat, lon] = p.city ? CITIES[p.city] : [p.lat, p.lon]; const [px, py] = proj(lat, lon, k); const pg = el('g', { opacity: 0 }, g); el('circle', { cx: px, cy: py, r: 5, fill: p.color || '#c4574f', stroke: INK, 'stroke-width': 1.2 }, pg); if (p.label) text(pg, p.label, px + 9, py + 4, p.size ?? 14, INK, 'start'); if (p.q) text(pg, '?', px - 1, py + 5, 18, '#d4552b'); return { pg, t: p.t ?? b.t + 0.9 + i * 0.6 }; });
     at(X, Y, w, h); upd = (t) => { r1(easeOut(prog(t, b.t + 0.1, 1.0))); r2(easeOut(prog(t, b.t + 0.3, 0.8))); pins.forEach((p: any) => { const u = prog(t, p.t, 0.3); p.pg.setAttribute('opacity', f(u > 0 ? 1 : 0)); p.pg.setAttribute('transform', `translate(0 ${f((1 - backOut(u)) * -20)})`); }); };
+  } else if (T === 'meme') {
+    // bold meme-style ink caption (cream fill, thick ink outline) + a hand-drawn arrow that tracks a cast member (on) or a point (x2,y2)
+    const size = b.size ?? 34; const lines = wrapText((b.text || '').toUpperCase() === b.text ? b.text : b.text, b.wrap ?? 18); const w = Math.max(...lines.map((l) => tw(l, size))) + 24, h = lines.length * size * 1.05 + 12;
+    lines.forEach((l, i) => { text(inner, l, 0, -h / 2 + size * 0.88 + i * size * 1.05 + 4, size, '#fffbec', 'middle', { stroke: INK, 'stroke-width': size * 0.22, 'paint-order': 'stroke', 'stroke-linejoin': 'round', 'letter-spacing': size * 0.03 }); });
+    const shaft = el('path', { fill: 'none', stroke: INK, 'stroke-width': 3.4, 'stroke-linecap': 'round' }, wrap); const head = el('path', { fill: 'none', stroke: INK, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, wrap);
+    at(X, Y, w, h); wrapPos = true;
+    upd = (t) => {
+      const u = backOut(prog(t, b.t, 0.3)); setT(inner, 0, 0, (b.rot ?? -2) + (1 - u) * -6, 0.6 + 0.4 * u);
+      const ox = X + ((item as any).dx || 0), oy = Y + ((item as any).dy || 0); let tx = b.x2 ?? X, ty = b.y2 ?? Y + 100;
+      if (b.on && (window as any).__screenOf) { const p = (window as any).__screenOf(b.on, t); if (p) { tx = p[0]; ty = p[1]; } }
+      const sx = ox + clamp(tx - ox, -w * 0.3, w * 0.3) - ox, sy = h / 2 + 4, ex = tx - ox, ey = ty - oy - (b.gap ?? 30);
+      const cx = (sx + ex) / 2 + (b.bend ?? 28), cy = (sy + ey) / 2;
+      const vis = prog(t, b.t + 0.25, 0.4); const px = (a: number) => sx + (ex - sx) * a;
+      const ex2 = lerp(sx, ex, easeOut(vis)), ey2 = lerp(sy, ey, easeOut(vis));
+      shaft.setAttribute('d', `M${f(sx)} ${f(sy)} Q${f(lerp(sx, cx, easeOut(vis)))} ${f(lerp(sy, cy, easeOut(vis)))} ${f(ex2)} ${f(ey2)}`);
+      const ang = Math.atan2(ey2 - lerp(sy, cy, easeOut(vis)), ex2 - lerp(sx, cx, easeOut(vis)));
+      head.setAttribute('d', vis > 0.8 ? `M${f(ex2 - 13 * Math.cos(ang - 0.5))} ${f(ey2 - 13 * Math.sin(ang - 0.5))} L${f(ex2)} ${f(ey2)} L${f(ex2 - 13 * Math.cos(ang + 0.5))} ${f(ey2 - 13 * Math.sin(ang + 0.5))}` : '');
+    };
+  } else if (T === 'price') {
+    // price tag with a hole and string; a number pop; optional red strike-through (strikeAt)
+    const size = b.size ?? 40, w = tw(b.text, size) + 60, h = size * 1.7;
+    el('path', { d: `M${-w / 2 + 26} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2} ${h / 2} L${-w / 2 + 26} ${h / 2} L${-w / 2} 0Z`, fill: b.color || '#fff1a8', stroke: INK, 'stroke-width': 1.8, 'stroke-linejoin': 'round' }, inner);
+    el('circle', { cx: -w / 2 + 24, cy: 0, r: 5, fill: '#fdfcf8', stroke: INK, 'stroke-width': 1.4 }, inner); pen(inner, 1.6).setAttribute('d', `M${-w / 2 + 24} 0 Q${-w / 2 - 14} -26 ${-w / 2 - 34} -30`);
+    text(inner, b.text, 14, size * 0.34, size, b.textColor || INK);
+    const s1 = el('path', { d: `M${-w / 2 + 40} ${h / 2 - 6} L${w / 2 - 8} ${-h / 2 + 6}`, fill: 'none', stroke: '#c4574f', 'stroke-width': 6, 'stroke-linecap': 'round' }, inner); const s2 = el('path', { d: `M${-w / 2 + 40} ${-h / 2 + 6} L${w / 2 - 8} ${h / 2 - 6}`, fill: 'none', stroke: '#c4574f', 'stroke-width': 6, 'stroke-linecap': 'round' }, inner);
+    const r1 = drawn(s1), r2 = drawn(s2); at(X, Y, w + 40, h + 20);
+    upd = (t) => { const u = backOut(prog(t, b.t, 0.35)); setT(inner, 0, 0, (b.rot ?? -6) + (1 - u) * 10, 0.5 + 0.5 * u); const sk = b.strike || b.strikeAt !== undefined; if (sk) { const t0 = b.strikeAt ?? b.t + 1.3; r1(easeOut(prog(t, t0, 0.18))); r2(easeOut(prog(t, t0 + 0.14, 0.18))); } else { r1(0); r2(0); } };
+  } else if (T === 'sfx') { isText = false; rect = [-99, -99, -99, -99]; wrapPos = false;
   } else { console.warn('unknown beat type', T); }
 
   const item: Item = { b, wrap, rect, text: isText, update: upd, t0: b.t, t1: b.until };

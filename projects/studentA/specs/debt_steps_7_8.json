@@ -1,0 +1,374 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "glow": [
+  800,
+  230
+ ],
+ "crowd": "none",
+ "gags": [
+  "sock_lamp",
+  "cat_poster",
+  "laundry_pile"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 400,
+   "pose": "sit",
+   "held": "phone",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 600,
+   "rest": "hold"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 64
+   },
+   "shot": "close",
+   "on": {
+    "x": 400,
+    "y": 330,
+    "z": 3
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 64,
+    "text": "nasty"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 65,
+    "text": "Step seven"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 65,
+    "text": "No threats"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 66,
+    "text": "FCA rules"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 66,
+    "text": "Protection from Harassment"
+   },
+   "shot": "close",
+   "on": {
+    "x": 560,
+    "y": 120,
+    "z": 2.6
+   },
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 67
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 68
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 69,
+    "text": "Step eight"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Get free advice"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Never pay"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 64,
+    "text": "What if"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 65,
+    "text": "Step seven"
+   },
+   "who": "alif",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 67,
+    "text": "Physically"
+   },
+   "who": "alif",
+   "gesture": "headhold"
+  },
+  {
+   "at": {
+    "line": 68,
+    "text": "Mars"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 69,
+    "text": "Offer"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "StepChange"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Never pay"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 65,
+    "text": "Step seven"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 85,
+   "text": "STEP 7: KNOW YOUR LIMITS",
+   "w": 340,
+   "until": {
+    "line": 66
+   }
+  },
+  {
+   "at": {
+    "line": 66,
+    "text": "FCA rules"
+   },
+   "type": "list",
+   "x": 770,
+   "y": 100,
+   "size": 17,
+   "w": 360,
+   "items": [
+    {
+     "text": "FCA rules",
+     "mark": "tick",
+     "at": {
+      "line": 66,
+      "text": "FCA rules"
+     }
+    },
+    {
+     "text": "Protection from Harassment Act 1997",
+     "mark": "tick",
+     "at": {
+      "line": 66,
+      "text": "Protection from Harassment"
+     }
+    }
+   ],
+   "until": {
+    "line": 67
+   }
+  },
+  {
+   "at": {
+    "line": 66,
+    "text": "Threats can be"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 90,
+   "text": "Threats can be. Firm is not.",
+   "until": {
+    "line": 67
+   }
+  },
+  {
+   "at": {
+    "line": 67,
+    "text": "999"
+   },
+   "type": "number",
+   "x": 780,
+   "y": 100,
+   "from": 0,
+   "to": 999,
+   "size": 70,
+   "label": "Physically threatened?",
+   "until": {
+    "line": 68
+   }
+  },
+  {
+   "at": {
+    "line": 69,
+    "text": "Step eight"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 85,
+   "text": "STEP 8: FREE ADVICE + SMALL PLAN",
+   "w": 350,
+   "until": {
+    "line": 70
+   }
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Get free advice"
+   },
+   "type": "card",
+   "x": 150,
+   "y": 80,
+   "w": 220,
+   "size": 20,
+   "text": "StepChange",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Citizens Advice"
+   },
+   "type": "card",
+   "x": 395,
+   "y": 80,
+   "w": 220,
+   "size": 20,
+   "text": "Citizens Advice",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "MoneyHelper"
+   },
+   "type": "card",
+   "x": 640,
+   "y": 80,
+   "w": 220,
+   "size": 20,
+   "text": "MoneyHelper",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "National Debtline"
+   },
+   "type": "card",
+   "x": 855,
+   "y": 80,
+   "w": 180,
+   "size": 18,
+   "text": "National Debtline",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "StepChange"
+   },
+   "type": "card",
+   "x": 300,
+   "y": 160,
+   "size": 18,
+   "text": "StepChange 0800 138 1111",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Never pay"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 185,
+   "text": "FREE",
+   "color": "#2f8f55",
+   "size": 48,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 70,
+    "text": "Never pay"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 25,
+   "text": "Never pay for debt advice.",
+   "until": "end"
+  }
+ ]
+}

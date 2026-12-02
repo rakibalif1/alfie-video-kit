@@ -240,7 +240,29 @@ export function addGesture(A: Actor, name: string, at: number) {
 
 // ---------------------------------------------------------------- shot planner (auto director) --------------------
 export interface CamKey { t: number; shot: 'wide' | 'medium' | 'single' | 'close'; on: string | null; move: 'cut' | 'push' | 'pan' }
-export function planCamera(lines: Line[], cast: string[], dur: number, acts: Act[], establish = true): CamKey[] {
+export function planCamera(lines: Line[], cast: string[], dur: number, acts: Act[], establish = true, fast = false): CamKey[] {
+  const keys = planCamera0(lines, cast, dur, acts, establish);
+  return fast ? fastSplit(keys, lines, cast, dur) : keys;
+}
+
+/** Gen Z pace: no shot longer than ~3.4 s; extra cuts land on phrase starts, rotate single / medium / close / over-the-shoulder, each with a zoom punch */
+function fastSplit(keys: CamKey[], lines: Line[], cast: string[], dur: number, maxLen = 3.4): CamKey[] {
+  const out: any[] = []; const cycle = ['single', 'medium', 'close', 'ots']; let ci = 0;
+  const speakerAt = (t: number) => { const l = lines.find((x) => t >= x.start - 0.1 && t <= x.end + 0.3); return l && l.speaker && cast.includes(l.speaker) ? l.speaker : null; };
+  const starts = lines.flatMap((l) => l.words.filter((w, j) => j > 0 && (w.t0 - l.words[j - 1].t1 > 0.1 || /[.,;!?]$/.test(l.words[j - 1].w))).map((w) => w.t0));
+  for (let i = 0; i < keys.length; i++) {
+    const k = keys[i]; const end = keys[i + 1] ? keys[i + 1].t : dur; out.push(k); let t0 = k.t;
+    while (end - t0 > maxLen + 0.9) {
+      const c = starts.filter((t) => t > t0 + 1.7 && t < t0 + maxLen + 0.4); const ct = c.length ? c[Math.floor(c.length / 2)] : t0 + maxLen;
+      const sp = speakerAt(ct + 0.2); let shot = cycle[ci++ % 4] as any; if (!sp && shot !== 'medium') shot = 'medium';
+      if (out[out.length - 1].shot === shot && out[out.length - 1].on === (shot === 'medium' ? null : sp)) shot = shot === 'single' ? 'medium' : 'single';
+      out.push({ t: ct, shot, on: shot === 'medium' ? null : sp, move: 'cut', punch: true }); t0 = ct;
+    }
+  }
+  return out.sort((a, b) => a.t - b.t);
+}
+
+function planCamera0(lines: Line[], cast: string[], dur: number, acts: Act[], establish = true): CamKey[] {
   // the default shot is the medium two-shot; a wide is only used to establish a new location (first ~2 s)
   const out: CamKey[] = [{ t: 0, shot: establish ? 'wide' : 'medium', on: null, move: 'push' }];
   const hosts = cast.filter((k) => k === 'alif' || k === 'sam');

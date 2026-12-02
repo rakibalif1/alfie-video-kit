@@ -16,7 +16,9 @@ words = {l['i']: l for l in json.load(open(f'{V}/words.json'))['lines']}
 lip = {i: l for i, l in enumerate(json.load(open(f'{V}/lip.json'))['lines'])}
 warnings = []
 warn = lambda s: (warnings.append(s), print('WARN', s))
-SPK = {'A': {'key': 'alif', 'name': 'ALIF'}, 'S': {'key': 'sam', 'name': 'SAM'}, 'N': {'key': None, 'name': 'NARRATOR'}}
+SPK = {'A': {'key': 'alif', 'name': 'ALIF'}, 'S': {'key': 'sam', 'name': 'SAM'}, 'N': {'key': None, 'name': 'NARRATOR'},
+       'X': {'key': 'slick_sid', 'name': 'SID'}, 'F': {'key': 'fake_officer', 'name': 'FAKE OFFICER'}, 'D': {'key': 'debt_collector', 'name': 'COLLECTOR'},
+       'O': {'key': 'council_officer', 'name': 'COUNCIL OFFICER'}, 'U': {'key': 'uni_admin', 'name': 'UNI ADMIN'}}   # Video A defaults; override in episode.speakers
 SPK.update({k: {**SPK.get(k, {}), **v} for k, v in ep.get('speakers', {}).items()})
 NARR = ep.get('narrator', 'N')
 if NARR in SPK and NARR != 'N': SPK[NARR]['key'] = None
@@ -103,7 +105,8 @@ for k, sc in enumerate(order):
     t0, t1 = bounds[sc]; dur = round(t1 - t0, 3)
     sp_path = f'{V}/specs/{sc}.json'
     if os.path.exists(sp_path): spec = json.load(open(sp_path))
-    else: warn(f'no specs/{sc}.json: using campus_quad + both hosts'); spec = {'location': 'campus_quad'}
+    else: warn(f'no specs/{sc}.json: using the episode location + both hosts'); spec = {'location': ep.get('locations', {}).get(sc, 'campus_quad')}
+    spec.setdefault('location', ep.get('locations', {}).get(sc, 'campus_quad'))
     cast = spec.get('cast') or DEFAULT_CAST
     cast_keys = {c['key'] for c in cast}
     # lines
@@ -132,9 +135,18 @@ for k, sc in enumerate(order):
     acts = []
     for a in spec.get('acts', []):
         aa = {kk: vv for kk, vv in a.items() if kk != 'at'}; aa['t'] = R(a['at']); acts.append(aa)
-    camera = []
+    camera, freezes, punches = [], [], []
     for c in spec.get('camera', []):
-        cc = {kk: vv for kk, vv in c.items() if kk != 'at'}; cc['t'] = R(c['at']) if 'at' in c else 0; cc.setdefault('move', 'cut'); camera.append(cc)
+        tt = R(c['at']) if 'at' in c else 0
+        if 'freeze' in c:                                            # freeze frame (+ optional caption, soft record scratch)
+            freezes.append({'t': tt, 'dur': float(c['freeze'])})
+            if c.get('caption'): beats.append({'type': 'meme', 'text': c['caption'], 'x': c.get('x', 480), 'y': c.get('y', 105), 't': tt, 'until': tt + float(c['freeze']) + 0.3, **({'on': c['on']} if c.get('on') else {})})
+            if c.get('scratch', True): sfx.append(['scratch', round(tt + t0, 3), 0.6])
+            continue
+        if 'shot' not in c and 'punch' in c:                         # zoom punch without a cut
+            punches.append({'t': tt, 'amt': 0.16 if c['punch'] is True else float(c['punch'])}); sfx.append(['thud', round(tt + t0, 3), 0.4]); continue
+        cc = {kk: vv for kk, vv in c.items() if kk != 'at'}; cc['t'] = tt; cc.setdefault('move', 'cut'); camera.append(cc)
+        if c.get('whip'): sfx.append(['whoosh', round(tt + t0 - 0.12, 3), 0.5])
     for c in cast:
         c = dict(c)
     cast2 = []
@@ -151,13 +163,14 @@ for k, sc in enumerate(order):
     gags = [g if isinstance(g, str) else {**g, **({'at': R(g['at'])} if isinstance(g.get('at'), dict) else {})} for g in spec.get('gags', [])]
     loc = spec.get('location', 'campus_quad'); locs.append(loc)
     data = {'scene': sc, 'dur': dur, 'fps': FPS, 'location': loc, 'tod': spec.get('tod', 'day'), 'weather': spec.get('weather', 'clear'), 'crowd': spec.get('crowd', 'normal'), 'replaceCrowd': bool(spec.get('replace_crowd')),
-            'glow': spec.get('glow'), 'seed': spec.get('seed', k + 1), 'cast': cast2, 'extras': extras, 'gags': gags, 'camera': camera, 'beats': beats, 'acts': acts, 'lines': L, 'keepOut': spec.get('keep_out', []),
+            'glow': spec.get('glow'), 'pace': spec.get('pace'), 'freezes': freezes, 'punches': punches, 'seed': spec.get('seed', k + 1), 'cast': cast2, 'extras': extras, 'gags': gags, 'camera': camera, 'beats': beats, 'acts': acts, 'lines': L, 'keepOut': spec.get('keep_out', []),
             'badge': bool(ep.get('badge', False)) and k >= 0, 'month': ep.get('month', ''), 'closeZoom': spec.get('close_zoom')}
     for dkey in [x for x in data if data[x] is None]: del data[dkey]
     # sfx cues (global times) for the audio step
     for b in beats:
         tg = round(b['t'] + t0, 3)
-        typ = {'card': 'paper', 'letter': 'paper', 'note': 'paper', 'doc': 'paper', 'stamp': 'stamp', 'number': 'pop', 'tag': 'pop', 'banner': 'whoosh', 'arrow': 'swish', 'map': 'paper', 'strip': 'pop', 'search': 'tick', 'chat': 'pop', 'tick': 'chime', 'cross': 'thud', 'list': 'paper'}.get(b['type'])
+        typ = {'card': 'paper', 'letter': 'paper', 'note': 'paper', 'doc': 'paper', 'stamp': 'stamp', 'number': 'pop', 'tag': 'pop', 'banner': 'whoosh', 'arrow': 'swish', 'map': 'paper', 'strip': 'pop', 'search': 'tick', 'chat': 'pop', 'tick': 'chime', 'cross': 'thud', 'list': 'paper', 'meme': 'pop', 'price': 'pop'}.get(b['type'])
+        if b['type'] == 'sfx': typ = b.get('name', 'pop')
         if typ: sfx.append([typ, tg, 0.9 if typ == 'stamp' else 0.7])
         if b['type'] == 'list':
             for j, it in enumerate(b.get('items', [])): sfx.append(['tick', round(tg + (it.get('t', b['t'] + 0.7 + j * 0.7) - b['t']) if isinstance(it, dict) else tg + 0.7 + j * 0.7, 3), 0.5])

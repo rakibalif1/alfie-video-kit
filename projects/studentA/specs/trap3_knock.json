@@ -1,0 +1,301 @@
+{
+ "location": "post_box_doorstep",
+ "tod": "day",
+ "crowd": "none",
+ "gags": [
+  "letterbox_pigeon",
+  "doormat",
+  "cat_window"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "rest": "clasp"
+  },
+  {
+   "key": "alif",
+   "x": 600,
+   "rest": "crossed"
+  },
+  {
+   "key": "debt_collector",
+   "x": 800,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 40,
+     "text": "Only"
+    }
+   }
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 39
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "static"
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "knock"
+   },
+   "shot": "close",
+   "on": {
+    "x": 480,
+    "y": 250,
+    "z": 2.6
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "Only"
+   },
+   "shot": "medium",
+   "on": "debt_collector",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "step inside"
+   },
+   "shot": "close",
+   "on": {
+    "x": 780,
+    "y": 290,
+    "z": 3.2
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 41
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "Polite is the job"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "cannot take"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 43,
+    "text": "bailiff"
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "credit card"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 39,
+    "text": "knock"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "scarier"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "no special"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 43,
+    "text": "different"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "door"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 46,
+    "text": "You ask"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 39,
+    "text": "Trap three"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 85,
+   "text": "TRAP 3: THE KNOCK",
+   "w": 380,
+   "shake": true,
+   "until": {
+    "line": 40,
+    "text": "Only"
+   }
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "debt collector"
+   },
+   "type": "card",
+   "x": 215,
+   "y": 100,
+   "w": 340,
+   "size": 19,
+   "text": "DEBT COLLECTOR: no special powers. Can knock. Cannot take goods.",
+   "sub": "NO BADGE",
+   "subColor": "#2f8f55",
+   "until": {
+    "line": 44,
+    "text": "credit card"
+   }
+  },
+  {
+   "at": {
+    "line": 43,
+    "text": "bailiff"
+   },
+   "type": "card",
+   "x": 745,
+   "y": 100,
+   "w": 340,
+   "size": 19,
+   "text": "BAILIFF (enforcement agent): court order or legal process. Can take control of goods.",
+   "sub": "COURT FIRST",
+   "subColor": "#c4574f",
+   "until": {
+    "line": 44,
+    "text": "credit card"
+   }
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "cannot take"
+   },
+   "type": "cross",
+   "x": 60,
+   "y": 215,
+   "size": 44,
+   "until": {
+    "line": 44,
+    "text": "credit card"
+   }
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "court judgment"
+   },
+   "type": "stamp",
+   "x": 770,
+   "y": 215,
+   "text": "JUDGMENT FIRST",
+   "color": "#c4574f",
+   "until": {
+    "line": 45
+   }
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "polite"
+   },
+   "type": "note",
+   "x": 130,
+   "y": 150,
+   "text": "Your door is a legal firewall.",
+   "until": {
+    "line": 42,
+    "text": "Polite"
+   }
+  },
+  {
+   "at": {
+    "line": 46,
+    "text": "Eight steps"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 85,
+   "text": "HOW TO HANDLE A DEBT COLLECTOR",
+   "sub": "8 STEPS",
+   "w": 420,
+   "shake": true,
+   "until": "end"
+  }
+ ]
+}
