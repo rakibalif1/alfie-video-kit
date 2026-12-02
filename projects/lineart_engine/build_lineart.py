@@ -160,17 +160,23 @@ for k, sc in enumerate(order):
         x = dict(x)
         if isinstance(x.get('at'), (dict,)): x['at'] = R(x['at'])
         extras.append(x)
+    tones = [{'t': R(x['at']), 'tod': x['tod']} for x in spec.get('tones', [])]
+    for bb2 in beats:                                              # keyed times inside beats (grin steps, house rooms, calendar items)
+        for key in ('steps', 'rooms'):
+            for it in bb2.get(key, []) or []:
+                if isinstance(it, dict) and isinstance(it.get('at'), (dict, int, float)): it['t'] = R(it.pop('at'))
     gags = [g if isinstance(g, str) else {**g, **({'at': R(g['at'])} if isinstance(g.get('at'), dict) else {})} for g in spec.get('gags', [])]
     loc = spec.get('location', 'campus_quad'); locs.append(loc)
     data = {'scene': sc, 'dur': dur, 'fps': FPS, 'location': loc, 'tod': spec.get('tod', 'day'), 'weather': spec.get('weather', 'clear'), 'crowd': spec.get('crowd', 'normal'), 'replaceCrowd': bool(spec.get('replace_crowd')),
-            'glow': spec.get('glow'), 'pace': spec.get('pace'), 'freezes': freezes, 'punches': punches, 'seed': spec.get('seed', k + 1), 'cast': cast2, 'extras': extras, 'gags': gags, 'camera': camera, 'beats': beats, 'acts': acts, 'lines': L, 'keepOut': spec.get('keep_out', []),
-            'badge': bool(ep.get('badge', False)) and k >= 0, 'month': ep.get('month', ''), 'closeZoom': spec.get('close_zoom')}
+            'glow': spec.get('glow'), 'pace': spec.get('pace'), 'tones': tones, 'freezes': freezes, 'punches': punches, 'seed': spec.get('seed', k + 1), 'cast': cast2, 'extras': extras, 'gags': gags, 'camera': camera, 'beats': beats, 'acts': acts, 'lines': L, 'keepOut': spec.get('keep_out', []),
+            'badge': bool(ep.get('badge', False)) and bool(spec.get('badge', True)), 'month': ep.get('month', ''), 'closeZoom': spec.get('close_zoom')}
     for dkey in [x for x in data if data[x] is None]: del data[dkey]
     # sfx cues (global times) for the audio step
     for b in beats:
         tg = round(b['t'] + t0, 3)
-        typ = {'card': 'paper', 'letter': 'paper', 'note': 'paper', 'doc': 'paper', 'stamp': 'stamp', 'number': 'pop', 'tag': 'pop', 'banner': 'whoosh', 'arrow': 'swish', 'map': 'paper', 'strip': 'pop', 'search': 'tick', 'chat': 'pop', 'tick': 'chime', 'cross': 'thud', 'list': 'paper', 'meme': 'pop', 'price': 'pop'}.get(b['type'])
+        typ = {'card': 'paper', 'letter': 'paper', 'note': 'paper', 'doc': 'paper', 'stamp': 'stamp', 'number': 'pop', 'tag': 'pop', 'banner': 'whoosh', 'arrow': 'swish', 'map': 'paper', 'strip': 'pop', 'search': 'tick', 'chat': 'pop', 'tick': 'chime', 'cross': 'thud', 'list': 'paper', 'meme': 'pop', 'price': 'pop', 'clapper': 'thud', 'calendar': 'paper', 'house': 'pop', 'videocall': 'pop', 'grin': 'pop', 'throw': 'swish'}.get(b['type'])
         if b['type'] == 'sfx': typ = b.get('name', 'pop')
+        if b['type'] == 'throw': sfx.append(['thud', round(tg + float(b.get('dur', 0.7)), 3), 0.6])
         if typ: sfx.append([typ, tg, 0.9 if typ == 'stamp' else 0.7])
         if b['type'] == 'list':
             for j, it in enumerate(b.get('items', [])): sfx.append(['tick', round(tg + (it.get('t', b['t'] + 0.7 + j * 0.7) - b['t']) if isinstance(it, dict) else tg + 0.7 + j * 0.7, 3), 0.5])

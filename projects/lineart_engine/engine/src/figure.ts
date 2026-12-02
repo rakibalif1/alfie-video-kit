@@ -192,6 +192,17 @@ export function createFigure(parent: Element, look: Look, opts: { scaleBoost?: n
       paint(h, '#2d303b', pw2).setAttribute('d', 'M-6 -7 L6 -7 L6 6 L-6 6Z');
       el('path', { d: 'M-5 -6 L5 -6 L5 5 L-5 5Z', fill: '#cfdbe4' }, h);
       pen(h, pw * 0.4).setAttribute('d', 'M-3.4 -3.4 L3.4 -3.4 M-3.4 -1 L3.4 -1 M-3.4 1.4 L0 1.4');
+    } else if (kind === 'shield') {
+      paint(h, '#c9a77c', pw2).setAttribute('d', 'M-11 -14 L11 -14 L11 14 L-11 14Z'); pen(h, pw * 0.7).setAttribute('d', 'M-11 -3 l22 0 M-6 -14 l0 28 M6 -14 l0 28'); el('circle', { cx: 8, cy: 4, r: 1.2, fill: '#1c1c1c' }, h); pen(h, pw * 0.6, '#c4574f').setAttribute('d', 'M-7 -11 l14 0');
+    } else if (kind === 'cardmachine') {
+      paint(h, '#2d303b', pw2).setAttribute('d', 'M-3.6 -7 L3.6 -7 L3.2 7 L-3.2 7Z'); el('rect', { x: -2.6, y: -6, width: 5.2, height: 3.4, fill: '#bcd6e4' }, h); for (let i = 0; i < 6; i++) el('rect', { x: -2.4 + (i % 3) * 1.8, y: -1.4 + Math.floor(i / 3) * 2, width: 1.2, height: 1.2, fill: '#9aa0a8' }, h);
+    } else if (kind === 'form') {
+      paint(h, '#fffdf4', pw2).setAttribute('d', 'M-6 -9 L6 -9 L6 8 L-6 8Z'); pen(h, pw * 0.45).setAttribute('d', 'M-4 -6 L4 -6 M-4 -3.4 L4 -3.4 M-4 -0.8 L4 -0.8'); pen(h, pw * 0.6, '#4c7399').setAttribute('d', 'M-4 4 q1 -3 2 0 q1 3 2 0 q1 -3 3 0');
+    } else if (kind === 'trolley') {
+      pen(h, pw * 1.3, '#6c7076').setAttribute('d', 'M-2 -2 L2 -2 L5 -16 M5 -16 L38 -16 L33 6 L8 6 L5 -16 M8 -9 L36 -9 M16 -16 L18 6 M26 -16 L27 6 M10 6 l-2 8 M31 6 l2 8'); el('circle', { cx: 8, cy: 15, r: 2.4, fill: '#2d303b' }, h); el('circle', { cx: 33, cy: 15, r: 2.4, fill: '#2d303b' }, h);
+      paint(h, '#d9a064', pw * 0.8).setAttribute('d', 'M18 -17 q-6 -2 -4 -8 q5 -3 8 0 q4 6 -4 8Z');
+    } else if (kind === 'basket') {
+      pen(h, pw * 1.1).setAttribute('d', 'M-8 -2 Q0 -20 8 -2'); paint(h, '#c9a77c', pw * 0.9).setAttribute('d', 'M-11 -2 L11 -2 L8 10 L-8 10Z'); pen(h, pw * 0.5).setAttribute('d', 'M-9 2 l18 0 M-8 6 l16 0'); paint(h, '#d9a064', pw * 0.7).setAttribute('d', 'M-3 -2 q-4 -6 1 -8 q5 0 4 8Z');
     } else if (kind === 'cup') {
       paint(h, '#f4f1ea', pw2).setAttribute('d', 'M-3.2 -5 L3.2 -5 L2.4 5 L-2.4 5Z'); paint(h, '#8a5a3c', pw2).setAttribute('d', 'M-3 -1.2 L3 -1.2 L2.8 2.2 L-2.8 2.2Z'); paint(h, '#1c1c1c', pw2).setAttribute('d', 'M-3.8 -6.8 L3.8 -6.8 L3.4 -5 L-3.4 -5Z');
     } else if (kind === 'stamp') {

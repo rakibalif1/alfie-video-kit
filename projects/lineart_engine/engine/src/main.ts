@@ -1,7 +1,7 @@
 // main.ts: boots one scene page from window.__DATA (written by build_lineart.py) and exposes window.renderAt(t).
 // renderAt is a pure function of t: figures run on twos, springs are fixed-step sims replayed from t=0 if time jumps back.
 import { el, pen, f, onTwos, lerp, clamp, smooth, ease, easeOut, hash, seeded, W, H, PAPER, V2 } from './core';
-import { svg, L, cam, veilRect, uiCaps, ui, fade, flash, fx, hblur, mount, scene } from './stage';
+import { svg, L, cam, camA, camB, splitLine, veilRect, uiCaps, ui, fade, flash, fx, hblur, mount, scene } from './stage';
 import { createFigure, EXPRESSIONS, FigState, setFigureClock } from './figure';
 import { HOSTS, resolveLook, TAGS } from './cast';
 import { Actor, directCast, planCamera, Line, Act, CamKey, STRONG } from './acting';
@@ -101,15 +101,18 @@ if (D.badge) {
   const t2 = el('text', { x: 28, y: 15.5, 'font-size': 11, fill: '#1c1c1c', 'font-family': 'Kalam, sans-serif', 'font-weight': 700 }, g); t2.textContent = 'Info as of ' + (D.month || '');
 }
 // tone for time of day
-const toneCol = D.tod === 'golden' ? 'rgba(255,170,90,0.22)' : D.tod === 'night' ? 'rgba(25,40,95,0.42)' : '';
-if (toneCol) { const tone = el('rect', { x: 0, y: 0, width: W, height: H, fill: toneCol, style: 'mix-blend-mode:multiply;pointer-events:none' }); svg.insertBefore(tone, ui); }
+const TONES: Record<string, number[]> = { day: [255, 255, 255, 0], golden: [255, 170, 90, 0.22], night: [25, 40, 95, 0.42], cold: [110, 140, 230, 0.3], warm: [255, 190, 120, 0.2] };
+const toneRect = el('rect', { x: 0, y: 0, width: W, height: H, fill: 'rgba(255,255,255,0)', style: 'mix-blend-mode:multiply;pointer-events:none' }); svg.insertBefore(toneRect, ui);
+const toneKeys: Array<{ t: number; tod: string }> = [{ t: -1, tod: D.tod || 'day' }].concat((D.tones || []).slice().sort((a: any, b: any) => a.t - b.t));   // mid-scene light changes (warm -> cold ...)
+const toneAt = (t: number) => { let i = 0; for (let j = 0; j < toneKeys.length; j++) if (toneKeys[j].t <= t) i = j; const a = TONES[toneKeys[Math.max(0, i - 1)].tod] || TONES.day, b = TONES[toneKeys[i].tod] || TONES.day; const u = i === 0 ? 1 : clamp((t - toneKeys[i].t) / 0.8, 0, 1); const m = a.map((v, k) => lerp(v, b[k], u)); return `rgba(${Math.round(m[0])},${Math.round(m[1])},${Math.round(m[2])},${m[3].toFixed(3)})`; };
 if (D.tod === 'night' && D.glow) { const gl = el('radialGradient', { id: 'glow' }, svg.querySelector('defs')); el('stop', { offset: 0, 'stop-color': '#9ec8ff', 'stop-opacity': 0.55 }, gl); el('stop', { offset: 1, 'stop-color': '#9ec8ff', 'stop-opacity': 0 }, gl); const r = el('ellipse', { cx: D.glow[0], cy: D.glow[1], rx: 200, ry: 150, fill: 'url(#glow)', style: 'mix-blend-mode:screen;pointer-events:none' }); svg.insertBefore(r, ui); }
 
 // ---------------------------------------------------------------- camera
 const headY = (c: CastE) => c.base.y + c.base.s * (31.4 - 120) + (c.spec.pose === 'sit' ? 16 * c.base.s : 0);
 const visible = Object.values(cast).filter((c) => !c.spec.hide);
-const camTarget = (k: CamKey): { cx: number; cy: number; z: number } => {
-  const on = k.on && cast[k.on] ? cast[k.on] : null;
+const camTarget = (k: CamKey): { cx: number; cy: number; z: number; B?: any } => {
+  const on = k.on && typeof k.on === 'string' && cast[k.on] ? cast[k.on] : null;
+  if ((k as any).shot === 'split') { const on2: string[] = (k as any).on || []; const a = camTarget({ ...k, shot: 'single', on: on2[0] } as any), bb = camTarget({ ...k, shot: 'single', on: on2[1] } as any); return { ...a, z: 1.55, B: { ...bb, z: 1.55 } } as any; }
   if (typeof k.on === 'object' && k.on) { const o: any = k.on; return { cx: o.x, cy: o.y, z: o.z ?? 2.5 }; }
   if (k.shot === 'wide' || visible.length === 0) return { cx: 480, cy: 270, z: D.wideZoom ?? 0.9 };
   const xs = visible.map((c) => c.spec.x); const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
@@ -137,7 +140,7 @@ const camBase = (t: number) => {
   else if ((k.move as string) !== 'static') z *= 1 + 0.035 * u;                    // every shot gets a subtle slow push-in
   const tt = t;                                                                    // tiny handheld drift so the frame never freezes
   cx += Math.sin(tt * 0.55) * 1.6 / z; cy += Math.cos(tt * 0.41) * 1.1 / z;
-  return { cx, cy, z, shot: k.shot };
+  return { cx, cy, z, shot: k.shot, B: (tg as any).B };
 };
 
 // Gen Z moves layered on the base camera: zoom punches and whip pans (blur streak + sideways slide into the cut)
@@ -150,11 +153,11 @@ const camAt = (t: number) => {
   for (const p of punches) { const u = (t - p.t) / 0.34; if (u >= 0 && u < 1) r.z *= 1 + p.amt * (1 - easeOut(u)); }
   return r;
 };
-(window as any).__screenOf = (key: string, t: number) => { const E = cast[key]; if (!E) return null; const c = camAt(t); return [W / 2 + (E.spec.x - c.cx) * c.z, H / 2 + (headY(E) + 28 * E.base.s * 0.5 - c.cy) * c.z]; };
+(window as any).__screenOf = (key: string, t: number) => { const E = cast[key]; if (!E) return null; const c = camAt(t); return [W / 2 + (E.spec.x - c.cx) * c.z, H / 2 + (headY(E) - 10 * E.base.s - c.cy) * c.z]; };    // just above the head, so arrows never cross a face
 
 // overlays avoid the faces of the cast (screen rects at time t) as well as each other's text and the caption band
 const faceRects = (t: number): number[][] => { const c = camAt(t); return visible.map((E) => { const sx = W / 2 + (E.spec.x - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z; return [sx - h, sy - h, sx + h, sy + h]; }); };
-ov = createOverlays(beats, warn, faceRects);
+ov = createOverlays(beats, warn, faceRects, (k, t) => (window as any).__screenOf(k, t));
 
 // ---------------------------------------------------------------- the frame function
 const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
@@ -173,7 +176,11 @@ let lastTq = -1;
   // camera (ones: smooth moves)
   const c = camAt(t);
   svg.style.setProperty('--k', f(Math.pow(c.z, -0.55)));
-  cam.setAttribute('transform', `translate(${W / 2} ${H / 2}) scale(${f(c.z)}) translate(${f(-c.cx)} ${f(-c.cy)})`);
+  if (c.shot === 'split' && c.B) {                           // split screen: two cameras on one world (left / right halves)
+    camA.setAttribute('transform', `translate(${W / 4} ${H / 2}) scale(${f(c.z)}) translate(${f(-c.cx)} ${f(-c.cy)})`); camA.setAttribute('clip-path', 'url(#clipL)');
+    camB.setAttribute('transform', `translate(${W * 0.75} ${H / 2}) scale(${f(c.B.z)}) translate(${f(-c.B.cx)} ${f(-c.B.cy)})`); camB.setAttribute('clip-path', 'url(#clipR)'); camB.style.display = ''; splitLine.setAttribute('opacity', '1');
+  } else { camA.setAttribute('transform', `translate(${W / 2} ${H / 2}) scale(${f(c.z)}) translate(${f(-c.cx)} ${f(-c.cy)})`); camA.removeAttribute('clip-path'); camB.style.display = 'none'; splitLine.setAttribute('opacity', '0'); }
+  toneRect.setAttribute('fill', toneAt(rt));
   veilRect.setAttribute('opacity', String(CAMEO[c.shot] ?? 0));
   const wd = Math.sin(t * 0.8) * 0.4 + 0.3;
   loc.draw(t, wd);
