@@ -139,12 +139,12 @@ IA = [[-5.4, 6.2]]
 write('hook', dict(set='westafrica_road', cast=[dict(key='grunshi', x=560)] + host(170, 330, True), gags=['weaver_bird_lead', 'goat_termite'],
   cam=[CAM(0, 'low', key='grunshi', len=6, dur=0.01), CAM(1, 'establish', len=7), CAM(2, 'wide', dur=1.2), CAM(3, 'pan', len=8, x=560 and -2), CAM(4, 'medium', key='grunshi'), CAM(5, 'medium', key='chidi'), CAM(6, 'medium', key='kiran'), CAM(7, 'push', key='kiran', len=5), CAM(8, 'wide', dt=0.5), CAM(9, 'establish', len=8)],
   beats=[EN('grunshi', 'walk', at=0.0, frm='left', d=3.0, ex=EX(l=4, how='walk', to='right')),
-    C(0, '7 AUGUST 1914', until=1, dt=1.0, x=640, y=118, w=640, h=120, size=52, bg=SOFT),
-    C(0, 'Togoland, West Africa', until=1, dt=1.7, x=640, y=222, w=600, h=76, size=32, bg=SOFT),
+    C(0, '7 AUGUST 1914', until=1, dt=0.3, x=640, y=150, w=640, h=120, size=52, bg=SOFT),
+    C(0, 'Togoland, West Africa', until=1, dt=0.9, x=640, y=254, w=600, h=76, size=32, bg=SOFT),
     C(4, 'Alhaji Grunshi<br><span style="font-size:22px">Gold Coast Regiment</span>', until=4, dt=0.5, x=360, y=478, w=660, h=104, size=27, bg=SOFT),
     H(7, 'THE REAL QUESTION', until=7, dt=0.2),
     L(8, 'WHO GOT PULLED IN?', ['Farmers from Punjab', 'Porters from Kenya', 'Volunteers from Jamaica'], until=8, dt=0.6, stagger=2.2, x=1050, w=400, y=170),
-    TITLE(9, dt=1.5, y=90, h=250)]), var='')
+    TITLE(9, dt=0.6, y=90, h=250)]), var='')
 
 # 2 empires ---------------------------------------------------------------
 write('empires', dict(set='map_room', cast=host(190, 400), gags=['map_pin_falls', 'cat_on_map', 'telegraph_boy'],
@@ -192,7 +192,7 @@ write('india_quay', dict(set='harbour', cast=host(190, 400), gags=['child_sweet_
 # 6 khudadad -----------------------------------------------------------------
 write('khudadad', dict(set='trench_line', cast=[dict(key='khudadad', x=470)], gags=['robin_sandbag'],
   cam=[CAM(0, 'establish', len=7, dur=0.01), CAM(1, 'push', key='khudadad', len=9), CAM(2, 'medium', key='khudadad'), CAM(3, 'close', key='khudadad', dur=1.5), CAM(4, 'wide', dur=1.8)],
-  beats=[EN('khudadad', 'drop', at=0.0, d=1.6, ex=EX(l=4, how='rocket', dt=-1.0, d=1.7, to='right')),
+  beats=[EN('khudadad', 'walk', at=0.0, d=2.4, ex=EX(l=4, how='walk', dt=-1.0, d=2.2, to='right')),
     C(0, 'Hollebeke, Belgium · 31 October 1914', until=0, dt=0.8, x=830, y=200, w=720, h=90, size=30, bg=SOFT),
     C(2, 'Khudadad Khan<br><span style="font-size:22px">129th Baluchis · born in today\'s Pakistan</span>', until=2, dt=0.5, x=360, y=478, w=660, h=104, size=27, bg=SOFT),
     C(4, 'VICTORIA CROSS<br><span style="font-size:22px">first soldier from India to win it</span>', until=4, dt=0.6, x=830, y=250, w=600, h=130, size=34, bg=SOFT)]), var='night')
@@ -301,7 +301,7 @@ write('payoff', dict(set='westafrica_road', cast=[dict(key='jaswant', x=470, hid
     L(2, 'WHAT THEY LEFT US', ['A letter from Brighton', 'A carrier\'s load', 'Victoria Cross, 1914', 'The West Indies Regiment'], until=3, dt=0.5, x=1050, w=420, y=170, stagger=1.6, rowh=54),
     H(7, "THE FIRST SHOTS WEREN'T FIRED IN EUROPE", until=7, dt=0.4, size=44, w=1100, x=640),
     MONT(8, [dict(name='Lahore', at=[74.35, 31.55], icon='letter', dx=-13, dy=-24, anchor='end', ix=-6), dict(name='Lagos', at=[3.4, 6.5], icon='load', dx=13, dy=-10, ix=26, iy=14),
-             dict(name='Kathmandu', at=[85.3, 27.7], icon='hat', dx=-13, dy=-24, anchor='end', ix=-4, iy=-4), dict(name='Kingston', at=[-76.8, 18.0], icon='badge', dx=-13, dy=-22, anchor='end'),
+             dict(name='Kathmandu', at=[85.3, 27.7], icon='hat', dx=-13, dy=-24, anchor='end', ix=-4, iy=-4), dict(name='Kingston', at=[-76.8, 18.0], icon='badge', dx=13, dy=-22),
              dict(name='Dhaka', at=[90.4, 23.8], icon='medal', dx=13, dy=-22, ix=14), dict(name='Accra', at=[-0.2, 5.6], icon='badge', dx=-13, dy=4, anchor='end', ix=-24, iy=24), dict(name='Colombo', at=[79.85, 6.9], icon='letter', dx=13, dy=-22)],
          [586, 566, 524, 388, 50, 288, 144], until=8),
     H(9, 'WHERE DOES YOUR FAMILY\'S STORY BEGIN?', until=9, dt=0.3, size=40, w=1100, x=640),

@@ -41,6 +41,16 @@
   const _pose = pose;
   pose = function (k, t) { _pose(k, t); const P = CHARS[k]; if (!P || !P.__stance) return; const b = k === 'kiran';
     P.torso.rotation.z += b ? 0.035 : -0.05; P.head.rotation.z += b ? -0.05 : 0.08; P.hips.position.x += b ? 0.025 : -0.03; };
+
+  // ---- letters: low warm sun shaft through the arched windows with dust motes (additive, deterministic)
+  const _it2 = init3d;
+  init3d = function (name, sp) { const r = _it2.apply(this, arguments); if (name !== 'letters') return r;
+    const am = new THREE.MeshBasicMaterial({ color: 0xffd78a, transparent: true, opacity: 0.13, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+    [-2.6, 2.6].forEach((x, i) => { const sh = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 1.5, 9, 14, 1, true), am); sh.position.set(x + i * -1.0, 3.2, -3.4); sh.rotation.z = (i ? 1 : -1) * 0.5; sh.rotation.x = 0.35; SCN.add(sh); });
+    const N = 70, g = new THREE.BufferGeometry(), pos = new Float32Array(N * 3), base = []; for (let i = 0; i < N; i++) base.push([-5 + rnd3() * 10, 0.6 + rnd3() * 3.6, -5 + rnd3() * 4, rnd3() * 6.28]);
+    g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); const pts = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xfff0c0, size: 0.07, transparent: true, opacity: 0.8, depthWrite: false, blending: THREE.AdditiveBlending })); pts.frustumCulled = false; SCN.add(pts);
+    A3((t) => { base.forEach((b, i) => { pos[i * 3] = b[0] + Math.sin(t * 0.3 + b[3]) * 0.4; pos[i * 3 + 1] = b[1] + Math.sin(t * 0.22 + b[3] * 2) * 0.25 - ((t * 0.05 + b[3]) % 1) * 0.0; pos[i * 3 + 2] = b[2] + Math.cos(t * 0.25 + b[3]) * 0.3; }); g.attributes.position.needsUpdate = true; });
+    return r; };
   // ---------------------------------------------------------------- 4. colour script (post grade patch)
   const sm = (a, b, x) => { const u = Math.max(0, Math.min(1, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
   const A1 = { tint: [1.06, 1.0, 0.9], sat: 0.9, con: 1.02, exp: 1.03 }, A2 = { tint: [1.07, 1.0, 0.88], sat: 1.1, con: 1.02, exp: 1.04 }, A5 = { tint: [1.1, 1.0, 0.86], sat: 1.1, con: 1.0, exp: 1.05 };
