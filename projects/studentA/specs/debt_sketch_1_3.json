@@ -384,7 +384,7 @@
    "type": "tag",
    "x": 480,
    "y": 135,
-   "text": "[CHECK]",
+   "text": "Check GOV.UK",
    "color": "#ffd9d4",
    "until": {
     "line": 54,

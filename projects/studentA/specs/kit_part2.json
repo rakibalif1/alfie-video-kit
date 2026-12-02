@@ -271,7 +271,7 @@
    "type": "tag",
    "x": 790,
    "y": 110,
-   "text": "On-demand only: outside the rule (check) [CHECK]",
+   "text": "On-demand only: outside the rule (check)",
    "until": {
     "line": 95
    }
@@ -328,7 +328,7 @@
    "y": 170,
    "w": 330,
    "size": 15,
-   "text": "Aldi £154.34 vs Tesco Clubcard £181.77 (Which?, Oct 2026) [CHECK]",
+   "text": "Aldi £154.34 vs Tesco Clubcard £181.77 (Which?, Oct 2026)",
    "until": "end"
   },
   {

@@ -297,7 +297,7 @@
    "type": "number",
    "x": 800,
    "y": 90,
-   "prefix": "£",
+   "prefix": "\u00a3",
    "from": 0,
    "to": 100,
    "size": 64,
@@ -349,5 +349,6 @@
    "shake": true,
    "until": "end"
   }
- ]
+ ],
+ "badge": false
 }

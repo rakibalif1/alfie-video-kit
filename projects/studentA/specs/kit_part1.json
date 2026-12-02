@@ -297,7 +297,7 @@
    "type": "tag",
    "x": 790,
    "y": 200,
-   "text": "Catch: £12 min fare before 10 [CHECK]",
+   "text": "Catch: £12 min fare before 10",
    "until": {
     "line": 87,
     "text": "Two"

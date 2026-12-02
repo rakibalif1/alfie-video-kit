@@ -337,7 +337,7 @@
    "type": "tag",
    "x": 780,
    "y": 120,
-   "text": "NI = Rates. Scotland / Wales: check locally [CHECK]",
+   "text": "NI = Rates. Scotland / Wales: check locally",
    "until": {
     "line": 21
    }

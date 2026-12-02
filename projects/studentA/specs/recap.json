@@ -218,7 +218,7 @@
    "type": "tag",
    "x": 780,
    "y": 200,
-   "text": "[CHECK]",
+   "text": "Check GOV.UK",
    "color": "#ffd9d4",
    "until": {
     "line": 105
