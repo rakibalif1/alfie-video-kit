@@ -25,7 +25,7 @@ def write_wav(p, a):
 
 
 def lp(x, k):
-    k = max(1, int(k)); c = np.cumsum(np.insert(x, 0, 0)); return (c[k:] - c[:-k]) / k if len(x) > k else x
+    k = max(1, int(k)); c = np.cumsum(np.insert(x, 0, 0)); return np.pad((c[k:] - c[:-k]) / k, (0, k - 1)) if len(x) > k else x
 
 
 def fit(x, n): return x[:n] if len(x) >= n else np.pad(x, (0, n - len(x)))
