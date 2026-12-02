@@ -43,9 +43,9 @@ NOTE = lambda m: 440 * 2 ** ((m - 69) / 12)
 # ------------------------------------------------------------------ sfx
 SFX = {
     'paper': lambda: fit(lp(noise(.28, .09), 3), int(.3 * SR)) * 2.4 + fit(np.pad(lp(noise(.12, .05), 2), (int(.1 * SR), 0)), int(.3 * SR)) * 1.2,
-    'stamp': lambda: tone(70, .32, (1, .6), .12) + np.pad(noise(.12, .05) * .6, (0, int(.2 * SR)))[:int(.32 * SR)],
+    'stamp': lambda: tone(95, .2, (1, .3), .06, .006) * 0.8 + fit(lp(noise(.1, .03), 10), int(.2 * SR)) * 0.5,
     'pop': lambda: np.sin(2 * np.pi * (420 + 1600 * np.arange(int(.14 * SR)) / SR) * np.arange(int(.14 * SR)) / SR) * env(int(.14 * SR), .002, .05) * .8,
-    'tick': lambda: noise(.03, .01) * .6,
+    'tick': lambda: fit(lp(noise(.04, .012), 12), int(.04 * SR)) * 1.6,
     'swish': lambda: lp(noise(.3, .12), 3) * 2,
     'whoosh': lambda: lp(noise(.45, .22), 6) * 3,
     'chime': lambda: np.concatenate([tone(NOTE(72), .18, (1, .3), .15), tone(NOTE(76), .18, (1, .3), .15), tone(NOTE(79), .7, (1, .3), .35)]) * .6,
@@ -120,14 +120,32 @@ e = np.sqrt(np.convolve(voice ** 2, np.ones(int(0.12 * SR)) / int(0.12 * SR), 's
 act = (e > 0.02 * (e.max() + 1e-9) * 5).astype(np.float32)
 act = np.convolve(act, np.ones(int(0.5 * SR)) / int(0.5 * SR), 'same')               # hold the duck across short gaps, release over ~0.5 s
 act = fit(act, N)
-duck = 1.0 - 0.72 * np.clip(act * 1.6, 0, 1)
+duck = 1.0 - 0.842 * np.clip(act * 1.6, 0, 1)                 # -16 dB under speech
 sfxbus = np.zeros(N, dtype=np.float32)
+AMB_G, MUS_G, SFX_G = 0.08, 0.085, 0.14                           # ambience -6 dB, music -6 dB, sfx -8 dB vs the first version
+def soften(b):                                                    # gentle low-pass + 8 ms attack: no hard clicks
+    b = fit(lp(b, 5), len(b)); a = int(0.008 * SR); b[:a] *= np.linspace(0, 1, a); return b
 for name, tt, v in plan['sfx']:
     f = SFX.get(name)
     if not f: continue
-    b = f().astype(np.float32); i = int(tt * SR)
-    if 0 <= i < N: j = min(N, i + len(b)); sfxbus[i:j] += b[:j - i] * v * 0.35
-mix = voice * 1.0 + ambience * 0.16 + music * 0.17 * duck * (1 - 0 * duck) + sfxbus
+    b = soften(f().astype(np.float32)); i = int(tt * SR)
+    if 0 <= i < N: j = min(N, i + len(b)); sfxbus[i:j] += b[:j - i] * v * SFX_G
+vrms = float(np.sqrt(np.mean(voice[act > 0.5] ** 2))) if (act > 0.5).any() else float(np.sqrt(np.mean(voice ** 2)))
+db = lambda x: 20 * np.log10(max(float(x), 1e-9))
+def tone_levels():
+    m = np.abs(MUS_G * music * duck).max(); sx = np.abs(sfxbus).max(); a = np.abs(AMB_G * ambience).max()
+    return db(m) - db(vrms), db(sx) - db(vrms), db(a) - db(vrms), db(m), db(sx)
+mus_rel, sfx_rel, amb_rel, mus_dbfs, sfx_dbfs = tone_levels()
+# enforce: music peak >= 18 dB under the voice RMS, sfx peak >= 12 dB under it
+if mus_rel > -18: MUS_G *= 10 ** ((-18 - mus_rel) / 20)
+if sfx_rel > -12: sfxbus *= 10 ** ((-12 - sfx_rel) / 20)
+mus_rel2, sfx_rel2, amb_rel2, mus_dbfs, sfx_dbfs = tone_levels()
+chk = {'voice_rms_dbfs': round(float(db(vrms)), 1), 'music_peak_dbfs': round(float(mus_dbfs), 1), 'music_vs_voice_rms_db': round(float(mus_rel2), 1), 'music_raw_before_cap_db': round(float(mus_rel), 1),
+       'sfx_peak_dbfs': round(float(sfx_dbfs), 1), 'sfx_vs_voice_rms_db': round(float(sfx_rel2), 1), 'sfx_raw_before_cap_db': round(float(sfx_rel), 1), 'ambience_vs_voice_rms_db': round(float(amb_rel2), 1),
+       'ok': bool(mus_rel2 <= -17.9 and sfx_rel2 <= -11.9)}
+json.dump(chk, open(f'{V}/audio/tone_check.json', 'w'), indent=1)
+print('TONE CHECK', chk)
+mix = voice * 1.0 + AMB_G * ambience + MUS_G * music * duck + sfxbus
 pk = np.abs(mix).max()
 write_wav(f'{V}/audio/_premix.wav', mix / max(1.0, pk))
 # loudness: two-pass loudnorm to -14 LUFS, true peak -1.5
