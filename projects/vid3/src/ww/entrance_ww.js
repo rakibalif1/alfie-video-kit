@@ -246,7 +246,7 @@
   // crate pop: hop out of the crate to the base spot (starts on the crate, scales up, then hops over)
   FX.hopcrate = (e, u, t, Pc, b) => {
     const cx = b.x - 1.15; if (u < 0.5) { const q = u / 0.5, [sy, sx] = kfs(q, [[0, 0.02, 1.4], [0.35, 1.35, 0.8], [0.65, 0.85, 1.15], [1, 1.05, 0.98]]); Pc.root.position.x = cx; Pc.root.scale.set(b.s * sx, b.s * sy, b.s * sx); Pc.root.visible = q > 0.03; Pc.root.position.y = 0.05; armsUp(Pc, sm3(0.3, 0.6, q), t, 1); return 1; }
-    const q = (u - 0.5) / 0.5, hh = 1.1 * 4 * q * (1 - q); Pc.root.position.x = lerp(cx, b.x, sm3(0, 1, q)); Pc.root.position.y = hh; const cr = q > 0.9 ? (q - 0.9) / 0.1 : 0, tk = SN(q * PI); Pc.root.scale.set(b.s * (1 + 0.1 * cr), b.s * (1 - 0.18 * cr), b.s * (1 + 0.1 * cr));
+    const q = (u - 0.5) / 0.5, hh = 0.6 * 4 * q * (1 - q); Pc.root.position.x = lerp(cx, b.x, sm3(0, 1, q)); Pc.root.position.y = hh; const cr = q > 0.9 ? (q - 0.9) / 0.1 : 0, tk = SN(q * PI); Pc.root.scale.set(b.s * (1 + 0.1 * cr), b.s * (1 - 0.18 * cr), b.s * (1 + 0.1 * cr));
     legsSet(Pc, -0.9 * tk - 0.5 * cr, 1.5 * tk + 1.2 * cr, 0.3 * tk); armsUp(Pc, 0.6 * tk, t, 0); return 1 - sm3(0.92, 1, q);
   };
   window.BEATX.enter = (name, b) => reg(name, b, 'enter');
