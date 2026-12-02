@@ -18,7 +18,7 @@ window.BEATX = window.BEATX || {};
     const T = o.T, out = o.out;
     gsap.set(el, { y: -170, rotation: -2 }); tl.to(el, { opacity: 1, y: 0, rotation: 0, duration: 0.7, ease: 'power3.out' }, T); sfx('swish', T, 0.4);
     gsap.set(rz, { scale: 0, rotation: -120 }); tl.to(rz, { opacity: 1, scale: 1, rotation: 0, duration: 0.6, ease: 'back.out(2)' }, T + 0.4); sfx('stamp', T + 0.55, 0.35);
-    const n = chars.length, step = Math.min(0.045, 1.6 / n); chars.forEach((s, i) => { gsap.set(s, { color: '#a8946a' }); tl.to(s, { opacity: 1, color: INKC, duration: 0.2, ease: 'power1.out' }, T + 0.6 + i * step); });
+    const n = chars.length, step = Math.min(0.03, 0.9 / n); chars.forEach((s, i) => { gsap.set(s, { color: '#a8946a' }); tl.to(s, { opacity: 1, color: INKC, duration: 0.2, ease: 'power1.out' }, T + 0.6 + i * step); });
     tl.to(sub, { opacity: 1, duration: 0.5 }, T + 0.7 + n * step);
     if (out !== undefined) tl.to(el, { opacity: 0, y: -24, duration: 0.4 }, out);
     return el;
