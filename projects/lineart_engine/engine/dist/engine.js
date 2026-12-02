@@ -193,6 +193,7 @@
   var X = (o) => ({ bL: 0, bR: 0, ang: 0, lid: 1, big: 1, ring: 0, curve: 0.08, skew: 0, mo: 1, gape: 0, happy: 0, blush: 0, sweat: 0, vein: 0, puff: 0, ...o });
   var EXPRESSIONS = {
     neutral: X({}),
+    polite: X({ bL: 0.25, bR: 0.25, lid: 0.9, curve: 0.95, mo: 0.9 }),
     worried: X({ bL: 0.45, bR: 0.55, ang: 0.95, curve: -0.55, sweat: 1, mo: 0.9, lid: 1.05 }),
     shocked: X({ bL: 1, bR: 1, big: 1.55, ring: 1, curve: 0, mo: 1.5, gape: 0.85, lid: 1.1 }),
     relieved: X({ bL: 0.35, bR: 0.4, ang: 0.55, lid: 0.55, curve: 0.85, puff: 1, mo: 0.85 }),
@@ -209,7 +210,55 @@
   };
   var A1 = 17;
   var A2 = 16;
+  function trainerD(node, ankle, toe = 0) {
+    const r = toe * Math.PI / 180, c = Math.cos(r), sn = Math.sin(r);
+    const S = (x, y) => [ankle[0] + x * c - y * sn, ankle[1] + x * sn + y * c];
+    setD(node, `M${pt(S(-2, -1))} L${pt(S(4.4, -0.5))} Q${pt(S(8, 0.4))} ${pt(S(7, 2.6))} L${pt(S(-2.2, 2.5))} Q${pt(S(-3.2, 1))} ${pt(S(-2, -1))}Z M${pt(S(-2.3, 1.5))} L${pt(S(7.4, 1.6))} M${pt(S(1.4, -0.4))} L${pt(S(3.6, 0.6))}`);
+  }
   var hairCol = (l) => l.hair.color;
+  var HP = {
+    open: { fl: [3.8, 4.3, 3.9, 3], fa: [-14, -5, 4, 13], fb: [4, 2, 4, 6], tl: 3.2, ta: -58, tb: -8, wrist: -10 },
+    palm: { fl: [4.3, 4.8, 4.4, 3.4], fa: [-6, -2, 2, 6], fb: [0, 0, 0, 0], tl: 3.4, ta: -42, tb: -6, wrist: -4 },
+    point: { fl: [5, 2.6, 2.4, 2], fa: [-3, 58, 62, 66], fb: [0, 78, 80, 80], tl: 2.8, ta: -28, tb: 18, thumbFront: true, wrist: -8 },
+    fist: { fl: [2.6, 2.7, 2.6, 2.3], fa: [66, 70, 74, 78], fb: [92, 92, 92, 92], tl: 3, ta: 20, tb: 40, thumbFront: true, wrist: 8 },
+    hold: { fl: [3, 3.2, 3, 2.5], fa: [22, 26, 30, 34], fb: [58, 60, 62, 64], tl: 3, ta: -18, tb: 32, thumbFront: true, wrist: 0 },
+    rest: { fl: [3.4, 3.7, 3.4, 2.8], fa: [16, 20, 25, 30], fb: [22, 24, 26, 28], tl: 2.8, ta: 38, tb: 10, wrist: 12 }
+  };
+  function makeHand(parent, pw, skin) {
+    const g = el("g", {}, parent);
+    const inkW = (fw) => `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw * 1.75}px + ${fw}px)`;
+    const mk2 = (fw) => ({ ink: el("path", { fill: "none", stroke: "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round", style: inkW(fw) }, g), paper: el("path", { fill: "none", stroke: skin, "stroke-linecap": "round", "stroke-linejoin": "round", style: `stroke-width:${fw}px` }, g), fw });
+    const fingers = [mk2(1.15), mk2(1.2), mk2(1.15), mk2(1)];
+    const thumb = mk2(1.25), thumbF = mk2(1.25);
+    const palm = shape(g, pw * 0.9, skin);
+    setD(palm, "M0 -2.3 Q1.2 -2.7 2.6 -2.5 L4.2 -2.2 Q4.9 0 4.2 2.2 L2.6 2.5 Q1.2 2.7 0 2.3 Q-0.5 0 0 -2.3Z");
+    const seg = (bx, by, len, a, b) => {
+      const r1 = a * Math.PI / 180, r2 = (a + b) * Math.PI / 180;
+      const p1 = [bx + Math.cos(r1) * len * 0.5, by + Math.sin(r1) * len * 0.5];
+      const p2 = [p1[0] + Math.cos(r2) * len * 0.5, p1[1] + Math.sin(r2) * len * 0.5];
+      return `M${f(bx)} ${f(by)} L${pt(p1)} L${pt(p2)}`;
+    };
+    return {
+      g,
+      draw(style, pos, ang) {
+        const P = HP[style] || HP.rest;
+        setA(g, "transform", `translate(${f(pos[0])} ${f(pos[1])}) rotate(${f(ang + P.wrist)})`);
+        const ys = [-1.65, -0.55, 0.55, 1.65];
+        for (let i = 0; i < 4; i++) {
+          const d = seg(4, ys[i], P.fl[i], P.fa[i], P.fb[i]);
+          setD(fingers[i].ink, d);
+          setD(fingers[i].paper, d);
+        }
+        const td = seg(1.3, -2, P.tl, P.ta, P.tb);
+        const front = !!P.thumbFront;
+        setD(thumb.ink, front ? "" : td);
+        setD(thumb.paper, front ? "" : td);
+        setD(thumbF.ink, front ? td : "");
+        setD(thumbF.paper, front ? td : "");
+        g.insertBefore(palm, thumbF.ink);
+      }
+    };
+  }
   function createFigure(parent, look, opts = {}) {
     const pw = 0.82;
     const g = el("g", {}, parent);
@@ -217,20 +266,23 @@
     const lowerSkirt = look.lower === "skirt";
     const legs = [limb(g, lowerSkirt ? 3.4 : 4.6, pw), limb(g, lowerSkirt ? 3.4 : 4.6, pw)];
     if (!lowerSkirt) legs.forEach((l) => solid(l, look.trousers));
-    const shoes = [blot(g, look.shoes || "#1c1c1c"), blot(g, look.shoes || "#1c1c1c")];
+    const trainer = look.shoeStyle === "trainer";
+    const shoes = trainer ? [paint(g, look.shoes || "#f4f1ea", pw), paint(g, look.shoes || "#f4f1ea", pw)] : [blot(g, look.shoes || "#1c1c1c"), blot(g, look.shoes || "#1c1c1c")];
     const skirt = lowerSkirt ? paint(g, look.trousers, pw) : null;
     const ug = el("g", {}, g);
     const topCol = look.top.color;
-    const farArm = limb(ug, 3.8, pw);
+    const armW = look.top.kind === "puffer" ? 5 : look.top.kind === "hoodie" ? 4.3 : look.top.kind === "zip" ? 4.1 : 3.8;
+    const pack = look.bag?.kind === "backpack" ? paint(ug, look.bag.color, pw) : null;
+    const packStrap = pack ? pen(ug, pw * 1.6, look.bag.color) : null;
+    const farArm = limb(ug, armW, pw);
     solid(farArm, topCol);
-    const farHand = el("g", {}, ug);
-    const farHandP = shape(farHand, pw * 0.9);
-    const farHandF = pen(farHand, pw * 0.7);
+    const farHand = makeHand(ug, pw, look.skin || PAPER);
+    const hoodP = look.top.kind === "hoodie" ? paint(ug, topCol, pw) : null;
     const neck = shape(ug, pw, look.skin || PAPER);
     const collar = pen(ug, pw * 0.85);
     const body = paint(ug, topCol, pw);
     const accent = look.top.accent ? paint(ug, look.top.accent, pw * 0.7) : null;
-    const shirt = shape(ug, pw * 0.7, look.top.shirt || "#f4f1ea");
+    const shirt = shape(ug, pw * 0.7, look.top.kind === "puffer" || look.top.kind === "zip" ? look.top.color : look.top.shirt || "#f4f1ea");
     const lapel = pen(ug, pw * 0.7);
     const detail = pen(ug, pw * 0.6);
     const stripesP = look.stripes ? pen(ug, pw * 0.35, "rgba(255,255,255,0.45)") : null;
@@ -263,11 +315,12 @@
     const fxSweat = [0, 1].map(() => el("path", { fill: "#cfe6f2", stroke: "currentColor", style: `stroke-width:calc(var(--k,1)*var(--ps,1)*${pw * 0.7}px)`, opacity: 0 }, ug));
     const fxVein = pen(ug, pw * 0.9, "#c4574f");
     const fxPuff = pen(ug, pw * 0.8);
-    const nearArm = limb(ug, 3.8, pw);
+    const tote = look.bag?.kind === "tote" ? paint(ug, look.bag.color, pw * 0.9) : null;
+    const toteStrap = tote ? pen(ug, pw * 1.1, "#1c1c1c") : null;
+    const toteArt = tote ? pen(ug, pw * 0.6, "#c4574f") : null;
+    const nearArm = limb(ug, armW, pw);
     solid(nearArm, topCol);
-    const nearHand = el("g", {}, ug);
-    const nearHandP = shape(nearHand, pw * 0.9);
-    const nearHandF = pen(nearHand, pw * 0.7);
+    const nearHand = makeHand(ug, pw, look.skin || PAPER);
     const heldG = el("g", {}, ug);
     const heldKinds = {};
     function makeHeld(kind) {
@@ -296,6 +349,18 @@
         paint(h, "#2d303b", pw2).setAttribute("d", "M-6 -7 L6 -7 L6 6 L-6 6Z");
         el("path", { d: "M-5 -6 L5 -6 L5 5 L-5 5Z", fill: "#cfdbe4" }, h);
         pen(h, pw * 0.4).setAttribute("d", "M-3.4 -3.4 L3.4 -3.4 M-3.4 -1 L3.4 -1 M-3.4 1.4 L0 1.4");
+      } else if (kind === "cup") {
+        paint(h, "#f4f1ea", pw2).setAttribute("d", "M-3.2 -5 L3.2 -5 L2.4 5 L-2.4 5Z");
+        paint(h, "#8a5a3c", pw2).setAttribute("d", "M-3 -1.2 L3 -1.2 L2.8 2.2 L-2.8 2.2Z");
+        paint(h, "#1c1c1c", pw2).setAttribute("d", "M-3.8 -6.8 L3.8 -6.8 L3.4 -5 L-3.4 -5Z");
+      } else if (kind === "stamp") {
+        paint(h, "#8a5a3c", pw2).setAttribute("d", "M-1.4 -8 L1.4 -8 L1.4 -2 L-1.4 -2Z");
+        el("circle", { cx: 0, cy: -9, r: 2, fill: "#8a5a3c", stroke: "#1c1c1c", "stroke-width": 0.5 }, h);
+        paint(h, "#c4574f", pw2).setAttribute("d", "M-4.6 -2 L4.6 -2 L4.6 1 L-4.6 1Z");
+      } else if (kind === "idcard") {
+        paint(h, "#fffdf4", pw2).setAttribute("d", "M-5 -3.4 L5 -3.4 L5 3.4 L-5 3.4Z");
+        el("rect", { x: -4, y: -2.4, width: 3.2, height: 3.4, fill: "#bcd6e4", stroke: "#1c1c1c", "stroke-width": 0.3 }, h);
+        pen(h, pw * 0.4).setAttribute("d", "M0 -1.6 L3.8 -1.6 M0 0 L3.8 0 M0 1.6 L2.6 1.6");
       } else if (kind === "keys") {
         pen(h, pw * 0.8, "#8a7a3c").setAttribute("d", "M0 -4 l0 3 M-2 -1 l4 0 M-1.6 1 l0 3 M1.6 1 l0 3");
         el("circle", { cx: 0, cy: -5, r: 1.8, fill: "none", stroke: "#8a7a3c", "stroke-width": 0.6 }, h);
@@ -359,20 +424,6 @@
     };
     const self = { g, look, ug, heldKinds, pw };
     const getHandNode = (n) => n;
-    const handShape = (G, P, F, style, pos, ang) => {
-      setA(G, "transform", `translate(${f(pos[0])} ${f(pos[1])}) rotate(${f(ang)})`);
-      let pd = "M-1.8 0 a2 2.3 0 1 0 4 0 a2 2.3 0 1 0 -4 0Z", fd = "";
-      if (style === "open") {
-        pd = "M-1.6 0 a2 2.6 0 1 0 3.6 0 a2 2.6 0 1 0 -3.6 0Z";
-        fd = "M1.6 -1.6 l2.4 -1 M2.1 -0.2 l2.7 0 M1.7 1.4 l2.4 1.1";
-      } else if (style === "point") {
-        fd = "M1.4 -0.8 L6.2 -1.1";
-      } else if (style === "rest") {
-        pd = "M-1.6 0 a1.8 2.2 0 1 0 3.6 0 a1.8 2.2 0 1 0 -3.6 0Z";
-      }
-      setD(P, pd);
-      setD(F, fd);
-    };
     self.draw = (S) => {
       const E = S.expr;
       const dir = S.dir;
@@ -395,7 +446,9 @@
       for (let i = 0; i < 2; i++) {
         const k = knees ? knees[i] : joint(hip, ank[i], 24.2, 24.2, 1);
         legs[i].draw([hip, k, ank[i]], [0.3, 0.8]);
-        shoe(shoes[i], ank[i], S.pose === "walk" && S.walk ? S.walk.feet[i].pitch : 0);
+        const pitch = S.pose === "walk" && S.walk ? S.walk.feet[i].pitch : 0;
+        if (trainer) trainerD(shoes[i], ank[i], pitch);
+        else shoe(shoes[i], ank[i], pitch);
       }
       const front = S.pose === "walk" && S.walk ? S.walk.front : 0;
       const backI = 1 - front;
@@ -415,7 +468,7 @@
       const jx = Math.sin(S.x * 0 + (tr ? _clock : 0) * 41) * 0.45 * tr, jy = Math.sin(_clock * 53 + 1) * 0.3 * tr;
       const shy = 43.5 - S.shLift + S.breathe * 0.35 + jy;
       const sh = [41 + jx, shy];
-      const sw2 = look.sw ?? 7.6, hemY = look.top.kind === "jumper" || look.top.kind === "polo" ? 83 : look.top.kind === "shirt" ? 82 : 88;
+      const sw2 = look.sw ?? 7.6, hemY = look.top.kind === "jumper" || look.top.kind === "polo" ? 83 : look.top.kind === "shirt" ? 82 : look.top.kind === "hoodie" ? 85 : look.top.kind === "puffer" ? 84 : look.top.kind === "zip" ? 86 : 88;
       const wL = sw2 + 0.9 + S.breathe * 0.2, wR = sw2 - 0.1 + S.breathe * 0.2, spread = look.hem ?? 0;
       const hemL = 30.8 - spread, hemR = 50.2 + spread;
       const edgeL = (y) => lerp(sh[0] - wL, hemL, (y - sh[1]) / (hemY - sh[1]));
@@ -451,8 +504,37 @@
       } else if (kind === "shirt") {
         shd = `M${f(sh[0] - 2.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 3.4)} ${f(sh[1] - 0.8)} L${f(sh[0] + 1.4)} ${f(sh[1] + 5)}Z`;
         det = `M${f(sh[0] + 1)} ${f(sh[1] + 4)} L${f(sh[0] + 1)} ${f(hemY)}`;
+      } else if (kind === "hoodie") {
+        if (accent) {
+          const y1 = 56, y2 = 61;
+          acc = `M${f(edgeL(y1) - 0.2)} ${y1} L${f(edgeR(y1) + 0.2)} ${y1} L${f(edgeR(y2) + 0.2)} ${y2} L${f(edgeL(y2) - 0.2)} ${y2}Z`;
+        }
+        const x1 = edgeL(70) + 4.4, x2 = edgeR(70) - 4.4;
+        det = `M${f(sh[0] - 0.6)} ${f(sh[1] + 1)} l-0.4 8 M${f(sh[0] + 2.8)} ${f(sh[1] + 1)} l0.4 7.4 M${f(x1)} 69 L${f(x1 + 2.4)} 79 L${f(x2 - 2.4)} 79 L${f(x2)} 69 M${f(edgeL(hemY - 2.4) + 0.4)} ${f(hemY - 2.4)} L${f(edgeR(hemY - 2.4) - 0.4)} ${f(hemY - 2.4)}`;
+        shd = `M${f(sh[0] - 3.4)} ${f(sh[1] - 1)} Q${f(sh[0] + 0.6)} ${f(sh[1] + 5)} ${f(sh[0] + 4.4)} ${f(sh[1] - 1)}`;
+        shd = "";
+      } else if (kind === "zip") {
+        const zx = sh[0] + 2.2;
+        det = `M${f(zx)} ${f(sh[1] - 2)} L${f(zx + 0.2)} ${f(hemY)} M${f(zx + 0.2)} ${f(sh[1] + 3)} l1.2 2.4 M${f(edgeL(hemY - 2.6) + 0.4)} ${f(hemY - 2.6)} L${f(edgeR(hemY - 2.6) - 0.4)} ${f(hemY - 2.6)} M${f(edgeL(68) + 3)} 66 l1 9 M${f(edgeR(68) - 5)} 66 l1 9`;
+        shd = `M${f(sh[0] - 3.8)} ${f(sh[1] + 0.2)} L${f(sh[0] - 3.6)} ${f(sh[1] - 4.2)} Q${f(sh[0] + 0.4)} ${f(sh[1] - 5.4)} ${f(sh[0] + 4.4)} ${f(sh[1] - 4.2)} L${f(sh[0] + 4.6)} ${f(sh[1] + 0.2)}Z`;
+        lap = `M${f(zx - 0.4)} ${f(sh[1] - 4.4)} L${f(zx - 0.2)} ${f(sh[1] + 0.4)}`;
+      } else if (kind === "puffer") {
+        for (let y = 52; y < hemY - 2; y += 7.2) det += `M${f(edgeL(y) + 0.5)} ${f(y)} Q${f((edgeL(y) + edgeR(y)) / 2)} ${f(y + 1.8)} ${f(edgeR(y) - 0.5)} ${f(y)} `;
+        det += `M${f(sh[0] + 2)} ${f(sh[1] + 3)} L${f(sh[0] + 2.3)} ${f(hemY - 1)}`;
+        shd = `M${f(sh[0] - 4.6)} ${f(sh[1] + 1.4)} Q${f(sh[0] - 5.2)} ${f(sh[1] - 4.8)} ${f(sh[0] - 1.6)} ${f(sh[1] - 5.6)} L${f(sh[0] + 4.4)} ${f(sh[1] - 5.2)} Q${f(sh[0] + 6)} ${f(sh[1] - 4)} ${f(sh[0] + 5.6)} ${f(sh[1] + 1.6)}Z`;
       }
       if (accent) setD(accent, acc);
+      if (hoodP) setD(hoodP, `M${f(sh[0] - 7.2)} ${f(sh[1] + 2)} Q${f(sh[0] - 8.4)} ${f(sh[1] - 6)} ${f(sh[0] + 0.4)} ${f(sh[1] - 7.4)} Q${f(sh[0] + 8.6)} ${f(sh[1] - 6)} ${f(sh[0] + 7.6)} ${f(sh[1] + 2)}Z`);
+      if (pack) {
+        setD(pack, `M${f(sh[0] - 15)} ${f(sh[1] + 1)} Q${f(sh[0] - 15.6)} ${f(sh[1] - 1.4)} ${f(sh[0] - 12)} ${f(sh[1] - 1.6)} L${f(sh[0] - 5)} ${f(sh[1] - 0.6)} L${f(sh[0] - 4.6)} ${f(sh[1] + 27)} Q${f(sh[0] - 9)} ${f(sh[1] + 29)} ${f(sh[0] - 14)} ${f(sh[1] + 27)}Z`);
+        setD(packStrap, `M${f(sh[0] - 3)} ${f(sh[1] - 0.6)} Q${f(sh[0] + 2.4)} ${f(sh[1] + 12)} ${f(sh[0] - 1.4)} ${f(sh[1] + 24)}`);
+      }
+      if (tote) {
+        const tx0 = sh[0] + 3.4, ty0 = sh[1] + 26;
+        setD(tote, `M${f(tx0)} ${f(ty0)} L${f(tx0 + 12.6)} ${f(ty0)} L${f(tx0 + 13.4)} ${f(ty0 + 15)} L${f(tx0 - 0.8)} ${f(ty0 + 15)}Z`);
+        setD(toteStrap, `M${f(tx0 + 2.6)} ${f(ty0)} Q${f(tx0 + 0.6)} ${f(sh[1] + 8)} ${f(sh[0] + 3)} ${f(sh[1] + 1.4)} M${f(tx0 + 10)} ${f(ty0)} Q${f(tx0 + 12)} ${f(sh[1] + 12)} ${f(sh[0] + 4.6)} ${f(sh[1] + 2)}`);
+        setD(toteArt, `M${f(tx0 + 3.4)} ${f(ty0 + 6)} q2 -3.4 4 0 q2 3.4 4 0`);
+      }
       setD(shirt, shd);
       setD(lapel, lap);
       setD(detail, det);
@@ -538,8 +620,8 @@
       setD(blushP, E.blush > 0.4 ? `M${f(hc[0] + 0.4)} ${f(hc[1] + 2.4)} l1 0.4 M${f(hc[0] - 0.1)} ${f(hc[1] + 3.2)} l1 0.4 M${f(hc[0] + 3.4)} ${f(hc[1] + 2.4)} l1 0.4` : "");
       if (hat) {
         const k = look.hat.kind;
-        setD(hat, k === "hardhat" ? `M${f(hc[0] - 6.2)} ${f(hc[1] - 3.2)} Q${f(hc[0] - 6.6)} ${f(hc[1] - 9.8)} ${f(hc[0])} ${f(hc[1] - 10.4)} Q${f(hc[0] + 6.4)} ${f(hc[1] - 9.8)} ${f(hc[0] + 6)} ${f(hc[1] - 3.4)} L${f(hc[0] + 8.2)} ${f(hc[1] - 3)} L${f(hc[0] + 8)} ${f(hc[1] - 2)} L${f(hc[0] - 6.8)} ${f(hc[1] - 2.2)}Z` : `M${f(hc[0] - 5.6)} ${f(hc[1] - 3.6)} Q${f(hc[0] - 6.4)} ${f(hc[1] - 9.4)} ${f(hc[0])} ${f(hc[1] - 10.2)} Q${f(hc[0] + 6)} ${f(hc[1] - 9.8)} ${f(hc[0] + 5.8)} ${f(hc[1] - 4.2)} L${f(hc[0] + 9.4)} ${f(hc[1] - 3.4)} L${f(hc[0] + 9.2)} ${f(hc[1] - 2)} Q${f(hc[0] + 2)} ${f(hc[1] - 3)} ${f(hc[0] - 5.6)} ${f(hc[1] - 3.6)}Z`);
-        setD(hatLine, k === "hardhat" ? `M${f(hc[0])} ${f(hc[1] - 10.4)} L${f(hc[0])} ${f(hc[1] - 3)}` : "");
+        setD(hat, k === "hardhat" ? `M${f(hc[0] - 6.2)} ${f(hc[1] - 3.2)} Q${f(hc[0] - 6.6)} ${f(hc[1] - 9.8)} ${f(hc[0])} ${f(hc[1] - 10.4)} Q${f(hc[0] + 6.4)} ${f(hc[1] - 9.8)} ${f(hc[0] + 6)} ${f(hc[1] - 3.4)} L${f(hc[0] + 8.2)} ${f(hc[1] - 3)} L${f(hc[0] + 8)} ${f(hc[1] - 2)} L${f(hc[0] - 6.8)} ${f(hc[1] - 2.2)}Z` : k === "beanie" ? `M${f(hc[0] - 5.8)} ${f(hc[1] - 2.4)} Q${f(hc[0] - 6.8)} ${f(hc[1] - 9.8)} ${f(hc[0] + 0.2)} ${f(hc[1] - 10.2)} Q${f(hc[0] + 6.8)} ${f(hc[1] - 9.8)} ${f(hc[0] + 5.8)} ${f(hc[1] - 2.4)} Q${f(hc[0])} ${f(hc[1] - 1.6)} ${f(hc[0] - 5.8)} ${f(hc[1] - 2.4)}Z M${f(hc[0] - 1.6)} ${f(hc[1] - 10.4)} a1.8 1.8 0 1 1 3.6 0 a1.8 1.8 0 1 1 -3.6 0Z` : `M${f(hc[0] - 5.6)} ${f(hc[1] - 3.6)} Q${f(hc[0] - 6.4)} ${f(hc[1] - 9.4)} ${f(hc[0])} ${f(hc[1] - 10.2)} Q${f(hc[0] + 6)} ${f(hc[1] - 9.8)} ${f(hc[0] + 5.8)} ${f(hc[1] - 4.2)} L${f(hc[0] + 9.4)} ${f(hc[1] - 3.4)} L${f(hc[0] + 9.2)} ${f(hc[1] - 2)} Q${f(hc[0] + 2)} ${f(hc[1] - 3)} ${f(hc[0] - 5.6)} ${f(hc[1] - 3.6)}Z`);
+        setD(hatLine, k === "hardhat" ? `M${f(hc[0])} ${f(hc[1] - 10.4)} L${f(hc[0])} ${f(hc[1] - 3)}` : k === "beanie" ? `M${f(hc[0] - 6)} ${f(hc[1] - 4.4)} Q${f(hc[0])} ${f(hc[1] - 3.2)} ${f(hc[0] + 6)} ${f(hc[1] - 4.4)} M${f(hc[0] - 3)} ${f(hc[1] - 9.6)} l0.5 5.6 M${f(hc[0] + 1)} ${f(hc[1] - 9.8)} l0 5.6 M${f(hc[0] + 4)} ${f(hc[1] - 8.6)} l-0.5 4.6` : "");
       }
       if (headset) setD(headset, `M${f(hc[0] - 3.6)} ${f(hc[1] - 1)} Q${f(hc[0] - 4)} ${f(hc[1] - 7)} ${f(hc[0] + 2)} ${f(hc[1] - 6.6)} M${f(hc[0] - 4.2)} ${f(hc[1] + 0.6)} l0 2 M${f(hc[0] - 4.2)} ${f(hc[1] + 2.6)} Q${f(hc[0] - 1)} ${f(hc[1] + 5)} ${f(mx - 0.6)} ${f(my + 0.4)}`);
       fxSweat.forEach((d, i) => {
@@ -565,8 +647,9 @@
       const angN = Math.atan2(nt[1] - elbN[1], nt[0] - elbN[0]) * 180 / Math.PI, angF = Math.atan2(ft[1] - elbF[1], ft[0] - elbF[0]) * 180 / Math.PI;
       const hN = [nt[0] + Math.cos(angN * Math.PI / 180) * 1.2, nt[1] + Math.sin(angN * Math.PI / 180) * 1.2];
       const hF = [ft[0] + Math.cos(angF * Math.PI / 180) * 1.2, ft[1] + Math.sin(angF * Math.PI / 180) * 1.2];
-      handShape(farHand, farHandP, farHandF, S.farHand, hF, angF);
-      handShape(nearHand, nearHandP, nearHandF, S.nearHand, hN, angN);
+      const lag = (v) => v ? clamp(-v[1] * 0.16 + v[0] * 0.05, -16, 16) : 0;
+      farHand.draw(S.farHand, hF, angF + lag(S.farVel));
+      nearHand.draw(S.held && S.held !== "none" && (S.nearHand === "rest" || S.nearHand === "open") ? "hold" : S.nearHand, hN, angN + lag(S.nearVel));
       for (const k in heldKinds) heldKinds[k].setAttribute("opacity", 0);
       if (S.held && S.held !== "none") {
         const h = getHeld(S.held);
@@ -575,10 +658,10 @@
       }
       if (nt[1] < 44) {
         ug.insertBefore(nearArm.g, hg);
-        ug.insertBefore(nearHand, hg);
+        ug.insertBefore(nearHand.g, hg);
       } else {
         ug.appendChild(nearArm.g);
-        ug.appendChild(nearHand);
+        ug.appendChild(nearHand.g);
       }
       ug.appendChild(heldG);
     };
