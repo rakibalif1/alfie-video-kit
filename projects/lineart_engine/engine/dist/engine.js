@@ -226,7 +226,8 @@
     const farHand = el("g", {}, ug);
     const farHandP = shape(farHand, pw * 0.9);
     const farHandF = pen(farHand, pw * 0.7);
-    const neck = pen(ug, pw);
+    const neck = shape(ug, pw, look.skin || PAPER);
+    const collar = pen(ug, pw * 0.85);
     const body = paint(ug, topCol, pw);
     const accent = look.top.accent ? paint(ug, look.top.accent, pw * 0.7) : null;
     const shirt = shape(ug, pw * 0.7, look.top.shirt || "#f4f1ea");
@@ -415,12 +416,14 @@
       const shy = 43.5 - S.shLift + S.breathe * 0.35 + jy;
       const sh = [41 + jx, shy];
       const sw2 = look.sw ?? 7.6, hemY = look.top.kind === "jumper" || look.top.kind === "polo" ? 83 : look.top.kind === "shirt" ? 82 : 88;
-      const wL = sw2 + 0.4 + S.breathe * 0.2, wR = sw2 - 0.6 + S.breathe * 0.2, spread = look.hem ?? 0;
+      const wL = sw2 + 0.9 + S.breathe * 0.2, wR = sw2 - 0.1 + S.breathe * 0.2, spread = look.hem ?? 0;
       const hemL = 30.8 - spread, hemR = 50.2 + spread;
       const edgeL = (y) => lerp(sh[0] - wL, hemL, (y - sh[1]) / (hemY - sh[1]));
       const edgeR = (y) => lerp(sh[0] + wR, hemR, (y - sh[1]) / (hemY - sh[1]));
       setD(body, `M${f(sh[0] - wL)} ${f(sh[1] + 1)} Q${f(sh[0] - 1)} ${f(sh[1] - 2.8)} ${f(sh[0] + wR)} ${f(sh[1] + 1)} Q${f(edgeR(66) + 0.6)} ${f(66)} ${f(hemR)} ${f(hemY)} Q${f((hemL + hemR) / 2)} ${f(hemY + 1.6)} ${f(hemL)} ${f(hemY)} Q${f(edgeL(66) - 0.4)} ${f(66)} ${f(sh[0] - wL)} ${f(sh[1] + 1)}Z`);
-      setD(neck, `M${f(sh[0] - 1.8)} ${f(sh[1] - 3.2)} L${f(sh[0] - 1.8)} ${f(sh[1] + 0.6)} M${f(sh[0] + 2.6)} ${f(sh[1] - 3.2)} L${f(sh[0] + 2.6)} ${f(sh[1] + 0.8)}`);
+      const nx = sh[0] + 0.5;
+      setD(neck, `M${f(nx - 2.2)} ${f(sh[1] - 9)} Q${f(nx - 2.5)} ${f(sh[1] - 3)} ${f(nx - 3.1)} ${f(sh[1] + 1.6)} L${f(nx + 3.3)} ${f(sh[1] + 1.6)} Q${f(nx + 2.6)} ${f(sh[1] - 3)} ${f(nx + 2.3)} ${f(sh[1] - 9)}Z`);
+      setD(collar, `M${f(nx - 3.4)} ${f(sh[1] - 0.6)} Q${f(nx)} ${f(sh[1] + 2.4)} ${f(nx + 3.6)} ${f(sh[1] - 0.7)}`);
       const kind = look.top.kind;
       let det = "", lap = "", shd = "", acc = "";
       if (kind === "jumper") {
