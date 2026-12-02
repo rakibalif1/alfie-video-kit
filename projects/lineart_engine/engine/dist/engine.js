@@ -675,39 +675,88 @@
 
   // src/cast.ts
   var HOSTS = {
-    // ALIF: calm, dark short hair, glasses, dark blazer. Pronounced "Aleef", always spelled ALIF.
-    alif: { id: "alif", name: "ALIF", top: { kind: "blazer", color: "#2d303b", shirt: "#f4f1ea" }, trousers: "#35363e", shoes: "#1c1c1c", hair: { style: "short", color: "#1e1a1a" }, glasses: "round", sw: 7.4 },
-    // SAM: curly dark hair, light jumper with an orange band.
-    sam: { id: "sam", name: "SAM", top: { kind: "jumper", color: "#efe8d6", accent: "#e6853a" }, trousers: "#3c4b66", shoes: "#1c1c1c", hair: { style: "curly", color: "#2a1f1c" }, sw: 7.8 }
+    // ALIF: calm, dark short hair, glasses, dark puffer (palette a) or dark blazer (palette b), plain trainers. Pronounced "Aleef", always spelled ALIF.
+    alif: {
+      id: "alif",
+      name: "ALIF",
+      hgt: 1.03,
+      sw: 8.1,
+      hem: 1.6,
+      top: { kind: "puffer", color: "#2b3140" },
+      trousers: "#394560",
+      shoes: "#f2efe6",
+      shoeStyle: "trainer",
+      hair: { style: "short", color: "#1e1a1a" },
+      glasses: "round",
+      variants: { b: { sw: 7.3, hem: 0, top: { kind: "blazer", color: "#2d303b", shirt: "#f4f1ea" }, trousers: "#4a4d57" } }
+    },
+    // SAM: curly dark hair, light hoodie with an orange stripe, a tote bag, jeans, white trainers.
+    sam: {
+      id: "sam",
+      name: "SAM",
+      hgt: 0.96,
+      sw: 8.4,
+      hem: 1.8,
+      top: { kind: "hoodie", color: "#efe8d6", accent: "#e6853a" },
+      trousers: "#3c5a8a",
+      shoes: "#fbfaf5",
+      shoeStyle: "trainer",
+      hair: { style: "curly", color: "#2a1f1c" },
+      bag: { kind: "tote", color: "#d9c9a0" },
+      variants: { b: { top: { kind: "hoodie", color: "#a9c1a8", accent: "#e6853a" }, trousers: "#2f3a52", bag: { kind: "tote", color: "#f0d9a8" } } }
+    }
   };
   var EXTRAS = {
-    uni_admin: { id: "uni_admin", name: "ADMIN", top: { kind: "cardigan", color: "#8a7aa8", shirt: "#f4f1ea" }, trousers: "#4a4d57", hair: { style: "bun", color: "#6b6b70" }, glasses: "round", lanyard: "#4c7399", held: "folder", hem: 1 },
-    landlord: { id: "landlord", name: "LANDLORD", hgt: 1, sw: 8.6, hem: 2.2, top: { kind: "polo", color: "#8a9a62" }, trousers: "#6b5a44", hair: { style: "grey", color: "#b9b6ae" }, facial: "beard", held: "keys" },
-    council_officer: { id: "council_officer", name: "COUNCIL", top: { kind: "blazer", color: "#4c7399", shirt: "#f4f1ea" }, lower: "skirt", trousers: "#3d5875", hair: { style: "bob", color: "#3a2a22" }, lanyard: "#c4574f", held: "tablet", sw: 6.8 },
+    // SID: the fake benefits agent: sharp pinstripe suit, shades, slick hair, clipboard.
     slick_sid: { id: "slick_sid", name: "SLICK SID", sw: 7, top: { kind: "suit", color: "#4a3b66", shirt: "#f4f1ea" }, trousers: "#3a2f52", shoes: "#5a2424", hair: { style: "slick", color: "#1a1a1a" }, glasses: "shades", facial: "stache", tie: "#c4574f", pocketSquare: "#e6853a", stripes: true, held: "clipboard" },
+    // FAKE OFFICER: hi-vis vest, cap, clipboard, a scowl of authority.
+    fake_officer: { id: "fake_officer", name: "FAKE OFFICER", sw: 8.5, hem: 1.8, top: { kind: "vest", color: "#e8d23a", accent: "#e8e8dc", shirt: "#f4f1ea" }, trousers: "#33363f", shoes: "#2d303b", shoeStyle: "trainer", hair: { style: "short", color: "#3a2a22" }, hat: { kind: "cap", color: "#1c3d6b" }, facial: "stubble", held: "clipboard" },
+    // COUNCIL OFFICER: the real one: council lanyard, ID card, calm.
+    council_officer: { id: "council_officer", name: "COUNCIL", sw: 6.9, top: { kind: "blazer", color: "#4c7399", shirt: "#f4f1ea" }, lower: "skirt", trousers: "#3d5875", shoes: "#2d303b", hair: { style: "bob", color: "#3a2a22" }, lanyard: "#1f7a8c", held: "idcard", baseExpr: "neutral" },
+    // DEBT COLLECTOR: polite smile, folder, lanyard.
+    debt_collector: { id: "debt_collector", name: "COLLECTOR", hgt: 1.02, sw: 7.6, top: { kind: "blazer", color: "#55627a", shirt: "#f4f1ea" }, trousers: "#3a4050", shoes: "#3a2a22", hair: { style: "short", color: "#5a4a3a" }, tie: "#8a5a3c", lanyard: "#e0a43e", held: "folder", baseExpr: "polite" },
+    // UNI ADMIN: cardigan, bun, glasses, lanyard, rubber stamp.
+    uni_admin: { id: "uni_admin", name: "ADMIN", sw: 7.4, hem: 1, top: { kind: "cardigan", color: "#8a7aa8", shirt: "#f4f1ea" }, trousers: "#4a4d57", hair: { style: "bun", color: "#6b6b70" }, glasses: "round", lanyard: "#4c7399", held: "stamp" },
+    // DAN: the working housemate, zip-up and jeans, a mug.
+    dan: { id: "dan", name: "DAN", sw: 8, hem: 1.4, top: { kind: "zip", color: "#6f9a8e" }, trousers: "#33425e", shoes: "#e8e4da", shoeStyle: "trainer", hair: { style: "short", color: "#6b4a2c" }, facial: "stubble", held: "mug" },
+    landlord: { id: "landlord", name: "LANDLORD", sw: 8.8, hem: 2.2, top: { kind: "polo", color: "#8a9a62" }, trousers: "#6b5a44", hair: { style: "grey", color: "#b9b6ae" }, facial: "beard", held: "keys" },
     warehouse_supervisor: { id: "warehouse_supervisor", name: "SUPERVISOR", sw: 8.4, hem: 1.6, top: { kind: "vest", color: "#e0a43e", accent: "#e8e8dc", shirt: "#f4f1ea" }, trousers: "#33363f", shoes: "#4a3a2a", hair: { style: "short", color: "#3a2a22" }, hat: { kind: "hardhat", color: "#f2d24a" }, facial: "stubble", held: "clipboard" },
-    recruiter: { id: "recruiter", name: "RECRUITER", top: { kind: "shirt", color: "#5f9ea0", shirt: "#f4f1ea" }, trousers: "#33363f", hair: { style: "pony", color: "#7a4a2a" }, lanyard: "#e6853a", headset: true, held: "tablet", sw: 6.9 },
+    recruiter: { id: "recruiter", name: "RECRUITER", sw: 6.9, top: { kind: "shirt", color: "#5f9ea0", shirt: "#f4f1ea" }, trousers: "#33363f", hair: { style: "pony", color: "#7a4a2a" }, lanyard: "#e6853a", headset: true, held: "tablet" },
     // plain background folk
-    student_a: { id: "student_a", name: "", top: { kind: "jumper", color: "#c4574f" }, trousers: "#33363f", hair: { style: "short", color: "#3a2a22" } },
-    student_b: { id: "student_b", name: "", top: { kind: "jumper", color: "#4c7399" }, trousers: "#40434c", hair: { style: "bun", color: "#2a1f1c" } },
+    student_a: { id: "student_a", name: "", sw: 8.2, hem: 1.6, top: { kind: "hoodie", color: "#c4574f" }, trousers: "#3c5a8a", shoes: "#f2efe6", shoeStyle: "trainer", hair: { style: "short", color: "#3a2a22" }, bag: { kind: "backpack", color: "#33425e" } },
+    student_b: { id: "student_b", name: "", sw: 8, hem: 1.5, top: { kind: "puffer", color: "#4c7399" }, trousers: "#2f3a52", shoes: "#e8e4da", shoeStyle: "trainer", hair: { style: "bun", color: "#2a1f1c" }, hat: { kind: "beanie", color: "#e6853a" }, held: "cup" },
+    student_c: { id: "student_c", name: "", sw: 7.6, top: { kind: "zip", color: "#5b5b60" }, trousers: "#40434c", shoes: "#f2efe6", shoeStyle: "trainer", hair: { style: "curly", color: "#1e1a1a" }, bag: { kind: "tote", color: "#cfe0c8" }, held: "phone" },
     shopper: { id: "shopper", name: "", top: { kind: "coat", color: "#e0a43e" }, trousers: "#40434c", hair: { style: "bob", color: "#2a1f1c" } }
   };
-  var COATS = ["#c4574f", "#4c7399", "#8a9a62", "#e0a43e", "#7a6aa8", "#5b5b60", "#6f9a8e", "#d27a3a", "#9a5b7a"];
-  var TROUS = ["#33363f", "#40434c", "#3b4256", "#4a4d57", "#5a4a3a"];
+  var COATS = ["#c4574f", "#4c7399", "#8a9a62", "#e0a43e", "#7a6aa8", "#5b5b60", "#6f9a8e", "#d27a3a", "#9a5b7a", "#2f3a52"];
+  var JEANS = ["#3c5a8a", "#2f3a52", "#33425e", "#40434c", "#5a4a3a"];
   var HAIRS = [["short", "#3a2a22"], ["curly", "#1e1a1a"], ["bun", "#2a1f1c"], ["bob", "#6b4a2c"], ["pony", "#2a1f1c"], ["grey", "#a8a6a0"], ["short", "#6b4a2c"], ["bald", "#1e1a1a"]];
-  var KINDS = ["jumper", "coat", "shirt", "cardigan", "polo", "blazer"];
+  var KINDS = ["hoodie", "hoodie", "zip", "puffer", "puffer", "jumper", "coat"];
   function randomExtra(seed) {
     const R2 = seeded(seed + 101);
     const pick = (a) => a[Math.floor(R2(0, a.length - 1e-3))];
     const h = pick(HAIRS);
-    return { id: "bg" + seed, name: "", hgt: R2(0.9, 1.05), sw: R2(6.8, 8.2), top: { kind: pick(KINDS), color: pick(COATS), shirt: "#f4f1ea" }, trousers: pick(TROUS), hair: { style: h[0], color: h[1] }, glasses: R2() < 0.2 ? "round" : null, held: R2() < 0.25 ? pick(["phone", "mug", "folder"]) : void 0 };
+    const kind = pick(KINDS);
+    const look = { id: "bg" + seed, name: "", hgt: R2(0.92, 1.05), sw: R2(7, 8.4), hem: kind === "puffer" || kind === "hoodie" ? 1.6 : 0, top: { kind, color: pick(COATS) }, trousers: pick(JEANS), shoes: pick(["#f2efe6", "#e8e4da", "#2d303b"]), shoeStyle: "trainer", hair: { style: h[0], color: h[1] }, glasses: R2() < 0.2 ? "round" : null };
+    if (R2() < 0.22 && h[0] !== "bald") look.hat = { kind: "beanie", color: pick(COATS) };
+    const r = R2();
+    if (r < 0.28) look.bag = { kind: "backpack", color: pick(JEANS) };
+    else if (r < 0.5) look.bag = { kind: "tote", color: "#d9c9a0" };
+    if (R2() < 0.3) look.held = pick(["phone", "cup", "folder"]);
+    if (kind === "jumper") look.top.accent = void 0;
+    return look;
   }
   function resolveLook(key, override = {}) {
     const base = HOSTS[key] || EXTRAS[key];
     if (!base) throw new Error("unknown cast key: " + key + " (hosts: " + Object.keys(HOSTS) + "; extras: " + Object.keys(EXTRAS) + ")");
-    return { ...base, ...override, top: { ...base.top, ...override.top || {} }, hair: { ...base.hair, ...override.hair || {} } };
+    const v = override.variant && base.variants ? base.variants[override.variant] || {} : {};
+    const { variant, ...rest } = override;
+    const merged = { ...base, ...v, ...rest };
+    merged.top = { ...base.top, ...v.top || {}, ...rest.top || {} };
+    merged.hair = { ...base.hair, ...v.hair || {}, ...rest.hair || {} };
+    return merged;
   }
-  var TAGS = { alif: "#4c7399", sam: "#e6853a", narrator: "#8a8f98", slick_sid: "#7a3b66", landlord: "#8a9a62", council_officer: "#3d5875", uni_admin: "#8a7aa8", warehouse_supervisor: "#e0a43e", recruiter: "#5f9ea0" };
+  var TAGS = { alif: "#4c7399", sam: "#e6853a", narrator: "#8a8f98", slick_sid: "#7a3b66", landlord: "#8a9a62", council_officer: "#1f7a8c", uni_admin: "#8a7aa8", warehouse_supervisor: "#e0a43e", recruiter: "#5f9ea0", fake_officer: "#b89a12", debt_collector: "#5f6b86", dan: "#6f9a8e" };
 
   // src/acting.ts
   var EMO_FACE = {
@@ -744,11 +793,12 @@
     head: { near: [48, 30], far: [34, 32], nh: "open", fh: "open", tilt: 6, nod: 0.8 },
     chin: { near: [50, 38.5], far: [40, 62], nh: "rest", fh: "rest", tilt: 5 },
     shrug: { near: [58, 62], far: [26, 62], nh: "open", fh: "open", tilt: 8, lift: 2.6, nod: 0.4 },
-    wave: { near: [59, 33], far: [38, 74], nh: "open", fh: "rest" },
-    fist: { near: [59, 54], far: [38, 70], nh: "rest", fh: "rest", tilt: -4, lean: 2 },
+    wave: { near: [59, 33], far: [38, 74], nh: "palm", fh: "rest" },
+    fist: { near: [59, 54], far: [38, 70], nh: "fist", fh: "rest", tilt: -4, lean: 2 },
+    stop: { near: [68, 40], far: [38, 72], nh: "palm", fh: "rest", tilt: -2, nod: 0.3 },
     present: { near: [64, 61], far: [18, 61], nh: "open", fh: "open", lift: 0.6 },
     facepalm: { near: [47, 30], far: [38, 74], nh: "open", fh: "rest", tilt: 8, nod: 1.4 },
-    tremble_hold: { near: [57, 31], far: [33, 34], nh: "rest", fh: "rest", tilt: -4 }
+    tremble_hold: { near: [57, 31], far: [33, 34], nh: "fist", fh: "fist", tilt: -4 }
   };
   var REST = { alif: "clasp", sam: "down" };
   var GESTURES = {
@@ -759,6 +809,7 @@
     panic: [[-0.3, "hold"], [-0.04, "up"], [0.9, "up"], [1.3, "rest"]],
     headhold: [[-0.3, "hold"], [-0.04, "head"], [1.1, "head"], [1.5, "rest"]],
     fist: [[-0.32, "hold"], [-0.04, "fist"], [0.6, "fist"], [1, "rest"]],
+    stop: [[-0.3, "hold"], [-0.04, "stop"], [1, "stop"], [1.4, "rest"]],
     think: [[-0.4, "down"], [0, "chin"], [1, "chin"], [1.4, "rest"]],
     shrug: [[-0.34, "hold"], [-0.05, "shrug"], [0.7, "shrug"], [1.1, "rest"]],
     present: [[-0.35, "clasp"], [-0.04, "present"], [0.7, "present"], [1.1, "rest"]],
@@ -794,12 +845,13 @@
       __publicField(this, "sp", { nx: new Spring(70, 9), ny: new Spring(70, 9), fx: new Spring(70, 9), fy: new Spring(70, 9), tilt: new Spring(80, 10), lift: new Spring(90, 10), sway: new Spring(14, 5), nod: new Spring(120, 11) });
       __publicField(this, "simN", 0);
       __publicField(this, "alwaysHeld", "");
+      __publicField(this, "baseExpr", "");
       Object.assign(this, o);
       this.rest = o.rest || REST[o.key] || "down";
     }
     // ---- pure functions of (quantised) time
     exprAt(t) {
-      let cur = EXPRESSIONS.neutral;
+      let cur = EXPRESSIONS[this.baseExpr || "neutral"] || EXPRESSIONS.neutral;
       for (const sg of this.segs) {
         const w = smooth(sg.t0, sg.t0 + sg.ri, t) * (1 - smooth(sg.t1, sg.t1 + sg.ro, t)) * (sg.k ?? 1);
         if (w > 1e-3) cur = blendExpr(cur, EXPRESSIONS[sg.name] || EXPRESSIONS.neutral, w);
@@ -950,6 +1002,8 @@
         far: [this.sp.fx.x, this.sp.fy.x],
         nearHand: p.nh,
         farHand: p.fh,
+        nearVel: [this.sp.nx.v, this.sp.ny.v],
+        farVel: [this.sp.fx.v, this.sp.fy.v],
         mouth: m.shape,
         mouthOpen: m.energy,
         blink: this.blinkAt(tq),
@@ -2724,6 +2778,7 @@
     const A = new Actor({ key: c.key, fig, x: c.x, y: c.y ?? HERO_Y, dir, s: c.s ?? HERO_S, pose: c.pose || "stand", rest: c.rest });
     if (c.held) A.alwaysHeld = c.held;
     else if (look.held && !(c.key in HOSTS)) A.alwaysHeld = look.held;
+    A.baseExpr = look.baseExpr || "";
     const gt2 = gait({ kind: "walk", period: 1, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
     const moves = [];
     let cx = c.x;

@@ -13,6 +13,12 @@ const row = (keys: string[], names: string[], y: number, s: number, shape = 'A')
   });
 };
 const mode = q.get('m') || 'expr';
+if (mode === 'wardrobe') {
+  const items: any[] = [['alif', {}], ['alif', { variant: 'b' }], ['sam', {}], ['sam', { variant: 'b' }], ['slick_sid', {}], ['fake_officer', {}], ['council_officer', {}], ['debt_collector', {}], ['uni_admin', {}], ['dan', {}], ['student_a', {}], ['student_b', {}], ['student_c', {}], ['recruiter', {}]];
+  items.forEach(([k, o], i) => { const fig = createFigure(svg, resolveLook(k, o)); const poses = ['rest', 'open', 'point', 'fist', 'palm', 'hold'];
+    fig.draw({ x: 45 + (i % 7) * 135, y: i < 7 ? 255 : 510, dir: 1, s: 1.9, expr: EXPRESSIONS[i % 3 ? 'neutral' : 'happy'], tilt: 0, nod: 0, lookX: 0.5, lookY: 0, sway: 0, lean: 0, shLift: 0, breathe: 0, trem: 0, near: [58, 56], far: [38, 74], nearHand: poses[i % 6], farHand: poses[(i + 2) % 6], mouth: 'A', mouthOpen: 0.5, blink: 1, pose: 'stand', held: '', heldRot: 0 } as FigState); });
+  (window as any).READY = true;
+} else
 if (mode === 'zoom') {
   const names = Object.keys(EXPRESSIONS);
   names.forEach((n, i) => { const fig = createFigure(svg, resolveLook(i % 2 ? 'sam' : 'alif'));

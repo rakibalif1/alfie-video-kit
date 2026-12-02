@@ -34,11 +34,12 @@ export const POSES: Record<string, PoseDef> = {
   head: { near: [48, 30], far: [34, 32], nh: 'open', fh: 'open', tilt: 6, nod: 0.8 },
   chin: { near: [50, 38.5], far: [40, 62], nh: 'rest', fh: 'rest', tilt: 5 },
   shrug: { near: [58, 62], far: [26, 62], nh: 'open', fh: 'open', tilt: 8, lift: 2.6, nod: 0.4 },
-  wave: { near: [59, 33], far: [38, 74], nh: 'open', fh: 'rest' },
-  fist: { near: [59, 54], far: [38, 70], nh: 'rest', fh: 'rest', tilt: -4, lean: 2 },
+  wave: { near: [59, 33], far: [38, 74], nh: 'palm', fh: 'rest' },
+  fist: { near: [59, 54], far: [38, 70], nh: 'fist', fh: 'rest', tilt: -4, lean: 2 },
+  stop: { near: [68, 40], far: [38, 72], nh: 'palm', fh: 'rest', tilt: -2, nod: 0.3 },
   present: { near: [64, 61], far: [18, 61], nh: 'open', fh: 'open', lift: 0.6 },
   facepalm: { near: [47, 30], far: [38, 74], nh: 'open', fh: 'rest', tilt: 8, nod: 1.4 },
-  tremble_hold: { near: [57, 31], far: [33, 34], nh: 'rest', fh: 'rest', tilt: -4 },
+  tremble_hold: { near: [57, 31], far: [33, 34], nh: 'fist', fh: 'fist', tilt: -4 },
 };
 export const REST: Record<string, string> = { alif: 'clasp', sam: 'down' };
 
@@ -51,6 +52,7 @@ const GESTURES: Record<string, Array<[number, string]>> = {
   panic: [[-0.3, 'hold'], [-0.04, 'up'], [0.9, 'up'], [1.3, 'rest']],
   headhold: [[-0.3, 'hold'], [-0.04, 'head'], [1.1, 'head'], [1.5, 'rest']],
   fist: [[-0.32, 'hold'], [-0.04, 'fist'], [0.6, 'fist'], [1.0, 'rest']],
+  stop: [[-0.3, 'hold'], [-0.04, 'stop'], [1.0, 'stop'], [1.4, 'rest']],
   think: [[-0.4, 'down'], [0, 'chin'], [1.0, 'chin'], [1.4, 'rest']],
   shrug: [[-0.34, 'hold'], [-0.05, 'shrug'], [0.7, 'shrug'], [1.1, 'rest']],
   present: [[-0.35, 'clasp'], [-0.04, 'present'], [0.7, 'present'], [1.1, 'rest']],
@@ -73,12 +75,12 @@ export class Actor {
   segs: Seg[] = []; pulses: number[] = []; nods: number[] = []; pkeys: PKey[] = []; blinks: number[] = []; glances: Array<[number, number, number, number]> = [];
   speakLines: Line[] = []; rest: string; held = ''; heldAt: Array<[number, string]> = []; trembleSpans: Array<[number, number]> = [];
   sp = { nx: new Spring(70, 9), ny: new Spring(70, 9), fx: new Spring(70, 9), fy: new Spring(70, 9), tilt: new Spring(80, 10), lift: new Spring(90, 10), sway: new Spring(14, 5), nod: new Spring(120, 11) };
-  simN = 0; alwaysHeld = '';
+  simN = 0; alwaysHeld = ''; baseExpr = '';
   constructor(o: any) { Object.assign(this, o); this.rest = o.rest || REST[o.key] || 'down'; }
 
   // ---- pure functions of (quantised) time
   exprAt(t: number): Expr {
-    let cur = EXPRESSIONS.neutral;
+    let cur = EXPRESSIONS[this.baseExpr || 'neutral'] || EXPRESSIONS.neutral;
     for (const sg of this.segs) {
       const w = smooth(sg.t0, sg.t0 + sg.ri, t) * (1 - smooth(sg.t1, sg.t1 + sg.ro, t)) * (sg.k ?? 1);
       if (w > 0.001) cur = blendExpr(cur, EXPRESSIONS[sg.name] || EXPRESSIONS.neutral, w);
@@ -156,6 +158,7 @@ export class Actor {
       ...base, expr: e, tilt: this.sp.tilt.x, nod: this.sp.nod.x * 0.5 + bob, lookX: lx, lookY: ly,
       sway: this.sp.sway.x, lean: p.lean, shLift: this.sp.lift.x, breathe, trem,
       near: [this.sp.nx.x + tw, this.sp.ny.x], far: [this.sp.fx.x, this.sp.fy.x], nearHand: p.nh, farHand: p.fh,
+      nearVel: [this.sp.nx.v, this.sp.ny.v], farVel: [this.sp.fx.v, this.sp.fy.v],
       mouth: m.shape, mouthOpen: m.energy, blink: this.blinkAt(tq),
       pose: this.pose, held: this.heldAt_(tq), heldRot: (this.heldAt_(tq) === 'letter' ? 8 + Math.sin(tq * 34) * 6 * trem : 0),
     };

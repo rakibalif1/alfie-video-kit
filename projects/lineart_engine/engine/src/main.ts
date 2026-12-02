@@ -33,6 +33,7 @@ castSpec.forEach((c, i) => {
   const dir: 1 | -1 = c.flip !== undefined ? (c.flip ? -1 : 1) : nearest ? (nearest.x >= c.x ? 1 : -1) : 1;
   const A = new Actor({ key: c.key, fig, x: c.x, y: c.y ?? HERO_Y, dir, s: c.s ?? HERO_S, pose: c.pose || 'stand', rest: c.rest });
   if (c.held) A.alwaysHeld = c.held; else if (look.held && !(c.key in HOSTS)) A.alwaysHeld = look.held;
+  A.baseExpr = look.baseExpr || '';
   const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
   // enter / moves -> list of {t0,t1,x0,x1}
   const moves: any[] = []; let cx = c.x;
