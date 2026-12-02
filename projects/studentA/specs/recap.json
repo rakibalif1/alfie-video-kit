@@ -1,0 +1,252 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "crowd": "light",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "pose": "sit",
+   "held": "letter",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 600,
+   "pose": "sit"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 98
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 98,
+    "text": "certificate"
+   },
+   "shot": "close",
+   "on": {
+    "x": 330,
+    "y": 330,
+    "z": 3
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 98,
+    "text": "Sid is blocked"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 99,
+    "text": "Four moves"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 100,
+    "text": "Two"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 101,
+    "text": "Three"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 102,
+    "text": "Four"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 103,
+    "text": "Rules change"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 104
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 105
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 99,
+    "text": "Four moves"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 101,
+    "text": "Three"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 103,
+    "text": "Rules change"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 104,
+    "text": "electricity meter"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 99,
+    "text": "Four moves"
+   },
+   "type": "list",
+   "style": "stack",
+   "x": 780,
+   "y": 150,
+   "size": 17,
+   "w": 400,
+   "items": [
+    {
+     "text": "1. Council tax: certificate, apply",
+     "mark": "tick",
+     "at": {
+      "line": 99,
+      "text": "get the certificate"
+     }
+    },
+    {
+     "text": "2. Hi-vis: ID, paper, no cash",
+     "mark": "tick",
+     "at": {
+      "line": 100,
+      "text": "Hi-vis"
+     }
+    },
+    {
+     "text": "3. Collector: door shut, writing, free advice",
+     "mark": "tick",
+     "at": {
+      "line": 101,
+      "text": "door shut"
+     }
+    },
+    {
+     "text": "4. Benefit agent: no fee, report it",
+     "mark": "tick",
+     "at": {
+      "line": 102,
+      "text": "no fee"
+     }
+    }
+   ],
+   "until": {
+    "line": 103,
+    "text": "Rules change"
+   }
+  },
+  {
+   "at": {
+    "line": 103,
+    "text": "Rules change"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 100,
+   "w": 380,
+   "size": 20,
+   "text": "Rules change: check GOV.UK, your council, your university",
+   "until": {
+    "line": 105
+   }
+  },
+  {
+   "at": {
+    "line": 103,
+    "text": "GOV.UK"
+   },
+   "type": "tag",
+   "x": 780,
+   "y": 200,
+   "text": "Check GOV.UK",
+   "color": "#ffd9d4",
+   "until": {
+    "line": 105
+   }
+  },
+  {
+   "at": {
+    "line": 104,
+    "text": "electricity meter"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Final boss: the electricity meter",
+   "until": {
+    "line": 105
+   }
+  },
+  {
+   "at": {
+    "line": 105,
+    "text": "Next time"
+   },
+   "type": "banner",
+   "x": 480,
+   "y": 80,
+   "text": "Next: student work hours + finding a career job",
+   "until": "end"
+  }
+ ]
+}

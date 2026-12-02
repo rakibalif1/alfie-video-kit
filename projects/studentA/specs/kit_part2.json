@@ -1,0 +1,359 @@
+{
+ "location": "supermarket",
+ "tod": "day",
+ "crowd": "light",
+ "gags": [
+  "onion_trolley",
+  "reduced_sticker",
+  "wet_floor"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 360,
+   "held": "letter",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 92
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 92,
+    "text": "£180"
+   },
+   "shot": "close",
+   "on": {
+    "x": 360,
+    "y": 330,
+    "z": 3.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 92,
+    "text": "live TV"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 92,
+    "text": "£1,000"
+   },
+   "shot": "close",
+   "on": {
+    "x": 640,
+    "y": 150,
+    "z": 3.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 93
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 94
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 95,
+    "text": "Six"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 95,
+    "text": "£1,000"
+   },
+   "shot": "close",
+   "on": {
+    "x": 640,
+    "y": 150,
+    "z": 3.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 95,
+    "text": "textbooks"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "Seven"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "£154.34"
+   },
+   "shot": "close",
+   "on": {
+    "x": 640,
+    "y": 150,
+    "z": 3.2
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "About £27"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 97
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 92,
+    "text": "Five"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 93,
+    "text": "YouTube"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 94,
+    "text": "Check the official"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 95,
+    "text": "Six"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "Seven"
+   },
+   "who": "alif",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 97,
+    "text": "fewer tears"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 92,
+    "text": "Five"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 300,
+   "size": 20,
+   "text": "5. TV licence",
+   "sub": "£180",
+   "until": {
+    "line": 93
+   }
+  },
+  {
+   "at": {
+    "line": 92,
+    "text": "£180"
+   },
+   "type": "number",
+   "x": 160,
+   "y": 100,
+   "prefix": "£",
+   "from": 0,
+   "to": 180,
+   "size": 70,
+   "label": "a year",
+   "until": {
+    "line": 93
+   }
+  },
+  {
+   "at": {
+    "line": 92,
+    "text": "fine"
+   },
+   "type": "stamp",
+   "x": 790,
+   "y": 190,
+   "text": "FINE UP TO £1,000",
+   "size": 24,
+   "color": "#c4574f",
+   "until": {
+    "line": 93
+   }
+  },
+  {
+   "at": {
+    "line": 93,
+    "text": "YouTube"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 100,
+   "text": "Summons energy",
+   "until": {
+    "line": 94
+   }
+  },
+  {
+   "at": {
+    "line": 94,
+    "text": "On-demand"
+   },
+   "type": "tag",
+   "x": 790,
+   "y": 110,
+   "text": "On-demand only: outside the rule (check)",
+   "until": {
+    "line": 95
+   }
+  },
+  {
+   "at": {
+    "line": 95,
+    "text": "Six"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 300,
+   "size": 20,
+   "text": "6. Hardship funds",
+   "sub": "ask student advice",
+   "until": {
+    "line": 96
+   }
+  },
+  {
+   "at": {
+    "line": 95,
+    "text": "textbooks"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 110,
+   "text": "Do not sell the textbooks",
+   "until": {
+    "line": 96
+   }
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "Seven"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 300,
+   "size": 20,
+   "text": "7. Aldi or Lidl",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "Aldi was"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 170,
+   "w": 330,
+   "size": 15,
+   "text": "Aldi £154.34 vs Tesco Clubcard £181.77 (Which?, Oct 2026)",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 96,
+    "text": "About £27"
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 110,
+   "text": "-£27",
+   "size": 44,
+   "color": "#2f8f55",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 97,
+    "text": "fewer tears"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Same rice. Fewer tears.",
+   "until": "end"
+  }
+ ]
+}

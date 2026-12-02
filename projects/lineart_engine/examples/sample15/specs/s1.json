@@ -103,6 +103,98 @@
    "y": 85,
    "text": "Ask your university for a council tax letter",
    "until": "end"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "nine hundred"
+   },
+   "type": "price",
+   "x": 790,
+   "y": 330,
+   "text": "\u00a3900",
+   "strikeAt": {
+    "line": 2,
+    "text": "exempt"
+   },
+   "until": {
+    "line": 2,
+    "text": "Ask"
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "exempt",
+    "offset": -0.2
+   },
+   "type": "meme",
+   "x": 480,
+   "y": 160,
+   "text": "STUDENTS: USUALLY EXEMPT",
+   "on": "alif",
+   "until": {
+    "line": 2,
+    "text": "Ask"
+   }
+  }
+ ],
+ "pace": "fast",
+ "camera": [
+  {
+   "at": 0,
+   "shot": "wide",
+   "move": "push"
+  },
+  {
+   "at": 2.2,
+   "shot": "medium",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 1,
+    "word": 0
+   },
+   "shot": "close",
+   "on": "sam",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "nine hundred"
+   },
+   "punch": 0.2
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "pounds",
+    "offset": 0.15
+   },
+   "freeze": 0.7,
+   "caption": "NINE HUNDRED?!",
+   "on": "sam",
+   "scratch": true
+  },
+  {
+   "at": {
+    "line": 2,
+    "word": 0
+   },
+   "shot": "medium",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "Ask your university"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
   }
  ]
 }

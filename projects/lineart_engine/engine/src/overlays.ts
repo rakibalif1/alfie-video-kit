@@ -134,6 +134,75 @@ function build(b: Beat): Item {
     const gb = el('path', { d: path(GB), fill: '#e8dfc4', stroke: INK, 'stroke-width': 1.6, 'stroke-linejoin': 'round' }, g); const ie = el('path', { d: path(IE), fill: '#dfe8cf', stroke: INK, 'stroke-width': 1.2, 'stroke-linejoin': 'round' }, g); const r1 = drawn(gb), r2 = drawn(ie);
     const pins = (b.pins || []).map((p: any, i: number) => { const [lat, lon] = p.city ? CITIES[p.city] : [p.lat, p.lon]; const [px, py] = proj(lat, lon, k); const pg = el('g', { opacity: 0 }, g); el('circle', { cx: px, cy: py, r: 5, fill: p.color || '#c4574f', stroke: INK, 'stroke-width': 1.2 }, pg); if (p.label) text(pg, p.label, px + 9, py + 4, p.size ?? 14, INK, 'start'); if (p.q) text(pg, '?', px - 1, py + 5, 18, '#d4552b'); return { pg, t: p.t ?? b.t + 0.9 + i * 0.6 }; });
     at(X, Y, w, h); upd = (t) => { r1(easeOut(prog(t, b.t + 0.1, 1.0))); r2(easeOut(prog(t, b.t + 0.3, 0.8))); pins.forEach((p: any) => { const u = prog(t, p.t, 0.3); p.pg.setAttribute('opacity', f(u > 0 ? 1 : 0)); p.pg.setAttribute('transform', `translate(0 ${f((1 - backOut(u)) * -20)})`); }); };
+  } else if (T === 'meme') {
+    // bold meme-style ink caption (cream fill, thick ink outline) + a hand-drawn arrow that tracks a cast member (on) or a point (x2,y2)
+    const size = b.size ?? 34; const lines = wrapText((b.text || '').toUpperCase() === b.text ? b.text : b.text, b.wrap ?? 18); const w = Math.max(...lines.map((l) => tw(l, size))) + 24, h = lines.length * size * 1.05 + 12;
+    lines.forEach((l, i) => { text(inner, l, 0, -h / 2 + size * 0.88 + i * size * 1.05 + 4, size, '#fffbec', 'middle', { stroke: INK, 'stroke-width': size * 0.22, 'paint-order': 'stroke', 'stroke-linejoin': 'round', 'letter-spacing': size * 0.03 }); });
+    const shaft = el('path', { fill: 'none', stroke: INK, 'stroke-width': 3.4, 'stroke-linecap': 'round' }, wrap); const head = el('path', { fill: 'none', stroke: INK, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, wrap);
+    at(X, Y, w, h); wrapPos = true;
+    upd = (t) => {
+      const u = backOut(prog(t, b.t, 0.3)); setT(inner, 0, 0, (b.rot ?? -2) + (1 - u) * -6, 0.6 + 0.4 * u);
+      const ox = X + ((item as any).dx || 0), oy = Y + ((item as any).dy || 0); let tx = b.x2 ?? X, ty = b.y2 ?? Y + 100;
+      if (b.on && (window as any).__screenOf) { const p = (window as any).__screenOf(b.on, t); if (p) { tx = p[0]; ty = p[1]; } }
+      const sx = ox + clamp(tx - ox, -w * 0.3, w * 0.3) - ox, sy = h / 2 + 4, ex = tx - ox, ey = ty - oy - (b.gap ?? 30);
+      const cx = (sx + ex) / 2 + (b.bend ?? 28), cy = (sy + ey) / 2;
+      const vis = prog(t, b.t + 0.25, 0.4); const px = (a: number) => sx + (ex - sx) * a;
+      const ex2 = lerp(sx, ex, easeOut(vis)), ey2 = lerp(sy, ey, easeOut(vis));
+      shaft.setAttribute('d', `M${f(sx)} ${f(sy)} Q${f(lerp(sx, cx, easeOut(vis)))} ${f(lerp(sy, cy, easeOut(vis)))} ${f(ex2)} ${f(ey2)}`);
+      const ang = Math.atan2(ey2 - lerp(sy, cy, easeOut(vis)), ex2 - lerp(sx, cx, easeOut(vis)));
+      head.setAttribute('d', vis > 0.8 ? `M${f(ex2 - 13 * Math.cos(ang - 0.5))} ${f(ey2 - 13 * Math.sin(ang - 0.5))} L${f(ex2)} ${f(ey2)} L${f(ex2 - 13 * Math.cos(ang + 0.5))} ${f(ey2 - 13 * Math.sin(ang + 0.5))}` : '');
+    };
+  } else if (T === 'price') {
+    // price tag with a hole and string; a number pop; optional red strike-through (strikeAt)
+    const size = b.size ?? 40, w = tw(b.text, size) + 60, h = size * 1.7;
+    el('path', { d: `M${-w / 2 + 26} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2} ${h / 2} L${-w / 2 + 26} ${h / 2} L${-w / 2} 0Z`, fill: b.color || '#fff1a8', stroke: INK, 'stroke-width': 1.8, 'stroke-linejoin': 'round' }, inner);
+    el('circle', { cx: -w / 2 + 24, cy: 0, r: 5, fill: '#fdfcf8', stroke: INK, 'stroke-width': 1.4 }, inner); pen(inner, 1.6).setAttribute('d', `M${-w / 2 + 24} 0 Q${-w / 2 - 14} -26 ${-w / 2 - 34} -30`);
+    text(inner, b.text, 14, size * 0.34, size, b.textColor || INK);
+    const s1 = el('path', { d: `M${-w / 2 + 40} ${h / 2 - 6} L${w / 2 - 8} ${-h / 2 + 6}`, fill: 'none', stroke: '#c4574f', 'stroke-width': 6, 'stroke-linecap': 'round' }, inner); const s2 = el('path', { d: `M${-w / 2 + 40} ${-h / 2 + 6} L${w / 2 - 8} ${h / 2 - 6}`, fill: 'none', stroke: '#c4574f', 'stroke-width': 6, 'stroke-linecap': 'round' }, inner);
+    const r1 = drawn(s1), r2 = drawn(s2); at(X, Y, w + 40, h + 20);
+    upd = (t) => { const u = backOut(prog(t, b.t, 0.35)); setT(inner, 0, 0, (b.rot ?? -6) + (1 - u) * 10, 0.5 + 0.5 * u); const sk = b.strike || b.strikeAt !== undefined; if (sk) { const t0 = b.strikeAt ?? b.t + 1.3; r1(easeOut(prog(t, t0, 0.18))); r2(easeOut(prog(t, t0 + 0.14, 0.18))); } else { r1(0); r2(0); } };
+  } else if (T === 'clapper') {
+    const w = b.w ?? 230, h = b.h ?? 150; el('path', { d: wob(w, h, seed, 1), fill: '#2d303b', stroke: INK, 'stroke-width': 2 }, inner);
+    text(inner, b.line1 || 'TAKE 1:', 0, -4, 20, '#fffbec'); text(inner, b.text || '', 0, 40, b.size ?? 36, '#e0a43e');
+    const stick = el('g', {}, inner); el('path', { d: `M${-w / 2} ${-h / 2 - 28} L${w / 2} ${-h / 2 - 28} L${w / 2} ${-h / 2 - 4} L${-w / 2} ${-h / 2 - 4}Z`, fill: '#fffbec', stroke: INK, 'stroke-width': 2 }, stick);
+    for (let i = 0; i < 6; i++) el('path', { d: `M${-w / 2 + i * w / 6} ${-h / 2 - 28} l${w / 12} 0 l-${w / 24} 24 l-${w / 12} 0Z`, fill: INK }, stick);
+    at(X, Y - 12, w, h + 40); upd = (t) => { const u = prog(t, b.t + 0.3, 0.14); const open = (1 - backOut(u, 2.2)) * -24; stick.setAttribute('transform', `rotate(${f(open)} ${-w / 2} ${-h / 2 - 4})`); setT(inner, 0, 0, b.rot ?? -4, 1); };
+  } else if (T === 'house') {
+    // doll's-house cross-section with little faces; rooms light up one by one; badges: "NOT COUNTED" / BILL
+    const w = b.w ?? 330, h = b.h ?? 250; const rooms: any[] = b.rooms || []; const rw = w / 2, rh = (h - 50) / 2;
+    el('path', { d: `M${-w / 2 - 14} ${-h / 2 + 50} L0 ${-h / 2} L${w / 2 + 14} ${-h / 2 + 50}Z`, fill: '#c4574f', stroke: INK, 'stroke-width': 2, 'stroke-linejoin': 'round' }, inner);
+    const rs = rooms.slice(0, 4).map((rm, i) => { const g = el('g', {}, inner); const cx = -w / 2 + (i % 2) * rw + rw / 2, cy = -h / 2 + 50 + Math.floor(i / 2) * rh + rh / 2; const lit = el('rect', { x: cx - rw / 2, y: cy - rh / 2, width: rw, height: rh, fill: '#fff1a8', opacity: 0 }, g); el('rect', { x: cx - rw / 2, y: cy - rh / 2, width: rw, height: rh, fill: 'none', stroke: INK, 'stroke-width': 2 }, g);
+      text(g, rm.name || '', cx, cy - rh / 2 + 15, 13); const fy = cy + 6; el('circle', { cx, cy: fy, r: 15, fill: '#fffdf4', stroke: INK, 'stroke-width': 1.5 }, g); el('circle', { cx: cx - 5, cy: fy - 3, r: 1.8, fill: INK }, g); el('circle', { cx: cx + 5, cy: fy - 3, r: 1.8, fill: INK }, g); pen(g, 1.4).setAttribute('d', `M${cx - 5} ${fy + 5} q5 ${rm.face === 'worried' ? -3 : 4} 10 0`); if (rm.hair) pen(g, 2.4).setAttribute('d', `M${cx - 13} ${fy - 8} q13 -16 26 0`);
+      let bd: any = null; if (rm.badge) { bd = el('g', { opacity: 0 }, g); if (rm.badge === 'BILL') { el('path', { d: `M${cx + 14} ${fy - 8} l22 0 l0 28 l-22 0Z`, fill: '#fffdf4', stroke: INK, 'stroke-width': 1.2 }, bd); text(bd, '£', cx + 25, fy + 12, 17, '#c4574f'); } else { el('path', { d: wob(78, 20, 5 + i, 1), fill: '#cfe8c6', stroke: '#2f8f55', 'stroke-width': 1.6, transform: `translate(${cx} ${cy + rh / 2 - 14})` }, bd); text(bd, rm.badge, cx, cy + rh / 2 - 9, 11, '#2f8f55'); } }
+      return { lit, bd, t: rm.t ?? b.t + 0.4 + i * 0.8, bt: rm.badgeAt ?? (rm.t ?? b.t + 0.4 + i * 0.8) + 1.0 }; });
+    at(X, Y, w + 28, h); upd = (t) => rs.forEach((r) => { r.lit.setAttribute('opacity', f(0.7 * prog(t, r.t, 0.3))); if (r.bd) r.bd.setAttribute('opacity', f(prog(t, r.bt, 0.25))); });
+  } else if (T === 'videocall') {
+    const w = b.w ?? 300, h = b.h ?? 190; el('path', { d: `M${-w / 2 - 20} ${h / 2 + 6} L${w / 2 + 20} ${h / 2 + 6} L${w / 2 + 6} ${h / 2 + 18} L${-w / 2 - 6} ${h / 2 + 18}Z`, fill: '#c9ccd2', stroke: INK, 'stroke-width': 2 }, inner); el('path', { d: wob(w, h, seed, 1), fill: '#e8f0f6', stroke: INK, 'stroke-width': 3 }, inner);
+    const fy = -6; el('circle', { cx: 0, cy: fy, r: 38, fill: '#fffdf4', stroke: INK, 'stroke-width': 2 }, inner); el('path', { d: `M-38 ${fy - 8} Q-30 ${fy - 46} 0 ${fy - 46} Q30 ${fy - 46} 38 ${fy - 8} Q20 ${fy - 24} 0 ${fy - 22} Q-20 ${fy - 24} -38 ${fy - 8}Z`, fill: b.hair || '#6b6b70', stroke: INK, 'stroke-width': 1.5 }, inner); el('circle', { cx: -14, cy: fy - 2, r: 3, fill: INK }, inner); el('circle', { cx: 14, cy: fy - 2, r: 3, fill: INK }, inner);
+    pen(inner, 1.6).setAttribute('d', `M-24 ${fy - 2} a9 9 0 1 0 0.1 0 M6 ${fy - 2} a9 9 0 1 0 0.1 0`); const mo = el('path', { fill: '#5a2424', stroke: INK, 'stroke-width': 1.4 }, inner);
+    el('rect', { x: -w / 2 + 8, y: h / 2 - 28, width: 100, height: 20, rx: 4, fill: '#fffbec', stroke: INK, 'stroke-width': 1 }, inner); text(inner, b.name || 'UNI ADMIN', -w / 2 + 58, h / 2 - 14, 12); el('circle', { cx: w / 2 - 22, cy: h / 2 - 18, r: 9, fill: '#c4574f', stroke: INK, 'stroke-width': 1 }, inner);
+    at(X, Y, w + 40, h + 30); upd = (t) => { const on = t >= b.t + 0.3 && t < (b.talkUntil ?? b.until); const o = on ? 3 + Math.abs(Math.sin(t * 13)) * 7 : 1; mo.setAttribute('d', `M-8 ${fy + 16} Q0 ${fy + 16 + o} 8 ${fy + 16} Q0 ${fy + 14} -8 ${fy + 16}Z`); setT(inner, 0, Math.sin(t * 1.2) * 1.2, 0, 1); };
+  } else if (T === 'throw') {
+    // an object flies from (x,y) to (x2,y2) in an arc with spin (clipboard / letter / crisp)
+    isText = false; const g = inner; const it = b.item || 'clipboard';
+    if (it === 'clipboard') { el('path', { d: 'M-16 -22 L16 -22 L16 22 L-16 22Z', fill: '#c9a77c', stroke: INK, 'stroke-width': 2 }, g); el('path', { d: 'M-12 -17 L12 -17 L12 18 L-12 18Z', fill: '#fffdf4', stroke: INK, 'stroke-width': 1 }, g); pen(g, 1).setAttribute('d', 'M-8 -9 l16 0 M-8 -3 l16 0 M-8 3 l16 0'); }
+    else if (it === 'letter') { el('path', { d: 'M-20 -13 L20 -13 L20 13 L-20 13Z', fill: '#fffdf4', stroke: INK, 'stroke-width': 1.6 }, g); pen(g, 1.4).setAttribute('d', 'M-20 -13 L0 3 L20 -13'); }
+    else { el('path', { d: 'M-12 -5 q6 -8 12 -4 q6 -4 12 4 l-2 14 q-10 4 -20 0Z', fill: '#e0a43e', stroke: INK, 'stroke-width': 1.6 }, g); }
+    const x2 = b.x2 ?? X + 200, y2 = b.y2 ?? Y + 60, dur = b.dur ?? 0.7; at(X, Y, 1, 1); wrapPos = false; rect = [-99, -99, -99, -99];
+    upd = (t) => { const u = prog(t, b.t, dur); const x = lerp(X, x2, u), y = lerp(Y, y2, u) - Math.sin(u * Math.PI) * (b.arc ?? 90); g.setAttribute('transform', `translate(${f(x)} ${f(y)}) rotate(${f(u * (b.spin ?? 540))}) scale(${f(b.scale ?? 1)})`); g.setAttribute('opacity', f(u > 0 ? 1 : 0)); };
+  } else if (T === 'calendar') {
+    // desk calendar: the top page flips to the next one on every step ({month, n} items)
+    const items: any[] = b.items || [{ month: 'DEC', n: 1 }]; const w = b.w ?? 190, h = b.h ?? 210; paper(inner, w + 16, h + 20, seed, '#f4efe0'); for (let i = 0; i < 5; i++) el('circle', { cx: -w / 2 + 20 + i * (w - 40) / 4, cy: -h / 2 - 4, r: 4, fill: '#fdfcf8', stroke: INK, 'stroke-width': 1.5 }, inner);
+    const pages = items.map((it, i) => { const g = el('g', {}, inner); g.setAttribute('data-i', String(i)); el('rect', { x: -w / 2, y: -h / 2 + 8, width: w, height: 40, fill: '#c4574f', stroke: INK, 'stroke-width': 1.5 }, g); text(g, it.month, 0, -h / 2 + 38, 26, '#fffbec'); el('rect', { x: -w / 2, y: -h / 2 + 48, width: w, height: h - 56, fill: '#fffdf4', stroke: INK, 'stroke-width': 1.5 }, g); text(g, String(it.n), 0, 28, 84, INK); if (it.note) text(g, it.note, 0, h / 2 - 8, 15, '#d4552b'); return g; });
+    for (let i = pages.length - 1; i >= 0; i--) inner.appendChild(pages[i]);
+    at(X, Y, w + 24, h + 40); upd = (t) => pages.forEach((g, i) => { const ft = (items[i].t ?? b.t + 1.0 + i * (b.step ?? 1.0)); const u = i < pages.length - 1 ? prog(t, ft, 0.28) : 0; g.setAttribute('opacity', f(u >= 1 ? 0 : 1)); g.setAttribute('transform', `translate(0 ${f(-h / 2 + 8)}) rotate(${f(-u * 18)}) scale(1 ${f(1 - u * 0.9)}) translate(0 ${f(h / 2 - 8)})`); });
+  } else if (T === 'grin') {
+    // Sid's grin icon that grows with every text
+    const r = 40; el('circle', { r, fill: '#fffdf4', stroke: INK, 'stroke-width': 2.4 }, inner); el('path', { d: `M${-r + 4} -10 Q-34 ${-r - 6} 0 ${-r + 2} Q34 ${-r - 6} ${r - 4} -10 Q20 -26 0 -24 Q-20 -26 ${-r + 4} -10Z`, fill: '#1a1a1a' }, inner);
+    el('path', { d: 'M-26 -6 L-4 -6 L-6 8 L-24 8Z M4 -6 L26 -6 L24 8 L6 8Z', fill: 'rgba(20,20,20,0.9)', stroke: INK, 'stroke-width': 1.5 }, inner); pen(inner, 1.6).setAttribute('d', 'M-4 0 L4 0'); el('path', { d: 'M-22 18 Q0 38 22 14 L18 16 Q0 26 -18 16Z', fill: '#fff', stroke: INK, 'stroke-width': 2, 'stroke-linejoin': 'round' }, inner); pen(inner, 1).setAttribute('d', 'M-12 22 l2 -4 M-4 24 l1 -5 M4 23 l-1 -5 M12 21 l-2 -5');
+    const st: Array<[number, number]> = (b.steps || [{ t: b.t, s: 0.5 }, { t: b.t + 6, s: 1.7 }]).map((q: any) => [q.t, q.s]); at(X, Y, r * 2.4, r * 2.4);
+    upd = (t) => { let s2 = st[0][1]; for (let i = 1; i < st.length; i++) { if (t >= st[i][0]) s2 = st[i][1]; else if (t > st[i - 1][0]) { s2 = lerp(st[i - 1][1], st[i][1], backOut((t - st[i - 1][0]) / Math.max(0.01, st[i][0] - st[i - 1][0]), 1.2)); break; } else break; } setT(inner, 0, 0, Math.sin(t * 2) * 3, s2); };
+  } else if (T === 'sfx') { isText = false; rect = [-99, -99, -99, -99]; wrapPos = false;
   } else { console.warn('unknown beat type', T); }
 
   const item: Item = { b, wrap, rect, text: isText, update: upd, t0: b.t, t1: b.until };
@@ -154,13 +223,21 @@ export function layout(items: Item[], warn: (s: string) => void, faces: (t: numb
     const others = placed.filter((o) => o.t0 < it.t1 && it.t0 < o.t1 && (it.b.type === 'stamp' || it.b.type === 'tick' || it.b.type === 'cross' ? true : o.text && it.text));
     const inflate = it.b.type === 'stamp' ? Math.max(w, h) * 0.2 : 0;
     const bad = (rc0: number[]) => { const rc = [rc0[0] - inflate, rc0[1] - inflate, rc0[2] + inflate, rc0[3] + inflate]; return badRc(rc); };
-    const badRc = (rc: number[]) => others.some((o) => hit(rc, o.rect)) || (it.b.type !== 'arrow' && (() => { const tEnd = Math.min(it.t1, it.t0 + 8); for (let tt = it.t0; tt <= tEnd; tt += 0.5) for (const fr of faces(tt)) if (hit(rc, fr, 10)) return true; return false; })()) || (it.b.type !== 'arrow' && rc[3] > CAP_BAND[1] && it.b.type !== 'doc') || rc[0] < 10 || rc[2] > W - 10 || rc[1] < 10;
-    if (it.b.type !== 'arrow' && it.b.type !== 'doc' && !it.b.pin && bad(it.rect)) {
-      let done = false;
-      for (let r = 12; r <= 360 && !done; r += 12) for (let a = 0; a < 16 && !done; a++) {
-        const th = (a / 16) * Math.PI * 2, dx = Math.cos(th) * r, dy = Math.sin(th) * r * 0.8; const rc = [it.rect[0] + dx, it.rect[1] + dy, it.rect[2] + dx, it.rect[3] + dy];
-        if (!bad(rc)) { shift(it, dx, dy); done = true; }
+    const badRc = (rc: number[]) => others.some((o) => hit(rc, o.rect)) || (it.b.type !== 'arrow' && (() => { const tEnd = Math.min(it.t1 + 0.4, it.t0 + ((it as any)._faceSpan ?? 8)); for (let tt = it.t0; tt <= tEnd; tt += 0.25) for (const fr of faces(tt)) if (hit(rc, fr, 10)) return true; return false; })()) || (it.b.type !== 'arrow' && rc[3] > CAP_BAND[1] && it.b.type !== 'doc') || rc[0] < 10 || rc[2] > W - 10 || rc[1] < 10;
+    if (it.b.type !== 'arrow' && it.b.type !== 'doc' && !it.b.pin && !it.b.follow && bad(it.rect)) {
+      let done = false, best: number[] | null = null, bs = 1e9;
+      for (let r = 12; r <= 420; r += 12) for (let a = 0; a < 24; a++) {
+        const th = (a / 24) * Math.PI * 2, dx = Math.cos(th) * r, dy = Math.sin(th) * r * 0.8; const rc = [it.rect[0] + dx, it.rect[1] + dy, it.rect[2] + dx, it.rect[3] + dy];
+        if (bad(rc)) continue; const cy = (rc[1] + rc[3]) / 2; const sc = r + 0.9 * Math.max(0, cy - 180);       // nearest free spot, but prefer the clear sky band at the top
+        if (sc < bs) { bs = sc; best = [dx, dy]; }
       }
+      if (!best) {                                                  // crowded moment: allow touching another overlay, but still never a face, the caption band or the screen edge
+        const keep = others.slice(); others.length = 0; (it as any)._faceSpan = 1.2;
+        for (let r = 12; r <= 420; r += 12) for (let a = 0; a < 24; a++) { const th = (a / 24) * Math.PI * 2, dx = Math.cos(th) * r, dy = Math.sin(th) * r * 0.8; const rc = [it.rect[0] + dx, it.rect[1] + dy, it.rect[2] + dx, it.rect[3] + dy]; if (bad(rc)) continue; const sc = r + 0.9 * Math.max(0, (rc[1] + rc[3]) / 2 - 180); if (sc < bs) { bs = sc; best = [dx, dy]; } }
+        others.push(...keep); if (!best) { (it as any)._faceSpan = 0.3; others.length = 0; for (let r = 12; r <= 420; r += 12) for (let a = 0; a < 24; a++) { const th = (a / 24) * Math.PI * 2, dx = Math.cos(th) * r, dy = Math.sin(th) * r * 0.8; const rc = [it.rect[0] + dx, it.rect[1] + dy, it.rect[2] + dx, it.rect[3] + dy]; if (bad(rc)) continue; const sc = r + 0.9 * Math.max(0, (rc[1] + rc[3]) / 2 - 180); if (sc < bs) { bs = sc; best = [dx, dy]; } } others.push(...keep); }
+        if (best) warn(`overlay ${it.b.type} at ${it.b.t.toFixed(1)}s overlaps another overlay (crowded)`);
+      }
+      if (best) { shift(it, best[0], best[1]); done = true; }
       if (!done) warn(`overlay ${it.b.type} at ${it.b.t.toFixed(1)}s has no free spot`);
     }
     placed.push(it);
@@ -172,7 +249,7 @@ function shift(it: Item, dx: number, dy: number) {
   (it as any).shifted = true;
 }
 
-export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: (t: number) => number[][] = () => []) {
+export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: (t: number) => number[][] = () => [], screenOf: (k: string, t: number) => number[] | null = () => null) {
   const items = beats.map((b) => build(b)); layout(items, warn, faces);
   const tl = gsap.timeline({ paused: true });
   for (const it of items) {
@@ -182,5 +259,5 @@ export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: 
     else tl.fromTo(it.wrap, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: 'power1.out' }, inT);
     if (outT < 1e8) tl.to(it.wrap, { opacity: 0, duration: 0.4 }, outT);
   }
-  return { items, update(t: number) { tl.time(t); for (const it of items) { if ((it as any).wrapPos) it.wrap.setAttribute('transform', `translate(${f((it as any).X + ((it as any).dx || 0))} ${f((it as any).Y + ((it as any).dy || 0))})`); it.update(t); } } };
+  return { items, update(t: number) { tl.time(t); for (const it of items) { if ((it as any).wrapPos) { let px = (it as any).X + ((it as any).dx || 0), py = (it as any).Y + ((it as any).dy || 0); if (it.b.follow && it.b.on) { const p = screenOf(it.b.on, t); if (p) { px = p[0] + (it.b.ox ?? 0); py = p[1] + (it.b.oy ?? -26); (it as any).dx = px - (it as any).X; (it as any).dy = py - (it as any).Y; } } it.wrap.setAttribute('transform', `translate(${f(px)} ${f(py)})`); } it.update(t); } } };
 }

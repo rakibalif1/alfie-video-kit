@@ -25,7 +25,7 @@ def write_wav(p, a):
 
 
 def lp(x, k):
-    k = max(1, int(k)); c = np.cumsum(np.insert(x, 0, 0)); return (c[k:] - c[:-k]) / k if len(x) > k else x
+    k = max(1, int(k)); c = np.cumsum(np.insert(x, 0, 0)); return np.pad((c[k:] - c[:-k]) / k, (0, k - 1)) if len(x) > k else x
 
 
 def fit(x, n): return x[:n] if len(x) >= n else np.pad(x, (0, n - len(x)))
@@ -41,6 +41,10 @@ def noise(L, d=0.1): x = rng.standard_normal(int(L * SR)); return x * env(len(x)
 NOTE = lambda m: 440 * 2 ** ((m - 69) / 12)
 
 # ------------------------------------------------------------------ sfx
+def scratch():                                                    # soft record scratch: a falling tone smeared with filtered noise
+    n = int(.34 * SR); t = np.arange(n) / SR; f = 760 * np.exp(-t * 6.5) + 70; ph = 2 * np.pi * np.cumsum(f) / SR
+    y = (np.sin(ph) + 0.4 * np.sin(2 * ph)) * env(n, .01, .22) * 0.6 + fit(lp(noise(.34, .2), 6), n) * 1.2
+    return np.concatenate([y, np.zeros(int(.04 * SR))])
 SFX = {
     'paper': lambda: fit(lp(noise(.28, .09), 3), int(.3 * SR)) * 2.4 + fit(np.pad(lp(noise(.12, .05), 2), (int(.1 * SR), 0)), int(.3 * SR)) * 1.2,
     'stamp': lambda: tone(95, .2, (1, .3), .06, .006) * 0.8 + fit(lp(noise(.1, .03), 10), int(.2 * SR)) * 0.5,
@@ -50,6 +54,7 @@ SFX = {
     'whoosh': lambda: lp(noise(.45, .22), 6) * 3,
     'chime': lambda: np.concatenate([tone(NOTE(72), .18, (1, .3), .15), tone(NOTE(76), .18, (1, .3), .15), tone(NOTE(79), .7, (1, .3), .35)]) * .6,
     'thud': lambda: tone(55, .4, (1, .5), .15) * 1.2,
+    'scratch': lambda: scratch(),
     'ding': lambda: tone(1318, .9, (1, .35, .12), .35) * .7,
 }
 

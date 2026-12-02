@@ -1,0 +1,385 @@
+{
+ "location": "kitchen",
+ "tod": "day",
+ "crowd": "none",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 560
+  },
+  {
+   "key": "uni_admin",
+   "x": 830,
+   "flip": true,
+   "held": "stamp"
+  },
+  {
+   "key": "dan",
+   "x": 130,
+   "held": "mug"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 14
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "proof"
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "council tax certificate"
+   },
+   "shot": "medium",
+   "on": "uni_admin",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Free"
+   },
+   "shot": "close",
+   "on": {
+    "x": 830,
+    "y": 260,
+    "z": 3.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "housemate Dan"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "Then the house"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "non-students"
+   },
+   "shot": "close",
+   "on": "dan",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 18
+   },
+   "shot": "close",
+   "on": {
+    "x": 330,
+    "y": 330,
+    "z": 3.4
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Ring the council"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "two months"
+   },
+   "shot": "close",
+   "on": {
+    "x": 560,
+    "y": 330,
+    "z": 3.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Then a tribunal"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 20
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "YOUR MOVE"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 14,
+    "text": "proof"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Free"
+   },
+   "who": "uni_admin",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "works"
+   },
+   "who": "dan",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "bill"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "two months"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "One"
+   },
+   "who": "alif",
+   "gesture": "point"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 15,
+    "text": "council tax certificate"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 90,
+   "text": "COUNCIL TAX CERTIFICATE",
+   "sub": "FREE",
+   "subColor": "#2f8f55",
+   "w": 340,
+   "until": {
+    "line": 16
+   }
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "Then the house"
+   },
+   "type": "card",
+   "x": 190,
+   "y": 90,
+   "w": 230,
+   "size": 19,
+   "text": "Students: NOT COUNTED",
+   "mark": "tick",
+   "markAt": {
+    "line": 17,
+    "text": "not counted"
+   },
+   "until": {
+    "line": 18
+   }
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "non-students"
+   },
+   "type": "card",
+   "x": 190,
+   "y": 175,
+   "w": 230,
+   "size": 19,
+   "text": "Dan: BILL",
+   "color": "#ffd9d4",
+   "mark": "cross",
+   "markAt": {
+    "line": 17,
+    "text": "liable"
+   },
+   "until": {
+    "line": 18
+   }
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "bill"
+   },
+   "type": "letter",
+   "x": 450,
+   "y": 190,
+   "w": 190,
+   "h": 210,
+   "head": "COUNCIL",
+   "lines": [
+    "BILL",
+    "Amount due:"
+   ],
+   "sub": "?!",
+   "shake": true,
+   "until": {
+    "line": 19,
+    "text": "Ring"
+   }
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Say you are not liable"
+   },
+   "type": "strip",
+   "x": 480,
+   "y": 75,
+   "style": "flow",
+   "items": [
+    "Bill",
+    "Tell council",
+    "2 months",
+    "Tribunal"
+   ],
+   "until": {
+    "line": 20
+   }
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Never ignore"
+   },
+   "type": "stamp",
+   "x": 800,
+   "y": 190,
+   "text": "NEVER IGNORE",
+   "color": "#c4574f",
+   "until": {
+    "line": 20
+   }
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "subscription"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 60,
+   "text": "Subscription: Tribunal Plus",
+   "until": {
+    "line": 21
+   }
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "tribunal"
+   },
+   "type": "tag",
+   "x": 780,
+   "y": 120,
+   "text": "NI = Rates. Scotland / Wales: check locally",
+   "until": {
+    "line": 21
+   }
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "YOUR MOVE"
+   },
+   "type": "list",
+   "x": 770,
+   "y": 120,
+   "size": 17,
+   "w": 380,
+   "title": "YOUR MOVE",
+   "items": [
+    {
+     "text": "1. Get the certificate.",
+     "mark": "tick",
+     "at": {
+      "line": 21,
+      "text": "One"
+     }
+    },
+    {
+     "text": "2. Apply to your council.",
+     "mark": "tick",
+     "at": {
+      "line": 21,
+      "text": "Two"
+     }
+    },
+    {
+     "text": "3. Bill? Ring them today.",
+     "mark": "tick",
+     "at": {
+      "line": 21,
+      "text": "Three"
+     }
+    }
+   ],
+   "until": "end"
+  }
+ ]
+}
