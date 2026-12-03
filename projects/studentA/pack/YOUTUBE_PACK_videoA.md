@@ -1,6 +1,6 @@
 # Video A: 3 Money Traps That Hit New Students in the UK
 
-File: how_to_3_money_traps_for_students_lineart_ink_chatterbox.mp4 (12:28, 1920x1080, 24 fps, -14 LUFS)
+File: how_to_3_money_traps_for_students_lineart_ink_chatterbox_v2.mp4 (12:29, 1920x1080, 24 fps, -14 LUFS)
 Captions: how_to_3_money_traps_for_students_lineart_chatterbox.srt
 
 ## 5 title options (pick one)
@@ -17,9 +17,9 @@ New in the UK as a student? Three money traps catch people in their first months
 
 Chapters
 00:00 The knock at the door
-00:26 Trap 1: the council tax bill
-01:15 How to get your certificate
-02:10 Trap 2: the man in hi-vis
+00:25 Trap 1: the council tax bill
+01:14 How to get your certificate
+02:09 Trap 2: the man in hi-vis
 02:47 Real officer or fake?
 03:26 Fines: myth and truth
 04:11 Trap 3: the knock
@@ -28,8 +28,8 @@ Chapters
 06:49 Steps 7 and 8
 07:59 Court letters, Breathing Space, visas
 09:08 Trap 4 (short): the benefits scam
-09:52 Broke-student survival kit
-10:47 Survival kit, part 2
+09:53 Broke-student survival kit
+10:48 Survival kit, part 2
 11:39 Recap: four moves
 
 Free help: StepChange, Citizens Advice, MoneyHelper, National Debtline. Report scams: Report Fraud 0300 123 2040; forward scam texts to 7726.
