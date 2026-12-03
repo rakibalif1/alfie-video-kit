@@ -83,19 +83,6 @@
    "at": {
     "line": 0
    },
-   "shot": "close",
-   "on": {
-    "x": 300,
-    "y": 330,
-    "z": 3
-   },
-   "move": "cut"
-  },
-  {
-   "at": {
-    "line": 0,
-    "text": "Sam opens"
-   },
    "shot": "wide",
    "on": "sam",
    "move": "pull"
@@ -105,19 +92,15 @@
     "line": 0,
     "text": "A council tax letter"
    },
-   "shot": "close",
-   "on": {
-    "x": 300,
-    "y": 320,
-    "z": 3.2
-   },
-   "move": "push"
+   "shot": "wide",
+   "on": "sam",
+   "move": "static"
   },
   {
    "at": {
     "line": 1
    },
-   "shot": "single",
+   "shot": "wide",
    "on": "sam",
    "move": "cut"
   },
@@ -126,7 +109,7 @@
     "line": 2,
     "text": "dropped"
    },
-   "shot": "close",
+   "shot": "wide",
    "on": "fake_officer",
    "move": "cut"
   },
@@ -135,20 +118,16 @@
     "line": 2,
     "text": "One hundred"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 300,
-    "z": 3.4
-   },
-   "move": "push"
+   "shot": "wide",
+   "on": "fake_officer",
+   "move": "static"
   },
   {
    "at": {
     "line": 3,
     "text": "Good morning"
    },
-   "shot": "close",
+   "shot": "wide",
    "on": "debt_collector",
    "move": "pan"
   },
@@ -156,7 +135,7 @@
    "at": {
     "line": 4
    },
-   "shot": "close",
+   "shot": "wide",
    "on": "sam",
    "move": "cut"
   },
@@ -164,7 +143,7 @@
    "at": {
     "line": 5
    },
-   "shot": "medium",
+   "shot": "wide",
    "on": "alif",
    "move": "cut"
   },
@@ -173,12 +152,8 @@
     "line": 5,
     "text": "Do not pay"
    },
-   "shot": "close",
-   "on": {
-    "x": 560,
-    "y": 300,
-    "z": 3.4
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -297,7 +272,7 @@
    "type": "number",
    "x": 800,
    "y": 90,
-   "prefix": "\u00a3",
+   "prefix": "£",
    "from": 0,
    "to": 100,
    "size": 64,
