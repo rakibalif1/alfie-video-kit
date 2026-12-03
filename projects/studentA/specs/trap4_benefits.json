@@ -35,11 +35,7 @@
     "text": "Sid is back"
    },
    "shot": "close",
-   "on": {
-    "x": 400,
-    "y": 330,
-    "z": 3
-   },
+   "on": "sam",
    "move": "cut"
   },
   {
@@ -48,11 +44,7 @@
     "text": "Fee first"
    },
    "shot": "close",
-   "on": {
-    "x": 400,
-    "y": 320,
-    "z": 3.4
-   },
+   "on": "sam",
    "move": "push"
   },
   {
@@ -61,11 +53,7 @@
     "text": "Bank login"
    },
    "shot": "close",
-   "on": {
-    "x": 400,
-    "y": 320,
-    "z": 3.8
-   },
+   "on": "sam",
    "move": "push"
   },
   {
@@ -74,11 +62,7 @@
     "text": "Universal Credit"
    },
    "shot": "close",
-   "on": {
-    "x": 400,
-    "y": 320,
-    "z": 4.2
-   },
+   "on": "sam",
    "move": "push"
   },
   {

@@ -15,7 +15,8 @@
   {
    "key": "uni_admin",
    "x": 830,
-   "flip": true
+   "flip": true,
+   "held": "letter"
   },
   {
    "key": "dan",
@@ -56,11 +57,7 @@
     "text": "Free"
    },
    "shot": "close",
-   "on": {
-    "x": 830,
-    "y": 260,
-    "z": 3.4
-   },
+   "on": "uni_admin",
    "move": "push"
   },
   {
@@ -95,11 +92,7 @@
     "line": 18
    },
    "shot": "close",
-   "on": {
-    "x": 330,
-    "y": 330,
-    "z": 3.4
-   },
+   "on": "sam",
    "move": "cut"
   },
   {
@@ -117,11 +110,7 @@
     "text": "two months"
    },
    "shot": "close",
-   "on": {
-    "x": 560,
-    "y": 330,
-    "z": 3.4
-   },
+   "on": "alif",
    "move": "push"
   },
   {
