@@ -169,3 +169,14 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Dec 1 night: line-art ENGINE worker (agent a59391ebd3a398a9c) stopped at the 5-hour usage limit (resets 11:20pm UTC); partial work saved in projects/lineart_engine. Scripts A and B drafted in projects/topics2/script_A.md and script_B.md, awaiting owner hook choice + approval. Continue the engine with SendMessage to that agent after the reset, or re-brief a new scene-builder with the same brief (see this conversation's engine brief in MEMORY Dec 1 decision).
 - Dec 2 owner picks for VIDEO A (3 money traps): HOOK 1 'The Door'; Alif voice = recording #2, spelled 'Aleef' in the voice text (Chatterbox, plain 'Alif' reads as 'Aleph'); debt-collector section must be thorough (step-by-step how to deal with debt collectors) and every trap ends with a clear 'your move' checklist; Gen Z fast-paced style with dark jokes; realistic UK student clothes, better hands, neck added; music/sfx quieter (music -18 dB, sfx -12 dB vs voice RMS). Video B comes after A.
 - Dec 2 (Video A in production): script_A_v3 APPROVED. /home/user/studentA has script.md, mkep_studentA.py, episode.json (106 lines, speakers N A S X F D O U), Chatterbox voice running (resumable cache), specs being written by agent ad089def2e44193a9 and engine upgrade (UK clothes, hands, extras, locations, Gen Z pace) by agent a59391ebd3a398a9c; BOTH hit the 5-hour usage limit (resets 4:20am UTC); continue them with SendMessage after the reset. Then: build_lineart.py, check a frame of every scene, render with pipeline_watch_lineart.sh (auto-restart), QA with ffmpeg-skill, thumbnails + pack.
+
+
+## QA RULES (Dec 3 2026, owner kept finding these by eye; run `python3 projects/lineart_engine/qa_lint.py <video_dir>` before every build)
+- Opening/hook shots and any scene where people ARRIVE: WIDE until everyone is in view. Never close-up the entrances.
+- Aim camera at an actor key, never raw x/y/z (chest-height coordinates crop heads). Raw coords only for a card (y<=200).
+- Seated people need a visible seat (bench/chair/sofa). Check on a still. Standing is safer than a missing seat.
+- Check a WIDE still of every scene: bus, lamp posts and props must not be tiny; outdoor scenes need sky life (birds), wind sway and weather where the script says.
+- Look for walking backwards in motion: ask the owner for the timestamp if unsure; the engine turns figures toward their move, so check background walkers and flip.
+- One still per scene is NOT enough: take 3 stills per scene (start, middle, end) and a contact sheet before the full render.
+- Do not send a video before the lint and 3-still sheet pass. Owner pays tokens for every re-do, so catch it once.
+- Open engine upgrades (do with Video B): seats under sitting people, bigger bus/lamp posts, birds/wind/rain, walking-backwards cause.
