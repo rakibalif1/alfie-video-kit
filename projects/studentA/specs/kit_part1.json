@@ -54,12 +54,8 @@
     "line": 85,
     "text": "£35"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -76,12 +72,8 @@
     "line": 85,
     "text": "£12"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.4
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -106,12 +98,8 @@
     "line": 87,
     "text": "Free"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.2
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -136,12 +124,8 @@
     "line": 89,
     "text": "0% overdraft"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.2
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -167,12 +151,8 @@
     "line": 90,
     "text": "£16,000"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.2
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {

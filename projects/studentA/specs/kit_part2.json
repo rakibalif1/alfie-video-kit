@@ -55,12 +55,8 @@
     "line": 92,
     "text": "£1,000"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.4
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -93,12 +89,8 @@
     "line": 95,
     "text": "£1,000"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.4
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {
@@ -124,12 +116,8 @@
     "line": 96,
     "text": "£154.34"
    },
-   "shot": "close",
-   "on": {
-    "x": 640,
-    "y": 150,
-    "z": 3.2
-   },
+   "shot": "medium",
+   "on": "alif",
    "move": "push"
   },
   {

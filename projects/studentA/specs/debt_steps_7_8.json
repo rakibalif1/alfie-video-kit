@@ -15,7 +15,6 @@
   {
    "key": "sam",
    "x": 400,
-   "pose": "sit",
    "held": "phone",
    "rest": "hold"
   },

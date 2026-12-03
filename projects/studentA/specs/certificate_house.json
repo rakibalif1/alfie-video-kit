@@ -15,8 +15,7 @@
   {
    "key": "uni_admin",
    "x": 830,
-   "flip": true,
-   "held": "stamp"
+   "flip": true
   },
   {
    "key": "dan",

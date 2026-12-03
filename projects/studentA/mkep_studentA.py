@@ -5,7 +5,7 @@ from pron import say_text
 LET = {"N": "N", "A": "A", "S": "S", "SID": "X", "FAKE OFFICER": "F", "DEBT COLLECTOR": "D", "COUNCIL OFFICER": "O", "UNI ADMIN": "U"}
 SAY = [("Alif", "Aleef"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot U K"), ("DWP", "D W P"), ("HMRC", "H M R C"),
        ("StepChange", "Step Change"), ("MoneyHelper", "Money Helper"), ("UNiDAYS", "Uni Days"), ("TOTUM", "Toe tum"), ("Railcard", "Rail card"), ("Sid", "Sid"), ("PCSO", "P C S O"),
-       ("101", "one oh one"), ("999", "nine nine nine"), ("6am", "six a m"), ("9pm", "nine p m"), ("Gen Z", "Gen Zed"), ("16-25", "sixteen to twenty-five"), ("2026", "twenty twenty-six")]
+       ("101", "one oh one"), ("999", "nine nine nine"), ("6am", "six a m"), ("9pm", "nine p m"), ("Gen Z", "Gen Zed"), ("16-25", "sixteen to twenty-five"), ("2026", "twenty twenty-six"), ("Trap one", "Trap number one"), ("Trap two", "Trap number two"), ("Trap three", "Trap number three"), ("Trap four", "Trap number four"), ("Take two", "Take number two")]
 
 def _n(n):
     o="zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
