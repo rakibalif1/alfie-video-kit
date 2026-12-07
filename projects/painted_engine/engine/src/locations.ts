@@ -8,6 +8,7 @@ import { L, defs } from './stage';
 import * as P from './props';
 import { label, box, rectD, Prop } from './props';
 import type { BgSpec, Lane } from './extras';
+import { jungleGarden } from './jungle';
 
 export const HERO_Y = 468, HERO_S = 2.55;
 export interface Loc {
@@ -107,7 +108,7 @@ const tufts = (g: any, R: any, y0: number, y1: number, n: number, skipX?: [numbe
   return { draw(t, wv = 0) { if (!env.wind) { if (!still) { p.setAttribute('d', build(0, 0)); still = true; } return; } still = false; p.setAttribute('d', build(t, wv)); } };
 };
 
-function finish(name: string, o: Opts, base: Partial<Loc> & { props?: Prop[] }, slots: Record<string, any>, stub = false): Loc {
+export function finish(name: string, o: Opts, base: Partial<Loc> & { props?: Prop[] }, slots: Record<string, any>, stub = false): Loc {
   const props: Prop[] = base.props || [];
   const loc: Loc = { name, stub, lanes: base.lanes!, horizon: base.horizon!, crowd: base.crowd || [], props, ambience: base.ambience || 'room', gagSlots: slots, sortables: base.sortables || [], sitY: base.sitY, seats: base.seats, draw(t, wd) { props.forEach((p) => p.draw(t, wd)); } };
   for (const gg of o.gags) {
@@ -319,7 +320,7 @@ function stubBuilder(name: string, d: StubDef) {
 }
 
 export const LOCATIONS: Record<string, (o: Opts) => Loc> = {
-  campus_quad: campus, lecture_hall: lecture, kitchen, high_street: highStreet,
+  jungle_garden: (o: Opts) => jungleGarden(finish, o), campus_quad: campus, lecture_hall: lecture, kitchen, high_street: highStreet,
   student_house: stubBuilder('student_house', { kind: 'room', wall: '#e3d6b8', floor: '#b8a07c', features: ['window', 'sofa', 'whiteboard', 'tvunit'], slots: { basket_cat: { x: 470, y: 340 }, tv_static: { x: 755, y: 276 }, pizza_tower: { x: 450, y: 400 } }, amb: 'room', defaultGags: ['basket_cat', 'tv_static', 'pizza_tower'] }),
   student_house_street: stubBuilder('student_house_street', { kind: 'street', wall: '', floor: '#cfe4b4', features: ['houses'], slots: { pigeon: { x: 700, y: 420, s: 1 }, dog: { x: 200, y: 450, s: 1.4 }, sandwich_board: { x: 860, y: 470 } }, amb: 'street', defaultGags: ['pigeon', 'dog', 'sandwich_board'] }),
   council_office: stubBuilder('council_office', { kind: 'room', wall: '#dfe6e8', floor: '#aab3b8', features: ['office_counter', 'ticket'], slots: { plant_label: { x: 880, y: 340 }, clock_tea: { x: 480, y: 66, r: 16 }, forms_stack: { x: 330, y: 238 }, number_display: { x: 480, y: 28 } }, amb: 'office', defaultGags: ['plant_label', 'clock_tea', 'forms_stack'] }),

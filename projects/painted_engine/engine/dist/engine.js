@@ -32,7 +32,7 @@
   }
   var sw = (w) => `stroke-width:calc(var(--k,1)*var(--ps,1)*${w}px)`;
   var pen = (parent, w = 0.8, col = "currentColor") => el("path", { fill: "none", stroke: col, style: sw(w), "stroke-linecap": "round", "stroke-linejoin": "round" }, parent);
-  var shape = (parent, w = 0.8, fill = PAPER) => el("path", { fill, stroke: "currentColor", style: sw(w), "stroke-linejoin": "round", "stroke-linecap": "round" }, parent);
+  var shape = (parent, w = 0.8, fill2 = PAPER) => el("path", { fill: fill2, stroke: "currentColor", style: sw(w), "stroke-linejoin": "round", "stroke-linecap": "round" }, parent);
   var paint = (parent, colour, w = 0.8) => shape(parent, w, colour);
   var blot = (parent, col = "currentColor") => el("path", { fill: col }, parent);
   var clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -109,12 +109,12 @@
   }
   function limb(parent, width, w = 0.8) {
     const g = el("g", {}, parent);
-    const fill = el("path", { fill: PAPER }, g);
+    const fill2 = el("path", { fill: PAPER }, g);
     const a = pen(g, w), b = pen(g, w);
     const half = width / 2;
     return {
       g,
-      fillNode: fill,
+      fillNode: fill2,
       draw(joints, endGap = [0.4, 0.9]) {
         const s = joints[0], e = joints[joints.length - 1];
         let c = [(s[0] + e[0]) / 2, (s[1] + e[1]) / 2];
@@ -129,7 +129,7 @@
           return [p[0] - dy / l * half * sg, p[1] + dx / l * half * sg];
         });
         const Lf = side(1), Rt = side(-1);
-        setD(fill, "M" + Lf.map(pt).join("L") + "L" + Rt.slice().reverse().map(pt).join("L") + "Z");
+        setD(fill2, "M" + Lf.map(pt).join("L") + "L" + Rt.slice().reverse().map(pt).join("L") + "Z");
         const cut = (arr, gap) => arr.slice(0, arr.length - Math.round(gap * 2));
         setD(a, "M" + cut(Lf, endGap[0]).map(pt).join("L"));
         setD(b, "M" + cut(Rt, endGap[1]).map(pt).join("L"));
@@ -160,8 +160,9 @@
     const A = toRGB(a), B = toRGB(b);
     return hex(A.map((v, i) => v + (B[i] - v) * t));
   };
+  var PAINTED = true;
   var wash = (n, colour, k = 0.3) => {
-    n.setAttribute("fill", mixHex(PAPER, colour, k));
+    n.setAttribute("fill", mixHex(PAPER, colour, PAINTED ? Math.min(0.96, 0.5 + k * 0.95) : k));
     return n;
   };
   var PS = 0.82;
@@ -511,10 +512,57 @@
   var flt = el("filter", { id: "ink-edge", x: "-1%", y: "-1%", width: "102%", height: "102%" }, defs);
   el("feTurbulence", { type: "fractalNoise", baseFrequency: "0.55", numOctaves: 1, seed: 7, result: "n" }, flt);
   el("feDisplacementMap", { in: "SourceGraphic", in2: "n", scale: 0.55, xChannelSelector: "R", yChannelSelector: "G" }, flt);
+  var F = (id, kids, box2 = "-4%") => {
+    const fl = el("filter", { id, x: box2, y: box2, width: "108%", height: "108%", "color-interpolation-filters": "sRGB" }, defs);
+    for (const [t, a] of kids) el(t, a, fl);
+    return fl;
+  };
+  var wetEdges = (big, fine, fb, ff) => [
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: fb, numOctaves: 2, seed: 3, result: "n1" }],
+    ["feDisplacementMap", { in: "SourceGraphic", in2: "n1", scale: big, xChannelSelector: "R", yChannelSelector: "G", result: "d1" }],
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: ff, numOctaves: 3, seed: 5, result: "n2" }],
+    ["feDisplacementMap", { in: "d1", in2: "n2", scale: fine, xChannelSelector: "G", yChannelSelector: "B", result: "d2" }]
+  ];
+  var granulate = (src, lo, lowfreq) => [
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: "0.55 0.7", numOctaves: 3, seed: 9, result: "g" }],
+    ["feColorMatrix", { in: "g", type: "matrix", values: `0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0 0 0 0 1`, result: "gg" }],
+    ["feComposite", { in: "gg", in2: src, operator: "in", result: "gm" }],
+    ["feBlend", { in: src, in2: "gm", mode: "multiply", result: "gr" }],
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: lowfreq, numOctaves: 2, seed: 21, result: "b" }],
+    ["feColorMatrix", { in: "b", type: "matrix", values: `0.5 0 0 0 0.74 0.5 0 0 0 0.74 0.5 0 0 0 0.72 0 0 0 0 1`, result: "bb" }],
+    ["feComposite", { in: "bb", in2: "gr", operator: "in", result: "bm" }],
+    ["feBlend", { in: "gr", in2: "bm", mode: "multiply", result: "wash" }]
+  ];
+  var pool = (src, r) => [
+    ["feMorphology", { in: src, operator: "erode", radius: r, result: "er" }],
+    ["feComposite", { in: src, in2: "er", operator: "out", result: "rim" }],
+    ["feBlend", { in: src, in2: "rim", mode: "multiply", result: "pooled" }]
+  ];
+  F("pBG", [...wetEdges(9, 3.2, 0.016, 0.085), ...granulate("d2", 0.78, 7e-3), ...pool("wash", 1.1)]);
+  F("pFG", [
+    ...wetEdges(2.6, 1.4, 0.03, 0.12),
+    ...granulate("d2", 0.84, 0.012),
+    ...pool("wash", 0.9),
+    ["feGaussianBlur", { in: "SourceAlpha", stdDeviation: 4.5, result: "ba" }],
+    ["feOffset", { in: "ba", dx: -5.5, dy: -4.5, result: "bo" }],
+    ["feComposite", { in: "SourceAlpha", in2: "bo", operator: "out", result: "sh" }],
+    ["feFlood", { "flood-color": "#7d73a6", "flood-opacity": 1, result: "fl" }],
+    ["feComposite", { in: "fl", in2: "sh", operator: "in", result: "sc" }],
+    ["feComposite", { in: "sc", in2: "pooled", operator: "in", result: "scm" }],
+    ["feBlend", { in: "pooled", in2: "scm", mode: "multiply" }]
+  ]);
+  F("pSKY", [...wetEdges(14, 4, 0.01, 0.05), ...granulate("d2", 0.8, 5e-3)]);
+  F("paper", [
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: "0.9 0.8", numOctaves: 3, seed: 2, result: "t" }],
+    ["feColorMatrix", { in: "t", type: "matrix", values: "0.16 0 0 0 0.9 0.16 0 0 0 0.89 0.16 0 0 0 0.86 0 0 0 0 1", result: "t1" }],
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: "0.006 0.03", numOctaves: 2, seed: 14, result: "f" }],
+    ["feColorMatrix", { in: "f", type: "matrix", values: "0.14 0 0 0 0.92 0.14 0 0 0 0.91 0.14 0 0 0 0.88 0 0 0 0 1", result: "f1" }],
+    ["feBlend", { in: "t1", in2: "f1", mode: "multiply" }]
+  ], "0%");
   var hb = el("filter", { id: "hblur", x: "-15%", y: "-5%", width: "130%", height: "110%" }, defs);
   var hblur = el("feGaussianBlur", { stdDeviation: "0 0" }, hb);
   var fx = el("g", {}, svg);
-  var scene = el("g", { filter: "url(#ink-edge)" }, fx);
+  var scene = el("g", {}, fx);
   var camA = el("g", {}, scene);
   var cam = el("g", { id: "camInner" }, camA);
   var camB = el("g", { style: "display:none" }, scene);
@@ -522,8 +570,15 @@
   for (const [id, x] of [["clipL", 0], ["clipR", W / 2 + 3]]) el("rect", { x: x === 0 ? 0 : x, y: 0, width: W / 2 - 3, height: H }, el("clipPath", { id }, defs));
   var splitLine = el("rect", { x: W / 2 - 3, y: 0, width: 6, height: H, fill: "#fdfcf8", stroke: "#1c1c1c", "stroke-width": 1.6, opacity: 0, "pointer-events": "none" }, svg);
   var L = {};
-  for (const k of ["sky", "bg", "ground", "mid", "bgActors", "veil", "fgActors", "air"]) L[k] = el("g", {}, cam);
+  for (const k of ["sky", "bg", "ground", "mid", "bgActors", "veil", "fgActors", "air"]) L[k] = el("g", k === "sky" ? { filter: "url(#pSKY)" } : k === "fgActors" || k === "bgActors" ? { filter: "url(#pFG)" } : k === "air" || k === "veil" ? {} : { filter: "url(#pBG)" }, cam);
   var veilRect = el("rect", { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
+  el("rect", { x: 0, y: 0, width: W, height: H, fill: "#fff", filter: "url(#paper)", style: "mix-blend-mode:multiply", "pointer-events": "none" }, svg);
+  {
+    const vg = el("radialGradient", { id: "vgn", cx: "50%", cy: "50%", r: "72%" }, defs);
+    el("stop", { offset: 0.6, "stop-color": "#fff", "stop-opacity": 0 }, vg);
+    el("stop", { offset: 1, "stop-color": "#8a6f58", "stop-opacity": 0.3 }, vg);
+    el("rect", { x: 0, y: 0, width: W, height: H, fill: "url(#vgn)", style: "mix-blend-mode:multiply", "pointer-events": "none" }, svg);
+  }
   var ui = el("g", {}, svg);
   var uiCards = el("g", {}, ui);
   var uiCaps = el("g", {}, ui);
@@ -1101,6 +1156,8 @@
     landlord: { id: "landlord", name: "LANDLORD", sw: 8.8, hem: 2.2, top: { kind: "polo", color: "#8a9a62" }, trousers: "#6b5a44", hair: { style: "grey", color: "#b9b6ae" }, facial: "beard", held: "keys" },
     warehouse_supervisor: { id: "warehouse_supervisor", name: "SUPERVISOR", sw: 8.4, hem: 1.6, top: { kind: "vest", color: "#e0a43e", accent: "#e8e8dc", shirt: "#f4f1ea" }, trousers: "#33363f", shoes: "#4a3a2a", hair: { style: "short", color: "#3a2a22" }, hat: { kind: "hardhat", color: "#f2d24a" }, facial: "stubble", held: "clipboard" },
     recruiter: { id: "recruiter", name: "RECRUITER", sw: 6.9, top: { kind: "shirt", color: "#5f9ea0", shirt: "#f4f1ea" }, trousers: "#33363f", hair: { style: "pony", color: "#7a4a2a" }, lanyard: "#e6853a", headset: true, held: "tablet" },
+    // NAKAMURA (real person, stylised, silent): about 55, thin, calm, worn farmer's clothes, bare feet, grey stubble.
+    nakamura: { id: "nakamura", name: "NAKAMURA", hgt: 0.95, sw: 6, hem: 0, top: { kind: "jumper", color: "#7f93a8", shirt: "#9fb0bf" }, trousers: "#6a5640", shoes: "#c98f5e", skin: "#d19a66", hair: { style: "short", color: "#8f8c88" }, facial: "stubble", browCol: "#5a5048" },
     // plain background folk
     student_a: { id: "student_a", name: "", sw: 8.2, hem: 1.6, top: { kind: "hoodie", color: "#c4574f" }, trousers: "#3c5a8a", shoes: "#f2efe6", shoeStyle: "trainer", hair: { style: "short", color: "#3a2a22" }, bag: { kind: "backpack", color: "#33425e" } },
     student_b: { id: "student_b", name: "", sw: 8, hem: 1.5, top: { kind: "puffer", color: "#4c7399" }, trousers: "#2f3a52", shoes: "#e8e4da", shoeStyle: "trainer", hair: { style: "bun", color: "#2a1f1c" }, hat: { kind: "beanie", color: "#e6853a" }, held: "cup" },
@@ -1135,7 +1192,7 @@
     merged.hair = { ...base.hair, ...v.hair || {}, ...rest.hair || {} };
     return merged;
   }
-  var TAGS = { alif: "#4c7399", sam: "#e6853a", narrator: "#8a8f98", slick_sid: "#7a3b66", landlord: "#8a9a62", council_officer: "#1f7a8c", uni_admin: "#8a7aa8", warehouse_supervisor: "#e0a43e", recruiter: "#5f9ea0", fake_officer: "#b89a12", debt_collector: "#5f6b86", dan: "#6f9a8e" };
+  var TAGS = { nakamura: "#8c8a5a", alif: "#4c7399", sam: "#e6853a", narrator: "#8a8f98", slick_sid: "#7a3b66", landlord: "#8a9a62", council_officer: "#1f7a8c", uni_admin: "#8a7aa8", warehouse_supervisor: "#e0a43e", recruiter: "#5f9ea0", fake_officer: "#b89a12", debt_collector: "#5f6b86", dan: "#6f9a8e" };
 
   // src/acting.ts
   var EMO_FACE = {
@@ -1177,6 +1234,8 @@
     stop: { near: [68, 40], far: [38, 72], nh: "palm", fh: "rest", tilt: -2, nod: 0.3 },
     present: { near: [64, 61], far: [18, 61], nh: "open", fh: "open", lift: 0.6 },
     facepalm: { near: [47, 30], far: [38, 74], nh: "open", fh: "rest", tilt: 8, nod: 1.4 },
+    tie: { near: [57, 66], far: [51, 67], nh: "hold", fh: "open", tilt: 5, lean: 3.5, nod: 0.3 },
+    tie2: { near: [58.5, 62], far: [50, 69], nh: "hold", fh: "hold", tilt: 6, lean: 4.2, nod: 0.3 },
     tremble_hold: { near: [57, 31], far: [33, 34], nh: "fist", fh: "fist", tilt: -4 }
   };
   var REST = { alif: "clasp", sam: "down" };
@@ -1194,7 +1253,8 @@
     present: [[-0.35, "clasp"], [-0.04, "present"], [0.7, "present"], [1.1, "rest"]],
     facepalm: [[-0.3, "hold"], [-0.04, "facepalm"], [1.2, "facepalm"], [1.6, "rest"]],
     wave: [[-0.3, "hold"], [-0.04, "wave"], [0.4, "wave"], [0.8, "rest"]],
-    hold: [[-0.3, "down"], [0, "hold"], [10, "hold"]]
+    hold: [[-0.3, "down"], [0, "hold"], [10, "hold"]],
+    tie: [[-0.5, "down"], [0, "tie"], [0.7, "tie2"], [1.3, "tie"], [1.9, "tie2"], [2.6, "tie"], [3.1, "tie2"], [3.8, "tie"], [4.4, "tie2"], [5.2, "tie"], [5.9, "tie2"], [6.6, "tie"], [7.3, "tie2"], [8, "tie"], [8.7, "tie2"], [9.4, "tie"], [10, "tie2"], [14, "tie"]]
   };
   var PERSONA = {
     alif: { calm: ["explain", "point", "count"], strong: { sly: ["shrug"], worried: ["explain"], angry: ["fist"], happy: ["present"], relieved: ["present"], excited: ["present"], sad: ["think"] }, gapMin: 1.5 },
@@ -1432,8 +1492,8 @@
         let n = 0;
         for (const tt of cand) {
           if (tt - last < pers.gapMin || tt > l.end - 0.35) continue;
-          const pool = strong ? pers.strong[l.emotion] || pers.calm : pers.calm;
-          const g = pool[Math.floor(R2(0, pool.length - 1e-3))];
+          const pool2 = strong ? pers.strong[l.emotion] || pers.calm : pers.calm;
+          const g = pool2[Math.floor(R2(0, pool2.length - 1e-3))];
           addGesture(A, g, tt);
           last = tt;
           n++;
@@ -1894,6 +1954,229 @@
     A.pkeys.sort((a, b2) => a.t - b2.t);
     A.simReset();
     return A;
+  }
+
+  // src/jungle.ts
+  var blobD = (cx, cy, rx, ry, R2, n = 12, j = 0.16) => {
+    const P = Array.from({ length: n }, (_, i) => {
+      const a = i / n * 6.2832, k = 1 + R2(-j, j);
+      return [cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k];
+    });
+    let d = `M${f((P[0][0] + P[n - 1][0]) / 2)} ${f((P[0][1] + P[n - 1][1]) / 2)}`;
+    for (let i = 0; i < n; i++) {
+      const a = P[i], b = P[(i + 1) % n];
+      d += ` Q${f(a[0])} ${f(a[1])} ${f((a[0] + b[0]) / 2)} ${f((a[1] + b[1]) / 2)}`;
+    }
+    return d + "Z";
+  };
+  var fill = (g, d, col, op = 1) => el("path", { d, fill: col, opacity: op }, g);
+  var vein = (g, d, col = "#24402f", w = 0.7, op = 0.55) => el("path", { d, fill: "none", stroke: col, "stroke-width": w, "stroke-linecap": "round", opacity: op }, g);
+  var leafD = (x, y, a, len, wd, droop = 0.25) => {
+    const c = Math.cos(a), s = Math.sin(a), tx = x + c * len, ty = y + s * len + len * droop * 0.6, mx = x + c * len * 0.5, my = y + s * len * 0.5 - len * droop * 0.12;
+    const nx = -s * wd, ny = c * wd;
+    return `M${f(x)} ${f(y)} Q${f(mx + nx)} ${f(my + ny)} ${f(tx)} ${f(ty)} Q${f(mx - nx * 0.8)} ${f(my - ny * 0.8 + wd * 0.5)} ${f(x)} ${f(y)}Z`;
+  };
+  function mass(g, cx, cy, rx, ry, tones, seed, n = 26) {
+    const R2 = seeded(seed);
+    fill(g, blobD(cx, cy, rx, ry, R2, 14, 0.14), tones[0]);
+    for (let i = 0; i < n; i++) {
+      const a = R2(0, 6.28), rr = Math.sqrt(R2(0.05, 1)), x = cx + Math.cos(a) * rx * rr * 0.92, y = cy + Math.sin(a) * ry * rr * 0.9;
+      const lit = clamp(0.5 - (x - cx) / rx * 0.35 - (y - cy) / ry * 0.45 + R2(-0.25, 0.25), 0, 0.999), tone = tones[1 + Math.floor(lit * (tones.length - 1))];
+      const ang = R2(-1.2, 1.2) + (x > cx ? 0.3 : -0.3) + 1.57 * (R2() < 0.3 ? 1 : 0);
+      fill(g, leafD(x, y, ang, R2(10, 26) * (rx / 80 + 0.5), R2(3.5, 7.5)), tone, R2(0.75, 0.95));
+      if (R2() < 0.35) vein(g, `M${f(x)} ${f(y)} l${f(Math.cos(ang) * 12)} ${f(Math.sin(ang) * 12)}`, "#1f3a2a", 0.6, 0.4);
+    }
+  }
+  function strokes(g, x0, y0, x1, y1, tones, n, seed, ang = 0.1, len = 90, wd = 22, op = 0.16) {
+    const R2 = seeded(seed);
+    for (let i = 0; i < n; i++) {
+      const x = R2(x0, x1), y = R2(y0, y1), a = ang + R2(-0.12, 0.12), l = len * R2(0.5, 1.4), w = wd * R2(0.45, 1.3), dx = Math.cos(a) * l, dy = Math.sin(a) * l;
+      el("path", { d: `M${f(x)} ${f(y)} q${f(dx * 0.5 + R2(-8, 8))} ${f(dy * 0.5 + R2(-6, 6))} ${f(dx)} ${f(dy)}`, fill: "none", stroke: tones[Math.floor(R2(0, tones.length - 0.01))], "stroke-width": f(w), "stroke-linecap": "round", opacity: f(op * R2(0.6, 1.3)) }, g);
+    }
+  }
+  var GREEN = ["#25613f", "#3a8048", "#5fa44c", "#8cc25a", "#c4de7c"];
+  var FAR = ["#4f9a92", "#66ae9c", "#84c0a6", "#a8d6b4"];
+  function jungleGarden(finish2, o) {
+    const R2 = seeded(77), props = [];
+    const BASE = 300;
+    {
+      const gr2 = el("linearGradient", { id: "skyJ", x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+      el("stop", { offset: 0, "stop-color": "#9fd2d8" }, gr2);
+      el("stop", { offset: 0.7, "stop-color": "#fbeeb8" }, gr2);
+      el("stop", { offset: 1, "stop-color": "#f7edc9" }, gr2);
+      el("rect", { x: -400, y: -300, width: W + 800, height: BASE + 340, fill: "url(#skyJ)" }, L.sky);
+      const wt = el("radialGradient", { id: "skyW", cx: "50%", cy: "50%", r: "50%" }, defs);
+      el("stop", { offset: 0, "stop-color": "#fff7d0", "stop-opacity": 0.9 }, wt);
+      el("stop", { offset: 1, "stop-color": "#fff7d0", "stop-opacity": 0 }, wt);
+      el("ellipse", { cx: 700, cy: 70, rx: 260, ry: 120, fill: "url(#skyW)" }, L.sky);
+      for (let i = 0; i < 5; i++) fill(L.sky, blobD(380 + i * 120, 40 + R2(0, 90), 90 + R2(0, 40), 14 + R2(0, 8), R2, 10, 0.2), "#ffffff", 0.35);
+    }
+    strokes(L.sky, -20, -10, W + 20, BASE, ["#ffffff", "#cfeae6", "#fff3c4", "#8fcfd6"], 46, 901, -0.08, 160, 26, 0.2);
+    const ct = el("path", { fill: "none", stroke: "#ffffff", "stroke-width": 2.2, "stroke-linecap": "round", opacity: 0.85 }, L.sky), ct2 = el("path", { fill: "none", stroke: "#fffbe8", "stroke-width": 5, "stroke-linecap": "round", opacity: 0.25 }, L.sky), pl = el("path", { d: "M-3 0 L4 0 M0 -2.4 L0 2.4 M-2.4 1.5 L-3 3", stroke: "#5a5a66", "stroke-width": 1.3, fill: "none", "stroke-linecap": "round" }, L.sky);
+    props.push({ draw(t) {
+      const u = clamp(t / 22, 0, 1), x0 = 520, y0 = 112, x1 = 905, y1 = 42, x = lerp(x0, x1, u), y = lerp(y0, y1, u);
+      setD(ct, `M${f(x0)} ${f(y0)} L${f(x)} ${f(y)}`);
+      setD(ct2, `M${f(x0)} ${f(y0)} L${f(x)} ${f(y)}`);
+      pl.setAttribute("transform", `translate(${f(x)} ${f(y)}) rotate(-10)`);
+    } });
+    const bg2 = L.bg;
+    for (const [y, tones, n, rr, s] of [[250, FAR, 15, 62, 5], [272, [FAR[1], FAR[2], "#5aa38a", "#9bcfae"], 13, 54, 8]]) {
+      const gB = el("g", {}, bg2);
+      for (let i = 0; i < n; i++) mass(gB, -40 + i * (W + 80) / (n - 1) + R2(-20, 20), y + R2(-24, 14), rr + R2(0, 36), rr * 0.8 + R2(0, 18), tones, s * 31 + i, 8);
+    }
+    strokes(bg2, -20, 200, W + 20, 300, ["#3f8a88", "#79bfae", "#a8dcc0", "#2f7a74"], 50, 903, -0.05, 120, 22, 0.22);
+    for (const [x, h] of [[300, 150], [610, 170], [860, 140]]) {
+      vein(bg2, `M${x} ${BASE - 20} q4 ${-h * 0.5} -3 ${-h}`, "#5f7a68", 4, 0.5);
+      for (let k = 0; k < 6; k++) fill(bg2, leafD(x - 3, BASE - 20 - h, -1.57 + (k - 2.5) * 0.55, 46, 6, 0.55), "#7aa58b", 0.7);
+    }
+    {
+      const hz = el("linearGradient", { id: "hazeJ", x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+      el("stop", { offset: 0, "stop-color": "#dfeed6", "stop-opacity": 0 }, hz);
+      el("stop", { offset: 1, "stop-color": "#dfeed6", "stop-opacity": 0.28 }, hz);
+      el("rect", { x: -400, y: 170, width: W + 800, height: 150, fill: "url(#hazeJ)" }, bg2);
+    }
+    const can = el("g", {}, bg2);
+    for (const [x, y, rx, ry, s] of [[40, -10, 190, 110, 1], [230, -30, 150, 90, 2], [-60, 90, 130, 120, 3], [935, 0, 150, 120, 4], [800, -40, 160, 90, 5], [1010, 120, 110, 110, 6]]) mass(can, x, y, rx, ry, GREEN, 200 + s, 30);
+    const gr = L.ground;
+    {
+      const g1 = el("linearGradient", { id: "gndJ", x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+      el("stop", { offset: 0, "stop-color": "#6f9a52" }, g1);
+      el("stop", { offset: 0.35, "stop-color": "#8aa557" }, g1);
+      el("stop", { offset: 1, "stop-color": "#9c8454" }, g1);
+      el("rect", { x: -400, y: BASE, width: W + 800, height: H + 400, fill: "url(#gndJ)" }, gr);
+    }
+    strokes(gr, -20, BASE + 4, W + 20, H, ["#4f8a3f", "#9cc15c", "#c9d77a", "#6f9a4a", "#b09a5c"], 110, 902, 0.05, 110, 20, 0.2);
+    fill(gr, `M120 ${H + 20} Q330 440 470 400 Q620 365 840 345 L900 352 Q640 400 600 ${H + 20}Z`, "#b09a62", 0.65);
+    for (let i = 0; i < 70; i++) {
+      const x = R2(-20, W + 20), y = R2(BASE + 6, H), s = 5 + (y - BASE) * 0.05;
+      fill(gr, blobD(x, y, s * R2(1.6, 3.4), s * R2(0.4, 0.9), R2, 7, 0.2), R2() < 0.55 ? "#5f8f45" : "#a8bd6a", 0.55);
+    }
+    for (let i = 0; i < 26; i++) {
+      const x = R2(40, W - 40), y = R2(BASE + 40, H - 30);
+      fill(gr, blobD(x, y, R2(18, 50), R2(5, 12), R2, 8, 0.2), "#fff3b0", 0.22);
+    }
+    for (let i = 0; i < 90; i++) {
+      const x = R2(-10, W + 10), y = R2(BASE + 8, H), s = 2.4 + (y - BASE) * 0.02;
+      vein(gr, `M${f(x)} ${f(y)} l${f(-s * 0.6)} ${f(-s * 2.2)} M${f(x)} ${f(y)} l${f(s * 0.3)} ${f(-s * 2.6)} M${f(x)} ${f(y)} l${f(s)} ${f(-s * 2)}`, "#3f6a34", 0.8, 0.6);
+    }
+    const mid = L.mid;
+    const bananaTree = (g, x, base, h, seed, bunch) => {
+      const Rb = seeded(seed), ge = el("g", {}, g);
+      vein(ge, `M${x} ${base} q3 ${-h * 0.5} ${-2} ${-h}`, "#7a6a44", 9, 1);
+      vein(ge, `M${x - 3} ${base} q3 ${-h * 0.5} -2 ${-h}`, "#a49a68", 3, 0.6);
+      const lv = [];
+      for (let k = 0; k < 7; k++) {
+        const a = -1.57 + (k - 3) * 0.62 + Rb(-0.1, 0.1), len = 70 + Rb(0, 25);
+        const p = fill(ge, leafD(x - 2, base - h, a, len, 17 + Rb(0, 5), 0.5), k % 2 ? "#5b9a46" : "#6fae52", 0.95);
+        vein(ge, `M${x - 2} ${base - h} q${f(Math.cos(a) * len * 0.5)} ${f(Math.sin(a) * len * 0.5 - 6)} ${f(Math.cos(a) * len)} ${f(Math.sin(a) * len + len * 0.3)}`, "#2f5d33", 1, 0.6);
+        lv.push(p);
+      }
+      if (bunch) {
+        const bg22 = el("g", {}, ge);
+        vein(bg22, `M${x - 2} ${base - h + 6} q14 14 12 38`, "#6a5a38", 3, 1);
+        for (let r = 0; r < 4; r++) for (let c = 0; c < 4 - (r > 2 ? 1 : 0); c++) fill(bg22, `M${f(x + 6 + c * 4.5 - r)} ${f(base - h + 30 + r * 5)} q5 -3 10 3 q-5 4 -10 -3Z`, r % 2 ? "#c2c24a" : "#9fc04a", 1);
+        fill(bg22, blobD(x + 14, base - h + 52, 6, 5, Rb, 6, 0.1), "#7a3f5a", 0.95);
+      }
+      return ge;
+    };
+    bananaTree(mid, 905, BASE + 40, 175, 31, true);
+    bananaTree(mid, 70, BASE + 55, 150, 32, false);
+    bananaTree(mid, 590, BASE + 26, 120, 33, false);
+    {
+      const hg = el("g", {}, mid), x0 = 690, x1 = 890, yb = BASE + 62, pk = [790, 198];
+      fill(hg, `M${x0 + 6} ${yb} L${x1 - 6} ${yb} L${x1 - 14} ${yb - 52} L${x0 + 14} ${yb - 52}Z`, "#8a6c46");
+      fill(hg, `M${x0 + 58} ${yb} L${x0 + 108} ${yb} L${x0 + 104} ${yb - 46} L${x0 + 62} ${yb - 46}Z`, "#2b2a24", 0.9);
+      for (const px of [x0 + 12, x1 - 16, x0 + 118]) vein(hg, `M${px} ${yb + 2} L${px} ${yb - 58}`, "#4d3a26", 4, 0.95);
+      fill(hg, `M${x0 - 16} ${yb - 40} L${pk[0]} ${pk[1]} L${x1 + 16} ${yb - 40} L${x1 + 2} ${yb - 28} Q${pk[0]} ${yb - 50} ${x0 + 2} ${yb - 28}Z`, "#c8a45a");
+      fill(hg, `M${pk[0]} ${pk[1]} L${x1 + 16} ${yb - 40} L${x1 + 2} ${yb - 28} Q${pk[0] + 20} ${yb - 52} ${pk[0]} ${pk[1] + 40}Z`, "#9c7a3e", 0.55);
+      strokes(hg, x0, pk[1] + 20, x1, yb - 36, ["#e9c878", "#a8803a", "#d8b05a"], 30, 904, 1.2, 50, 9, 0.28);
+      for (let i = 0; i < 46; i++) {
+        const u = R2(0, 1), side = R2() < 0.5 ? -1 : 1, xs = pk[0] + side * u * (x1 - x0) / 2 * 1.05, ys = pk[1] + u * (yb - 40 - pk[1]);
+        vein(hg, `M${f(xs)} ${f(ys)} l${f(side * 3)} ${f(16 + R2(0, 10))}`, i % 3 ? "#8a6a30" : "#e6cc86", 1.3, 0.75);
+      }
+      for (let i = 0; i < 12; i++) {
+        const xs = x0 + 6 + i * 17;
+        vein(hg, `M${xs} ${yb - 36} l${R2(-2, 2)} 14`, "#7a5a2a", 2.4, 0.7);
+      }
+    }
+    const pepper = (g, x, y, h, seed) => {
+      const Rp = seeded(seed), pg = el("g", {}, g);
+      vein(pg, `M${x} ${y} L${x + Rp(-2, 2)} ${y - h}`, "#6a5434", 2.6, 1);
+      for (let i = 0; i < 11; i++) {
+        const yy = y - 6 - i * (h - 14) / 11, side = i % 2 ? 1 : -1, xx = x + side * Rp(2, 5);
+        fill(pg, `M${f(xx)} ${f(yy)} q${side * 8} -7 ${side * 13} ${f(Rp(-1, 4))} q${-side * 6} 7 ${-side * 13} ${f(-Rp(-1, 3))}Z`, i % 3 ? "#3f8040" : "#5aa046", 0.97);
+      }
+      for (let i = 0; i < 4; i++) {
+        const yy = y - 12 - Rp(0, h - 30);
+        fill(pg, blobD(x + Rp(-7, 7), yy, 2.2, 3.2, Rp, 6, 0.1), Rp() < 0.55 ? "#c8372d" : "#7cae3f", 1);
+      }
+      return pg;
+    };
+    for (const [x, y, h, s] of [[130, 392, 98, 1], [196, 402, 104, 2], [262, 400, 100, 3], [600, 386, 94, 4], [664, 394, 100, 5], [724, 402, 96, 6], [790, 400, 94, 7], [356, 428, 112, 8]]) pepper(mid, x, y, h, 300 + s);
+    pepper(mid, 468, 458, 128, 399);
+    for (const [x, y, s] of [[40, 470, 1.15], [110, 492, 1.3], [820, 500, 1.2], [900, 470, 1], [650, 505, 0.9]]) {
+      const tg = el("g", {}, mid);
+      vein(tg, `M${x} ${y} q${-8 * s} ${-40 * s} ${-2 * s} ${-70 * s}`, "#4a7a3a", 3, 0.9);
+      const tx2 = x - 2 * s, ty = y - 70 * s;
+      fill(tg, `M${f(tx2)} ${f(ty)} q${-36 * s} ${-26 * s} ${-44 * s} ${12 * s} q${14 * s} ${40 * s} ${44 * s} ${44 * s} q${34 * s} ${-6 * s} ${44 * s} ${-44 * s} q${-8 * s} ${-38 * s} ${-44 * s} ${-12 * s}Z`, "#4d9a58");
+      fill(tg, `M${f(tx2)} ${f(ty)} q${-30 * s} ${-18 * s} ${-38 * s} ${8 * s} q${12 * s} ${30 * s} ${36 * s} ${32 * s}Z`, "#79bd6a", 0.7);
+      vein(tg, `M${f(tx2)} ${f(ty)} l${f(2 * s)} ${f(44 * s)} M${f(tx2)} ${f(ty + 10 * s)} l${f(-22 * s)} ${f(16 * s)} M${f(tx2)} ${f(ty + 10 * s)} l${f(22 * s)} ${f(16 * s)}`, "#2d5a35", 1, 0.6);
+    }
+    const rg = el("g", {}, mid), tx = 232;
+    fill(rg, `M${tx - 22} ${BASE + 112} Q${tx - 16} 230 ${tx - 12} -40 L${tx + 16} -40 Q${tx + 14} 230 ${tx + 26} ${BASE + 112}Z`, "#7a6244");
+    fill(rg, `M${tx + 4} ${BASE + 112} Q${tx + 4} 230 ${tx + 6} -40 L${tx + 16} -40 Q${tx + 14} 230 ${tx + 26} ${BASE + 112}Z`, "#4d3c2a", 0.55);
+    for (let i = 0; i < 40; i++) {
+      const yy = R2(-30, BASE + 100);
+      vein(rg, `M${tx - 12 + R2(0, 26)} ${f(yy)} q${R2(-3, 3)} ${f(R2(8, 22))} ${R2(-2, 3)} ${f(R2(16, 34))}`, "#3a2d20", 1.1, 0.5);
+    }
+    const rifle = el("g", { transform: `translate(${tx - 30} ${BASE + 108}) rotate(-5)` }, rg);
+    fill(rifle, "M-3 0 L3.5 0 L3 -62 Q2 -76 0 -78 Q-1 -76 -2 -62Z", "#8a5a34");
+    fill(rifle, "M-1.4 -60 L1.8 -60 L1.4 -160 L-0.8 -160Z", "#3a3d44");
+    vein(rifle, "M0.6 -60 L0.4 -160", "#c9ced6", 0.7, 0.8);
+    fill(rifle, "M-2 -52 L3 -52 L3 -40 L-2 -40Z", "#2f3138");
+    vein(rifle, "M-1 -78 L-1 -2", "#c28a58", 0.8, 0.7);
+    const liz = el("g", { transform: `translate(${tx - 31} ${BASE + 108 - 118}) rotate(-5)` }, rg);
+    fill(liz, "M-9 0 Q-5 -4 3 -3 Q8 -4 10 -1 Q8 2 3 2 Q-4 3 -9 0Z", "#6a9a3e");
+    fill(liz, "M-9 0 Q-18 3 -22 -2 Q-16 2 -9 -1Z", "#5a8a35");
+    fill(liz, blobD(9.5, -1, 3.2, 2.5, R2, 6, 0.1), "#7cb04a");
+    el("circle", { cx: 10.5, cy: -2, r: 0.7, fill: "#1c1c1c" }, liz);
+    vein(liz, "M-3 2 l-2 3 M2 2 l1 3 M-4 -3 l-2 -3 M3 -3 l2 -3", "#4a7a2e", 1, 0.9);
+    props.push({ draw(t) {
+      liz.children[0].setAttribute("transform", `scale(1 ${f(1 + Math.sin(t * 2.1) * 0.05)})`);
+    } });
+    const fgL = el("g", { filter: "url(#pBG)" }, L.air);
+    for (const [x, y, a, len, wd, c] of [[-10, 520, -0.5, 190, 40, "#245236"], [30, 560, -0.9, 170, 34, "#2c6340"], [980, 560, 3.6, 200, 42, "#245236"], [950, 40, 2.3, 170, 36, "#2c6340"], [10, -10, 0.9, 190, 36, "#245236"], [740, -20, 1.9, 150, 30, "#2c6340"]]) {
+      fill(fgL, leafD(x, y, a, len, wd, 0.2), c, 0.96);
+      vein(fgL, `M${x} ${y} l${f(Math.cos(a) * len)} ${f(Math.sin(a) * len + len * 0.12)}`, "#14301f", 1.4, 0.6);
+    }
+    {
+      const sg = el("g", { opacity: 1 }, L.air);
+      const gl = el("linearGradient", { id: "shaftJ", x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+      el("stop", { offset: 0, "stop-color": "#fff6c0", "stop-opacity": 0.5 }, gl);
+      el("stop", { offset: 1, "stop-color": "#fff6c0", "stop-opacity": 0 }, gl);
+      const sh = [[260, 70, 340, 600], [420, 70, 470, 560], [640, 60, 540, 560]];
+      sh.forEach(([x, w, x2, yb], i) => el("path", { d: `M${x} -20 L${x + w} -20 L${x2 + w * 1.6} ${yb} L${x2 - 40} ${yb}Z`, fill: "url(#shaftJ)", opacity: 0.55, "data-i": i }, sg));
+      props.push({ draw(t) {
+        sg.setAttribute("opacity", f(0.85 + Math.sin(t * 0.5) * 0.12));
+      } });
+    }
+    const motes = Array.from({ length: 16 }, () => ({ x: R2(0, W), y: R2(40, 420), v: R2(2, 6), ph: R2(0, 6) })), mg = el("g", {}, L.air), mEl = motes.map(() => el("circle", { r: 1.5, fill: "#fff8c8", opacity: 0.7 }, mg));
+    props.push({ draw(t) {
+      motes.forEach((m, i) => {
+        mEl[i].setAttribute("cx", f((m.x + t * m.v) % (W + 40) - 20));
+        mEl[i].setAttribute("cy", f(m.y + Math.sin(t * 0.7 + m.ph) * 14));
+        mEl[i].setAttribute("opacity", f(0.35 + 0.35 * Math.sin(t * 1.3 + m.ph)));
+      });
+    } });
+    const bd = [0, 1].map((i) => el("path", { fill: "none", stroke: "#2a3a4a", "stroke-width": 1.6, "stroke-linecap": "round" }, L.sky));
+    props.push({ draw(t) {
+      bd.forEach((b, i) => {
+        const x = (150 + i * 90 + t * (22 + i * 5)) % (W + 80) - 40, y = 60 + i * 26 + Math.sin(t * 1.3 + i) * 6, w = Math.sin(t * 9 + i * 2) * 4;
+        setD(b, `M${f(x - 9)} ${f(y + w)} Q${f(x - 4)} ${f(y - 3)} ${f(x)} ${f(y)} Q${f(x + 4)} ${f(y - 3)} ${f(x + 9)} ${f(y + w)}`);
+      });
+    } });
+    const lanes = { far: { y: 330, s: 2.55 * (330 - 250) / (468 - 250) }, mid: { y: 400, s: 2.55 * (400 - 250) / (468 - 250) } };
+    return finish2("jungle_garden", o, { lanes, horizon: 250, crowd: [], props, ambience: "jungle_garden", seats: [] }, {});
   }
 
   // src/locations.ts
@@ -2788,6 +3071,7 @@
     };
   }
   var LOCATIONS = {
+    jungle_garden: (o) => jungleGarden(finish, o),
     campus_quad: campus,
     lecture_hall: lecture,
     kitchen,
@@ -2823,8 +3107,8 @@
     }
     return d + "Z";
   };
-  var text = (p, s, x, y, size, fill = INK, anchor = "middle", extra = {}) => {
-    const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill, "font-family": FONT, "font-weight": 700, ...extra }, p);
+  var text = (p, s, x, y, size, fill2 = INK, anchor = "middle", extra = {}) => {
+    const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill: fill2, "font-family": FONT, "font-weight": 700, ...extra }, p);
     t.textContent = s;
     return t;
   };
@@ -2843,9 +3127,9 @@
   var tw = (s, size) => s.length * size * 0.6;
   var prog = (t, t0, d) => clamp((t - t0) / d, 0, 1);
   var uid = 0;
-  var paper = (g, w, h, seed, fill = "#fffbec", tape = true) => {
+  var paper = (g, w, h, seed, fill2 = "#fffbec", tape = true) => {
     el("path", { d: wob(w, h, seed), fill: INK, opacity: 0.12, transform: "translate(3.5 4.5)" }, g);
-    el("path", { d: wob(w, h, seed), fill, stroke: INK, "stroke-width": 1.3, "stroke-linejoin": "round" }, g);
+    el("path", { d: wob(w, h, seed), fill: fill2, stroke: INK, "stroke-width": 1.3, "stroke-linejoin": "round" }, g);
     el("path", { d: wob(w - 3, h - 3, seed + 5, 1.2), fill: "none", stroke: INK, "stroke-width": 0.5, opacity: 0.5 }, g);
     if (tape) for (const sx of [-1, 1]) el("path", { d: `M${f(sx * w * 0.36 - 14)} ${f(-h / 2 - 4)} L${f(sx * w * 0.36 + 12)} ${f(-h / 2 - 6)} L${f(sx * w * 0.36 + 15)} ${f(-h / 2 + 6)} L${f(sx * w * 0.36 - 11)} ${f(-h / 2 + 8)}Z`, fill: "#ead8a0", stroke: INK, "stroke-width": 0.5, opacity: 0.85 }, g);
   };
@@ -2898,7 +3182,7 @@
       const h = b.h ?? contentH + 34;
       paper(inner, w, h, seed, col);
       const cl = clipRev(inner, w, h);
-      lines2.forEach((l, i) => text(cl.c, l, 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size));
+      const tEls = lines2.map((l, i) => text(cl.c, l, b.typed ? -tw(l, size) / 2 : 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size, INK, b.typed ? "start" : "middle", b.typed ? { "font-family": '"Courier New", "Liberation Mono", monospace', "font-weight": 700 } : {}));
       if (hasSub) {
         const sy = -contentH / 2 + lines2.length * size * 1.22 + subSize * 0.95;
         text(cl.c, b.sub, 0, sy, subSize, b.subColor || "#d4552b");
@@ -2912,7 +3196,16 @@
       at(X2, Y, w, h);
       upd = (t) => {
         if (markRun) markRun(easeOut(prog(t, b.markAt ?? b.t + 1.2, 0.4)));
-        cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9)));
+        cl.set(b.typed ? 1 : easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9)));
+        if (b.typed) {
+          const n = Math.floor(prog(t, b.t + 0.3, b.typeDur ?? 1.6) * lines2.join("").length);
+          let k = 0;
+          tEls.forEach((e, i) => {
+            const L2 = lines2[i].length, m = Math.max(0, Math.min(L2, n - k));
+            k += L2;
+            e.textContent = lines2[i].slice(0, m) + (t < b.until - 0.4 && m < L2 + 1 && n < lines2.join("").length + 6 && Math.floor(t * 3) % 2 === 0 && m === L2 && i === lines2.length - 1 ? "|" : "");
+          });
+        }
         if (b.shake) {
           const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t));
           setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a);

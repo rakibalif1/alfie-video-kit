@@ -70,6 +70,13 @@ def amb(tag, dur):
             for k in range(int(rng.integers(3, 6))):
                 i0 = int((c + k * 0.12) * SR); b = tone(f0 * (1 + .06 * k), .08, (1, .3), .05, .003) * .12
                 if i0 + len(b) < n: y[i0:i0 + len(b)] += b * (1 if out else 0.3)
+    elif tag == 'jungle_garden':
+        y += band(n, 3200, 5200) * (0.10 + 0.05 * np.sin(2 * np.pi * 0.23 * t)) + band(n, 150, 600) * 0.06            # insects + leaf hiss
+        for c in rng.uniform(0.3, max(1, dur - 0.5), int(dur / 1.3)):                                              # birdsong
+            f0 = rng.uniform(1800, 3600)
+            for k in range(int(rng.integers(3, 8))):
+                i0 = int((c + k * 0.11) * SR); b = tone(f0 * (1 + .09 * ((k * 5) % 4)), .09, (1, .3), .05, .003) * .16
+                if i0 + len(b) < n: y[i0:i0 + len(b)] += b
     elif tag == 'hall':
         y += band(n, 120, 700) * 0.35 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.11 * t))
         for c in rng.uniform(1, max(2, dur - 1), int(dur / 6)): i0 = int(c * SR); b = lp(noise(.25, .1), 5) * 0.4; y[i0:i0 + len(b)] += b[:max(0, min(len(b), n - i0))] if i0 < n else 0

@@ -19,19 +19,19 @@ const wetEdges = (big: number, fine: number, fb: number, ff: number): Array<[str
   ['feTurbulence', { type: 'fractalNoise', baseFrequency: ff, numOctaves: 3, seed: 5, result: 'n2' }], ['feDisplacementMap', { in: 'd1', in2: 'n2', scale: fine, xChannelSelector: 'G', yChannelSelector: 'B', result: 'd2' }]];
 const granulate = (src: string, lo: number, lowfreq: number): Array<[string, any]> => [
   ['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.55 0.7', numOctaves: 3, seed: 9, result: 'g' }],
-  ['feColorMatrix', { in: 'g', type: 'matrix', values: `0.55 0 0 0 ${lo} 0.55 0 0 0 ${lo} 0.55 0 0 0 ${lo} 0 0 0 0 1`, result: 'gg' }], ['feComposite', { in: 'gg', in2: src, operator: 'in', result: 'gm' }], ['feBlend', { in: src, in2: 'gm', mode: 'multiply', result: 'gr' }],
+  ['feColorMatrix', { in: 'g', type: 'matrix', values: `0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0 0 0 0 1`, result: 'gg' }], ['feComposite', { in: 'gg', in2: src, operator: 'in', result: 'gm' }], ['feBlend', { in: src, in2: 'gm', mode: 'multiply', result: 'gr' }],
   ['feTurbulence', { type: 'fractalNoise', baseFrequency: lowfreq, numOctaves: 2, seed: 21, result: 'b' }],
-  ['feColorMatrix', { in: 'b', type: 'matrix', values: `0.5 0 0 0 0.62 0.5 0 0 0 0.62 0.5 0 0 0 0.6 0 0 0 0 1`, result: 'bb' }], ['feComposite', { in: 'bb', in2: 'gr', operator: 'in', result: 'bm' }], ['feBlend', { in: 'gr', in2: 'bm', mode: 'multiply', result: 'wash' }]];
+  ['feColorMatrix', { in: 'b', type: 'matrix', values: `0.5 0 0 0 0.74 0.5 0 0 0 0.74 0.5 0 0 0 0.72 0 0 0 0 1`, result: 'bb' }], ['feComposite', { in: 'bb', in2: 'gr', operator: 'in', result: 'bm' }], ['feBlend', { in: 'gr', in2: 'bm', mode: 'multiply', result: 'wash' }]];
 const pool = (src: string, r: number): Array<[string, any]> => [
   ['feMorphology', { in: src, operator: 'erode', radius: r, result: 'er' }], ['feComposite', { in: src, in2: 'er', operator: 'out', result: 'rim' }], ['feBlend', { in: src, in2: 'rim', mode: 'multiply', result: 'pooled' }]];
-F('pBG', [...wetEdges(9, 3.2, 0.016, 0.085), ...granulate('d2', 0.66, 0.007), ...pool('wash', 1.1)]);
-F('pFG', [...wetEdges(2.6, 1.4, 0.03, 0.12), ...granulate('d2', 0.76, 0.012), ...pool('wash', 0.9),
-  ['feGaussianBlur', { in: 'SourceAlpha', stdDeviation: 3.2, result: 'ba' }], ['feOffset', { in: 'ba', dx: -3.4, dy: -3.0, result: 'bo' }],
-  ['feComposite', { in: 'SourceAlpha', in2: 'bo', operator: 'out', result: 'sh' }], ['feFlood', { 'flood-color': '#8f88b0', 'flood-opacity': 0.9, result: 'fl' }], ['feComposite', { in: 'fl', in2: 'sh', operator: 'in', result: 'sc' }],
+F('pBG', [...wetEdges(9, 3.2, 0.016, 0.085), ...granulate('d2', 0.78, 0.007), ...pool('wash', 1.1)]);
+F('pFG', [...wetEdges(2.6, 1.4, 0.03, 0.12), ...granulate('d2', 0.84, 0.012), ...pool('wash', 0.9),
+  ['feGaussianBlur', { in: 'SourceAlpha', stdDeviation: 4.5, result: 'ba' }], ['feOffset', { in: 'ba', dx: -5.5, dy: -4.5, result: 'bo' }],
+  ['feComposite', { in: 'SourceAlpha', in2: 'bo', operator: 'out', result: 'sh' }], ['feFlood', { 'flood-color': '#7d73a6', 'flood-opacity': 1, result: 'fl' }], ['feComposite', { in: 'fl', in2: 'sh', operator: 'in', result: 'sc' }],
   ['feComposite', { in: 'sc', in2: 'pooled', operator: 'in', result: 'scm' }], ['feBlend', { in: 'pooled', in2: 'scm', mode: 'multiply' }]]);
-F('pSKY', [...wetEdges(14, 4, 0.01, 0.05), ...granulate('d2', 0.7, 0.005)]);
-F('paper', [['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.9 0.8', numOctaves: 3, seed: 2, result: 't' }], ['feColorMatrix', { in: 't', type: 'matrix', values: '0.2 0 0 0 0.86 0.2 0 0 0 0.85 0.2 0 0 0 0.82 0 0 0 0 1', result: 't1' }],
-  ['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.006 0.03', numOctaves: 2, seed: 14, result: 'f' }], ['feColorMatrix', { in: 'f', type: 'matrix', values: '0.16 0 0 0 0.88 0.16 0 0 0 0.87 0.16 0 0 0 0.84 0 0 0 0 1', result: 'f1' }], ['feBlend', { in: 't1', in2: 'f1', mode: 'multiply' }]], '0%');
+F('pSKY', [...wetEdges(14, 4, 0.01, 0.05), ...granulate('d2', 0.8, 0.005)]);
+F('paper', [['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.9 0.8', numOctaves: 3, seed: 2, result: 't' }], ['feColorMatrix', { in: 't', type: 'matrix', values: '0.16 0 0 0 0.9 0.16 0 0 0 0.89 0.16 0 0 0 0.86 0 0 0 0 1', result: 't1' }],
+  ['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.006 0.03', numOctaves: 2, seed: 14, result: 'f' }], ['feColorMatrix', { in: 'f', type: 'matrix', values: '0.14 0 0 0 0.92 0.14 0 0 0 0.91 0.14 0 0 0 0.88 0 0 0 0 1', result: 'f1' }], ['feBlend', { in: 't1', in2: 'f1', mode: 'multiply' }]], '0%');
 
 const hb = el('filter', { id: 'hblur', x: '-15%', y: '-5%', width: '130%', height: '110%' }, defs);
 export const hblur = el('feGaussianBlur', { stdDeviation: '0 0' }, hb);
@@ -48,7 +48,7 @@ for (const k of ['sky', 'bg', 'ground', 'mid', 'bgActors', 'veil', 'fgActors', '
 export const veilRect = el('rect', { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
 // paper tooth + vignette multiply over the painted world only (cards and captions stay crisp above)
 el('rect', { x: 0, y: 0, width: W, height: H, fill: '#fff', filter: 'url(#paper)', style: 'mix-blend-mode:multiply', 'pointer-events': 'none' }, svg);
-{ const vg = el('radialGradient', { id: 'vgn', cx: '50%', cy: '50%', r: '72%' }, defs); el('stop', { offset: 0.6, 'stop-color': '#fff', 'stop-opacity': 0 }, vg); el('stop', { offset: 1, 'stop-color': '#8a6f58', 'stop-opacity': 0.42 }, vg); el('rect', { x: 0, y: 0, width: W, height: H, fill: 'url(#vgn)', style: 'mix-blend-mode:multiply', 'pointer-events': 'none' }, svg); }
+{ const vg = el('radialGradient', { id: 'vgn', cx: '50%', cy: '50%', r: '72%' }, defs); el('stop', { offset: 0.6, 'stop-color': '#fff', 'stop-opacity': 0 }, vg); el('stop', { offset: 1, 'stop-color': '#8a6f58', 'stop-opacity': 0.3 }, vg); el('rect', { x: 0, y: 0, width: W, height: H, fill: 'url(#vgn)', style: 'mix-blend-mode:multiply', 'pointer-events': 'none' }, svg); }
 export const ui = el('g', {}, svg);                        // screen-space overlays (no camera)
 export const uiCards = el('g', {}, ui);
 export const uiCaps = el('g', {}, ui);
