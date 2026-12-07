@@ -513,18 +513,18 @@
   el("feTurbulence", { type: "fractalNoise", baseFrequency: "0.55", numOctaves: 1, seed: 7, result: "n" }, flt);
   el("feDisplacementMap", { in: "SourceGraphic", in2: "n", scale: 0.55, xChannelSelector: "R", yChannelSelector: "G" }, flt);
   var F = (id, kids, box2 = "-4%") => {
-    const fl = el("filter", { id, x: box2, y: box2, width: "108%", height: "108%", "color-interpolation-filters": "sRGB" }, defs);
+    const fl = el("filter", box2 === "0%" ? { id, x: "0%", y: "0%", width: "100%", height: "100%", "color-interpolation-filters": "sRGB" } : { id, filterUnits: "userSpaceOnUse", x: -90, y: -60, width: W + 180, height: H + 120, "color-interpolation-filters": "sRGB" }, defs);
     for (const [t, a] of kids) el(t, a, fl);
     return fl;
   };
   var wetEdges = (big, fine, fb, ff) => [
     ["feTurbulence", { type: "fractalNoise", baseFrequency: fb, numOctaves: 2, seed: 3, result: "n1" }],
     ["feDisplacementMap", { in: "SourceGraphic", in2: "n1", scale: big, xChannelSelector: "R", yChannelSelector: "G", result: "d1" }],
-    ["feTurbulence", { type: "fractalNoise", baseFrequency: ff, numOctaves: 3, seed: 5, result: "n2" }],
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: ff, numOctaves: 2, seed: 5, result: "n2" }],
     ["feDisplacementMap", { in: "d1", in2: "n2", scale: fine, xChannelSelector: "G", yChannelSelector: "B", result: "d2" }]
   ];
   var granulate = (src, lo, lowfreq) => [
-    ["feTurbulence", { type: "fractalNoise", baseFrequency: "0.55 0.7", numOctaves: 3, seed: 9, result: "g" }],
+    ["feTurbulence", { type: "fractalNoise", baseFrequency: "0.55 0.7", numOctaves: 2, seed: 9, result: "g" }],
     ["feColorMatrix", { in: "g", type: "matrix", values: `0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0 0 0 0 1`, result: "gg" }],
     ["feComposite", { in: "gg", in2: src, operator: "in", result: "gm" }],
     ["feBlend", { in: src, in2: "gm", mode: "multiply", result: "gr" }],
@@ -570,7 +570,8 @@
   for (const [id, x] of [["clipL", 0], ["clipR", W / 2 + 3]]) el("rect", { x: x === 0 ? 0 : x, y: 0, width: W / 2 - 3, height: H }, el("clipPath", { id }, defs));
   var splitLine = el("rect", { x: W / 2 - 3, y: 0, width: 6, height: H, fill: "#fdfcf8", stroke: "#1c1c1c", "stroke-width": 1.6, opacity: 0, "pointer-events": "none" }, svg);
   var L = {};
-  for (const k of ["sky", "bg", "ground", "mid", "bgActors", "veil", "fgActors", "air"]) L[k] = el("g", k === "sky" ? { filter: "url(#pSKY)" } : k === "fgActors" || k === "bgActors" ? { filter: "url(#pFG)" } : k === "air" || k === "veil" ? {} : { filter: "url(#pBG)" }, cam);
+  var world = el("g", { filter: "url(#pBG)" }, cam);
+  for (const k of ["sky", "bg", "ground", "mid", "bgActors", "veil", "fgActors", "air"]) L[k] = el("g", k === "fgActors" ? { filter: "url(#pFG)" } : {}, ["sky", "bg", "ground", "mid"].includes(k) ? world : cam);
   var veilRect = el("rect", { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
   el("rect", { x: 0, y: 0, width: W, height: H, fill: "#fff", filter: "url(#paper)", style: "mix-blend-mode:multiply", "pointer-events": "none" }, svg);
   {

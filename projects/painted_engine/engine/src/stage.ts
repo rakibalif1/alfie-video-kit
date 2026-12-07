@@ -13,12 +13,12 @@ el('feDisplacementMap', { in: 'SourceGraphic', in2: 'n', scale: 0.55, xChannelSe
 
 
 // ---- painted_engine: watercolour / gouache filters (wobbly wet edges, granulation, pigment pooling at edges, inner shade, paper tooth)
-const F = (id: string, kids: Array<[string, any]>, box = '-4%') => { const fl = el('filter', { id, x: box, y: box, width: '108%', height: '108%', 'color-interpolation-filters': 'sRGB' }, defs); for (const [t, a] of kids) el(t, a, fl); return fl; };
+const F = (id: string, kids: Array<[string, any]>, box = '-4%') => { const fl = el('filter', box === '0%' ? { id, x: '0%', y: '0%', width: '100%', height: '100%', 'color-interpolation-filters': 'sRGB' } : { id, filterUnits: 'userSpaceOnUse', x: -90, y: -60, width: W + 180, height: H + 120, 'color-interpolation-filters': 'sRGB' }, defs); for (const [t, a] of kids) el(t, a, fl); return fl; };
 const wetEdges = (big: number, fine: number, fb: number, ff: number): Array<[string, any]> => [
   ['feTurbulence', { type: 'fractalNoise', baseFrequency: fb, numOctaves: 2, seed: 3, result: 'n1' }], ['feDisplacementMap', { in: 'SourceGraphic', in2: 'n1', scale: big, xChannelSelector: 'R', yChannelSelector: 'G', result: 'd1' }],
-  ['feTurbulence', { type: 'fractalNoise', baseFrequency: ff, numOctaves: 3, seed: 5, result: 'n2' }], ['feDisplacementMap', { in: 'd1', in2: 'n2', scale: fine, xChannelSelector: 'G', yChannelSelector: 'B', result: 'd2' }]];
+  ['feTurbulence', { type: 'fractalNoise', baseFrequency: ff, numOctaves: 2, seed: 5, result: 'n2' }], ['feDisplacementMap', { in: 'd1', in2: 'n2', scale: fine, xChannelSelector: 'G', yChannelSelector: 'B', result: 'd2' }]];
 const granulate = (src: string, lo: number, lowfreq: number): Array<[string, any]> => [
-  ['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.55 0.7', numOctaves: 3, seed: 9, result: 'g' }],
+  ['feTurbulence', { type: 'fractalNoise', baseFrequency: '0.55 0.7', numOctaves: 2, seed: 9, result: 'g' }],
   ['feColorMatrix', { in: 'g', type: 'matrix', values: `0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0.5 0 0 0 ${lo} 0 0 0 0 1`, result: 'gg' }], ['feComposite', { in: 'gg', in2: src, operator: 'in', result: 'gm' }], ['feBlend', { in: src, in2: 'gm', mode: 'multiply', result: 'gr' }],
   ['feTurbulence', { type: 'fractalNoise', baseFrequency: lowfreq, numOctaves: 2, seed: 21, result: 'b' }],
   ['feColorMatrix', { in: 'b', type: 'matrix', values: `0.5 0 0 0 0.74 0.5 0 0 0 0.74 0.5 0 0 0 0.72 0 0 0 0 1`, result: 'bb' }], ['feComposite', { in: 'bb', in2: 'gr', operator: 'in', result: 'bm' }], ['feBlend', { in: 'gr', in2: 'bm', mode: 'multiply', result: 'wash' }]];
@@ -44,7 +44,8 @@ el('use', { href: '#camInner' }, camB);
 for (const [id, x] of [['clipL', 0], ['clipR', W / 2 + 3]] as const) el('rect', { x: x === 0 ? 0 : x, y: 0, width: W / 2 - 3, height: H }, el('clipPath', { id }, defs));
 export const splitLine = el('rect', { x: W / 2 - 3, y: 0, width: 6, height: H, fill: '#fdfcf8', stroke: '#1c1c1c', 'stroke-width': 1.6, opacity: 0, 'pointer-events': 'none' }, svg);
 export const L: Record<string, any> = {};
-for (const k of ['sky', 'bg', 'ground', 'mid', 'bgActors', 'veil', 'fgActors', 'air']) L[k] = el('g', k === 'sky' ? { filter: 'url(#pSKY)' } : k === 'fgActors' || k === 'bgActors' ? { filter: 'url(#pFG)' } : k === 'air' || k === 'veil' ? {} : { filter: 'url(#pBG)' }, cam);
+const world = el('g', { filter: 'url(#pBG)' }, cam);          // sky + bg + ground + mid are washed by ONE filter pass (cost)
+for (const k of ['sky', 'bg', 'ground', 'mid', 'bgActors', 'veil', 'fgActors', 'air']) L[k] = el('g', k === 'fgActors' ? { filter: 'url(#pFG)' } : {}, ['sky', 'bg', 'ground', 'mid'].includes(k) ? world : cam);
 export const veilRect = el('rect', { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
 // paper tooth + vignette multiply over the painted world only (cards and captions stay crisp above)
 el('rect', { x: 0, y: 0, width: W, height: H, fill: '#fff', filter: 'url(#paper)', style: 'mix-blend-mode:multiply', 'pointer-events': 'none' }, svg);
