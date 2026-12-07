@@ -36,6 +36,8 @@ export const EXTRAS: Record<string, Look> = {
   landlord: { id: 'landlord', name: 'LANDLORD', sw: 8.8, hem: 2.2, top: { kind: 'polo', color: '#8a9a62' }, trousers: '#6b5a44', hair: { style: 'grey', color: '#b9b6ae' }, facial: 'beard', held: 'keys' },
   warehouse_supervisor: { id: 'warehouse_supervisor', name: 'SUPERVISOR', sw: 8.4, hem: 1.6, top: { kind: 'vest', color: '#e0a43e', accent: '#e8e8dc', shirt: '#f4f1ea' }, trousers: '#33363f', shoes: '#4a3a2a', hair: { style: 'short', color: '#3a2a22' }, hat: { kind: 'hardhat', color: '#f2d24a' }, facial: 'stubble', held: 'clipboard' },
   recruiter: { id: 'recruiter', name: 'RECRUITER', sw: 6.9, top: { kind: 'shirt', color: '#5f9ea0', shirt: '#f4f1ea' }, trousers: '#33363f', hair: { style: 'pony', color: '#7a4a2a' }, lanyard: '#e6853a', headset: true, held: 'tablet' },
+  // NAKAMURA (real person, stylised, silent): about 55, thin, calm, worn farmer's clothes, bare feet, grey stubble.
+  nakamura: { id: 'nakamura', name: 'NAKAMURA', hgt: 0.95, sw: 6.0, hem: 0, top: { kind: 'shirt', color: '#8c8a5a', shirt: '#8c8a5a' }, trousers: '#6b6a4a', shoes: '#c8946a', skin: '#c99a6c', hair: { style: 'short', color: '#8f8c88' }, facial: 'stubble', browCol: '#5a5048' },
   // plain background folk
   student_a: { id: 'student_a', name: '', sw: 8.2, hem: 1.6, top: { kind: 'hoodie', color: '#c4574f' }, trousers: '#3c5a8a', shoes: '#f2efe6', shoeStyle: 'trainer', hair: { style: 'short', color: '#3a2a22' }, bag: { kind: 'backpack', color: '#33425e' } },
   student_b: { id: 'student_b', name: '', sw: 8.0, hem: 1.5, top: { kind: 'puffer', color: '#4c7399' }, trousers: '#2f3a52', shoes: '#e8e4da', shoeStyle: 'trainer', hair: { style: 'bun', color: '#2a1f1c' }, hat: { kind: 'beanie', color: '#e6853a' }, held: 'cup' },
@@ -72,4 +74,4 @@ export function resolveLook(key: string, override: Partial<Look> & { variant?: s
 }
 
 /** speaker display names + caption tag colours */
-export const TAGS: Record<string, string> = { alif: '#4c7399', sam: '#e6853a', narrator: '#8a8f98', slick_sid: '#7a3b66', landlord: '#8a9a62', council_officer: '#1f7a8c', uni_admin: '#8a7aa8', warehouse_supervisor: '#e0a43e', recruiter: '#5f9ea0', fake_officer: '#b89a12', debt_collector: '#5f6b86', dan: '#6f9a8e' };
+export const TAGS: Record<string, string> = { nakamura: '#8c8a5a', alif: '#4c7399', sam: '#e6853a', narrator: '#8a8f98', slick_sid: '#7a3b66', landlord: '#8a9a62', council_officer: '#1f7a8c', uni_admin: '#8a7aa8', warehouse_supervisor: '#e0a43e', recruiter: '#5f9ea0', fake_officer: '#b89a12', debt_collector: '#5f6b86', dan: '#6f9a8e' };

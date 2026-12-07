@@ -55,12 +55,12 @@ function build(b: Beat): Item {
     const markW = b.mark ? 44 : 0; const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0)) + markW; const h = b.h ?? contentH + 34;
     paper(inner, w, h, seed, col);
     const cl = clipRev(inner, w, h);
-    lines.forEach((l, i) => text(cl.c, l, 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size));
+    const tEls = lines.map((l, i) => text(cl.c, l, b.typed ? -tw(l, size) / 2 : 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size, INK, b.typed ? 'start' : 'middle', b.typed ? { 'font-family': '"Courier New", "Liberation Mono", monospace', 'font-weight': 700 } : {}));
     if (hasSub) { const sy = -contentH / 2 + lines.length * size * 1.22 + subSize * 0.95; text(cl.c, b.sub, 0, sy, subSize, b.subColor || '#d4552b'); squig(cl.c, -tw(b.sub, subSize) / 2, tw(b.sub, subSize) / 2, sy + 7, b.subColor || '#d4552b'); }
     let markRun: any = null;
     if (b.mark) { const mk = b.mark === 'cross' ? cross(inner, w / 2 - 28, 0, 1.6) : tick(inner, w / 2 - 28, 0, 1.6); markRun = drawn(mk); }
     at(X, Y, w, h);
-    upd = (t) => { if (markRun) markRun(easeOut(prog(t, b.markAt ?? b.t + 1.2, 0.4))); cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9))); if (b.shake) { const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t)); setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a); } else setT(inner, 0, Math.sin(t * 1.3 + seed) * 1.2, Math.sin(t * 0.9 + seed) * 0.4); };
+    upd = (t) => { if (markRun) markRun(easeOut(prog(t, b.markAt ?? b.t + 1.2, 0.4))); cl.set(b.typed ? 1 : easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9))); if (b.typed) { const n = Math.floor(prog(t, b.t + 0.3, (b.typeDur ?? 1.6)) * lines.join('').length); let k = 0; tEls.forEach((e: any, i: number) => { const L2 = lines[i].length, m = Math.max(0, Math.min(L2, n - k)); k += L2; e.textContent = lines[i].slice(0, m) + (t < b.until - 0.4 && m < L2 + 1 && n < lines.join('').length + 6 && Math.floor(t * 3) % 2 === 0 && m === L2 && i === lines.length - 1 ? '|' : ''); }); } if (b.shake) { const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t)); setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a); } else setT(inner, 0, Math.sin(t * 1.3 + seed) * 1.2, Math.sin(t * 0.9 + seed) * 0.4); };
   } else if (T === 'note') {
     const size = b.size ?? 19; const lines = wrapText(b.text || '', b.wrap ?? 16); const w = b.w ?? Math.max(120, Math.max(...lines.map((l) => tw(l, size))) + 36), h = b.h ?? lines.length * size * 1.25 + 30;
     paper(inner, w, h, seed, '#fff1a8'); const cl = clipRev(inner, w, h); lines.forEach((l, i) => text(cl.c, l, 0, -h / 2 + 26 + i * size * 1.25, size));

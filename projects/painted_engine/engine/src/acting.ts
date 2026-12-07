@@ -39,6 +39,8 @@ export const POSES: Record<string, PoseDef> = {
   stop: { near: [68, 40], far: [38, 72], nh: 'palm', fh: 'rest', tilt: -2, nod: 0.3 },
   present: { near: [64, 61], far: [18, 61], nh: 'open', fh: 'open', lift: 0.6 },
   facepalm: { near: [47, 30], far: [38, 74], nh: 'open', fh: 'rest', tilt: 8, nod: 1.4 },
+  tie: { near: [57, 66], far: [51, 67], nh: 'hold', fh: 'open', tilt: 5, lean: 3.5, nod: 0.3 },
+  tie2: { near: [58.5, 62], far: [50, 69], nh: 'hold', fh: 'hold', tilt: 6, lean: 4.2, nod: 0.3 },
   tremble_hold: { near: [57, 31], far: [33, 34], nh: 'fist', fh: 'fist', tilt: -4 },
 };
 export const REST: Record<string, string> = { alif: 'clasp', sam: 'down' };
@@ -59,6 +61,7 @@ const GESTURES: Record<string, Array<[number, string]>> = {
   facepalm: [[-0.3, 'hold'], [-0.04, 'facepalm'], [1.2, 'facepalm'], [1.6, 'rest']],
   wave: [[-0.3, 'hold'], [-0.04, 'wave'], [0.4, 'wave'], [0.8, 'rest']],
   hold: [[-0.3, 'down'], [0, 'hold'], [10, 'hold']],
+  tie: [[-0.5, 'down'], [0, 'tie'], [0.7, 'tie2'], [1.3, 'tie'], [1.9, 'tie2'], [2.6, 'tie'], [3.1, 'tie2'], [3.8, 'tie'], [4.4, 'tie2'], [5.2, 'tie'], [5.9, 'tie2'], [6.6, 'tie'], [7.3, 'tie2'], [8.0, 'tie'], [8.7, 'tie2'], [9.4, 'tie'], [10, 'tie2'], [14, 'tie']],
 };
 const PERSONA: Record<string, { calm: string[]; strong: Record<string, string[]>; gapMin: number }> = {
   alif: { calm: ['explain', 'point', 'count'], strong: { sly: ['shrug'], worried: ['explain'], angry: ['fist'], happy: ['present'], relieved: ['present'], excited: ['present'], sad: ['think'] }, gapMin: 1.5 },

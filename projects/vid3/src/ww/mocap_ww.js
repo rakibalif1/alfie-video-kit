@@ -7,9 +7,9 @@
 // Walkers: with mocap on, walkPose() (background walkers, entrances) plays the mocap walk, phase driven by distance walked (cycle length measured from the clip, so no sliding).
 (function () {
   const CL = window.MOCAP_CLIPS; if (!CL) return;
-  const XF = 0.32, TALKS = ['talk', 'talk_help', 'talk_open', 'talk', 'talk_two', 'talk_help'], IDLES = ['idle', 'idle2', 'fold', 'idle'], LISTENS = ['listen', 'idle2', 'listen', 'fold'];
+  const XF = 0.32, POOL = { small: ['talk', 'talk', 'talk_open', 'talk'], big: ['talk_two', 'talk_help', 'talk_open', 'point', 'talk_two', 'talk_help'], mad: ['angry', 'talk_help', 'point', 'talk_two'], sad: ['hurt', 'talk', 'hurt', 'talk'], sly: ['talk_help', 'talk', 'shrug', 'talk_open'] }, EMP = { calm: 'small', story: 'small', hush: 'small', excited: 'big', cheer: 'big', surprised: 'big', panic: 'big', angry: 'mad', sad: 'sad', worried: 'sad', sly: 'sly' }, IDLES = ['idle', 'idle2', 'fold', 'idle'], LISTENS = ['listen', 'idle2', 'listen', 'fold'];
   const DEC = {};
-  function clip(n) { const c = CL[n]; if (!c) return null; if (!DEC[n]) { const s = atob(c.d), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); const q = new Int16Array(u.buffer), f = new Float32Array(q.length); for (let i = 0; i < q.length; i++) f[i] = q[i] / 10000; DEC[n] = { f, n: c.n, loop: !!c.loop, dur: c.dur, spd: c.spd, cyc: c.cyc }; } return DEC[n]; }
+  function clip(n) { const c = CL[n]; if (!c) return null; if (!DEC[n]) { const s = atob(c.d), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); const q = new Int16Array(u.buffer), f = new Float32Array(q.length); for (let i = 0; i < q.length; i++) f[i] = q[i] / 10000; DEC[n] = { f, n: c.n, loop: !!c.loop, dur: c.dur, spd: c.spd, cyc: c.cyc, p0: c.p0 }; } return DEC[n]; }
   const NF = 55;
   function norm(v) { for (let g = 0; g < 4; g++) { const o = g * 4, l = Math.hypot(v[o], v[o + 1], v[o + 2], v[o + 3]) || 1; for (let i = 0; i < 4; i++) v[o + i] /= l; } for (let g = 0; g < 12; g++) { const o = 16 + g * 3, l = Math.hypot(v[o], v[o + 1], v[o + 2]) || 1; for (let i = 0; i < 3; i++) v[o + i] /= l; } return v; }
   function lerpV(a, b, u, out) { out = out || new Float32Array(NF); for (let g = 0; g < 4; g++) { const o = g * 4, d = a[o] * b[o] + a[o + 1] * b[o + 1] + a[o + 2] * b[o + 2] + a[o + 3] * b[o + 3], sg = d < 0 ? -1 : 1; for (let i = 0; i < 4; i++) out[o + i] = a[o + i] + (sg * b[o + i] - a[o + i]) * u; } for (let i = 16; i < NF; i++) out[i] = a[i] + (b[i] - a[i]) * u; return norm(out); }
@@ -38,8 +38,8 @@
     const ls = linesOf(), kid = k.length * 31 + k.charCodeAt(0); let t = a, n = 0;
     while (t < b - 0.01) {
       const mine = ls.find((l) => KEY3[l.who] === k && t >= l.start - 0.2 && t < l.start + l.dur - 0.3), other = ls.find((l) => KEY3[l.who] && KEY3[l.who] !== k && t >= l.start && t < l.start + l.dur);
-      if (mine) { const nm = base && base !== 'auto' && 0 ? base : TALKS[hash(kid, mine.i, n++) % TALKS.length], c = clip(nm), end = mine.start + mine.dur; segs.push({ t0: t, clip: nm, loop: c.loop }); t += c.loop ? Math.min(c.dur, Math.max(0.5, end - t)) : Math.max(0.4, c.dur - 0.25); }
-      else { const nxt = ls.filter((l) => KEY3[l.who] === k && l.start - 0.2 > t).map((l) => l.start - 0.2)[0], nm = (base && base !== 'auto') ? base : (other ? LISTENS : IDLES)[hash(kid, Math.floor(t * 2), n++) % 4], c = clip(nm); segs.push({ t0: t, clip: nm, loop: true }); t += Math.max(0.6, Math.min(c.dur, nxt === undefined ? 9e9 : nxt - t)); }
+      if (mine) { const nm = base && base !== 'auto' && 0 ? base : (POOL[EMP[mine.emo] || 'small'])[hash(kid, mine.i, n++) % 4], c = clip(nm), end = mine.start + mine.dur; segs.push({ t0: t, clip: nm, loop: c.loop }); t += c.loop ? Math.min(c.dur, Math.max(0.5, end - t)) : Math.max(0.4, c.dur - 0.25); }
+      else { const nxt = ls.filter((l) => KEY3[l.who] === k && l.start - 0.2 > t).map((l) => l.start - 0.2)[0], hh = hash(kid, Math.floor(t * 2), n++), nm = (base && base !== 'auto') ? base : (other && hh % 4 === 0 && other.start + other.dur - t > 1.0 ? 'nod' : (other ? LISTENS : IDLES)[hh % 4]), c = clip(nm); segs.push({ t0: t, clip: nm, loop: c.loop }); if (!c.loop) { t += c.dur - 0.15; continue; } t += Math.max(0.6, Math.min(c.dur, nxt === undefined ? 9e9 : nxt - t)); }
     }
   }
   const IW = (u, a, b) => { const T = a / 2 + (1 - b - a) + b / 2; const x = u < a ? u * u / (2 * a) : u <= 1 - b ? a / 2 + (u - a) : a / 2 + (1 - b - a) + (u - (1 - b)) - (u - (1 - b)) * (u - (1 - b)) / (2 * b); return x / T; }; // walked fraction with ramp up/down; returns 0..1 of total distance, T normalised so that cruise speed = D/(dur*(...))
@@ -50,12 +50,12 @@
     let cur = 0; const end = DUR + 2;
     ev.forEach((b, i) => { auto(k, cur, b.T, segs, base); const nxtT = i + 1 < ev.length ? ev[i + 1].T : end;
       if (b.t === 'walk') { const nm = b.clip || 'walk', c = clip(nm); if (!c || !c.spd) { cur = b.T; return; } const x0 = b.from !== undefined ? worldX(b.from) : (CHARS[k] ? CHARS[k].base : 0), x1 = worldX(b.to), Dd = Math.abs(x1 - x0), a = 0.12, bb = 0.22, Tt = a / 2 + (1 - bb - a) + bb / 2, dur = b.dur || Dd / (c.spd * (1 / Tt) * 1) * 1.0 * 1 / 1;
-        const durW = b.dur || (Dd * Tt / c.spd); segs.push({ t0: b.T, clip: nm, loop: true, walk: { x0, x1, dur: durW, spd: c.spd, a, b: bb, Tt, ry0: CHARS[k] ? CHARS[k].rry : 0 } }); cur = b.T + durW + 0.05; return; }
+        const durW = b.dur || (Dd * Tt / c.spd); segs.push({ t0: b.T, clip: nm, loop: true, xf: 0.16, walk: { x0, x1, dur: durW, spd: c.spd, a, b: bb, Tt, ry0: CHARS[k] ? CHARS[k].rry : 0 } }); cur = b.T + durW + 0.05; return; }
       const nm = b.clip, c = clip(nm); if (!c) { cur = b.T; return; } const lp = b.loop === undefined ? c.loop : !!b.loop; segs.push({ t0: b.T, clip: nm, loop: lp }); cur = lp ? (b.hold !== undefined ? b.T + b.hold : nxtT) : Math.min(nxtT, b.T + c.dur - 0.25); });
     auto(k, cur, end, segs, base); segs.sort((p, q) => p.t0 - q.t0); return segs;
   }
-  function segTime(s, t) { if (s.walk) { const w = s.walk, u = Math.min(1, Math.max(0, (t - s.t0) / w.dur)), d = IW(u, w.a, w.b) * Math.abs(w.x1 - w.x0); return d / w.spd; } return t - s.t0; }
-  function evalAt(segs, i, t) { const s = segs[i], v = sample(s.clip, segTime(s, t), s.loop); if (i > 0 && t - s.t0 < XF) { const u = (t - s.t0) / XF; return lerpV(evalAt(segs, i - 1, t), v, u * u * (3 - 2 * u)); } return v; }
+  function segTime(s, t) { if (s.walk) { const w = s.walk, u = Math.min(1, Math.max(0, (t - s.t0) / w.dur)), d = IW(u, w.a, w.b) * Math.abs(w.x1 - w.x0); return d / w.spd + (clip(s.clip).p0 || 0); } return t - s.t0; }
+  function evalAt(segs, i, t) { const s = segs[i], v = sample(s.clip, segTime(s, t), s.loop); const xf = s.xf || XF; if (i > 0 && t - s.t0 < xf) { const u = (t - s.t0) / xf; return lerpV(evalAt(segs, i - 1, t), v, u * u * (3 - 2 * u)); } return v; }
   function segAt(segs, t) { let i = 0; while (i + 1 < segs.length && segs[i + 1].t0 <= t) i++; return i; }
   const isOn = (k) => { const ct = ((MC.spec && MC.spec.cast) || []).find((c) => c.key === k); return !!(MC.spec && MC.spec.mocap || window.MOCAP_ALL) && !(ct && ct.mocap === false); };
   const _init = init3d; init3d = function (name, sp) { MC.spec = sp; sp.__name = name; MC.TL = {}; MC.on = !!(sp.mocap || window.MOCAP_ALL); const r = _init.apply(this, arguments); for (const k in CHARS) { CHARS[k].rry = CHARS[k].root.rotation.y; } return r; };

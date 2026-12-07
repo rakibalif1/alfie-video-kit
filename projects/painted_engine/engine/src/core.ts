@@ -136,7 +136,8 @@ export const toRGB = (h: string): number[] => [1, 3, 5].map((i) => parseInt(h.sl
 export const hex = (c: number[]) => '#' + c.map((v) => Math.round(clamp(v, 0, 255)).toString(16).padStart(2, '0')).join('');
 export const mixHex = (a: string, b: string, t: number) => { const A = toRGB(a), B = toRGB(b); return hex(A.map((v, i) => v + (B[i] - v) * t)); };
 /** paper-relative wash: a muted tint of an accent colour on warm paper */
-export const wash = (n: any, colour: string, k = 0.3) => { n.setAttribute('fill', mixHex(PAPER, colour, k)); return n; };
+export const PAINTED = true;   // painted_engine: washes are much richer than the line-art engine's pale tints
+export const wash = (n: any, colour: string, k = 0.3) => { n.setAttribute('fill', mixHex(PAPER, colour, PAINTED ? Math.min(0.96, 0.5 + k * 0.95) : k)); return n; };
 
 /** world pen weights (screen units at zoom 1) */
 export const PS = 0.82, PD = 0.5;
