@@ -1,0 +1,268 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "light",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "phone",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3.0
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 10.0
+  }
+ ],
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 63
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "Twenty"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 64
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 65,
+    "text": "Check your pay"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 66,
+    "text": "Then"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 67,
+    "text": "These"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 68,
+    "text": "Anything"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 69,
+    "text": "Next"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 63
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 64,
+    "text": "Recap"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 65,
+    "text": "payslip"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 66,
+    "text": "Then"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 67,
+    "text": "change"
+   },
+   "who": "alif",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 68
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.8
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 63,
+    "text": "Twenty"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 80,
+   "text": "20 hours a week in term time",
+   "until": {
+    "line": 64
+   }
+  },
+  {
+   "at": {
+    "line": 64,
+    "text": "Recap"
+   },
+   "type": "list",
+   "style": "stack",
+   "title": "Recap",
+   "x": 770,
+   "y": 120,
+   "size": 17,
+   "w": 400,
+   "items": [
+    {
+     "text": "Limit is per week",
+     "mark": "tick",
+     "at": {
+      "line": 64,
+      "text": "limit"
+     }
+    },
+    {
+     "text": "eVisa, share code, term dates",
+     "mark": "tick",
+     "at": {
+      "line": 64,
+      "text": "Check"
+     }
+    },
+    {
+     "text": "Pay vs minimum wage",
+     "mark": "tick",
+     "at": {
+      "line": 65,
+      "text": "Check"
+     }
+    },
+    {
+     "text": "First payslip",
+     "mark": "tick",
+     "at": {
+      "line": 65,
+      "text": "payslip"
+     }
+    },
+    {
+     "text": "Careers service + placement",
+     "mark": "tick",
+     "at": {
+      "line": 66,
+      "text": "careers"
+     }
+    },
+    {
+     "text": "UK-style CV",
+     "mark": "tick",
+     "at": {
+      "line": 66,
+      "text": "UK-style"
+     }
+    }
+   ],
+   "until": {
+    "line": 67
+   }
+  },
+  {
+   "at": {
+    "line": 67,
+    "text": "GOV.UK"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 100,
+   "text": "Check GOV.UK",
+   "sub": "And your international advice team",
+   "until": {
+    "line": 68
+   }
+  },
+  {
+   "at": {
+    "line": 69,
+    "text": "Next"
+   },
+   "type": "banner",
+   "x": 480,
+   "y": 80,
+   "text": "Next: students and council tax",
+   "until": "end"
+  }
+ ]
+}

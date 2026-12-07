@@ -1,7 +1,7 @@
 // figure.ts: ONE parametric body for hosts and extras. Posable arms (IK), standing / sitting / walking legs,
 // a full face rig (brows, eyes, Rhubarb mouth shapes, sweat, vein, blush, puff), hair/hat/glasses/props by parameters.
 // Figure space: ~96 units tall, feet on y = 120, facing +x, centred on x = 40.
-import { el, pen, shape, paint, blot, limb, solid, joint, shoe, setD, setA, f, pt, taperPath, quad, PAPER, V2, lerp, clamp, W, H } from './core';
+import { el, pen, shape, paint, blot, limb, solid, joint, shoe, setD, setA, f, pt, taperPath, quad, PAPER, V2, lerp, clamp, W, H, env } from './core';
 
 export interface Look {
   id: string; name: string;
@@ -263,6 +263,7 @@ export function createFigure(parent: Element, look: Look, opts: { scaleBoost?: n
     return { d: `M${pt(l)} Q${f(mx)} ${f(my - 0.9 - c * 0.4)} ${pt(r)} Q${f(mx + ww * 0.34)} ${f(my + hh)} ${f(mx)} ${f(my + hh + 0.25)} Q${f(mx - ww * 0.34)} ${f(my + hh)} ${pt(l)}Z`, open: true };
   };
 
+  let windOn = false;
   const self: any = { g, look, ug, heldKinds, pw };
   const getHandNode = (n: any) => n;
   self.draw = (S: FigState) => {
@@ -384,6 +385,7 @@ export function createFigure(parent: Element, look: Look, opts: { scaleBoost?: n
     const hp = hairPaths(hc, look.hair.style);
     setD(hairB, hp.back); setD(hairF, hp.front); setD(hairLine, hp.line);
     if (hairBun) setD(hairBun, hp.bun);
+    if (env.wind) { const hw = Math.sin(_clock * 2.1 + 0.6) * 0.35 + 0.45; hairB.setAttribute('transform', `translate(${f(-hw * 0.7)} ${f(hw * 0.12)})`); if (hairBun) hairBun.setAttribute('transform', `translate(${f(-hw * 1.1)} 0)`); windOn = true; } else if (windOn) { hairB.removeAttribute('transform'); if (hairBun) hairBun.removeAttribute('transform'); windOn = false; }
     setD(nose, `M${f(hc[0] + 4.8)} ${f(hc[1] - 0.6)} Q${f(hc[0] + 6.4)} ${f(hc[1] + 1.4)} ${f(hc[0] + 4.6)} ${f(hc[1] + 2)}`);
     const eyeY = hc[1] - 0.2 + (S.lookY || 0) * 0.3;
     const ex = [hc[0] + 0.9 + S.lookX * 0.5, hc[0] + 3.7 + S.lookX * 0.6];

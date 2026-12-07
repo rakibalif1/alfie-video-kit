@@ -112,17 +112,18 @@ export function dog(g: any, x: number, base: number, s = 1, dir: 1 | -1 = 1): Pr
     setD(eye, `M${f(X(19))} ${f(Y(-19))} a0.9 0.9 0 1 0 0.1 0Z`); setD(nose, `M${f(X(26))} ${f(Y(-17))} a1.4 1.2 0 1 0 0.1 0Z`);
   } };
 }
-export function bus(g: any, lane: number, dur = 26): Prop {
-  const gg = el('g', {}, g);
+export function bus(g: any, lane: number, dur = 26, sc = 0.9): Prop {
+  const gg = el('g', {}, g); gg.style.setProperty('--ps', String(1 / sc));   // pen weight stays the same however big the bus is
   paint(gg, '#c4574f', PS).setAttribute('d', 'M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z'); wash(gg.lastChild, '#c4574f', 0.75);
   pen(gg, PS).setAttribute('d', 'M0 -22 L100 -22 M0 -3 L100 -3');
-  for (let i = 0; i < 6; i++) { const wx = 6 + i * 15; const r = shape(gg, PD); r.setAttribute('d', rectD(wx, -44, wx + 11, -27)); wash(r, '#b8d0df', 0.6); const r2 = shape(gg, PD); r2.setAttribute('d', rectD(wx, -20, wx + 11, -6)); wash(r2, '#b8d0df', 0.6); }
-  [18, 80].forEach((wx) => { el('circle', { cx: wx, cy: 0, r: 6, fill: '#2d303b', stroke: '#1c1c1c', 'stroke-width': 0.6 }, gg); });
+  for (let i = 0; i < 5; i++) { const wx = 6 + i * 15; const r = shape(gg, PD); r.setAttribute('d', rectD(wx, -44, wx + 11, -27)); wash(r, '#b8d0df', 0.6); const r2 = shape(gg, PD); r2.setAttribute('d', rectD(wx, -20, wx + 11, -6)); wash(r2, '#b8d0df', 0.6); }
+  { const dr = shape(gg, PS); dr.setAttribute('d', rectD(82, -35, 95, -2)); wash(dr, '#b8d0df', 0.6); pen(gg, PD).setAttribute('d', 'M88.5 -35 L88.5 -2'); }   // door: 33 units tall = one person (bus is 1.6 persons)
+  [18, 80].forEach((wx) => { el('circle', { cx: wx, cy: 0, r: 6, fill: '#2d303b', stroke: '#1c1c1c', 'stroke-width': 0.6 / sc }, gg); });
   label(gg, '23 TOWN CENTRE', 50, -49.5, 5.5, 700);
-  return { draw(t) { const u = ((t + lane) % dur) / dur, x = -130 + u * (W + 260); setA(gg, 'transform', `translate(${f(x)} ${lane}) scale(0.9)`); gg.setAttribute('opacity', f(1)); } };
+  return { draw(t) { const u = ((t + lane) % dur) / dur, x = -130 + u * (W + 260); setA(gg, 'transform', `translate(${f(x)} ${lane}) scale(${f(sc)})`); gg.setAttribute('opacity', f(1)); } };
 }
 export function lampPost(g: any, x: number, base: number, h = 70): void {
-  pen(g, PS * 1.5).setAttribute('d', `M${x} ${base} L${x} ${base - h} Q${x} ${base - h - 8} ${x + 8} ${base - h - 8}`);
+  pen(g, PS * (1.5 + Math.max(0, h - 90) / 160)).setAttribute('d', `M${x} ${base} L${x} ${base - h} Q${x} ${base - h - 8} ${x + 8} ${base - h - 8}`);
   const hd = shape(g, PS); hd.setAttribute('d', `M${x + 3} ${base - h - 10} L${x + 16} ${base - h - 10} L${x + 14} ${base - h - 5} L${x + 5} ${base - h - 5}Z`); wash(hd, '#d9d6cc', 0.4);
   pen(g, PS).setAttribute('d', `M${x - 3} ${base} L${x + 3} ${base}`);
 }
@@ -157,4 +158,28 @@ export function shelf(g: any, x0: number, x1: number, y: number, rows = 3, rowH 
 export function rain(g: any, n = 70): Prop {
   const p = pen(g, 0.5, '#7a8a9a'); const r = seeded(9); const D = Array.from({ length: n }, () => [r(0, W), r(0, H), r(0.7, 1.3)]);
   return { draw(t) { let d = ''; for (const [x, y, k] of D) { const yy = (y + t * 520 * k) % (H + 30) - 15, xx = (x - t * 90 * k + W * 2) % (W + 20); d += `M${f(xx)} ${f(yy)} l-3 10 `; } setD(p, d); p.setAttribute('opacity', '0.55'); } };
+}
+
+/** 2 to 4 small line-art birds ("v" wings) drifting slowly across the sky band */
+export function birds(g: any, seed = 1, n = 0): Prop {
+  const r = seeded(seed * 7 + 3); const N = n || 2 + Math.floor(r(0, 2.99));
+  const B = Array.from({ length: N }, (_, i) => ({ x0: r(0, W + 120), y: 44 + r(0, 80), v: 11 + r(0, 9), s: 1.15 + r(0, 0.6), ph: r(0, 6.28), fl: 3.2 + r(0, 1.2), dir: 1 }));
+  const p = pen(g, PS * 1.5);
+  return { draw(t) {
+    let d = '';
+    for (const b of B) {
+      const x = ((b.x0 + t * b.v) % (W + 120)) - 60, y = b.y + Math.sin(t * 0.7 + b.ph) * 5, w = 8 * b.s, up = Math.sin(t * b.fl * 2 + b.ph);   // up: -1 wings down .. +1 wings up
+      const tip = -up * 5.5 * b.s;
+      d += `M${f(x - w)} ${f(y + tip)} Q${f(x - w * 0.45)} ${f(y + tip * 0.3 - 1.5 * b.s)} ${f(x)} ${f(y)} Q${f(x + w * 0.45)} ${f(y + tip * 0.3 - 1.5 * b.s)} ${f(x + w)} ${f(y + tip)} `;
+    }
+    setD(p, d);
+  } };
+}
+/** a plain wooden chair, side view, in world coordinates. (x, y) = floor under the hips, dir = facing, s = figure scale. */
+export function chair(g: any, x: number, y: number, dir: 1 | -1, s: number): void {
+  const X = (lx: number) => x + dir * (lx - 40) * s, Y = (ly: number) => y + (ly - 120) * s;
+  const x0 = Math.min(X(25), X(53)), x1 = Math.max(X(25), X(53));
+  pen(g, PS * 1.2).setAttribute('d', `M${f(X(28))} ${f(Y(96))} L${f(X(28))} ${f(Y(119))} M${f(X(50))} ${f(Y(96))} L${f(X(50))} ${f(Y(119))} M${f(X(26.5))} ${f(Y(96))} L${f(X(26))} ${f(Y(60))}`);
+  const bk = shape(g, PS); setD(bk, `M${f(X(24.5))} ${f(Y(62))} L${f(X(27.5))} ${f(Y(62))} L${f(X(28.2))} ${f(Y(84))} L${f(X(25.2))} ${f(Y(84))}Z`); wash(bk, '#c9a77c', 0.5);
+  const st = shape(g, PS); setD(st, `M${f(x0)} ${f(Y(96))} L${f(x1)} ${f(Y(96))} L${f(x1)} ${f(Y(99.2))} L${f(x0)} ${f(Y(99.2))}Z`); wash(st, '#c9a77c', 0.5);
 }

@@ -3,7 +3,7 @@
 // council_office, library, job_fair, cafe_workplace, bus_stop, bedroom_laptop, bank, doorstep.
 // Every location: depth lanes (far, mid; the cast stand in the foreground lane at HERO_Y), a default background crowd,
 // three funny life details ("gags") and an ambience tag for the audio step.
-import { el, pen, shape, paint, blot, setD, setA, f, wash, mixHex, PS, PD, W, H, seeded, lerp, smooth, clamp, V2, PAPER } from './core';
+import { el, pen, shape, paint, blot, setD, setA, f, wash, mixHex, PS, PD, W, H, seeded, lerp, smooth, clamp, V2, PAPER, env } from './core';
 import { L, defs } from './stage';
 import * as P from './props';
 import { label, box, rectD, Prop } from './props';
@@ -12,11 +12,14 @@ import type { BgSpec, Lane } from './extras';
 export const HERO_Y = 468, HERO_S = 2.55;
 export interface Loc {
   name: string; stub: boolean; lanes: Record<string, Lane>; horizon: number; crowd: BgSpec[]; props: Prop[];
-  ambience: string; gagSlots: Record<string, any>; sortables: Array<{ g: any; y: number }>; sitY?: number; tod?: string;
+  ambience: string; gagSlots: Record<string, any>; sortables: Array<{ g: any; y: number }>; sitY?: number; tod?: string; seats?: number[];   // seats: x of seats the location already draws (benches) so a sitting actor there gets no extra chair
+ 
   draw(t: number, wd: number): void;
 }
 export type Opts = { gags: any[]; seed: number; tod: string; weather: string };
 export const laneS = (y: number, horizon: number) => HERO_S * (y - horizon) / (HERO_Y - horizon);
+/** a person's height (feet to head top) on the lane at screen y, in world units */
+export const personH = (y: number, horizon: number) => 104 * laneS(y, horizon);
 const mkLanes = (horizon: number, far: number, mid: number): Record<string, Lane> => ({ far: { y: far, s: laneS(far, horizon) }, mid: { y: mid, s: laneS(mid, horizon) } });
 
 // ---------------------------------------------------------------- gag registry (generic life details)
@@ -35,7 +38,7 @@ export const GAGS: Record<string, GagB> = {
   pigeon: (g, o) => P.bird(g, o.x, o.y, o.s ?? 1, o.dir ?? 1, o.seed ?? 3, 'peck'),
   pigeons: (g, o) => { const bs = [0, 1, 2].map((i) => P.bird(g, o.x + i * 26, o.y + (i % 2) * 4, o.s ?? 1, i % 2 ? 1 : -1, i + 2, 'peck')); return { draw: (t, w) => bs.forEach((b) => b.draw(t, w)) }; },
   sleeper_zzz: (g, o) => P.zzz(g, o.x, o.y),
-  bus: (g, o) => P.bus(g, o.y ?? 400, o.dur ?? 26),
+  bus: (g, o, loc) => P.bus(g, o.y ?? 400, o.dur ?? 26, personH(o.y ?? 400, loc.horizon) / 30),   // bus = 1.6 persons tall (48 units)
   steam: (g, o) => P.steam(g, o.x, o.y, 3, o.s ?? 1),
   squirrel: (g, o) => squirrel(g, o.x, o.y, o.s ?? 1),
   frisbee: (g, o) => frisbee(g, o.x, o.y),
@@ -69,9 +72,9 @@ Object.assign(GAGS, {
   wet_floor: (g, o) => { const a = paint(g, '#e8d23a', PS); setD(a, `M${o.x - 12} ${o.y} L${o.x - 7} ${o.y - 30} L${o.x + 7} ${o.y - 30} L${o.x + 12} ${o.y}Z`); T(g, 'WET', o.x, o.y - 18, 6.4); T(g, 'FLOOR', o.x, o.y - 10, 5.4); return { draw() {} }; },
   umbrella: (g, o) => { const can = paint(g, o.color || '#c4574f', PS); const hd = pen(g, PS * 1.3); return { draw(t) { const w = o.w ?? 150, sway = Math.sin(t * 1.1) * 1.2; setD(can, `M${f(o.x - w / 2)} ${f(o.y)} Q${f(o.x - w / 2 + 6)} ${f(o.y - 46)} ${f(o.x + sway)} ${f(o.y - 50)} Q${f(o.x + w / 2 - 6)} ${f(o.y - 46)} ${f(o.x + w / 2)} ${f(o.y)} Q${f(o.x + w / 4)} ${f(o.y - 8)} ${f(o.x)} ${f(o.y)} Q${f(o.x - w / 4)} ${f(o.y - 8)} ${f(o.x - w / 2)} ${f(o.y)}Z`); wash(can, o.color || '#c4574f', 0.75); setD(hd, `M${o.x} ${o.y} L${o.x} ${o.y + 70} q0 8 -6 8`); } }; },
   timetable: (g, o) => { box(g, o.x - 26, o.y - 40, o.x + 26, o.y + 16, '#f4efe0', 0.5, PS); let d = ''; for (let i = 0; i < 6; i++) d += `M${o.x - 20} ${o.y - 30 + i * 7} l${20 + (i % 3) * 4} 0 `; pen(g, PD).setAttribute('d', d); el('circle', { cx: o.x + 12, cy: o.y - 6, r: 6, fill: 'none', stroke: '#1c1c1c', 'stroke-width': 0.7 }, g); pen(g, PD).setAttribute('d', `M${o.x + 9.5} ${o.y - 8} l0 0 M${o.x + 14.5} ${o.y - 8} l0 0 M${o.x + 8.5} ${o.y - 4} q3.5 4 7 0`); return { draw() {} }; },
-  bus_cycle: (g, o) => { const gg = el('g', {}, g); paint(gg, '#c4574f', PS).setAttribute('d', 'M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z'); wash(gg.lastChild, '#c4574f', 0.75); pen(gg, PS).setAttribute('d', 'M0 -22 L100 -22 M0 -3 L100 -3'); for (let i = 0; i < 6; i++) { const r = shape(gg, PD); r.setAttribute('d', rectD(6 + i * 15, -44, 17 + i * 15, -27)); wash(r, '#b8d0df', 0.6); } [18, 80].forEach((wx) => el('circle', { cx: wx, cy: 0, r: 6, fill: '#2d303b', stroke: '#1c1c1c', 'stroke-width': 0.6 }, gg)); T(gg, '23', 50, -49.5, 6);
+  bus_cycle: (g, o, loc) => { const bsc = personH(o.y, loc.horizon) / 30; const gg = el('g', {}, g); gg.style.setProperty('--ps', String(1 / bsc)); paint(gg, '#c4574f', PS).setAttribute('d', 'M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z'); wash(gg.lastChild, '#c4574f', 0.75); pen(gg, PS).setAttribute('d', 'M0 -22 L100 -22 M0 -3 L100 -3'); for (let i = 0; i < 5; i++) { const r = shape(gg, PD); r.setAttribute('d', rectD(6 + i * 15, -44, 17 + i * 15, -27)); wash(r, '#b8d0df', 0.6); } { const dr = shape(gg, PS); dr.setAttribute('d', rectD(82, -35, 95, -2)); wash(dr, '#b8d0df', 0.6); pen(gg, PD).setAttribute('d', 'M88.5 -35 L88.5 -2'); } [18, 80].forEach((wx) => el('circle', { cx: wx, cy: 0, r: 6, fill: '#2d303b', stroke: '#1c1c1c', 'stroke-width': 0.6 / bsc }, gg)); T(gg, '23', 50, -49.5, 6);
     // arrives, waits, leaves, then comes back again (the joke), 22 s cycle
-    return { draw(t) { const c = t % 22; let x: number; if (c < 3) x = -130 + (c / 3) ** 0.6 * (o.stop + 130); else if (c < 6) x = o.stop; else if (c < 9) x = o.stop + ((c - 6) / 3) ** 2 * 1100; else if (c < 13) x = -200; else if (c < 15) x = -130 + ((c - 13) / 2) ** 0.6 * (o.stop + 130); else x = o.stop + (c < 17 ? 0 : ((c - 17) / 3) ** 2 * 1100); setA(gg, 'transform', `translate(${f(x)} ${o.y}) scale(0.9)`); } }; },
+    return { draw(t) { const c = t % 22; let x: number; if (c < 3) x = -130 + (c / 3) ** 0.6 * (o.stop + 130); else if (c < 6) x = o.stop; else if (c < 9) x = o.stop + ((c - 6) / 3) ** 2 * 1100; else if (c < 13) x = -200; else if (c < 15) x = -130 + ((c - 13) / 2) ** 0.6 * (o.stop + 130); else x = o.stop + (c < 17 ? 0 : ((c - 17) / 3) ** 2 * 1100); setA(gg, 'transform', `translate(${f(x)} ${o.y}) scale(${f(bsc)})`); } }; },
 });
 function squirrel(g: any, x: number, y: number, s: number): Prop {
   const body = paint(g, '#b9825a', PS * 0.8), tail = paint(g, '#b9825a', PS * 0.8), head = paint(g, '#b9825a', PS * 0.8), book = paint(g, '#4c7399', PD), eye = blot(g);
@@ -95,11 +98,18 @@ function fishbowl(g: any, x: number, y: number): Prop {
 const clouds = (g: any) => { const cs = [[40, 52, 1.1], [330, 24, 0.8], [620, 100, 1.0], [860, 40, 0.8]].map(([x, y, k]) => ({ n: pen(g, PD, '#1c1c1c'), x, y, k })); cs.forEach((c) => c.n.setAttribute('opacity', '0.45')); return { draw(t: number) { cs.forEach((c, i) => { const x = c.x + t * (0.8 + i * 0.2), k = c.k; setD(c.n, `M${f(x)} ${f(c.y)} q${f(18 * k)} ${f(-10 * k)} ${f(38 * k)} ${f(-4 * k)} q${f(14 * k)} ${f(-13 * k)} ${f(36 * k)} ${f(-2 * k)} q${f(20 * k)} ${f(-3 * k)} ${f(28 * k)} ${f(6 * k)} M${f(x + 10 * k)} ${f(c.y + 6 * k)} q${f(30 * k)} ${f(3 * k)} ${f(70 * k)} 0`); }); } } as Prop; };
 const sky = (top = '#d9e7f1', bot = '#fbf7ea', h = 292) => { const gr = el('linearGradient', { id: 'sky' + top.slice(1), x1: 0, y1: 0, x2: 0, y2: 1 }, defs); el('stop', { offset: 0, 'stop-color': top }, gr); el('stop', { offset: 1, 'stop-color': bot }, gr); el('rect', { x: -400, y: -300, width: W + 800, height: h + 300, fill: `url(#sky${top.slice(1)})` }, L.sky); };
 const groundRect = (y0: number, col: string, k = 0.36) => { const n = shape(L.ground, PS); setD(n, `M-400 ${y0} L${W + 400} ${y0} L${W + 400} ${H + 300} L-400 ${H + 300}Z`); wash(n, col, k); return n; };
-const tufts = (g: any, R: any, y0: number, y1: number, n: number, skipX?: [number, number]) => { let d = ''; for (let i = 0; i < n; i++) { const x = R(0, W), y = R(y0, y1); if (skipX && x > skipX[0] && x < skipX[1] && y > 400) continue; const s = 2.2 + (y - y0) * 0.012; d += `M${f(x)} ${f(y)} l${f(-s * 0.5)} ${f(-s * 1.6)} M${f(x)} ${f(y)} l${f(s * 0.1)} ${f(-s * 2)} M${f(x)} ${f(y)} l${f(s * 0.6)} ${f(-s * 1.5)} `; } pen(g, PD * 0.9).setAttribute('d', d); };
+const tufts = (g: any, R: any, y0: number, y1: number, n: number, skipX?: [number, number]): Prop => {
+  const T: number[][] = [];
+  for (let i = 0; i < n; i++) { const x = R(0, W), y = R(y0, y1); if (skipX && x > skipX[0] && x < skipX[1] && y > 400) continue; T.push([x, y, 2.2 + (y - y0) * 0.012]); }
+  const p = pen(g, PD * 0.9);
+  const build = (t: number, wv: number) => { let d = ''; T.forEach(([x, y, s], i) => { const w = env.wind ? (wv * 2.4 + Math.sin(t * 3.1 + i * 1.3) * 0.5) * s * 0.45 : 0; d += `M${f(x)} ${f(y)} l${f(-s * 0.5 + w)} ${f(-s * 1.6)} M${f(x)} ${f(y)} l${f(s * 0.1 + w)} ${f(-s * 2)} M${f(x)} ${f(y)} l${f(s * 0.6 + w)} ${f(-s * 1.5)} `; }); return d; };
+  p.setAttribute('d', build(0, 0)); let still = true;
+  return { draw(t, wv = 0) { if (!env.wind) { if (!still) { p.setAttribute('d', build(0, 0)); still = true; } return; } still = false; p.setAttribute('d', build(t, wv)); } };
+};
 
 function finish(name: string, o: Opts, base: Partial<Loc> & { props?: Prop[] }, slots: Record<string, any>, stub = false): Loc {
   const props: Prop[] = base.props || [];
-  const loc: Loc = { name, stub, lanes: base.lanes!, horizon: base.horizon!, crowd: base.crowd || [], props, ambience: base.ambience || 'room', gagSlots: slots, sortables: base.sortables || [], sitY: base.sitY, draw(t, wd) { props.forEach((p) => p.draw(t, wd)); } };
+  const loc: Loc = { name, stub, lanes: base.lanes!, horizon: base.horizon!, crowd: base.crowd || [], props, ambience: base.ambience || 'room', gagSlots: slots, sortables: base.sortables || [], sitY: base.sitY, seats: base.seats, draw(t, wd) { props.forEach((p) => p.draw(t, wd)); } };
   for (const gg of o.gags) {
     const nm = typeof gg === 'string' ? gg : gg.name, over = typeof gg === 'string' ? {} : gg;
     const slot = { ...(slots[nm] || {}), ...over }; const b = GAGS[nm];
@@ -122,7 +132,7 @@ function campus(o: Opts): Loc {
   box(g, -4, S0, W + 4, S1, '#ece5d5', 0.32);
   let d = ''; for (let x = -4; x < W + 40; x += 30) d += `M${x} ${S0} L${x - 5} ${S1} `; pen(g, PD * 0.6).setAttribute('d', d);
   pen(g, PS * 1.2).setAttribute('d', `M-4 ${S0} L${W + 4} ${S0} M-4 ${S1} L${W + 4} ${S1}`);
-  tufts(g, R, S1 + 6, H, 190, [380, 700]);
+  props.push(tufts(g, R, S1 + 6, H, 190, [380, 700]));
   const b = L.bg, T = 186;
   P.bricks(b, -70, 646, T, BASE, '#c2705a', R);
   box(b, -74, T - 12, 650, T - 7, '#e6dfd0', 0.3);
@@ -142,7 +152,7 @@ function campus(o: Opts): Loc {
   const hedge = shape(b, PS); setD(hedge, d + ` L${W + 8} ${BASE + 14} L-4 ${BASE + 14}Z`); wash(hedge, '#8db279', 0.5);
   const trees = [P.tree(L.mid, 34, BASE + 22, 205, 64, 5), P.tree(L.mid, 542, BASE + 20, 232, 44, 9), P.tree(L.mid, 902, BASE + 20, 196, 58, 13)];
   props.push(...trees);
-  P.bench(L.mid, 150, 440, -1); P.bench(L.mid, 830, 424, 1); P.lampPost(L.mid, 268, S0 + 4); P.lampPost(L.mid, 742, S0 + 4);
+  P.bench(L.mid, 150, 440, -1); P.bench(L.mid, 830, 424, 1); [268, 742].forEach((lx) => P.lampPost(L.mid, lx, S0 + 4, 2.2 * personH(S0 + 4, 210)));
   const slots: Record<string, any> = { pigeons: { x: 720, y: 492, s: 0.9 }, pigeon: { x: 250, y: 395, s: 0.7 }, squirrel: { x: 590, y: 500, s: 1.3 }, frisbee: { x: 520, y: 215 }, cat: { x: 0, y: 0 } };
   delete slots.cat;
   const crowd: BgSpec[] = [
@@ -151,7 +161,7 @@ function campus(o: Opts): Loc {
     { kind: 'cyclist', lane: 'mid', from: -160, at: 2.2, seed: 16 }, { kind: 'sitter', lane: 'mid', x: 838, y: 430 - 366, seed: 17, held: 'folder', dir: -1 },
   ];
   const lanes: Record<string, Lane> = { far: { y: 322, s: laneS(322, 210) }, mid: { y: 366, s: laneS(366, 210) } };
-  return finish('campus_quad', o, { lanes, horizon: 210, crowd, props, ambience: 'outdoor' }, slots);
+  return finish('campus_quad', o, { lanes, horizon: 210, crowd, props, ambience: 'outdoor', seats: [150, 830] }, slots);
 }
 
 // ================================================================ LECTURE HALL (full)
@@ -241,7 +251,7 @@ function highStreet(o: Opts): Loc {
     box(L.bg, (s.x0 + s.x1) / 2 - 50, 172, (s.x0 + s.x1) / 2 + 50, 192, '#f4efe0', 0.4); label(L.bg, s.name, (s.x0 + s.x1) / 2, 187, 11);
   });
   label(L.bg, 'Umbrellas: 3 for 1, rain not included', 350, 284, 6, 700);
-  P.lampPost(L.mid, 232, 372, 90); P.lampPost(L.mid, 700, 372, 90); P.lampPost(L.mid, 470, 440, 100);
+  [[232, 372], [700, 372], [470, 440]].forEach(([lx, ly]) => P.lampPost(L.mid, lx, ly, Math.min(2.2 * personH(ly, 215), ly - 30)));
   const slots: Record<string, any> = { dog: { x: 150, y: 462, s: 1.5, dir: 1 }, sandwich_board: { x: 860, y: 470, text: ['SALE!', 'everything', 'must go*', '*not stairs'] }, bus: { y: 424, dur: 24 }, pigeon: { x: 600, y: 440, s: 1.1 }, pigeons: { x: 600, y: 444, s: 1.1 } };
   const sortables: any[] = [];
   const lanes: Record<string, Lane> = { far: { y: 332, s: laneS(332, 215) }, mid: { y: 358, s: laneS(358, 215) } };
@@ -273,7 +283,7 @@ function stubBuilder(name: string, d: StubDef) {
       if (ft === 'bed') { box(g, 560, 258, 940, 340, '#9aa7c0', 0.5, PS * 1.2); box(g, 560, 236, 640, 262, '#f4efe0', 0.5); }
       if (ft === 'laptop') { const lp = shape(g, PS); setD(lp, 'M640 262 L700 262 L706 226 L646 226Z'); wash(lp, '#9db7d8', 0.8); box(g, 636, 262, 712, 266, '#8a8f98', 0.7); }
       if (ft === 'lamp') { pen(g, PS * 1.3).setAttribute('d', 'M780 262 L780 228 L800 214'); const sh = paint(g, '#e0a43e', PS); setD(sh, 'M794 210 L812 218 L806 230 L788 222Z'); }
-      if (ft === 'shelter') { box(g, 140, 150, 460, 160, '#8a8f98', 0.5); pen(g, PS * 1.6).setAttribute('d', 'M150 160 L150 380 M450 160 L450 380'); box(g, 150, 160, 450, 290, '#b8d0df', 0.3); box(g, 160, 330, 440, 340, '#c9a77c', 0.5); box(g, 560, 120, 600, 380, '#c4574f', 0.7); label(g, 'BUS STOP', 580, 100, 9); }
+      if (ft === 'shelter') { box(g, 140, 150, 460, 160, '#8a8f98', 0.5); pen(g, PS * 1.6).setAttribute('d', 'M150 160 L150 380 M450 160 L450 380'); box(g, 150, 160, 450, 290, '#b8d0df', 0.3); box(g, 160, 330, 440, 340, '#c9a77c', 0.5); box(g, 577, 130, 583, 380, '#6b6f78', 0.6); box(g, 552, 92, 608, 140, '#c4574f', 0.8); label(g, 'BUS', 580, 112, 9); label(g, 'STOP', 580, 128, 9); }
       if (ft === 'houses') { for (let i = -1; i < 5; i++) { const x0 = i * 250 - 10; P.bricks(g, x0, x0 + 240, 110, 300, ['#c2705a', '#b9644f', '#d29a7a', '#a8624f', '#c2705a', '#b9644f'][i + 1], R); P.windowP(g, x0 + 60, 140, 28, 34); P.windowP(g, x0 + 180, 140, 28, 34); P.doorP(g, x0 + 120, 300, 36, 70, ['#4c7399', '#c4574f', '#6f9a8e', '#e0a43e', '#4c7399', '#c4574f'][i + 1]); P.windowP(g, x0 + 60, 230, 28, 36); P.windowP(g, x0 + 180, 230, 28, 36); } }
       if (ft === 'doorstep') { P.bricks(g, -4, W + 4, 60, 300, '#c2705a', R); P.doorP(g, 480, 330, 130, 250, '#4c7399'); box(g, 420, 330, 540, 344, '#e6dfd0', 0.3); const pb = paint(g, '#c4574f', PS); setD(pb, rectD(740, 250, 780, 340)); wash(pb, '#c4574f', 0.8); pen(g, PS).setAttribute('d', 'M748 275 l24 0'); box(g, 440, 340, 520, 352, '#b99f84', 0.5); label(g, 'Welcome (probably)', 480, 349, 6, 700); }
       if (ft === 'banners') { ['#4c7399', '#e6853a', '#6f9a8e', '#c4574f'].forEach((c, i) => { const bn = paint(g, c, PS); setD(bn, `M${100 + i * 220} 20 l80 0 l0 120 l-40 -16 l-40 16Z`); wash(bn, c, 0.7); label(g, ['CAREERS', 'JOBS', 'PLACEMENTS', 'HIRING'][i], 140 + i * 220, 70, 11, 700, '#fff'); }); }
@@ -304,7 +314,7 @@ function stubBuilder(name: string, d: StubDef) {
     const lanes = d.kind === 'room' ? mkLanes(horizon, 372, 408) : mkLanes(horizon, 336, 366);
     const crowd: BgSpec[] = d.kind === 'street' ? [{ kind: 'walker', lane: 'mid', from: -60, at: 0, seed: 91 }, { kind: 'walker', lane: 'far', from: W + 60, at: 0.4, seed: 92 }] : [];
     if (!o.gags.length) o.gags = d.defaultGags;
-    return finish(name, o, { lanes, horizon, crowd, props, ambience: d.amb }, d.slots, true);
+    return finish(name, o, { lanes, horizon, crowd, props, ambience: d.amb, seats: d.features.includes('parktrees') ? [160] : undefined }, d.slots, true);
   };
 }
 
@@ -326,4 +336,6 @@ export const LOCATIONS: Record<string, (o: Opts) => Loc> = {
 };
 LOCATIONS.post_box_doorstep = LOCATIONS.doorstep;
 LOCATIONS.student_house_street = LOCATIONS.student_house_street;
+/** locations under open sky: they get birds unless the spec says "birds": false */
+export const OUTDOOR = ['bus_stop', 'campus_quad', 'high_street', 'park', 'student_house_street'];
 export const STUBS = ['student_house_street', 'library', 'job_fair', 'cafe_workplace'];   // everything else is now fully drawn

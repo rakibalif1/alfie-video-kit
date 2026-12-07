@@ -166,6 +166,342 @@
   };
   var PS = 0.82;
   var PD = 0.5;
+  var env = { wind: 0 };
+
+  // src/props.ts
+  var R = seeded(31);
+  var rectD = (x0, y0, x1, y1) => `M${f(x0)} ${f(y0)} L${f(x1)} ${f(y0)} L${f(x1)} ${f(y1)} L${f(x0)} ${f(y1)}Z`;
+  var box = (g, x0, y0, x1, y1, col, k = 0.4, w = PS) => {
+    const n = shape(g, w);
+    n.setAttribute("d", rectD(x0, y0, x1, y1));
+    wash(n, col, k);
+    return n;
+  };
+  var label = (g, txt, x, y, size, weight = 700, col = "#1c1c1c", anchor = "middle") => {
+    const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill: col, "font-family": 'Kalam, "Patrick Hand", sans-serif', "font-weight": weight }, g);
+    t.textContent = txt;
+    return t;
+  };
+  var still = (g) => ({ draw() {
+  }, g });
+  var bricks = (g, x0, x1, y0, y1, col, r = R) => {
+    const b = box(g, x0, y0, x1, y1, col, 0.55);
+    let d = "";
+    for (let y = y0 + 4, k = 0; y < y1; y += 4.4, k++) {
+      d += `M${x0} ${f(y)} L${x1} ${f(y)} `;
+      for (let x = x0 + k % 2 * 4.5 + r(0, 6); x < x1; x += 9 + r(0, 7)) d += `M${f(x)} ${f(y)} l0 4.4 `;
+    }
+    const p = pen(g, PD * 0.5);
+    setD(p, d);
+    p.setAttribute("opacity", "0.5");
+    return b;
+  };
+  var windowP = (g, cx, top, w, h, cols = 2, rows = 2) => {
+    const x0 = cx - w / 2;
+    shape(g, PS).setAttribute("d", rectD(x0 - 2, top - 2, x0 + w + 2, top + h + 2));
+    const pane = el("path", { d: rectD(x0, top, x0 + w, top + h) }, g);
+    wash(pane, "#b8d0df", 0.55);
+    let d = "";
+    for (let i = 1; i < cols; i++) d += `M${f(x0 + w * i / cols)} ${f(top)} l0 ${h} `;
+    for (let j = 1; j < rows; j++) d += `M${f(x0)} ${f(top + h * j / rows)} l${w} 0 `;
+    pen(g, PD * 1.1).setAttribute("d", d);
+    pen(g, PD * 0.7).setAttribute("d", `M${f(x0 + w * 0.15)} ${f(top + h * 0.8)} l${f(w * 0.2)} ${f(-h * 0.35)} M${f(x0 + w * 0.3)} ${f(top + h * 0.85)} l${f(w * 0.18)} ${f(-h * 0.3)}`);
+    pen(g, PS * 1.2).setAttribute("d", `M${f(x0 - 3.5)} ${f(top + h + 3)} L${f(x0 + w + 3.5)} ${f(top + h + 3)}`);
+  };
+  var doorP = (g, x, base, w = 34, h = 62, col = "#8a5a3c") => {
+    box(g, x - w / 2, base - h, x + w / 2, base, col, 0.55);
+    pen(g, PD).setAttribute("d", `M${x - w / 2 + 5} ${base - h + 6} l${w - 10} 0 l0 ${h * 0.4} l${-(w - 10)} 0Z M${x - w / 2 + 5} ${base - h * 0.45} l${w - 10} 0 l0 ${h * 0.38} l${-(w - 10)} 0Z`);
+    el("circle", { cx: x + w / 2 - 6, cy: base - h * 0.45, r: 1.6, fill: "#c9a24a", stroke: "#1c1c1c", "stroke-width": 0.4 }, g);
+  };
+  function steam(g, x, y, n = 3, big = 1) {
+    const ps = Array.from({ length: n }, () => pen(g, PD * 1.1));
+    return { draw(t) {
+      ps.forEach((p, i) => {
+        const u = (t * 0.5 + i / n) % 1;
+        const yy = y - u * 26 * big, xx = x + Math.sin(u * 6 + i * 2) * 3 * big + (i - 1) * 4;
+        setD(p, `M${f(xx)} ${f(yy)} q${f(3 * big)} ${f(-4)} 0 ${f(-8)} q${f(-3 * big)} ${f(-4)} 0 ${f(-8)}`);
+        p.setAttribute("opacity", f(Math.sin(u * Math.PI) * 0.8));
+      });
+    } };
+  }
+  function plant(g, x, base, s = 1, col = "#8db279") {
+    const pot = paint(g, "#c9704f", PS);
+    setD(pot, `M${x - 7 * s} ${base - 14 * s} L${x + 7 * s} ${base - 14 * s} L${x + 5 * s} ${base} L${x - 5 * s} ${base}Z`);
+    wash(pot, "#c9704f", 0.6);
+    const lv = Array.from({ length: 6 }, (_, i) => {
+      const p = paint(g, col, PS * 0.9);
+      wash(p, col, 0.6);
+      return p;
+    });
+    return { draw(t, wd = 0) {
+      lv.forEach((p, i) => {
+        const a = -60 + i * 24 + Math.sin(t * 1.2 + i) * 2.5 + wd * 2, r = a * Math.PI / 180, L2 = (26 + i % 2 * 8) * s;
+        const tx = x + Math.sin(r) * L2, ty = base - 14 * s - Math.cos(r) * L2;
+        setD(p, `M${f(x)} ${f(base - 14 * s)} Q${f(x + Math.sin(r) * L2 * 0.4 + 6 * s * (i % 2 ? 1 : -1))} ${f(ty + L2 * 0.3)} ${f(tx)} ${f(ty)} Q${f(x + Math.sin(r) * L2 * 0.5 - 5 * s * (i % 2 ? 1 : -1))} ${f(ty + L2 * 0.5)} ${f(x)} ${f(base - 14 * s)}Z`);
+      });
+    } };
+  }
+  function clock(g, x, y, r = 11, stuckAt) {
+    el("circle", { cx: x, cy: y, r, fill: PAPER, stroke: "#1c1c1c", "stroke-width": PS * 1.2 }, g);
+    let d = "";
+    for (let i = 0; i < 12; i++) {
+      const a = i / 12 * Math.PI * 2;
+      d += `M${f(x + (r - 2.2) * Math.sin(a))} ${f(y - (r - 2.2) * Math.cos(a))} L${f(x + (r - 0.8) * Math.sin(a))} ${f(y - (r - 0.8) * Math.cos(a))} `;
+    }
+    pen(g, PD).setAttribute("d", d);
+    const hh = pen(g, PS * 1.3), mh = pen(g, PS);
+    if (stuckAt) label(g, stuckAt, x, y + r + 8, 7, 700);
+    return { draw(t) {
+      const m = stuckAt ? 0 : 52 + t * 0.6;
+      const am = m / 60 * Math.PI * 2, ah = (10 + m / 60) / 12 * Math.PI * 2;
+      setD(mh, `M${x} ${y} L${f(x + (r - 3) * Math.sin(am))} ${f(y - (r - 3) * Math.cos(am))}`);
+      setD(hh, `M${x} ${y} L${f(x + (r - 5.5) * Math.sin(ah))} ${f(y - (r - 5.5) * Math.cos(ah))}`);
+    } };
+  }
+  function cat(g, x, base, s = 1, sleeping = false) {
+    const body = shape(g, PS * 0.9, "#e8c9a0");
+    const head = shape(g, PS * 0.9, "#e8c9a0");
+    const tail = pen(g, PS * 2.2, "#c9996a");
+    const face = pen(g, PD);
+    return { draw(t) {
+      const br = Math.sin(t * 1.6) * 0.7 * s;
+      setD(body, `M${f(x - 14 * s)} ${f(base)} Q${f(x - 15 * s)} ${f(base - 14 * s + br)} ${f(x)} ${f(base - 15 * s + br)} Q${f(x + 15 * s)} ${f(base - 14 * s)} ${f(x + 14 * s)} ${f(base)}Z`);
+      const hx = x + 12 * s, hy = base - 15 * s + br;
+      setD(head, `M${f(hx - 6 * s)} ${f(hy + 4 * s)} Q${f(hx - 7 * s)} ${f(hy - 5 * s)} ${f(hx - 4 * s)} ${f(hy - 8 * s)} L${f(hx - 2 * s)} ${f(hy - 5 * s)} Q${f(hx + 1 * s)} ${f(hy - 6 * s)} ${f(hx + 3 * s)} ${f(hy - 5 * s)} L${f(hx + 5 * s)} ${f(hy - 8 * s)} Q${f(hx + 8 * s)} ${f(hy - 3 * s)} ${f(hx + 6 * s)} ${f(hy + 4 * s)}Z`);
+      setD(face, sleeping ? `M${f(hx - 2 * s)} ${f(hy)} q1.4 1 2.8 0 M${f(hx + 2 * s)} ${f(hy)} q1.4 1 2.8 0` : `M${f(hx - 1 * s)} ${f(hy)} l0.1 0 M${f(hx + 3.4 * s)} ${f(hy)} l0.1 0`);
+      const sw2 = sleeping ? Math.sin(t * 0.9) * 1.5 : Math.sin(t * 2.4) * 7;
+      setD(tail, `M${f(x - 13 * s)} ${f(base - 2 * s)} Q${f(x - 24 * s)} ${f(base - 4 * s)} ${f(x - 26 * s)} ${f(base - 14 * s + sw2 * s)}`);
+    } };
+  }
+  function zzz(g, x, y) {
+    const ps = [0, 1, 2].map(() => el("text", { "font-family": "Kalam, sans-serif", "font-weight": 700, fill: "#1c1c1c", "text-anchor": "middle" }, g));
+    ps.forEach((p) => p.textContent = "z");
+    return { draw(t) {
+      ps.forEach((p, i) => {
+        const u = (t * 0.4 + i / 3) % 1;
+        p.setAttribute("x", f(x + u * 14 + i * 2));
+        p.setAttribute("y", f(y - u * 26));
+        p.setAttribute("font-size", f(6 + u * 6));
+        p.setAttribute("opacity", f(Math.sin(u * Math.PI)));
+      });
+    } };
+  }
+  function bird(g, x, y, s = 1, dir = 1, seed = 1, mode = "peck") {
+    const body = paint(g, "#a7a9b0", PS * 0.8), head = paint(g, "#8f9199", PS * 0.8), legs = pen(g, PS * 0.7), beak = blot(g, "#e6853a"), eye = blot(g);
+    return { draw(t) {
+      const pk = mode === "peck" ? Math.max(0, Math.sin(t * 4.2 + seed * 2.1)) ** 3 : 0, wob2 = Math.sin(t * 3 + seed) * 0.6;
+      const X2 = (v) => x + dir * v * s, Y = (v) => y + v * s;
+      setD(body, `M${f(X2(-8))} ${f(Y(-6))} Q${f(X2(-2))} ${f(Y(-13))} ${f(X2(7))} ${f(Y(-8))} Q${f(X2(8))} ${f(Y(-2))} ${f(X2(0))} ${f(Y(-1))} Q${f(X2(-8))} ${f(Y(-1))} ${f(X2(-8))} ${f(Y(-6))}Z`);
+      const hx = 7 + pk * 3, hy = -10 + pk * 7;
+      setD(head, `M${f(X2(hx - 3))} ${f(Y(hy))} a${f(3 * s)} ${f(3 * s)} 0 1 1 ${f(dir * 6 * s)} 0 a${f(3 * s)} ${f(3 * s)} 0 1 1 ${f(-dir * 6 * s)} 0Z`);
+      setD(beak, `M${f(X2(hx + 2.6))} ${f(Y(hy - 0.6))} L${f(X2(hx + 6.4))} ${f(Y(hy + 0.6))} L${f(X2(hx + 2.6))} ${f(Y(hy + 1.4))}Z`);
+      setD(eye, `M${f(X2(hx + 1))} ${f(Y(hy - 1))} a0.7 0.7 0 1 0 0.1 0Z`);
+      setD(legs, `M${f(X2(-1))} ${f(Y(-1))} l${f(-wob2)} 0 ${f(0)} ${f(1)} M${f(X2(2))} ${f(Y(-1))} l0 1.8`);
+    } };
+  }
+  function toaster(g, x, base) {
+    box(g, x - 13, base - 14, x + 13, base, "#c9ccd2", 0.55);
+    const toast = paint(g, "#d9b27a", PS * 0.8);
+    const sl = pen(g, PD);
+    setD(sl, `M${x - 8} ${base - 14} l16 0`);
+    return { draw(t) {
+      const c = t % 6, up = c > 4.6 ? Math.sin(Math.min(1, (c - 4.6) / 0.25) * Math.PI / 2) : c < 0.6 ? 1 - c / 0.6 : 0;
+      setD(toast, `M${f(x - 7)} ${f(base - 14 - up * 12)} q0 -4 3.5 -4 q3.5 0 3.5 4 l0 ${f(8 + (1 - up) * 0)} l-7 0Z M${f(x + 1)} ${f(base - 14 - up * 12)} q0 -4 3.5 -4 q3.5 0 3.5 4 l0 8 l-7 0Z`);
+      toast.setAttribute("opacity", f(up > 0.02 ? 1 : 0));
+    } };
+  }
+  function kettle(g, x, base) {
+    const k = paint(g, "#c9ccd2", PS);
+    setD(k, `M${x - 9} ${base} L${x - 8} ${base - 16} Q${x} ${base - 22} ${x + 8} ${base - 16} L${x + 9} ${base}Z`);
+    wash(k, "#b8bcc6", 0.7);
+    pen(g, PS).setAttribute("d", `M${x + 9} ${base - 12} q8 -2 6 -9 M${x - 9} ${base - 14} q-6 -1 -9 -6 l4 -3`);
+    const lid = pen(g, PS * 1.3);
+    const st = steam(g, x - 17, base - 24, 3, 1);
+    return { draw(t) {
+      const r = Math.sin(t * 22) * (t % 7 > 5 ? 0.9 : 0);
+      setD(lid, `M${f(x - 3)} ${f(base - 20.4 + r)} l6 0`);
+      st.draw(t);
+    } };
+  }
+  function noteBoard(g, x, y, w = 70, h = 50, notes = ["milk?", "RENT", "bins!"]) {
+    box(g, x - w / 2, y - h / 2, x + w / 2, y + h / 2, "#c9a77c", 0.5);
+    const cols = ["#fff1a8", "#ffd1c1", "#c9e7c0"];
+    const ns = notes.map((tx, i) => {
+      const gg = el("g", {}, g);
+      const px = x - w / 2 + 6 + i % 2 * (w / 2 - 2), py = y - h / 2 + 5 + Math.floor(i / 2) * (h / 2 - 2);
+      paint(gg, cols[i % 3], PD).setAttribute("d", rectD(0, 0, w / 2 - 8, h / 2 - 8));
+      label(gg, tx, (w / 2 - 8) / 2, (h / 2 - 8) / 2 + 3, 7, 700);
+      return { gg, px, py, i };
+    });
+    return { draw(t, wd = 0) {
+      ns.forEach((n) => setA(n.gg, "transform", `translate(${f(n.px)} ${f(n.py)}) rotate(${f(Math.sin(t * 1.1 + n.i) * 1.2 + (n.i % 2 ? 2 : -2))})`));
+    } };
+  }
+  function sandwichBoard(g, x, base, txt) {
+    const gg = el("g", {}, g);
+    paint(gg, "#f4efe0", PS).setAttribute("d", `M-14 0 L-11 -34 L11 -34 L14 0Z`);
+    pen(gg, PS * 1.2).setAttribute("d", "M-12 0 l-4 5 M12 0 l4 5");
+    txt.forEach((s, i) => label(gg, s, 0, -24 + i * 8, 6.4 - i * 0.2, 700));
+    return { draw(t, wd = 0) {
+      setA(gg, "transform", `translate(${x} ${base}) rotate(${f(Math.sin(t * 2.3) * 1.4 + wd * 1.5)} 0 0)`);
+    } };
+  }
+  function dog(g, x, base, s = 1, dir = 1) {
+    const body = paint(g, "#d9b27a", PS), head = paint(g, "#d9b27a", PS), ear = paint(g, "#a6783f", PS * 0.8), tail = pen(g, PS * 1.8, "#a6783f"), legs = pen(g, PS * 1.3), eye = blot(g), nose = blot(g);
+    return { draw(t) {
+      const X2 = (v) => x + dir * v * s, Y = (v) => base + v * s, wag = Math.sin(t * 11) * 6, pant = Math.sin(t * 2.2) * 0.8;
+      setD(body, `M${f(X2(-14))} ${f(Y(-12))} Q${f(X2(0))} ${f(Y(-20 + pant))} ${f(X2(12))} ${f(Y(-14))} L${f(X2(12))} ${f(Y(-4))} L${f(X2(-14))} ${f(Y(-4))}Z`);
+      setD(head, `M${f(X2(10))} ${f(Y(-20))} Q${f(X2(16))} ${f(Y(-26))} ${f(X2(22))} ${f(Y(-20))} L${f(X2(27))} ${f(Y(-16))} L${f(X2(21))} ${f(Y(-11))} Q${f(X2(12))} ${f(Y(-9))} ${f(X2(10))} ${f(Y(-20))}Z`);
+      setD(ear, `M${f(X2(13))} ${f(Y(-24))} q${f(dir * -4 * s)} ${f(8 * s)} ${f(dir * 1 * s)} ${f(10 * s)}`);
+      setD(tail, `M${f(X2(-14))} ${f(Y(-12))} q${f(dir * -8 * s)} ${f(-4 * s + wag * 0.2)} ${f(dir * -9 * s)} ${f(-12 * s + wag * s * 0.4)}`);
+      setD(legs, `M${f(X2(-10))} ${f(Y(-4))} L${f(X2(-10))} ${f(Y(0))} M${f(X2(-5))} ${f(Y(-4))} L${f(X2(-5))} ${f(Y(0))} M${f(X2(6))} ${f(Y(-4))} L${f(X2(6))} ${f(Y(0))} M${f(X2(10))} ${f(Y(-4))} L${f(X2(10))} ${f(Y(0))}`);
+      setD(eye, `M${f(X2(19))} ${f(Y(-19))} a0.9 0.9 0 1 0 0.1 0Z`);
+      setD(nose, `M${f(X2(26))} ${f(Y(-17))} a1.4 1.2 0 1 0 0.1 0Z`);
+    } };
+  }
+  function bus(g, lane, dur = 26, sc = 0.9) {
+    const gg = el("g", {}, g);
+    gg.style.setProperty("--ps", String(1 / sc));
+    paint(gg, "#c4574f", PS).setAttribute("d", "M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z");
+    wash(gg.lastChild, "#c4574f", 0.75);
+    pen(gg, PS).setAttribute("d", "M0 -22 L100 -22 M0 -3 L100 -3");
+    for (let i = 0; i < 5; i++) {
+      const wx = 6 + i * 15;
+      const r = shape(gg, PD);
+      r.setAttribute("d", rectD(wx, -44, wx + 11, -27));
+      wash(r, "#b8d0df", 0.6);
+      const r2 = shape(gg, PD);
+      r2.setAttribute("d", rectD(wx, -20, wx + 11, -6));
+      wash(r2, "#b8d0df", 0.6);
+    }
+    {
+      const dr = shape(gg, PS);
+      dr.setAttribute("d", rectD(82, -35, 95, -2));
+      wash(dr, "#b8d0df", 0.6);
+      pen(gg, PD).setAttribute("d", "M88.5 -35 L88.5 -2");
+    }
+    [18, 80].forEach((wx) => {
+      el("circle", { cx: wx, cy: 0, r: 6, fill: "#2d303b", stroke: "#1c1c1c", "stroke-width": 0.6 / sc }, gg);
+    });
+    label(gg, "23 TOWN CENTRE", 50, -49.5, 5.5, 700);
+    return { draw(t) {
+      const u = (t + lane) % dur / dur, x = -130 + u * (W + 260);
+      setA(gg, "transform", `translate(${f(x)} ${lane}) scale(${f(sc)})`);
+      gg.setAttribute("opacity", f(1));
+    } };
+  }
+  function lampPost(g, x, base, h = 70) {
+    pen(g, PS * (1.5 + Math.max(0, h - 90) / 160)).setAttribute("d", `M${x} ${base} L${x} ${base - h} Q${x} ${base - h - 8} ${x + 8} ${base - h - 8}`);
+    const hd = shape(g, PS);
+    hd.setAttribute("d", `M${x + 3} ${base - h - 10} L${x + 16} ${base - h - 10} L${x + 14} ${base - h - 5} L${x + 5} ${base - h - 5}Z`);
+    wash(hd, "#d9d6cc", 0.4);
+    pen(g, PS).setAttribute("d", `M${x - 3} ${base} L${x + 3} ${base}`);
+  }
+  function tree(g, x, base, cy, r, seed, col = "#a9ca8a") {
+    const Rr = seeded(seed), gg = el("g", {}, g);
+    const trunk = shape(gg, PS);
+    setD(trunk, `M${x - 7} ${base} Q${x - 5} ${(base + cy) / 2} ${x - 3.4} ${cy + r * 0.3} L${x + 3.4} ${cy + r * 0.3} Q${x + 5.5} ${(base + cy) / 2} ${x + 7.5} ${base}Z`);
+    wash(trunk, "#b99f84", 0.5);
+    pen(gg, PD).setAttribute("d", `M${x - 2} ${base - 4} q1 -22 -1 -44 M${x + 3} ${base - 6} q0 -20 1 -36`);
+    const N = 15, pts = Array.from({ length: N }, (_, i) => {
+      const th = i / N * Math.PI * 2, rr = r * (0.88 + Rr(0, 0.22));
+      return { th, x: x + rr * 1.1 * Math.cos(th), y: cy + rr * 0.86 * Math.sin(th) };
+    });
+    const can = shape(gg, PS);
+    wash(can, col, 0.5);
+    const curls = Array.from({ length: 11 }, () => {
+      const a = Rr(0, 6.28), rr = Rr(0.1, 0.78) * r;
+      return { x: x + rr * 1.05 * Math.cos(a), y: cy + rr * 0.8 * Math.sin(a) - 4, p: Rr(0, 6) };
+    });
+    const cp = pen(gg, PD * 1.2);
+    return { g: gg, draw(t, wv = 0) {
+      const P2 = pts.map((p, i) => {
+        const k = (1 - Math.sin(p.th)) / 2;
+        return [p.x + (wv * 3.4 + Math.sin(t * 2.3 + i * 1.7) * 0.7) * k, p.y + Math.sin(t * 1.9 + i * 2.1) * 0.7 * k];
+      });
+      const mid = (a, b) => {
+        const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = mx - x, dy = my - cy, l = Math.hypot(dx, dy) || 1;
+        return [mx + dx / l * r * 0.18, my + dy / l * r * 0.18];
+      };
+      let d = `M${f(P2[0][0])} ${f(P2[0][1])}`;
+      for (let i = 1; i <= P2.length; i++) {
+        const a = P2[i - 1], b = P2[i % P2.length], m = mid(a, b);
+        d += ` Q${f(m[0])} ${f(m[1])} ${f(b[0])} ${f(b[1])}`;
+      }
+      setD(can, d + "Z");
+      let cd = "";
+      for (const c of curls) {
+        const k = clamp((cy - c.y) / r * 0.5 + 0.5, 0, 1);
+        cd += `M${f(c.x + (wv * 3.4 + Math.sin(t * 2.6 + c.p) * 0.9) * k)} ${f(c.y)} q4 -5 8 0 q-3 -1.5 -5.5 2 `;
+      }
+      setD(cp, cd);
+    } };
+  }
+  function bench(g, x, y, back = 1) {
+    const w = 54, sy = y - 20;
+    box(g, back > 0 ? x + 14 : x - 18, sy - 22, back > 0 ? x + 18 : x - 14, sy, "#c9a77c", 0.5, PS);
+    box(g, x - w / 2, sy, x + w / 2, sy + 3.6, "#c9a77c", 0.5);
+    pen(g, PS * 1.3).setAttribute("d", `M${x - w / 2 + 6} ${sy + 3.6} L${x - w / 2 + 6} ${y - 1} M${x + w / 2 - 6} ${sy + 3.6} L${x + w / 2 - 6} ${y - 1}`);
+  }
+  function shelf(g, x0, x1, y, rows = 3, rowH = 26, seed = 4) {
+    const r = seeded(seed);
+    const cols = ["#c4574f", "#4c7399", "#8a9a62", "#e0a43e", "#7a6aa8", "#6f9a8e", "#d27a3a"];
+    box(g, x0, y - rows * rowH, x1, y, "#b99f84", 0.45);
+    for (let k = 0; k < rows; k++) {
+      const by = y - k * rowH - 2;
+      let x = x0 + 3;
+      while (x < x1 - 6) {
+        const w = r(3.2, 6.4), h = r(14, 22);
+        const b = paint(g, cols[Math.floor(r(0, 6.99))], PD * 1.1);
+        wash(b, cols[Math.floor(r(0, 6.99))], 0.7);
+        setD(b, rectD(x, by - h, x + w, by));
+        x += w + 0.6;
+        if (r() < 0.12) x += 7;
+      }
+      pen(g, PS).setAttribute("d", `M${x0} ${by + 2} L${x1} ${by + 2}`);
+    }
+    return still(g);
+  }
+  function rain(g, n = 70) {
+    const p = pen(g, 0.5, "#7a8a9a");
+    const r = seeded(9);
+    const D2 = Array.from({ length: n }, () => [r(0, W), r(0, H), r(0.7, 1.3)]);
+    return { draw(t) {
+      let d = "";
+      for (const [x, y, k] of D2) {
+        const yy = (y + t * 520 * k) % (H + 30) - 15, xx = (x - t * 90 * k + W * 2) % (W + 20);
+        d += `M${f(xx)} ${f(yy)} l-3 10 `;
+      }
+      setD(p, d);
+      p.setAttribute("opacity", "0.55");
+    } };
+  }
+  function birds(g, seed = 1, n = 0) {
+    const r = seeded(seed * 7 + 3);
+    const N = n || 2 + Math.floor(r(0, 2.99));
+    const B = Array.from({ length: N }, (_, i) => ({ x0: r(0, W + 120), y: 44 + r(0, 80), v: 11 + r(0, 9), s: 1.15 + r(0, 0.6), ph: r(0, 6.28), fl: 3.2 + r(0, 1.2), dir: 1 }));
+    const p = pen(g, PS * 1.5);
+    return { draw(t) {
+      let d = "";
+      for (const b of B) {
+        const x = (b.x0 + t * b.v) % (W + 120) - 60, y = b.y + Math.sin(t * 0.7 + b.ph) * 5, w = 8 * b.s, up = Math.sin(t * b.fl * 2 + b.ph);
+        const tip = -up * 5.5 * b.s;
+        d += `M${f(x - w)} ${f(y + tip)} Q${f(x - w * 0.45)} ${f(y + tip * 0.3 - 1.5 * b.s)} ${f(x)} ${f(y)} Q${f(x + w * 0.45)} ${f(y + tip * 0.3 - 1.5 * b.s)} ${f(x + w)} ${f(y + tip)} `;
+      }
+      setD(p, d);
+    } };
+  }
+  function chair(g, x, y, dir, s) {
+    const X2 = (lx) => x + dir * (lx - 40) * s, Y = (ly) => y + (ly - 120) * s;
+    const x0 = Math.min(X2(25), X2(53)), x1 = Math.max(X2(25), X2(53));
+    pen(g, PS * 1.2).setAttribute("d", `M${f(X2(28))} ${f(Y(96))} L${f(X2(28))} ${f(Y(119))} M${f(X2(50))} ${f(Y(96))} L${f(X2(50))} ${f(Y(119))} M${f(X2(26.5))} ${f(Y(96))} L${f(X2(26))} ${f(Y(60))}`);
+    const bk = shape(g, PS);
+    setD(bk, `M${f(X2(24.5))} ${f(Y(62))} L${f(X2(27.5))} ${f(Y(62))} L${f(X2(28.2))} ${f(Y(84))} L${f(X2(25.2))} ${f(Y(84))}Z`);
+    wash(bk, "#c9a77c", 0.5);
+    const st = shape(g, PS);
+    setD(st, `M${f(x0)} ${f(Y(96))} L${f(x1)} ${f(Y(96))} L${f(x1)} ${f(Y(99.2))} L${f(x0)} ${f(Y(99.2))}Z`);
+    wash(st, "#c9a77c", 0.5);
+  }
 
   // src/stage.ts
   var svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", height: "100%", preserveAspectRatio: "xMidYMid meet" });
@@ -454,6 +790,7 @@
       const l = [mx - ww / 2, my - 0.2 - c * 0.5], r = [mx + ww / 2, my - 0.2 - c * 0.5 - sk * 0.5];
       return { d: `M${pt(l)} Q${f(mx)} ${f(my - 0.9 - c * 0.4)} ${pt(r)} Q${f(mx + ww * 0.34)} ${f(my + hh)} ${f(mx)} ${f(my + hh + 0.25)} Q${f(mx - ww * 0.34)} ${f(my + hh)} ${pt(l)}Z`, open: true };
     };
+    let windOn = false;
     const self = { g, look, ug, heldKinds, pw };
     const getHandNode = (n) => n;
     self.draw = (S) => {
@@ -594,6 +931,16 @@
       setD(hairF, hp.front);
       setD(hairLine, hp.line);
       if (hairBun) setD(hairBun, hp.bun);
+      if (env.wind) {
+        const hw = Math.sin(_clock * 2.1 + 0.6) * 0.35 + 0.45;
+        hairB.setAttribute("transform", `translate(${f(-hw * 0.7)} ${f(hw * 0.12)})`);
+        if (hairBun) hairBun.setAttribute("transform", `translate(${f(-hw * 1.1)} 0)`);
+        windOn = true;
+      } else if (windOn) {
+        hairB.removeAttribute("transform");
+        if (hairBun) hairBun.removeAttribute("transform");
+        windOn = false;
+      }
       setD(nose, `M${f(hc[0] + 4.8)} ${f(hc[1] - 0.6)} Q${f(hc[0] + 6.4)} ${f(hc[1] + 1.4)} ${f(hc[0] + 4.6)} ${f(hc[1] + 2)}`);
       const eyeY = hc[1] - 0.2 + (S.lookY || 0) * 0.3;
       const ex = [hc[0] + 0.9 + S.lookX * 0.5, hc[0] + 3.7 + S.lookX * 0.6];
@@ -1203,7 +1550,7 @@
 
   // src/gait.ts
   var clamp3 = (x, a, b) => Math.max(a, Math.min(b, x));
-  var smooth2 = (e0, e1, x) => {
+  var smooth3 = (e0, e1, x) => {
     const t = clamp3((x - e0) / (e1 - e0), 0, 1);
     return t * t * (3 - 2 * t);
   };
@@ -1236,7 +1583,7 @@
       u = (u % 1 + 1) % 1;
       if (u < duty) {
         const x2 = 40 + S / 2 - S * u / duty;
-        const peel = smooth2(duty - 0.14, duty, u);
+        const peel = smooth3(duty - 0.14, duty, u);
         const th = heelOff * peel * Math.PI / 180;
         const px = x2 + toe, py = ground, ox = -toe, oy = ankleY - ground;
         return { ankle: [px + ox * Math.cos(th) - oy * Math.sin(th), py + ox * Math.sin(th) + oy * Math.cos(th)], pitch: heelOff * peel, stance: true };
@@ -1244,7 +1591,7 @@
       const s = (u - duty) / (1 - duty);
       const x = 40 - S / 2 + S * minJerk(s) - heelKick * Math.sin(Math.PI * Math.min(1, s * 1.6));
       const y = ankleY - lift * Math.pow(Math.sin(Math.PI * Math.pow(s, heelKick ? 0.7 : 1)), 1.2);
-      return { ankle: [x, y], pitch: heelOff * Math.pow(1 - smooth2(0, 0.55, s), 1.4), stance: false };
+      return { ankle: [x, y], pitch: heelOff * Math.pow(1 - smooth3(0, 0.55, s), 1.4), stance: false };
     };
     return {
       ...o,
@@ -1549,312 +1896,11 @@
     return A;
   }
 
-  // src/props.ts
-  var R = seeded(31);
-  var rectD = (x0, y0, x1, y1) => `M${f(x0)} ${f(y0)} L${f(x1)} ${f(y0)} L${f(x1)} ${f(y1)} L${f(x0)} ${f(y1)}Z`;
-  var box = (g, x0, y0, x1, y1, col, k = 0.4, w = PS) => {
-    const n = shape(g, w);
-    n.setAttribute("d", rectD(x0, y0, x1, y1));
-    wash(n, col, k);
-    return n;
-  };
-  var label = (g, txt, x, y, size, weight = 700, col = "#1c1c1c", anchor = "middle") => {
-    const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill: col, "font-family": 'Kalam, "Patrick Hand", sans-serif', "font-weight": weight }, g);
-    t.textContent = txt;
-    return t;
-  };
-  var still = (g) => ({ draw() {
-  }, g });
-  var bricks = (g, x0, x1, y0, y1, col, r = R) => {
-    const b = box(g, x0, y0, x1, y1, col, 0.55);
-    let d = "";
-    for (let y = y0 + 4, k = 0; y < y1; y += 4.4, k++) {
-      d += `M${x0} ${f(y)} L${x1} ${f(y)} `;
-      for (let x = x0 + k % 2 * 4.5 + r(0, 6); x < x1; x += 9 + r(0, 7)) d += `M${f(x)} ${f(y)} l0 4.4 `;
-    }
-    const p = pen(g, PD * 0.5);
-    setD(p, d);
-    p.setAttribute("opacity", "0.5");
-    return b;
-  };
-  var windowP = (g, cx, top, w, h, cols = 2, rows = 2) => {
-    const x0 = cx - w / 2;
-    shape(g, PS).setAttribute("d", rectD(x0 - 2, top - 2, x0 + w + 2, top + h + 2));
-    const pane = el("path", { d: rectD(x0, top, x0 + w, top + h) }, g);
-    wash(pane, "#b8d0df", 0.55);
-    let d = "";
-    for (let i = 1; i < cols; i++) d += `M${f(x0 + w * i / cols)} ${f(top)} l0 ${h} `;
-    for (let j = 1; j < rows; j++) d += `M${f(x0)} ${f(top + h * j / rows)} l${w} 0 `;
-    pen(g, PD * 1.1).setAttribute("d", d);
-    pen(g, PD * 0.7).setAttribute("d", `M${f(x0 + w * 0.15)} ${f(top + h * 0.8)} l${f(w * 0.2)} ${f(-h * 0.35)} M${f(x0 + w * 0.3)} ${f(top + h * 0.85)} l${f(w * 0.18)} ${f(-h * 0.3)}`);
-    pen(g, PS * 1.2).setAttribute("d", `M${f(x0 - 3.5)} ${f(top + h + 3)} L${f(x0 + w + 3.5)} ${f(top + h + 3)}`);
-  };
-  var doorP = (g, x, base, w = 34, h = 62, col = "#8a5a3c") => {
-    box(g, x - w / 2, base - h, x + w / 2, base, col, 0.55);
-    pen(g, PD).setAttribute("d", `M${x - w / 2 + 5} ${base - h + 6} l${w - 10} 0 l0 ${h * 0.4} l${-(w - 10)} 0Z M${x - w / 2 + 5} ${base - h * 0.45} l${w - 10} 0 l0 ${h * 0.38} l${-(w - 10)} 0Z`);
-    el("circle", { cx: x + w / 2 - 6, cy: base - h * 0.45, r: 1.6, fill: "#c9a24a", stroke: "#1c1c1c", "stroke-width": 0.4 }, g);
-  };
-  function steam(g, x, y, n = 3, big = 1) {
-    const ps = Array.from({ length: n }, () => pen(g, PD * 1.1));
-    return { draw(t) {
-      ps.forEach((p, i) => {
-        const u = (t * 0.5 + i / n) % 1;
-        const yy = y - u * 26 * big, xx = x + Math.sin(u * 6 + i * 2) * 3 * big + (i - 1) * 4;
-        setD(p, `M${f(xx)} ${f(yy)} q${f(3 * big)} ${f(-4)} 0 ${f(-8)} q${f(-3 * big)} ${f(-4)} 0 ${f(-8)}`);
-        p.setAttribute("opacity", f(Math.sin(u * Math.PI) * 0.8));
-      });
-    } };
-  }
-  function plant(g, x, base, s = 1, col = "#8db279") {
-    const pot = paint(g, "#c9704f", PS);
-    setD(pot, `M${x - 7 * s} ${base - 14 * s} L${x + 7 * s} ${base - 14 * s} L${x + 5 * s} ${base} L${x - 5 * s} ${base}Z`);
-    wash(pot, "#c9704f", 0.6);
-    const lv = Array.from({ length: 6 }, (_, i) => {
-      const p = paint(g, col, PS * 0.9);
-      wash(p, col, 0.6);
-      return p;
-    });
-    return { draw(t, wd = 0) {
-      lv.forEach((p, i) => {
-        const a = -60 + i * 24 + Math.sin(t * 1.2 + i) * 2.5 + wd * 2, r = a * Math.PI / 180, L2 = (26 + i % 2 * 8) * s;
-        const tx = x + Math.sin(r) * L2, ty = base - 14 * s - Math.cos(r) * L2;
-        setD(p, `M${f(x)} ${f(base - 14 * s)} Q${f(x + Math.sin(r) * L2 * 0.4 + 6 * s * (i % 2 ? 1 : -1))} ${f(ty + L2 * 0.3)} ${f(tx)} ${f(ty)} Q${f(x + Math.sin(r) * L2 * 0.5 - 5 * s * (i % 2 ? 1 : -1))} ${f(ty + L2 * 0.5)} ${f(x)} ${f(base - 14 * s)}Z`);
-      });
-    } };
-  }
-  function clock(g, x, y, r = 11, stuckAt) {
-    el("circle", { cx: x, cy: y, r, fill: PAPER, stroke: "#1c1c1c", "stroke-width": PS * 1.2 }, g);
-    let d = "";
-    for (let i = 0; i < 12; i++) {
-      const a = i / 12 * Math.PI * 2;
-      d += `M${f(x + (r - 2.2) * Math.sin(a))} ${f(y - (r - 2.2) * Math.cos(a))} L${f(x + (r - 0.8) * Math.sin(a))} ${f(y - (r - 0.8) * Math.cos(a))} `;
-    }
-    pen(g, PD).setAttribute("d", d);
-    const hh = pen(g, PS * 1.3), mh = pen(g, PS);
-    if (stuckAt) label(g, stuckAt, x, y + r + 8, 7, 700);
-    return { draw(t) {
-      const m = stuckAt ? 0 : 52 + t * 0.6;
-      const am = m / 60 * Math.PI * 2, ah = (10 + m / 60) / 12 * Math.PI * 2;
-      setD(mh, `M${x} ${y} L${f(x + (r - 3) * Math.sin(am))} ${f(y - (r - 3) * Math.cos(am))}`);
-      setD(hh, `M${x} ${y} L${f(x + (r - 5.5) * Math.sin(ah))} ${f(y - (r - 5.5) * Math.cos(ah))}`);
-    } };
-  }
-  function cat(g, x, base, s = 1, sleeping = false) {
-    const body = shape(g, PS * 0.9, "#e8c9a0");
-    const head = shape(g, PS * 0.9, "#e8c9a0");
-    const tail = pen(g, PS * 2.2, "#c9996a");
-    const face = pen(g, PD);
-    return { draw(t) {
-      const br = Math.sin(t * 1.6) * 0.7 * s;
-      setD(body, `M${f(x - 14 * s)} ${f(base)} Q${f(x - 15 * s)} ${f(base - 14 * s + br)} ${f(x)} ${f(base - 15 * s + br)} Q${f(x + 15 * s)} ${f(base - 14 * s)} ${f(x + 14 * s)} ${f(base)}Z`);
-      const hx = x + 12 * s, hy = base - 15 * s + br;
-      setD(head, `M${f(hx - 6 * s)} ${f(hy + 4 * s)} Q${f(hx - 7 * s)} ${f(hy - 5 * s)} ${f(hx - 4 * s)} ${f(hy - 8 * s)} L${f(hx - 2 * s)} ${f(hy - 5 * s)} Q${f(hx + 1 * s)} ${f(hy - 6 * s)} ${f(hx + 3 * s)} ${f(hy - 5 * s)} L${f(hx + 5 * s)} ${f(hy - 8 * s)} Q${f(hx + 8 * s)} ${f(hy - 3 * s)} ${f(hx + 6 * s)} ${f(hy + 4 * s)}Z`);
-      setD(face, sleeping ? `M${f(hx - 2 * s)} ${f(hy)} q1.4 1 2.8 0 M${f(hx + 2 * s)} ${f(hy)} q1.4 1 2.8 0` : `M${f(hx - 1 * s)} ${f(hy)} l0.1 0 M${f(hx + 3.4 * s)} ${f(hy)} l0.1 0`);
-      const sw2 = sleeping ? Math.sin(t * 0.9) * 1.5 : Math.sin(t * 2.4) * 7;
-      setD(tail, `M${f(x - 13 * s)} ${f(base - 2 * s)} Q${f(x - 24 * s)} ${f(base - 4 * s)} ${f(x - 26 * s)} ${f(base - 14 * s + sw2 * s)}`);
-    } };
-  }
-  function zzz(g, x, y) {
-    const ps = [0, 1, 2].map(() => el("text", { "font-family": "Kalam, sans-serif", "font-weight": 700, fill: "#1c1c1c", "text-anchor": "middle" }, g));
-    ps.forEach((p) => p.textContent = "z");
-    return { draw(t) {
-      ps.forEach((p, i) => {
-        const u = (t * 0.4 + i / 3) % 1;
-        p.setAttribute("x", f(x + u * 14 + i * 2));
-        p.setAttribute("y", f(y - u * 26));
-        p.setAttribute("font-size", f(6 + u * 6));
-        p.setAttribute("opacity", f(Math.sin(u * Math.PI)));
-      });
-    } };
-  }
-  function bird(g, x, y, s = 1, dir = 1, seed = 1, mode = "peck") {
-    const body = paint(g, "#a7a9b0", PS * 0.8), head = paint(g, "#8f9199", PS * 0.8), legs = pen(g, PS * 0.7), beak = blot(g, "#e6853a"), eye = blot(g);
-    return { draw(t) {
-      const pk = mode === "peck" ? Math.max(0, Math.sin(t * 4.2 + seed * 2.1)) ** 3 : 0, wob2 = Math.sin(t * 3 + seed) * 0.6;
-      const X2 = (v) => x + dir * v * s, Y = (v) => y + v * s;
-      setD(body, `M${f(X2(-8))} ${f(Y(-6))} Q${f(X2(-2))} ${f(Y(-13))} ${f(X2(7))} ${f(Y(-8))} Q${f(X2(8))} ${f(Y(-2))} ${f(X2(0))} ${f(Y(-1))} Q${f(X2(-8))} ${f(Y(-1))} ${f(X2(-8))} ${f(Y(-6))}Z`);
-      const hx = 7 + pk * 3, hy = -10 + pk * 7;
-      setD(head, `M${f(X2(hx - 3))} ${f(Y(hy))} a${f(3 * s)} ${f(3 * s)} 0 1 1 ${f(dir * 6 * s)} 0 a${f(3 * s)} ${f(3 * s)} 0 1 1 ${f(-dir * 6 * s)} 0Z`);
-      setD(beak, `M${f(X2(hx + 2.6))} ${f(Y(hy - 0.6))} L${f(X2(hx + 6.4))} ${f(Y(hy + 0.6))} L${f(X2(hx + 2.6))} ${f(Y(hy + 1.4))}Z`);
-      setD(eye, `M${f(X2(hx + 1))} ${f(Y(hy - 1))} a0.7 0.7 0 1 0 0.1 0Z`);
-      setD(legs, `M${f(X2(-1))} ${f(Y(-1))} l${f(-wob2)} 0 ${f(0)} ${f(1)} M${f(X2(2))} ${f(Y(-1))} l0 1.8`);
-    } };
-  }
-  function toaster(g, x, base) {
-    box(g, x - 13, base - 14, x + 13, base, "#c9ccd2", 0.55);
-    const toast = paint(g, "#d9b27a", PS * 0.8);
-    const sl = pen(g, PD);
-    setD(sl, `M${x - 8} ${base - 14} l16 0`);
-    return { draw(t) {
-      const c = t % 6, up = c > 4.6 ? Math.sin(Math.min(1, (c - 4.6) / 0.25) * Math.PI / 2) : c < 0.6 ? 1 - c / 0.6 : 0;
-      setD(toast, `M${f(x - 7)} ${f(base - 14 - up * 12)} q0 -4 3.5 -4 q3.5 0 3.5 4 l0 ${f(8 + (1 - up) * 0)} l-7 0Z M${f(x + 1)} ${f(base - 14 - up * 12)} q0 -4 3.5 -4 q3.5 0 3.5 4 l0 8 l-7 0Z`);
-      toast.setAttribute("opacity", f(up > 0.02 ? 1 : 0));
-    } };
-  }
-  function kettle(g, x, base) {
-    const k = paint(g, "#c9ccd2", PS);
-    setD(k, `M${x - 9} ${base} L${x - 8} ${base - 16} Q${x} ${base - 22} ${x + 8} ${base - 16} L${x + 9} ${base}Z`);
-    wash(k, "#b8bcc6", 0.7);
-    pen(g, PS).setAttribute("d", `M${x + 9} ${base - 12} q8 -2 6 -9 M${x - 9} ${base - 14} q-6 -1 -9 -6 l4 -3`);
-    const lid = pen(g, PS * 1.3);
-    const st = steam(g, x - 17, base - 24, 3, 1);
-    return { draw(t) {
-      const r = Math.sin(t * 22) * (t % 7 > 5 ? 0.9 : 0);
-      setD(lid, `M${f(x - 3)} ${f(base - 20.4 + r)} l6 0`);
-      st.draw(t);
-    } };
-  }
-  function noteBoard(g, x, y, w = 70, h = 50, notes = ["milk?", "RENT", "bins!"]) {
-    box(g, x - w / 2, y - h / 2, x + w / 2, y + h / 2, "#c9a77c", 0.5);
-    const cols = ["#fff1a8", "#ffd1c1", "#c9e7c0"];
-    const ns = notes.map((tx, i) => {
-      const gg = el("g", {}, g);
-      const px = x - w / 2 + 6 + i % 2 * (w / 2 - 2), py = y - h / 2 + 5 + Math.floor(i / 2) * (h / 2 - 2);
-      paint(gg, cols[i % 3], PD).setAttribute("d", rectD(0, 0, w / 2 - 8, h / 2 - 8));
-      label(gg, tx, (w / 2 - 8) / 2, (h / 2 - 8) / 2 + 3, 7, 700);
-      return { gg, px, py, i };
-    });
-    return { draw(t, wd = 0) {
-      ns.forEach((n) => setA(n.gg, "transform", `translate(${f(n.px)} ${f(n.py)}) rotate(${f(Math.sin(t * 1.1 + n.i) * 1.2 + (n.i % 2 ? 2 : -2))})`));
-    } };
-  }
-  function sandwichBoard(g, x, base, txt) {
-    const gg = el("g", {}, g);
-    paint(gg, "#f4efe0", PS).setAttribute("d", `M-14 0 L-11 -34 L11 -34 L14 0Z`);
-    pen(gg, PS * 1.2).setAttribute("d", "M-12 0 l-4 5 M12 0 l4 5");
-    txt.forEach((s, i) => label(gg, s, 0, -24 + i * 8, 6.4 - i * 0.2, 700));
-    return { draw(t, wd = 0) {
-      setA(gg, "transform", `translate(${x} ${base}) rotate(${f(Math.sin(t * 2.3) * 1.4 + wd * 1.5)} 0 0)`);
-    } };
-  }
-  function dog(g, x, base, s = 1, dir = 1) {
-    const body = paint(g, "#d9b27a", PS), head = paint(g, "#d9b27a", PS), ear = paint(g, "#a6783f", PS * 0.8), tail = pen(g, PS * 1.8, "#a6783f"), legs = pen(g, PS * 1.3), eye = blot(g), nose = blot(g);
-    return { draw(t) {
-      const X2 = (v) => x + dir * v * s, Y = (v) => base + v * s, wag = Math.sin(t * 11) * 6, pant = Math.sin(t * 2.2) * 0.8;
-      setD(body, `M${f(X2(-14))} ${f(Y(-12))} Q${f(X2(0))} ${f(Y(-20 + pant))} ${f(X2(12))} ${f(Y(-14))} L${f(X2(12))} ${f(Y(-4))} L${f(X2(-14))} ${f(Y(-4))}Z`);
-      setD(head, `M${f(X2(10))} ${f(Y(-20))} Q${f(X2(16))} ${f(Y(-26))} ${f(X2(22))} ${f(Y(-20))} L${f(X2(27))} ${f(Y(-16))} L${f(X2(21))} ${f(Y(-11))} Q${f(X2(12))} ${f(Y(-9))} ${f(X2(10))} ${f(Y(-20))}Z`);
-      setD(ear, `M${f(X2(13))} ${f(Y(-24))} q${f(dir * -4 * s)} ${f(8 * s)} ${f(dir * 1 * s)} ${f(10 * s)}`);
-      setD(tail, `M${f(X2(-14))} ${f(Y(-12))} q${f(dir * -8 * s)} ${f(-4 * s + wag * 0.2)} ${f(dir * -9 * s)} ${f(-12 * s + wag * s * 0.4)}`);
-      setD(legs, `M${f(X2(-10))} ${f(Y(-4))} L${f(X2(-10))} ${f(Y(0))} M${f(X2(-5))} ${f(Y(-4))} L${f(X2(-5))} ${f(Y(0))} M${f(X2(6))} ${f(Y(-4))} L${f(X2(6))} ${f(Y(0))} M${f(X2(10))} ${f(Y(-4))} L${f(X2(10))} ${f(Y(0))}`);
-      setD(eye, `M${f(X2(19))} ${f(Y(-19))} a0.9 0.9 0 1 0 0.1 0Z`);
-      setD(nose, `M${f(X2(26))} ${f(Y(-17))} a1.4 1.2 0 1 0 0.1 0Z`);
-    } };
-  }
-  function bus(g, lane, dur = 26) {
-    const gg = el("g", {}, g);
-    paint(gg, "#c4574f", PS).setAttribute("d", "M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z");
-    wash(gg.lastChild, "#c4574f", 0.75);
-    pen(gg, PS).setAttribute("d", "M0 -22 L100 -22 M0 -3 L100 -3");
-    for (let i = 0; i < 6; i++) {
-      const wx = 6 + i * 15;
-      const r = shape(gg, PD);
-      r.setAttribute("d", rectD(wx, -44, wx + 11, -27));
-      wash(r, "#b8d0df", 0.6);
-      const r2 = shape(gg, PD);
-      r2.setAttribute("d", rectD(wx, -20, wx + 11, -6));
-      wash(r2, "#b8d0df", 0.6);
-    }
-    [18, 80].forEach((wx) => {
-      el("circle", { cx: wx, cy: 0, r: 6, fill: "#2d303b", stroke: "#1c1c1c", "stroke-width": 0.6 }, gg);
-    });
-    label(gg, "23 TOWN CENTRE", 50, -49.5, 5.5, 700);
-    return { draw(t) {
-      const u = (t + lane) % dur / dur, x = -130 + u * (W + 260);
-      setA(gg, "transform", `translate(${f(x)} ${lane}) scale(0.9)`);
-      gg.setAttribute("opacity", f(1));
-    } };
-  }
-  function lampPost(g, x, base, h = 70) {
-    pen(g, PS * 1.5).setAttribute("d", `M${x} ${base} L${x} ${base - h} Q${x} ${base - h - 8} ${x + 8} ${base - h - 8}`);
-    const hd = shape(g, PS);
-    hd.setAttribute("d", `M${x + 3} ${base - h - 10} L${x + 16} ${base - h - 10} L${x + 14} ${base - h - 5} L${x + 5} ${base - h - 5}Z`);
-    wash(hd, "#d9d6cc", 0.4);
-    pen(g, PS).setAttribute("d", `M${x - 3} ${base} L${x + 3} ${base}`);
-  }
-  function tree(g, x, base, cy, r, seed, col = "#a9ca8a") {
-    const Rr = seeded(seed), gg = el("g", {}, g);
-    const trunk = shape(gg, PS);
-    setD(trunk, `M${x - 7} ${base} Q${x - 5} ${(base + cy) / 2} ${x - 3.4} ${cy + r * 0.3} L${x + 3.4} ${cy + r * 0.3} Q${x + 5.5} ${(base + cy) / 2} ${x + 7.5} ${base}Z`);
-    wash(trunk, "#b99f84", 0.5);
-    pen(gg, PD).setAttribute("d", `M${x - 2} ${base - 4} q1 -22 -1 -44 M${x + 3} ${base - 6} q0 -20 1 -36`);
-    const N = 15, pts = Array.from({ length: N }, (_, i) => {
-      const th = i / N * Math.PI * 2, rr = r * (0.88 + Rr(0, 0.22));
-      return { th, x: x + rr * 1.1 * Math.cos(th), y: cy + rr * 0.86 * Math.sin(th) };
-    });
-    const can = shape(gg, PS);
-    wash(can, col, 0.5);
-    const curls = Array.from({ length: 11 }, () => {
-      const a = Rr(0, 6.28), rr = Rr(0.1, 0.78) * r;
-      return { x: x + rr * 1.05 * Math.cos(a), y: cy + rr * 0.8 * Math.sin(a) - 4, p: Rr(0, 6) };
-    });
-    const cp = pen(gg, PD * 1.2);
-    return { g: gg, draw(t, wv = 0) {
-      const P2 = pts.map((p, i) => {
-        const k = (1 - Math.sin(p.th)) / 2;
-        return [p.x + (wv * 3.4 + Math.sin(t * 2.3 + i * 1.7) * 0.7) * k, p.y + Math.sin(t * 1.9 + i * 2.1) * 0.7 * k];
-      });
-      const mid = (a, b) => {
-        const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = mx - x, dy = my - cy, l = Math.hypot(dx, dy) || 1;
-        return [mx + dx / l * r * 0.18, my + dy / l * r * 0.18];
-      };
-      let d = `M${f(P2[0][0])} ${f(P2[0][1])}`;
-      for (let i = 1; i <= P2.length; i++) {
-        const a = P2[i - 1], b = P2[i % P2.length], m = mid(a, b);
-        d += ` Q${f(m[0])} ${f(m[1])} ${f(b[0])} ${f(b[1])}`;
-      }
-      setD(can, d + "Z");
-      let cd = "";
-      for (const c of curls) {
-        const k = clamp((cy - c.y) / r * 0.5 + 0.5, 0, 1);
-        cd += `M${f(c.x + (wv * 3.4 + Math.sin(t * 2.6 + c.p) * 0.9) * k)} ${f(c.y)} q4 -5 8 0 q-3 -1.5 -5.5 2 `;
-      }
-      setD(cp, cd);
-    } };
-  }
-  function bench(g, x, y, back = 1) {
-    const w = 54, sy = y - 20;
-    box(g, back > 0 ? x + 14 : x - 18, sy - 22, back > 0 ? x + 18 : x - 14, sy, "#c9a77c", 0.5, PS);
-    box(g, x - w / 2, sy, x + w / 2, sy + 3.6, "#c9a77c", 0.5);
-    pen(g, PS * 1.3).setAttribute("d", `M${x - w / 2 + 6} ${sy + 3.6} L${x - w / 2 + 6} ${y - 1} M${x + w / 2 - 6} ${sy + 3.6} L${x + w / 2 - 6} ${y - 1}`);
-  }
-  function shelf(g, x0, x1, y, rows = 3, rowH = 26, seed = 4) {
-    const r = seeded(seed);
-    const cols = ["#c4574f", "#4c7399", "#8a9a62", "#e0a43e", "#7a6aa8", "#6f9a8e", "#d27a3a"];
-    box(g, x0, y - rows * rowH, x1, y, "#b99f84", 0.45);
-    for (let k = 0; k < rows; k++) {
-      const by = y - k * rowH - 2;
-      let x = x0 + 3;
-      while (x < x1 - 6) {
-        const w = r(3.2, 6.4), h = r(14, 22);
-        const b = paint(g, cols[Math.floor(r(0, 6.99))], PD * 1.1);
-        wash(b, cols[Math.floor(r(0, 6.99))], 0.7);
-        setD(b, rectD(x, by - h, x + w, by));
-        x += w + 0.6;
-        if (r() < 0.12) x += 7;
-      }
-      pen(g, PS).setAttribute("d", `M${x0} ${by + 2} L${x1} ${by + 2}`);
-    }
-    return still(g);
-  }
-  function rain(g, n = 70) {
-    const p = pen(g, 0.5, "#7a8a9a");
-    const r = seeded(9);
-    const D2 = Array.from({ length: n }, () => [r(0, W), r(0, H), r(0.7, 1.3)]);
-    return { draw(t) {
-      let d = "";
-      for (const [x, y, k] of D2) {
-        const yy = (y + t * 520 * k) % (H + 30) - 15, xx = (x - t * 90 * k + W * 2) % (W + 20);
-        d += `M${f(xx)} ${f(yy)} l-3 10 `;
-      }
-      setD(p, d);
-      p.setAttribute("opacity", "0.55");
-    } };
-  }
-
   // src/locations.ts
   var HERO_Y = 468;
   var HERO_S = 2.55;
   var laneS = (y, horizon) => HERO_S * (y - horizon) / (HERO_Y - horizon);
+  var personH = (y, horizon) => 104 * laneS(y, horizon);
   var mkLanes = (horizon, far, mid) => ({ far: { y: far, s: laneS(far, horizon) }, mid: { y: mid, s: laneS(mid, horizon) } });
   var GAGS = {
     cat: (g, o) => cat(g, o.x, o.y, o.s ?? 1, true),
@@ -1873,7 +1919,8 @@
       return { draw: (t, w) => bs.forEach((b) => b.draw(t, w)) };
     },
     sleeper_zzz: (g, o) => zzz(g, o.x, o.y),
-    bus: (g, o) => bus(g, o.y ?? 400, o.dur ?? 26),
+    bus: (g, o, loc2) => bus(g, o.y ?? 400, o.dur ?? 26, personH(o.y ?? 400, loc2.horizon) / 30),
+    // bus = 1.6 persons tall (48 units)
     steam: (g, o) => steam(g, o.x, o.y, 3, o.s ?? 1),
     squirrel: (g, o) => squirrel(g, o.x, o.y, o.s ?? 1),
     frisbee: (g, o) => frisbee(g, o.x, o.y),
@@ -2081,17 +2128,25 @@
       return { draw() {
       } };
     },
-    bus_cycle: (g, o) => {
+    bus_cycle: (g, o, loc2) => {
+      const bsc = personH(o.y, loc2.horizon) / 30;
       const gg = el("g", {}, g);
+      gg.style.setProperty("--ps", String(1 / bsc));
       paint(gg, "#c4574f", PS).setAttribute("d", "M0 0 L0 -44 Q0 -48 4 -48 L96 -48 Q100 -48 100 -44 L100 0Z");
       wash(gg.lastChild, "#c4574f", 0.75);
       pen(gg, PS).setAttribute("d", "M0 -22 L100 -22 M0 -3 L100 -3");
-      for (let i = 0; i < 6; i++) {
+      for (let i = 0; i < 5; i++) {
         const r = shape(gg, PD);
         r.setAttribute("d", rectD(6 + i * 15, -44, 17 + i * 15, -27));
         wash(r, "#b8d0df", 0.6);
       }
-      [18, 80].forEach((wx) => el("circle", { cx: wx, cy: 0, r: 6, fill: "#2d303b", stroke: "#1c1c1c", "stroke-width": 0.6 }, gg));
+      {
+        const dr = shape(gg, PS);
+        dr.setAttribute("d", rectD(82, -35, 95, -2));
+        wash(dr, "#b8d0df", 0.6);
+        pen(gg, PD).setAttribute("d", "M88.5 -35 L88.5 -2");
+      }
+      [18, 80].forEach((wx) => el("circle", { cx: wx, cy: 0, r: 6, fill: "#2d303b", stroke: "#1c1c1c", "stroke-width": 0.6 / bsc }, gg));
       T(gg, "23", 50, -49.5, 6);
       return { draw(t) {
         const c = t % 22;
@@ -2102,7 +2157,7 @@
         else if (c < 13) x = -200;
         else if (c < 15) x = -130 + ((c - 13) / 2) ** 0.6 * (o.stop + 130);
         else x = o.stop + (c < 17 ? 0 : ((c - 17) / 3) ** 2 * 1100);
-        setA(gg, "transform", `translate(${f(x)} ${o.y}) scale(0.9)`);
+        setA(gg, "transform", `translate(${f(x)} ${o.y}) scale(${f(bsc)})`);
       } };
     }
   });
@@ -2156,18 +2211,38 @@
     return n;
   };
   var tufts = (g, R2, y0, y1, n, skipX) => {
-    let d = "";
+    const T2 = [];
     for (let i = 0; i < n; i++) {
       const x = R2(0, W), y = R2(y0, y1);
       if (skipX && x > skipX[0] && x < skipX[1] && y > 400) continue;
-      const s = 2.2 + (y - y0) * 0.012;
-      d += `M${f(x)} ${f(y)} l${f(-s * 0.5)} ${f(-s * 1.6)} M${f(x)} ${f(y)} l${f(s * 0.1)} ${f(-s * 2)} M${f(x)} ${f(y)} l${f(s * 0.6)} ${f(-s * 1.5)} `;
+      T2.push([x, y, 2.2 + (y - y0) * 0.012]);
     }
-    pen(g, PD * 0.9).setAttribute("d", d);
+    const p = pen(g, PD * 0.9);
+    const build2 = (t, wv) => {
+      let d = "";
+      T2.forEach(([x, y, s], i) => {
+        const w = env.wind ? (wv * 2.4 + Math.sin(t * 3.1 + i * 1.3) * 0.5) * s * 0.45 : 0;
+        d += `M${f(x)} ${f(y)} l${f(-s * 0.5 + w)} ${f(-s * 1.6)} M${f(x)} ${f(y)} l${f(s * 0.1 + w)} ${f(-s * 2)} M${f(x)} ${f(y)} l${f(s * 0.6 + w)} ${f(-s * 1.5)} `;
+      });
+      return d;
+    };
+    p.setAttribute("d", build2(0, 0));
+    let still2 = true;
+    return { draw(t, wv = 0) {
+      if (!env.wind) {
+        if (!still2) {
+          p.setAttribute("d", build2(0, 0));
+          still2 = true;
+        }
+        return;
+      }
+      still2 = false;
+      p.setAttribute("d", build2(t, wv));
+    } };
   };
   function finish(name, o, base, slots, stub = false) {
     const props = base.props || [];
-    const loc2 = { name, stub, lanes: base.lanes, horizon: base.horizon, crowd: base.crowd || [], props, ambience: base.ambience || "room", gagSlots: slots, sortables: base.sortables || [], sitY: base.sitY, draw(t, wd) {
+    const loc2 = { name, stub, lanes: base.lanes, horizon: base.horizon, crowd: base.crowd || [], props, ambience: base.ambience || "room", gagSlots: slots, sortables: base.sortables || [], sitY: base.sitY, seats: base.seats, draw(t, wd) {
       props.forEach((p) => p.draw(t, wd));
     } };
     for (const gg of o.gags) {
@@ -2205,7 +2280,7 @@
     for (let x = -4; x < W + 40; x += 30) d += `M${x} ${S0} L${x - 5} ${S1} `;
     pen(g, PD * 0.6).setAttribute("d", d);
     pen(g, PS * 1.2).setAttribute("d", `M-4 ${S0} L${W + 4} ${S0} M-4 ${S1} L${W + 4} ${S1}`);
-    tufts(g, R2, S1 + 6, H, 190, [380, 700]);
+    props.push(tufts(g, R2, S1 + 6, H, 190, [380, 700]));
     const b = L.bg, T2 = 186;
     bricks(b, -70, 646, T2, BASE, "#c2705a", R2);
     box(b, -74, T2 - 12, 650, T2 - 7, "#e6dfd0", 0.3);
@@ -2247,8 +2322,7 @@
     props.push(...trees);
     bench(L.mid, 150, 440, -1);
     bench(L.mid, 830, 424, 1);
-    lampPost(L.mid, 268, S0 + 4);
-    lampPost(L.mid, 742, S0 + 4);
+    [268, 742].forEach((lx) => lampPost(L.mid, lx, S0 + 4, 2.2 * personH(S0 + 4, 210)));
     const slots = { pigeons: { x: 720, y: 492, s: 0.9 }, pigeon: { x: 250, y: 395, s: 0.7 }, squirrel: { x: 590, y: 500, s: 1.3 }, frisbee: { x: 520, y: 215 }, cat: { x: 0, y: 0 } };
     delete slots.cat;
     const crowd = [
@@ -2261,7 +2335,7 @@
       { kind: "sitter", lane: "mid", x: 838, y: 430 - 366, seed: 17, held: "folder", dir: -1 }
     ];
     const lanes = { far: { y: 322, s: laneS(322, 210) }, mid: { y: 366, s: laneS(366, 210) } };
-    return finish("campus_quad", o, { lanes, horizon: 210, crowd, props, ambience: "outdoor" }, slots);
+    return finish("campus_quad", o, { lanes, horizon: 210, crowd, props, ambience: "outdoor", seats: [150, 830] }, slots);
   }
   function lecture(o) {
     const R2 = seeded(41);
@@ -2410,9 +2484,7 @@
       label(L.bg, s.name, (s.x0 + s.x1) / 2, 187, 11);
     });
     label(L.bg, "Umbrellas: 3 for 1, rain not included", 350, 284, 6, 700);
-    lampPost(L.mid, 232, 372, 90);
-    lampPost(L.mid, 700, 372, 90);
-    lampPost(L.mid, 470, 440, 100);
+    [[232, 372], [700, 372], [470, 440]].forEach(([lx, ly]) => lampPost(L.mid, lx, ly, Math.min(2.2 * personH(ly, 215), ly - 30)));
     const slots = { dog: { x: 150, y: 462, s: 1.5, dir: 1 }, sandwich_board: { x: 860, y: 470, text: ["SALE!", "everything", "must go*", "*not stairs"] }, bus: { y: 424, dur: 24 }, pigeon: { x: 600, y: 440, s: 1.1 }, pigeons: { x: 600, y: 444, s: 1.1 } };
     const sortables = [];
     const lanes = { far: { y: 332, s: laneS(332, 215) }, mid: { y: 358, s: laneS(358, 215) } };
@@ -2481,8 +2553,10 @@
           pen(g, PS * 1.6).setAttribute("d", "M150 160 L150 380 M450 160 L450 380");
           box(g, 150, 160, 450, 290, "#b8d0df", 0.3);
           box(g, 160, 330, 440, 340, "#c9a77c", 0.5);
-          box(g, 560, 120, 600, 380, "#c4574f", 0.7);
-          label(g, "BUS STOP", 580, 100, 9);
+          box(g, 577, 130, 583, 380, "#6b6f78", 0.6);
+          box(g, 552, 92, 608, 140, "#c4574f", 0.8);
+          label(g, "BUS", 580, 112, 9);
+          label(g, "STOP", 580, 128, 9);
         }
         if (ft === "houses") {
           for (let i = -1; i < 5; i++) {
@@ -2710,7 +2784,7 @@
       const lanes = d.kind === "room" ? mkLanes(horizon, 372, 408) : mkLanes(horizon, 336, 366);
       const crowd = d.kind === "street" ? [{ kind: "walker", lane: "mid", from: -60, at: 0, seed: 91 }, { kind: "walker", lane: "far", from: W + 60, at: 0.4, seed: 92 }] : [];
       if (!o.gags.length) o.gags = d.defaultGags;
-      return finish(name, o, { lanes, horizon, crowd, props, ambience: d.amb }, d.slots, true);
+      return finish(name, o, { lanes, horizon, crowd, props, ambience: d.amb, seats: d.features.includes("parktrees") ? [160] : void 0 }, d.slots, true);
     };
   }
   var LOCATIONS = {
@@ -2734,6 +2808,7 @@
   };
   LOCATIONS.post_box_doorstep = LOCATIONS.doorstep;
   LOCATIONS.student_house_street = LOCATIONS.student_house_street;
+  var OUTDOOR = ["bus_stop", "campus_quad", "high_street", "park", "student_house_street"];
 
   // src/overlays.ts
   var FONT = 'Kalam, "Patrick Hand", "Comic Sans MS", cursive';
@@ -3487,6 +3562,17 @@
     });
     cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt: gt2 };
   });
+  for (const k in cast) {
+    const E = cast[k];
+    if (E.spec.hide || E.spec.pose !== "sit" || E.spec.seat === false) continue;
+    if ((loc.seats || []).some((sx) => Math.abs(sx - E.spec.x) < 45)) continue;
+    const cg = el("g", {});
+    L.fgActors.insertBefore(cg, L.fgActors.firstChild);
+    chair(cg, E.base.x, E.base.y, E.base.dir, E.base.s * (E.a.fig.look.hgt ?? 1));
+  }
+  env.wind = D.wind ? 1 : 0;
+  var extraProps = [];
+  if (OUTDOOR.includes(D.location) && D.birds !== false) extraProps.push(birds(L.mid, D.seed || 1));
   var actors = {};
   for (const k in cast) actors[k] = cast[k].a;
   var lines = D.lines;
@@ -3755,8 +3841,9 @@
     }
     toneRect.setAttribute("fill", toneAt(rt));
     veilRect.setAttribute("opacity", String(CAMEO[c.shot] ?? 0));
-    const wd = Math.sin(t * 0.8) * 0.4 + 0.3;
+    const wd = (Math.sin(t * 0.8) * 0.4 + 0.3) * (env.wind ? 2.4 : 1) + (env.wind ? Math.sin(t * 1.9) * 0.25 : 0);
     loc.draw(t, wd);
+    extraProps.forEach((p) => p.draw(t, wd));
     for (const k in cast) {
       const E = cast[k];
       if (E.spec.hide) {

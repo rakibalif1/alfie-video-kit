@@ -169,7 +169,7 @@ for k, sc in enumerate(order):
     loc = spec.get('location', 'campus_quad'); locs.append(loc)
     data = {'scene': sc, 'dur': dur, 'fps': FPS, 'location': loc, 'tod': spec.get('tod', 'day'), 'weather': spec.get('weather', 'clear'), 'crowd': spec.get('crowd', 'normal'), 'replaceCrowd': bool(spec.get('replace_crowd')),
             'glow': spec.get('glow'), 'pace': spec.get('pace'), 'tones': tones, 'freezes': freezes, 'punches': punches, 'seed': spec.get('seed', k + 1), 'cast': cast2, 'extras': extras, 'gags': gags, 'camera': camera, 'beats': beats, 'acts': acts, 'lines': L, 'keepOut': spec.get('keep_out', []),
-            'badge': bool(ep.get('badge', False)) and bool(spec.get('badge', True)), 'month': ep.get('month', ''), 'closeZoom': spec.get('close_zoom')}
+            'badge': bool(ep.get('badge', False)) and bool(spec.get('badge', True)), 'month': ep.get('month', ''), 'closeZoom': spec.get('close_zoom'), 'wind': bool(spec.get('wind')), 'birds': spec.get('birds')}
     for dkey in [x for x in data if data[x] is None]: del data[dkey]
     # sfx cues (global times) for the audio step
     for b in beats:
