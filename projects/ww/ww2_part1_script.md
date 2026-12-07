@@ -57,6 +57,7 @@ ON SCREEN: cards "1929 Great Depression" · "1931 Manchuria" · "7 July 1937 Mar
 N (story): First, the 1930s. After the First World War, Germany was blamed and made to pay. Many Germans thought the deal was unfair. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/treaty-of-versailles] (S F1)
 N (worried): Then a great money crash left millions poor and angry. Many historians say that helped Hitler gain support. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/the-great-depression] (S F2, one page, softened)
 K (calm): Notice we say helped, not caused. History is never one reason.
+CUT TO: china
 N (story): But look at Asia. In 1931, Japan invaded Manchuria, in north-east China. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates] (S F3, one page)
 N (story): And on the seventh of July, 1937, gunfire broke out near the Marco Polo Bridge, by Beijing. It grew into a full war between China and Japan. [SOURCE: https://www.cmcarchive.org/events/marco-polo-bridge-incident-1937] [SOURCE: https://www.pacificatrocities.org/blog/the-marco-polo-bridge-incident-a-catalyst-for-the-second-sino-japanese-war] (S F4)
 N (sad): Millions of Chinese people died. [SOURCE: https://www.cmcarchive.org/events/marco-polo-bridge-incident-1937] ("millions" only)
@@ -77,12 +78,16 @@ ON SCREEN: card "Words from the historical record, voiced by an actor" (before t
 N (hush): On the first of September, 1939, Hitler told the German parliament:
 X (calm): This night for the first time Polish regular soldiers fired on our territory. Since 5.45 A.M. we have been returning the fire. [SOURCE: https://avalon.law.yale.edu/wwii/gp2.asp] (the ONLY Hitler words in the film)
 {1.2}
+CUT TO: map
 N (worried): It was a lie. The SS staged a fake attack on a German radio station, and blamed Poland. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939] (USHMM)
 N (story): Germany invaded Poland that day. Britain and France declared war two days later. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939] [SOURCE: https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1939-1941/britain-and-france-declare-war] (S F5)
 N (worried): In June 1940 France signed an armistice. Britain faced the German air force in the Battle of Britain, with a new leader, Winston Churchill. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates] (S F6)
+CUT TO: commons
 N (hush): On the fourth of June, 1940, he told the House of Commons: [SOURCE: https://api.parliament.uk/historic-hansard/commons/1940/jun/04/war-situation] (verbatim, Hansard)
 {1.2}
+CUT TO: harbour
 C (excited): We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills; we shall never surrender.
+CUT TO: map2
 N (story): Then, on the twenty-second of June, 1941, Germany invaded the Soviet Union. The biggest German operation of the whole war. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941] (S F7)
 B (surprised): And all of that before America even joins?
 K (calm): Not yet. The next shock came from the other side of the world.
@@ -100,11 +105,15 @@ CAMERA: warm wide on the square; medium on a young man signing his name; dissolv
 ON SCREEN: counter "More than 2,000,000 volunteers" · card "Dunkirk 1940 · about 300 Muslim soldiers from British India" · card "Gurkhas from Nepal" · "Colombo · Easter Sunday, 5 April 1942" · "Bengal 1943" typewriter card
 
 N (story): Britain's war needed people. More than two million Indians volunteered for the Indian Army. Nobody was forced to join. [SOURCE: https://nam.ac.uk/whats-on/last-years-british-indian-army] [SOURCE: https://admin.cwgc.org/our-work/news/cwgc-marks-india-s-republic-day/] [SOURCE: https://www.nationalarchives.gov.uk/explore-the-collection/stories/set-of-recommendations-that-transformed-the-british-indian-army/] (G F1, "more than two million")
+CUT TO: dunkirk
 N (story): In 1940, about three hundred Muslim soldiers from British India were at Dunkirk. Their story is largely forgotten. [SOURCE: https://www.nam.ac.uk/whats-on/indian-contingent-dunkirk-0] (R2 A)
+CUT TO: town2
 N (story): The Gurkha Museum says about 120,000 Gurkhas from Nepal served, and more than nine thousand died. [SOURCE: https://thegurkhamuseum.co.uk/blog/gurkhas-and-ww2/] (G F5, attributed)
 B (surprised): I thought armies like that were forced.
 K (story): A common idea. But they were volunteers, with many different reasons. Behind each one was a family.
+CUT TO: colombo
 N (worried): The war came to their doorsteps. On Easter Sunday, 1942, Japanese planes bombed Colombo, in Ceylon, today's Sri Lanka. [SOURCE: https://www.sundaytimes.lk/240407/sunday-times-2/easter-attack-on-ceylon-82-years-ago-554000.html] [SOURCE: https://www.ospreypublishing.com/uk/osprey-blog/2015/sunday-photo-easter-sunday-raid/] (G F9, R2 A; no aircraft number)
+CUT TO: bengal
 N (hush): In 1943, a famine struck Bengal, a region shared today by Bangladesh and West Bengal. (Ben is silent from here to the end of the scene.)
 N (sad): Between about one and a half and three million people died. Historians still argue about the causes and the numbers. [SOURCE: https://pmc.ncbi.nlm.nih.gov/articles/PMC9735018/] [SOURCE: https://ebsco.com/research-starters/nutrition-and-dietetics/famine-decimates-bengal] (G F7, DISPUTED range; neutral wording kept on purpose)
 
@@ -124,8 +133,10 @@ W (calm): I am not a real person. But every part of my story happened to someone
 W (hush): In the Burma hills the rain had a smell. Wet earth and woodsmoke. It smelled like home.
 W (story): We were told Burma was far away. It was a very long walk. Food came down from the sky, on parachutes.
 N (story): Two whole divisions of soldiers from Nigeria, the Gold Coast, Sierra Leone and the Gambia fought in Burma. [SOURCE: https://www.nam.ac.uk/explore/royal-west-african-frontier-force-burma-1944] [SOURCE: https://www.nam.ac.uk/press/beyond-burma-forgotten-armies-mark-80th-anniversary-vj-day] (G F10)
+CUT TO: kohima
 N (story): In 1944, British, Indian and Gurkha troops stopped a Japanese invasion of India at Kohima and Imphal. Many call it the turning point of the war in Burma. [SOURCE: https://www.nam.ac.uk/explore/battle-imphal] [SOURCE: https://royalarmouries.org/objects-and-stories/stories/the-battles-of-imphal-and-kohima-1944] (G F3)
 {1.2}
+CUT TO: letter
 W (sad): My mother's letter was soft from the rain. I read it until the words wore thin.
 W (sad): We won in the jungle. But I wondered: what would they say at home?
 K (story): Many soldiers wondered the same thing. Hold on to that question. We will come back to it.
@@ -145,6 +156,7 @@ N (story): In 1942 the tide began to turn. In June, the US Navy stopped Japan at
 N (story): At Stalingrad, Stalin told his army: [SOURCE: https://www.bbc.co.uk/history/historic_figures/stalin_joseph.shtml] (R2 Round 3, BBC)
 Z (worried): Not a step backwards.
 N (story): In February 1943, Germany's Sixth Army surrendered there. [SOURCE: https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/german-defeat-at-stalingrad] (S F9)
+CUT TO: airfield
 K (cheer): And people from all over the world joined in. A man from Trinidad, Ulric Cross, flew as an RAF navigator with the Pathfinders. They went ahead of the bombers, to mark the way. [SOURCE: https://rafbf.org/news-and-stories/raf-history/black-history-month-remarkable-legacy-squadron-leader-ulric-cross] [SOURCE: https://www.ibhm-uk.org/amp/exploring-the-military-career-of-ulric-cross] (G F12, R2 A: three pages; no "most decorated")
 N (story): He won two gallantry medals, and later became a judge and Trinidad's High Commissioner to Britain. [SOURCE: https://rafbf.org/news-and-stories/raf-history/black-history-month-remarkable-legacy-squadron-leader-ulric-cross]
 
@@ -180,9 +192,11 @@ ON SCREEN: card "Words from the historical record, voiced by an actor" (before t
 
 N (story): On the sixth of June, 1944, D-Day opened a second front in Normandy. By 1945, Germany was being pushed back from both sides. [SOURCE: https://www.archives.gov/research/military/ww2/d-day] [SOURCE: https://www.nam.ac.uk/explore/d-day] (S F10)
 N (story): On the thirtieth of April, 1945, with Soviet troops closing in, Hitler took his own life in his bunker, hiding underground from the world he had set on fire. A coward's end. [SOURCE: https://www.bbc.co.uk/history/historic_figures/hitler_adolf.shtml] (R2 Round 3; second source still needed [CHECK]; non-graphic, no method, no music sting, no celebration)
+CUT TO: reims
 N (story): On the seventh of May, 1945, in Reims, in France, General Jodl signed Germany's surrender. He reportedly said: [SOURCE: https://www.archives.gov/milestone-documents/surrender-of-germany] [SOURCE: https://www.military.com/history/why-allies-forced-nazi-germany-surrender-twice-end-world-war-ii.html] (E F1; R2 B6, single source for the words, so "reportedly")
 D (sad): With this signature the German people and the German armed forces are, for better or worse, delivered into the victor's hands.
 N (surprised): But Stalin wanted it signed again, in Berlin. The Soviets felt the Reims signing looked like a separate peace. [SOURCE: https://www.archives.gov/milestone-documents/surrender-of-germany] [SOURCE: https://www.nationalgeographic.com/history/article/germany-surrendered-twice-world-war-ii] (E F1)
+CUT TO: berlin
 N (story): So just after midnight, a second surrender was signed in Berlin. [SOURCE: https://www.museum-karlshorst.de/english-the-german-surrender-in-may-1945/] (E F1, about 00:45 on 9 May)
 B (surprised): So it was two signatures and two days?
 K (calm): Western Europe celebrates the eighth of May. Russia celebrates the ninth, because in Berlin the signing came after midnight. [SOURCE: https://www.nationalgeographic.com/history/article/germany-surrendered-twice-world-war-ii] (E F2)
@@ -206,12 +220,15 @@ G (hush): I am a made-up person. But the islanders really did this.
 G (cheer): Our flags had been in storage for years. That morning, we hung them in the sun. [SOURCE: https://museums.gov.gg/liberation1945] (Guernsey Museums: flags and homemade badges came out of storage)
 N (story): On the eighth of May, Winston Churchill told the world: [SOURCE: https://www.cvce.eu/content/publication/2002/6/24/fd1439d5-e902-4e58-b223-fcc2d4c5b441/publishable_en.pdf] [SOURCE: https://en.wikisource.org/wiki/Winston_Churchill_announces_the_Surrender_of_Germany] (R2 B7, CONFIRMED two pages)
 C (cheer): Our dear Channel Islands are also to be freed today.
+CUT TO: alderney
 N (sad): But on Alderney, there were no cheers. [SOURCE: https://museums.gov.gg/liberation1945] (Guernsey Museums "no cheers in Alderney")
 N (story): The German troops there only surrendered on the sixteenth of May. Almost all the islanders had left, and thousands of mines lay on the beaches. They could not begin to come home until December. [SOURCE: https://museums.gov.gg/liberation1945] [SOURCE: https://www.visitalderney.com/inspire/alderneys-wwii-story/] (E F3)
 B (surprised): British soil, and still German soldiers? After VE Day?
 K (calm): Yes. And the strangest was far away in the Arctic.
+CUT TO: svalbard
 N (story): A German weather team of eleven men was still on Svalbard. Their unit only surrendered on the fourth of September, 1945. It is often called the last German unit to surrender. [SOURCE: https://svalbardmuseum.no/en/world-war-ii] [SOURCE: https://polf.copernicus.org/articles/92/33/2024/] (E F5, "often called")
 K (story): So Germany was finished. But the war was not.
+CUT TO: morotai
 N (hush): In the Pacific, it refused to stop.
 {1.2}
 N (hush): And on Morotai, a man was still tying up his pepper plants. Still waiting for someone to tell him it was over.
