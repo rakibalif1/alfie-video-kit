@@ -1,0 +1,279 @@
+{
+ "location": "bus_stop",
+ "tod": "day",
+ "crowd": "light",
+ "gags": [
+  "pigeon",
+  "bus"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "held": "phone",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 3
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 3
+     },
+     "x": 620
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 6.0
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 0
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 1
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "static"
+  },
+  {
+   "at": {
+    "line": 2
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 3,
+    "offset": 2.0
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 4
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "And you will learn"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 6
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 1,
+    "text": "Thirty-five"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "yes"
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Wait"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "find out"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 0,
+    "text": "Thirty-five"
+   },
+   "type": "stamp",
+   "x": 130,
+   "y": 120,
+   "text": "35 HOURS A WEEK",
+   "color": "#c4574f",
+   "until": {
+    "line": 2
+   }
+  },
+  {
+   "at": {
+    "line": 0
+   },
+   "type": "chat",
+   "x": 790,
+   "y": 150,
+   "items": [
+    {
+     "from": "sid",
+     "name": "Warehouse",
+     "text": "35 hours, start Monday.",
+     "at": {
+      "line": 0
+     }
+    }
+   ],
+   "until": {
+    "line": 1
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "limit"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "THE LIMIT = ?",
+   "sub": "Sam does not know it",
+   "w": 330,
+   "shake": true,
+   "until": {
+    "line": 3
+   }
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "By the end"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 110,
+   "size": 19,
+   "w": 330,
+   "items": [
+    {
+     "text": "The limit",
+     "mark": "none",
+     "at": {
+      "line": 4,
+      "text": "the limit"
+     }
+    },
+    {
+     "text": "Prove right to work",
+     "mark": "none",
+     "at": {
+      "line": 4,
+      "text": "prove"
+     }
+    },
+    {
+     "text": "First payslip",
+     "mark": "none",
+     "at": {
+      "line": 4,
+      "text": "payslip"
+     }
+    },
+    {
+     "text": "A career job",
+     "mark": "none",
+     "at": {
+      "line": 4,
+      "text": "career"
+     }
+    }
+   ],
+   "until": {
+    "line": 5
+   }
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "wrong"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 100,
+   "text": "35 = WRONG?",
+   "w": 300,
+   "until": "end"
+  }
+ ],
+ "wind": true
+}

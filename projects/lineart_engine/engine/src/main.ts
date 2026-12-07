@@ -1,13 +1,14 @@
 // main.ts: boots one scene page from window.__DATA (written by build_lineart.py) and exposes window.renderAt(t).
 // renderAt is a pure function of t: figures run on twos, springs are fixed-step sims replayed from t=0 if time jumps back.
-import { el, pen, f, onTwos, lerp, clamp, smooth, ease, easeOut, hash, seeded, W, H, PAPER, V2 } from './core';
+import { el, pen, f, onTwos, lerp, clamp, smooth, ease, easeOut, hash, seeded, W, H, PAPER, V2, env } from './core';
+import * as P from './props';
 import { svg, L, cam, camA, camB, splitLine, veilRect, uiCaps, ui, fade, flash, fx, hblur, mount, scene } from './stage';
 import { createFigure, EXPRESSIONS, FigState, setFigureClock } from './figure';
 import { HOSTS, resolveLook, TAGS } from './cast';
 import { Actor, directCast, planCamera, Line, Act, CamKey, STRONG } from './acting';
 import { BgFigure, Cyclist, makeStander, BgSpec } from './extras';
 import { gait } from './gait';
-import { LOCATIONS, HERO_Y, HERO_S, Loc } from './locations';
+import { LOCATIONS, HERO_Y, HERO_S, Loc, OUTDOOR } from './locations';
 import { createOverlays, Beat, CAP_BAND } from './overlays';
 
 declare const gsap: any;
@@ -41,6 +42,17 @@ castSpec.forEach((c, i) => {
   (c.moves || []).forEach((m: any) => { const v = gt.speed * A.s * 0.9; const startX = moves.length ? moves[moves.length - 1].x1 : c.x; const dur = Math.abs(m.x - startX) / v + 0.3; moves.push({ t0: m.t, t1: m.t + dur, x0: startX, x1: m.x }); });
   cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt };
 });
+// seats: anybody with pose "sit" gets a chair under them unless the location already draws a seat at that x
+for (const k in cast) {
+  const E = cast[k]; if (E.spec.hide || E.spec.pose !== 'sit' || E.spec.seat === false) continue;
+  if ((loc.seats || []).some((sx) => Math.abs(sx - E.spec.x) < 45)) continue;
+  const cg = el('g', {}); L.fgActors.insertBefore(cg, L.fgActors.firstChild);
+  P.chair(cg, E.base.x, E.base.y, E.base.dir, E.base.s * (E.a.fig.look.hgt ?? 1));
+}
+// birds (outdoors, default on) and wind
+env.wind = D.wind ? 1 : 0;
+const extraProps: P.Prop[] = [];
+if (OUTDOOR.includes(D.location) && D.birds !== false) extraProps.push(P.birds(L.mid, D.seed || 1));
 const actors: Record<string, Actor> = {}; for (const k in cast) actors[k] = cast[k].a;
 const lines: Line[] = D.lines;
 const acts: Act[] = D.acts || [];
@@ -182,8 +194,8 @@ let lastTq = -1;
   } else { camA.setAttribute('transform', `translate(${W / 2} ${H / 2}) scale(${f(c.z)}) translate(${f(-c.cx)} ${f(-c.cy)})`); camA.removeAttribute('clip-path'); camB.style.display = 'none'; splitLine.setAttribute('opacity', '0'); }
   toneRect.setAttribute('fill', toneAt(rt));
   veilRect.setAttribute('opacity', String(CAMEO[c.shot] ?? 0));
-  const wd = Math.sin(t * 0.8) * 0.4 + 0.3;
-  loc.draw(t, wd);
+  const wd = (Math.sin(t * 0.8) * 0.4 + 0.3) * (env.wind ? 2.4 : 1) + (env.wind ? Math.sin(t * 1.9) * 0.25 : 0);
+  loc.draw(t, wd); extraProps.forEach((p) => p.draw(t, wd));
   for (const k in cast) {
     const E = cast[k]; if (E.spec.hide) { E.a.fig.g.setAttribute('opacity', 0); continue; }
     E.a.simTo(tq);

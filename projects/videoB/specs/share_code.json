@@ -1,0 +1,187 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "crowd": "none",
+ "gags": [
+  "cat"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 21
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "check"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 22
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Then apply"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 21,
+    "text": "Before"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "share code"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "usually"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 21,
+    "text": "right to work"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Right to work check",
+   "until": {
+    "line": 22
+   }
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "share code"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "SHARE CODE",
+   "sub": "from your UKVI account",
+   "w": 320,
+   "shake": true,
+   "until": {
+    "line": 23
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "ninety days"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "SHARE CODE",
+   "sub": "valid 90 days",
+   "w": 320,
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "term dates"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 190,
+   "text": "EMPLOYER NEEDS",
+   "sub": "your term dates",
+   "w": 320,
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "National"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "NI NUMBER?",
+   "sub": "you can start first",
+   "w": 320,
+   "until": "end"
+  }
+ ]
+}

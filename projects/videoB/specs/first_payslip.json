@@ -1,0 +1,266 @@
+{
+ "location": "kitchen",
+ "tod": "day",
+ "crowd": "none",
+ "gags": [
+  "kettle",
+  "notes"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 360,
+   "held": "form",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 31
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 31,
+    "text": "checklist"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 32
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "tax"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 34
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "HMRC"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "employer"
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 31
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "payslip"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "who": "sam",
+   "expr": "shocked",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Yes"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "differ"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 31,
+    "text": "checklist"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 100,
+   "w": 260,
+   "text": "Starter checklist",
+   "sub": "if you have no P45",
+   "until": {
+    "line": 32
+   }
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "payslip"
+   },
+   "type": "doc",
+   "x": 780,
+   "y": 190,
+   "title": "PAYSLIP",
+   "lines": [
+    [
+     "Tax code",
+     "----"
+    ],
+    [
+     "Gross pay",
+     "----"
+    ],
+    [
+     "Deductions",
+     "----"
+    ],
+    [
+     "Net pay",
+     "----"
+    ]
+   ],
+   "callouts": [
+    {
+     "ax": 0,
+     "ay": 0,
+     "dx": -90,
+     "dy": -40,
+     "text": "Tax code"
+    },
+    {
+     "ax": 0,
+     "ay": 0,
+     "dx": -90,
+     "dy": 0,
+     "text": "Gross pay"
+    },
+    {
+     "ax": 0,
+     "ay": 0,
+     "dx": -90,
+     "dy": 40,
+     "text": "Deductions"
+    },
+    {
+     "ax": 0,
+     "ay": 0,
+     "dx": -90,
+     "dy": 80,
+     "text": "Net pay"
+    }
+   ],
+   "until": {
+    "line": 34
+   }
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 110,
+   "text": "GROSS > NET",
+   "color": "#c4574f",
+   "rot": -5,
+   "until": {
+    "line": 34
+   }
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Tax"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 200,
+   "text": "Tax out",
+   "until": {
+    "line": 34,
+    "text": "compare"
+   }
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "compare"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 110,
+   "w": 260,
+   "text": "Tax code = HMRC account?",
+   "until": {
+    "line": 34,
+    "text": "differ"
+   }
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "differ"
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 200,
+   "text": "TELL EMPLOYER",
+   "color": "#c4574f",
+   "until": "end"
+  }
+ ]
+}

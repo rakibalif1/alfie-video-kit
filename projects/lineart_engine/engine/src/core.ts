@@ -140,3 +140,6 @@ export const wash = (n: any, colour: string, k = 0.3) => { n.setAttribute('fill'
 
 /** world pen weights (screen units at zoom 1) */
 export const PS = 0.82, PD = 0.5;
+
+/** per-scene switches set by main.ts from the spec (wind: true sways trees, grass, hair) */
+export const env = { wind: 0 };

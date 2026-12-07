@@ -1,0 +1,280 @@
+{
+ "location": "lecture_hall",
+ "tod": "day",
+ "crowd": "light",
+ "gags": [
+  "clock"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 360
+  },
+  {
+   "key": "alif",
+   "x": 630
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 40
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "placement"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 41
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "half"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 42
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 43
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 44
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "check"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 40,
+    "text": "Three"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 42
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 43,
+    "text": "Otherwise"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "check"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "who": "alif",
+   "gesture": "fist"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 40,
+    "text": "Three"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 120,
+   "w": 300,
+   "title": "THREE PATHS",
+   "items": [
+    {
+     "text": "1. Placement",
+     "mark": "none",
+     "at": {
+      "line": 40,
+      "text": "First"
+     }
+    },
+    {
+     "text": "2. Internship",
+     "mark": "none",
+     "at": {
+      "line": 42,
+      "text": "internship"
+     }
+    },
+    {
+     "text": "3. Volunteering",
+     "mark": "none",
+     "at": {
+      "line": 44,
+      "text": "Third"
+     }
+    }
+   ],
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "assessed"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 100,
+   "w": 250,
+   "text": "Assessed, part of course",
+   "mark": "tick",
+   "markAt": {
+    "line": 40,
+    "text": "course"
+   },
+   "until": {
+    "line": 41
+   }
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "third"
+   },
+   "type": "number",
+   "x": 160,
+   "y": 110,
+   "from": 0,
+   "to": 1,
+   "suffix": "/3",
+   "label": "Max placement",
+   "until": {
+    "line": 42
+   }
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "half"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 200,
+   "w": 250,
+   "text": "Degree + good sponsor: 1/2",
+   "until": {
+    "line": 42
+   }
+  },
+  {
+   "at": {
+    "line": 43
+   },
+   "type": "card",
+   "x": 160,
+   "y": 110,
+   "w": 250,
+   "text": "Not a placement? Weekly limits",
+   "until": {
+    "line": 44
+   }
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "unpaid"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 110,
+   "w": 250,
+   "text": "Volunteering: unpaid",
+   "sub": "check your limits",
+   "until": {
+    "line": 45
+   }
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 110,
+   "text": "ASK ADVICE TEAM",
+   "color": "#c4574f",
+   "until": "end"
+  }
+ ]
+}

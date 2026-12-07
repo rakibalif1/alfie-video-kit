@@ -1,0 +1,238 @@
+{
+ "location": "campus_quad",
+ "tod": "day",
+ "crowd": "light",
+ "gags": [
+  "squirrel",
+  "pigeons"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 7.0
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 7
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "degree level"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 8
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 9
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "starting Monday"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 10
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 11
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 12
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "do not work"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 7,
+    "text": "Here is"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 8
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "How many"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "Below"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "No work"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 7,
+    "text": "20 hours"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "20 HOURS",
+   "sub": "term time, degree level",
+   "w": 320,
+   "shake": true,
+   "until": {
+    "line": 9
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "seven days"
+   },
+   "type": "strip",
+   "x": 480,
+   "y": 120,
+   "style": "week",
+   "items": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "until": {
+    "line": 10
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "Monday"
+   },
+   "type": "stamp",
+   "x": 150,
+   "y": 110,
+   "text": "WEEK STARTS MONDAY",
+   "color": "#c4574f",
+   "until": {
+    "line": 10
+   }
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "10 hours"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "10 HOURS",
+   "sub": "below degree level",
+   "w": 320,
+   "until": {
+    "line": 12
+   }
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "No work"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 110,
+   "text": "NO WORK",
+   "color": "#c4574f",
+   "until": "end"
+  }
+ ],
+ "wind": true
+}
