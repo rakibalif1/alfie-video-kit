@@ -118,16 +118,17 @@ ENVX.kohima_hill = function () {
   // distant ridge and the main hill: a ridge whose top is a flat terrace
   afHills(after ? ['#7aa0b0', '#8fb6b8'] : ['#8a98a0', '#9aa8ae'], -125);
   const gr = tx(afLeaf(after ? '#5f9a3a' : '#7a7a4a', after ? '#7ab84a' : '#9a9a62', after ? '#3f7a2a' : '#5a5a34'), 14, 8);
-  const hill = afTerrain(70, 46, 0, -30, 70, 40, (x, z) => { const dx = x / 22, dz = (z + 28) / 14; const r = Math.sqrt(dx * dx + dz * dz); return Math.max(0, 1 - r * r) * 6.0 * (r < 0.45 ? 1 : 1) + Math.sin(x * 0.3) * 0.12; }, gr);
-  // the flat terrace on top (tennis-court sized, seen from afar) with a painted lines floor
-  const court = mesh(new THREE.BoxGeometry(11, 0.14, 5.4), toon({ map: tx(w2Grid(after ? '#7ab04a' : '#8a8a5a', after ? '#5f9a3a' : '#6a6a40', after ? '#a8d060' : '#a8a876', 300), 2, 1) }), [0, 5.92, -28], false); court.receiveShadow = true; SCN.add(court);
-  // trench lines: dark zig-zag strips cut into the slope (no figures, no bodies)
-  const tr = (pts, y) => { for (let k = 0; k < pts.length - 1; k++) { const [a, b] = [pts[k], pts[k + 1]], d = Math.hypot(b[0] - a[0], b[1] - a[1]); const m = B3(d, 0.12, 0.45, after ? 0x4a6a2a : 0x3a3222, (a[0] + b[0]) / 2, y, (a[1] + b[1]) / 2, SCN, false); m.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); } };
-  tr([[-9, -33], [-6, -32], [-4, -33.5], [-1, -32], [2, -33.6], [5, -32], [9, -33]], 5.0); tr([[-12, -22], [-8, -22.8], [-5, -21.8], [-1, -22.8], [3, -21.8], [7, -22.8], [11, -22]], 2.2); tr([[-5.6, -32], [-6, -26.5], [-8, -22.8]], 3.6); tr([[5, -32], [5.6, -26.5], [3, -21.8]], 3.6);
+  const KH = (x, z) => { const dx = x / 20, dz = (z + 22) / 11, r = Math.sqrt(dx * dx + dz * dz); return Math.min(4.6, Math.max(0, 1 - r * r) * 7.5) + Math.sin(x * 0.3) * 0.06; };
+  const hill = afTerrain(70, 46, 0, -24, 70, 40, KH, gr);
+  // the flat terrace on top (tennis-court sized, seen from afar), painted grass floor
+  const court = mesh(new THREE.BoxGeometry(11, 0.12, 5.4), toon({ map: tx(w2Grid(after ? '#7ab04a' : '#8a8a5a', after ? '#5f9a3a' : '#6a6a40', after ? '#a8d060' : '#a8a876', 300), 2, 1) }), [0, KH(0, -22) + 0.04, -22], false); court.receiveShadow = true; SCN.add(court);
+  // trench lines: dark zig-zag strips cut into the slope (no figures, no bodies), height follows the terrain
+  const tr = (pts) => { for (let k = 0; k < pts.length - 1; k++) { const [a, b] = [pts[k], pts[k + 1]], d = Math.hypot(b[0] - a[0], b[1] - a[1]), mx = (a[0] + b[0]) / 2, mz = (a[1] + b[1]) / 2; const m = B3(d, 0.18, 0.55, after ? 0x4a6a2a : 0x3a3222, mx, KH(mx, mz) + 0.1, mz, SCN, false); m.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); } };
+  tr([[-9, -27], [-6, -26], [-4, -27.5], [-1, -26], [2, -27.6], [5, -26], [9, -27]]); tr([[-13, -19], [-9, -19.8], [-5, -18.8], [-1, -19.8], [3, -18.8], [7, -19.8], [12, -19]]); tr([[-6.5, -26.5], [-7, -22.5], [-9, -19.8]]); tr([[6, -26.5], [6.4, -22.5], [3, -18.8]]); tr([[-16, -14.5], [-9, -15.4], [-2, -14.4], [5, -15.4], [14, -14.6]]);
   if (!after) { for (let i = 0; i < 16; i++) { const x = -12 + i * 1.6, sb = B3(0.7, 0.3, 0.35, 0x9a8a62, x, 5.1, -34.3, SCN, false); } for (let i = 0; i < 10; i++) { const x = -9 + i * 1.7, sb = B3(0.6, 0.28, 0.32, 0x8a7c5a, x, 2.3, -23.4, SCN, false); } }
   // trees: bare/broken before, green and flowering after
   const tcol = after ? { c1: '#4f8a3a', c2: '#7ab04a', c3: '#2a6a30' } : { c1: '#5a6a3a', c2: '#7a8a4a', c3: '#3a4a28' };
-  [[-20, -18, 0.7], [-16, -14, 0.6], [18, -16, 0.7], [22, -20, 0.8], [-24, -26, 0.8], [26, -28, 0.8], [-30, -34, 0.9]].forEach(([x, z, s]) => { const o = afTree(x, z, s, Object.assign({ cn: after ? 5 : 2 }, tcol)); o.position.y = Math.max(0, 6 * Math.max(0, 1 - ((x / 22) ** 2 + ((z + 28) / 14) ** 2))) - 0.1; });
+  [[-20, -18, 0.7], [-16, -14, 0.6], [18, -16, 0.7], [22, -20, 0.8], [-24, -26, 0.8], [26, -28, 0.8], [-30, -34, 0.9]].forEach(([x, z, s]) => { const o = afTree(x, z, s, Object.assign({ cn: after ? 5 : 2 }, tcol)); o.position.y = KH(x, z) - 0.1; });
   // road at the front and a stone wall
   B3(360, 0.05, 4.2, tx(afEarth(after ? '#b09470' : '#8a7a5a', '#6a5a40', '#cdb48a'), 40, 1), 0, 0.012, -1.8, SCN, false);
   for (let i = 0; i < 14; i++) S3(0.5 + rnd3() * 0.4, 0x8a8478, -18 + i * 2.8 + rnd3(), 0.22, -4.4 - rnd3() * 0.4, SCN, false).scale.y = 0.55;
@@ -202,10 +203,10 @@ ENVX.shumshu_shore = function () {
   [[-34, -20, 22, 7], [-12, -34, 26, 5], [30, -26, 24, 8], [48, -40, 30, 6]].forEach(([x, z, sx, sy], i) => { const h = S3(1, tx(afLeaf('#6a7a58', '#8a9a72', '#4a5a40'), 3, 2), x, 0, z, SCN, false); h.scale.set(sx, sy, 12); h.rotation.y = i * 0.5; });
   w2Mist(12, -40, 40, 0.8, 4.5, -8, -45, 0xe4e8e8, 0.38);
   // grass tufts and driftwood on the dunes behind the action, plain stakes
-  for (let i = 0; i < 24; i++) afTuft(-24 + i * 2.2 + rnd3(), 3 + rnd3() * 2, 1.4, 0x8a9a5a); for (let i = 0; i < 4; i++) { const lg = Y3(0.1, 0.12, 2.6 + rnd3(), 0x7a6a56, -10 + i * 7, 0.12, -3.5 - rnd3() * 2, SCN, false, 6); lg.rotation.z = Math.PI / 2; lg.rotation.y = rnd3() * 2; }
+  for (let i = 0; i < 24; i++) afTuft(-24 + i * 2.2 + rnd3(), 3 + rnd3() * 2, 0.5, 0x8a9a5a); for (let i = 0; i < 4; i++) { const lg = Y3(0.1, 0.12, 2.6 + rnd3(), 0x7a6a56, -10 + i * 7, 0.12, -3.5 - rnd3() * 2, SCN, false, 6); lg.rotation.z = Math.PI / 2; lg.rotation.y = rnd3() * 2; }
   for (let i = 0; i < 18; i++) S3(0.15 + rnd3() * 0.2, 0x7a786e, -20 + rnd3() * 40, 0.08, -3 - rnd3() * 4, SCN, false).scale.y = 0.6;
   // small landing boats far out (bobbing, no figures), hulls only
-  [[-14, -48], [-2, -56], [10, -50], [22, -60]].forEach(([x, z], i) => { const g = new THREE.Group(); B3(3.6, 0.6, 1.3, 0x4a525a, 0, 0.3, 0, g); B3(1.2, 0.5, 1.0, 0x5a626a, -0.9, 0.8, 0, g, false); const bw = B3(0.6, 0.6, 1.2, 0x4a525a, 2.0, 0.3, 0, g, false); bw.rotation.z = 0.5; g.position.set(x, 0.1, z); g.scale.setScalar(1.6); SCN.add(g); const ph = i * 2; A3((t) => { g.position.y = 0.1 + Math.sin(t * 0.7 + ph) * 0.12; g.rotation.z = Math.sin(t * 0.55 + ph) * 0.04; g.position.x = x + Math.sin(t * 0.08 + ph) * 1.2; }); });
+  [[-14, -30], [-3, -38], [10, -33], [22, -42]].forEach(([x, z], i) => { const g = new THREE.Group(); B3(3.6, 0.6, 1.3, 0x4a525a, 0, 0.3, 0, g); B3(1.2, 0.5, 1.0, 0x5a626a, -0.9, 0.8, 0, g, false); const bw = B3(0.6, 0.6, 1.2, 0x4a525a, 2.0, 0.3, 0, g, false); bw.rotation.z = 0.5; g.position.set(x, 0.1, z); g.scale.setScalar(1.3); SCN.add(g); const ph = i * 2; A3((t) => { g.position.y = 0.1 + Math.sin(t * 0.7 + ph) * 0.12; g.rotation.z = Math.sin(t * 0.55 + ph) * 0.04; g.position.x = x + Math.sin(t * 0.08 + ph) * 1.2; }); });
   // gulls
   afFlock(5, [[0xf0f0f0, 0xcfd4d8]], 6, 12, [-10, -26]);
   cloudSprites(true, 6, 16, 30, -55);
