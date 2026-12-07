@@ -3,9 +3,10 @@
 (function () {
   if (window.NO_PAINT_WW) return;
   if (FX.paintFilter === undefined) FX.paintFilter = true;
-  if (FX.paintStrength === undefined) FX.paintStrength = 0.85;
+  if (FX.paintStrength === undefined) FX.paintStrength = 0.7;
   if (FX.paintQ === undefined) FX.paintQ = 'half';
   if (FX.paintChars === undefined) FX.paintChars = true;
+  Object.assign(FX, window.PAINT_CFG || {});
   const C = (h) => new THREE.Color(h);
 
   // ---- (1a) soft painted toon ramp: 4 bands with soft gouache edges (shared texture, mutated in place before first upload)
@@ -64,7 +65,8 @@
   const mc0 = makeChar;
   makeChar = function (o) {
     const P = mc0(o); if (!FX.paintChars || !P || !P.root) return P; const R = rev(), skinH = o.skin, hairH = o.hair || 0x222222; smoothGeo(P.root);
-    P.root.traverse((m) => { if (!m.isMesh || !m.material || !m.material.isMeshToonMaterial) return; const mt = m.material, e = R.get(mt.map); if (!e || mt.userData.pt) return; mt.userData.pt = 1;
+    P.root.traverse((m) => { if (m.isMesh && m.material && m.material.isMeshBasicMaterial && m.material.map === P.faceT) { const fm = m.material; fm.blending = THREE.CustomBlending; fm.blendEquation = THREE.AddEquation; fm.blendSrc = THREE.SrcAlphaFactor; fm.blendDst = THREE.OneMinusSrcAlphaFactor; fm.blendEquationAlpha = THREE.AddEquation; fm.blendSrcAlpha = THREE.ZeroFactor; fm.blendDstAlpha = THREE.ZeroFactor; fm.alphaTest = 0.04; fm.needsUpdate = true; } // face features write alpha 0 = keep-crisp mask for the paint filter
+      if (!m.isMesh || !m.material || !m.material.isMeshToonMaterial) return; const mt = m.material, e = R.get(mt.map); if (!e || mt.userData.pt) return; mt.userData.pt = 1;
       const kind = e.hex === skinH ? 'skin' : (e.hex === hairH && KIND_HAIR(P, m, o)) ? 'hair' : e.kind; mt.map = paintTex(e.hex, kind); paintMat(mt, false); });
     return P; };
 
@@ -95,7 +97,8 @@
  void main(){ vec3 o = texture2D(tOrig, vUv).rgb; vec4 k = texture2D(tKuw, vUv);
   float ml = min(lum(o), min(min(lum(texture2D(tOrig, vUv + vec2(uPx.x, 0.0)).rgb), lum(texture2D(tOrig, vUv - vec2(uPx.x, 0.0)).rgb)), min(lum(texture2D(tOrig, vUv + vec2(0.0, uPx.y)).rgb), lum(texture2D(tOrig, vUv - vec2(0.0, uPx.y)).rgb)))); // ink-dark neighbourhood
   float ink = 1.0 - smoothstep(0.012, 0.05, ml); // linear-light luma of the ink colour is about 0.01
-  float s = uS * (1.0 - 0.85 * ink); vec3 c = mix(o, k.rgb, s);
+  float fa = 1.0; for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) fa = min(fa, texture2D(tOrig, vUv + vec2(float(i), float(j)) * uPx * 3.0).a); // face features (alpha 0) dilated
+  float s = uS * (1.0 - 0.85 * ink) * (1.0 - 0.92 * (1.0 - fa)); vec3 c = mix(o, k.rgb, s);
   c *= 1.0 - uEdge * smoothstep(0.02, 0.35, k.a) * (1.0 - ink); // pigment pooling at colour edges
   vec2 px = vUv / uPx; float g = (hs(floor(px)) - 0.5) * 0.7 + (vn(px * 0.18) - 0.5) * 0.9 + (vn(px * vec2(0.03, 0.5)) - 0.5) * 0.5; c *= 1.0 + uPaper * g; // paper tooth + fibre, fixed to the page
   gl_FragColor = vec4(max(c, 0.0), 1.0); }`;
