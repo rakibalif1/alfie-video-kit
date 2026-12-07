@@ -9,13 +9,13 @@
  "cast": [
   {
    "key": "sam",
-   "x": 360,
+   "x": 300,
    "held": "form",
    "rest": "hold"
   },
   {
    "key": "alif",
-   "x": 620
+   "x": 500
   }
  ],
  "camera": [
@@ -137,11 +137,11 @@
     "text": "checklist"
    },
    "type": "card",
-   "x": 160,
+   "x": 480,
    "y": 100,
-   "w": 260,
+   "w": 300,
    "text": "Starter checklist",
-   "sub": "if you have no P45",
+   "sub": "if no P45",
    "until": {
     "line": 32
    }
@@ -152,60 +152,67 @@
     "text": "payslip"
    },
    "type": "doc",
-   "x": 780,
-   "y": 190,
+   "x": 720,
+   "y": 200,
    "title": "PAYSLIP",
    "lines": [
     [
-     "Tax code",
+     "Pay before deductions",
      "----"
     ],
     [
-     "Gross pay",
+     "Tax",
      "----"
     ],
     [
-     "Deductions",
+     "National Insurance",
      "----"
     ],
     [
-     "Net pay",
+     "Pay after deductions",
      "----"
     ]
    ],
    "callouts": [
     {
-     "ax": 0,
-     "ay": 0,
-     "dx": -90,
-     "dy": -40,
-     "text": "Tax code"
+     "ax": 1,
+     "ay": 0.33,
+     "dx": 150,
+     "dy": -75,
+     "text": "Pay before deductions",
+     "wrap": 12
     },
     {
-     "ax": 0,
-     "ay": 0,
-     "dx": -90,
-     "dy": 0,
-     "text": "Gross pay"
+     "ax": 1,
+     "ay": 0.44,
+     "dx": 150,
+     "dy": -25,
+     "text": "Tax",
+     "wrap": 12
     },
     {
-     "ax": 0,
-     "ay": 0,
-     "dx": -90,
-     "dy": 40,
-     "text": "Deductions"
+     "ax": 1,
+     "ay": 0.55,
+     "dx": 150,
+     "dy": 25,
+     "text": "National Insurance",
+     "wrap": 12
     },
     {
-     "ax": 0,
-     "ay": 0,
-     "dx": -90,
-     "dy": 80,
-     "text": "Net pay"
+     "ax": 1,
+     "ay": 0.66,
+     "dx": 150,
+     "dy": 75,
+     "text": "Pay after deductions",
+     "wrap": 12
     }
    ],
    "until": {
     "line": 34
-   }
+   },
+   "w": 210,
+   "h": 230,
+   "size": 13
   },
   {
    "at": {
