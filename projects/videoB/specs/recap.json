@@ -166,12 +166,14 @@
     "text": "Twenty"
    },
    "type": "card",
-   "x": 780,
+   "x": 750,
    "y": 80,
    "text": "20 hours a week in term time",
    "until": {
     "line": 64
-   }
+   },
+   "wrap": 16,
+   "w": 300
   },
   {
    "at": {
@@ -245,13 +247,15 @@
     "text": "GOV.UK"
    },
    "type": "card",
-   "x": 770,
+   "x": 740,
    "y": 100,
    "text": "Check GOV.UK",
    "sub": "And your international advice team",
    "until": {
     "line": 68
-   }
+   },
+   "w": 400,
+   "subSize": 18
   },
   {
    "at": {

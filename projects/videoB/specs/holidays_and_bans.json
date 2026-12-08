@@ -136,14 +136,15 @@
     "text": "Outside"
    },
    "type": "card",
-   "x": 780,
+   "x": 740,
    "y": 90,
    "text": "VACATION: FULL-TIME OK",
    "sub": "official vacations",
-   "w": 340,
+   "w": 380,
    "until": {
     "line": 16
-   }
+   },
+   "subSize": 20
   },
   {
    "at": {
@@ -213,14 +214,15 @@
     "text": "20 hours"
    },
    "type": "card",
-   "x": 780,
+   "x": 740,
    "y": 90,
    "text": "TERM: 20 OR FEWER",
    "sub": "vacation: full-time may be fine",
-   "w": 340,
+   "w": 380,
    "until": {
     "line": 20
-   }
+   },
+   "subSize": 20
   },
   {
    "at": {

@@ -5,12 +5,12 @@
  "cast": [
   {
    "key": "sam",
-   "x": 340,
+   "x": 280,
    "rest": "hold"
   },
   {
    "key": "alif",
-   "x": 640
+   "x": 500
   }
  ],
  "gags": [
@@ -136,22 +136,25 @@
     "text": "Mine"
    },
    "type": "card",
-   "x": 760,
-   "y": 90,
+   "x": 400,
+   "y": 100,
    "text": "Photo + date of birth?",
    "sub": "Oops",
    "shake": true,
    "until": {
-    "line": 48
-   }
+    "line": 48,
+    "text": "Leave"
+   },
+   "w": 320
   },
   {
    "at": {
-    "line": 48
+    "line": 49,
+    "text": "Use"
    },
    "type": "doc",
-   "x": 760,
-   "y": 150,
+   "x": 740,
+   "y": 265,
    "title": "CV",
    "lines": [
     [
@@ -177,21 +180,26 @@
    ],
    "callouts": [
     {
-     "ax": 700,
-     "ay": 200,
-     "dx": -170,
-     "dy": -50,
-     "text": "LinkedIn link at top"
+     "ax": 1,
+     "ay": 0.3,
+     "dx": 180,
+     "dy": -100,
+     "text": "LinkedIn link at top",
+     "wrap": 12
     },
     {
-     "ax": 800,
-     "ay": 260,
-     "dx": -120,
-     "dy": 60,
-     "text": "Font size 11+"
+     "ax": 1,
+     "ay": 0.6,
+     "dx": 180,
+     "dy": -10,
+     "text": "Font size 11+",
+     "wrap": 12
     }
    ],
-   "until": "end"
+   "until": "end",
+   "w": 240,
+   "h": 200,
+   "size": 13
   },
   {
    "at": {
