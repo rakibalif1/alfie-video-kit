@@ -53,7 +53,7 @@
     ulric_cross: { skin: 0x6a4128, hs: 'short', hair: 0x0d0b0b, cap: [0x4e5c70, 0x2a3140], top: 0x56657a, front: { shirt: 0xdde6ee, tie: 0x1a2236, buttons: 0xd4a017 }, belt: 0x2a3140, legs: 0x4e5c70, shoe: 0x14101c, lip: '#6a2a22' },
     kwame: { skin: 0x4a2e1c, hs: 'short', hair: 0x0d0b0b, slouch: [0xa8985a, 0x5a3a22], top: 0xb0a068, pockets: 1, belt: 0x5a3a1e, legs: KHL, shorts: 1, shoe: BOOT, lip: '#6a2a22' },
     kwame_1948: { skin: 0x4a2e1c, hs: 'short', hair: 0x8a8a8a, stub: 1, top: 0x9a9272, pockets: 1, belt: 0x4a3320, legs: 0x8a8460, shorts: 1, bareFeet: 1, build: [0.9, 0.92], lip: '#6a2a22' },
-    lepage: { skin: 0xf0cfb4, hs: 'none', hair: 0xb8b8b8, scarf: [0x7a9a8a, 0xe8b8c0], top: 0x6a7a5a, pockets: 1, apron2: 0xe8e0d0, long: [0x4a4a5a, 0.9], legs: 0x4a4a5a, shoe: 0x4a3322, build: [0.96, 1.0], lip: '#b5545f' },
+    lepage: { skin: 0xf0cfb4, hs: 'none', hair: 0xb8b8b8, scarf: [0xe8d8b8, 0x5a78b0], top: 0x6a7a5a, pockets: 1, apron2: 0xe8e0d0, long: [0x4a4a5a, 0.9], legs: 0x4a4a5a, shoe: 0x4a3322, build: [0.96, 1.0], lip: '#b5545f' },
     west_african_soldier: { skin: 0x3a2418, hs: 'short', hair: 0x0d0b0b, cap: [0xb0a068, 0x8a7a48], top: KH, pockets: 1, belt: 0x4a3320, legs: KHL, shorts: 1, shoe: BOOT, lip: '#5a2018' },
     indian_soldier_ww2: { skin: 0xa8734a, hs: 'none', hair: 0x14100e, turban: { col: 0xb4a468 }, stache: 0x14100e, top: KH, pockets: 1, belt: 0x5a3a1e, legs: KHL, puttee: PU, shoe: BOOT, lip: '#7a3a2a' },
     gurkha_soldier: { skin: 0xd6a578, hs: 'short', hair: 0x0d0b0b, slouch: [0xb0a068, 0x2a4a2a], top: 0x6a7a4a, pockets: 1, belt: 0x3a2a1a, legs: 0x6a7a4a, puttee: 0x4a5a34, shoe: BOOT, lip: '#8a4a3a' },
@@ -66,8 +66,8 @@
   const _ps = pose;
   pose = function (k, t) { _ps(k, t); const P = CHARS[k]; if (!P || !P.o || !P.o.rimWarm) return;
     if (!P.__rm) { P.__rm = []; const seen = new Set(); P.root.traverse((m) => { const mt = m.material; if (m.isMesh && mt && mt.isMeshToonMaterial && mt.emissive && !seen.has(mt)) { seen.add(mt); P.__rm.push([mt, mt.emissive.clone()]); } }); P.__rc = new THREE.Color(P.o.rimWarm); }
-    const sp = LINES.find((l) => KEY3[l.who] === k && t >= l.start - 0.1 && t <= l.start + l.dur + 0.2), w = sp ? Math.min(1, Math.min(t - sp.start + 0.1, sp.start + sp.dur + 0.2 - t) / 0.3) : 0, kk = 0.1 + 0.1 * Math.max(0, w); // always a little warm, more while speaking
-    P.__rm.forEach(([mt, b]) => { mt.emissive.copy(b).addScaledVector(P.__rc, kk); }); };
+    const sp = LINES.find((l) => KEY3[l.who] === k && t >= l.start - 0.1 && t <= l.start + l.dur + 0.2), w = sp ? Math.min(1, Math.min(t - sp.start + 0.1, sp.start + sp.dur + 0.2 - t) / 0.3) : 0, kk = 0.025 + 0.06 * Math.max(0, w); // always a little warm, more while speaking
+    P.__rm.forEach(([mt, b]) => { mt.emissive.copy(b); mt.emissive.r += P.__rc.r * kk; mt.emissive.g += P.__rc.g * kk; mt.emissive.b += P.__rc.b * kk; }); };
   window.NAMES = Object.assign({
     nakamura: 'TERUO NAKAMURA', nakamura_young: 'TERUO NAKAMURA', yokoi: 'SHOICHI YOKOI', onoda: 'HIROO ONODA', hirohito: 'EMPEROR HIROHITO', churchill: 'CHURCHILL', churchill_bowler: 'CHURCHILL', stalin: 'STALIN', hitler: 'HITLER', jodl: 'GEN. JODL',
     ulric_cross: 'ULRIC CROSS', kwame: 'KWAME', kwame_1948: 'KWAME', lepage: 'MRS LE PAGE', west_african_soldier: 'SOLDIER', indian_soldier_ww2: 'SOLDIER', gurkha_soldier: 'GURKHA', british_soldier_ww2: 'SOLDIER', japanese_civilian_1945: 'VILLAGER', accra_crowd: 'ACCRA', accra_man: 'ACCRA',
