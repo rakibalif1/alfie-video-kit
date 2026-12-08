@@ -3,7 +3,7 @@
 # Needs audio/vo.wav + audio/lines.json from chatterbox_voice.py. Safe to re-run. DRY=1 = only write/validate the audio plan files from an existing scenes_i.json (no ASR/prep/build/mix).
 set -eo pipefail
 V=${1:?usage: ww2_after_voice.sh <video dir>}; V=$(readlink -f "$V"); K=/home/user/alfie-video-kit; PYK=/tmp/alfie-test/venv/bin/python; J=/home/user/ww2-job
-export WWV=$V; mkdir -p $V/assets; cd $V
+export WWV=$V MUS=${MUS:-0.2}; mkdir -p $V/assets; cd $V
 case "$V" in *p1video*) PART=1;; *p2video*) PART=2;; *) PART=;; esac
 if [ -z "$DRY" ]; then
   [ -n "$PART" ] && [ -f $J/gen_specs_part$PART.py ] && { python3 $J/gen_specs_part$PART.py | tail -1; python3 $J/check_specs_part$PART.py | tail -3; }   # specs + validation (real timings once audio/lines.json exists)

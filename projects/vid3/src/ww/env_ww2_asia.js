@@ -23,7 +23,24 @@ function w2Pepper(x, z, s) { const g = new THREE.Group(); g.position.set(x, 0, z
 function w2Fern(x, z, s) { const g = new THREE.Group(); g.position.set(x, 0, z); const lf = afLeaf('#3f8a3a', '#6fb04a', '#2a6a30'); for (let k = 0; k < 6; k++) { const p = new THREE.Group(); p.rotation.y = k * 1.05; const l = B3(0.28 * s, 0.02, 1.4 * s, lf, 0, 0, 0.7 * s, p, false); l.rotation.x = -0.5; l.position.y = 0.5 * s; g.add(p); } SCN.add(g); afSway(g, 0.03, 0.9); return g; }
 function w2Vines(x, z, n, h) { for (let i = 0; i < n; i++) { const v = Y3(0.025, 0.025, h * (0.6 + rnd3() * 0.4), 0x3f6a2a, x + (rnd3() - 0.5) * 5, h * 0.75, z + (rnd3() - 0.5) * 2, SCN, false, 4); afSway(v, 0.05, 0.7 + rnd3() * 0.4); } }
 function w2Gecko(g, x, y, z, s) { const l = new THREE.Group(); S3(0.04 * s, 0x7a8a3a, 0, 0, 0, l, false).scale.set(1.8, 0.6, 0.8); S3(0.03 * s, 0x7a8a3a, 0.09 * s, 0, 0, l, false); B3(0.1 * s, 0.01, 0.015, 0x6a7a30, -0.1 * s, 0, 0, l, false); l.position.set(x, y, z); g.add(l); return l; }
-function w2Rifle(x, z, ry) { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.set(0, ry || 0, 0.18); const st = B3(0.06, 0.5, 0.09, 0x5b3a1e, 0, 0.35, 0, g, false); B3(0.045, 0.95, 0.045, 0x4a4a52, 0, 1.2, 0, g, false); SCN.add(g); return g; }
+function w2Rifle(x, z, ry) {   // old bolt-action rifle leaning on a tree, butt on the ground (y = up along the gun), no aiming
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.set(0, ry || 0, 0.18);
+  const W = 0x6b4424, WD = 0x4e3018, M = 0x3a3a40, ML = 0x5a5a62, SL = 0x5a4a2a;
+  const butt = B3(0.05, 0.34, 0.12, W, 0, 0.17, 0.01, g, false); butt.rotation.x = 0.06;   // wide butt stock
+  B3(0.055, 0.02, 0.13, WD, 0, 0.01, 0.01, g, false);                                    // butt plate
+  B3(0.045, 0.16, 0.07, W, 0, 0.41, -0.005, g, false);                                   // thin wrist
+  B3(0.05, 0.16, 0.06, M, 0, 0.56, 0.0, g, false);                                       // metal receiver
+  const bh = B3(0.09, 0.018, 0.018, ML, 0.05, 0.55, 0.0, g, false); bh.rotation.z = -0.4; // bolt handle sticking out
+  S3(0.016, ML, 0.095, 0.53, 0.0, g, false);                                             // bolt knob
+  B3(0.012, 0.06, 0.03, M, 0, 0.47, 0.04, g, false);                                     // trigger guard
+  B3(0.04, 0.48, 0.05, W, 0, 0.88, 0.0, g, false);                                       // long wooden fore-stock
+  Y3(0.012, 0.012, 0.72, M, 0, 1.0, -0.012, g, false, 8);                                // barrel
+  Y3(0.026, 0.026, 0.025, ML, 0, 0.82, 0.0, g, false, 8); Y3(0.026, 0.026, 0.025, ML, 0, 1.06, 0.0, g, false, 8);   // barrel bands
+  B3(0.008, 0.03, 0.008, M, 0, 1.36, -0.012, g, false);                                  // front sight
+  const s1 = B3(0.012, 0.42, 0.006, SL, 0, 0.66, 0.065, g, false); s1.rotation.x = 0.1;  // canvas sling, slack and sagging forward
+  const s2 = B3(0.012, 0.3, 0.006, SL, 0, 0.32, 0.075, g, false); s2.rotation.x = -0.12;
+  SCN.add(g); return g;
+}
 // ---------- shared jungle builder. kind: 'morotai' | 'guam' | 'lubang'
 function w2Jungle(kind) {
   const dawn = w2V() === 'dawn', mor = kind === 'morotai', lub = kind === 'lubang';
@@ -58,7 +75,7 @@ function w2Jungle(kind) {
     for (let i = 0; i < 5; i++) { S3(0.28, 0x6a6a5a, -3.8 + i * 0.4, 0.15, -1.0, SCN, false).scale.set(1, 0.5, 1); }
     // the tree with the rifle leaning on it (hidden when dawn)
     const tr = afTree(3.2, -5.2, 0.75, { cn: 5 });
-    if (!dawn) { const rf = w2Rifle(2.45, -4.55, 0.4); const gk = w2Gecko(rf, 0, 1.69, 0.045, 1.3); A3((t) => { gk.position.y = 1.69 + Math.sin(t * 2.2) * 0.003; }); }
+    if (!dawn) { const rf = w2Rifle(2.45, -4.55, 0.4); const gk = w2Gecko(rf, 0, 1.22, 0.04, 1.3); A3((t) => { gk.position.y = 1.22 + Math.sin(t * 2.2) * 0.003; }); }
     // thin white plane trail high in the sky (visible through a canopy gap)
     const tail = spr3(0xffffff, 0.55, 26, 0.35, 4, 21, -60, false); tail.material.rotation = 0.12; const tl2 = spr3(0xffffff, 0.35, 12, 0.3, -6, 21.9, -60, false); tl2.material.rotation = 0.12; A3((t) => { tail.position.x = -10 + t * 0.35; tl2.position.x = -22 + t * 0.35; });
     if (!dawn) { const sun = spr3(0xfff0b0, 0.25, 30, 22, 8, 12, -50, true); }
