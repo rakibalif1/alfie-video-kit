@@ -1,10 +1,12 @@
 {
  "location": "kitchen",
  "tod": "day",
- "crowd": "none",
+ "crowd": "normal",
  "gags": [
   "kettle",
-  "notes"
+  "notes",
+  "toaster",
+  "cat"
  ],
  "cast": [
   {
@@ -91,14 +93,6 @@
  "acts": [
   {
    "at": {
-    "line": 31
-   },
-   "who": "sam",
-   "expr": "happy",
-   "dur": 2
-  },
-  {
-   "at": {
     "line": 32,
     "text": "payslip"
    },
@@ -128,6 +122,51 @@
    },
    "who": "alif",
    "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 31,
+    "text": "starter"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Your payslip"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Yes"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Now compare"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "tell your employer"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
   }
  ],
  "beats": [
@@ -268,6 +307,40 @@
    "text": "TELL EMPLOYER",
    "color": "#c4574f",
    "until": "end"
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 10,
+   "look": 71
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 18,
+   "look": "student_c"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 25,
+   "look": 83
   }
  ]
 }

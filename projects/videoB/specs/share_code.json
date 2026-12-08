@@ -3,7 +3,10 @@
  "tod": "night",
  "crowd": "none",
  "gags": [
-  "cat"
+  "cat",
+  "sock_lamp",
+  "laundry_pile",
+  "cat_poster"
  ],
  "cast": [
   {
@@ -108,6 +111,50 @@
    },
    "who": "alif",
    "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 21
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "share code"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "ninety"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "You can"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "apply"
+   },
+   "who": "sam",
+   "expr": "cheer",
+   "dur": 1.4
   }
  ],
  "beats": [
@@ -183,5 +230,6 @@
    "w": 320,
    "until": "end"
   }
- ]
+ ],
+ "extras": []
 }

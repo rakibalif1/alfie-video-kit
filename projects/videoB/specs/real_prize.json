@@ -5,7 +5,8 @@
  "crowd": "normal",
  "gags": [
   "pigeons",
-  "frisbee"
+  "frisbee",
+  "squirrel"
  ],
  "cast": [
   {
@@ -45,6 +46,35 @@
    "from": 1000,
    "to": -60,
    "at": 4
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 9
+  },
+  {
+   "kind": "walker",
+   "look": 12,
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 6
+  },
+  {
+   "kind": "sitter",
+   "look": "student_b",
+   "x": 120,
+   "lane": "far"
   }
  ],
  "camera": [
@@ -135,6 +165,15 @@
   },
   {
    "at": {
+    "line": 36,
+    "text": "But"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
     "line": 37,
     "text": "Hello"
    },
@@ -143,10 +182,28 @@
   },
   {
    "at": {
-    "line": 38
+    "line": 37,
+    "text": "Hello"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "internships"
    },
    "who": "sam",
    "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "how"
+   },
+   "who": "sam",
+   "expr": "excited",
    "dur": 2
   },
   {
@@ -156,6 +213,15 @@
    },
    "who": "alif",
    "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "Book"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
   }
  ],
  "beats": [

@@ -1,7 +1,7 @@
 {
  "location": "lecture_hall",
  "tod": "day",
- "crowd": "light",
+ "crowd": "normal",
  "cast": [
   {
    "key": "sam",
@@ -127,6 +127,59 @@
    },
    "who": "alif",
    "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "full-time"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 15
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "Self-employment"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "Not"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "full-time"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "Exactly"
+   },
+   "who": "sam",
+   "expr": "cheer",
+   "dur": 1.6
   }
  ],
  "beats": [
@@ -235,5 +288,44 @@
    "text": "Check your own visa",
    "until": "end"
   }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 9.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 16.0,
+   "look": 52
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 22.0,
+   "look": 63
+  }
+ ],
+ "gags": [
+  "sleeper_zzz",
+  "clock",
+  "plant"
  ]
 }

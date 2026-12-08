@@ -1,7 +1,7 @@
 {
  "location": "student_house",
  "tod": "day",
- "crowd": "none",
+ "crowd": "normal",
  "cast": [
   {
    "key": "sam",
@@ -23,6 +23,11 @@
    "name": "cat",
    "x": 850,
    "y": 270
+  },
+  {
+   "name": "plant",
+   "x": 60,
+   "y": 260
   }
  ],
  "camera": [
@@ -105,6 +110,15 @@
   },
   {
    "at": {
+    "line": 48,
+    "text": "Leave"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
     "line": 49,
     "text": "headings"
    },
@@ -113,11 +127,37 @@
   },
   {
    "at": {
+    "line": 49,
+    "text": "clear"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
     "line": 50,
     "text": "Change"
    },
    "who": "alif",
    "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Change"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "LinkedIn"
+   },
+   "who": "sam",
+   "expr": "cheer",
+   "dur": 2
   },
   {
    "at": {
@@ -159,7 +199,7 @@
    "lines": [
     [
      "Name",
-     "Sam"
+     "Alif"
     ],
     [
      "Intro",
@@ -261,6 +301,38 @@
    "color": "#2a8a4a",
    "rot": -6,
    "until": "end"
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "stander",
+   "look": "student_a",
+   "x": 900,
+   "lane": "far"
   }
  ]
 }

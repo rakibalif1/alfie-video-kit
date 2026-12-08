@@ -99,7 +99,7 @@ A (cheer): Every time, Alif.
 ## SCENE 9 [uk_cv] — LOCATION: student_house
 DIRECTION: Cluttered shared lounge, Alif types with two fingers while Sam points at a drawn CV on the screen. Match cut between their old CV and a clean new one. Alif leans back, proud.
 ON-SCREEN: A one-page CV with callouts: "Arial, Calibri or Times New Roman, size 11+", "Headings and bullets", "LinkedIn link", "No age, date of birth, marital status or nationality". Background gags: a housemate's pasta pot has its own postcode; a sticky note says "Whose milk?".
-S (panic): How do I write a UK CV, Sam? Mine has my photo and my date of birth!
+S (panic): Sam, how should my CV look here? Mine has my photo and my date of birth!
 A (calm): Leave out your age, date of birth, marital status and nationality. [SOURCE: https://nationalcareers.service.gov.uk/careers-advice/cv-sections]
 A (calm): Use a clear font, size 11 or more. Use headings and bullets. Add a short intro, your education, and your work history, newest first. Include placements and volunteering. [SOURCE: https://nationalcareers.service.gov.uk/careers-advice/cv-sections]
 A (calm): Change the CV for each job. Put your contact details and your LinkedIn link at the top. [SOURCE: https://nationalcareers.service.gov.uk/careers-advice/cv-sections]
