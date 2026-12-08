@@ -50,9 +50,9 @@ function build(b: Beat): Item {
 
   if (T === 'card') {
     const size = b.size ?? 24; const lines = wrapText(b.text || '', b.wrap ?? Math.max(14, Math.floor((b.w ?? 300) / (size * 0.52))));
-    const subSize = b.subSize ?? size * 1.5; const hasSub = !!b.sub;
+    const hasSub = !!b.sub; let subSize = b.subSize ?? size * 1.5; if (hasSub) subSize = Math.min(subSize, Math.max(size, (W * 0.5 - 50) / (b.sub.length * 0.6)));   // a long sub line shrinks instead of spilling out
     const contentH = lines.length * size * 1.22 + (hasSub ? subSize * 1.35 : 0);
-    const markW = b.mark ? 44 : 0; const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0)) + markW; const h = b.h ?? contentH + 34;
+    const markW = b.mark ? 44 : 0; const fitW = Math.max(...lines.map((l) => tw(l, size))) + 50, subW = hasSub ? tw(b.sub, subSize) + 50 : 0; const w = Math.min(W - 60, Math.max(b.w ?? Math.max(160, Math.min(560, fitW)), subW, Math.min(560, fitW))) + markW;; const h = b.h ?? contentH + 34;
     paper(inner, w, h, seed, col);
     const cl = clipRev(inner, w, h);
     lines.forEach((l, i) => text(cl.c, l, 0, -contentH / 2 + size * 0.95 + i * size * 1.22, size));
@@ -85,7 +85,7 @@ function build(b: Beat): Item {
       at(X, Y, w, h); upd = (t) => marks.forEach((m) => { m.row.setAttribute('opacity', f(prog(t, m.t0, 0.3))); if (m.run) m.run(easeOut(prog(t, m.t, 0.4))); });
     }
   } else if (T === 'stamp') {
-    const size = b.size ?? 34, w = (b.text || 'STAMP').length * size * 0.56 + 36, h = size * 1.5; const c = b.color || '#c4574f'; isText = false;
+    const size = b.size ?? 34, w = (b.text || 'STAMP').length * size * 0.7 + 36, h = size * 1.5; const c = b.color || '#c4574f'; isText = false;
     if (b.round) { const r = Math.max(w, h) * 0.5; el('circle', { r, fill: 'none', stroke: c, 'stroke-width': 4 }, inner); el('circle', { r: r - 7, fill: 'none', stroke: c, 'stroke-width': 1.4 }, inner); } else { el('path', { d: wob(w, h, seed, 1.2), fill: 'rgba(255,255,255,0.0)', stroke: c, 'stroke-width': 4 }, inner); el('path', { d: wob(w - 10, h - 10, seed + 1, 1), fill: 'none', stroke: c, 'stroke-width': 1.2 }, inner); }
     text(inner, b.text, 0, size * 0.36, size, c, 'middle', { 'letter-spacing': size * 0.06 }); at(X, Y, w, h);
     upd = (t) => { const u = prog(t, b.t, 0.28); const s = lerp(1.4, 1, easeOut(Math.min(1, u))); setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s); };
