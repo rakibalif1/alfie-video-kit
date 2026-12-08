@@ -38,6 +38,7 @@ ON SCREEN: title card "The War That Refused to End · Part 2" · cards "6 Aug ·
 
 K (calm): In Part One, Germany surrendered twice, and some troops held on for months.
 B (worried): And a man was still hiding on Morotai. But first, August 1945. (Ben is silent from here to the end of this scene.)
+CUT TO: radio
 N (hush): On the sixth of August, the United States dropped an atomic bomb on Hiroshima. On the ninth, another on Nagasaki. [SOURCE: https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates] (S F12)
 {1.2}
 N (sad): Estimates say between about 110,000 and 210,000 people died, most within the first months. We do not know the exact number. [SOURCE: https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/] (S F12, DISPUTED range; no images of victims)
@@ -59,6 +60,7 @@ ON SCREEN: cards "15 Aug 1945 · noon" · name card "Emperor Hirohito" (silent f
 N (story): On the fifteenth of August, 1945, at noon, Japan's emperor spoke on the radio. It was the first time a Japanese emperor had spoken to the nation that way. [SOURCE: https://www.historynet.com/hirohito-surrender-speech/] [SOURCE: https://ahf.nuclearmuseum.org/ahf/key-documents/jewel-voice-broadcast/] (E F8)
 N (hush): These are some of his words, in the official English translation.
 {1.2}
+CUT TO: radio
 N (sad): The war situation has developed not necessarily to Japan's advantage. [SOURCE: https://www.airandspaceforces.com/article/0812keeperfile/] [SOURCE: https://people.willamette.edu/~rloftus/hiroacceptance.html] (R2 B4)
 N (sad): We have resolved to pave the way for a grand peace for all the generations to come, by enduring the unendurable and suffering what is insufferable. [SOURCE: https://www.airandspaceforces.com/article/0812keeperfile/] [SOURCE: https://ibiblio.org/hyperwar/PTO/Dip/Crane.html] (R2 B4, FCC translation)
 N (story): He never used the word surrender. And his old court language was hard for many people to follow. [SOURCE: https://www.historynet.com/hirohito-surrender-speech/] (E F8)
@@ -83,6 +85,7 @@ K (calm): For the ceremony, yes. But surrenders went on for weeks.
 N (story): China accepted one in Nanjing on the ninth of September. It began, reportedly, at nine o'clock, on the ninth day of the ninth month. [SOURCE: https://www.chinaww2.com/?p=1878] [SOURCE: https://jacar.go.jp/english/exhibition/glossary_en/term/0100-0020-0020-0010-0050-0050.html] (E F10, R2 #10)
 N (story): In Singapore, on the twelfth, General Itagaki surrendered to Admiral Mountbatten. [SOURCE: https://www.nam.ac.uk/explore/september-1945] [SOURCE: https://www.sg101.gov.sg/resources/archives/onthisday-end-of-japanese-occupation-of-southeast-asia/] (E F10)
 N (story): In Hong Kong, on the sixteenth, Britain accepted the surrender and returned as ruler. [SOURCE: https://www.nam.ac.uk/explore/september-1945] [SOURCE: https://digitalrepository.lib.hku.hk/catalog/hd76z627c] (E F10)
+CUT TO: singapore
 N (cheer): For many people in Singapore, joy came first.
 N (sad): Then hunger, and little money. [SOURCE: https://www.sg101.gov.sg/resources/archives/onthisday-end-of-japanese-occupation-of-southeast-asia/] (E witness detail 3)
 
@@ -119,6 +122,7 @@ N (story): On Guam, Sergeant Shoichi Yokoi was found in January 1972. He had hid
 N (sad): He had known for years that the war was over. But he was afraid to come out. [SOURCE: https://www.guampedia.com/wwii-sgt-shoichi-yokoi-last-straggler-on-guam/]
 N (story): Back in Japan, people welcomed him as a hero. He said: [SOURCE: https://www.tokyoweekender.com/art_and_culture/history/shoichi-yokoi-the-wwii-veteran-who-hid-in-the-jungle-for-28-years/] (R2 B1: "He received a hero's welcome, but said")
 Y (sad): It is with much embarrassment that I return. [SOURCE: https://www.tokyoweekender.com/art_and_culture/history/shoichi-yokoi-the-wwii-veteran-who-hid-in-the-jungle-for-28-years/] [SOURCE: https://www.guampedia.com/wwii-sgt-shoichi-yokoi-last-straggler-on-guam/] (R2 B1; Guampedia wording)
+CUT TO: lubang
 N (story): In March 1974, Hiroo Onoda came out of the jungle in the Philippines. Local islanders had suffered from the fighting he carried on, so he is no simple hero. [SOURCE: https://text-message.blogs.archives.gov/2023/05/25/onoda-of-the-jungle/] [SOURCE: https://www.nippon.com/en/japan-topics/today03120/] (E F12; neutral, no glorifying)
 N (sad): Later, he wrote:
 O (sad): For thirty years I had thought I was doing something for my country, but now it looked as though I had just caused a lot of people a lot of trouble. [SOURCE: https://www.insidehook.com/culture/hiroo-onoda-fought-wwii-for-30-years-too-long] (R2 B2a; ONE page, "he later wrote"; flat, regretful delivery)
@@ -160,6 +164,7 @@ W (story): I came home in 1946. I walked the last long road to Accra with my kit
 W (sad): There was not enough. So in February 1948, we marched in Accra. We were not armed. We wanted to give a petition to the governor.
 N (hush): Gold Coast ex-servicemen marched toward Christiansborg castle, to ask for unpaid benefits. Armed police stopped them at a crossroads. Three veterans were killed. [SOURCE: https://graphic.com.gh/news/general-news/ghana-news-77th-february-28-christiansborg-crossroad-shooting-marked.html] [SOURCE: https://gna.org.gh/2026/02/the-blood-that-sealed-ghanas-agitation-for-self-rule/] (G F14, R2 #17; names on the card only; no shooting shown)
 {1.2}
+CUT TO: veranda
 W (sad): That night, I folded my uniform. I did not wear it again.
 N (story): Unrest spread across the country. Many Ghanaians see it as a step toward independence. [SOURCE: https://gna.org.gh/2026/02/the-blood-that-sealed-ghanas-agitation-for-self-rule/]
 K (sad): The men who helped win the war abroad came home to a fight for fair treatment.
@@ -177,6 +182,7 @@ CAMERA: top-down on the map; empires lose their colour as dates tick; cut to the
 ON SCREEN: MAP: colour fades as dates appear: "1947 India and Pakistan" · "1948 Burma and Ceylon" · "1957 Ghana" · "1960 Nigeria" · card "Bombay · Feb 1946 · Royal Indian Navy ratings strike"
 
 N (story): The war also shook the empire itself. In February 1946, Indian sailors in Bombay went on strike. Some shouted "Quit India". It reportedly spread to Karachi, where sailors took over a ship. [SOURCE: https://openthemagazine.com/freedom-issue-2017/freedom-issue-2017-essay/the-other-mutiny-1946-naval-rebellion] [SOURCE: https://scroll.in/article/803304/scroll_in] (G F15, R2 A: Karachi is one page, "reportedly")
+CUT TO: map
 N (story): India and Pakistan became independent in August 1947. [SOURCE: https://api.parliament.uk/historic-hansard/written-answers/1976/may/10/former-british-colonies] [SOURCE: https://www.nam.ac.uk/explore/independence-and-partition-1947] (R2 A, "August 1947")
 N (sad): Independence came with partition, and millions of people had to leave their homes. [SOURCE: https://www.nam.ac.uk/explore/independence-and-partition-1947] [SOURCE: https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/] (R2 A)
 N (cheer): Burma and Ceylon followed in 1948, Ghana in 1957, and Nigeria in 1960. [SOURCE: https://api.parliament.uk/historic-hansard/written-answers/1976/may/10/former-british-colonies] [SOURCE: https://en.wikipedia.org/wiki/List_of_countries_that_have_gained_independence_from_the_United_Kingdom] (G F16; Hansard 1976 list; second page secondary)
@@ -203,6 +209,7 @@ N (hush): And for Teruo Nakamura, it ended in December 1974, in a garden on a sm
 K (calm): So there is no single answer. The war ended on different days, for different people.
 B (cheer): So the honest answer to "when did it end" is: ask whose war you mean.
 {1.2}
+CUT TO: garden
 N (hush): A war ends when someone finally tells you it is over. And some people waited a very long time to hear it.
 N (story): This was World War Two. Simplified. Thanks for watching.
 

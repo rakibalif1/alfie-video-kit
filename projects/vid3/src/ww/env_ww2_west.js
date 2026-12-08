@@ -31,7 +31,7 @@
     B3(160, 0.2, 70, tx(cv(256, 256, (c) => { c.fillStyle = china ? '#8a7e68' : '#6e6c68'; c.fillRect(0, 0, 256, 256); for (let r = 0; r < 8; r++) for (let k = 0; k < 8; k++) { c.fillStyle = ['#7a746a', '#5e5c58', '#8a867c'][(r * 3 + k) % 3]; c.beginPath(); c.ellipse(k * 32 + (r % 2) * 16 + 14, r * 32 + 14, 13, 12, 0, 0, 7); c.fill(); } }), 50, 22), 0, -0.1, -2, SCN, false);
     B3(160, 0.14, 2.8, tx(cv(256, 64, (c) => { c.fillStyle = '#a09c92'; c.fillRect(0, 0, 256, 64); c.strokeStyle = 'rgba(70,60,50,.5)'; c.lineWidth = 2; for (let x = 0; x < 256; x += 64) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 64); c.stroke(); } }), 40, 1), 0, 0.07, -6.6, SCN, false); B3(160, 0.17, 0.2, 0xb8b0a0, 0, 0.085, -5.2, SCN, false);
     if (!china) {
-      const cols = [0x8a8478, 0x7a7a74, 0x948c80, 0x6e6a64, 0x84807a]; for (let i = 0, x = -34; x < 36; i++, x += 9.5) house3(x, -10.5, 8.6 + (i % 2), 7.5 + (i % 3) * 1.4, 4, cols[i % 5], { door: i % 3 !== 1 });
+      const cols = ['#8a8478', '#7a7a74', '#948c80', '#6e6a64', '#84807a']; for (let i = 0, x = -34; x < 36; i++, x += 9.5) house3(x, -10.5, 8.6 + (i % 2), 7.5 + (i % 3) * 1.4, 4, cols[i % 5], { door: i % 3 !== 1 });
       for (let x = -30; x <= 30; x += 10) { const g = new THREE.Group(); g.position.set(x, 0, -5.45); Y3(0.07, 0.1, 4.6, 0x2a3a30, 0, 2.3, 0, g, false, 6); B3(0.4, 0.5, 0.4, 0xf0e2a8, 0, 4.7, 0, g, false); SCN.add(g); }
       // tram on rails + bell
       for (const z of [-3.3 - 0.7, -3.3 + 0.7]) B3(160, 0.04, 0.07, 0x6a6a74, 0, 0.02, z, SCN, false);
@@ -117,7 +117,7 @@
   ENVX.channel_island_harbour = function () {
     SCN.background = skyTex(false); SCN.fog = new THREE.Fog(0xe4eef4, 50, 140); envLights(false, true); cloudSprites(false, 7, 16, 30, -55);
     sea(0x5a8aa4 && '#5f90a8', 'rgba(255,255,255,.3)', -58, 1); B3(320, 0.2, 14, tx(blockTex('#9a9890', 'rgba(50,50,50,.45)', 4, 8), 60, 1), 0, -0.1, -4, SCN, false); B3(320, 1.0, 3, 0x8a8880, 0, 0.0, -11.5, SCN, true);
-    const tc = [0xf0d8a8, 0xd8b0a0, 0xc8d4b0, 0xe8e0c8, 0xb8c8d0]; for (let i = 0, x = -38; x < 40; i++, x += 8) house3(x, -17, 7.4, 6.2 + (i % 3) * 0.8, 4, tc[i % 5]);
+    const tc = ['#f0d8a8', '#d8b0a0', '#c8d4b0', '#e8e0c8', '#b8c8d0']; for (let i = 0, x = -38; x < 40; i++, x += 8) house3(x, -17, 7.4, 6.2 + (i % 3) * 0.8, 4, tc[i % 5]);
     // quay edge post + bollards, boats, bunting, crowd waving
     for (let x = -14; x <= 14; x += 4.5) Y3(0.22, 0.26, 0.5, 0x2a2a30, x, 0.3, -9.7, SCN, false, 8);
     for (let i = 0; i < 4; i++) { const b = new THREE.Group(); b.position.set(-12 + i * 9, 0, -24 - i * 1.5); B3(3.6, 0.6, 1.4, [0x8a5a3a, 0x3a5a7a, 0xd8d0c0, 0x7a4a3a][i], 0, 0.3, 0, b); Y3(0.05, 0.05, 3.2, 0x5a4026, 0, 2.0, 0, b, false, 5); const sl = mesh(new THREE.PlaneGeometry(1.4, 2.2), new THREE.MeshBasicMaterial({ color: 0xe8e0d0, side: THREE.DoubleSide }), [0.7, 2.2, 0], false); b.add(sl); SCN.add(b); A3((t) => { b.position.y = Math.sin(t * 0.8 + i) * 0.1; b.rotation.z = Math.sin(t * 0.6 + i) * 0.03; sl.rotation.y = Math.sin(t * 0.4 + i) * 0.2; }); }
@@ -161,3 +161,45 @@
     for (let i = 0; i < 70; i++) { const s = spr3(0xffffff, 0.7, 0.07, 0.07, 0, 0, 0, true), x0 = rr(-14, 14), y0 = rr(0, 7), z0 = rr(-9, 1), v = rr(0.4, 0.9), ph = rr(0, 6); A3((t) => { s.position.set(x0 + Math.sin(t * 0.5 + ph) * 0.5 + t * 0.3 % 28 * 0, 7 - cyc3(t * v + y0, 7), z0); }); }
     mist(8, 0.4, 3, -8, -40, 0.3, 0xe8eef4, 0.4);
   };
+  // =============== 8. archive_office  indoor: shelves of boxes, desk lamp, ticking clock
+  ENVX.archive_office = function () {
+    shell3({ wall: '#8a7a62', ceil: 0x6a5a48, floor: plankFloor('#5a4630', '#4a3a28'), skirt: 0x3a2a1a, fr: 10 }); SCN.background = new THREE.Color(0x1c1814);
+    for (const sx of [-7, 7]) { B3(0.5, 5, 7, 0x4a3420, sx, 2.5, -2, SCN, true); for (let r = 0; r < 5; r++) { B3(0.55, 0.06, 7, 0x3a2814, sx, 0.4 + r * 1, -2, SCN, false); for (let k = 0; k < 7; k++) B3(0.4, 0.7, 0.7 + rnd3() * 0.4, [0xc8b890, 0xa89870, 0x8a7a5a, 0xd0c4a0][(r + k) % 4], sx, 0.8 + r * 1, -5 + k * 1.0, SCN, false); } }
+    B3(2.6, 0.12, 1.3, 0x5a3a1c, 0, 0.95, -3.4, SCN, true); for (const a of [-1, 1]) for (const b of [-1, 1]) B3(0.1, 0.95, 0.1, 0x3a2410, a * 1.15, 0.47, -3.4 + b * 0.55, SCN, false);
+    for (let i = 0; i < 4; i++) B3(0.7, 0.05 + (i % 2) * 0.03, 0.5, [0xe8e0c8, 0xd8d0b0][i % 2], -0.8 + i * 0.35, 1.04 + i * 0.05, -3.3, SCN, false);
+    Y3(0.04, 0.05, 0.5, 0x2a6a4a, 0.95, 1.3, -3.6, SCN, false, 8); B3(0.5, 0.08, 0.3, 0x2a6a4a, 0.95, 1.55, -3.6, SCN, false);
+    const lamp = new THREE.PointLight(0xffc070, 1.0, 10); lamp.position.set(0.95, 2.0, -3.4); SCN.add(lamp); A3((t) => { lamp.intensity = 0.95 + Math.sin(t * 7) * 0.03; });
+    const sk = grad([[0, '#2a3040'], [1, '#4a5060']]); win(0, 3.4, -5.0, 2.6, 3, sk);
+    const clk = new THREE.Group(); clk.position.set(-3, 4.2, -4.9); SCN.add(clk); Y3(0.5, 0.5, 0.08, 0xe8e0c8, 0, 0, 0, clk, false, 24).rotation.x = Math.PI / 2;
+    const hm = B3(0.05, 0.3, 0.03, 0x1a1a1a, 0, 0.12, 0.06, clk, false), hh = B3(0.04, 0.2, 0.03, 0x1a1a1a, 0, 0.08, 0.06, clk, false); hm.geometry.translate(0, 0.12, 0); hh.geometry.translate(0, 0.08, 0); hm.position.set(0, 0, 0.06); hh.position.set(0, 0, 0.07);
+    A3((t) => { hm.rotation.z = -t * 0.35; hh.rotation.z = -t * 0.03; });
+    dustMotes(-5, 5, 0.8, 4.5, -3, 24);
+  };
+  window.ENVX_IN.push('archive_office');
+  // =============== 9. accra_street  1940s Gold Coast: red earth road, low shopfronts, palms, bunting, market stalls
+  ENVX.accra_street = function () {
+    SCN.background = grad([[0, '#6aa8d8'], [0.6, '#bcdcec'], [1, '#f4ecd0']]); SCN.fog = new THREE.Fog(0xe8dcc0, 30, 100); envLights(false, true);
+    ground('#a8603a', '#8a4a2a', '#b87848', 0, 0, 320, 90, -2); B3(320, 0.04, 3.2, 0xc8b898, 0, 0.02, 5.2, SCN, false);
+    const tc = ['#f0d8a8', '#d8b890', '#e8e0c8', '#c8d8b0', '#f0c8a0']; for (let i = 0, x = -38; x < 40; i++, x += 8.5) house3(x, -9, 6.4, 4 + (i % 3) * 0.6, 3.2, tc[i % 5]);
+    for (let x = -36; x < 40; x += 12) { const g = new THREE.Group(); g.position.set(x, 0, -5.6 + (x % 3)); SCN.add(g); Y3(0.14, 0.2, 7, 0x6a4a2a, 0, 3.5, 0, g, true, 8).rotation.z = 0.08; for (let k = 0; k < 7; k++) { const lf = B3(0.2, 0.05, 3.4, 0x2a7a3a, 0, 7, 0, g, false); lf.rotation.y = k * 0.9; lf.rotation.x = 0.5; A3((t) => { lf.rotation.z = Math.sin(t * 0.8 + k + x) * 0.07; }); } }
+    bunt(-18, 5.2, 18, 5.2, -4.5, 24, 1.3);
+    for (const sx of [-9, -2, 5, 12]) { B3(2.2, 0.1, 1.2, 0x7a5a30, sx, 0.9, 1.2, SCN, true); const aw = B3(2.8, 0.06, 1.6, [0xe63946, 0xf2c14e, 0x2a9d8f, 0xf4a261][(sx + 9) / 7 | 0 % 4] || 0xe63946, sx, 2.6, 1.2, SCN, false); aw.rotation.x = 0.15; for (const a of [-1, 1]) B3(0.06, 1.7, 0.06, 0x5a3a1c, sx + a * 1.2, 1.75, 1.7, SCN, false); for (let k = 0; k < 5; k++) S3(0.18, [0xf2a900, 0xd8502a, 0x4a9a3a][k % 3], sx - 0.8 + k * 0.4, 1.1, 1.2, SCN, false); }
+    strollers(8, 710, -1, 4, 18, { skin: 0x6a4630 }, null);
+    for (let i = 0; i < 4; i++) { const b = bird(0x3a3a3a, 1.8); SCN.add(b.g); const x0 = rr(-12, 12), z0 = rr(-6, -2), ph = rnd3() * 6; A3((t) => { b.g.position.set(x0 + Math.sin(t * 0.3 + ph) * 3, 9 + Math.sin(t * 0.6 + ph), z0); flap(b, t, 6, 0.6); }); }
+    mist(5, 0.4, 2, -8, -30, 0.18, 0xf0e4c8, 0.5);
+  };
+  // =============== 10. kwame_home  indoor: warm family room, wooden table, radio, kente cloth on the wall
+  ENVX.kwame_home = function () {
+    shell3({ wall: '#d8b88a', ceil: 0x8a6a4a, floor: plankFloor('#9a6a3a', '#8a5a2a'), skirt: 0x5a3a1c, fr: 10 }); SCN.background = new THREE.Color(0x2a2018);
+    const sk = grad([[0, '#8ac0e0'], [1, '#f4e8c4']]); win(-5.2, 3.0, -5.0, 2.4, 3, sk);
+    const kt = cv(256, 256, (c) => { for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) { c.fillStyle = ['#d8302a', '#f2b81a', '#1a7a3a', '#1a1a1e'][(i + j * 2) % 4]; c.fillRect(i * 32, j * 32, 32, 32); } });
+    P3(2.4, 3, kt, 3.4, 3.2, -4.92, SCN);
+    B3(2.8, 0.12, 1.4, 0x6a4020, 0, 0.9, -3.2, SCN, true); for (const a of [-1, 1]) for (const b of [-1, 1]) B3(0.12, 0.9, 0.12, 0x4a2a10, a * 1.25, 0.45, -3.2 + b * 0.55, SCN, false);
+    B3(0.7, 0.4, 0.3, 0x4a2a14, -0.9, 1.2, -3.2, SCN, false); S3(0.12, 0xc8b890, -0.9, 1.2, -3.02, SCN, false);
+    for (let i = 0; i < 3; i++) Y3(0.18, 0.14, 0.14, [0xe8e0c8, 0xd88a3a, 0x3a7a8a][i], 0.1 + i * 0.35, 1.02, -3.2, SCN, false, 12);
+    chair(-1.2, -2.0, 0.4, 0x7a4a24); chair(1.2, -2.0, -0.4, 0x7a4a24);
+    const lamp = new THREE.PointLight(0xffb060, 0.9, 10); lamp.position.set(0, 3, -2.5); SCN.add(lamp); A3((t) => { lamp.intensity = 0.88 + Math.sin(t * 6) * 0.03; });
+    dustMotes(-5, 5, 0.8, 4.2, -3, 22);
+  };
+  window.ENVX_IN.push('kwame_home');
+})();
