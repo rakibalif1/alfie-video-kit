@@ -169,13 +169,14 @@
     "text": "Thirty-five"
    },
    "type": "stamp",
-   "x": 130,
+   "x": 330,
    "y": 120,
    "text": "35 HOURS A WEEK",
    "color": "#c4574f",
    "until": {
     "line": 2
-   }
+   },
+   "size": 32
   },
   {
    "at": {
