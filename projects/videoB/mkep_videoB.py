@@ -3,9 +3,9 @@ import re, json, sys
 sys.path.insert(0, "/home/user/alfie-video-kit/tools")
 from pron import say_text
 LET = {"N": "N", "A": "A", "S": "S", "SID": "X", "C": "C", "M": "M"}
-SAY = [("Alif", "Aleef"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot U K"), ("DWP", "D W P"), ("HMRC", "H M R C"),
+SAY = [("Alif", "Aleef"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot you-kay"), ("DWP", "D W P"), ("HMRC", "H M R C"),
        ("StepChange", "Step Change"), ("MoneyHelper", "Money Helper"), ("UNiDAYS", "Uni Days"), ("TOTUM", "Toe tum"), ("Railcard", "Rail card"), ("Sid", "Sid"), ("PCSO", "P C S O"),
-       ("101", "one oh one"), ("999", "nine nine nine"), ("6am", "six a m"), ("9pm", "nine p m"), ("Gen Z", "Gen Zed"), ("P45", "P forty-five"), ("eVisa", "e-visa"), ("UKVI", "U K V I"), ("DBS", "D B S"), ("CV", "C V"), ("PhD", "P H D"), ("NI number", "N I number"), ("LinkedIn", "Linked In"), ("16-25", "sixteen to twenty-five"), ("2026", "twenty twenty-six"), ("Trap one", "Trap number one"), ("Trap two", "Trap number two"), ("Trap three", "Trap number three"), ("Trap four", "Trap number four"), ("Take two", "Take number two")]
+       ("101", "one oh one"), ("999", "nine nine nine"), ("6am", "six a m"), ("9pm", "nine p m"), ("Gen Z", "Gen Zed"), ("P45", "P forty-five"), ("eVisa", "e-visa"), ("UKVI", "you-kay vee eye"), ("DBS", "D B S"), ("CV", "C V"), ("PhD", "P H D"), ("NI number", "N I number"), ("LinkedIn", "Linked In"), ("16-25", "sixteen to twenty-five"), ("2026", "twenty twenty-six"), ("Trap one", "Trap number one"), ("Trap two", "Trap number two"), ("Trap three", "Trap number three"), ("Trap four", "Trap number four"), ("Take two", "Take number two")]
 
 def _n(n):
     o="zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -32,11 +32,12 @@ for d in lines:
     s = d["text"]
     s = money(s)
     for a, b in SAY: s = s.replace(a, b)
+    s = re.sub(r"\bUK\b", "you-kay", s)
     d["say"] = say_text(s)
 V = {"N": ["bf_isabella", 1.0, "en-gb", -1.0], "A": ["bm_lewis", 1.05, "en-gb"], "S": ["am_puck", 1.1, "en-us"], "X": ["am_michael", 1.0, "en-us", -1.0],
      "F": ["bm_george", 1.0, "en-gb"], "D": ["bm_daniel", 1.0, "en-gb"], "O": ["bf_emma", 1.0, "en-gb"], "U": ["af_sarah", 1.0, "en-us"], "C": ["bf_emma", 1.0, "en-gb"], "M": ["bm_george", 1.0, "en-gb"]}
 base = json.load(open("/home/user/sample15/episode.json"))
 ep = {"title": "Student Visa Work Hours and Part-Time Jobs in the UK", "narrator": "N", "voices": V, "emo": base["emo"], "pace": base["pace"], "chain": base["chain"], "month": "December 2026", "badge": True,
-      "locations": locs, "checks": {}, "next": "Subscribe for the UK newcomer series", "speakers": {"C": {"key": "recruiter", "name": "CAREERS ADVISER"}, "M": {"key": "warehouse_supervisor", "name": "MANAGER"}}, "lines": lines}
+      "locations": locs, "checks": {}, "next": "Subscribe for the UK newcomer series", "music": {"bed_db": -27, "duck_db": 4}, "speakers": {"A": {"key": "alif", "name": "SAM"}, "S": {"key": "sam", "name": "ALIF"}, "C": {"key": "recruiter", "name": "CAREERS ADVISER"}, "M": {"key": "warehouse_supervisor", "name": "MANAGER"}}, "lines": lines}
 json.dump(ep, open("episode.json", "w"), ensure_ascii=False, indent=1)
 print(len(lines), "lines;", sum(len(l["text"].split()) for l in lines), "words; scenes:", len(locs), "; speakers:", sorted(set(l["who"] for l in lines)))

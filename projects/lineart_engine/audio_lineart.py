@@ -125,7 +125,9 @@ e = np.sqrt(np.convolve(voice ** 2, np.ones(int(0.12 * SR)) / int(0.12 * SR), 's
 act = (e > 0.02 * (e.max() + 1e-9) * 5).astype(np.float32)
 act = np.convolve(act, np.ones(int(0.5 * SR)) / int(0.5 * SR), 'same')               # hold the duck across short gaps, release over ~0.5 s
 act = fit(act, N)
-duck = 1.0 - 0.842 * np.clip(act * 1.6, 0, 1)                 # -16 dB under speech
+MUSCFG = json.load(open(f'{V}/episode.json')).get('music', {}) if os.path.exists(f'{V}/episode.json') else {}   # optional: {"bed_db": -26, "duck_db": 4}
+_dk = 1 - 10 ** (-MUSCFG.get('duck_db', 16) / 20)
+duck = 1.0 - _dk * np.clip(act * 1.6, 0, 1)                     # default -16 dB under speech; a quiet always-there bed uses a light duck
 sfxbus = np.zeros(N, dtype=np.float32)
 AMB_G, MUS_G, SFX_G = 0.08, 0.085, 0.14                           # ambience -6 dB, music -6 dB, sfx -8 dB vs the first version
 def soften(b):                                                    # gentle low-pass + 8 ms attack: no hard clicks
@@ -142,6 +144,9 @@ def tone_levels():
     return db(m) - db(vrms), db(sx) - db(vrms), db(a) - db(vrms), db(m), db(sx)
 mus_rel, sfx_rel, amb_rel, mus_dbfs, sfx_dbfs = tone_levels()
 # enforce: music peak >= 18 dB under the voice RMS, sfx peak >= 12 dB under it
+if 'bed_db' in MUSCFG:                                             # bed level = music RMS (while speaking) this many dB vs the voice RMS
+    _m = MUS_G * music * duck; _sp = act > 0.5; _mr = float(np.sqrt(np.mean(_m[_sp] ** 2))) if _sp.any() else float(np.sqrt(np.mean(_m ** 2)))
+    MUS_G *= 10 ** ((MUSCFG['bed_db'] - (db(_mr) - db(vrms))) / 20); mus_rel, sfx_rel, amb_rel, mus_dbfs, sfx_dbfs = tone_levels()
 if mus_rel > -18: MUS_G *= 10 ** ((-18 - mus_rel) / 20)
 if sfx_rel > -12: sfxbus *= 10 ** ((-12 - sfx_rel) / 20)
 mus_rel2, sfx_rel2, amb_rel2, mus_dbfs, sfx_dbfs = tone_levels()

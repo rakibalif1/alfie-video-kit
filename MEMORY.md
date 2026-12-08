@@ -184,3 +184,14 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - One still per scene is NOT enough: take 3 stills per scene (start, middle, end) and a contact sheet before the full render.
 - Do not send a video before the lint and 3-still sheet pass. Owner pays tokens for every re-do, so catch it once.
 - Open engine upgrades (do with Video B): seats under sitting people, bigger bus/lamp posts, birds/wind/rain, walking-backwards cause.
+
+## OWNER BRAND RULE: ALIF AND SAM (Dec 8 2026), applies to EVERY video
+- The owner's name is Alif. Alif is the author, and ALIF IS ALWAYS THE CURIOUS STUDENT on screen: the one who asks, guesses wrong, reacts. This builds the owner's personal brand.
+- SAM is the narrator AND the host/explainer (calm, kind, knows the rules). No separate faceless narrator: narration lines are Sam's (speaker A).
+- They call each other by name in the dialogue ("Sam, how do I...?" / "Good question, Alif."), several times per video, so the names feel natural.
+- Spoken spelling: "Alif" -> "Aleef" in voice text. Names chosen because they are easy to say for TTS.
+- Line-art engine mapping (lineart_engine): speaker A = cast key 'alif' (glasses, dark coat) shown as name "SAM"; speaker S = cast key 'sam' (beige coat, the student) shown as name "ALIF". Set in episode.json "speakers". (Cast keys are only drawing models; the displayed names are what count.)
+- Alif must show VARIED reactions (curious, thinking, happy, relieved, proud, laughing, confused), not only worried or shocked: at most one worried/shocked beat per scene.
+- Pronunciation: "UK" -> "you-kay", "UKVI" -> "you-kay vee eye", "GOV.UK" -> "gov dot you-kay" in voice text (Chatterbox misread "U K"). Always ASR-check lines with acronyms.
+- Background music: VERY quiet bed, never loud (owner complaint before). Target music about 26-30 dB under the voice, light duck only.
+- Backgrounds should be busy: more walkers, sitters, cyclists, small gags in every scene.
