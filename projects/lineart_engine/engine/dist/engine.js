@@ -2890,11 +2890,14 @@
     if (T2 === "card") {
       const size = b.size ?? 24;
       const lines2 = wrapText(b.text || "", b.wrap ?? Math.max(14, Math.floor((b.w ?? 300) / (size * 0.52))));
-      const subSize = b.subSize ?? size * 1.5;
       const hasSub = !!b.sub;
+      let subSize = b.subSize ?? size * 1.5;
+      if (hasSub) subSize = Math.min(subSize, Math.max(size, (W * 0.5 - 50) / (b.sub.length * 0.6)));
       const contentH = lines2.length * size * 1.22 + (hasSub ? subSize * 1.35 : 0);
       const markW = b.mark ? 44 : 0;
-      const w = b.w ?? Math.max(160, Math.min(560, Math.max(...lines2.map((l) => tw(l, size))) + 50, hasSub ? tw(b.sub, subSize) + 50 : 0)) + markW;
+      const fitW = Math.max(...lines2.map((l) => tw(l, size))) + 50, subW = hasSub ? tw(b.sub, subSize) + 50 : 0;
+      const w = Math.min(W - 60, Math.max(b.w ?? Math.max(160, Math.min(560, fitW)), subW, Math.min(560, fitW))) + markW;
+      ;
       const h = b.h ?? contentH + 34;
       paper(inner, w, h, seed, col);
       const cl = clipRev(inner, w, h);
@@ -2988,7 +2991,7 @@
         });
       }
     } else if (T2 === "stamp") {
-      const size = b.size ?? 34, w = (b.text || "STAMP").length * size * 0.56 + 36, h = size * 1.5;
+      const size = b.size ?? 34, w = (b.text || "STAMP").length * size * 0.7 + 36, h = size * 1.5;
       const c = b.color || "#c4574f";
       isText = false;
       if (b.round) {

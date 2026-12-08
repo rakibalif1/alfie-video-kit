@@ -177,14 +177,15 @@
     "text": "But"
    },
    "type": "stamp",
-   "x": 800,
+   "x": 600,
    "y": 120,
    "text": "CANNOT BE EXTENDED",
    "color": "#c4574f",
    "rot": -5,
    "until": {
     "line": 55
-   }
+   },
+   "size": 30
   },
   {
    "at": {
