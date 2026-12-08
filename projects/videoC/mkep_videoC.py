@@ -3,7 +3,7 @@ import re, json, sys
 sys.path.insert(0, "/home/user/alfie-video-kit/tools")
 from pron import say_text
 LET = {"N": "N", "A": "A", "S": "S", "SID": "X", "C": "C", "M": "M"}
-SAY = [("Alif", "Aleef"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot you-kay"), ("DWP", "D W P"), ("HMRC", "H M R C"),
+SAY = [("Alif", "Aleef"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot U K"), ("DWP", "D W P"), ("HMRC", "H M R C"),
        ("StepChange", "Step Change"), ("MoneyHelper", "Money Helper"), ("UNiDAYS", "Uni Days"), ("TOTUM", "Toe tum"), ("Railcard", "Rail card"), ("Sid", "Sid"), ("PCSO", "P C S O"),
        ("101", "one oh one"), ("999", "nine nine nine"), ("6am", "six a m"), ("9pm", "nine p m"), ("Gen Z", "Gen Zed"), ("P45", "P forty-five"), ("IAA", "I A A"), ("eVisa", "e-visa"), ("UKVI", "you-kay vee eye"), ("DBS", "D B S"), ("CV", "C V"), ("PhD", "P H D"), ("NI number", "N I number"), ("LinkedIn", "Linked In"), ("16-25", "sixteen to twenty-five"), ("2026", "twenty twenty-six"), ("Trap one", "Trap number one"), ("Trap two", "Trap number two"), ("Trap three", "Trap number three"), ("Trap four", "Trap number four"), ("Take two", "Take number two")]
 
