@@ -1,0 +1,281 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "phone",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 8
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 15
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 22
+  },
+  {
+   "kind": "cyclist",
+   "look": "student_a",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 12
+  },
+  {
+   "kind": "sitter",
+   "look": "student_b",
+   "x": 130,
+   "lane": "far"
+  }
+ ],
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 44
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 47
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 48
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 49
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Check"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 44
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "eVisa"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 47
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "honest"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 48
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 49
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "adviser"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 45,
+    "text": "eVisa"
+   },
+   "type": "card",
+   "text": "Check eVisa details",
+   "x": 740,
+   "y": 80,
+   "w": 300,
+   "until": {
+    "line": 46
+   }
+  },
+  {
+   "at": {
+    "line": 46,
+    "text": "share"
+   },
+   "type": "card",
+   "text": "Share code",
+   "sub": "New right to work check",
+   "x": 740,
+   "y": 90,
+   "w": 300,
+   "until": {
+    "line": 47
+   }
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "Three"
+   },
+   "type": "doc",
+   "title": "Contract",
+   "lines": [
+    [
+     "Start date",
+     "Honest"
+    ]
+   ],
+   "x": 740,
+   "y": 110,
+   "until": {
+    "line": 48
+   }
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "Never"
+   },
+   "type": "stamp",
+   "text": "NO BACKDATING",
+   "color": "#c4574f",
+   "x": 740,
+   "y": 210,
+   "until": {
+    "line": 48
+   }
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Up"
+   },
+   "type": "card",
+   "text": "20 hours a week",
+   "sub": "Keep the sponsored job",
+   "x": 750,
+   "y": 80,
+   "w": 300,
+   "until": "end"
+  }
+ ]
+}
