@@ -74,8 +74,8 @@ function w2Jungle(kind) {
     for (let i = 0; i < 7; i++) w2Taro(-5.2 + i * 0.55, -1.2 - (i % 3) * 0.5, 0.9 + (i % 2) * 0.2);
     for (let i = 0; i < 5; i++) { S3(0.28, 0x6a6a5a, -3.8 + i * 0.4, 0.15, -1.0, SCN, false).scale.set(1, 0.5, 1); }
     // the tree with the rifle leaning on it (hidden when dawn)
-    const tr = afTree(3.2, -5.2, 0.75, { cn: 5 });
-    if (!dawn) { const rf = w2Rifle(2.45, -4.55, 0.4); const gk = w2Gecko(rf, 0, 1.22, 0.04, 1.3); A3((t) => { gk.position.y = 1.22 + Math.sin(t * 2.2) * 0.003; }); }
+    const tr = afTree(2.9, -1.7, 0.75, { cn: 5 });
+    if (!dawn) { const rf = w2Rifle(2.15, -1.05, 3.14 + 0.9); rf.scale.setScalar(1.45); const gk = w2Gecko(rf, 0, 1.22, 0.04, 1.3); A3((t) => { gk.position.y = 1.22 + Math.sin(t * 2.2) * 0.003; }); }
     // thin white plane trail high in the sky (visible through a canopy gap)
     const tail = spr3(0xffffff, 0.55, 26, 0.35, 4, 21, -60, false); tail.material.rotation = 0.12; const tl2 = spr3(0xffffff, 0.35, 12, 0.3, -6, 21.9, -60, false); tl2.material.rotation = 0.12; A3((t) => { tail.position.x = -10 + t * 0.35; tl2.position.x = -22 + t * 0.35; });
     if (!dawn) { const sun = spr3(0xfff0b0, 0.25, 30, 22, 8, 12, -50, true); }
