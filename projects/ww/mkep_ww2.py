@@ -28,6 +28,7 @@ for ln in src.splitlines():
     if m and scene:
         who, emo, txt = m.groups()
         txt = re.sub(r"\s*\[[^\]]*\]", "", txt); txt = re.sub(r"\s*\((?:[A-Z]{1,2} ?F?\d|S\d|E |G |real |date:|CONFIRMED|DISPUTED|one source)[^)]*\)", "", txt).strip()
+        txt = re.sub(r"\s*\([^()]*\)\s*$", "", txt).strip()   # drop any trailing script note in (...) so it is never voiced
         if txt: lines.append({"who": who, "emotion": emo, "text": txt, "scene": scene})
 for d in lines: d["say"] = years(say_text(d["text"]))
 # voices: Chatterbox narrator = default; others clone a Kokoro reference (accents where Kokoro has one)

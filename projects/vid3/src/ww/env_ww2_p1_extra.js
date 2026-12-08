@@ -30,7 +30,7 @@
     for (const x of [-12, -7.5, -3, 3, 7.5, 12]) { Y3(0.55, 0.62, 9.4, 0x8a847a, x, 4.6, -4.5, SCN, false, 16); B3(1.5, 0.5, 1.5, 0x6a645a, x, 0.25, -4.5, SCN, false); B3(1.3, 0.4, 1.3, 0x6a645a, x, 9.2, -4.5, SCN, false); }
     for (const sx of [-1, 1]) for (let r = 0; r < 4; r++) { B3(7.5, 0.5 + r * 0.5, 0.9, 0x3a2a1c, sx * 8.3, 0.25 + r * 0.25, -1.6 - r * 0.95, SCN, false); for (let k = 0; k < 6; k++) { const col = [0x1c1c22, 0x26262c, 0x2a2420, 0x181820][(r + k) % 4]; seated(900 + r * 20 + k + (sx > 0 ? 100 : 0), sx * (5.0 + k * 1.15), 0.5 + r * 0.5, -1.4 - r * 0.95, -sx * 0.5, col); } }
     const dk = B3(2.4, 0.9, 1.0, 0x3a2a1c, 0, 0.45, -3.0, SCN, false); B3(2.6, 0.12, 1.2, 0x2a1c12, 0, 1.0, -3.0, SCN, false);
-    B3(4.8, 0.45, 2.4, 0x3a2a1c, 0, 0.22, 0.45, SCN, false); B3(1.0, 1.1, 0.5, 0x4a3420, 0, 1.0, 0.9, SCN, true).rotation.x = 0; B3(0.9, 0.05, 0.42, 0x5a4026, 0, 1.58, 0.9, SCN, false).rotation.x = 0.25; Y3(0.015, 0.015, 0.35, 0x1a1a1e, 0, 1.78, 0.95, SCN, false, 6); S3(0.04, 0x1a1a1e, 0, 1.97, 0.95, SCN, false);
+    B3(4.8, 0.04, 2.4, 0x3a2a1c, 0, 0.02, 0.45, SCN, false); B3(0.9, 0.95, 0.45, 0x4a3420, 0, 0.48, 0.9, SCN, true); B3(0.9, 0.05, 0.42, 0x5a4026, 0, 1.0, 0.9, SCN, false).rotation.x = 0.25; Y3(0.015, 0.015, 0.3, 0x1a1a1e, 0, 1.2, 0.95, SCN, false, 6); S3(0.04, 0x1a1a1e, 0, 1.36, 0.95, SCN, false);
     const wn = grad([[0, '#10142a'], [1, '#202848']]); for (const x of [-9.6, 0, 9.6]) win(x, 5.6, -5.0, 2.0, 3.8, wn);
     const lp = new THREE.PointLight(0xffc880, 1.2, 14); lp.position.set(0, 3.2, 1.8); SCN.add(lp); A3((t) => { lp.intensity = 1.15 + Math.sin(t * 2.2) * 0.04; });
     spot(0, 3.2, 0.8, 2.2, 6.4, 0.12); dustMotes(-5, 5, 0.6, 5, -1, 24);
