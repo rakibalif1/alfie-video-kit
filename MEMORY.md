@@ -195,3 +195,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Pronunciation: "UK" -> "you-kay", "UKVI" -> "you-kay vee eye", "GOV.UK" -> "gov dot you-kay" in voice text (Chatterbox misread "U K"). Always ASR-check lines with acronyms.
 - Background music: VERY quiet bed, never loud (owner complaint before). Target music about 26-30 dB under the voice, light duck only.
 - Backgrounds should be busy: more walkers, sitters, cyclists, small gags in every scene.
+
+## OWNER RULE: NO "NEXT VIDEO" AT THE END (Dec 8 2026), applies to EVERY video
+- NEVER end a video (voice, on-screen card, banner or description) by announcing what the next video will be. The owner drops ideas often, so a promise would be wrong.
+- Allowed at the end: a recap, a general "subscribe for more guides" line, the disclaimer. NOT allowed: "Next time: ...", "Next: ...", "Coming up...", "In the next video...".
+- In mkep_*.py leave the "next" field empty/absent and do not write a closing N/A line that names a topic. Add a check: grep the script and specs for "next time|next video|coming up|next:" before voicing (qa_lint W-rule to add).
+- Video B (UK student work hours) still contains the old ending "Next time: do students really not pay council tax?" and a "Next: students and council tax" banner; remove if re-rendered (owner has not asked yet).

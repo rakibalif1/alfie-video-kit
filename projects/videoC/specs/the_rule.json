@@ -1,0 +1,379 @@
+{
+ "location": "lecture_hall",
+ "tod": "day",
+ "crowd": "normal",
+ "gags": [
+  "sleeper_zzz",
+  "plant",
+  "clock"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "held": "folder",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.5,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 8.0,
+   "look": "student_c"
+  },
+  {
+   "kind": "walker",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 15.0,
+   "look": 19
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 22.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 30.0,
+   "look": 31
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 44,
+   "x": 880
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 9
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "you must"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 10
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 11
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 12
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 13
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "kept every"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 9,
+    "text": "rule"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "Since"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "three"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "induction"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "regular"
+   },
+   "who": "sam",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "Mine"
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "exact"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "date"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.2
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "evidence"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "payslips"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 12,
+    "offset": 0.6
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "Exactly"
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "kept"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 13,
+    "offset": 2.0
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.6
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 9
+   },
+   "type": "card",
+   "x": 720,
+   "y": 85,
+   "w": 330,
+   "text": "3 MONTHS",
+   "sub": "Working for the sponsor",
+   "until": {
+    "line": 10
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "July"
+   },
+   "type": "calendar",
+   "x": 780,
+   "y": 160,
+   "until": {
+    "line": 10
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "least"
+   },
+   "type": "strip",
+   "x": 760,
+   "y": 140,
+   "style": "timeline",
+   "items": [
+    "MONTH 1",
+    "MONTH 2",
+    "MONTH 3"
+   ],
+   "until": {
+    "line": 10
+   }
+  },
+  {
+   "at": {
+    "line": 10
+   },
+   "type": "card",
+   "x": 700,
+   "y": 90,
+   "w": 300,
+   "text": "INDUCTION",
+   "sub": "Then regular shifts",
+   "until": {
+    "line": 11
+   }
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "evidence"
+   },
+   "type": "card",
+   "x": 700,
+   "y": 90,
+   "w": 300,
+   "text": "START DATE",
+   "sub": "Evidence is checked",
+   "until": {
+    "line": 12
+   }
+  },
+  {
+   "at": {
+    "line": 12
+   },
+   "type": "list",
+   "x": 780,
+   "y": 110,
+   "size": 19,
+   "w": 300,
+   "items": [
+    {
+     "text": "Payslips",
+     "mark": "none",
+     "at": {
+      "line": 12,
+      "text": "payslips"
+     }
+    },
+    {
+     "text": "Rotas",
+     "mark": "none",
+     "at": {
+      "line": 12,
+      "text": "rotas"
+     }
+    }
+   ],
+   "until": {
+    "line": 13
+   }
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "kept"
+   },
+   "type": "card",
+   "x": 720,
+   "y": 90,
+   "w": 300,
+   "text": "EVERY RECORD",
+   "sub": "From day one",
+   "mark": "tick",
+   "markAt": {
+    "line": 13,
+    "text": "day"
+   },
+   "until": "end"
+  }
+ ]
+}

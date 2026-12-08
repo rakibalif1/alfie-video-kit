@@ -1,0 +1,332 @@
+{
+ "location": "campus_quad",
+ "tod": "day",
+ "crowd": "normal",
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "wind": true,
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 13.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 5.0
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 18.0,
+   "look": 17
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 24.0,
+   "look": 23
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 4
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "After graduating"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 6
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 7
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 8
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "not cheap"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 4,
+    "text": "arrived"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "arrived"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Graduate"
+   },
+   "who": "sam",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "sponsored"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "Yes"
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "switch"
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "easy"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 7,
+    "offset": 1.0
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "big"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "not"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "employer"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 4
+   },
+   "type": "card",
+   "x": 720,
+   "y": 85,
+   "w": 300,
+   "text": "STUDY",
+   "sub": "Student visa",
+   "until": {
+    "line": 4,
+    "text": "After"
+   }
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Graduate"
+   },
+   "type": "card",
+   "x": 720,
+   "y": 85,
+   "w": 300,
+   "text": "GRADUATE VISA",
+   "sub": "Then care work",
+   "until": {
+    "line": 5
+   }
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "sponsored"
+   },
+   "type": "card",
+   "x": 720,
+   "y": 90,
+   "w": 300,
+   "text": "A JOB OFFER",
+   "sub": "Sponsored job",
+   "mark": "tick",
+   "markAt": {
+    "line": 5,
+    "text": "job"
+   },
+   "until": {
+    "line": 6
+   }
+  },
+  {
+   "at": {
+    "line": 6
+   },
+   "type": "map",
+   "x": 760,
+   "y": 140,
+   "pins": [
+    {
+     "city": "London",
+     "label": "UK"
+    }
+   ],
+   "until": {
+    "line": 7
+   }
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "Health"
+   },
+   "type": "card",
+   "x": 720,
+   "y": 85,
+   "w": 320,
+   "text": "HEALTH AND CARE",
+   "sub": "Worker visa",
+   "until": {
+    "line": 7
+   }
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "big"
+   },
+   "type": "card",
+   "x": 720,
+   "y": 90,
+   "w": 300,
+   "text": "A big step",
+   "sub": "Not easy, not cheap",
+   "until": "end"
+  }
+ ]
+}

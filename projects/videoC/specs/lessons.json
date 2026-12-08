@@ -1,0 +1,322 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 10
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 18
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 27
+  },
+  {
+   "kind": "cyclist",
+   "look": "student_b",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 14
+  },
+  {
+   "kind": "sitter",
+   "look": "student_a",
+   "x": 130,
+   "lane": "far"
+  }
+ ],
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 50
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 51
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 52
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 53
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 54
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 55
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 56
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 50
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "patient"
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 51
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 52
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 52
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 53
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 54
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "waiting"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.4
+  },
+  {
+   "at": {
+    "line": 55
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.4
+  },
+  {
+   "at": {
+    "line": 56
+   },
+   "who": "alif",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "subscribe"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 50,
+    "text": "patient"
+   },
+   "type": "card",
+   "text": "Patience",
+   "sub": "A wait is not a refusal",
+   "x": 740,
+   "y": 80,
+   "w": 300,
+   "until": {
+    "line": 51
+   }
+  },
+  {
+   "at": {
+    "line": 51
+   },
+   "type": "card",
+   "text": "Evidence",
+   "sub": "Keep it organised",
+   "x": 740,
+   "y": 80,
+   "w": 300,
+   "until": {
+    "line": 52
+   }
+  },
+  {
+   "at": {
+    "line": 52
+   },
+   "type": "card",
+   "text": "Honesty",
+   "sub": "Dates and paperwork",
+   "x": 740,
+   "y": 80,
+   "w": 300,
+   "until": {
+    "line": 53
+   }
+  },
+  {
+   "at": {
+    "line": 53
+   },
+   "type": "card",
+   "text": "Stay put",
+   "sub": "No travel while pending",
+   "x": 740,
+   "y": 80,
+   "w": 300,
+   "until": {
+    "line": 54
+   }
+  },
+  {
+   "at": {
+    "line": 54
+   },
+   "type": "card",
+   "text": "Get advice",
+   "sub": "Before big decisions",
+   "x": 740,
+   "y": 80,
+   "w": 300,
+   "until": {
+    "line": 55
+   }
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "But"
+   },
+   "type": "strip",
+   "style": "timeline",
+   "items": [
+    "Patience",
+    "Evidence",
+    "Honesty",
+    "Stay put",
+    "Advice"
+   ],
+   "x": 480,
+   "y": 200,
+   "until": {
+    "line": 56
+   }
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "This"
+   },
+   "type": "card",
+   "text": "General information, not legal advice",
+   "x": 480,
+   "y": 90,
+   "w": 420,
+   "until": "end"
+  }
+ ]
+}
