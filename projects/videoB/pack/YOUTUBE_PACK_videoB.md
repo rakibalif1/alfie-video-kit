@@ -1,6 +1,6 @@
 # Video B pack: Student Visa Work Hours and Part-Time Jobs in the UK
 
-File: uk_student_work_hours_part_time_jobs_lineart_ink_chatterbox.mp4 (6:48, 1920x1080, -14 LUFS)   Captions: uk_student_work_hours_part_time_jobs_lineart_chatterbox.srt   Thumbnails: see concepts below
+File: uk_student_work_hours_part_time_jobs_lineart_ink_chatterbox.mp4 (7:01, 1920x1080, -14 LUFS)   Captions: uk_student_work_hours_part_time_jobs_lineart_chatterbox.srt   Thumbnails: see concepts below
 
 ## 5 titles
 1. Alif Was Offered 35 Hours a Week. The Student Visa Says No.
@@ -17,17 +17,17 @@ Then the bigger question: how to find a job that helps your career. Careers serv
 
 CHAPTERS
 00:00 The 35-hour job offer
-00:30 The 20-hour limit
-01:04 Holidays and banned jobs
-01:43 Share code and right to work
-02:08 Minimum wage 2026
-02:45 Your first payslip
-03:13 The real prize: your career
-03:37 Placements, internships, volunteering
-04:17 The UK-style CV
-04:50 Graduate visa window
-05:32 Job scams and fake fees
-06:08 Recap
+00:35 The 20-hour limit
+01:10 Holidays and banned jobs
+01:49 Share code and right to work
+02:14 Minimum wage 2026
+02:51 Your first payslip
+03:20 The real prize: your career
+03:45 Placements, internships, volunteering
+04:26 The UK-style CV
+05:00 Graduate visa window
+05:42 Job scams and fake fees
+06:19 Recap
 
 Free help: your university's international advice team and careers service, UKCISA, Citizens Advice. Report scam emails to report@phishing.gov.uk; forward scam texts to 7726.
 
