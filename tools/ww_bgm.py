@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""WW1 background music + SFX, all synthesised (numpy + soundfile, no samples, deterministic).
+"""WW1/WW2 background music + SFX, all synthesised (numpy + soundfile, no samples, deterministic).
 Usage (python: /tmp/alfie-test/venv/bin/python):
   ww_bgm.py music [out.wav]     # whole-video music from scenes_i.json + moods_bgm.json -> assets/bgm.wav
   ww_bgm.py sfx   [out.wav]     # sfx bed from sfx_ww.json [[type, sec, vol(, dur)]] -> assets/sfx_bed.wav
   ww_bgm.py preview [out.mp3]   # 60 s, 10 s of each mood -> assets/bgm_preview.mp3
   ww_bgm.py cues                # (re)write moods_bgm.json and sfx_ww.json from the scene list
+Per-video plan files in $WWV (all optional; WW1 values are the built-in fallback):
+  moods_ww.json   {scene: mood}   mood = march tension sad hope bright anthem none (none = no music in that scene); keys starting with _ are comments
+  sfx_scenes.json [{"type":..,"scene":..,"at":sec | "end-N","vol":..,"dur":sec | "scene" | "scene-N" | "scene+N","round":true}]  scene-anchored sfx
+  sfx_extra.json  [[type, t, vol(, dur)], ...]  absolute-time effect cues (entrances etc.)
 Moods: march tension sad hope bright anthem. Each is a 4/8-bar loop at a fixed tempo; loops continue across scenes of the same mood,
 2 s crossfade between different moods."""
 import json, os, subprocess, sys, re
@@ -247,6 +251,7 @@ def render_music(scenes, moods, dur, xf=2.0):
         else: runs.append([m, t0, t1])
     out = np.zeros(int(dur * SR) + 1)
     for k, (m, t0, t1) in enumerate(runs):
+        if m == 'none': continue   # silent scene (e.g. the Holocaust scene): ambience only
         a = max(0, t0 - (xf / 2 if k else 0)); z = min(dur, t1 + (xf / 2 if k < len(runs) - 1 else 0)); n = int((z - a) * SR)
         y = tile(m, n); g = np.ones(n); nx = int(xf * SR)
         if k: g[:nx] *= np.sin(np.linspace(0, np.pi / 2, nx)) ** 1
@@ -384,6 +389,57 @@ MOODS = {'hook': 'tension', 'empires': 'march', 'spark': 'march', 'stuck': 'tens
          'boats': 'bright', 'carriers': 'sad', 'turning': 'tension', 'turning_quay': 'march', 'eleven': 'sad', 'eleven_bells': 'hope', 'kept': 'sad', 'taranto': 'sad', 'cost': 'sad', 'payoff': 'anthem', 'outro': 'anthem'}
 
 
+WW1_SFX_SCENES = [   # the WW1 harbour/telegraph/clock/bells/rain cues, scene-anchored (reproduces the pre-generalisation output exactly)
+    {'type': 'waves_harbour', 'scene': 'india_quay', 'at': 0, 'vol': 0.55, 'dur': 'scene', 'round': True}, {'type': 'gulls', 'scene': 'india_quay', 'at': 2.0, 'vol': 0.5}, {'type': 'gulls', 'scene': 'india_quay', 'at': 14.0, 'vol': 0.4},
+    {'type': 'waves_harbour', 'scene': 'turning_quay', 'at': 0, 'vol': 0.55, 'dur': 'scene', 'round': True}, {'type': 'gulls', 'scene': 'turning_quay', 'at': 2.0, 'vol': 0.5}, {'type': 'gulls', 'scene': 'turning_quay', 'at': 14.0, 'vol': 0.4},
+    {'type': 'ship_horn', 'scene': 'india_quay', 'at': 5.0, 'vol': 0.5}, {'type': 'ship_horn', 'scene': 'boats', 'at': 1.0, 'vol': 0.45},
+    {'type': 'telegraph_morse', 'scene': 'turning', 'at': 1.0, 'vol': 0.5, 'dur': 'scene-2', 'round': True},
+    {'type': 'clock_tick', 'scene': 'eleven', 'at': 1.0, 'vol': 0.6, 'dur': 'scene-1', 'round': True},
+    {'type': 'church_bells', 'scene': 'eleven_bells', 'at': -1.6, 'vol': 0.7, 'dur': 'scene+2.1', 'round': True},   # bells start 1.6 s BEFORE the cut to the city (J-cut)
+    {'type': 'crowd_cheer', 'scene': 'eleven_bells', 'at': 1.5, 'vol': 0.35, 'dur': 6.0},
+    {'type': 'rain_tent', 'scene': 'taranto', 'at': 0, 'vol': 0.5, 'dur': 'scene', 'round': True}]
+WW1_EXTRA = '/home/user/ww1-fix/review/2_entrances_sfx.json'
+
+
+def _num(x, a, z):
+    """'end-3' -> z-3 ; number -> a+number"""
+    if isinstance(x, str):
+        m = re.match(r'end([+-][\d.]+)?$', x); return z + (float(m.group(1)) if m and m.group(1) else 0)
+    return a + x
+
+
+def _dur(d, a, z):
+    if d is None: return None
+    if isinstance(d, str):
+        m = re.match(r'scene([+-][\d.]+)?$', d); return (z - a) + (float(m.group(1)) if m and m.group(1) else 0)
+    return d
+
+
+def scene_sfx(T):
+    f = f'{V}/sfx_scenes.json'
+    if os.path.exists(f): tpl = json.load(open(f)); tpl = tpl.get('cues', tpl) if isinstance(tpl, dict) else tpl
+    elif os.path.basename(V.rstrip('/')) == 'ww1video': tpl = WW1_SFX_SCENES
+    else: tpl = []; print('WARN no sfx_scenes.json in', V)
+    cues = []
+    for c in tpl:
+        if not isinstance(c, dict): continue
+        if c['scene'] not in T: print('WARN sfx scene not found:', c['scene']); continue
+        if c['type'] not in SFX: print('WARN unknown sfx type:', c['type']); continue
+        a, z = T[c['scene']]; t = _num(c.get('at', 0), a, z); d = _dur(c.get('dur'), a, z)
+        if c.get('round'): t = round(t, 2); d = None if d is None else round(d, 2)
+        cues.append([c['type'], t, c.get('vol', 0.5)] + ([d] if d is not None else []))
+    return cues
+
+
+def load_moods():
+    f = f'{V}/moods_ww.json'
+    if os.path.exists(f): m = {k: v for k, v in json.load(open(f)).items() if not k.startswith('_')}
+    else: m = dict(MOODS)
+    bad = [k for k, v in m.items() if v not in LOOPS and v != 'none']
+    if bad: sys.exit(f'unknown mood in {f}: {bad}')
+    return m
+
+
 MONTH = r'(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Apr|Aug|Sept|Sep|Oct|Nov|Dec)\b'
 YEAR = r'\b1[89]\d\d\b'
 
@@ -434,16 +490,12 @@ def map_cues(T):
 
 def write_cues():
     sc = json.load(open(f'{V}/scenes_i.json'))['SC']; T = {k: (v['t0'], v['t1']) for k, v in sc.items()}
-    json.dump(MOODS, open(f'{V}/moods_bgm.json', 'w'), indent=1)
-    cues = date_cues(T) + map_cues(T)
-    for s in ('india_quay', 'turning_quay'):
-        a, z = T[s]; cues += [['waves_harbour', a, 0.55, round(z - a, 2)], ['gulls', a + 2.0, 0.5], ['gulls', a + 14.0, 0.4]]
-    cues += [['ship_horn', T['india_quay'][0] + 5.0, 0.5], ['ship_horn', T['boats'][0] + 1.0, 0.45]]
-    a, z = T['turning']; cues += [['telegraph_morse', a + 1.0, 0.5, round(z - a - 2, 2)]]
-    a, z = T['eleven']; cues += [['clock_tick', a + 1.0, 0.6, round(z - a - 1, 2)]]
-    a, z = T['eleven_bells']; cues += [['church_bells', round(a - 1.6, 2), 0.7, round(z - a + 2.1, 2)], ['crowd_cheer', a + 1.5, 0.35, 6.0]]   # bells start 1.6 s BEFORE the cut to the city (J-cut)
-    a, z = T['taranto']; cues += [['rain_tent', a, 0.5, round(z - a, 2)]]
-    for ef in (f'{V}/sfx_extra.json', '/home/user/ww1-fix/review/2_entrances_sfx.json'):   # entrance effects written by the entrances task: [[type, t, vol(, dur)], ...]
+    mo = load_moods(); json.dump(mo, open(f'{V}/moods_bgm.json', 'w'), indent=1)
+    miss = [k for k in T if k not in mo]
+    if miss: print('WARN scenes without a mood (default tension):', miss)
+    cues = date_cues(T) + map_cues(T) + scene_sfx(T)
+    cands = [f'{V}/sfx_extra.json'] + ([WW1_EXTRA] if os.path.basename(V.rstrip('/')) == 'ww1video' else [])
+    for ef in cands:   # entrance effects written by the entrances task: [[type, t, vol(, dur)], ...]
         if os.path.exists(ef):
             ex = json.load(open(ef)); ex = ex.get('cues', ex) if isinstance(ex, dict) else ex
             cues += [c for c in ex if c[0] in SFX]; print('extra cues from', ef, len(ex)); break
