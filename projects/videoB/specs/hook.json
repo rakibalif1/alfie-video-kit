@@ -1,10 +1,11 @@
 {
  "location": "bus_stop",
  "tod": "day",
- "crowd": "light",
+ "crowd": "normal",
  "gags": [
   "pigeon",
-  "bus"
+  "bus",
+  "timetable"
  ],
  "cast": [
   {
@@ -36,19 +37,50 @@
  "extras": [
   {
    "kind": "walker",
-   "look": "student_a",
    "lane": "far",
    "from": -60,
    "to": 1000,
-   "at": 1.0
+   "at": 1.0,
+   "look": "student_a"
   },
   {
    "kind": "walker",
-   "look": "student_b",
    "lane": "far",
    "from": 1000,
    "to": -60,
-   "at": 6.0
+   "at": 6.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 12.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 9.0
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 17.0,
+   "look": 17
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 22,
+   "x": 880,
+   "held": "phone"
   }
  ],
  "camera": [
@@ -160,6 +192,59 @@
    },
    "who": "alif",
    "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Wait"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "By the end",
+    "offset": 2.0
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "career"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "find out"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "Thirty-five"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.5
   }
  ],
  "beats": [
@@ -208,7 +293,7 @@
    "x": 780,
    "y": 90,
    "text": "THE LIMIT = ?",
-   "sub": "Sam does not know it",
+   "sub": "Alif does not know it",
    "w": 330,
    "shake": true,
    "until": {

@@ -1,10 +1,11 @@
 {
  "location": "campus_quad",
  "tod": "day",
- "crowd": "light",
+ "crowd": "normal",
  "gags": [
   "squirrel",
-  "pigeons"
+  "pigeons",
+  "frisbee"
  ],
  "cast": [
   {
@@ -20,11 +21,11 @@
  "extras": [
   {
    "kind": "walker",
-   "look": "student_c",
    "lane": "far",
    "from": -60,
    "to": 1000,
-   "at": 1.0
+   "at": 1.0,
+   "look": "student_c"
   },
   {
    "kind": "cyclist",
@@ -32,6 +33,29 @@
    "from": 1000,
    "to": -60,
    "at": 7.0
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 13.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 19.0,
+   "look": 31
+  },
+  {
+   "kind": "chat",
+   "lane": "far",
+   "at": 0,
+   "look": 41,
+   "x": 880
   }
  ],
  "camera": [
@@ -129,15 +153,6 @@
   },
   {
    "at": {
-    "line": 10,
-    "text": "How many"
-   },
-   "who": "sam",
-   "expr": "worried",
-   "dur": 2.0
-  },
-  {
-   "at": {
     "line": 11,
     "text": "Below"
    },
@@ -151,6 +166,50 @@
    },
    "who": "alif",
    "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "In term"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "seven days"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 10
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "Below"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "No work"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
   }
  ],
  "beats": [

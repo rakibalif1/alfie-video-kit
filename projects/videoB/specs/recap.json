@@ -2,7 +2,7 @@
  "location": "campus_quad",
  "tod": "golden",
  "weather": "clear",
- "crowd": "light",
+ "crowd": "normal",
  "cast": [
   {
    "key": "sam",
@@ -22,14 +22,36 @@
    "lane": "far",
    "from": -60,
    "to": 1000,
-   "at": 3.0
+   "at": 3
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 14
   },
   {
    "kind": "cyclist",
    "lane": "mid",
    "from": 1000,
    "to": -60,
-   "at": 10.0
+   "at": 10
+  },
+  {
+   "kind": "sitter",
+   "look": "student_a",
+   "x": 130,
+   "lane": "far"
   }
  ],
  "gags": [
@@ -128,11 +150,29 @@
   },
   {
    "at": {
+    "line": 64,
+    "text": "Recap"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
     "line": 65,
     "text": "payslip"
    },
    "who": "alif",
    "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 65,
+    "text": "payslip"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
   },
   {
    "at": {
@@ -144,11 +184,29 @@
   },
   {
    "at": {
+    "line": 66,
+    "text": "careers"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
     "line": 67,
     "text": "change"
    },
    "who": "alif",
    "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 67,
+    "text": "always"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
   },
   {
    "at": {

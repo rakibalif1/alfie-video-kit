@@ -1,9 +1,11 @@
 {
  "location": "lecture_hall",
  "tod": "day",
- "crowd": "light",
+ "crowd": "normal",
  "gags": [
-  "clock"
+  "clock",
+  "sleeper_zzz",
+  "pigeon"
  ],
  "cast": [
   {
@@ -111,6 +113,24 @@
   },
   {
    "at": {
+    "line": 40,
+    "text": "Three"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "half"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
     "line": 42
    },
    "who": "sam",
@@ -127,11 +147,29 @@
   },
   {
    "at": {
+    "line": 43,
+    "text": "Otherwise"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
     "line": 44,
     "text": "check"
    },
    "who": "alif",
    "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "Third"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
   },
   {
    "at": {
@@ -147,6 +185,14 @@
    },
    "who": "alif",
    "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
   }
  ],
  "beats": [
@@ -279,6 +325,44 @@
    "text": "ASK ADVICE TEAM",
    "color": "#c4574f",
    "until": "end"
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 6
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 12
+  },
+  {
+   "kind": "stander",
+   "look": "student_a",
+   "x": 110,
+   "lane": "far"
+  },
+  {
+   "kind": "chat",
+   "look": "student_b",
+   "x": 900,
+   "lane": "far"
   }
  ]
 }

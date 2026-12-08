@@ -2,7 +2,7 @@
  "location": "campus_quad",
  "tod": "golden",
  "weather": "clear",
- "crowd": "light",
+ "crowd": "normal",
  "cast": [
   {
    "key": "sam",
@@ -21,7 +21,7 @@
    "lane": "far",
    "from": -60,
    "to": 1000,
-   "at": 1.0
+   "at": 1
   },
   {
    "kind": "walker",
@@ -29,7 +29,28 @@
    "lane": "mid",
    "from": 1000,
    "to": -60,
-   "at": 9.0
+   "at": 5
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 10
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "sitter",
+   "look": "student_b",
+   "x": 130,
+   "lane": "far"
   }
  ],
  "gags": [
@@ -102,6 +123,15 @@
   },
   {
    "at": {
+    "line": 52,
+    "text": "Now"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.5
+  },
+  {
+   "at": {
     "line": 53,
     "text": "PhD"
    },
@@ -110,11 +140,29 @@
   },
   {
    "at": {
+    "line": 53,
+    "text": "PhD"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.6
+  },
+  {
+   "at": {
     "line": 54,
     "text": "cannot"
    },
    "who": "alif",
    "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "can"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
   },
   {
    "at": {
@@ -131,6 +179,24 @@
    },
    "who": "alif",
    "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Build"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "switch"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2
   }
  ],
  "beats": [
