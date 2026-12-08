@@ -5,7 +5,7 @@ Render pages mix  vo*1.0 + music*0.5  (render3d_scene.js), so the bed is built 2
 Tune with env: MUS (music gain, default 0.5 = -6 dB vs the Dec 1 mix) AMB (0.5) SFX (1.0) THR (sidechain threshold 0.02) RATIO (9)."""
 import os, subprocess, sys, json
 import numpy as np, soundfile as sf
-V = '/home/user/ww1video'; A = V + '/assets'; HERE = os.path.dirname(os.path.abspath(__file__))
+V = os.environ.get('WWV', '/home/user/ww1video'); A = V + '/assets'; HERE = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable
 if '--regen' in sys.argv or not os.path.exists(A + '/bgm.wav'):
     subprocess.run([PY, HERE + '/ww_bgm.py', 'cues'], check=True); subprocess.run([PY, HERE + '/ww_bgm.py', 'music'], check=True); subprocess.run([PY, HERE + '/ww_bgm.py', 'sfx'], check=True)
