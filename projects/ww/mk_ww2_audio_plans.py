@@ -51,6 +51,7 @@ for n in sc:
     for k, v in (first(AMB, n)[0] if first(AMB, n) else {}).items(): amb[k][n] = v
     for t in (first(SFXR, n)[0] if first(SFXR, n) else []):
         sfx.append(dict(type=t[0], scene=n, at=t[1], vol=t[2], **({'dur': t[3]} if len(t) > 3 else {})))
+moods['outro'] = 'tension'; intro['outro'] = 0   # auto-added end-card scene (not in episode.json)
 layers = ['drone', 'wind', 'rain', 'crickets', 'frogs', 'fire', 'heart', 'knock', 'birds']
 cues = {k: dict(intro=0, outro=(0.3 if (N == '2' and k == 'birds') else 0), **amb.get(k, {})) for k in layers}
 extra = []
