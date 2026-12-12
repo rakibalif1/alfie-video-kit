@@ -32,7 +32,7 @@
     },
     {
      "at": {
-      "line": 63,
+      "line": 62,
       "text": "Thanks"
      },
      "x": 600
@@ -57,8 +57,8 @@
     },
     {
      "at": {
-      "line": 62,
-      "text": "regulated"
+      "line": 61,
+      "text": "guides"
      },
      "x": 780
     }
@@ -136,7 +136,35 @@
   {
    "at": {
     "line": 57,
-    "text": "Paperwork"
+    "text": "Quick"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut",
+   "punch": 0.16
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Time"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Apply"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Prove"
    },
    "shot": "medium",
    "on": "alif",
@@ -146,7 +174,25 @@
    "at": {
     "line": 58
    },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "Long"
+   },
    "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "Don't"
+   },
+   "shot": "single",
    "on": "alif",
    "move": "push"
   },
@@ -155,7 +201,7 @@
     "line": 58,
     "text": "eVisa"
    },
-   "shot": "medium",
+   "shot": "close",
    "on": "sam",
    "move": "cut"
   },
@@ -178,18 +224,9 @@
   },
   {
    "at": {
-    "line": 60,
-    "text": "stop"
-   },
-   "shot": "wide",
-   "on": "sam",
-   "move": "pull"
-  },
-  {
-   "at": {
     "line": 61
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -198,70 +235,27 @@
     "line": 61,
     "text": "UK"
    },
-   "shot": "wide",
-   "on": "alif",
-   "move": "pull"
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
   },
   {
    "at": {
     "line": 62
    },
-   "shot": "medium",
-   "on": "alif",
-   "move": "cut"
-  },
-  {
-   "at": {
-    "line": 62,
-    "text": "regulated"
-   },
-   "shot": "single",
-   "on": "alif",
-   "move": "push"
-  },
-  {
-   "at": {
-    "line": 63
-   },
-   "shot": "medium",
+   "shot": "close",
    "on": "sam",
    "move": "cut"
   },
   {
    "at": {
-    "line": 63,
-    "text": "noodles"
-   },
-   "shot": "wide",
-   "on": "sam",
-   "move": "pull"
-  },
-  {
-   "at": {
-    "line": 57,
-    "text": "Quick"
-   },
-   "punch": 0.16,
-   "on": "alif",
-   "shot": "medium"
-  },
-  {
-   "at": {
     "line": 62,
-    "text": "regulated"
-   },
-   "punch": 0.2,
-   "on": "alif",
-   "shot": "medium"
-  },
-  {
-   "at": {
-    "line": 63,
     "text": "noodles"
    },
-   "punch": 0.2,
+   "shot": "medium",
    "on": "alif",
-   "shot": "medium"
+   "move": "cut",
+   "punch": 0.2
   }
  ],
  "acts": [
@@ -358,16 +352,16 @@
   },
   {
    "at": {
-    "line": 62,
-    "text": "GOV.UK"
+    "line": 61,
+    "text": "guides"
    },
    "who": "alif",
    "gesture": "nod"
   },
   {
    "at": {
-    "line": 62,
-    "text": "adviser"
+    "line": 61,
+    "text": "guides"
    },
    "who": "sam",
    "expr": "calm",
@@ -375,7 +369,7 @@
   },
   {
    "at": {
-    "line": 63
+    "line": 62
    },
    "who": "sam",
    "expr": "happy",
@@ -383,7 +377,7 @@
   },
   {
    "at": {
-    "line": 63,
+    "line": 62,
     "text": "noodles"
    },
    "who": "alif",
@@ -423,7 +417,7 @@
   },
   {
    "at": {
-    "line": 63,
+    "line": 62,
     "text": "Now"
    },
    "who": "sam",
@@ -463,15 +457,15 @@
   },
   {
    "at": {
-    "line": 62,
-    "text": "legal"
+    "line": 61,
+    "text": "guides"
    },
    "who": "sam",
    "gesture": "think"
   },
   {
    "at": {
-    "line": 63,
+    "line": 62,
     "text": "noodles"
    },
    "who": "sam",
@@ -513,10 +507,11 @@
    },
    "type": "strip",
    "style": "flow",
-   "x": 572,
+   "x": 450,
    "y": 82,
    "until": {
-    "line": 59
+    "line": 58,
+    "text": "Don't"
    },
    "items": [
     {
@@ -569,34 +564,9 @@
      }
     }
    ],
-   "size": 12,
-   "bw": 72,
+   "size": 15,
+   "bw": 84,
    "pin": true
-  },
-  {
-   "at": {
-    "line": 61,
-    "text": "subscribe"
-   },
-   "type": "banner",
-   "text": "Subscribe for more guides",
-   "x": 480,
-   "y": 80,
-   "until": {
-    "line": 62
-   }
-  },
-  {
-   "at": {
-    "line": 62,
-    "text": "general"
-   },
-   "type": "card",
-   "text": "General information, not legal advice",
-   "x": 480,
-   "y": 90,
-   "w": 420,
-   "until": "end"
   },
   {
    "at": {
@@ -611,7 +581,23 @@
    "y2": 290,
    "dur": 0.6,
    "arc": 120
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "Don't"
+   },
+   "type": "card",
+   "text": "General information, not legal advice.",
+   "sub": "Check GOV.UK or an IAA-registered adviser.",
+   "x": 480,
+   "y": 90,
+   "w": 440,
+   "until": {
+    "line": 59
+   }
   }
  ],
- "pace": "fast"
+ "pace": "fast",
+ "badge": false
 }

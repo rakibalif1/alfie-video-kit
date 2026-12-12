@@ -128,15 +128,16 @@
     "line": 50,
     "text": "Sam"
    },
-   "punch": 0.2,
+   "shot": "medium",
    "on": "alif",
-   "shot": "medium"
+   "move": "cut",
+   "punch": 0.2
   },
   {
    "at": {
     "line": 51
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "sam",
    "move": "cut"
   },
@@ -145,17 +146,27 @@
     "line": 51,
     "text": "spat"
    },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut",
    "freeze": 0.7,
    "caption": "THE LAPTOP?!",
+   "scratch": true
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "Sorry"
+   },
+   "shot": "close",
    "on": "sam",
-   "scratch": true,
-   "shot": "medium"
+   "move": "cut"
   },
   {
    "at": {
     "line": 52
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -164,9 +175,18 @@
     "line": 52,
     "text": "Deep"
    },
-   "shot": "single",
+   "shot": "close",
    "on": "alif",
    "move": "push"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Read"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
   },
   {
    "at": {
@@ -181,15 +201,16 @@
     "line": 53,
     "text": "shaking"
    },
-   "punch": 0.16,
+   "shot": "medium",
    "on": "alif",
-   "shot": "medium"
+   "move": "cut",
+   "punch": 0.16
   },
   {
    "at": {
     "line": 54
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -198,13 +219,31 @@
     "line": 54,
     "text": "whichever"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "you'll"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
   },
   {
    "at": {
     "line": 55
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "Today"
    },
    "shot": "single",
    "on": "alif",
@@ -213,10 +252,19 @@
   {
    "at": {
     "line": 55,
+    "text": "eVisa"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 55,
     "text": "Check"
    },
-   "shot": "medium",
-   "on": "sam",
+   "shot": "single",
+   "on": "alif",
    "move": "cut"
   },
   {
@@ -232,18 +280,10 @@
     "line": 56,
     "text": "Mum"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "alif",
-   "move": "pull"
-  },
-  {
-   "at": {
-    "line": 56,
-    "text": "Mum"
-   },
-   "punch": 0.2,
-   "on": "alif",
-   "shot": "medium"
+   "move": "cut",
+   "punch": 0.2
   }
  ],
  "acts": [
@@ -511,23 +551,6 @@
     "line": 50,
     "text": "came"
    },
-   "type": "number",
-   "prefix": "Refreshes: ",
-   "from": 2380,
-   "to": 9999,
-   "comma": true,
-   "x": 660,
-   "y": 76,
-   "until": {
-    "line": 51
-   },
-   "size": 26
-  },
-  {
-   "at": {
-    "line": 50,
-    "text": "came"
-   },
    "type": "letter",
    "head": "Decision on your application",
    "lines": [
@@ -535,14 +558,13 @@
     "Next: read this email",
     "Check every detail"
    ],
-   "x": 360,
-   "y": 95,
+   "x": 230,
+   "y": 110,
    "until": {
     "line": 52
    },
    "w": 320,
-   "h": 150,
-   "pin": true
+   "h": 150
   },
   {
    "at": {
@@ -577,7 +599,7 @@
    },
    "type": "list",
    "title": "Check every detail",
-   "x": 760,
+   "x": 230,
    "y": 100,
    "w": 300,
    "size": 17,
@@ -624,5 +646,6 @@
    "arc": 110
   }
  ],
- "pace": "fast"
+ "pace": "fast",
+ "badge": false
 }

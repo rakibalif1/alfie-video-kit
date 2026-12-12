@@ -33,3 +33,28 @@ render: running
 render: frame 480 / 905 100s scenes done: 9
 render: running 
 render: frame 840 / 905 169s scenes done: 9
+audio: (re)started 18:35
+audio: running 
+render: (re)started 18:37
+render:  scenes done: 0
+render: running 
+render: frame 240 / 1018 50s scenes done: 0
+render: running 
+render: frame 480 / 1018 99s scenes done: 0
+render: running 
+render: frame 840 / 1018 165s scenes done: 0
+render: running 
+render: frame 600 / 940 201s scenes done: 2
+render: running 
+render: frame 0 / 742 0s scenes done: 3
+render: running 
+render: frame 0 / 713 0s scenes done: 4
+render: running 
+render: frame 240 / 713 65s scenes done: 4
+render: running 
+render: frame 360 / 713 115s scenes done: 6
+render: running 
+render: frame 480 / 713 152s scenes done: 6
+render: running 
+render: frame 480 / 599 141s scenes done: 8
+DONE: /home/user/videoD/out/applied_for_a_uk_visa_what_happens_next_lineart_ink_chatterbox.mp4 18:48

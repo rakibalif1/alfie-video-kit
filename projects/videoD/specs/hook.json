@@ -1,6 +1,6 @@
 {
  "location": "bedroom_laptop",
- "tod": "night",
+ "tod": "golden",
  "crowd": "normal",
  "gags": [
   "sock_lamp",
@@ -13,12 +13,6 @@
    "x": 330,
    "held": "phone",
    "rest": "hold",
-   "enter": {
-    "from": "left",
-    "at": {
-     "line": 0
-    }
-   },
    "moves": [
     {
      "at": {
@@ -119,16 +113,16 @@
    "at": {
     "line": 0
    },
-   "shot": "wide",
+   "shot": "close",
    "on": "sam",
-   "move": "pull"
+   "move": "push"
   },
   {
    "at": {
     "line": 0,
     "text": "lost"
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "sam",
    "move": "push",
    "punch": true
@@ -137,7 +131,7 @@
    "at": {
     "line": 1
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut",
    "whip": true
@@ -155,7 +149,7 @@
    "at": {
     "line": 2
    },
-   "shot": "single",
+   "shot": "close",
    "on": "sam",
    "move": "cut"
   },
@@ -163,9 +157,9 @@
    "at": {
     "line": 3
    },
-   "shot": "wide",
+   "shot": "single",
    "on": "alif",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
@@ -181,16 +175,25 @@
    "at": {
     "line": 4
    },
-   "shot": "wide",
+   "shot": "ots",
    "on": "alif",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
     "line": 4,
     "text": "stay"
    },
-   "shot": "medium",
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "never"
+   },
+   "shot": "close",
    "on": "alif",
    "move": "push"
   },
@@ -200,13 +203,13 @@
    },
    "shot": "close",
    "on": "sam",
-   "move": "push"
+   "move": "cut"
   },
   {
    "at": {
     "line": 6
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -215,9 +218,9 @@
     "line": 6,
     "text": "crime"
    },
-   "shot": "wide",
+   "shot": "close",
    "on": "sam",
-   "move": "pull",
+   "move": "push",
    "punch": true
   }
  ],
@@ -476,20 +479,6 @@
    "at": {
     "line": 0
    },
-   "type": "card",
-   "x": 600,
-   "y": 62,
-   "text": "Applied? What happens next?",
-   "w": 300,
-   "until": {
-    "line": 1,
-    "text": "Quiet"
-   }
-  },
-  {
-   "at": {
-    "line": 0
-   },
    "type": "number",
    "x": 290,
    "y": 70,
@@ -503,32 +492,12 @@
   },
   {
    "at": {
-    "line": 0,
-    "text": "Zero"
-   },
-   "type": "letter",
-   "x": 850,
-   "y": 170,
-   "w": 200,
-   "h": 120,
-   "head": "INBOX",
-   "lines": [
-    "0 new emails"
-   ],
-   "rot": 3,
-   "until": {
-    "line": 1,
-    "text": "Quiet"
-   }
-  },
-  {
-   "at": {
     "line": 1,
     "text": "Quiet"
    },
    "type": "card",
-   "x": 640,
-   "y": 75,
+   "x": 700,
+   "y": 90,
    "text": "Quiet is not lost",
    "sub": "A long wait is not a refusal",
    "w": 250,
@@ -539,16 +508,43 @@
   },
   {
    "at": {
-    "line": 2,
-    "text": "noodles"
+    "line": 4,
+    "text": "never"
    },
-   "type": "note",
-   "x": 830,
-   "y": 130,
-   "text": "sad noodles",
+   "type": "card",
+   "x": 210,
+   "y": 200,
+   "text": "ONE thing NOT to do",
+   "sub": "while you wait",
+   "w": 280,
    "until": {
-    "line": 3
+    "line": 6
    }
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "different"
+   },
+   "type": "card",
+   "x": 210,
+   "y": 200,
+   "text": "A different crime",
+   "w": 280,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 540,
+   "y": 300,
+   "x2": 320,
+   "y2": 300,
+   "dur": 0.7
   },
   {
    "at": {
@@ -573,48 +569,8 @@
    "step": 0.25,
    "until": {
     "line": 4,
-    "text": "one"
-   }
-  },
-  {
-   "at": {
-    "line": 4,
     "text": "never"
-   },
-   "type": "card",
-   "x": 790,
-   "y": 110,
-   "text": "ONE thing NOT to do",
-   "sub": "while you wait",
-   "w": 300,
-   "until": {
-    "line": 6
    }
-  },
-  {
-   "at": {
-    "line": 6,
-    "text": "different"
-   },
-   "type": "card",
-   "x": 790,
-   "y": 110,
-   "text": "A different crime",
-   "w": 300,
-   "until": "end"
-  },
-  {
-   "at": {
-    "line": 4,
-    "text": "Seven"
-   },
-   "type": "throw",
-   "item": "letter",
-   "x": 540,
-   "y": 300,
-   "x2": 320,
-   "y2": 300,
-   "dur": 0.7
   }
  ],
  "pace": "fast"

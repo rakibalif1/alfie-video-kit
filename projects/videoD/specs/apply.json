@@ -1,6 +1,6 @@
 {
  "location": "bedroom_laptop",
- "tod": "night",
+ "tod": "golden",
  "crowd": "normal",
  "gags": [
   "sock_lamp",
@@ -41,13 +41,6 @@
    "key": "alif",
    "x": 640,
    "flip": true,
-   "enter": {
-    "from": "right",
-    "at": {
-     "line": 22,
-     "text": "pigeon"
-    }
-   },
    "held": "mug",
    "moves": [
     {
@@ -129,18 +122,18 @@
    "at": {
     "line": 22
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "push"
   },
   {
    "at": {
     "line": 22,
-    "text": "By"
+    "text": "pigeon"
    },
    "shot": "medium",
    "on": "sam",
-   "move": "push"
+   "move": "cut"
   },
   {
    "at": {
@@ -153,12 +146,48 @@
   {
    "at": {
     "line": 23,
+    "text": "Online"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "pigeon"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "unpaid"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 23,
     "text": "Start"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "alif",
-   "move": "pull",
+   "move": "push",
    "punch": true
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "copycat"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
   },
   {
    "at": {
@@ -171,10 +200,27 @@
   {
    "at": {
     "line": 24,
-    "text": "Health",
-    "offset": 2.0
+    "text": "fee"
    },
-   "shot": "medium",
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "surcharge"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "Care"
+   },
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -182,9 +228,18 @@
    "at": {
     "line": 25
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "alif",
-   "move": "pull"
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "ID"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
   },
   {
    "at": {
@@ -192,9 +247,18 @@
     "text": "Most"
    },
    "shot": "medium",
-   "on": "alif",
+   "on": "sam",
    "move": "push",
    "punch": true
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "photo"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
   },
   {
    "at": {
@@ -238,9 +302,9 @@
     "line": 27,
     "text": "blink"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "push"
   }
  ],
  "acts": [
@@ -455,22 +519,6 @@
   },
   {
    "at": {
-    "line": 22,
-    "text": "Now"
-   },
-   "type": "card",
-   "x": 170,
-   "y": 100,
-   "w": 290,
-   "text": "APPLY ONLINE",
-   "sub": "Not by pigeon",
-   "until": {
-    "line": 23,
-    "text": "Start"
-   }
-  },
-  {
-   "at": {
     "line": 23,
     "text": "Online"
    },
@@ -478,7 +526,7 @@
    "src": "heathrow_arrivals_t5",
    "credit": "Mr Ignavy, CC BY-SA 2.0",
    "x": 840,
-   "y": 160,
+   "y": 250,
    "w": 260,
    "rot": -3,
    "until": {
@@ -496,22 +544,8 @@
    "y": 75,
    "text": "gov.uk",
    "until": {
-    "line": 24
-   }
-  },
-  {
-   "at": {
-    "line": 23,
-    "text": "copycat"
-   },
-   "type": "card",
-   "x": 170,
-   "y": 170,
-   "w": 290,
-   "text": "NO COPYCAT SITES",
-   "sub": "Start at GOV.UK",
-   "until": {
-    "line": 24
+    "line": 24,
+    "text": "fee"
    }
   },
   {
@@ -567,37 +601,6 @@
   {
    "at": {
     "line": 25,
-    "text": "prove"
-   },
-   "type": "card",
-   "x": 170,
-   "y": 100,
-   "w": 290,
-   "text": "PROVE IT'S YOU",
-   "sub": "Stage four",
-   "until": {
-    "line": 26
-   }
-  },
-  {
-   "at": {
-    "line": 25,
-    "text": "ID"
-   },
-   "type": "card",
-   "x": 780,
-   "y": 100,
-   "w": 290,
-   "text": "ID CHECK APP",
-   "sub": "Some passports",
-   "until": {
-    "line": 25,
-    "text": "Most"
-   }
-  },
-  {
-   "at": {
-    "line": 25,
     "text": "Most"
    },
    "type": "card",
@@ -608,38 +611,6 @@
    "sub": "Fingerprints and a photo",
    "until": {
     "line": 26
-   }
-  },
-  {
-   "at": {
-    "line": 26,
-    "text": "Biometrics"
-   },
-   "type": "card",
-   "x": 610,
-   "y": 112,
-   "w": 250,
-   "text": "BIOMETRICS?",
-   "sub": "Is that a pop band?",
-   "until": {
-    "line": 27
-   },
-   "pin": true
-  },
-  {
-   "at": {
-    "line": 27,
-    "text": "Fingers"
-   },
-   "type": "card",
-   "x": 780,
-   "y": 100,
-   "w": 290,
-   "text": "FINGERS AND A FACE",
-   "sub": "Natural face",
-   "until": {
-    "line": 27,
-    "text": "blink"
    }
   },
   {
@@ -666,5 +637,5 @@
    "dur": 0.7
   }
  ],
- "pace": "fast"
+ "badge": false
 }

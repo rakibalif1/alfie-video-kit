@@ -133,14 +133,14 @@
    "at": {
     "line": 36
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
     "line": 36,
-    "text": "Week"
+    "text": "Long"
    },
    "shot": "medium",
    "on": "sam",
@@ -150,7 +150,7 @@
    "at": {
     "line": 37
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -159,15 +159,34 @@
     "line": 37,
     "text": "kettle"
    },
-   "shot": "wide",
-   "on": "alif",
-   "move": "pull"
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "tank"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut",
+   "punch": true
   },
   {
    "at": {
     "line": 38
    },
    "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "Extra"
+   },
+   "shot": "single",
    "on": "alif",
    "move": "push"
   },
@@ -182,7 +201,43 @@
   },
   {
    "at": {
+    "line": 38,
+    "text": "interview"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "Checks"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
     "line": 39
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "contacted"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 40
    },
    "shot": "medium",
    "on": "alif",
@@ -190,11 +245,12 @@
   },
   {
    "at": {
-    "line": 40
+    "line": 40,
+    "text": "Inside"
    },
-   "shot": "wide",
+   "shot": "single",
    "on": "alif",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
@@ -207,6 +263,24 @@
   },
   {
    "at": {
+    "line": 40,
+    "text": "Then"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "UKVI"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
     "line": 41
    },
    "shot": "single",
@@ -215,9 +289,37 @@
   },
   {
    "at": {
+    "line": 41,
+    "text": "silence"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
     "line": 42
    },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "forums"
+   },
    "shot": "medium",
+   "on": "sam",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "midnight"
+   },
+   "shot": "close",
    "on": "alif",
    "move": "cut"
   },
@@ -227,45 +329,6 @@
    },
    "shot": "single",
    "on": "sam",
-   "move": "cut"
-  },
-  {
-   "at": {
-    "line": 43,
-    "text": "midnight"
-   },
-   "shot": "wide",
-   "on": "sam",
-   "move": "pull"
-  },
-  {
-   "at": {
-    "line": 37,
-    "text": "tank"
-   },
-   "punch": true,
-   "on": "sam",
-   "shot": "medium",
-   "move": "cut"
-  },
-  {
-   "at": {
-    "line": 38,
-    "text": "Checks"
-   },
-   "punch": true,
-   "on": "sam",
-   "shot": "medium",
-   "move": "cut"
-  },
-  {
-   "at": {
-    "line": 42,
-    "text": "forums"
-   },
-   "punch": true,
-   "on": "sam",
-   "shot": "medium",
    "move": "cut"
   },
   {
@@ -569,26 +632,11 @@
   },
   {
    "at": {
-    "line": 36,
-    "text": "Week"
-   },
-   "type": "card",
-   "x": 170,
-   "y": 100,
-   "w": 270,
-   "text": "WEEK 10",
-   "sub": "Long wait, not a no",
-   "until": {
-    "line": 37
-   }
-  },
-  {
-   "at": {
     "line": 37
    },
    "type": "card",
    "x": 700,
-   "y": 100,
+   "y": 60,
    "w": 340,
    "text": "LONG WAIT. NOT A NO.",
    "sub": "Long wait means long wait",
@@ -621,7 +669,8 @@
     }
    ],
    "until": {
-    "line": 39
+    "line": 38,
+    "text": "Extra"
    },
    "w": 210,
    "h": 120,
@@ -633,7 +682,7 @@
     "text": "Extra"
    },
    "type": "list",
-   "x": 780,
+   "x": 230,
    "y": 110,
    "size": 19,
    "w": 340,
@@ -677,43 +726,12 @@
   },
   {
    "at": {
-    "line": 39,
-    "text": "contacted"
-   },
-   "type": "card",
-   "x": 700,
-   "y": 100,
-   "w": 320,
-   "text": "YOU'LL BE CONTACTED",
-   "sub": "If yours takes longer",
-   "until": {
-    "line": 40
-   }
-  },
-  {
-   "at": {
-    "line": 40,
-    "text": "Inside"
-   },
-   "type": "card",
-   "x": 170,
-   "y": 100,
-   "w": 300,
-   "text": "INSIDE NORMAL TIME",
-   "sub": "No need to chase",
-   "until": {
-    "line": 40,
-    "text": "Past"
-   }
-  },
-  {
-   "at": {
     "line": 40,
     "text": "Past"
    },
    "type": "card",
-   "x": 780,
-   "y": 100,
+   "x": 200,
+   "y": 90,
    "w": 290,
    "text": "PAST IT, NO WORD?",
    "sub": "Contact UKVI",
@@ -736,45 +754,6 @@
   },
   {
    "at": {
-    "line": 41,
-    "text": "verdict"
-   },
-   "type": "tick",
-   "x": 170,
-   "y": 150,
-   "until": {
-    "line": 42
-   }
-  },
-  {
-   "at": {
-    "line": 42,
-    "text": "forums"
-   },
-   "type": "card",
-   "x": 700,
-   "y": 100,
-   "w": 330,
-   "text": "NO FORUMS AT MIDNIGHT",
-   "sub": "Be kind to yourself",
-   "until": {
-    "line": 43
-   }
-  },
-  {
-   "at": {
-    "line": 42,
-    "text": "midnight"
-   },
-   "type": "cross",
-   "x": 170,
-   "y": 150,
-   "until": {
-    "line": 43
-   }
-  },
-  {
-   "at": {
     "line": 39,
     "text": "contacted"
    },
@@ -787,5 +766,6 @@
    "dur": 0.7
   }
  ],
- "pace": "fast"
+ "pace": "fast",
+ "badge": false
 }

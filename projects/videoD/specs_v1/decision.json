@@ -1,0 +1,628 @@
+{
+ "location": "kitchen",
+ "tod": "day",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "mug",
+   "enter": {
+    "from": "left",
+    "at": 0
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 51,
+      "text": "Sorry"
+     },
+     "x": 240
+    },
+    {
+     "at": {
+      "line": 53,
+      "text": "shaking"
+     },
+     "x": 470
+    },
+    {
+     "at": {
+      "line": 56,
+      "text": "Name"
+     },
+     "x": 430
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 620,
+   "held": "mug",
+   "moves": [
+    {
+     "at": {
+      "line": 52,
+      "text": "Tissue"
+     },
+     "x": 720
+    },
+    {
+     "at": {
+      "line": 54,
+      "text": "whichever"
+     },
+     "x": 660
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 9
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 15
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 22
+  },
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 29
+  }
+ ],
+ "gags": [
+  "cat",
+  "kettle",
+  "toaster"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 50
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "came"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Sam"
+   },
+   "punch": 0.2,
+   "on": "alif",
+   "shot": "medium"
+  },
+  {
+   "at": {
+    "line": 51
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "spat"
+   },
+   "freeze": 0.7,
+   "caption": "THE LAPTOP?!",
+   "on": "sam",
+   "scratch": true,
+   "shot": "medium"
+  },
+  {
+   "at": {
+    "line": 52
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Deep"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 53
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "shaking"
+   },
+   "punch": 0.16,
+   "on": "alif",
+   "shot": "medium"
+  },
+  {
+   "at": {
+    "line": 54
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "whichever"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 55
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "Check"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 56
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Mum"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Mum"
+   },
+   "punch": 0.2,
+   "on": "alif",
+   "shot": "medium"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 50
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "came"
+   },
+   "who": "alif",
+   "expr": "surprised",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "spat"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "Sorry"
+   },
+   "who": "sam",
+   "gesture": "headhold"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Tissue"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Deep"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 53
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 54
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "whichever"
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "next"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "eVisa"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "eVisa"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "Check"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Name"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Mum"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "answer"
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "Sorry"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Tissue"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "good"
+   },
+   "who": "sam",
+   "held": "phone"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "tell"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "here"
+   },
+   "who": "alif",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "eVisa"
+   },
+   "who": "alif",
+   "held": "tablet"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Passport"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Mum"
+   },
+   "who": "sam",
+   "held": "phone"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Sam"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Deep"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "good"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "tell"
+   },
+   "who": "alif",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "Check"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "finally"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 50
+   },
+   "type": "tag",
+   "text": "Stage 7 of 7",
+   "x": 860,
+   "y": 40,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "came"
+   },
+   "type": "number",
+   "prefix": "Refreshes: ",
+   "from": 2380,
+   "to": 9999,
+   "comma": true,
+   "x": 660,
+   "y": 76,
+   "until": {
+    "line": 51
+   },
+   "size": 26
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "came"
+   },
+   "type": "letter",
+   "head": "Decision on your application",
+   "lines": [
+    "Status: decided",
+    "Next: read this email",
+    "Check every detail"
+   ],
+   "x": 360,
+   "y": 95,
+   "until": {
+    "line": 52
+   },
+   "w": 320,
+   "h": 150,
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "tea"
+   },
+   "type": "sfx",
+   "name": "pop"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "Your"
+   },
+   "type": "card",
+   "text": "\"Check your eVisa\"",
+   "sub": "in your UKVI account",
+   "x": 770,
+   "y": 105,
+   "w": 300,
+   "until": {
+    "line": 56,
+    "text": "Name"
+   },
+   "size": 20,
+   "subSize": 20
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Name"
+   },
+   "type": "list",
+   "title": "Check every detail",
+   "x": 760,
+   "y": 100,
+   "w": 300,
+   "size": 17,
+   "until": "end",
+   "items": [
+    {
+     "text": "Name",
+     "mark": "tick",
+     "at": {
+      "line": 56,
+      "text": "Name"
+     }
+    },
+    {
+     "text": "Dates",
+     "mark": "tick",
+     "at": {
+      "line": 56,
+      "text": "Dates"
+     }
+    },
+    {
+     "text": "Passport",
+     "mark": "tick",
+     "at": {
+      "line": 56,
+      "text": "Passport"
+     }
+    }
+   ]
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "tell"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 470,
+   "y": 290,
+   "x2": 660,
+   "y2": 290,
+   "dur": 0.6,
+   "arc": 110
+  }
+ ],
+ "pace": "fast"
+}
