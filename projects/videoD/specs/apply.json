@@ -1,0 +1,670 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "crowd": "normal",
+ "gags": [
+  "sock_lamp",
+  "cat_poster",
+  "laundry_pile"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "tablet",
+   "rest": "hold",
+   "moves": [
+    {
+     "at": {
+      "line": 22,
+      "text": "pigeon"
+     },
+     "x": 300
+    },
+    {
+     "at": {
+      "line": 25,
+      "text": "Most"
+     },
+     "x": 400
+    },
+    {
+     "at": {
+      "line": 26,
+      "text": "Biometrics"
+     },
+     "x": 260
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 22,
+     "text": "pigeon"
+    }
+   },
+   "held": "mug",
+   "moves": [
+    {
+     "at": {
+      "line": 24,
+      "text": "fee"
+     },
+     "x": 720
+    },
+    {
+     "at": {
+      "line": 26,
+      "text": "Biometrics"
+     },
+     "x": 560
+    },
+    {
+     "at": {
+      "line": 27,
+      "text": "Natural"
+     },
+     "x": 480
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 6.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 12.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 17.0,
+   "look": 17
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 21.0,
+   "look": 31
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 22,
+   "x": 900,
+   "held": "phone"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 22
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "By"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "Start"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "Health",
+    "offset": 2.0
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Most"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 26
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "pop"
+   },
+   "shot": "close",
+   "on": "sam",
+   "freeze": 0.7,
+   "caption": "A POP BAND?!",
+   "scratch": true
+  },
+  {
+   "at": {
+    "line": 27
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Natural"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "blink"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 22
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "pigeon"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "Online"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "pigeon"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "Start"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "Health"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 25
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Most"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 26
+   },
+   "who": "sam",
+   "gesture": "headhold"
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "pop"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 26
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 27
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Fingers"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "blink"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "post"
+   },
+   "who": "sam",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "pigeon"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "unpaid"
+   },
+   "who": "alif",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "never"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "surcharge"
+   },
+   "who": "sam",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "ID"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Fingers"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "face"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Natural"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 22
+   },
+   "type": "tag",
+   "x": 860,
+   "y": 40,
+   "text": "Stage 3 of 7",
+   "until": {
+    "line": 25
+   }
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "Now"
+   },
+   "type": "card",
+   "x": 170,
+   "y": 100,
+   "w": 290,
+   "text": "APPLY ONLINE",
+   "sub": "Not by pigeon",
+   "until": {
+    "line": 23,
+    "text": "Start"
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "Online"
+   },
+   "type": "photo",
+   "src": "heathrow_arrivals_t5",
+   "credit": "Mr Ignavy, CC BY-SA 2.0",
+   "x": 840,
+   "y": 160,
+   "w": 260,
+   "rot": -3,
+   "until": {
+    "line": 23,
+    "text": "Start"
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "Start"
+   },
+   "type": "search",
+   "x": 330,
+   "y": 75,
+   "text": "gov.uk",
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "copycat"
+   },
+   "type": "card",
+   "x": 170,
+   "y": 170,
+   "w": 290,
+   "text": "NO COPYCAT SITES",
+   "sub": "Start at GOV.UK",
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "fee"
+   },
+   "type": "list",
+   "x": 780,
+   "y": 110,
+   "size": 19,
+   "w": 330,
+   "items": [
+    {
+     "text": "Fee",
+     "mark": "tick",
+     "at": {
+      "line": 24,
+      "text": "fee"
+     }
+    },
+    {
+     "text": "Health surcharge",
+     "mark": "tick",
+     "at": {
+      "line": 24,
+      "text": "health"
+     }
+    },
+    {
+     "text": "Health and Care: no surcharge",
+     "mark": "none",
+     "at": {
+      "line": 24,
+      "text": "Care"
+     }
+    }
+   ],
+   "until": {
+    "line": 25
+   }
+  },
+  {
+   "at": {
+    "line": 25
+   },
+   "type": "tag",
+   "x": 860,
+   "y": 40,
+   "text": "Stage 4 of 7",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "prove"
+   },
+   "type": "card",
+   "x": 170,
+   "y": 100,
+   "w": 290,
+   "text": "PROVE IT'S YOU",
+   "sub": "Stage four",
+   "until": {
+    "line": 26
+   }
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "ID"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 100,
+   "w": 290,
+   "text": "ID CHECK APP",
+   "sub": "Some passports",
+   "until": {
+    "line": 25,
+    "text": "Most"
+   }
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Most"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 100,
+   "w": 290,
+   "text": "APPOINTMENT",
+   "sub": "Fingerprints and a photo",
+   "until": {
+    "line": 26
+   }
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "Biometrics"
+   },
+   "type": "card",
+   "x": 610,
+   "y": 112,
+   "w": 250,
+   "text": "BIOMETRICS?",
+   "sub": "Is that a pop band?",
+   "until": {
+    "line": 27
+   },
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Fingers"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 100,
+   "w": 290,
+   "text": "FINGERS AND A FACE",
+   "sub": "Natural face",
+   "until": {
+    "line": 27,
+    "text": "blink"
+   }
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "blink"
+   },
+   "type": "tick",
+   "x": 780,
+   "y": 150,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "pigeon"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 340,
+   "y": 300,
+   "x2": 620,
+   "y2": 300,
+   "dur": 0.7
+  }
+ ],
+ "pace": "fast"
+}

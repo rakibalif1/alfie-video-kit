@@ -1,0 +1,11 @@
+the_wait done 15:31:03
+long_wait done 15:31:24
+prepare done 15:31:33
+apply done 15:34:10
+recap done 15:34:41
+decision done 15:34:59
+hook done 15:36:35
+dont_travel done 15:37:10
+timing done 15:37:38
+recap done 15:46:01
+FINAL applied_for_a_uk_visa_what_happens_next_lineart_ink_chatterbox.mp4 15:46:15

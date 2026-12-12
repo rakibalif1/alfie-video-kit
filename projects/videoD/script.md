@@ -18,12 +18,12 @@ ON-SCREEN: "Stage 1: Paperwork first". Refresh counter: 212.
 INSERT: passport_uk
 ALIF (excited): Sam, I'm applying tomorrow! I've practised my smile.
 SAM (calm): Smile later, Alif. Stage one is paperwork.
-SAM (calm): For study, you need a C A S from your university. For work, a certificate of sponsorship from your employer.
+SAM (calm): For study, you need a CAS from your university. For work, a certificate of sponsorship from your employer.
 ALIF (confused): So a good smile is not enough?
 SAM (dry): A passport helps more.
 SAM (calm): Students also need the money in the bank for twenty-eight days in a row.
 ALIF (worried): Twenty-eight days? My bank account is mostly noodles.
-SAM (calm): And some countries need a T B test. Check the list on GOV.UK.
+SAM (calm): And some countries need a TB test. Check the list on GOV.UK.
 ALIF (proud): Paper. Passport. Patience. Look at me, Sam.
 
 ## SCENE 3 [timing] — LOCATION: campus_quad
@@ -42,7 +42,7 @@ INSERT: heathrow_arrivals_t5
 ALIF (confused): Now I post it? By pigeon?
 SAM (dry): Online, Alif. The pigeon is unpaid. Start at GOV.UK, never a copycat site.
 SAM (calm): Most people pay a fee and a health surcharge. Health and Care Worker applicants skip the surcharge.
-SAM (calm): Stage four, prove it's you. Some passports can use the I D Check app. Most people give fingerprints and a photo at an appointment.
+SAM (calm): Stage four, prove it's you. Some passports can use the ID Check app. Most people give fingerprints and a photo at an appointment.
 ALIF (panicked): Biometrics? Is that a pop band?
 SAM (kind): Fingers and a face, Alif. Natural face. Just blink.
 
@@ -64,7 +64,7 @@ ALIF (panicked): Week ten! Long wait means no!
 SAM (calm): Long wait means long wait. A kettle takes longer when the tank is full.
 SAM (calm): GOV.UK lists reasons. Extra evidence. Document checks. An interview. Checks on personal circumstances.
 SAM (kind): And it says you'll be contacted if yours will take longer.
-SAM (calm): Inside the normal time, you don't need to chase. Past it, and nobody's contacted you? Then contact U K V I.
+SAM (calm): Inside the normal time, you don't need to chase. Past it, and nobody's contacted you? Then contact UKVI.
 ALIF (relieved): So silence is not a verdict.
 SAM (calm): Right. And don't read forums at midnight.
 ALIF (sly): It's only a little bit of midnight.
@@ -86,7 +86,7 @@ ALIF (surprised): I spat my tea. On the laptop. Sorry, laptop.
 SAM (kind): Tissue. Deep breath. Read it slowly.
 ALIF (sad): I'm shaking, Sam. Is it good news?
 SAM (kind): I can't tell from here. But whichever way it goes, you'll know your next step.
-SAM (calm): Your email explains what proof you get. Today it's usually an eVisa, in your U K V I account. Check every detail is correct.
+SAM (calm): Your email explains what proof you get. Today it's usually an eVisa, in your UKVI account. Check every detail is correct.
 ALIF (happy): Name. Dates. Passport. All right. Mum! I finally have an answer!
 
 ## SCENE 9 [recap] — LOCATION: campus_quad
@@ -96,5 +96,5 @@ SAM (calm): Wait kindly. Long waits happen. Don't travel while you wait inside t
 ALIF (proud): Fourteen thousand refreshes. Personal best.
 SAM (dry): Please stop.
 SAM (kind): If this helped, subscribe for more guides on building a good life in the UK.
-SAM (calm): This is general information, not legal advice. Check GOV.UK or a regulated immigration adviser on the I A A register.
+SAM (calm): This is general information, not legal advice. Check GOV.UK or a regulated immigration adviser on the IAA register.
 ALIF (happy): Thanks, Sam. Now, noodles.
