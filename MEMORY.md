@@ -225,3 +225,4 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## CHANNEL LANE (Dec 12 2026, owner)
 - Channel @desithinkersuk = ONLY UK newcomers + student life. No history (WW1/WW2/pyramids) on this channel now; WW2 remake dropped.
 - Topic shortlist Dec 12: (1) 10-year earned settlement: does student/Graduate time still count? (2) Graduate visa cut to 18 months from 1 Jan 2027: apply before? (3) Your uni loses its sponsor licence (BNU Dec 2026): what happens to you. Verify on GOV.UK before scripting.
+- Owner (Dec 12): channel gets a 2-week trial from now (until ~Dec 26 2026); if no growth at all, stop. Look for the channel now = collage-skill led.
