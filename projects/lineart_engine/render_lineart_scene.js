@@ -8,7 +8,7 @@ const pw = require(process.env.PW_MODULE || '/opt/node-tools/node_modules/playwr
 const D = path.resolve(process.argv[2]), FPS = +(process.argv[3] || process.env.FPS || 24);
 const [W, H] = (process.argv[4] && process.argv[5]) ? [+process.argv[4], +process.argv[5]] : (process.env.SIZE || '1920x1080').split('x').map(Number);
 const CHROME = process.env.CHROME || '/opt/pw-browsers/chromium';
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
 const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u === '/favicon.ico') { r.writeHead(204); return r.end(); } const f = path.join(D, u === '/' ? 'index.html' : u); fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); });
 srv.listen(0, async () => {
   const b = await pw.chromium.launch({ executablePath: CHROME, args: ['--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage'] });

@@ -112,3 +112,9 @@ Remaining weaknesses (honest): faces are simple dots in 3/4 view (the close-up i
 elbows use a simple rule and can look stiff; seated figure is a one-pose approximation; no lamp lighting beyond a tone wash; background figures vanish in tight shots (a pop at the cut, hidden by the cut itself, but a slow push past zoom 1.6 would pop);
 stubs are generic; the `doc`/`strip`/`chat` overlays and several locations/gags named in /home/user/student/script_A.md and script_B.md (house cross-section, three students under one umbrella, Sid's growing icon, graduation gown,
 banana bookmark etc.) are NOT built or only approximated; only frames and loudness numbers were checked, nothing was watched or listened to as video.
+
+## Beat `photo` (real photo sticker, credited)
+`{"at":{"line":N,"text":"word"},"type":"photo","src":"<shortname>","credit":"Author, LICENCE","x":760,"y":150,"w":300,"rot":-3,"until":{"line":N2}}` (x,y = centre; optional `maxH` default 210).
+Image is read from `<V>/inserts/src/<src>.(jpg|jpeg|png|webp)`; `build_lineart.py` copies it to `segs_la/<scene>/img/` and adds its pixel size (aspect) to the beat; `render_lineart_scene.js` serves jpg/png/webp.
+Look: white sticker border, thin ink outline, paper shadow, two tape bits, credit line "Photo: <credit>" (12 px) inside the border, colour kept. Pops in with a small bounce (0.35 s), slides/fades out. Tall photos shrink to maxH. The layout pass moves it off faces/overlays like a card.
+check_specs.py errors if src is missing; qa_lint.py: E5 missing src, E6 no credit, W6 may overlap host faces (rect inside x 300-700, y 170-420).

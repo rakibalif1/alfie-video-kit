@@ -3386,6 +3386,23 @@
         }
         setT(inner, 0, 0, Math.sin(t * 2) * 3, s2);
       };
+    } else if (T2 === "photo") {
+      const asp = (b.ih || 3) / (b.iw || 4), bd = 10, cs = 12, pw = Math.min(b.w ?? 300, (b.maxH ?? 210) / asp + bd * 2), iw = pw - bd * 2, ih = iw * asp, ph = ih + bd + 24;
+      const cr = b.credit ? `Photo: ${b.credit}` : "";
+      const crSize = Math.max(8, Math.min(cs, (pw - 16) / Math.max(1, cr.length * 0.5)));
+      el("path", { d: wob(pw, ph, seed, 1), fill: INK, opacity: 0.18, transform: "translate(4 5)" }, inner);
+      el("path", { d: wob(pw, ph, seed, 0.8), fill: "#fff", stroke: INK, "stroke-width": 1.4, "stroke-linejoin": "round" }, inner);
+      const im = el("image", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: "xMidYMid slice" }, inner);
+      im.setAttribute("href", b.img || `img/${b.src}.jpg`);
+      el("rect", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, fill: "none", stroke: INK, "stroke-width": 0.7, opacity: 0.6 }, inner);
+      if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, "#444", "middle", { "font-weight": 400 });
+      for (const sx of [-1, 1]) el("path", { d: `M${f(sx * pw * 0.34 - 16)} ${f(-ph / 2 - 3)} L${f(sx * pw * 0.34 + 13)} ${f(-ph / 2 - 7)} L${f(sx * pw * 0.34 + 16)} ${f(-ph / 2 + 7)} L${f(sx * pw * 0.34 - 12)} ${f(-ph / 2 + 10)}Z`, fill: "#ead8a0", stroke: INK, "stroke-width": 0.8, opacity: 0.92 }, inner);
+      at(X2, Y, pw + 8, ph + 8);
+      isText = false;
+      upd = (t) => {
+        const u = backOut(prog(t, b.t, 0.35)), o = easeOut(prog(t, b.until, 0.4));
+        setT(inner, (1 - u) * 60 + o * 50, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u);
+      };
     } else if (T2 === "sfx") {
       isText = false;
       rect = [-99, -99, -99, -99];

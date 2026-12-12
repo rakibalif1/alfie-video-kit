@@ -21,6 +21,7 @@ for sc in scenes:
         if n not in gags: msgs.append(f'gag {n} unknown')
     for b in d.get('beats', []):
         if b['type'] not in beats: msgs.append(f"beat type {b['type']} unknown")
+        if b['type'] == 'photo' and not glob.glob(f"{V}/inserts/src/{b.get('src', '?')}.*"): msgs.append(f"photo src {b.get('src')} missing in inserts/src")
     for c in d.get('camera', []):
         if 'shot' in c and c['shot'] not in ('wide', 'medium', 'single', 'ots', 'close', 'split'): msgs.append(f"shot {c['shot']} unknown")
     print(('OK  ' if not msgs else 'WARN') , sc, '; '.join(msgs)); bad += bool(msgs)

@@ -28,6 +28,12 @@ for f in files:
     tight = sum(1 for c in cam if c['shot'] in ('close', 'single'))
     if len(cast) >= 3 and cam and tight / len(cam) > .5: out.append(f"W2 {n}: {tight}/{len(cam)} shots tight with {len(cast)} cast")
     if d['location'] in OUT and not d.get('weather') and not d.get('wind') and not d.get('birds'): out.append(f"W4 {n}: outdoor '{d['location']}' without weather/wind/birds")
+    for b in d.get('beats', []):
+        if b.get('type') != 'photo': continue
+        if not glob.glob(f"{V}/inserts/src/{b.get('src', '?')}.*"): out.append(f"E5 {n}: photo src '{b.get('src')}' not in inserts/src")
+        if not b.get('credit'): out.append(f"E6 {n}: photo '{b.get('src')}' has no credit")
+        px, py, pw = b.get('x', 480), b.get('y', 150), b.get('w', 300); ph = pw * 0.75 + 34   # worst-case height (4:3)
+        if px - pw / 2 < 700 and px + pw / 2 > 300 and py + ph / 2 > 170 and py - ph / 2 < 420: out.append(f"W6 {n}: photo '{b.get('src')}' at x={px},y={py} may overlap actor faces (hosts at x 300-700): check a still")
     for o in out: print(o); bad += o.startswith('E')
 print(f"\n{len(files)} scenes, {bad} errors")
 sys.exit(1 if bad else 0)

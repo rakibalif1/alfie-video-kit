@@ -5,7 +5,7 @@ Writes V/segs_la/<scene>/index.html   self-contained page (engine bundle + GSAP 
        V/segs_la/manifest.json        [{scene, t0, t1, dur, frames, location}]  (frame-grid aligned, same style as segs3d)
        V/segs_la/audio_plan.json      scenes, ambience tags and sfx cues for audio_lineart.py
 Spec times: {"line": N, "word": K | "text": "nine hundred", "offset": 0.2}  (N = episode line index, K = word index in that line's text)."""
-import base64, json, math, os, re, sys
+import shutil, base64, json, math, os, re, sys
 
 V = os.path.abspath(sys.argv[1])
 E = os.path.dirname(os.path.abspath(__file__))
@@ -124,6 +124,14 @@ for k, sc in enumerate(order):
     for b in spec.get('beats', []):
         ta = resolve(b['at'], sc); bb = {kk: vv for kk, vv in b.items() if kk not in ('at', 'until')}
         bb['t'] = rel(ta, sc); bb['until'] = until_of(b, sc, ta)
+        if bb.get('type') == 'photo':                                 # copy the insert into segs_la/<scene>/img/ so the page can load it; pass its pixel size for the aspect
+            sd = f'{V}/inserts/src'; fn = next((x for x in (f"{bb['src']}{e}" for e in ('.jpg', '.jpeg', '.png', '.webp')) if os.path.exists(f'{sd}/{x}')), None)
+            if not fn: warn(f"{sc}: photo src '{bb['src']}' not found in inserts/src"); beats.append(bb); continue
+            os.makedirs(f'{V}/segs_la/{sc}/img', exist_ok=True); shutil.copy(f'{sd}/{fn}', f'{V}/segs_la/{sc}/img/{fn}'); bb['img'] = f'img/{fn}'
+            try:
+                from PIL import Image
+                bb['iw'], bb['ih'] = Image.open(f'{sd}/{fn}').size
+            except Exception: pass
         for kk in [k2 for k2 in bb if k2.endswith('At') and isinstance(bb[k2], (dict, int, float))]: bb[kk] = R(bb[kk])
         for it in bb.get('items', []) if isinstance(bb.get('items'), list) else []:
             if isinstance(it, dict) and 'at' in it: it['t'] = R(it.pop('at'))
