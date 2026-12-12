@@ -135,9 +135,9 @@
    "at": {
     "line": 16
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "push"
   },
   {
    "at": {
@@ -152,7 +152,7 @@
    "at": {
     "line": 17
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -161,27 +161,46 @@
     "line": 17,
     "text": "plot"
    },
-   "shot": "single",
+   "shot": "close",
    "on": "alif",
    "move": "push",
    "punch": true
   },
   {
    "at": {
-    "line": 18
-   },
-   "shot": "wide",
-   "on": "alif",
-   "move": "pull"
-  },
-  {
-   "at": {
     "line": 18,
-    "text": "Up"
+    "text": "Student"
    },
    "shot": "medium",
    "on": "alif",
    "move": "push"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "outside"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "six"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "From"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
   },
   {
    "at": {
@@ -195,21 +214,31 @@
   },
   {
    "at": {
-    "line": 19
+    "line": 19,
+    "text": "Skilled"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "alif",
-   "move": "pull"
+   "move": "push",
+   "punch": true
   },
   {
    "at": {
     "line": 19,
     "text": "Up"
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
-   "move": "push",
-   "punch": true
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "three"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
   },
   {
    "at": {
@@ -222,9 +251,18 @@
   },
   {
    "at": {
+    "line": 20,
+    "text": "switching"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
     "line": 21
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
@@ -233,16 +271,16 @@
     "line": 21,
     "text": "Every"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "push"
   },
   {
    "at": {
     "line": 21,
     "text": "rules"
    },
-   "shot": "medium",
+   "shot": "close",
    "on": "alif",
    "move": "push"
   }
@@ -484,22 +522,6 @@
   },
   {
    "at": {
-    "line": 17,
-    "text": "plot"
-   },
-   "type": "stamp",
-   "x": 500,
-   "y": 95,
-   "text": "PLOT TWIST",
-   "size": 28,
-   "color": "#c4574f",
-   "until": {
-    "line": 18,
-    "text": "Student"
-   }
-  },
-  {
-   "at": {
     "line": 18,
     "text": "Student"
    },
@@ -512,21 +534,7 @@
    "rot": -3,
    "until": {
     "line": 18,
-    "text": "From"
-   }
-  },
-  {
-   "at": {
-    "line": 18,
-    "text": "outside"
-   },
-   "type": "tag",
-   "x": 520,
-   "y": 40,
-   "text": "FROM OUTSIDE THE UK",
-   "until": {
-    "line": 18,
-    "text": "From"
+    "text": "Up"
    }
   },
   {
@@ -536,7 +544,7 @@
    },
    "type": "calendar",
    "x": 850,
-   "y": 170,
+   "y": 215,
    "step": 3.4,
    "items": [
     {
@@ -549,51 +557,7 @@
     }
    ],
    "until": {
-    "line": 19,
-    "text": "before",
-    "offset": 1.5
-   }
-  },
-  {
-   "at": {
-    "line": 18,
-    "text": "From"
-   },
-   "type": "tag",
-   "x": 520,
-   "y": 40,
-   "text": "FROM INSIDE THE UK",
-   "until": {
-    "line": 19
-   }
-  },
-  {
-   "at": {
-    "line": 19,
-    "text": "Skilled"
-   },
-   "type": "card",
-   "x": 520,
-   "y": 95,
-   "text": "SKILLED WORKER",
-   "sub": "and Health and Care Worker",
-   "w": 320,
-   "until": {
     "line": 20
-   }
-  },
-  {
-   "at": {
-    "line": 20,
-    "text": "switching"
-   },
-   "type": "card",
-   "x": 520,
-   "y": 95,
-   "text": "Switching jobs or visas?",
-   "w": 320,
-   "until": {
-    "line": 21
    }
   },
   {
@@ -623,5 +587,6 @@
    "dur": 0.7
   }
  ],
- "pace": "fast"
+ "pace": "fast",
+ "badge": false
 }

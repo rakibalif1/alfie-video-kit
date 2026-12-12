@@ -111,6 +111,15 @@
   {
    "at": {
     "line": 44,
+    "text": "packed"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 44,
     "text": "Cheaper"
    },
    "shot": "medium",
@@ -128,11 +137,39 @@
   {
    "at": {
     "line": 45,
+    "text": "If"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 45,
     "text": "don't"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "Channel"
    },
    "shot": "single",
    "on": "alif",
    "move": "push"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "until"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
   },
   {
    "at": {
@@ -155,54 +192,25 @@
    "at": {
     "line": 48
    },
-   "shot": "medium",
+   "shot": "close",
    "on": "alif",
    "move": "cut"
   },
   {
    "at": {
-    "line": 48,
-    "text": "crisps"
-   },
-   "shot": "wide",
-   "on": "sam",
-   "move": "pull"
-  },
-  {
-   "at": {
     "line": 49
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
   {
    "at": {
     "line": 49,
-    "text": "pretending"
+    "text": "emails"
    },
-   "shot": "single",
-   "on": "alif",
-   "move": "push"
-  },
-  {
-   "at": {
-    "line": 45,
-    "text": "don't"
-   },
-   "punch": true,
-   "on": "sam",
    "shot": "medium",
-   "move": "cut"
-  },
-  {
-   "at": {
-    "line": 48,
-    "text": "Not"
-   },
-   "punch": true,
    "on": "sam",
-   "shot": "medium",
    "move": "cut"
   },
   {
@@ -210,10 +218,19 @@
     "line": 49,
     "text": "letters"
    },
-   "punch": true,
-   "on": "sam",
    "shot": "medium",
-   "move": "cut"
+   "on": "sam",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "pretending"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
   }
  ],
  "acts": [
@@ -402,22 +419,6 @@
   },
   {
    "at": {
-    "line": 44,
-    "text": "packed"
-   },
-   "type": "card",
-   "text": "Suitcase packed",
-   "sub": "for cheaper crisps",
-   "x": 740,
-   "y": 110,
-   "w": 240,
-   "until": {
-    "line": 45,
-    "text": "here's"
-   }
-  },
-  {
-   "at": {
     "line": 45,
     "text": "don't"
    },
@@ -433,19 +434,6 @@
   },
   {
    "at": {
-    "line": 45,
-    "text": "leave"
-   },
-   "type": "cross",
-   "x": 800,
-   "y": 190,
-   "until": {
-    "line": 46,
-    "text": "Or"
-   }
-  },
-  {
-   "at": {
     "line": 46,
     "text": "withdrawn"
    },
@@ -455,7 +443,8 @@
    "x": 760,
    "y": 130,
    "until": {
-    "line": 47
+    "line": 47,
+    "text": "Withdrawn"
    }
   },
   {
@@ -516,5 +505,6 @@
    "dur": 0.7
   }
  ],
- "pace": "fast"
+ "pace": "fast",
+ "badge": false
 }

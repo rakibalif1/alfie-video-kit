@@ -95,6 +95,5 @@ SAM (calm): Quick recap, Alif. Paperwork first. Time it. Apply online. Prove it'
 SAM (calm): Wait kindly. Long waits happen. Don't travel while you wait inside the UK. Then check your eVisa.
 ALIF (proud): Fourteen thousand refreshes. Personal best.
 SAM (dry): Please stop.
-SAM (kind): If this helped, subscribe for more guides on building a good life in the UK.
-SAM (calm): This is general information, not legal advice. Check GOV.UK or a regulated immigration adviser on the IAA register.
+SAM (kind): Subscribe for more UK guides.
 ALIF (happy): Thanks, Sam. Now, noodles.

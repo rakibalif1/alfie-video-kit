@@ -125,7 +125,7 @@
   {
    "at": {
     "line": 7,
-    "text": "practised"
+    "text": "Sam"
    },
    "shot": "medium",
    "on": "sam",
@@ -133,35 +133,53 @@
   },
   {
    "at": {
-    "line": 8
+    "line": 7,
+    "text": "practised"
    },
    "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 8
+   },
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
   {
    "at": {
+    "line": 8,
+    "text": "paperwork"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
     "line": 9
    },
-   "shot": "wide",
+   "shot": "ots",
    "on": "alif",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
     "line": 9,
     "text": "certificate"
    },
-   "shot": "ots",
-   "on": "alif",
-   "move": "push",
+   "shot": "single",
+   "on": "sam",
+   "move": "cut",
    "punch": true
   },
   {
    "at": {
     "line": 10
    },
-   "shot": "single",
+   "shot": "close",
    "on": "sam",
    "move": "cut"
   },
@@ -169,24 +187,33 @@
    "at": {
     "line": 11
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "more"
+   },
+   "shot": "close",
+   "on": "sam",
    "move": "cut"
   },
   {
    "at": {
     "line": 12
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "alif",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
     "line": 12,
-    "text": "twenty-eight"
+    "text": "Students"
    },
-   "shot": "medium",
+   "shot": "ots",
    "on": "alif",
    "move": "push",
    "punch": true
@@ -197,25 +224,34 @@
    },
    "shot": "close",
    "on": "sam",
-   "move": "push",
+   "move": "cut",
    "whip": true
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "noodles"
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
   },
   {
    "at": {
     "line": 14
    },
-   "shot": "medium",
+   "shot": "single",
    "on": "alif",
    "move": "cut"
   },
   {
    "at": {
     "line": 14,
-    "text": "GOV.UK"
+    "text": "Check"
    },
-   "shot": "wide",
+   "shot": "medium",
    "on": "sam",
-   "move": "pull"
+   "move": "cut"
   },
   {
    "at": {
@@ -539,21 +575,6 @@
   },
   {
    "at": {
-    "line": 8,
-    "text": "Stage"
-   },
-   "type": "card",
-   "x": 520,
-   "y": 95,
-   "text": "Stage 1: Paperwork first",
-   "w": 340,
-   "until": {
-    "line": 9,
-    "text": "For"
-   }
-  },
-  {
-   "at": {
     "line": 9,
     "text": "study"
    },
@@ -598,8 +619,7 @@
    "rot": -3,
    "until": {
     "line": 12,
-    "text": "Students",
-    "offset": 0.8
+    "text": "Students"
    }
   },
   {
@@ -608,41 +628,13 @@
     "text": "Students"
    },
    "type": "card",
-   "x": 520,
+   "x": 700,
    "y": 95,
    "text": "28 DAYS IN A ROW",
    "sub": "Money in the bank",
    "w": 320,
    "until": {
     "line": 13
-   }
-  },
-  {
-   "at": {
-    "line": 13,
-    "text": "noodles"
-   },
-   "type": "note",
-   "x": 800,
-   "y": 135,
-   "text": "balance: noodles",
-   "until": {
-    "line": 14
-   }
-  },
-  {
-   "at": {
-    "line": 14,
-    "text": "TB"
-   },
-   "type": "card",
-   "x": 520,
-   "y": 95,
-   "text": "TB test?",
-   "sub": "Check the list on GOV.UK",
-   "w": 320,
-   "until": {
-    "line": 15
    }
   },
   {
@@ -697,5 +689,6 @@
    "dur": 0.7
   }
  ],
- "pace": "fast"
+ "pace": "fast",
+ "badge": false
 }

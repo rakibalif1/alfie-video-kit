@@ -599,16 +599,9 @@
   {
    "who": "A",
    "emotion": "kind",
-   "text": "If this helped, subscribe for more guides on building a good life in the UK.",
+   "text": "Subscribe for more UK guides.",
    "scene": "recap",
-   "say": "If this helped, subscribe for more guides on building a good life in the you-kay."
-  },
-  {
-   "who": "A",
-   "emotion": "calm",
-   "text": "This is general information, not legal advice. Check GOV.UK or a regulated immigration adviser on the IAA register.",
-   "scene": "recap",
-   "say": "This is general information, not legal advice. Check gov dot U K or a regulated immigration adviser on the I A A register."
+   "say": "Subscribe for more you-kay guides."
   },
   {
    "who": "S",
