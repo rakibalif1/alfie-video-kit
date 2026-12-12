@@ -1,3 +1,3 @@
-TONE CHECK {'voice_rms_dbfs': -21.1, 'music_peak_dbfs': -39.1, 'music_vs_voice_rms_db': -18.0, 'music_raw_before_cap_db': -8.5, 'sfx_peak_dbfs': -33.1, 'sfx_vs_voice_rms_db': -12.0, 'sfx_raw_before_cap_db': 12.1, 'ambience_vs_voice_rms_db': -6.3, 'ok': True}
+TONE CHECK {'voice_rms_dbfs': -21.1, 'music_peak_dbfs': -39.1, 'music_vs_voice_rms_db': -18.0, 'music_raw_before_cap_db': -8.0, 'sfx_peak_dbfs': -33.1, 'sfx_vs_voice_rms_db': -12.0, 'sfx_raw_before_cap_db': 11.8, 'ambience_vs_voice_rms_db': -6.5, 'ok': True}
 final loudness -14.0 LUFS
-audio mix 304.7 s, input -22.14 LUFS -> -14 LUFS target, sfx 96 -> /home/user/videoD/audio/mix.wav
+audio mix 303.6 s, input -22.21 LUFS -> -14 LUFS target, sfx 203 -> /home/user/videoD/audio/mix.wav

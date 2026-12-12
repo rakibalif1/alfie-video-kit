@@ -532,7 +532,8 @@
    "until": {
     "line": 23,
     "text": "Start"
-   }
+   },
+   "style": "collage"
   },
   {
    "at": {
@@ -635,6 +636,55 @@
    "x2": 620,
    "y2": 300,
    "dur": 0.7
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "pigeon"
+   },
+   "type": "collage",
+   "dur": 2.6,
+   "shape": "circle",
+   "doodles": true,
+   "news": "POST?",
+   "word": "BY PIGEON?",
+   "wordSize": 70,
+   "items": [
+    {
+     "src": "pigeon_london",
+     "x": 470,
+     "y": 215,
+     "w": 290,
+     "rot": -3
+    },
+    {
+     "src": "keyboard",
+     "x": 790,
+     "y": 215,
+     "w": 230,
+     "rot": 6
+    }
+   ],
+   "credit": "Satdeep Gill, CC BY-SA 4.0; Colin, CC BY-SA 4.0",
+   "sfx": "thud"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Fingers"
+   },
+   "type": "photo",
+   "src": "fingerprint",
+   "style": "collage",
+   "credit": "Flanoz, CC0",
+   "x": 830,
+   "y": 230,
+   "w": 210,
+   "rot": 3,
+   "until": {
+    "line": 27,
+    "text": "blink"
+   }
   }
  ],
  "badge": false

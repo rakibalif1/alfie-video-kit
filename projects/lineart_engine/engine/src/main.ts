@@ -2,7 +2,7 @@
 // renderAt is a pure function of t: figures run on twos, springs are fixed-step sims replayed from t=0 if time jumps back.
 import { el, pen, f, onTwos, lerp, clamp, smooth, ease, easeOut, hash, seeded, W, H, PAPER, V2, env } from './core';
 import * as P from './props';
-import { svg, L, cam, camA, camB, splitLine, veilRect, uiCaps, ui, fade, flash, fx, hblur, mount, scene } from './stage';
+import { svg, L, cam, camA, camB, splitLine, veilRect, uiCaps, uiCards, ui, fade, flash, fx, hblur, mount, scene } from './stage';
 import { createFigure, EXPRESSIONS, FigState, setFigureClock } from './figure';
 import { HOSTS, resolveLook, TAGS } from './cast';
 import { Actor, directCast, planCamera, Line, Act, CamKey, STRONG } from './acting';
@@ -23,7 +23,7 @@ const mk = LOCATIONS[D.location]; if (!mk) throw new Error('unknown location ' +
 const loc: Loc = mk({ gags: JSON.parse(JSON.stringify(D.gags || [])), seed: D.seed || 1, tod: D.tod || 'day', weather: D.weather || 'clear' });
 
 // ---------------------------------------------------------------- cast
-interface CastE { a: Actor; base: { x: number; y: number; dir: 1 | -1; s: number }; spec: any; moves: any[]; gt: any }
+interface CastE { a: Actor; base: { x: number; y: number; dir: 1 | -1; s: number }; spec: any; moves: any[]; gt: any; nEnter: number }
 const cast: Record<string, CastE> = {};
 const castSpec: any[] = D.cast || [];
 castSpec.forEach((c, i) => {
@@ -38,9 +38,10 @@ castSpec.forEach((c, i) => {
   const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
   // enter / moves -> list of {t0,t1,x0,x1}
   const moves: any[] = []; let cx = c.x;
+  const nEnter = c.enter ? 1 : 0;
   if (c.enter) { const x0 = c.enter.from === 'right' ? W + 120 : -120; const v = gt.speed * A.s * 0.9; const dur = Math.abs(c.x - x0) / v + 0.3; moves.push({ t0: c.enter.at ?? 0, t1: (c.enter.at ?? 0) + dur, x0, x1: c.x }); cx = x0; }
   (c.moves || []).forEach((m: any) => { const v = gt.speed * A.s * 0.9; const startX = moves.length ? moves[moves.length - 1].x1 : c.x; const dur = Math.abs(m.x - startX) / v + 0.3; moves.push({ t0: m.t, t1: m.t + dur, x0: startX, x1: m.x }); });
-  cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt };
+  cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt, nEnter };
 });
 // seats: anybody with pose "sit" gets a chair under them unless the location already draws a seat at that x
 for (const k in cast) {
@@ -56,7 +57,8 @@ if (OUTDOOR.includes(D.location) && D.birds !== false) extraProps.push(P.birds(L
 const actors: Record<string, Actor> = {}; for (const k in cast) actors[k] = cast[k].a;
 const lines: Line[] = D.lines;
 const acts: Act[] = D.acts || [];
-directCast(actors, lines, acts, D.dur);
+const keepCast: Record<string, boolean> = {}; castSpec.forEach((c) => { keepCast[c.key] = !!c.keep || !c.held; });   // only a cast-level `held` auto-drops; a held that comes from the character look stays
+directCast(actors, lines, acts, D.dur, keepCast);
 for (const k in cast) { if (cast[k].spec.hide) continue; }
 
 // ---------------------------------------------------------------- background: depth lanes, never crossing the cast
@@ -122,28 +124,51 @@ if (D.tod === 'night' && D.glow) { const gl = el('radialGradient', { id: 'glow' 
 // ---------------------------------------------------------------- camera
 const headY = (c: CastE) => c.base.y + c.base.s * (31.4 - 120) + (c.spec.pose === 'sit' ? 16 * c.base.s : 0);
 const visible = Object.values(cast).filter((c) => !c.spec.hide);
-const camTarget = (k: CamKey): { cx: number; cy: number; z: number; B?: any } => {
+// the x an actor stands at right now (the same maths the figure is drawn with); the camera ignores the walk-in so framing before an entrance stays as authored
+const xAt = (E: CastE, tq: number, fromEnter = true) => { const mv = fromEnter ? E.moves : E.moves.slice(E.nEnter); let x = fromEnter ? E.base.x : E.spec.x; for (const m of mv) { if (tq < m.t0) break; const u = clamp((tq - m.t0) / (m.t1 - m.t0), 0, 1); x = lerp(m.x0, m.x1, ease(u)); } return x; };
+const camX = (E: CastE, t: number) => xAt(E, t, false);
+const camTarget = (k: CamKey, t: number): { cx: number; cy: number; z: number; B?: any } => {
   const on = k.on && typeof k.on === 'string' && cast[k.on] ? cast[k.on] : null;
-  if ((k as any).shot === 'split') { const on2: string[] = (k as any).on || []; const a = camTarget({ ...k, shot: 'single', on: on2[0] } as any), bb = camTarget({ ...k, shot: 'single', on: on2[1] } as any); return { ...a, z: 1.55, B: { ...bb, z: 1.55 } } as any; }
+  if ((k as any).shot === 'split') { const on2: string[] = (k as any).on || []; const a = camTarget({ ...k, shot: 'single', on: on2[0] } as any, t), bb = camTarget({ ...k, shot: 'single', on: on2[1] } as any, t); return { ...a, z: 1.55, B: { ...bb, z: 1.55 } } as any; }
   if (typeof k.on === 'object' && k.on) { const o: any = k.on; return { cx: o.x, cy: o.y, z: o.z ?? 2.5 }; }
   if (k.shot === 'wide' || visible.length === 0) return { cx: 480, cy: 270, z: D.wideZoom ?? 0.9 };
-  const xs = visible.map((c) => c.spec.x); const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
-  if (k.shot === 'medium' || (!on && k.shot !== 'wide')) return { cx: mid, cy: 292, z: clamp(W * 0.8 / (span + 220), 1.0, 1.06) };
-  const dir = on!.base.dir;
-  if (k.shot === 'single') return { cx: on!.spec.x + dir * 24, cy: 318, z: 1.8 };
-  if (k.shot === 'ots') { const partner = visible.find((c) => c !== on); const px = partner ? partner.spec.x : on!.spec.x; return { cx: (on!.spec.x * 0.4 + px * 0.6), cy: headY(on!) + 30, z: 2.7 }; }
-  return { cx: on!.spec.x + dir * 6, cy: headY(on!) + 22, z: D.closeZoom ?? 3.5 };    // close
+  const xs = visible.map((c) => camX(c, t)); const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
+  if (k.shot === 'medium' || (!on && k.shot !== 'wide')) {
+    const z = clamp(W * 0.8 / (span + 220), 1.0, 1.06); let cx = mid;
+    if (on && !on.spec.hide) { const lim = W / 2 / z - 110, ox = camX(on, t); cx = clamp(cx, ox - lim, ox + lim); }   // a medium on one actor never lets that actor walk out of frame
+    return { cx, cy: 292, z };
+  }
+  const dir = on!.base.dir, ox = camX(on!, t);
+  if (k.shot === 'single') return { cx: ox + dir * 24, cy: 318, z: 1.8 };
+  if (k.shot === 'ots') { const partner = visible.find((c) => c !== on); const px = partner ? camX(partner, t) : ox; const lim = W / 2 / 2.7 - 80; return { cx: clamp(ox * 0.4 + px * 0.6, ox - lim, ox + lim), cy: headY(on!) + 30, z: 2.7 }; }   // over-the-shoulder, but the target actor always stays in frame
+  return { cx: ox + dir * 6, cy: headY(on!) + 22, z: D.closeZoom ?? 3.5 };    // close
 };
 const camKeys: CamKey[] = (D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false, D.pace === 'fast')) as CamKey[];
 camKeys.sort((a, b) => a.t - b.t);
 (window as any).__CAMERA = camKeys;
 const freezes: Array<{ t: number; dur: number }> = D.freezes || [];
 const punches: Array<{ t: number; amt: number }> = (D.punches || []).concat(camKeys.filter((k: any) => k.punch && k.t > 0.05).map((k: any) => ({ t: k.t, amt: 0.13 })));
+// follow-cam: the framing x chases the (moving) target with a critically damped spring (omega 14 -> ~0.14 s lag), replayed on a fixed grid from the shot's cut so renderAt stays a pure function of t
+const FDT = 1 / 120, OMEGA = 14; const followCache = new Map<string, { x: number[]; v: number[] }>();
+const follow = (id: string, t0: number, t: number, raw: (t: number) => number): number => {
+  if (t <= t0) return raw(t);
+  let c = followCache.get(id); if (!c) { c = { x: [raw(t0)], v: [(raw(t0 + 0.02) - raw(t0)) / 0.02] }; followCache.set(id, c); }
+  const n = (t - t0) / FDT, ni = Math.ceil(n);
+  while (c.x.length - 1 < ni) { const j = c.x.length; const x = c.x[j - 1], v = c.v[j - 1]; const nv = v + (OMEGA * OMEGA * (raw(t0 + j * FDT) - x) - 2 * OMEGA * v) * FDT; c.v.push(nv); c.x.push(x + nv * FDT); }
+  const i0 = Math.floor(n); return lerp(c.x[i0], c.x[Math.min(c.x.length - 1, i0 + 1)], n - i0);
+};
+const camTargetF = (i: number, t: number) => {
+  const k = camKeys[i]; const tg: any = camTarget(k, t);
+  if (typeof k.on === 'object' && k.on && !Array.isArray(k.on)) return tg;
+  tg.cx = follow(i + 'a', k.t, t, (tt) => camTarget(k, tt).cx);
+  if (tg.B) tg.B = { ...tg.B, cx: follow(i + 'b', k.t, t, (tt) => (camTarget(k, tt) as any).B.cx) };
+  return tg;
+};
 const camBase = (t: number) => {
   let i = 0; for (let j = 0; j < camKeys.length; j++) if (camKeys[j].t <= t + 1e-6) i = j;
-  const k = camKeys[i], tg = camTarget(k); const end = camKeys[i + 1] ? camKeys[i + 1].t : D.dur; const u = clamp((t - k.t) / Math.max(0.1, end - k.t), 0, 1);
+  const k = camKeys[i], tg = camTargetF(i, t); const end = camKeys[i + 1] ? camKeys[i + 1].t : D.dur; const u = clamp((t - k.t) / Math.max(0.1, end - k.t), 0, 1);
   let { cx, cy, z } = tg;
-  if (k.move === 'pan' && i > 0) { const pv = camTarget(camKeys[i - 1]); const e = ease(clamp((t - k.t) / 0.9, 0, 1)); cx = lerp(pv.cx, cx, e); cy = lerp(pv.cy, cy, e); z = lerp(pv.z, z, e); }
+  if (k.move === 'pan' && i > 0) { const pv = camTargetF(i - 1, t); const e = ease(clamp((t - k.t) / 0.9, 0, 1)); cx = lerp(pv.cx, cx, e); cy = lerp(pv.cy, cy, e); z = lerp(pv.z, z, e); }
   const dr = (k as any).drift as number[] | undefined;
   if (dr) { cx += dr[0] * u; cy += dr[1] * u; z *= 1 + dr[2] * u; }
   else if (k.move === 'push') z *= 1 + 0.06 * u;
@@ -165,11 +190,17 @@ const camAt = (t: number) => {
   for (const p of punches) { const u = (t - p.t) / 0.34; if (u >= 0 && u < 1) r.z *= 1 + p.amt * (1 - easeOut(u)); }
   return r;
 };
-(window as any).__screenOf = (key: string, t: number) => { const E = cast[key]; if (!E) return null; const c = camAt(t); return [W / 2 + (E.spec.x - c.cx) * c.z, H / 2 + (headY(E) - 10 * E.base.s - c.cy) * c.z]; };    // just above the head, so arrows never cross a face
+(window as any).__screenOf = (key: string, t: number) => { const E = cast[key]; if (!E) return null; const c = camAt(ft(t)); return [W / 2 + (xAt(E, onTwos(ft(t))) - c.cx) * c.z, H / 2 + (headY(E) - 10 * E.base.s - c.cy) * c.z]; };    // just above the head, so arrows never cross a face
 
 // overlays avoid the faces of the cast (screen rects at time t) as well as each other's text and the caption band
-const faceRects = (t: number): number[][] => { const c = camAt(t); return visible.map((E) => { const sx = W / 2 + (E.spec.x - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z; return [sx - h, sy - h, sx + h, sy + h]; }); };
-ov = createOverlays(beats, warn, faceRects, (k, t) => (window as any).__screenOf(k, t));
+const ft = (rt: number) => { const fr = freezes.find((q) => rt >= q.t && rt < q.t + q.dur); return fr ? fr.t : rt; };    // the world time behind screen time rt (freeze frames)
+const faceRects = (rt: number): number[][] => {   // head (+ hair) plus a 20% margin, in screen space, following the camera and the actors' walks
+  const t = ft(rt), c = camAt(t), tq = onTwos(t); const out: number[][] = [];
+  for (const E of visible) { const sx = (c.shot === 'split' ? W / 4 : W / 2) + (xAt(E, tq) - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z * 1.2; out.push([sx - h, sy - h, sx + h, sy + h]); if (c.shot === 'split' && c.B) { const sxb = W * 0.75 + (xAt(E, tq) - c.B.cx) * c.B.z, syb = H / 2 + (headY(E) - c.B.cy) * c.B.z, hb = 8.5 * E.base.s * c.B.z * 1.2; out.push([sxb - hb, syb - hb, sxb + hb, syb + hb]); } }
+  return out;
+};
+ov = createOverlays(beats, warn, faceRects, (k, t) => (window as any).__screenOf(k, t), D.dur);
+(window as any).__faces = faceRects; (window as any).__uiCards = uiCards;
 
 // ---------------------------------------------------------------- the frame function
 const gt = gait({ kind: 'walk', period: 1.0, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
@@ -206,7 +237,7 @@ let lastTq = -1;
       const m = mv; base = { ...E.base, x, dir: (mv ? (mv.x1 >= mv.x0 ? 1 : -1) : E.base.dir) as 1 | -1 };
       if (!mv && done.length) base.dir = E.base.dir;
       if (mv) { const dist = Math.abs(x - mv.x0); const phase = dist / ((gt.stride / gt.duty) * E.base.s); const go = Math.min(1, (tq - mv.t0) / 0.3, (mv.t1 - tq) / 0.3);
-        st = E.a.state(t, tq, base); st.pose = 'walk'; st.walk = gt.pose(phase, clamp(go, 0, 1)); const sw = Math.sin(phase * Math.PI * 2) * clamp(go, 0, 1); st.near = E.a.alwaysHeld ? [56, 57] : swingArm(-sw * 30); st.far = swingArm(sw * 30); st.nearHand = 'rest'; st.farHand = 'rest'; st.lean = 2; E.a.fig.draw(st); continue; }
+        st = E.a.state(t, tq, base); st.pose = 'walk'; st.walk = gt.pose(phase, clamp(go, 0, 1)); const sw = Math.sin(phase * Math.PI * 2) * clamp(go, 0, 1); st.near = E.a.heldAt_(tq) ? [56, 57] : swingArm(-sw * 30); st.far = swingArm(sw * 30); st.nearHand = 'rest'; st.farHand = 'rest'; st.lean = 2; E.a.fig.draw(st); continue; }
     }
     st = E.a.state(t, tq, base); E.a.fig.draw(st);
   }

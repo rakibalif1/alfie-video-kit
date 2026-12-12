@@ -644,6 +644,54 @@
    "y2": 290,
    "dur": 0.6,
    "arc": 110
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "news"
+   },
+   "type": "photo",
+   "src": "phone_hand",
+   "style": "collage",
+   "credit": "Dennis Cortes, CC0",
+   "x": 830,
+   "y": 240,
+   "w": 190,
+   "rot": 3,
+   "until": {
+    "line": 54
+   }
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "right"
+   },
+   "type": "collage",
+   "dur": 2.1,
+   "shape": "circle",
+   "doodles": true,
+   "news": "EVISA",
+   "word": "CHECK IT",
+   "wordSize": 78,
+   "items": [
+    {
+     "src": "confetti",
+     "x": 460,
+     "y": 220,
+     "w": 280,
+     "rot": -4
+    },
+    {
+     "src": "passport_uk",
+     "x": 790,
+     "y": 225,
+     "w": 230,
+     "rot": 5
+    }
+   ],
+   "credit": "jencu, CC BY 2.0; Paulwidnes1, CC BY-SA 4.0",
+   "sfx": "thud"
   }
  ],
  "pace": "fast",

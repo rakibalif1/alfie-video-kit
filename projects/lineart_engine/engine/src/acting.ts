@@ -67,13 +67,13 @@ const PERSONA: Record<string, { calm: string[]; strong: Record<string, string[]>
 };
 
 interface PKey { t: number; pose: string; tilt?: number }
-export interface Act { t: number; who: string; expr?: string; dur?: number; gesture?: string; hold?: string; held?: string; look?: string }
+export interface Act { t: number; who: string; expr?: string; dur?: number; gesture?: string; hold?: string; held?: string; keep?: boolean; look?: string }
 export interface Seg { t0: number; t1: number; name: string; ri: number; ro: number; k?: number }
 
 export class Actor {
   key: string; fig: any; x: number; y: number; dir: 1 | -1; s: number; pose: 'stand' | 'sit' | 'walk';
   segs: Seg[] = []; pulses: number[] = []; nods: number[] = []; pkeys: PKey[] = []; blinks: number[] = []; glances: Array<[number, number, number, number]> = [];
-  speakLines: Line[] = []; rest: string; held = ''; heldAt: Array<[number, string]> = []; trembleSpans: Array<[number, number]> = [];
+  speakLines: Line[] = []; rest: string; held = ''; heldAt: Array<[number, string, number?]> = []; alwaysUntil = 1e9; trembleSpans: Array<[number, number]> = [];
   sp = { nx: new Spring(70, 9), ny: new Spring(70, 9), fx: new Spring(70, 9), fy: new Spring(70, 9), tilt: new Spring(80, 10), lift: new Spring(90, 10), sway: new Spring(14, 5), nod: new Spring(120, 11) };
   simN = 0; alwaysHeld = ''; baseExpr = '';
   constructor(o: any) { Object.assign(this, o); this.rest = o.rest || REST[o.key] || 'down'; }
@@ -123,7 +123,7 @@ export class Actor {
   nodAt(t: number): number { let n = 0; for (const nt of this.nods) { const u = t - nt; if (u >= 0 && u < 0.45) n = Math.max(n, Math.sin(Math.PI * u / 0.45) * 1.2); } return n; }
   swayTarget(t: number): number { return Math.sin(t * 0.37 + hash(this.key) % 7) * 0.9; }
   tremAt(t: number): number { for (const [a, b] of this.trembleSpans) if (t >= a - 0.2 && t <= b + 0.2) return smooth(a - 0.2, a + 0.2, t) * (1 - smooth(b, b + 0.2, t)); return 0; }
-  heldAt_(t: number): string { let h = this.alwaysHeld; for (const [a, n] of this.heldAt) if (t >= a) h = n; return h; }
+  heldAt_(t: number): string { let h = t < this.alwaysUntil ? this.alwaysHeld : ''; for (const [a, n, u] of this.heldAt) if (t >= a) h = (u !== undefined && t >= u) ? '' : n; return h; }   // props from acts auto-drop at [2]=until
 
   /** advance the follow-through springs by fixed 1/48 s steps up to time t (deterministic) */
   simTo(t: number) {
@@ -166,7 +166,7 @@ export class Actor {
 }
 
 // ---------------------------------------------------------------- the director: builds the tracks
-export function directCast(actors: Record<string, Actor>, lines: Line[], acts: Act[], dur: number) {
+export function directCast(actors: Record<string, Actor>, lines: Line[], acts: Act[], dur: number, keepCast: Record<string, boolean> = {}) {
   const keys = Object.keys(actors);
   const R = seeded(77);
   for (const k of keys) { actors[k].speakLines = lines.filter((l) => l.speaker === k); }
@@ -223,9 +223,14 @@ export function directCast(actors: Record<string, Actor>, lines: Line[], acts: A
     const A = actors[a.who]; if (!A) continue;
     if (a.expr) A.segs.push({ t0: a.t - 0.1, t1: a.t + (a.dur ?? 1.6), name: a.expr, ri: 0.2, ro: 0.5 });
     if (a.gesture) addGesture(A, a.gesture, a.t);
-    if (a.held !== undefined) A.heldAt.push([a.t, a.held === 'none' ? '' : a.held]);
+    if (a.held !== undefined) {   // a prop from an act drops 0.3 s after the line being spoken (or, if it is nearly over, the next one) ends, unless keep:true
+      const nm = a.held === 'none' ? '' : a.held; const ln = lines.find((l) => l.end > a.t + 0.8);
+      A.heldAt.push([a.t, nm, nm && !a.keep && ln ? ln.end + 0.3 : undefined]);
+    }
     if (a.expr === 'worried' || a.expr === 'shocked') A.trembleSpans.push([a.t, a.t + (a.dur ?? 1.6)]);
   }
+  // a cast-level held prop (scene start) drops when the second line starts, unless the cast entry has keep:true
+  for (const k of keys) if (actors[k].alwaysHeld && !keepCast[k] && lines.length > 1) actors[k].alwaysUntil = lines[1].start;
   for (const k of keys) { actors[k].pkeys.sort((a, b) => a.t - b.t); actors[k].segs.sort((a, b) => a.t0 - b.t0); actors[k].heldAt.sort((a, b) => a[0] - b[0]); actors[k].simReset(); }
 }
 

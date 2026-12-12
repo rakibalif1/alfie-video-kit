@@ -461,7 +461,8 @@
    "rot": -3,
    "until": {
     "line": 48
-   }
+   },
+   "style": "collage"
   },
   {
    "at": {
@@ -503,6 +504,54 @@
    "x2": 280,
    "y2": 310,
    "dur": 0.7
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "packed"
+   },
+   "type": "photo",
+   "src": "suitcase",
+   "style": "collage",
+   "credit": "Sandrine Z, CC BY-SA 4.0",
+   "x": 830,
+   "y": 230,
+   "w": 190,
+   "rot": -3,
+   "until": {
+    "line": 45
+   }
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "crisps"
+   },
+   "type": "collage",
+   "dur": 2.6,
+   "shape": "circle",
+   "shapeColor": "#C8302B",
+   "doodles": true,
+   "word": "DON'T LEAVE",
+   "wordSize": 72,
+   "items": [
+    {
+     "src": "departure_board",
+     "x": 460,
+     "y": 215,
+     "w": 290,
+     "rot": -3
+    },
+    {
+     "src": "border_force_passport_control",
+     "x": 790,
+     "y": 225,
+     "w": 250,
+     "rot": 5
+    }
+   ],
+   "credit": "Kgbo, CC BY-SA 4.0; Eric Fischer, CC BY 2.0",
+   "sfx": "thud"
   }
  ],
  "pace": "fast",

@@ -571,6 +571,54 @@
     "line": 4,
     "text": "never"
    }
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "Zero"
+   },
+   "type": "photo",
+   "src": "alarm_clock",
+   "style": "collage",
+   "credit": "arvind grover, CC BY-SA 2.0",
+   "x": 830,
+   "y": 210,
+   "w": 230,
+   "rot": 3,
+   "until": {
+    "line": 1,
+    "text": "Quiet"
+   }
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "long"
+   },
+   "type": "collage",
+   "dur": 3.0,
+   "shape": "circle",
+   "doodles": true,
+   "news": "NO EMAIL",
+   "word": "NOT A NO",
+   "items": [
+    {
+     "src": "phone_hand",
+     "x": 480,
+     "y": 215,
+     "w": 270,
+     "rot": -4
+    },
+    {
+     "src": "post_box_uk",
+     "x": 190,
+     "y": 210,
+     "w": 200,
+     "rot": 5
+    }
+   ],
+   "credit": "Dennis Cortes, CC0; Dunkaist, CC BY-SA 4.0",
+   "sfx": "thud"
   }
  ],
  "pace": "fast"

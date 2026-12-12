@@ -29,6 +29,12 @@ for f in files:
     if len(cast) >= 3 and cam and tight / len(cam) > .5: out.append(f"W2 {n}: {tight}/{len(cam)} shots tight with {len(cast)} cast")
     if d['location'] in OUT and not d.get('weather') and not d.get('wind') and not d.get('birds'): out.append(f"W4 {n}: outdoor '{d['location']}' without weather/wind/birds")
     for b in d.get('beats', []):
+        if b.get('type') == 'collage':
+            for it in b.get('items', []):
+                if not glob.glob(f"{V}/inserts/src/{it.get('src', '?')}.*"): out.append(f"E5 {n}: collage item src '{it.get('src')}' not in inserts/src")
+            if not b.get('credit'): out.append(f"E6 {n}: collage at {b.get('at')} has no credit")
+            if 'until' not in b and not 1.5 <= float(b.get('dur', 4.0)) <= 4: out.append(f"W7 {n}: collage dur {b.get('dur')} outside 1.5-4 s")
+            continue
         if b.get('type') != 'photo': continue
         if not glob.glob(f"{V}/inserts/src/{b.get('src', '?')}.*"): out.append(f"E5 {n}: photo src '{b.get('src')}' not in inserts/src")
         if not b.get('credit'): out.append(f"E6 {n}: photo '{b.get('src')}' has no credit")

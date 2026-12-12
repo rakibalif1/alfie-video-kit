@@ -648,7 +648,8 @@
    "until": {
     "line": 30,
     "text": "inside"
-   }
+   },
+   "style": "collage"
   },
   {
    "at": {
@@ -731,6 +732,60 @@
    "x2": 320,
    "y2": 300,
    "dur": 0.7
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "cannot"
+   },
+   "type": "collage",
+   "dur": 3.0,
+   "shape": "circle",
+   "shapeColor": "#C8302B",
+   "doodles": true,
+   "news": "HELLO?",
+   "word": "CAN'T HEAR YOU",
+   "wordSize": 60,
+   "items": [
+    {
+     "src": "marsham_home_office",
+     "x": 470,
+     "y": 215,
+     "w": 300,
+     "rot": -3
+    },
+    {
+     "src": "queue",
+     "x": 180,
+     "y": 200,
+     "w": 200,
+     "rot": 5
+    },
+    {
+     "src": "phone_box_red",
+     "x": 790,
+     "y": 210,
+     "w": 150,
+     "rot": 6
+    }
+   ],
+   "credit": "Steph Gray, CC BY-SA 2.0; Ciara Ni Riain, CC BY-SA 4.0; Christoph Braun, CC0",
+   "sfx": "thud"
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "breathe"
+   },
+   "type": "photo",
+   "src": "mug_tea",
+   "style": "collage",
+   "credit": "Acabashi, CC BY-SA 4.0",
+   "x": 830,
+   "y": 200,
+   "w": 230,
+   "rot": -3,
+   "until": "end"
   }
  ],
  "pace": "fast",

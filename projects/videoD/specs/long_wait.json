@@ -764,6 +764,54 @@
    "x2": 420,
    "y2": 310,
    "dur": 0.7
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "longer"
+   },
+   "type": "photo",
+   "src": "snail",
+   "style": "collage",
+   "credit": "Roger Heslop, CC BY 4.0",
+   "x": 830,
+   "y": 240,
+   "w": 220,
+   "rot": 3,
+   "until": {
+    "line": 40
+   }
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "forums"
+   },
+   "type": "collage",
+   "dur": 2.8,
+   "shape": "half",
+   "doodles": true,
+   "news": "WAIT",
+   "word": "SLOW ≠ NO",
+   "wordSize": 74,
+   "items": [
+    {
+     "src": "hourglass",
+     "x": 470,
+     "y": 225,
+     "w": 250,
+     "rot": -4
+    },
+    {
+     "src": "alarm_clock",
+     "x": 790,
+     "y": 225,
+     "w": 250,
+     "rot": 5
+    }
+   ],
+   "credit": "Aaaatu, CC BY-SA 4.0; arvind grover, CC BY-SA 2.0",
+   "sfx": "thud"
   }
  ],
  "pace": "fast",
