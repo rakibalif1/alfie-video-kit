@@ -202,6 +202,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - No card, photo, list or letter may ever cover a character's face.
 - Held props (letter/envelope, tablet, form) must not stay stuck on a character: they drop after use.
 - In zoomed shots the camera follows the character; nobody walks out of a close-up.
+- Real photos may show brand names and logos (owner, Dec 12). Keep the jokes; Chatterbox stays the voice (macOS `say` was tested and was worse).
 - Jokes must land in the voice. If the TTS can't deliver the emotion, cut the joke rather than keep a weird-sounding one.
 
 ## OWNER RULE: NO "NEXT VIDEO" AT THE END (Dec 8 2026), applies to EVERY video
