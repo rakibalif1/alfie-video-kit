@@ -526,6 +526,8 @@
   var veilRect = el("rect", { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
   var ui = el("g", {}, svg);
   var uiCards = el("g", {}, ui);
+  var uiCollage = el("g", {}, ui);
+  var uiTags = el("g", {}, ui);
   var uiCaps = el("g", {}, ui);
   var flash = el("rect", { x: 0, y: 0, width: W, height: H, fill: "#ffffff", opacity: 0, "pointer-events": "none" }, svg);
   var fade = el("rect", { x: 0, y: 0, width: W, height: H, fill: PAPER, opacity: 0, "pointer-events": "none" }, svg);
@@ -2817,9 +2819,229 @@
   LOCATIONS.student_house_street = LOCATIONS.student_house_street;
   var OUTDOOR = ["bus_stop", "campus_quad", "high_street", "park", "student_house_street"];
 
+  // src/collage.ts
+  var INK = "#151311";
+  var PAL = { red: "#C8302B", blue: "#2343A8", yellow: "#E9B43A", cream: "#F3EEE4", ink: INK, green: "#3a8f5c", pink: "#e98fa0" };
+  var TILE_COL = [["#F3EEE4", INK], ["#C8302B", "#F3EEE4"], ["#2343A8", "#F3EEE4"], ["#E9B43A", INK], ["#151311", "#F3EEE4"], ["#D9D5CE", INK], ["#F3EEE4", "#C8302B"], ["#e98fa0", INK]];
+  var TILE_FONT = ['"Liberation Serif","DejaVu Serif",Georgia,serif', '"Liberation Sans","DejaVu Sans",Arial,sans-serif', '"Liberation Mono","DejaVu Sans Mono","Courier New",monospace', '"DejaVu Serif",Georgia,serif', 'Kalam,"Comic Sans MS",cursive'];
+  var prog = (t, t0, d) => clamp((t - t0) / d, 0, 1);
+  var cid = 0;
+  var shared = false;
+  function tornPath(w, h, seed, amp = 3, step = 30) {
+    const R2 = seeded(seed), pts = [], per = [[-w / 2, -h / 2, w / 2, -h / 2], [w / 2, -h / 2, w / 2, h / 2], [w / 2, h / 2, -w / 2, h / 2], [-w / 2, h / 2, -w / 2, -h / 2]];
+    per.forEach(([x0, y0, x1, y1], si) => {
+      const len = Math.hypot(x1 - x0, y1 - y0), n = Math.max(2, Math.round(len / step));
+      const nx = si === 0 ? [0, -1] : si === 1 ? [1, 0] : si === 2 ? [0, 1] : [-1, 0];
+      for (let i = 0; i < n; i++) {
+        const u = i / n + R2(-0.15, 0.15) / n * (i ? 1 : 0), k = R2(-amp, amp);
+        pts.push([lerp(x0, x1, u) + nx[0] * k, lerp(y0, y1, u) + nx[1] * k]);
+      }
+    });
+    return "M" + pts.map((p) => `${f(p[0])} ${f(p[1])}`).join("L") + "Z";
+  }
+  function shareDefs() {
+    if (shared) return;
+    shared = true;
+    const mk2 = (tag, a, p = defs) => el(tag, a, p);
+    const cr = mk2("filter", { id: "cg-crumple", x: 0, y: 0, width: W, height: H, filterUnits: "userSpaceOnUse", "color-interpolation-filters": "sRGB" });
+    mk2("feTurbulence", { type: "fractalNoise", baseFrequency: "0.006 0.009", numOctaves: 4, seed: 9, result: "n" }, cr);
+    const dl = mk2("feDiffuseLighting", { in: "n", surfaceScale: 7, diffuseConstant: 1.05, "lighting-color": "#fff", result: "l" }, cr);
+    mk2("feDistantLight", { azimuth: 235, elevation: 46 }, dl);
+    mk2("feColorMatrix", { in: "l", type: "matrix", values: "0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1.5 0 0 0 1.25" }, cr);
+    const gr = mk2("filter", { id: "cg-grain", x: 0, y: 0, width: W, height: H, filterUnits: "userSpaceOnUse" });
+    mk2("feTurbulence", { type: "fractalNoise", baseFrequency: 0.85, numOctaves: 2, seed: 4 }, gr);
+    mk2("feColorMatrix", { values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.38 0" }, gr);
+    const sh = mk2("filter", { id: "cg-shadow", x: "-20%", y: "-20%", width: "140%", height: "140%" });
+    mk2("feDropShadow", { dx: 3, dy: 5, stdDeviation: 4, "flood-color": "#000", "flood-opacity": 0.38 }, sh);
+    const gy = mk2("filter", { id: "cg-gray", "color-interpolation-filters": "sRGB" });
+    mk2("feColorMatrix", { type: "saturate", values: 0 }, gy);
+    const ct = mk2("feComponentTransfer", {}, gy);
+    mk2("feFuncR", { type: "linear", slope: 1.3, intercept: -0.02 }, ct);
+    mk2("feFuncG", { type: "linear", slope: 1.3, intercept: -0.02 }, ct);
+    mk2("feFuncB", { type: "linear", slope: 1.3, intercept: -0.02 }, ct);
+    const th = mk2("filter", { id: "cg-thr", "color-interpolation-filters": "sRGB" });
+    const t2 = mk2("feComponentTransfer", {}, th);
+    for (const c of ["feFuncR", "feFuncG", "feFuncB"]) mk2(c, { type: "linear", slope: 14, intercept: -13.6 }, t2);
+    mk2("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.08  0 0 0 0 0.07  0 0 0 0 0.07  -1 0 0 0 1" }, th);
+    const rg = mk2("radialGradient", { id: "cg-dotg", cx: 0.5, cy: 0.5, r: 0.7071 });
+    mk2("stop", { offset: 0, "stop-color": "#000" }, rg);
+    mk2("stop", { offset: 1, "stop-color": "#fff" }, rg);
+    const pt3 = mk2("pattern", { id: "cg-dots", width: 6, height: 6, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" });
+    mk2("rect", { width: 6, height: 6, fill: "url(#cg-dotg)" }, pt3);
+    const sg = mk2("linearGradient", { id: "cg-edge", x1: 0, x2: 1, y1: 0, y2: 0 });
+    mk2("stop", { offset: 0, "stop-color": "#000", "stop-opacity": 0 }, sg);
+    mk2("stop", { offset: 1, "stop-color": "#000", "stop-opacity": 0.4 }, sg);
+  }
+  var collageDefs = shareDefs;
+  function toneImage(p, href, w, h, tone, tint, clip) {
+    shareDefs();
+    const g = el("g", clip ? { "clip-path": `url(#${clip})` } : {}, p);
+    el("rect", { x: -w / 2, y: -h / 2, width: w, height: h, fill: tint }, g);
+    if (tone === "halftone") {
+      const hg = el("g", { filter: "url(#cg-thr)" }, g);
+      const im = el("image", { x: -w / 2, y: -h / 2, width: w, height: h, preserveAspectRatio: "xMidYMid slice", filter: "url(#cg-gray)" }, hg);
+      im.setAttribute("href", href);
+      el("rect", { x: -w / 2, y: -h / 2, width: w, height: h, fill: "url(#cg-dots)", style: "mix-blend-mode:plus-lighter" }, hg);
+    } else {
+      const im = el("image", { x: -w / 2, y: -h / 2, width: w, height: h, preserveAspectRatio: "xMidYMid slice", filter: tone === "duotone" ? "url(#cg-gray)" : "" }, g);
+      im.setAttribute("href", href);
+      if (tone === "duotone") {
+        im.style.mixBlendMode = "multiply";
+      }
+    }
+    return g;
+  }
+  var doodle = (p, kind, x, y, s, col, rot) => {
+    const g = el("g", { transform: `translate(${f(x)} ${f(y)}) rotate(${f(rot)}) scale(${f(s)})`, fill: "none", stroke: col, "stroke-width": 3, "stroke-linecap": "round", "stroke-linejoin": "round" }, p);
+    const d = {
+      spark: "M0 -22 L5 -6 L22 0 L5 6 L0 22 L-5 6 L-22 0 L-5 -6Z",
+      star: "M0 -22 L6 -7 L22 -7 L9 3 L14 19 L0 10 L-14 19 L-9 3 L-22 -7 L-6 -7Z",
+      arrow: "M-24 8 Q-4 -22 22 -6 M10 -18 L23 -5 L8 4",
+      spiral: "M0 0 Q6 -2 6 4 Q4 12 -6 10 Q-16 6 -12 -6 Q-4 -20 12 -14 Q26 -6 22 10",
+      loop: "M-26 6 Q-14 -18 0 -4 Q14 14 24 -8 M-8 -10 Q4 -22 10 -8",
+      cross: "M-14 -14 L14 14 M14 -14 L-14 14",
+      under: "M-26 4 Q-12 -4 0 4 T26 4 M-22 12 Q-8 6 4 12 T26 10",
+      circle: "M-20 0 Q-22 -22 4 -22 Q26 -18 22 4 Q18 24 -6 22 Q-26 18 -22 -6"
+    };
+    el("path", { d: d[kind] || d.spark }, g);
+    return g;
+  };
+  function buildCollage(b) {
+    shareDefs();
+    const id = ++cid, seed = Math.round(b.t * 100) + 31 * id, R2 = seeded(seed);
+    const wrap = el("g", { opacity: 0 }, uiCollage);
+    const root = el("g", {}, wrap);
+    const dir = b.out === "left" ? -1 : 1, base = b.paper || "#e9e4d8";
+    const gw = W + 40, gh = H + 40;
+    const edge = tornPath(gw, gh, seed + 3, 5, 14), gp = tornPath(gw - 8, gh - 8, seed + 5, 3, 16);
+    const ground = el("g", { transform: `translate(${W / 2} ${H / 2})` }, root);
+    el("path", { d: edge, fill: "#fbfaf5" }, ground);
+    el("path", { d: gp, fill: base }, ground);
+    const tex = el("g", { "clip-path": `url(#cgc${id})` }, root);
+    el("clipPath", { id: "cgc" + id }, defs).appendChild(el("path", { d: gp, transform: `translate(${W / 2} ${H / 2})` }));
+    el("rect", { x: 0, y: 0, width: W, height: H, fill: "#000", filter: "url(#cg-crumple)", opacity: 0.5 }, tex);
+    el("rect", { x: 0, y: 0, width: W, height: H, fill: "#000", filter: "url(#cg-grain)", opacity: 0.35 }, tex);
+    const parts = [];
+    const add = (kind, t, rot = 0) => {
+      const g = el("g", {}, root);
+      parts.push({ g, t, kind, rot });
+      return g;
+    };
+    const its = (b.items || []).map((it, i) => ({ ...it }));
+    const dflt = [[480, 235, 400], [190, 190, 230], [775, 200, 230], [210, 365, 200], [760, 370, 210]];
+    its.forEach((it, i) => {
+      const d = dflt[i % dflt.length];
+      it.x = it.x ?? d[0];
+      it.y = it.y ?? d[1];
+      it.w = it.w ?? d[2];
+      it.rot = it.rot ?? R2(-7, 7);
+      it.t = it.t ?? b.t + 0.05 + i * 0.16;
+    });
+    const hero = its[0] || { x: 480, y: 235, w: 300 };
+    if (b.shape && b.shape !== "none") {
+      const g = add("shape", b.t + 0.04, 0);
+      const col = b.shapeColor || PAL.red, r = b.shapeR ?? Math.max(120, hero.w * 0.55);
+      if (b.shape === "half") el("path", { d: `M${f(hero.x - r)} ${f(hero.y + r * 0.55)} A${r} ${r} 0 0 1 ${f(hero.x + r)} ${f(hero.y + r * 0.55)}Z`, fill: col }, g);
+      else el("circle", { cx: hero.x + 24, cy: hero.y + 14, r, fill: col }, g);
+    }
+    if (b.doodles || b.grid) {
+      const g = add("grid", b.t + 0.05, 0);
+      const gx = 520, gy = 40, gw2 = 400, gh2 = 300, st = 36;
+      let d = "";
+      for (let x = 0; x <= gw2; x += st) d += `M${gx + x + R2(-0.8, 0.8)} ${gy}V${gy + gh2}`;
+      for (let y = 0; y <= gh2; y += st) d += `M${gx} ${gy + y + R2(-0.8, 0.8)}H${gx + gw2}`;
+      el("path", { d, stroke: "#3b3b3b", "stroke-width": 0.9, opacity: 0.32, fill: "none", transform: `rotate(-3 ${gx} ${gy})` }, g);
+    }
+    if (b.doodles || b.news) {
+      const g = add("news", b.t + 0.08, 0), nx = 80, ny = 330, nw = 210, nh = 120;
+      const ng = el("g", { transform: `translate(${nx} ${ny}) rotate(-5)` }, g);
+      el("path", { d: tornPath(nw, nh, seed + 12, 3.5, 9), fill: "#e2dccb", transform: `translate(${nw / 2} ${nh / 2})`, filter: "url(#cg-shadow)" }, ng);
+      const h = el("text", { x: 14, y: 30, "font-size": 24, "font-family": TILE_FONT[0], "font-weight": 900, fill: INK }, ng);
+      h.textContent = b.news || "EXTRA! EXTRA!";
+      for (let i = 0; i < 6; i++) el("rect", { x: 14, y: 44 + i * 11.5, width: (i % 3 === 2 ? 110 : 180) - R2(0, 20), height: 4.5, fill: "#444", opacity: 0.55 }, ng);
+    }
+    const itG = [];
+    its.forEach((it, i) => {
+      const g = add("sticker", it.t, it.rot), asp = (it.ih || 3) / (it.iw || 4), maxH = it.maxH ?? 340, w = Math.min(it.w, maxH / asp), h = w * asp, pad = 9, k = `${id}_${i}`;
+      const inner = el("g", { filter: "url(#cg-shadow)" }, g);
+      el("path", { d: tornPath(w + pad * 2, h + pad * 2, seed + 40 + i, 3.5, 44), fill: "#fff" }, inner);
+      el("clipPath", { id: "cgi" + k }, defs).appendChild(el("path", { d: tornPath(w, h, seed + 60 + i, 1.5, 70) }));
+      const href = it.img || `img/${it.src}.jpg`;
+      const tone = it.tone || b.tone || "";
+      if (tone) toneImage(inner, href, w, h, tone, it.tint || PAL.cream, "cgi" + k);
+      else {
+        const im = el("image", { x: -w / 2, y: -h / 2, width: w, height: h, preserveAspectRatio: "xMidYMid slice", "clip-path": `url(#cgi${k})` }, inner);
+        im.setAttribute("href", href);
+      }
+      itG.push({ g, x: it.x, y: it.y, rot: it.rot });
+    });
+    const word = (b.word || "").toString();
+    const tiles = [];
+    const wt = b.wordAt ?? b.t + 0.7;
+    if (word) {
+      const size = b.wordSize ?? 74, adv = size * 0.82, wc = 0.5;
+      const letters = word.split("");
+      const total = letters.length * adv;
+      const x0 = (b.wordX ?? 480) - total / 2 + adv / 2, y0 = b.wordY ?? 372;
+      letters.forEach((ch, i) => {
+        if (ch === " ") return;
+        const [bg2, fg] = TILE_COL[Math.floor(R2(0, TILE_COL.length))], fnt = TILE_FONT[Math.floor(R2(0, TILE_FONT.length))];
+        const rot = R2(-9, 9), tw_ = adv * R2(0.92, 1.08), th = size * R2(1, 1.18);
+        const g = add("tile", wt + i * 0.09, rot);
+        const ii = el("g", { filter: "url(#cg-shadow)" }, g);
+        el("path", { d: tornPath(tw_, th, seed + 100 + i, 2.2, 16), fill: bg2 }, ii);
+        const tx = el("text", { x: 0, y: size * 0.34, "text-anchor": "middle", "font-size": size * (bg2 === "#151311" ? 0.86 : 0.9), "font-family": fnt, "font-weight": 900, fill: fg }, ii);
+        tx.textContent = ch;
+        tiles.push({ g, x: x0 + i * adv + R2(-3, 3), y: y0 + R2(-7, 7), rot, t: wt + i * 0.09 });
+      });
+    }
+    const dds = [];
+    if (b.doodles) {
+      const spots = [["spark", 880, 410, 1.4, PAL.red], ["loop", 70, 80, 1.2, INK], ["star", 905, 70, 1.1, PAL.blue], ["arrow", 330, 480, 1.3, INK], ["under", 640, 485, 1.3, PAL.red], ["circle", 120, 215, 1.3, INK]];
+      spots.forEach(([k, x, y, s, c], i) => {
+        const g = add("doodle", b.t + 0.3 + i * 0.12, 0);
+        doodle(g, k, x, y, s, c, R2(-20, 20));
+        dds.push(g);
+      });
+    }
+    if (b.credit) {
+      const g = add("credit", b.t + 0.3, 0);
+      const tx = el("text", { x: 14, y: 16, "font-size": 9.5, "font-family": TILE_FONT[1], fill: "#555", opacity: 0.9 }, g);
+      tx.textContent = `Photos: ${b.credit}`;
+    }
+    const cx = W / 2, cy = H / 2, tIn = b.t, tOut = b.until - 0.34;
+    const update = (t) => {
+      const live = t >= tIn - 0.01 && t <= b.until + 0.02;
+      wrap.setAttribute("opacity", live ? "1" : "0");
+      wrap.style.visibility = live ? "" : "hidden";
+      if (!live) return;
+      const u = prog(t, tIn, 0.18), s = lerp(1.15, 1, easeOut(u)), v = prog(t, tOut, 0.34), ox = dir * (W + 70) * v * v * (3 - 2 * v) * 1, rr = dir * v * 4;
+      root.setAttribute("transform", `translate(${f(cx + ox)} ${f(cy + (1 - easeOut(u)) * 5)}) rotate(${f(rr)}) scale(${f(s)}) translate(${-cx} ${-cy})`);
+      for (const p of parts) {
+        const a = prog(t, p.t, p.kind === "tile" ? 0.14 : p.kind === "shape" ? 0.25 : 0.22), vis = a > 0;
+        p.g.setAttribute("opacity", vis ? "1" : "0");
+        if (!vis) continue;
+        if (p.kind === "sticker") {
+          const it = itG.find((q) => q.g === p.g);
+          const e = backOut(a, 2);
+          p.g.setAttribute("transform", `translate(${f(it.x)} ${f(it.y)}) rotate(${f(it.rot + (1 - e) * 12)}) scale(${f(0.55 + 0.45 * e)})`);
+        } else if (p.kind === "tile") {
+          const it = tiles.find((q) => q.g === p.g);
+          const e = easeOut(a);
+          p.g.setAttribute("transform", `translate(${f(it.x)} ${f(it.y - (1 - e) * 46)}) rotate(${f(it.rot + (1 - e) * 14)}) scale(${f(1 + 0.55 * (1 - e))})`);
+        } else if (p.kind === "shape") {
+          p.g.setAttribute("transform", `translate(${f(cx)} ${f(cy)}) scale(${f(0.3 + 0.7 * backOut(a, 1.4))}) translate(${-cx} ${-cy})`);
+        } else if (p.kind === "doodle") {
+          p.g.setAttribute("opacity", f(a));
+        }
+      }
+    };
+    return { b, update, t0: b.t, t1: b.until, wrap };
+  }
+
   // src/overlays.ts
   var FONT = 'Kalam, "Patrick Hand", "Comic Sans MS", cursive';
-  var INK = "#1c1c1c";
+  var INK2 = "#1c1c1c";
   var wob = (w, h, seed, j = 1.6) => {
     const R2 = seeded(seed);
     const c = [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2]].map(([x, y]) => [x + R2(-j, j), y + R2(-j, j)]);
@@ -2830,7 +3052,7 @@
     }
     return d + "Z";
   };
-  var text = (p, s, x, y, size, fill = INK, anchor = "middle", extra = {}) => {
+  var text = (p, s, x, y, size, fill = INK2, anchor = "middle", extra = {}) => {
     const t = el("text", { x, y, "font-size": size, "text-anchor": anchor, fill, "font-family": FONT, "font-weight": 700, ...extra }, p);
     t.textContent = s;
     return t;
@@ -2848,13 +3070,13 @@
     return out;
   };
   var tw = (s, size) => s.length * size * 0.6;
-  var prog = (t, t0, d) => clamp((t - t0) / d, 0, 1);
+  var prog2 = (t, t0, d) => clamp((t - t0) / d, 0, 1);
   var uid = 0;
   var paper = (g, w, h, seed, fill = "#fffbec", tape = true) => {
-    el("path", { d: wob(w, h, seed), fill: INK, opacity: 0.12, transform: "translate(3.5 4.5)" }, g);
-    el("path", { d: wob(w, h, seed), fill, stroke: INK, "stroke-width": 1.3, "stroke-linejoin": "round" }, g);
-    el("path", { d: wob(w - 3, h - 3, seed + 5, 1.2), fill: "none", stroke: INK, "stroke-width": 0.5, opacity: 0.5 }, g);
-    if (tape) for (const sx of [-1, 1]) el("path", { d: `M${f(sx * w * 0.36 - 14)} ${f(-h / 2 - 4)} L${f(sx * w * 0.36 + 12)} ${f(-h / 2 - 6)} L${f(sx * w * 0.36 + 15)} ${f(-h / 2 + 6)} L${f(sx * w * 0.36 - 11)} ${f(-h / 2 + 8)}Z`, fill: "#ead8a0", stroke: INK, "stroke-width": 0.5, opacity: 0.85 }, g);
+    el("path", { d: wob(w, h, seed), fill: INK2, opacity: 0.12, transform: "translate(3.5 4.5)" }, g);
+    el("path", { d: wob(w, h, seed), fill, stroke: INK2, "stroke-width": 1.3, "stroke-linejoin": "round" }, g);
+    el("path", { d: wob(w - 3, h - 3, seed + 5, 1.2), fill: "none", stroke: INK2, "stroke-width": 0.5, opacity: 0.5 }, g);
+    if (tape) for (const sx of [-1, 1]) el("path", { d: `M${f(sx * w * 0.36 - 14)} ${f(-h / 2 - 4)} L${f(sx * w * 0.36 + 12)} ${f(-h / 2 - 6)} L${f(sx * w * 0.36 + 15)} ${f(-h / 2 + 6)} L${f(sx * w * 0.36 - 11)} ${f(-h / 2 + 8)}Z`, fill: "#ead8a0", stroke: INK2, "stroke-width": 0.5, opacity: 0.85 }, g);
   };
   var clipRev = (g, w, h) => {
     const id = "cl" + uid++;
@@ -2883,7 +3105,7 @@
   var CITIES = { london: [51.5, -0.12], manchester: [53.48, -2.24], birmingham: [52.48, -1.9], edinburgh: [55.95, -3.19], cardiff: [51.48, -3.18], leeds: [53.8, -1.55], glasgow: [55.86, -4.25], belfast: [54.6, -5.93], bristol: [51.45, -2.59] };
   var proj = (lat, lon, k) => [(lon + 11) * k * 0.58, (59 - lat) * k];
   function build(b) {
-    const wrap = el("g", { opacity: 0 }, uiCards);
+    const wrap = el("g", { opacity: 0 }, b.type === "tag" ? uiTags : uiCards);
     const inner = el("g", {}, wrap);
     const T2 = b.type;
     const seed = Math.round(b.t * 100) + 7;
@@ -2921,8 +3143,8 @@
       }
       at(X2, Y, w, h);
       upd = (t) => {
-        if (markRun) markRun(easeOut(prog(t, b.markAt ?? b.t + 1.2, 0.4)));
-        cl.set(easeOut(prog(t, b.t + 0.15, b.wipe ?? 0.9)));
+        if (markRun) markRun(easeOut(prog2(t, b.markAt ?? b.t + 1.2, 0.4)));
+        cl.set(easeOut(prog2(t, b.t + 0.15, b.wipe ?? 0.9)));
         if (b.shake) {
           const a = smooth(b.t + 0.4, b.t + 0.8, t) * (1 - smooth(b.until - 0.5, b.until, t));
           setT(inner, Math.sin(t * 29) * 1.6 * a, Math.sin(t * 37) * 1.2 * a, Math.sin(t * 23) * 0.9 * a);
@@ -2937,22 +3159,22 @@
       lines2.forEach((l, i) => text(cl.c, l, 0, -h / 2 + 26 + i * size * 1.25, size));
       at(X2, Y, w, h);
       upd = (t) => {
-        cl.set(easeOut(prog(t, b.t + 0.1, 0.7)));
+        cl.set(easeOut(prog2(t, b.t + 0.1, 0.7)));
         setT(inner, 0, Math.sin(t * 1.2) * 1, Math.sin(t) * 0.5);
       };
     } else if (T2 === "letter") {
       const w = b.w ?? 250, h = b.h ?? 300;
       paper(inner, w, h, seed, "#fffdf4", false);
-      el("path", { d: `M${w / 2 - 34} ${-h / 2} l34 0 l0 34Z`, fill: "#e6853a", stroke: INK, "stroke-width": 0.8 }, inner);
-      text(inner, b.head || "CITY COUNCIL", -w / 2 + 20, -h / 2 + 34, 18, INK, "start");
+      el("path", { d: `M${w / 2 - 34} ${-h / 2} l34 0 l0 34Z`, fill: "#e6853a", stroke: INK2, "stroke-width": 0.8 }, inner);
+      text(inner, b.head || "CITY COUNCIL", -w / 2 + 20, -h / 2 + 34, 18, INK2, "start");
       pen(inner, 1.4).setAttribute("d", `M${-w / 2 + 20} ${-h / 2 + 44} l${w - 70} 0`);
       const lines2 = b.lines || wrapText(b.text || "", b.wrap ?? 22);
       const cl = clipRev(inner, w, h);
-      lines2.forEach((l, i) => text(cl.c, l, -w / 2 + 20, -h / 2 + 78 + i * 24, b.size ?? 16, INK, "start", { "font-weight": 400 }));
+      lines2.forEach((l, i) => text(cl.c, l, -w / 2 + 20, -h / 2 + 78 + i * 24, b.size ?? 16, INK2, "start", { "font-weight": 400 }));
       if (b.sub) text(cl.c, b.sub, 0, h / 2 - 50, b.subSize ?? 40, "#d4552b");
       at(X2, Y, w, h);
       upd = (t) => {
-        cl.set(easeOut(prog(t, b.t + 0.2, 1.1)));
+        cl.set(easeOut(prog2(t, b.t + 0.2, 1.1)));
         setT(inner, 0, Math.sin(t * 1.2) * 1.2, (b.rot ?? -2) + Math.sin(t * 0.8) * 0.4 + (b.shake ? Math.sin(t * 31) * 1.2 * smooth(b.t + 0.5, b.t + 0.9, t) : 0));
       };
     } else if (T2 === "list") {
@@ -2964,13 +3186,13 @@
         const rows = items.map((it, i) => {
           const g = el("g", { opacity: 0 }, inner);
           const y = -h / 2 + 12 + i * rh + rh / 2;
-          el("path", { d: wob(w, rh - 8, seed + i, 1.2).replace(/^M/, "M"), fill: ["#fffbec", "#eaf4e0", "#e6eef6", "#f9e8dc"][i % 4], stroke: INK, "stroke-width": 1.1, transform: `translate(0 ${f(y)})` }, g);
+          el("path", { d: wob(w, rh - 8, seed + i, 1.2).replace(/^M/, "M"), fill: ["#fffbec", "#eaf4e0", "#e6eef6", "#f9e8dc"][i % 4], stroke: INK2, "stroke-width": 1.1, transform: `translate(0 ${f(y)})` }, g);
           text(g, it.text, 0, y + size * 0.35, size);
           return { g, y, t: it.t ?? b.t + 0.2 + i * (b.step ?? 0.9) };
         });
         at(X2, Y, w, h);
         upd = (t) => rows.forEach((r) => {
-          const u = prog(t, r.t, 0.45);
+          const u = prog2(t, r.t, 0.45);
           r.g.setAttribute("opacity", f(u > 0 ? 1 : 0));
           r.g.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * -60)}) rotate(${f((1 - u) * -5)})`);
         });
@@ -2986,15 +3208,15 @@
         const marks = items.map((it, i) => {
           const y = y0 + i * rh + rh * 0.6;
           const row = el("g", {}, inner);
-          text(row, it.text, -w / 2 + 52, y, size, INK, "start");
-          el("rect", { x: -w / 2 + 16, y: y - size * 0.8, width: size * 0.9, height: size * 0.9, fill: "none", stroke: INK, "stroke-width": 1.3, rx: 2 }, row);
+          text(row, it.text, -w / 2 + 52, y, size, INK2, "start");
+          el("rect", { x: -w / 2 + 16, y: y - size * 0.8, width: size * 0.9, height: size * 0.9, fill: "none", stroke: INK2, "stroke-width": 1.3, rx: 2 }, row);
           const m = it.mark === "cross" ? cross(row, -w / 2 + 16 + size * 0.45, y - size * 0.35, size / 18) : it.mark === "none" ? null : tick(row, -w / 2 + 16 + size * 0.45, y - size * 0.3, size / 18);
           return { m, run: m ? drawn(m) : null, t: it.t ?? b.t + 0.7 + i * (b.step ?? 0.7), row, t0: b.t + 0.25 + i * 0.12 };
         });
         at(X2, Y, w, h);
         upd = (t) => marks.forEach((m) => {
-          m.row.setAttribute("opacity", f(prog(t, m.t0, 0.3)));
-          if (m.run) m.run(easeOut(prog(t, m.t, 0.4)));
+          m.row.setAttribute("opacity", f(prog2(t, m.t0, 0.3)));
+          if (m.run) m.run(easeOut(prog2(t, m.t, 0.4)));
         });
       }
     } else if (T2 === "stamp") {
@@ -3012,14 +3234,14 @@
       text(inner, b.text, 0, size * 0.36, size, c, "middle", { "letter-spacing": size * 0.06 });
       at(X2, Y, w, h);
       upd = (t) => {
-        const u = prog(t, b.t, 0.28);
+        const u = prog2(t, b.t, 0.28);
         const s = lerp(1.4, 1, easeOut(Math.min(1, u)));
         setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s);
       };
     } else if (T2 === "number") {
       const size = b.size ?? 96;
       const from = b.from ?? 0, to = b.to ?? 0, dec = b.dec ?? 0;
-      const n = text(inner, "", 0, 0, size, b.color || "#d4552b", "middle", { stroke: INK, "stroke-width": 1.2, "paint-order": "stroke" });
+      const n = text(inner, "", 0, 0, size, b.color || "#d4552b", "middle", { stroke: INK2, "stroke-width": 1.2, "paint-order": "stroke" });
       const w = tw(`${b.prefix || ""}${to.toFixed(dec)}${b.comma ? ",," : ""}${b.suffix || ""}`, size) + 30, h = size * 1.3;
       if (b.label) text(inner, b.label, 0, size * 0.62, size * 0.28);
       const un = squig(inner, -w / 2 + 10, w / 2 - 10, size * 0.18, "#d4552b", 3);
@@ -3028,42 +3250,42 @@
         at(X2, Y + (top + bot) / 2, w, bot - top);
       }
       upd = (t) => {
-        const u = easeOut(prog(t, b.t + 0.1, b.count ?? 0.9));
+        const u = easeOut(prog2(t, b.t + 0.1, b.count ?? 0.9));
         n.textContent = `${b.prefix ?? ""}${(from + (to - from) * u).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g, b.comma ? "," : "")}${b.suffix ?? ""}`;
-        setT(inner, 0, 0, b.rot ?? -3, 0.9 + 0.1 * backOut(prog(t, b.t, 0.4)));
+        setT(inner, 0, 0, b.rot ?? -3, 0.9 + 0.1 * backOut(prog2(t, b.t, 0.4)));
       };
     } else if (T2 === "arrow") {
       isText = false;
       const x2 = b.x2 ?? X2 + 120, y2 = b.y2 ?? Y + 60, cx = (X2 + x2) / 2 + (b.bend ?? -40), cy = (Y + y2) / 2 + (b.bend2 ?? -30);
-      const shaft = el("path", { d: `M${X2} ${Y} Q${cx} ${cy} ${x2} ${y2}`, fill: "none", stroke: b.color || INK, "stroke-width": 3.2, "stroke-linecap": "round" }, wrap);
+      const shaft = el("path", { d: `M${X2} ${Y} Q${cx} ${cy} ${x2} ${y2}`, fill: "none", stroke: b.color || INK2, "stroke-width": 3.2, "stroke-linecap": "round" }, wrap);
       const run = drawn(shaft);
       const ang = Math.atan2(y2 - cy, x2 - cx);
-      const head = el("path", { d: `M${f(x2 - 15 * Math.cos(ang - 0.5))} ${f(y2 - 15 * Math.sin(ang - 0.5))} L${x2} ${y2} L${f(x2 - 15 * Math.cos(ang + 0.5))} ${f(y2 - 15 * Math.sin(ang + 0.5))}`, fill: "none", stroke: b.color || INK, "stroke-width": 3.2, "stroke-linecap": "round", "stroke-linejoin": "round" }, wrap);
-      if (b.label) text(wrap, b.label, cx, cy - 6, b.size ?? 20, b.color || INK);
+      const head = el("path", { d: `M${f(x2 - 15 * Math.cos(ang - 0.5))} ${f(y2 - 15 * Math.sin(ang - 0.5))} L${x2} ${y2} L${f(x2 - 15 * Math.cos(ang + 0.5))} ${f(y2 - 15 * Math.sin(ang + 0.5))}`, fill: "none", stroke: b.color || INK2, "stroke-width": 3.2, "stroke-linecap": "round", "stroke-linejoin": "round" }, wrap);
+      if (b.label) text(wrap, b.label, cx, cy - 6, b.size ?? 20, b.color || INK2);
       wrapPos = false;
       rect = [Math.min(X2, x2) - 6, Math.min(Y, y2) - 6, Math.max(X2, x2) + 6, Math.max(Y, y2) + 6];
       upd = (t) => {
-        run(easeOut(prog(t, b.t, b.dur ?? 0.6)));
-        head.setAttribute("opacity", f(prog(t, b.t + 0.45, 0.15)));
+        run(easeOut(prog2(t, b.t, b.dur ?? 0.6)));
+        head.setAttribute("opacity", f(prog2(t, b.t + 0.45, 0.15)));
       };
     } else if (T2 === "tick" || T2 === "cross") {
       isText = false;
       const s = (b.size ?? 60) / 12;
-      el("circle", { r: 7.5 * s, fill: "#fffbec", stroke: INK, "stroke-width": 1.2 }, inner);
+      el("circle", { r: 7.5 * s, fill: "#fffbec", stroke: INK2, "stroke-width": 1.2 }, inner);
       const m = T2 === "tick" ? tick(inner, 0, 0, s) : cross(inner, 0, 0, s);
       const run = drawn(m);
       at(X2, Y, 12 * s, 12 * s);
-      upd = (t) => run(easeOut(prog(t, b.t, 0.4)));
+      upd = (t) => run(easeOut(prog2(t, b.t, 0.4)));
     } else if (T2 === "tag") {
       const size = b.size ?? 15, w = tw(b.text, size) + 24, h = size * 1.8;
-      el("path", { d: wob(w, h, seed, 1), fill: b.color || "#fff1a8", stroke: INK, "stroke-width": 1.1 }, inner);
+      el("path", { d: wob(w, h, seed, 1), fill: b.color || "#fff1a8", stroke: INK2, "stroke-width": 1.1 }, inner);
       text(inner, b.text, 0, size * 0.35, size);
       at(X2, Y, w, h);
       upd = (t) => setT(inner, 0, 0, b.rot ?? 1);
     } else if (T2 === "banner") {
       const size = b.size ?? 28, w = tw(b.text, size) + 70, h = size * 2;
       const c = b.color || "#4c7399";
-      el("path", { d: `M${-w / 2} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2 - 18} 0 L${w / 2} ${h / 2} L${-w / 2} ${h / 2} L${-w / 2 + 18} 0Z`, fill: c, stroke: INK, "stroke-width": 1.4 }, inner);
+      el("path", { d: `M${-w / 2} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2 - 18} 0 L${w / 2} ${h / 2} L${-w / 2} ${h / 2} L${-w / 2 + 18} 0Z`, fill: c, stroke: INK2, "stroke-width": 1.4 }, inner);
       text(inner, b.text, 0, size * 0.35, size, "#fffbec");
       at(X2, Y, w, h);
       upd = (t) => {
@@ -3072,11 +3294,11 @@
       };
     } else if (T2 === "search") {
       const size = b.size ?? 22, full = b.text || "", w = b.w ?? Math.max(300, tw(full, size) + 90), h = size * 2.1;
-      el("path", { d: wob(w, h, seed, 1), fill: "#fff", stroke: INK, "stroke-width": 1.6 }, inner);
-      el("circle", { cx: -w / 2 + 26, cy: -2, r: 7, fill: "none", stroke: INK, "stroke-width": 2 }, inner);
+      el("path", { d: wob(w, h, seed, 1), fill: "#fff", stroke: INK2, "stroke-width": 1.6 }, inner);
+      el("circle", { cx: -w / 2 + 26, cy: -2, r: 7, fill: "none", stroke: INK2, "stroke-width": 2 }, inner);
       pen(inner, 2).setAttribute("d", `M${-w / 2 + 31} 3 l8 8`);
-      const tx = text(inner, "", -w / 2 + 52, size * 0.3, size, INK, "start");
-      const cur = el("rect", { width: 2, height: size, fill: INK }, inner);
+      const tx = text(inner, "", -w / 2 + 52, size * 0.3, size, INK2, "start");
+      const cur = el("rect", { width: 2, height: size, fill: INK2 }, inner);
       at(X2, Y, w, h);
       upd = (t) => {
         const n = Math.floor(clamp((t - b.t - 0.2) / (b.type_dur ?? Math.max(0.8, full.length * 0.055)), 0, 1) * full.length);
@@ -3100,13 +3322,13 @@
       rows.forEach((r) => {
         const left = r.m.from !== "me";
         const bx = left ? -w / 2 : w / 2 - (w - 40), bw = w - 40;
-        el("path", { d: wob(bw, r.hh, seed + 3, 1), fill: left ? "#fff" : "#cfe8c6", stroke: INK, "stroke-width": 1.3, transform: `translate(${f(bx + bw / 2)} ${f(r.y - H0 / 2 + r.hh / 2)})` }, r.g);
+        el("path", { d: wob(bw, r.hh, seed + 3, 1), fill: left ? "#fff" : "#cfe8c6", stroke: INK2, "stroke-width": 1.3, transform: `translate(${f(bx + bw / 2)} ${f(r.y - H0 / 2 + r.hh / 2)})` }, r.g);
         if (left && r.m.name) text(r.g, r.m.name, bx + 8, r.y - H0 / 2 - 2, 11, "#7a3b66", "start");
-        r.words = r.lines.map((l, i) => text(r.g, "", bx + 12, r.y - H0 / 2 + 22 + i * size * 1.2, size, INK, "start"));
+        r.words = r.lines.map((l, i) => text(r.g, "", bx + 12, r.y - H0 / 2 + 22 + i * size * 1.2, size, INK2, "start"));
       });
       at(X2, Y, w, H0 + 10);
       upd = (t) => rows.forEach((r) => {
-        const u = prog(t, r.t, 0.25);
+        const u = prog2(t, r.t, 0.25);
         r.g.setAttribute("opacity", f(u > 0 ? 1 : 0));
         r.g.setAttribute("transform", `translate(0 ${f((1 - u) * 14)})`);
         const words = r.lines.join(" ").split(" ");
@@ -3126,7 +3348,7 @@
       const cells = items.map((it, i) => {
         const g = el("g", { opacity: 0 }, inner);
         const cx = -w / 2 + bw / 2 + i * (bw + gap);
-        el("path", { d: wob(bw, bh, seed + i, 1), fill: it.hi ? "#fff1a8" : "#fffbec", stroke: INK, "stroke-width": 1.4, transform: `translate(${f(cx)} 0)` }, g);
+        el("path", { d: wob(bw, bh, seed + i, 1), fill: it.hi ? "#fff1a8" : "#fffbec", stroke: INK2, "stroke-width": 1.4, transform: `translate(${f(cx)} 0)` }, g);
         text(g, it.text, cx, size * 0.34, size);
         let ar = null;
         if (flow && i < n - 1) {
@@ -3137,7 +3359,7 @@
       });
       at(X2, Y, w, h);
       upd = (t) => cells.forEach((c) => {
-        const u = prog(t, c.t, 0.3);
+        const u = prog2(t, c.t, 0.3);
         c.g.setAttribute("opacity", f(u > 0 ? 1 : 0));
         c.g.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * 16)})`);
       });
@@ -3149,8 +3371,8 @@
       const rows = b.lines || [];
       rows.forEach((r, i) => {
         const y = -h / 2 + 72 + i * (size * 1.7);
-        text(inner, r[0], -w / 2 + 20, y, size, INK, "start", { "font-weight": 400 });
-        if (r[1]) text(inner, r[1], w / 2 - 20, y, size, INK, "end");
+        text(inner, r[0], -w / 2 + 20, y, size, INK2, "start", { "font-weight": 400 });
+        if (r[1]) text(inner, r[1], w / 2 - 20, y, size, INK2, "end");
       });
       const calls = (b.callouts || []).map((c, i) => {
         const g = el("g", { opacity: 0 }, wrap);
@@ -3159,7 +3381,7 @@
         const run = drawn(ln);
         const lines2 = wrapText(c.text, c.wrap ?? 18);
         const tw_ = Math.max(...lines2.map((l) => tw(l, 16))) + 20;
-        el("path", { d: wob(tw_, lines2.length * 19 + 12, seed + i, 1), fill: "#fff1a8", stroke: INK, "stroke-width": 1.1, transform: `translate(${f(tx)} ${f(ty)})` }, g);
+        el("path", { d: wob(tw_, lines2.length * 19 + 12, seed + i, 1), fill: "#fff1a8", stroke: INK2, "stroke-width": 1.1, transform: `translate(${f(tx)} ${f(ty)})` }, g);
         lines2.forEach((l, k) => text(g, l, tx, ty - lines2.length * 9.5 + 15 + k * 19, 16));
         return { g, run, t: c.t ?? b.t + 0.8 + i * 0.7, rect: [tx - tw_ / 2, ty - lines2.length * 10 - 6, tx + tw_ / 2, ty + lines2.length * 10 + 6] };
       });
@@ -3169,7 +3391,7 @@
       inner.setAttribute("transform", `translate(${X2} ${Y})`);
       upd = (t) => {
         calls.forEach((c) => {
-          const u = prog(t, c.t, 0.5);
+          const u = prog2(t, c.t, 0.5);
           c.g.setAttribute("opacity", f(u > 0.05 ? 1 : 0));
           c.run(easeOut(u));
         });
@@ -3181,24 +3403,24 @@
       paper(inner, w * 1.05, h * 1.04, seed, "#f6f1e0", false);
       const g = el("g", { transform: `translate(${f(-w / 2)} ${f(-h / 2 + 4)})` }, inner);
       const path = (pts) => "M" + pts.map(([la, lo]) => proj(la, lo, k).map(f).join(" ")).join("L") + "Z";
-      const gb = el("path", { d: path(GB), fill: "#e8dfc4", stroke: INK, "stroke-width": 1.6, "stroke-linejoin": "round" }, g);
-      const ie = el("path", { d: path(IE), fill: "#dfe8cf", stroke: INK, "stroke-width": 1.2, "stroke-linejoin": "round" }, g);
+      const gb = el("path", { d: path(GB), fill: "#e8dfc4", stroke: INK2, "stroke-width": 1.6, "stroke-linejoin": "round" }, g);
+      const ie = el("path", { d: path(IE), fill: "#dfe8cf", stroke: INK2, "stroke-width": 1.2, "stroke-linejoin": "round" }, g);
       const r1 = drawn(gb), r2 = drawn(ie);
       const pins = (b.pins || []).map((p, i) => {
         const [lat, lon] = p.city ? CITIES[p.city] : [p.lat, p.lon];
         const [px, py] = proj(lat, lon, k);
         const pg = el("g", { opacity: 0 }, g);
-        el("circle", { cx: px, cy: py, r: 5, fill: p.color || "#c4574f", stroke: INK, "stroke-width": 1.2 }, pg);
-        if (p.label) text(pg, p.label, px + 9, py + 4, p.size ?? 14, INK, "start");
+        el("circle", { cx: px, cy: py, r: 5, fill: p.color || "#c4574f", stroke: INK2, "stroke-width": 1.2 }, pg);
+        if (p.label) text(pg, p.label, px + 9, py + 4, p.size ?? 14, INK2, "start");
         if (p.q) text(pg, "?", px - 1, py + 5, 18, "#d4552b");
         return { pg, t: p.t ?? b.t + 0.9 + i * 0.6 };
       });
       at(X2, Y, w, h);
       upd = (t) => {
-        r1(easeOut(prog(t, b.t + 0.1, 1)));
-        r2(easeOut(prog(t, b.t + 0.3, 0.8)));
+        r1(easeOut(prog2(t, b.t + 0.1, 1)));
+        r2(easeOut(prog2(t, b.t + 0.3, 0.8)));
         pins.forEach((p) => {
-          const u = prog(t, p.t, 0.3);
+          const u = prog2(t, p.t, 0.3);
           p.pg.setAttribute("opacity", f(u > 0 ? 1 : 0));
           p.pg.setAttribute("transform", `translate(0 ${f((1 - backOut(u)) * -20)})`);
         });
@@ -3208,14 +3430,14 @@
       const lines2 = wrapText((b.text || "").toUpperCase() === b.text ? b.text : b.text, b.wrap ?? 18);
       const w = Math.max(...lines2.map((l) => tw(l, size))) + 24, h = lines2.length * size * 1.05 + 12;
       lines2.forEach((l, i) => {
-        text(inner, l, 0, -h / 2 + size * 0.88 + i * size * 1.05 + 4, size, "#fffbec", "middle", { stroke: INK, "stroke-width": size * 0.22, "paint-order": "stroke", "stroke-linejoin": "round", "letter-spacing": size * 0.03 });
+        text(inner, l, 0, -h / 2 + size * 0.88 + i * size * 1.05 + 4, size, "#fffbec", "middle", { stroke: INK2, "stroke-width": size * 0.22, "paint-order": "stroke", "stroke-linejoin": "round", "letter-spacing": size * 0.03 });
       });
-      const shaft = el("path", { fill: "none", stroke: INK, "stroke-width": 3.4, "stroke-linecap": "round" }, wrap);
-      const head = el("path", { fill: "none", stroke: INK, "stroke-width": 3.4, "stroke-linecap": "round", "stroke-linejoin": "round" }, wrap);
+      const shaft = el("path", { fill: "none", stroke: INK2, "stroke-width": 3.4, "stroke-linecap": "round" }, wrap);
+      const head = el("path", { fill: "none", stroke: INK2, "stroke-width": 3.4, "stroke-linecap": "round", "stroke-linejoin": "round" }, wrap);
       at(X2, Y, w, h);
       wrapPos = true;
       upd = (t) => {
-        const u = backOut(prog(t, b.t, 0.3));
+        const u = backOut(prog2(t, b.t, 0.3));
         setT(inner, 0, 0, (b.rot ?? -2) + (1 - u) * -6, 0.6 + 0.4 * u);
         const ox = X2 + (item.dx || 0), oy = Y + (item.dy || 0);
         let tx = b.x2 ?? X2, ty = b.y2 ?? Y + 100;
@@ -3228,7 +3450,7 @@
         }
         const sx = ox + clamp(tx - ox, -w * 0.3, w * 0.3) - ox, sy = h / 2 + 4, ex = tx - ox, ey = ty - oy - (b.gap ?? 30);
         const cx = (sx + ex) / 2 + (b.bend ?? 28), cy = (sy + ey) / 2;
-        const vis = prog(t, b.t + 0.25, 0.4);
+        const vis = prog2(t, b.t + 0.25, 0.4);
         const px = (a) => sx + (ex - sx) * a;
         const ex2 = lerp(sx, ex, easeOut(vis)), ey2 = lerp(sy, ey, easeOut(vis));
         shaft.setAttribute("d", `M${f(sx)} ${f(sy)} Q${f(lerp(sx, cx, easeOut(vis)))} ${f(lerp(sy, cy, easeOut(vis)))} ${f(ex2)} ${f(ey2)}`);
@@ -3237,22 +3459,22 @@
       };
     } else if (T2 === "price") {
       const size = b.size ?? 40, w = tw(b.text, size) + 60, h = size * 1.7;
-      el("path", { d: `M${-w / 2 + 26} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2} ${h / 2} L${-w / 2 + 26} ${h / 2} L${-w / 2} 0Z`, fill: b.color || "#fff1a8", stroke: INK, "stroke-width": 1.8, "stroke-linejoin": "round" }, inner);
-      el("circle", { cx: -w / 2 + 24, cy: 0, r: 5, fill: "#fdfcf8", stroke: INK, "stroke-width": 1.4 }, inner);
+      el("path", { d: `M${-w / 2 + 26} ${-h / 2} L${w / 2} ${-h / 2} L${w / 2} ${h / 2} L${-w / 2 + 26} ${h / 2} L${-w / 2} 0Z`, fill: b.color || "#fff1a8", stroke: INK2, "stroke-width": 1.8, "stroke-linejoin": "round" }, inner);
+      el("circle", { cx: -w / 2 + 24, cy: 0, r: 5, fill: "#fdfcf8", stroke: INK2, "stroke-width": 1.4 }, inner);
       pen(inner, 1.6).setAttribute("d", `M${-w / 2 + 24} 0 Q${-w / 2 - 14} -26 ${-w / 2 - 34} -30`);
-      text(inner, b.text, 14, size * 0.34, size, b.textColor || INK);
+      text(inner, b.text, 14, size * 0.34, size, b.textColor || INK2);
       const s1 = el("path", { d: `M${-w / 2 + 40} ${h / 2 - 6} L${w / 2 - 8} ${-h / 2 + 6}`, fill: "none", stroke: "#c4574f", "stroke-width": 6, "stroke-linecap": "round" }, inner);
       const s2 = el("path", { d: `M${-w / 2 + 40} ${-h / 2 + 6} L${w / 2 - 8} ${h / 2 - 6}`, fill: "none", stroke: "#c4574f", "stroke-width": 6, "stroke-linecap": "round" }, inner);
       const r1 = drawn(s1), r2 = drawn(s2);
       at(X2, Y, w + 40, h + 20);
       upd = (t) => {
-        const u = backOut(prog(t, b.t, 0.35));
+        const u = backOut(prog2(t, b.t, 0.35));
         setT(inner, 0, 0, (b.rot ?? -6) + (1 - u) * 10, 0.5 + 0.5 * u);
         const sk = b.strike || b.strikeAt !== void 0;
         if (sk) {
           const t0 = b.strikeAt ?? b.t + 1.3;
-          r1(easeOut(prog(t, t0, 0.18)));
-          r2(easeOut(prog(t, t0 + 0.14, 0.18)));
+          r1(easeOut(prog2(t, t0, 0.18)));
+          r2(easeOut(prog2(t, t0 + 0.14, 0.18)));
         } else {
           r1(0);
           r2(0);
@@ -3260,15 +3482,15 @@
       };
     } else if (T2 === "clapper") {
       const w = b.w ?? 230, h = b.h ?? 150;
-      el("path", { d: wob(w, h, seed, 1), fill: "#2d303b", stroke: INK, "stroke-width": 2 }, inner);
+      el("path", { d: wob(w, h, seed, 1), fill: "#2d303b", stroke: INK2, "stroke-width": 2 }, inner);
       text(inner, b.line1 || "TAKE 1:", 0, -4, 20, "#fffbec");
       text(inner, b.text || "", 0, 40, b.size ?? 36, "#e0a43e");
       const stick = el("g", {}, inner);
-      el("path", { d: `M${-w / 2} ${-h / 2 - 28} L${w / 2} ${-h / 2 - 28} L${w / 2} ${-h / 2 - 4} L${-w / 2} ${-h / 2 - 4}Z`, fill: "#fffbec", stroke: INK, "stroke-width": 2 }, stick);
-      for (let i = 0; i < 6; i++) el("path", { d: `M${-w / 2 + i * w / 6} ${-h / 2 - 28} l${w / 12} 0 l-${w / 24} 24 l-${w / 12} 0Z`, fill: INK }, stick);
+      el("path", { d: `M${-w / 2} ${-h / 2 - 28} L${w / 2} ${-h / 2 - 28} L${w / 2} ${-h / 2 - 4} L${-w / 2} ${-h / 2 - 4}Z`, fill: "#fffbec", stroke: INK2, "stroke-width": 2 }, stick);
+      for (let i = 0; i < 6; i++) el("path", { d: `M${-w / 2 + i * w / 6} ${-h / 2 - 28} l${w / 12} 0 l-${w / 24} 24 l-${w / 12} 0Z`, fill: INK2 }, stick);
       at(X2, Y - 12, w, h + 40);
       upd = (t) => {
-        const u = prog(t, b.t + 0.3, 0.14);
+        const u = prog2(t, b.t + 0.3, 0.14);
         const open = (1 - backOut(u, 2.2)) * -24;
         stick.setAttribute("transform", `rotate(${f(open)} ${-w / 2} ${-h / 2 - 4})`);
         setT(inner, 0, 0, b.rot ?? -4, 1);
@@ -3277,24 +3499,24 @@
       const w = b.w ?? 330, h = b.h ?? 250;
       const rooms = b.rooms || [];
       const rw = w / 2, rh = (h - 50) / 2;
-      el("path", { d: `M${-w / 2 - 14} ${-h / 2 + 50} L0 ${-h / 2} L${w / 2 + 14} ${-h / 2 + 50}Z`, fill: "#c4574f", stroke: INK, "stroke-width": 2, "stroke-linejoin": "round" }, inner);
+      el("path", { d: `M${-w / 2 - 14} ${-h / 2 + 50} L0 ${-h / 2} L${w / 2 + 14} ${-h / 2 + 50}Z`, fill: "#c4574f", stroke: INK2, "stroke-width": 2, "stroke-linejoin": "round" }, inner);
       const rs = rooms.slice(0, 4).map((rm, i) => {
         const g = el("g", {}, inner);
         const cx = -w / 2 + i % 2 * rw + rw / 2, cy = -h / 2 + 50 + Math.floor(i / 2) * rh + rh / 2;
         const lit = el("rect", { x: cx - rw / 2, y: cy - rh / 2, width: rw, height: rh, fill: "#fff1a8", opacity: 0 }, g);
-        el("rect", { x: cx - rw / 2, y: cy - rh / 2, width: rw, height: rh, fill: "none", stroke: INK, "stroke-width": 2 }, g);
+        el("rect", { x: cx - rw / 2, y: cy - rh / 2, width: rw, height: rh, fill: "none", stroke: INK2, "stroke-width": 2 }, g);
         text(g, rm.name || "", cx, cy - rh / 2 + 15, 13);
         const fy = cy + 6;
-        el("circle", { cx, cy: fy, r: 15, fill: "#fffdf4", stroke: INK, "stroke-width": 1.5 }, g);
-        el("circle", { cx: cx - 5, cy: fy - 3, r: 1.8, fill: INK }, g);
-        el("circle", { cx: cx + 5, cy: fy - 3, r: 1.8, fill: INK }, g);
+        el("circle", { cx, cy: fy, r: 15, fill: "#fffdf4", stroke: INK2, "stroke-width": 1.5 }, g);
+        el("circle", { cx: cx - 5, cy: fy - 3, r: 1.8, fill: INK2 }, g);
+        el("circle", { cx: cx + 5, cy: fy - 3, r: 1.8, fill: INK2 }, g);
         pen(g, 1.4).setAttribute("d", `M${cx - 5} ${fy + 5} q5 ${rm.face === "worried" ? -3 : 4} 10 0`);
         if (rm.hair) pen(g, 2.4).setAttribute("d", `M${cx - 13} ${fy - 8} q13 -16 26 0`);
         let bd = null;
         if (rm.badge) {
           bd = el("g", { opacity: 0 }, g);
           if (rm.badge === "BILL") {
-            el("path", { d: `M${cx + 14} ${fy - 8} l22 0 l0 28 l-22 0Z`, fill: "#fffdf4", stroke: INK, "stroke-width": 1.2 }, bd);
+            el("path", { d: `M${cx + 14} ${fy - 8} l22 0 l0 28 l-22 0Z`, fill: "#fffdf4", stroke: INK2, "stroke-width": 1.2 }, bd);
             text(bd, "\xA3", cx + 25, fy + 12, 17, "#c4574f");
           } else {
             el("path", { d: wob(78, 20, 5 + i, 1), fill: "#cfe8c6", stroke: "#2f8f55", "stroke-width": 1.6, transform: `translate(${cx} ${cy + rh / 2 - 14})` }, bd);
@@ -3305,23 +3527,23 @@
       });
       at(X2, Y, w + 28, h);
       upd = (t) => rs.forEach((r) => {
-        r.lit.setAttribute("opacity", f(0.7 * prog(t, r.t, 0.3)));
-        if (r.bd) r.bd.setAttribute("opacity", f(prog(t, r.bt, 0.25)));
+        r.lit.setAttribute("opacity", f(0.7 * prog2(t, r.t, 0.3)));
+        if (r.bd) r.bd.setAttribute("opacity", f(prog2(t, r.bt, 0.25)));
       });
     } else if (T2 === "videocall") {
       const w = b.w ?? 300, h = b.h ?? 190;
-      el("path", { d: `M${-w / 2 - 20} ${h / 2 + 6} L${w / 2 + 20} ${h / 2 + 6} L${w / 2 + 6} ${h / 2 + 18} L${-w / 2 - 6} ${h / 2 + 18}Z`, fill: "#c9ccd2", stroke: INK, "stroke-width": 2 }, inner);
-      el("path", { d: wob(w, h, seed, 1), fill: "#e8f0f6", stroke: INK, "stroke-width": 3 }, inner);
+      el("path", { d: `M${-w / 2 - 20} ${h / 2 + 6} L${w / 2 + 20} ${h / 2 + 6} L${w / 2 + 6} ${h / 2 + 18} L${-w / 2 - 6} ${h / 2 + 18}Z`, fill: "#c9ccd2", stroke: INK2, "stroke-width": 2 }, inner);
+      el("path", { d: wob(w, h, seed, 1), fill: "#e8f0f6", stroke: INK2, "stroke-width": 3 }, inner);
       const fy = -6;
-      el("circle", { cx: 0, cy: fy, r: 38, fill: "#fffdf4", stroke: INK, "stroke-width": 2 }, inner);
-      el("path", { d: `M-38 ${fy - 8} Q-30 ${fy - 46} 0 ${fy - 46} Q30 ${fy - 46} 38 ${fy - 8} Q20 ${fy - 24} 0 ${fy - 22} Q-20 ${fy - 24} -38 ${fy - 8}Z`, fill: b.hair || "#6b6b70", stroke: INK, "stroke-width": 1.5 }, inner);
-      el("circle", { cx: -14, cy: fy - 2, r: 3, fill: INK }, inner);
-      el("circle", { cx: 14, cy: fy - 2, r: 3, fill: INK }, inner);
+      el("circle", { cx: 0, cy: fy, r: 38, fill: "#fffdf4", stroke: INK2, "stroke-width": 2 }, inner);
+      el("path", { d: `M-38 ${fy - 8} Q-30 ${fy - 46} 0 ${fy - 46} Q30 ${fy - 46} 38 ${fy - 8} Q20 ${fy - 24} 0 ${fy - 22} Q-20 ${fy - 24} -38 ${fy - 8}Z`, fill: b.hair || "#6b6b70", stroke: INK2, "stroke-width": 1.5 }, inner);
+      el("circle", { cx: -14, cy: fy - 2, r: 3, fill: INK2 }, inner);
+      el("circle", { cx: 14, cy: fy - 2, r: 3, fill: INK2 }, inner);
       pen(inner, 1.6).setAttribute("d", `M-24 ${fy - 2} a9 9 0 1 0 0.1 0 M6 ${fy - 2} a9 9 0 1 0 0.1 0`);
-      const mo = el("path", { fill: "#5a2424", stroke: INK, "stroke-width": 1.4 }, inner);
-      el("rect", { x: -w / 2 + 8, y: h / 2 - 28, width: 100, height: 20, rx: 4, fill: "#fffbec", stroke: INK, "stroke-width": 1 }, inner);
+      const mo = el("path", { fill: "#5a2424", stroke: INK2, "stroke-width": 1.4 }, inner);
+      el("rect", { x: -w / 2 + 8, y: h / 2 - 28, width: 100, height: 20, rx: 4, fill: "#fffbec", stroke: INK2, "stroke-width": 1 }, inner);
       text(inner, b.name || "UNI ADMIN", -w / 2 + 58, h / 2 - 14, 12);
-      el("circle", { cx: w / 2 - 22, cy: h / 2 - 18, r: 9, fill: "#c4574f", stroke: INK, "stroke-width": 1 }, inner);
+      el("circle", { cx: w / 2 - 22, cy: h / 2 - 18, r: 9, fill: "#c4574f", stroke: INK2, "stroke-width": 1 }, inner);
       at(X2, Y, w + 40, h + 30);
       upd = (t) => {
         const on = t >= b.t + 0.3 && t < (b.talkUntil ?? b.until);
@@ -3334,37 +3556,37 @@
       const g = inner;
       const it = b.item || "clipboard";
       if (it === "clipboard") {
-        el("path", { d: "M-16 -22 L16 -22 L16 22 L-16 22Z", fill: "#c9a77c", stroke: INK, "stroke-width": 2 }, g);
-        el("path", { d: "M-12 -17 L12 -17 L12 18 L-12 18Z", fill: "#fffdf4", stroke: INK, "stroke-width": 1 }, g);
+        el("path", { d: "M-16 -22 L16 -22 L16 22 L-16 22Z", fill: "#c9a77c", stroke: INK2, "stroke-width": 2 }, g);
+        el("path", { d: "M-12 -17 L12 -17 L12 18 L-12 18Z", fill: "#fffdf4", stroke: INK2, "stroke-width": 1 }, g);
         pen(g, 1).setAttribute("d", "M-8 -9 l16 0 M-8 -3 l16 0 M-8 3 l16 0");
       } else if (it === "letter") {
-        el("path", { d: "M-20 -13 L20 -13 L20 13 L-20 13Z", fill: "#fffdf4", stroke: INK, "stroke-width": 1.6 }, g);
+        el("path", { d: "M-20 -13 L20 -13 L20 13 L-20 13Z", fill: "#fffdf4", stroke: INK2, "stroke-width": 1.6 }, g);
         pen(g, 1.4).setAttribute("d", "M-20 -13 L0 3 L20 -13");
       } else {
-        el("path", { d: "M-12 -5 q6 -8 12 -4 q6 -4 12 4 l-2 14 q-10 4 -20 0Z", fill: "#e0a43e", stroke: INK, "stroke-width": 1.6 }, g);
+        el("path", { d: "M-12 -5 q6 -8 12 -4 q6 -4 12 4 l-2 14 q-10 4 -20 0Z", fill: "#e0a43e", stroke: INK2, "stroke-width": 1.6 }, g);
       }
       const x2 = b.x2 ?? X2 + 200, y2 = b.y2 ?? Y + 60, dur = b.dur ?? 0.7;
       at(X2, Y, 1, 1);
       wrapPos = false;
       rect = [-99, -99, -99, -99];
       upd = (t) => {
-        const u = prog(t, b.t, dur);
+        const u = prog2(t, b.t, dur);
         const x = lerp(X2, x2, u), y = lerp(Y, y2, u) - Math.sin(u * Math.PI) * (b.arc ?? 90);
         g.setAttribute("transform", `translate(${f(x)} ${f(y)}) rotate(${f(u * (b.spin ?? 540))}) scale(${f(b.scale ?? 1)})`);
-        g.setAttribute("opacity", f(u > 0 ? 1 - prog(t, b.t + dur, 0.3) : 0));
+        g.setAttribute("opacity", f(u > 0 ? 1 - prog2(t, b.t + dur, 0.3) : 0));
       };
     } else if (T2 === "calendar") {
       const items = b.items || [{ month: "DEC", n: 1 }];
       const w = b.w ?? 190, h = b.h ?? 210;
       paper(inner, w + 16, h + 20, seed, "#f4efe0");
-      for (let i = 0; i < 5; i++) el("circle", { cx: -w / 2 + 20 + i * (w - 40) / 4, cy: -h / 2 - 4, r: 4, fill: "#fdfcf8", stroke: INK, "stroke-width": 1.5 }, inner);
+      for (let i = 0; i < 5; i++) el("circle", { cx: -w / 2 + 20 + i * (w - 40) / 4, cy: -h / 2 - 4, r: 4, fill: "#fdfcf8", stroke: INK2, "stroke-width": 1.5 }, inner);
       const pages = items.map((it, i) => {
         const g = el("g", {}, inner);
         g.setAttribute("data-i", String(i));
-        el("rect", { x: -w / 2, y: -h / 2 + 8, width: w, height: 40, fill: "#c4574f", stroke: INK, "stroke-width": 1.5 }, g);
+        el("rect", { x: -w / 2, y: -h / 2 + 8, width: w, height: 40, fill: "#c4574f", stroke: INK2, "stroke-width": 1.5 }, g);
         text(g, it.month, 0, -h / 2 + 38, 26, "#fffbec");
-        el("rect", { x: -w / 2, y: -h / 2 + 48, width: w, height: h - 56, fill: "#fffdf4", stroke: INK, "stroke-width": 1.5 }, g);
-        text(g, String(it.n), 0, 28, 84, INK);
+        el("rect", { x: -w / 2, y: -h / 2 + 48, width: w, height: h - 56, fill: "#fffdf4", stroke: INK2, "stroke-width": 1.5 }, g);
+        text(g, String(it.n), 0, 28, 84, INK2);
         if (it.note) text(g, it.note, 0, h / 2 - 8, 15, "#d4552b");
         return g;
       });
@@ -3372,17 +3594,17 @@
       at(X2, Y, w + 24, h + 40);
       upd = (t) => pages.forEach((g, i) => {
         const ft2 = items[i].t ?? b.t + 1 + i * (b.step ?? 1);
-        const u = i < pages.length - 1 ? prog(t, ft2, 0.28) : 0;
+        const u = i < pages.length - 1 ? prog2(t, ft2, 0.28) : 0;
         g.setAttribute("opacity", f(u >= 1 ? 0 : 1));
         g.setAttribute("transform", `translate(0 ${f(-h / 2 + 8)}) rotate(${f(-u * 18)}) scale(1 ${f(1 - u * 0.9)}) translate(0 ${f(h / 2 - 8)})`);
       });
     } else if (T2 === "grin") {
       const r = 40;
-      el("circle", { r, fill: "#fffdf4", stroke: INK, "stroke-width": 2.4 }, inner);
+      el("circle", { r, fill: "#fffdf4", stroke: INK2, "stroke-width": 2.4 }, inner);
       el("path", { d: `M${-r + 4} -10 Q-34 ${-r - 6} 0 ${-r + 2} Q34 ${-r - 6} ${r - 4} -10 Q20 -26 0 -24 Q-20 -26 ${-r + 4} -10Z`, fill: "#1a1a1a" }, inner);
-      el("path", { d: "M-26 -6 L-4 -6 L-6 8 L-24 8Z M4 -6 L26 -6 L24 8 L6 8Z", fill: "rgba(20,20,20,0.9)", stroke: INK, "stroke-width": 1.5 }, inner);
+      el("path", { d: "M-26 -6 L-4 -6 L-6 8 L-24 8Z M4 -6 L26 -6 L24 8 L6 8Z", fill: "rgba(20,20,20,0.9)", stroke: INK2, "stroke-width": 1.5 }, inner);
       pen(inner, 1.6).setAttribute("d", "M-4 0 L4 0");
-      el("path", { d: "M-22 18 Q0 38 22 14 L18 16 Q0 26 -18 16Z", fill: "#fff", stroke: INK, "stroke-width": 2, "stroke-linejoin": "round" }, inner);
+      el("path", { d: "M-22 18 Q0 38 22 14 L18 16 Q0 26 -18 16Z", fill: "#fff", stroke: INK2, "stroke-width": 2, "stroke-linejoin": "round" }, inner);
       pen(inner, 1).setAttribute("d", "M-12 22 l2 -4 M-4 24 l1 -5 M4 23 l-1 -5 M12 21 l-2 -5");
       const st = (b.steps || [{ t: b.t, s: 0.5 }, { t: b.t + 6, s: 1.7 }]).map((q) => [q.t, q.s]);
       at(X2, Y, r * 2.4, r * 2.4);
@@ -3401,17 +3623,40 @@
       const asp = (b.ih || 3) / (b.iw || 4), bd = 10, cs = 12, pw = Math.min(b.w ?? 300, (b.maxH ?? 210) / asp + bd * 2), iw = pw - bd * 2, ih = iw * asp, ph = ih + bd + 24;
       const cr = b.credit ? `Photo: ${b.credit}` : "";
       const crSize = Math.max(8, Math.min(cs, (pw - 16) / Math.max(1, cr.length * 0.5)));
-      el("path", { d: wob(pw, ph, seed, 1), fill: INK, opacity: 0.18, transform: "translate(4 5)" }, inner);
-      el("path", { d: wob(pw, ph, seed, 0.8), fill: "#fff", stroke: INK, "stroke-width": 1.4, "stroke-linejoin": "round" }, inner);
-      const im = el("image", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: "xMidYMid slice" }, inner);
-      im.setAttribute("href", b.img || `img/${b.src}.jpg`);
-      el("rect", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, fill: "none", stroke: INK, "stroke-width": 0.7, opacity: 0.6 }, inner);
-      if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, "#444", "middle", { "font-weight": 400 });
-      for (const sx of [-1, 1]) el("path", { d: `M${f(sx * pw * 0.34 - 16)} ${f(-ph / 2 - 3)} L${f(sx * pw * 0.34 + 13)} ${f(-ph / 2 - 7)} L${f(sx * pw * 0.34 + 16)} ${f(-ph / 2 + 7)} L${f(sx * pw * 0.34 - 12)} ${f(-ph / 2 + 10)}Z`, fill: "#ead8a0", stroke: INK, "stroke-width": 0.8, opacity: 0.92 }, inner);
+      const col2 = b.style === "collage";
+      const href = b.img || `img/${b.src}.jpg`;
+      if (col2) {
+        collageDefs();
+        const cid2 = "pc" + uid++;
+        el("path", { d: tornPath(pw + 4, ph + 4, seed, 3.2, 10), fill: "#fff", filter: "url(#cg-shadow)" }, inner);
+        el("clipPath", { id: cid2 }, inner.ownerSVGElement.querySelector("defs")).appendChild(el("path", { d: tornPath(iw, ih, seed + 3, 1.2, 60), transform: `translate(0 ${f(-ph / 2 + bd + ih / 2)})` }));
+        if (b.tone) {
+          const tg = el("g", { transform: `translate(0 ${f(-ph / 2 + bd + ih / 2)})` }, inner);
+          toneImage(tg, href, iw, ih, b.tone, b.tint || "#F3EEE4", cid2);
+        } else {
+          const im = el("image", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: "xMidYMid slice", "clip-path": `url(#${cid2})` }, inner);
+          im.setAttribute("href", href);
+        }
+        if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, "#444", "middle", { "font-weight": 400 });
+        const R2 = seeded(seed + 8);
+        const tapes = b.tape ?? (R2() < 0.5 ? 1 : 2);
+        for (let i = 0; i < tapes; i++) {
+          const sx = tapes === 1 ? 0 : i ? 1 : -1, tx = sx * pw * 0.36, ty = -ph / 2 + 2;
+          el("path", { d: `M-22 -8 L22 -10 L23 8 L-21 10Z`, fill: "#ead8a0", stroke: "none", opacity: 0.88, transform: `translate(${f(tx)} ${f(ty)}) rotate(${f(R2(-22, 22) + (tapes === 1 ? 0 : -sx * 28))})` }, inner);
+        }
+      } else {
+        el("path", { d: wob(pw, ph, seed, 1), fill: INK2, opacity: 0.18, transform: "translate(4 5)" }, inner);
+        el("path", { d: wob(pw, ph, seed, 0.8), fill: "#fff", stroke: INK2, "stroke-width": 1.4, "stroke-linejoin": "round" }, inner);
+        const im = el("image", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: "xMidYMid slice" }, inner);
+        im.setAttribute("href", href);
+        el("rect", { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, fill: "none", stroke: INK2, "stroke-width": 0.7, opacity: 0.6 }, inner);
+        if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, "#444", "middle", { "font-weight": 400 });
+        for (const sx of [-1, 1]) el("path", { d: `M${f(sx * pw * 0.34 - 16)} ${f(-ph / 2 - 3)} L${f(sx * pw * 0.34 + 13)} ${f(-ph / 2 - 7)} L${f(sx * pw * 0.34 + 16)} ${f(-ph / 2 + 7)} L${f(sx * pw * 0.34 - 12)} ${f(-ph / 2 + 10)}Z`, fill: "#ead8a0", stroke: INK2, "stroke-width": 0.8, opacity: 0.92 }, inner);
+      }
       at(X2, Y, pw + 8, ph + 8);
       isText = false;
       upd = (t) => {
-        const u = backOut(prog(t, b.t, 0.35)), o = easeOut(prog(t, b.until, 0.4));
+        const u = backOut(prog2(t, b.t, 0.35)), o = easeOut(prog2(t, b.until, 0.4));
         setT(inner, (1 - u) * 60, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u);
       };
     } else if (T2 === "sfx") {
@@ -3635,6 +3880,8 @@
     };
   }
   function createOverlays(beats2, warn2, faces = () => [], screenOf = () => null, dur = 120) {
+    const collages = beats2.filter((b) => b.type === "collage").map((b) => buildCollage(b));
+    beats2 = beats2.filter((b) => b.type !== "collage");
     const items = beats2.map((b) => build(b));
     layout(items, warn2, faces);
     const resolve = planDynamic(items, faces, screenOf, dur);
@@ -3650,6 +3897,7 @@
     }
     return { items, update(t) {
       tl.time(t);
+      for (const c of collages) c.update(t);
       for (const it of items) {
         const live = t >= it.t0 - 0.05 && t <= it.t1 + 0.45;
         const st = live && it.tl ? resolve(it, t) : null;

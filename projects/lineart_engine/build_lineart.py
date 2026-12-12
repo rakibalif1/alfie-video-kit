@@ -81,7 +81,7 @@ def rel(x, scene): return round(x - bounds[scene][0], 3)
 def until_of(b, scene, t_abs):
     u = b.get('until', None)
     if u == 'end': return rel(bounds[scene][1], scene) + 5
-    if u is None: return rel(t_abs, scene) + float(b.get('seconds', 4.0))
+    if u is None: return rel(t_abs, scene) + float(b.get('dur', b.get('seconds', 4.0)))
     if isinstance(u, (int, float)): return rel(t_abs, scene) + float(u)
     if 'seconds' in u and 'line' not in u and 'text' not in u: return rel(t_abs, scene) + float(u['seconds'])
     return rel(resolve(u, scene, end=False), scene)
@@ -124,14 +124,18 @@ for k, sc in enumerate(order):
     for b in spec.get('beats', []):
         ta = resolve(b['at'], sc); bb = {kk: vv for kk, vv in b.items() if kk not in ('at', 'until')}
         bb['t'] = rel(ta, sc); bb['until'] = until_of(b, sc, ta)
-        if bb.get('type') == 'photo':                                 # copy the insert into segs_la/<scene>/img/ so the page can load it; pass its pixel size for the aspect
-            sd = f'{V}/inserts/src'; fn = next((x for x in (f"{bb['src']}{e}" for e in ('.jpg', '.jpeg', '.png', '.webp')) if os.path.exists(f'{sd}/{x}')), None)
-            if not fn: warn(f"{sc}: photo src '{bb['src']}' not found in inserts/src"); beats.append(bb); continue
-            os.makedirs(f'{V}/segs_la/{sc}/img', exist_ok=True); shutil.copy(f'{sd}/{fn}', f'{V}/segs_la/{sc}/img/{fn}'); bb['img'] = f'img/{fn}'
+        def grab(o, what):                                            # copy the insert into segs_la/<scene>/img/ so the page can load it; pass its pixel size for the aspect
+            sd = f'{V}/inserts/src'; fn = next((x for x in (f"{o.get('src')}{e}" for e in ('.jpg', '.jpeg', '.png', '.webp')) if os.path.exists(f'{sd}/{x}')), None)
+            if not fn: warn(f"{sc}: {what} src '{o.get('src')}' not found in inserts/src"); return
+            os.makedirs(f'{V}/segs_la/{sc}/img', exist_ok=True); shutil.copy(f'{sd}/{fn}', f'{V}/segs_la/{sc}/img/{fn}'); o['img'] = f'img/{fn}'
             try:
                 from PIL import Image
-                bb['iw'], bb['ih'] = Image.open(f'{sd}/{fn}').size
+                o['iw'], o['ih'] = Image.open(f'{sd}/{fn}').size
             except Exception: pass
+        if bb.get('type') == 'photo': grab(bb, 'photo')
+        if bb.get('type') == 'collage':
+            bb['items'] = [dict(i2) for i2 in bb.get('items', [])]
+            for i2 in bb['items']: grab(i2, 'collage item')
         for kk in [k2 for k2 in bb if k2.endswith('At') and isinstance(bb[k2], (dict, int, float))]: bb[kk] = R(bb[kk])
         for it in bb.get('items', []) if isinstance(bb.get('items'), list) else []:
             if isinstance(it, dict) and 'at' in it: it['t'] = R(it.pop('at'))
@@ -182,8 +186,13 @@ for k, sc in enumerate(order):
     # sfx cues (global times) for the audio step
     for b in beats:
         tg = round(b['t'] + t0, 3)
-        typ = {'card': 'paper', 'letter': 'paper', 'note': 'paper', 'doc': 'paper', 'stamp': 'stamp', 'number': 'pop', 'tag': 'pop', 'banner': 'whoosh', 'arrow': 'swish', 'map': 'paper', 'strip': 'pop', 'search': 'tick', 'chat': 'pop', 'tick': 'chime', 'cross': 'thud', 'list': 'paper', 'meme': 'pop', 'price': 'pop', 'clapper': 'thud', 'calendar': 'paper', 'house': 'pop', 'videocall': 'pop', 'grin': 'pop', 'throw': 'swish'}.get(b['type'])
+        typ = {'card': 'paper', 'letter': 'paper', 'note': 'paper', 'doc': 'paper', 'stamp': 'stamp', 'number': 'pop', 'tag': 'pop', 'banner': 'whoosh', 'arrow': 'swish', 'map': 'paper', 'strip': 'pop', 'search': 'tick', 'chat': 'pop', 'tick': 'chime', 'cross': 'thud', 'list': 'paper', 'meme': 'pop', 'price': 'pop', 'clapper': 'thud', 'calendar': 'paper', 'house': 'pop', 'videocall': 'pop', 'grin': 'pop', 'throw': 'swish', 'collage': b.get('sfx', 'thud')}.get(b['type'])
         if b['type'] == 'sfx': typ = b.get('name', 'pop')
+        if b['type'] == 'collage':                                    # slam = thud (+ paper rustle), slide-out = paper, one tick per ransom letter
+            sfx.append(['paper', round(tg + 0.02, 3), 0.6]); sfx.append(['paper', round(b['until'] + t0 - 0.3, 3), 0.5])
+            if b.get('word'):
+                for j, ch in enumerate(b['word']):
+                    if ch != ' ': sfx.append(['tick', round(t0 + b.get('wordAt', b['t'] + 0.7) + j * 0.09 * 1.0, 3), 0.35])
         if b['type'] == 'throw': sfx.append(['thud', round(tg + float(b.get('dur', 0.7)), 3), 0.6])
         if typ: sfx.append([typ, tg, 0.9 if typ == 'stamp' else 0.7])
         if b['type'] == 'list':

@@ -26,6 +26,8 @@ for (const k of ['sky', 'bg', 'ground', 'mid', 'bgActors', 'veil', 'fgActors', '
 export const veilRect = el('rect', { x: -400, y: -300, width: W + 800, height: H + 600, fill: PAPER, opacity: 0 }, L.veil);
 export const ui = el('g', {}, svg);                        // screen-space overlays (no camera)
 export const uiCards = el('g', {}, ui);
+export const uiCollage = el('g', {}, ui);                  // full-frame collage cutaways: above the cards, below captions
+export const uiTags = el('g', {}, ui);                      // stage tags stay above a collage cutaway
 export const uiCaps = el('g', {}, ui);
 export const flash = el('rect', { x: 0, y: 0, width: W, height: H, fill: '#ffffff', opacity: 0, 'pointer-events': 'none' }, svg);
 export const fade = el('rect', { x: 0, y: 0, width: W, height: H, fill: PAPER, opacity: 0, 'pointer-events': 'none' }, svg);

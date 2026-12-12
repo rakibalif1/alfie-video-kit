@@ -6,7 +6,7 @@ src = lambda f: open(f'{E}/engine/src/{f}').read()
 locs = set(re.findall(r"^  (\w+): (?:stubBuilder|campus|lecture|kitchen|highStreet)", src('locations.ts').split('export const LOCATIONS')[1], re.M)) | set(re.findall(r"^  (\w+): stubBuilder\('", src('locations.ts'), re.M)) | {'campus_quad', 'lecture_hall', 'kitchen', 'high_street', 'post_box_doorstep'}
 cast_keys = set(re.findall(r"^  (\w+): \{ id:", src('cast.ts'), re.M)) | set(re.findall(r"^  (alif|sam):", src('cast.ts'), re.M))
 gags = set(re.findall(r"^  (\w+): \(g", src('locations.ts'), re.M)) | set(re.findall(r"^  (\w+): \(\w+, \w+\)", src('locations.ts'), re.M))
-beats = set(re.findall(r"T === '(\w+)'", src('overlays.ts')))
+beats = set(re.findall(r"T === '(\w+)'", src('overlays.ts'))) | {'collage'}   # collage is built in collage.ts
 bad = 0
 ep = json.load(open(f'{V}/episode.json')); scenes = list(dict.fromkeys(l['scene'] for l in ep['lines']))
 for sc in scenes:
@@ -22,6 +22,13 @@ for sc in scenes:
     for b in d.get('beats', []):
         if b['type'] not in beats: msgs.append(f"beat type {b['type']} unknown")
         if b['type'] == 'photo' and not glob.glob(f"{V}/inserts/src/{b.get('src', '?')}.*"): msgs.append(f"photo src {b.get('src')} missing in inserts/src")
+        if b['type'] == 'collage':
+            for it in b.get('items', []):
+                if not glob.glob(f"{V}/inserts/src/{it.get('src', '?')}.*"): msgs.append(f"collage item src {it.get('src')} missing in inserts/src")
+            if not b.get('credit'): msgs.append('collage has no credit')
+            if not b.get('items') and not b.get('word'): msgs.append('collage has no items and no word')
+            if 'until' not in b and not 1.5 <= float(b.get('dur', 4.0)) <= 4: msgs.append(f"collage dur {b.get('dur')} outside 1.5-4 s")
+            if b.get('shape', 'none') not in ('circle', 'half', 'none'): msgs.append(f"collage shape {b.get('shape')} unknown")
     for c in d.get('camera', []):
         if 'shot' in c and c['shot'] not in ('wide', 'medium', 'single', 'ots', 'close', 'split'): msgs.append(f"shot {c['shot']} unknown")
     print(('OK  ' if not msgs else 'WARN') , sc, '; '.join(msgs)); bad += bool(msgs)

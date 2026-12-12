@@ -3,7 +3,8 @@
 // (word by word), strip (week / timeline / flow), doc (payslip, CV, certificate with callouts), banner, tag, tick/cross.
 // Pop-in/out tweens run on a paused GSAP timeline driven by tl.time(t); progressive reveals are pure functions of t.
 import { el, pen, f, clamp, lerp, smooth, easeOut, backOut, seeded, taperPath, W, H } from './core';
-import { uiCards } from './stage';
+import { uiCards, uiTags } from './stage';
+import { buildCollage, tornPath, toneImage, collageDefs } from './collage';
 
 declare const gsap: any;
 const FONT = 'Kalam, "Patrick Hand", "Comic Sans MS", cursive';
@@ -40,7 +41,7 @@ const proj = (lat: number, lon: number, k: number): [number, number] => [(lon + 
 
 // ---------------------------------------------------------------- builders
 function build(b: Beat): Item {
-  const wrap = el('g', { opacity: 0 }, uiCards);
+  const wrap = el('g', { opacity: 0 }, b.type === 'tag' ? uiTags : uiCards);
   const inner = el('g', {}, wrap);
   const T = b.type; const seed = Math.round(b.t * 100) + 7;
   let rect: [number, number, number, number] = [0, 0, 0, 0], upd = (t: number) => {}, isText = true, wrapPos = true;
@@ -206,12 +207,23 @@ function build(b: Beat): Item {
     // real photo sticker: white border + ink outline, drop shadow, 2 tape bits, credit line inside the border. Needs b.img (relative url) and b.iw/b.ih (set by build_lineart.py)
     const asp = (b.ih || 3) / (b.iw || 4), bd = 10, cs = 12, pw = Math.min(b.w ?? 300, (b.maxH ?? 210) / asp + bd * 2), iw = pw - bd * 2, ih = iw * asp, ph = ih + bd + 24;   // tall photos shrink so they stay a sticker, not a poster
     const cr = b.credit ? `Photo: ${b.credit}` : ''; const crSize = Math.max(8, Math.min(cs, (pw - 16) / Math.max(1, cr.length * 0.5)));
+    const col = b.style === 'collage'; const href = b.img || `img/${b.src}.jpg`;
+    if (col) {   // torn-paper edge, soft shadow, optional halftone/duotone (tone), 1-2 tape bits
+      collageDefs(); const cid = 'pc' + uid++; el('path', { d: tornPath(pw + 4, ph + 4, seed, 3.2, 10), fill: '#fff', filter: 'url(#cg-shadow)' }, inner);
+      el('clipPath', { id: cid }, inner.ownerSVGElement.querySelector('defs')).appendChild(el('path', { d: tornPath(iw, ih, seed + 3, 1.2, 60), transform: `translate(0 ${f(-ph / 2 + bd + ih / 2)})` }));
+      if (b.tone) { const tg = el('g', { transform: `translate(0 ${f(-ph / 2 + bd + ih / 2)})` }, inner); toneImage(tg, href, iw, ih, b.tone, b.tint || '#F3EEE4', cid); }
+      else { const im = el('image', { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: 'xMidYMid slice', 'clip-path': `url(#${cid})` }, inner); im.setAttribute('href', href); }
+      if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, '#444', 'middle', { 'font-weight': 400 });
+      const R2 = seeded(seed + 8); const tapes = b.tape ?? (R2() < 0.5 ? 1 : 2);
+      for (let i = 0; i < tapes; i++) { const sx = tapes === 1 ? 0 : i ? 1 : -1, tx = sx * pw * 0.36, ty = -ph / 2 + 2; el('path', { d: `M-22 -8 L22 -10 L23 8 L-21 10Z`, fill: '#ead8a0', stroke: 'none', opacity: 0.88, transform: `translate(${f(tx)} ${f(ty)}) rotate(${f(R2(-22, 22) + (tapes === 1 ? 0 : -sx * 28))})` }, inner); }
+    } else {
     el('path', { d: wob(pw, ph, seed, 1), fill: INK, opacity: 0.18, transform: 'translate(4 5)' }, inner);
     el('path', { d: wob(pw, ph, seed, 0.8), fill: '#fff', stroke: INK, 'stroke-width': 1.4, 'stroke-linejoin': 'round' }, inner);
-    const im = el('image', { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: 'xMidYMid slice' }, inner); im.setAttribute('href', b.img || `img/${b.src}.jpg`);
+    const im = el('image', { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, preserveAspectRatio: 'xMidYMid slice' }, inner); im.setAttribute('href', href);
     el('rect', { x: -iw / 2, y: -ph / 2 + bd, width: iw, height: ih, fill: 'none', stroke: INK, 'stroke-width': 0.7, opacity: 0.6 }, inner);
     if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, '#444', 'middle', { 'font-weight': 400 });
     for (const sx of [-1, 1]) el('path', { d: `M${f(sx * pw * 0.34 - 16)} ${f(-ph / 2 - 3)} L${f(sx * pw * 0.34 + 13)} ${f(-ph / 2 - 7)} L${f(sx * pw * 0.34 + 16)} ${f(-ph / 2 + 7)} L${f(sx * pw * 0.34 - 12)} ${f(-ph / 2 + 10)}Z`, fill: '#ead8a0', stroke: INK, 'stroke-width': 0.8, opacity: 0.92 }, inner);
+    }
     at(X, Y, pw + 8, ph + 8); isText = false;
     upd = (t) => { const u = backOut(prog(t, b.t, 0.35)), o = easeOut(prog(t, b.until, 0.4)); setT(inner, (1 - u) * 60, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u); };
   } else if (T === 'sfx') { isText = false; rect = [-99, -99, -99, -99]; wrapPos = false;
@@ -330,6 +342,7 @@ function planDynamic(items: Item[], faces: (t: number) => number[][], screenOf: 
 }
 
 export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: (t: number) => number[][] = () => [], screenOf: (k: string, t: number) => number[] | null = () => null, dur = 120) {
+  const collages = beats.filter((b) => b.type === 'collage').map((b) => buildCollage(b)); beats = beats.filter((b) => b.type !== 'collage');   // cutaways sit outside the layout / face-avoidance (they cover everything)
   const items = beats.map((b) => build(b)); layout(items, warn, faces);
   const resolve = planDynamic(items, faces, screenOf, dur);
   const tl = gsap.timeline({ paused: true });
@@ -341,7 +354,7 @@ export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: 
     if (outT < 1e8) tl.to(it.wrap, { opacity: 0, duration: 0.4 }, outT);
   }
   return { items, update(t: number) {
-    tl.time(t);
+    tl.time(t); for (const c of collages) c.update(t);
     for (const it of items as any[]) {
       const live = t >= it.t0 - 0.05 && t <= it.t1 + 0.45; const st: St | null = live && it.tl ? resolve(it, t) : null;
       if (st && st.hide) { it.wrap.style.visibility = 'hidden'; it.update(t); continue; }
