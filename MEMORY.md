@@ -221,3 +221,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE: CLAUDE IS THE DIRECTOR (Dec 12 2026), every video
 - Follow projects/director/DIRECTOR_PLAYBOOK.md: research what people search now, then a plan (angle, hook, beats, look, best skills and why), a short test reviewed with the watch skill, honest weak spots, wait for go, then Opus directs + Sonnet workers build.
 - Owner loved the WW2 documentary-collage test (real PD photos, fast cuts): remake WW2 Parts 1+2 in that style. Channel has ~0 views: audit it when the owner sends the link.
+
+## CHANNEL LANE (Dec 12 2026, owner)
+- Channel @desithinkersuk = ONLY UK newcomers + student life. No history (WW1/WW2/pyramids) on this channel now; WW2 remake dropped.
+- Topic shortlist Dec 12: (1) 10-year earned settlement: does student/Graduate time still count? (2) Graduate visa cut to 18 months from 1 Jan 2027: apply before? (3) Your uni loses its sponsor licence (BNU Dec 2026): what happens to you. Verify on GOV.UK before scripting.
