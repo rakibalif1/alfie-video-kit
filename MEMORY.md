@@ -208,3 +208,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Internet fonts and GSAP at render time are fine.
 - Tools live in vendor/collage-skill (MIT, from github.com/prakhar2603/collage-skill): photos.mjs search/get writes CREDITS.txt; paste credits into the description.
 - Voice stays Chatterbox. Free tools only.
+
+## INSTALLED FROM THE OWNER'S SCREENSHOT POSTS (Dec 12 2026)
+- Installed (and in the cloud setup script): i-have-adhd (ayghri/i-have-adhd, on-demand output style, /i-have-adhd, stops at "stop adhd mode"; its always-on hook does nothing unless ~/.claude/.i-have-adhd-always exists), watch (taoufik123-collab/claude-watch, /watch <url-or-file>: scene-change frames, pacing, hook microscope; use --no-whisper, NEVER set Groq/OpenAI keys; needs yt-dlp for URLs) and the collage map tool (vendor/collage-skill/tools npm install).
+- NOT installed: brag (latent-spaces/brag: 15-25 s launch videos for software projects, not our explainers; owner may ask later) and grokbot-webhook (could not identify the repo; needs a Grok bot webhook URL and key, so likely paid or keyed). Ask owner for the link if still wanted.
+- The "claude-watch" in the owner's screenshot was matched to taoufik123-collab/claude-watch by name and eye icon; other projects share the name (phone alerts, dashboards). Confirm if the owner meant another.
