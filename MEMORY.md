@@ -217,3 +217,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE: ADHD MODE ALWAYS ON (Dec 12 2026)
 - Owner ran /i-have-adhd "always have this on". Follow skills i-have-adhd rules in every reply: next action first, numbered steps, restate state, specific times, max 5 items per list, no preamble/closers.
 - Flag file ~/.claude/.i-have-adhd-always makes its SessionStart hook inject the rules; the cloud setup script creates it.
+
+## OWNER RULE: CLAUDE IS THE DIRECTOR (Dec 12 2026), every video
+- Follow projects/director/DIRECTOR_PLAYBOOK.md: research what people search now, then a plan (angle, hook, beats, look, best skills and why), a short test reviewed with the watch skill, honest weak spots, wait for go, then Opus directs + Sonnet workers build.
+- Owner loved the WW2 documentary-collage test (real PD photos, fast cuts): remake WW2 Parts 1+2 in that style. Channel has ~0 views: audit it when the owner sends the link.
