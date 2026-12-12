@@ -1013,19 +1013,19 @@
       setD(fxVein, E.vein > 0.5 ? `M${f(hc[0] + 3)} ${f(hc[1] - 7.4)} q1 1 0 2 M${f(hc[0] + 4.4)} ${f(hc[1] - 6.8)} q-1 0.4 -2.4 0 M${f(hc[0] + 3.2)} ${f(hc[1] - 8.8)} q1.2 0.2 1.6 1.2` : "");
       setD(fxPuff, E.puff > 0.5 ? `M${f(hc[0] + 7)} ${f(hc[1] + 3)} q2 -2 4 0 q2 -2 3.4 0.8 q1.4 2.4 -1 2.6 q-2 0.8 -3.4 -0.4 q-2 1 -3 -1.4` : "");
       const shF = [sh[0] - 1.6, sh[1] + 2.4], shN = [sh[0] + 2, sh[1] + 2.6];
-      const nt = S.near, ft = S.far;
+      const nt = S.near, ft2 = S.far;
       const bendN = S.nearBend ?? -1;
       const elbow = (sp, h, bend) => {
         const a = joint(sp, h, A1, A2, 1), b = joint(sp, h, A1, A2, -1);
         if (h[1] > sp[1] + 18) return bend < 0 ? a[0] < b[0] ? a : b : a[0] > b[0] ? a : b;
         return a[1] > b[1] ? a : b;
       };
-      const elbN = elbow(shN, nt, bendN), elbF = elbow(shF, ft, -1);
-      farArm.draw([shF, elbF, ft], [0.2, 0.5]);
+      const elbN = elbow(shN, nt, bendN), elbF = elbow(shF, ft2, -1);
+      farArm.draw([shF, elbF, ft2], [0.2, 0.5]);
       nearArm.draw([shN, elbN, nt], [0.2, 0.4]);
-      const angN = Math.atan2(nt[1] - elbN[1], nt[0] - elbN[0]) * 180 / Math.PI, angF = Math.atan2(ft[1] - elbF[1], ft[0] - elbF[0]) * 180 / Math.PI;
+      const angN = Math.atan2(nt[1] - elbN[1], nt[0] - elbN[0]) * 180 / Math.PI, angF = Math.atan2(ft2[1] - elbF[1], ft2[0] - elbF[0]) * 180 / Math.PI;
       const hN = [nt[0] + Math.cos(angN * Math.PI / 180) * 1.2, nt[1] + Math.sin(angN * Math.PI / 180) * 1.2];
-      const hF = [ft[0] + Math.cos(angF * Math.PI / 180) * 1.2, ft[1] + Math.sin(angF * Math.PI / 180) * 1.2];
+      const hF = [ft2[0] + Math.cos(angF * Math.PI / 180) * 1.2, ft2[1] + Math.sin(angF * Math.PI / 180) * 1.2];
       const lag = (v) => v ? clamp(-v[1] * 0.16 + v[0] * 0.05, -16, 16) : 0;
       farHand.draw(S.farHand, hF, angF + lag(S.farVel));
       nearHand.draw(S.held && S.held !== "none" && (S.nearHand === "rest" || S.nearHand === "open") ? "hold" : S.nearHand, hN, angN + lag(S.nearVel));
@@ -1220,6 +1220,7 @@
       __publicField(this, "rest");
       __publicField(this, "held", "");
       __publicField(this, "heldAt", []);
+      __publicField(this, "alwaysUntil", 1e9);
       __publicField(this, "trembleSpans", []);
       __publicField(this, "sp", { nx: new Spring(70, 9), ny: new Spring(70, 9), fx: new Spring(70, 9), fy: new Spring(70, 9), tilt: new Spring(80, 10), lift: new Spring(90, 10), sway: new Spring(14, 5), nod: new Spring(120, 11) });
       __publicField(this, "simN", 0);
@@ -1316,10 +1317,11 @@
       return 0;
     }
     heldAt_(t) {
-      let h = this.alwaysHeld;
-      for (const [a, n] of this.heldAt) if (t >= a) h = n;
+      let h = t < this.alwaysUntil ? this.alwaysHeld : "";
+      for (const [a, n, u] of this.heldAt) if (t >= a) h = u !== void 0 && t >= u ? "" : n;
       return h;
     }
+    // props from acts auto-drop at [2]=until
     /** advance the follow-through springs by fixed 1/48 s steps up to time t (deterministic) */
     simTo(t) {
       const target = Math.round(t * 48);
@@ -1392,7 +1394,7 @@
       };
     }
   };
-  function directCast(actors2, lines2, acts2, dur) {
+  function directCast(actors2, lines2, acts2, dur, keepCast2 = {}) {
     const keys = Object.keys(actors2);
     const R2 = seeded(77);
     for (const k of keys) {
@@ -1462,9 +1464,14 @@
       if (!A) continue;
       if (a.expr) A.segs.push({ t0: a.t - 0.1, t1: a.t + (a.dur ?? 1.6), name: a.expr, ri: 0.2, ro: 0.5 });
       if (a.gesture) addGesture(A, a.gesture, a.t);
-      if (a.held !== void 0) A.heldAt.push([a.t, a.held === "none" ? "" : a.held]);
+      if (a.held !== void 0) {
+        const nm = a.held === "none" ? "" : a.held;
+        const ln = lines2.find((l) => l.end > a.t + 0.8);
+        A.heldAt.push([a.t, nm, nm && !a.keep && ln ? ln.end + 0.3 : void 0]);
+      }
       if (a.expr === "worried" || a.expr === "shocked") A.trembleSpans.push([a.t, a.t + (a.dur ?? 1.6)]);
     }
+    for (const k of keys) if (actors2[k].alwaysHeld && !keepCast2[k] && lines2.length > 1) actors2[k].alwaysUntil = lines2[1].start;
     for (const k of keys) {
       actors2[k].pkeys.sort((a, b) => a.t - b.t);
       actors2[k].segs.sort((a, b) => a.t0 - b.t0);
@@ -2514,41 +2521,41 @@
         box(L.ground, -4, 300, W + 4, 380, "#e6dfd0", 0.35);
         pen(L.ground, PS).setAttribute("d", `M-4 380 L${W + 4} 380`);
       }
-      for (const ft of d.features) {
-        if (ft === "window") windowP(g, 700, 80, 150, 120, 3, 2);
-        if (ft === "door") doorP(g, 90, 340, 50, 110);
-        if (ft === "counter") {
+      for (const ft2 of d.features) {
+        if (ft2 === "window") windowP(g, 700, 80, 150, 120, 3, 2);
+        if (ft2 === "door") doorP(g, 90, 340, 50, 110);
+        if (ft2 === "counter") {
           box(g, 120, 250, 840, 346, "#c9a77c", 0.5, PS * 1.2);
           box(g, 110, 240, 850, 254, "#8a6a4a", 0.5);
         }
-        if (ft === "glass") {
+        if (ft2 === "glass") {
           box(g, 300, 150, 700, 250, "#b8d0df", 0.4);
           pen(g, PD).setAttribute("d", "M400 150 l0 100 M500 150 l0 100 M600 150 l0 100");
         }
-        if (ft === "shelves") {
+        if (ft2 === "shelves") {
           props.push(shelf(g, 20, 300, 340, 4));
           props.push(shelf(g, 660, 940, 340, 4, 9));
         }
-        if (ft === "desk") {
+        if (ft2 === "desk") {
           box(g, 560, 262, 900, 276, "#8a6a4a", 0.55);
           pen(g, PS * 1.3).setAttribute("d", "M580 276 l0 64 M880 276 l0 64");
         }
-        if (ft === "bed") {
+        if (ft2 === "bed") {
           box(g, 560, 258, 940, 340, "#9aa7c0", 0.5, PS * 1.2);
           box(g, 560, 236, 640, 262, "#f4efe0", 0.5);
         }
-        if (ft === "laptop") {
+        if (ft2 === "laptop") {
           const lp = shape(g, PS);
           setD(lp, "M640 262 L700 262 L706 226 L646 226Z");
           wash(lp, "#9db7d8", 0.8);
           box(g, 636, 262, 712, 266, "#8a8f98", 0.7);
         }
-        if (ft === "lamp") {
+        if (ft2 === "lamp") {
           pen(g, PS * 1.3).setAttribute("d", "M780 262 L780 228 L800 214");
           const sh = paint(g, "#e0a43e", PS);
           setD(sh, "M794 210 L812 218 L806 230 L788 222Z");
         }
-        if (ft === "shelter") {
+        if (ft2 === "shelter") {
           box(g, 140, 150, 460, 160, "#8a8f98", 0.5);
           pen(g, PS * 1.6).setAttribute("d", "M150 160 L150 380 M450 160 L450 380");
           box(g, 150, 160, 450, 290, "#b8d0df", 0.3);
@@ -2558,7 +2565,7 @@
           label(g, "BUS", 580, 112, 9);
           label(g, "STOP", 580, 128, 9);
         }
-        if (ft === "houses") {
+        if (ft2 === "houses") {
           for (let i = -1; i < 5; i++) {
             const x0 = i * 250 - 10;
             bricks(g, x0, x0 + 240, 110, 300, ["#c2705a", "#b9644f", "#d29a7a", "#a8624f", "#c2705a", "#b9644f"][i + 1], R2);
@@ -2569,7 +2576,7 @@
             windowP(g, x0 + 180, 230, 28, 36);
           }
         }
-        if (ft === "doorstep") {
+        if (ft2 === "doorstep") {
           bricks(g, -4, W + 4, 60, 300, "#c2705a", R2);
           doorP(g, 480, 330, 130, 250, "#4c7399");
           box(g, 420, 330, 540, 344, "#e6dfd0", 0.3);
@@ -2580,7 +2587,7 @@
           box(g, 440, 340, 520, 352, "#b99f84", 0.5);
           label(g, "Welcome (probably)", 480, 349, 6, 700);
         }
-        if (ft === "banners") {
+        if (ft2 === "banners") {
           ["#4c7399", "#e6853a", "#6f9a8e", "#c4574f"].forEach((c, i) => {
             const bn = paint(g, c, PS);
             setD(bn, `M${100 + i * 220} 20 l80 0 l0 120 l-40 -16 l-40 16Z`);
@@ -2588,32 +2595,32 @@
             label(g, ["CAREERS", "JOBS", "PLACEMENTS", "HIRING"][i], 140 + i * 220, 70, 11, 700, "#fff");
           });
         }
-        if (ft === "stalls") {
+        if (ft2 === "stalls") {
           [160, 480, 800].forEach((x, i) => {
             box(g, x - 90, 250, x + 90, 340, ["#e0a43e", "#6f9a8e", "#7a6aa8"][i], 0.6, PS * 1.2);
             box(g, x - 100, 228, x + 100, 250, ["#c4574f", "#4c7399", "#e6853a"][i], 0.7);
             label(g, ["CAREERS", "FREE PENS", "GRAD JOBS"][i], x, 244, 11, 700);
           });
         }
-        if (ft === "ticket") {
+        if (ft2 === "ticket") {
           box(g, 870, 190, 920, 290, "#4c7399", 0.7);
           label(g, "TAKE A", 895, 215, 6, 700, "#fff");
           label(g, "TICKET", 895, 224, 6, 700, "#fff");
         }
-        if (ft === "pillars") {
+        if (ft2 === "pillars") {
           [100, 330, 630, 860].forEach((x) => {
             box(g, x - 16, 60, x + 16, 340, "#e6dfd0", 0.5, PS * 1.2);
           });
           box(g, -4, 40, W + 4, 62, "#d9d2c0", 0.5);
         }
-        if (ft === "menu") {
+        if (ft2 === "menu") {
           box(g, 120, 80, 340, 170, "#26302c", 0.85, PS * 1.2);
           label(g, "MENU", 230, 104, 12, 700, "#f4efe0");
           label(g, "Soup of the day:", 230, 128, 7.5, 700, "#f4efe0");
           label(g, "ask nicely", 230, 140, 7.5, 700, "#f4efe0");
         }
-        if (ft === "sign") box(g, 400, 36, 560, 70, "#f4efe0", 0.4), label(g, d.sign || "", 480, 60, 12);
-        if (ft === "terrace") {
+        if (ft2 === "sign") box(g, 400, 36, 560, 70, "#f4efe0", 0.4), label(g, d.sign || "", 480, 60, 12);
+        if (ft2 === "terrace") {
           bricks(g, -70, W + 70, 30, 330, "#c2705a", R2);
           box(g, -70, 30, W + 70, 40, "#e6dfd0", 0.3);
           [150, 810].forEach((x) => {
@@ -2635,7 +2642,7 @@
           pen(g, PD).setAttribute("d", "M464 257 l32 0");
           box(g, 410, 330, 550, 344, "#e6dfd0", 0.3);
         }
-        if (ft === "hallway") {
+        if (ft2 === "hallway") {
           box(g, -400, -300, W + 400, 340, "#e8dcc8", 0.45);
           let wp = "";
           for (let x = -40; x < W + 60; x += 38) wp += `M${x} 0 L${x} 335 `;
@@ -2662,7 +2669,7 @@
           for (let x = 706; x < 900; x += 14) rd += `M${x} 196 l0 128 `;
           pen(g, PD).setAttribute("d", rd);
         }
-        if (ft === "sofa") {
+        if (ft2 === "sofa") {
           box(g, 40, 210, 400, 330, "#7a8aa8", 0.7, PS * 1.3);
           box(g, 20, 250, 70, 335, "#6a7a98", 0.7);
           box(g, 370, 250, 420, 335, "#6a7a98", 0.7);
@@ -2672,7 +2679,7 @@
           const rg = el("ellipse", { cx: 480, cy: 410, rx: 300, ry: 38, fill: "#c9b3a0", stroke: "#1c1c1c", "stroke-width": PS }, L.ground);
           wash(rg, "#b9654f", 0.4);
         }
-        if (ft === "whiteboard") {
+        if (ft2 === "whiteboard") {
           box(g, 540, 50, 900, 232, "#f8f6ee", 0.2, PS * 1.5);
           box(g, 536, 232, 904, 238, "#8a8f98", 0.6);
           T(g, "CAN'T", 720, 82, 22, "#c4574f");
@@ -2684,10 +2691,10 @@
           const ic = pen(g, PS * 1.1);
           setD(ic, "M566 168 l28 0 l0 22 l-28 0Z M572 168 l0 -6 l16 0 l0 6 M636 130 l0 36 M636 176 l0 0 M698 150 q14 -18 28 0 q0 14 -14 14 q-14 0 -14 -14 M770 138 l28 0 l0 28 l-28 0Z M776 174 l16 0 M836 146 l24 0 l0 20 l-24 0Z M840 150 l16 12");
         }
-        if (ft === "tvunit") {
+        if (ft2 === "tvunit") {
           box(g, 660, 270, 850, 336, "#8a6a4a", 0.55, PS);
         }
-        if (ft === "aisle") {
+        if (ft2 === "aisle") {
           box(g, -400, -300, W + 400, 340, "#eef0ea", 0.5);
           for (let x = 60; x < W; x += 180) {
             box(g, x - 30, 6, x + 30, 16, "#fffbec", 0.2, PD);
@@ -2720,11 +2727,11 @@
           for (let i = 0; i < 20; i++) ck += `M${i * 50 - 60} 340 L${i * 50 - 60 - (i * 50 - 60 - 480) * 0.5} ${H + 40} `;
           pen(L.ground, PD * 0.6).setAttribute("d", ck);
         }
-        if (ft === "pond") {
+        if (ft2 === "pond") {
           const pd = el("ellipse", { cx: 760, cy: 360, rx: 120, ry: 26, fill: "#bcd6e4", stroke: "#1c1c1c", "stroke-width": PS }, L.ground);
           pen(L.ground, PD).setAttribute("d", "M700 360 q10 -4 20 0 M780 366 q10 -4 20 0");
         }
-        if (ft === "parktrees") {
+        if (ft2 === "parktrees") {
           [60, 330, 560, 900].forEach((x, i) => props.push(tree(L.mid, x, 330, 170 - i % 2 * 22, 62 - i % 2 * 10, 5 + i)));
           const pt_ = shape(L.ground, PS);
           setD(pt_, `M400 330 L470 330 L720 ${H + 40} L260 ${H + 40}Z`);
@@ -2734,7 +2741,7 @@
           setD(hd, `M-70 330 ${Array.from({ length: 72 }, (_, i) => `q7 -11 14 0`).join(" ")} L${W + 70} 342 L-70 342Z`);
           wash(hd, "#8db279", 0.5);
         }
-        if (ft === "bin") {
+        if (ft2 === "bin") {
           const bn = paint(L.mid, "#5a6d5a", PS * 1.2);
           setD(bn, "M40 470 L50 410 L92 410 L102 470Z");
           wash(bn, "#5a6d5a", 0.7);
@@ -2742,13 +2749,13 @@
           pen(L.mid, PD).setAttribute("d", "M52 420 l-2 40 M71 420 l0 40 M90 420 l2 40");
           label(L.mid, "BIN", 71, 442, 11);
         }
-        if (ft === "moon") {
+        if (ft2 === "moon") {
           const mn = el("circle", { cx: 120, cy: 90, r: 26, fill: "#f6f1d8", stroke: "#1c1c1c", "stroke-width": PS }, g);
           box(g, 70, 40, 180, 150, "#2f3a62", 0.9, PS * 1.5);
           el("circle", { cx: 140, cy: 84, r: 16, fill: "#f6f1d8", stroke: "#1c1c1c", "stroke-width": 0.8 }, g);
           pen(g, PS * 1.5).setAttribute("d", "M125 40 l0 110 M70 95 l110 0");
         }
-        if (ft === "office_counter") {
+        if (ft2 === "office_counter") {
           box(g, -40, 250, W + 40, 344, "#c9a77c", 0.5, PS * 1.3);
           box(g, -50, 238, W + 50, 254, "#8a6a4a", 0.55);
           for (let k = 0; k < 3; k++) {
@@ -2763,7 +2770,7 @@
             pen(g, PS * 1.3).setAttribute("d", `M${x + 6} 316 l0 22 M${x + 34} 316 l0 22`);
           }
         }
-        if (ft === "vault") {
+        if (ft2 === "vault") {
           const vd = el("circle", { cx: 850, cy: 190, r: 70, fill: "#cfd3d8", stroke: "#1c1c1c", "stroke-width": PS * 1.5 }, g);
           el("circle", { cx: 850, cy: 190, r: 50, fill: "none", stroke: "#1c1c1c", "stroke-width": PS }, g);
           let sp = "";
@@ -2774,7 +2781,7 @@
           pen(g, PS * 1.2).setAttribute("d", sp);
           el("circle", { cx: 850, cy: 190, r: 8, fill: "#c9a24a", stroke: "#1c1c1c", "stroke-width": 0.8 }, g);
         }
-        if (ft === "poster") {
+        if (ft2 === "poster") {
           box(g, 780, 70, 860, 150, "#c9e7c0", 0.7);
           label(g, "Hang in there,", 820, 120, 5.4, 700);
           label(g, "exam week", 820, 128, 5.4, 700);
@@ -3013,10 +3020,13 @@
       const size = b.size ?? 96;
       const from = b.from ?? 0, to = b.to ?? 0, dec = b.dec ?? 0;
       const n = text(inner, "", 0, 0, size, b.color || "#d4552b", "middle", { stroke: INK, "stroke-width": 1.2, "paint-order": "stroke" });
-      const w = tw(`${b.prefix || ""}${to.toFixed(dec)}${b.suffix || ""}`, size) + 30, h = size * 1.3;
+      const w = tw(`${b.prefix || ""}${to.toFixed(dec)}${b.comma ? ",," : ""}${b.suffix || ""}`, size) + 30, h = size * 1.3;
       if (b.label) text(inner, b.label, 0, size * 0.62, size * 0.28);
       const un = squig(inner, -w / 2 + 10, w / 2 - 10, size * 0.18, "#d4552b", 3);
-      at(X2, Y, w, h + (b.label ? size * 0.3 : 0));
+      {
+        const top = -size * 1, bot = b.label ? size * 0.85 : size * 0.3;
+        at(X2, Y + (top + bot) / 2, w, bot - top);
+      }
       upd = (t) => {
         const u = easeOut(prog(t, b.t + 0.1, b.count ?? 0.9));
         n.textContent = `${b.prefix ?? ""}${(from + (to - from) * u).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g, b.comma ? "," : "")}${b.suffix ?? ""}`;
@@ -3165,6 +3175,7 @@
         });
       };
       wrap.__extra = calls;
+      wrap.__subs = calls;
     } else if (T2 === "map") {
       const k = (b.size ?? 300) / 16, w = 11.2 * k, h = 15.2 * k;
       paper(inner, w * 1.05, h * 1.04, seed, "#f6f1e0", false);
@@ -3340,7 +3351,7 @@
         const u = prog(t, b.t, dur);
         const x = lerp(X2, x2, u), y = lerp(Y, y2, u) - Math.sin(u * Math.PI) * (b.arc ?? 90);
         g.setAttribute("transform", `translate(${f(x)} ${f(y)}) rotate(${f(u * (b.spin ?? 540))}) scale(${f(b.scale ?? 1)})`);
-        g.setAttribute("opacity", f(u > 0 ? 1 : 0));
+        g.setAttribute("opacity", f(u > 0 ? 1 - prog(t, b.t + dur, 0.3) : 0));
       };
     } else if (T2 === "calendar") {
       const items = b.items || [{ month: "DEC", n: 1 }];
@@ -3360,8 +3371,8 @@
       for (let i = pages.length - 1; i >= 0; i--) inner.appendChild(pages[i]);
       at(X2, Y, w + 24, h + 40);
       upd = (t) => pages.forEach((g, i) => {
-        const ft = items[i].t ?? b.t + 1 + i * (b.step ?? 1);
-        const u = i < pages.length - 1 ? prog(t, ft, 0.28) : 0;
+        const ft2 = items[i].t ?? b.t + 1 + i * (b.step ?? 1);
+        const u = i < pages.length - 1 ? prog(t, ft2, 0.28) : 0;
         g.setAttribute("opacity", f(u >= 1 ? 0 : 1));
         g.setAttribute("transform", `translate(0 ${f(-h / 2 + 8)}) rotate(${f(-u * 18)}) scale(1 ${f(1 - u * 0.9)}) translate(0 ${f(h / 2 - 8)})`);
       });
@@ -3401,7 +3412,7 @@
       isText = false;
       upd = (t) => {
         const u = backOut(prog(t, b.t, 0.35)), o = easeOut(prog(t, b.until, 0.4));
-        setT(inner, (1 - u) * 60 + o * 50, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u);
+        setT(inner, (1 - u) * 60, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u);
       };
     } else if (T2 === "sfx") {
       isText = false;
@@ -3505,9 +3516,128 @@
     if (calls) calls.forEach((c) => c.g.setAttribute("transform", `translate(${f(dx)} ${f(dy)})`));
     it.shifted = true;
   }
-  function createOverlays(beats2, warn2, faces = () => [], screenOf = () => null) {
+  var ROT0 = { stamp: 8, number: 3, letter: 2, banner: 2, photo: 3, price: 6, clapper: 4 };
+  var SKIP_DYN = /* @__PURE__ */ new Set(["arrow", "throw", "sfx"]);
+  var SR = 24;
+  function planDynamic(items, faces, screenOf, dur) {
+    const fcache = /* @__PURE__ */ new Map();
+    const facesK = (k) => {
+      let v = fcache.get(k);
+      if (!v) {
+        v = faces(k / SR);
+        fcache.set(k, v);
+      }
+      return v;
+    };
+    const basePos = (it, t) => {
+      if (it.b.follow && it.b.on) {
+        const p = screenOf(it.b.on, t);
+        if (p) return [p[0] + (it.b.ox ?? 0), p[1] + (it.b.oy ?? -26)];
+      }
+      return [it.X + (it.wrapPos ? it.sdx : 0), it.Y + (it.wrapPos ? it.sdy : 0)];
+    };
+    const rectsAt = (it, t, st) => {
+      const [bx, by] = basePos(it, t), px = bx + st.dx, py = by + st.dy;
+      const P = 9, rot = Math.abs((it.b.rot ?? ROT0[it.b.type] ?? 1.5) + 2) * Math.PI / 180;
+      const map = (r) => {
+        const hw = (r[2] - r[0]) / 2 * st.s, hh = (r[3] - r[1]) / 2 * st.s;
+        return [px + (r[0] - it.X) * st.s - P - Math.sin(rot) * hh, py + (r[1] - it.Y) * st.s - P - Math.sin(rot) * hw, px + (r[2] - it.X) * st.s + P + Math.sin(rot) * hh, py + (r[3] - it.Y) * st.s + P + Math.sin(rot) * hw];
+      };
+      const out = [map(it.r0)];
+      if (it.subs) {
+        for (const c of it.subs) if (t >= c.t + 0.05) out.push(map(c.rect));
+      }
+      return out;
+    };
+    const isDoc = (it) => it.b.type === "doc";
+    const okEdges = (it, rs) => isDoc(it) || rs.every((r) => r[0] >= 10 && r[2] <= W - 10 && r[1] >= 10 && r[3] <= CAP_BAND[1]);
+    const clearFaces = (rs, fs, m) => rs.every((r) => fs.every((fr) => !hit(r, fr, m)));
+    const dyn = items.filter((it) => !SKIP_DYN.has(it.b.type) && it.rect[0] > -90);
+    for (const it of dyn) {
+      it.sdx = it.dx || 0;
+      it.sdy = it.dy || 0;
+      it.r0 = [it.rect[0] - it.sdx, it.rect[1] - it.sdy, it.rect[2] - it.sdx, it.rect[3] - it.sdy];
+      it.subs = it.wrap.__subs;
+    }
+    const placed = [];
+    for (const it of dyn) {
+      const k0 = Math.floor(it.t0 * SR), k1 = Math.ceil(Math.min(it.t1 + 0.45, dur + 0.5) * SR);
+      it.k0 = k0;
+      it.tl = [];
+      const others = placed.filter((o) => o.t0 < it.t1 && it.t0 < o.t1 && (["stamp", "tick", "cross"].includes(it.b.type) ? true : o.text && it.text));
+      const pin = !!it.b.pin;
+      let prev = { dx: 0, dy: 0, s: 1, hide: false };
+      const free = (st, k, m, useOthers) => {
+        const t = k / SR, rs = rectsAt(it, t, st);
+        if (!okEdges(it, rs) || !clearFaces(rs, facesK(k), m)) return false;
+        if (useOthers) for (const o of others) {
+          const os = o.tl[k - o.k0];
+          if (!os || os.hide) continue;
+          if (rs.some((r) => rectsAt(o, t, os).some((q) => hit(r, q, 6)))) return false;
+        }
+        return true;
+      };
+      for (let k = k0; k <= k1; k++) {
+        const base = { dx: 0, dy: 0, s: 1, hide: false };
+        let cur = null;
+        if (free(base, k, 14, true)) cur = base;
+        else if (!prev.hide && free(prev, k, 2, true)) cur = prev;
+        else if (!prev.hide && free(prev, k, 2, false) && !free(base, k, 2, false)) cur = prev;
+        if (!cur) {
+          const variants = pin ? [[1, true], [0.8, true], [1, false], [0.8, false]] : [[1, false], [0.8, false]];
+          for (const useOthers of [true, false]) {
+            for (const [sc, xOnly] of variants) {
+              let best = null, bs = 1e9;
+              for (let r = 8; r <= 640; r += 8) {
+                const na = xOnly ? 2 : 32;
+                for (let a = 0; a < na; a++) {
+                  const th = xOnly ? a ? Math.PI : 0 : a / na * Math.PI * 2;
+                  const dx = Math.cos(th) * r, dy = xOnly ? 0 : Math.sin(th) * r * 0.8;
+                  const c = { dx, dy, s: sc, hide: false };
+                  const score = Math.hypot(dx - (prev.hide ? 0 : prev.dx), dy - (prev.hide ? 0 : prev.dy)) * 0.6 + Math.hypot(dx, dy) * 0.4 + (sc < 1 ? 60 : 0);
+                  if (score < bs && free(c, k, 2, useOthers)) {
+                    bs = score;
+                    best = c;
+                  }
+                }
+              }
+              if (best) {
+                cur = best;
+                break;
+              }
+            }
+            if (cur) break;
+          }
+        }
+        if (!cur) cur = { dx: 0, dy: 0, s: 1, hide: true };
+        it.tl.push(cur);
+        prev = cur;
+      }
+      placed.push(it);
+    }
+    return (it, t) => {
+      if (!it.tl) return null;
+      const kf2 = t * SR, k = Math.floor(kf2), u = kf2 - k, a = it.tl[k - it.k0], b = it.tl[k + 1 - it.k0];
+      if (!a || !b) return a || b ? { ...a || b } : null;
+      if (a.hide || b.hide) return { dx: 0, dy: 0, s: 1, hide: true };
+      const e = u * u * (3 - 2 * u);
+      const fs = faces(t);
+      const ok = (st) => okEdges(it, rectsAt(it, t, st)) && clearFaces(rectsAt(it, t, st), fs, 0);
+      const m = { dx: lerp(a.dx, b.dx, e), dy: lerp(a.dy, b.dy, e), s: lerp(a.s, b.s, e), hide: false };
+      if (ok(m)) return m;
+      if (ok(a)) return a;
+      if (ok(b)) return b;
+      const fsOnly = (st) => clearFaces(rectsAt(it, t, st), fs, 0);
+      if (fsOnly(m)) return m;
+      if (fsOnly(a)) return a;
+      if (fsOnly(b)) return b;
+      return { dx: 0, dy: 0, s: 1, hide: true };
+    };
+  }
+  function createOverlays(beats2, warn2, faces = () => [], screenOf = () => null, dur = 120) {
     const items = beats2.map((b) => build(b));
     layout(items, warn2, faces);
+    const resolve = planDynamic(items, faces, screenOf, dur);
     const tl = gsap.timeline({ paused: true });
     for (const it of items) {
       const T2 = it.b.type;
@@ -3521,6 +3651,14 @@
     return { items, update(t) {
       tl.time(t);
       for (const it of items) {
+        const live = t >= it.t0 - 0.05 && t <= it.t1 + 0.45;
+        const st = live && it.tl ? resolve(it, t) : null;
+        if (st && st.hide) {
+          it.wrap.style.visibility = "hidden";
+          it.update(t);
+          continue;
+        }
+        it.wrap.style.visibility = "";
         if (it.wrapPos) {
           let px = it.X + (it.dx || 0), py = it.Y + (it.dy || 0);
           if (it.b.follow && it.b.on) {
@@ -3528,12 +3666,21 @@
             if (p) {
               px = p[0] + (it.b.ox ?? 0);
               py = p[1] + (it.b.oy ?? -26);
-              it.dx = px - it.X;
-              it.dy = py - it.Y;
             }
           }
-          it.wrap.setAttribute("transform", `translate(${f(px)} ${f(py)})`);
-        }
+          if (st) {
+            if (it.b.follow && it.b.on) {
+              px += st.dx;
+              py += st.dy;
+            } else {
+              px = it.X + it.sdx + st.dx;
+              py = it.Y + it.sdy + st.dy;
+            }
+          }
+          it.dx = px - it.X;
+          it.dy = py - it.Y;
+          it.wrap.setAttribute("transform", `translate(${f(px)} ${f(py)})` + (st && st.s !== 1 ? ` scale(${f(st.s)})` : ""));
+        } else if (st && it.tl) it.wrap.setAttribute("transform", `translate(${f(it.X + st.dx)} ${f(it.Y + st.dy)}) scale(${f(st.s)}) translate(${f(-it.X)} ${f(-it.Y)})`);
         it.update(t);
       }
     } };
@@ -3567,6 +3714,7 @@
     const gt2 = gait({ kind: "walk", period: 1, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
     const moves = [];
     let cx = c.x;
+    const nEnter = c.enter ? 1 : 0;
     if (c.enter) {
       const x0 = c.enter.from === "right" ? W + 120 : -120;
       const v = gt2.speed * A.s * 0.9;
@@ -3580,7 +3728,7 @@
       const dur = Math.abs(m.x - startX) / v + 0.3;
       moves.push({ t0: m.t, t1: m.t + dur, x0: startX, x1: m.x });
     });
-    cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt: gt2 };
+    cast[c.key] = { a: A, base: { x: cx, y: A.y, dir, s: A.s }, spec: c, moves, gt: gt2, nEnter };
   });
   for (const k in cast) {
     const E = cast[k];
@@ -3597,7 +3745,11 @@
   for (const k in cast) actors[k] = cast[k].a;
   var lines = D.lines;
   var acts = D.acts || [];
-  directCast(actors, lines, acts, D.dur);
+  var keepCast = {};
+  castSpec.forEach((c) => {
+    keepCast[c.key] = !!c.keep || !c.held;
+  });
+  directCast(actors, lines, acts, D.dur, keepCast);
   for (const k in cast) {
     if (cast[k].spec.hide) continue;
   }
@@ -3732,11 +3884,22 @@
   }
   var headY = (c) => c.base.y + c.base.s * (31.4 - 120) + (c.spec.pose === "sit" ? 16 * c.base.s : 0);
   var visible = Object.values(cast).filter((c) => !c.spec.hide);
-  var camTarget = (k) => {
+  var xAt = (E, tq, fromEnter = true) => {
+    const mv = fromEnter ? E.moves : E.moves.slice(E.nEnter);
+    let x = fromEnter ? E.base.x : E.spec.x;
+    for (const m of mv) {
+      if (tq < m.t0) break;
+      const u = clamp((tq - m.t0) / (m.t1 - m.t0), 0, 1);
+      x = lerp(m.x0, m.x1, ease(u));
+    }
+    return x;
+  };
+  var camX = (E, t) => xAt(E, t, false);
+  var camTarget = (k, t) => {
     const on = k.on && typeof k.on === "string" && cast[k.on] ? cast[k.on] : null;
     if (k.shot === "split") {
       const on2 = k.on || [];
-      const a = camTarget({ ...k, shot: "single", on: on2[0] }), bb = camTarget({ ...k, shot: "single", on: on2[1] });
+      const a = camTarget({ ...k, shot: "single", on: on2[0] }, t), bb = camTarget({ ...k, shot: "single", on: on2[1] }, t);
       return { ...a, z: 1.55, B: { ...bb, z: 1.55 } };
     }
     if (typeof k.on === "object" && k.on) {
@@ -3744,32 +3907,70 @@
       return { cx: o.x, cy: o.y, z: o.z ?? 2.5 };
     }
     if (k.shot === "wide" || visible.length === 0) return { cx: 480, cy: 270, z: D.wideZoom ?? 0.9 };
-    const xs = visible.map((c) => c.spec.x);
+    const xs = visible.map((c) => camX(c, t));
     const mid = (Math.min(...xs) + Math.max(...xs)) / 2, span = Math.max(...xs) - Math.min(...xs);
-    if (k.shot === "medium" || !on && k.shot !== "wide") return { cx: mid, cy: 292, z: clamp(W * 0.8 / (span + 220), 1, 1.06) };
-    const dir = on.base.dir;
-    if (k.shot === "single") return { cx: on.spec.x + dir * 24, cy: 318, z: 1.8 };
+    if (k.shot === "medium" || !on && k.shot !== "wide") {
+      const z = clamp(W * 0.8 / (span + 220), 1, 1.06);
+      let cx = mid;
+      if (on && !on.spec.hide) {
+        const lim = W / 2 / z - 110, ox2 = camX(on, t);
+        cx = clamp(cx, ox2 - lim, ox2 + lim);
+      }
+      return { cx, cy: 292, z };
+    }
+    const dir = on.base.dir, ox = camX(on, t);
+    if (k.shot === "single") return { cx: ox + dir * 24, cy: 318, z: 1.8 };
     if (k.shot === "ots") {
       const partner = visible.find((c) => c !== on);
-      const px = partner ? partner.spec.x : on.spec.x;
-      return { cx: on.spec.x * 0.4 + px * 0.6, cy: headY(on) + 30, z: 2.7 };
+      const px = partner ? camX(partner, t) : ox;
+      const lim = W / 2 / 2.7 - 80;
+      return { cx: clamp(ox * 0.4 + px * 0.6, ox - lim, ox + lim), cy: headY(on) + 30, z: 2.7 };
     }
-    return { cx: on.spec.x + dir * 6, cy: headY(on) + 22, z: D.closeZoom ?? 3.5 };
+    return { cx: ox + dir * 6, cy: headY(on) + 22, z: D.closeZoom ?? 3.5 };
   };
   var camKeys = D.camera && D.camera.length ? D.camera : planCamera(lines, visible.map((c) => c.a.key), D.dur, acts, D.fadeIn !== false, D.pace === "fast");
   camKeys.sort((a, b) => a.t - b.t);
   window.__CAMERA = camKeys;
   var freezes = D.freezes || [];
   var punches = (D.punches || []).concat(camKeys.filter((k) => k.punch && k.t > 0.05).map((k) => ({ t: k.t, amt: 0.13 })));
+  var FDT = 1 / 120;
+  var OMEGA = 14;
+  var followCache = /* @__PURE__ */ new Map();
+  var follow = (id, t0, t, raw) => {
+    if (t <= t0) return raw(t);
+    let c = followCache.get(id);
+    if (!c) {
+      c = { x: [raw(t0)], v: [(raw(t0 + 0.02) - raw(t0)) / 0.02] };
+      followCache.set(id, c);
+    }
+    const n = (t - t0) / FDT, ni = Math.ceil(n);
+    while (c.x.length - 1 < ni) {
+      const j = c.x.length;
+      const x = c.x[j - 1], v = c.v[j - 1];
+      const nv = v + (OMEGA * OMEGA * (raw(t0 + j * FDT) - x) - 2 * OMEGA * v) * FDT;
+      c.v.push(nv);
+      c.x.push(x + nv * FDT);
+    }
+    const i0 = Math.floor(n);
+    return lerp(c.x[i0], c.x[Math.min(c.x.length - 1, i0 + 1)], n - i0);
+  };
+  var camTargetF = (i, t) => {
+    const k = camKeys[i];
+    const tg = camTarget(k, t);
+    if (typeof k.on === "object" && k.on && !Array.isArray(k.on)) return tg;
+    tg.cx = follow(i + "a", k.t, t, (tt) => camTarget(k, tt).cx);
+    if (tg.B) tg.B = { ...tg.B, cx: follow(i + "b", k.t, t, (tt) => camTarget(k, tt).B.cx) };
+    return tg;
+  };
   var camBase = (t) => {
     let i = 0;
     for (let j = 0; j < camKeys.length; j++) if (camKeys[j].t <= t + 1e-6) i = j;
-    const k = camKeys[i], tg = camTarget(k);
+    const k = camKeys[i], tg = camTargetF(i, t);
     const end = camKeys[i + 1] ? camKeys[i + 1].t : D.dur;
     const u = clamp((t - k.t) / Math.max(0.1, end - k.t), 0, 1);
     let { cx, cy, z } = tg;
     if (k.move === "pan" && i > 0) {
-      const pv = camTarget(camKeys[i - 1]);
+      const pv = camTargetF(i - 1, t);
       const e = ease(clamp((t - k.t) / 0.9, 0, 1));
       cx = lerp(pv.cx, cx, e);
       cy = lerp(pv.cy, cy, e);
@@ -3819,17 +4020,29 @@
   window.__screenOf = (key, t) => {
     const E = cast[key];
     if (!E) return null;
-    const c = camAt(t);
-    return [W / 2 + (E.spec.x - c.cx) * c.z, H / 2 + (headY(E) - 10 * E.base.s - c.cy) * c.z];
+    const c = camAt(ft(t));
+    return [W / 2 + (xAt(E, onTwos(ft(t))) - c.cx) * c.z, H / 2 + (headY(E) - 10 * E.base.s - c.cy) * c.z];
   };
-  var faceRects = (t) => {
-    const c = camAt(t);
-    return visible.map((E) => {
-      const sx = W / 2 + (E.spec.x - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z;
-      return [sx - h, sy - h, sx + h, sy + h];
-    });
+  var ft = (rt) => {
+    const fr = freezes.find((q) => rt >= q.t && rt < q.t + q.dur);
+    return fr ? fr.t : rt;
   };
-  ov = createOverlays(beats, warn, faceRects, (k, t) => window.__screenOf(k, t));
+  var faceRects = (rt) => {
+    const t = ft(rt), c = camAt(t), tq = onTwos(t);
+    const out = [];
+    for (const E of visible) {
+      const sx = (c.shot === "split" ? W / 4 : W / 2) + (xAt(E, tq) - c.cx) * c.z, sy = H / 2 + (headY(E) - c.cy) * c.z, h = 8.5 * E.base.s * c.z * 1.2;
+      out.push([sx - h, sy - h, sx + h, sy + h]);
+      if (c.shot === "split" && c.B) {
+        const sxb = W * 0.75 + (xAt(E, tq) - c.B.cx) * c.B.z, syb = H / 2 + (headY(E) - c.B.cy) * c.B.z, hb2 = 8.5 * E.base.s * c.B.z * 1.2;
+        out.push([sxb - hb2, syb - hb2, sxb + hb2, syb + hb2]);
+      }
+    }
+    return out;
+  };
+  ov = createOverlays(beats, warn, faceRects, (k, t) => window.__screenOf(k, t), D.dur);
+  window.__faces = faceRects;
+  window.__uiCards = uiCards;
   var gt = gait({ kind: "walk", period: 1, thigh: 24.2, shin: 24.2, stride: 24, ankleY: 118.4 });
   var swingArm = (a) => {
     const r = a * Math.PI / 180;
@@ -3891,7 +4104,7 @@
           st.pose = "walk";
           st.walk = gt.pose(phase, clamp(go, 0, 1));
           const sw2 = Math.sin(phase * Math.PI * 2) * clamp(go, 0, 1);
-          st.near = E.a.alwaysHeld ? [56, 57] : swingArm(-sw2 * 30);
+          st.near = E.a.heldAt_(tq) ? [56, 57] : swingArm(-sw2 * 30);
           st.far = swingArm(sw2 * 30);
           st.nearHand = "rest";
           st.farHand = "rest";

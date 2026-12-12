@@ -91,8 +91,8 @@ function build(b: Beat): Item {
     upd = (t) => { const u = prog(t, b.t, 0.28); const s = lerp(1.4, 1, easeOut(Math.min(1, u))); setT(inner, 0, 0, (b.rot ?? -8) * (0.4 + 0.6 * u), s); };
   } else if (T === 'number') {
     const size = b.size ?? 96; const from = b.from ?? 0, to = b.to ?? 0, dec = b.dec ?? 0; const n = text(inner, '', 0, 0, size, b.color || '#d4552b', 'middle', { stroke: INK, 'stroke-width': 1.2, 'paint-order': 'stroke' });
-    const w = tw(`${b.prefix || ''}${to.toFixed(dec)}${b.suffix || ''}`, size) + 30, h = size * 1.3; if (b.label) text(inner, b.label, 0, size * 0.62, size * 0.28);
-    const un = squig(inner, -w / 2 + 10, w / 2 - 10, size * 0.18, '#d4552b', 3); at(X, Y, w, h + (b.label ? size * 0.3 : 0));
+    const w = tw(`${b.prefix || ''}${to.toFixed(dec)}${b.comma ? ',,' : ''}${b.suffix || ''}`, size) + 30, h = size * 1.3; if (b.label) text(inner, b.label, 0, size * 0.62, size * 0.28);
+    const un = squig(inner, -w / 2 + 10, w / 2 - 10, size * 0.18, '#d4552b', 3); { const top = -size * 1.0, bot = b.label ? size * 0.85 : size * 0.3; at(X, Y + (top + bot) / 2, w, bot - top); }   // the text baseline sits at the item origin, so the glyph box is above it
     upd = (t) => { const u = easeOut(prog(t, b.t + 0.1, b.count ?? 0.9)); n.textContent = `${b.prefix ?? ''}${(from + (to - from) * u).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g, b.comma ? ',' : '')}${b.suffix ?? ''}`; setT(inner, 0, 0, b.rot ?? -3, 0.9 + 0.1 * backOut(prog(t, b.t, 0.4))); };
   } else if (T === 'arrow') {
     isText = false; const x2 = b.x2 ?? X + 120, y2 = b.y2 ?? Y + 60, cx = (X + x2) / 2 + (b.bend ?? -40), cy = (Y + y2) / 2 + (b.bend2 ?? -30);
@@ -127,7 +127,7 @@ function build(b: Beat): Item {
     const calls: any[] = (b.callouts || []).map((c: any, i: number) => { const g = el('g', { opacity: 0 }, wrap); const ax = X + (c.ax - 0.5) * w, ay = Y + (c.ay - 0.5) * h, tx = X + c.dx, ty = Y + c.dy; const ln = el('path', { d: `M${f(ax)} ${f(ay)} Q${f((ax + tx) / 2)} ${f(ay - 14)} ${f(tx)} ${f(ty)}`, fill: 'none', stroke: '#d4552b', 'stroke-width': 2, 'stroke-linecap': 'round' }, g); const run = drawn(ln); const lines = wrapText(c.text, c.wrap ?? 18); const tw_ = Math.max(...lines.map((l) => tw(l, 16))) + 20; el('path', { d: wob(tw_, lines.length * 19 + 12, seed + i, 1), fill: '#fff1a8', stroke: INK, 'stroke-width': 1.1, transform: `translate(${f(tx)} ${f(ty)})` }, g); lines.forEach((l, k) => text(g, l, tx, ty - lines.length * 9.5 + 15 + k * 19, 16)); return { g, run, t: c.t ?? b.t + 0.8 + i * 0.7, rect: [tx - tw_ / 2, ty - lines.length * 10 - 6, tx + tw_ / 2, ty + lines.length * 10 + 6] }; });
     at(X, Y, w, h); wrapPos = false; wrap.setAttribute('data-docpos', '1'); inner.setAttribute('transform', `translate(${X} ${Y})`);
     upd = (t) => { calls.forEach((c) => { const u = prog(t, c.t, 0.5); c.g.setAttribute('opacity', f(u > 0.05 ? 1 : 0)); c.run(easeOut(u)); }); };
-    (wrap as any).__extra = calls;
+    (wrap as any).__extra = calls; (wrap as any).__subs = calls;
   } else if (T === 'map') {
     const k = (b.size ?? 300) / 16, w = 11.2 * k, h = 15.2 * k; paper(inner, w * 1.05, h * 1.04, seed, '#f6f1e0', false); const g = el('g', { transform: `translate(${f(-w / 2)} ${f(-h / 2 + 4)})` }, inner);
     const path = (pts: number[][]) => 'M' + pts.map(([la, lo]) => proj(la, lo, k).map(f).join(' ')).join('L') + 'Z';
@@ -189,7 +189,7 @@ function build(b: Beat): Item {
     else if (it === 'letter') { el('path', { d: 'M-20 -13 L20 -13 L20 13 L-20 13Z', fill: '#fffdf4', stroke: INK, 'stroke-width': 1.6 }, g); pen(g, 1.4).setAttribute('d', 'M-20 -13 L0 3 L20 -13'); }
     else { el('path', { d: 'M-12 -5 q6 -8 12 -4 q6 -4 12 4 l-2 14 q-10 4 -20 0Z', fill: '#e0a43e', stroke: INK, 'stroke-width': 1.6 }, g); }
     const x2 = b.x2 ?? X + 200, y2 = b.y2 ?? Y + 60, dur = b.dur ?? 0.7; at(X, Y, 1, 1); wrapPos = false; rect = [-99, -99, -99, -99];
-    upd = (t) => { const u = prog(t, b.t, dur); const x = lerp(X, x2, u), y = lerp(Y, y2, u) - Math.sin(u * Math.PI) * (b.arc ?? 90); g.setAttribute('transform', `translate(${f(x)} ${f(y)}) rotate(${f(u * (b.spin ?? 540))}) scale(${f(b.scale ?? 1)})`); g.setAttribute('opacity', f(u > 0 ? 1 : 0)); };
+    upd = (t) => { const u = prog(t, b.t, dur); const x = lerp(X, x2, u), y = lerp(Y, y2, u) - Math.sin(u * Math.PI) * (b.arc ?? 90); g.setAttribute('transform', `translate(${f(x)} ${f(y)}) rotate(${f(u * (b.spin ?? 540))}) scale(${f(b.scale ?? 1)})`); g.setAttribute('opacity', f(u > 0 ? 1 - prog(t, b.t + dur, 0.3) : 0)); };   // lands, then fades out in 0.3 s (the catcher's own held prop takes over)
   } else if (T === 'calendar') {
     // desk calendar: the top page flips to the next one on every step ({month, n} items)
     const items: any[] = b.items || [{ month: 'DEC', n: 1 }]; const w = b.w ?? 190, h = b.h ?? 210; paper(inner, w + 16, h + 20, seed, '#f4efe0'); for (let i = 0; i < 5; i++) el('circle', { cx: -w / 2 + 20 + i * (w - 40) / 4, cy: -h / 2 - 4, r: 4, fill: '#fdfcf8', stroke: INK, 'stroke-width': 1.5 }, inner);
@@ -213,7 +213,7 @@ function build(b: Beat): Item {
     if (cr) text(inner, cr, 0, ph / 2 - 7, crSize, '#444', 'middle', { 'font-weight': 400 });
     for (const sx of [-1, 1]) el('path', { d: `M${f(sx * pw * 0.34 - 16)} ${f(-ph / 2 - 3)} L${f(sx * pw * 0.34 + 13)} ${f(-ph / 2 - 7)} L${f(sx * pw * 0.34 + 16)} ${f(-ph / 2 + 7)} L${f(sx * pw * 0.34 - 12)} ${f(-ph / 2 + 10)}Z`, fill: '#ead8a0', stroke: INK, 'stroke-width': 0.8, opacity: 0.92 }, inner);
     at(X, Y, pw + 8, ph + 8); isText = false;
-    upd = (t) => { const u = backOut(prog(t, b.t, 0.35)), o = easeOut(prog(t, b.until, 0.4)); setT(inner, (1 - u) * 60 + o * 50, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u); };
+    upd = (t) => { const u = backOut(prog(t, b.t, 0.35)), o = easeOut(prog(t, b.until, 0.4)); setT(inner, (1 - u) * 60, (1 - u) * -20, (b.rot ?? -3) + (1 - u) * 8, 0.6 + 0.4 * u); };
   } else if (T === 'sfx') { isText = false; rect = [-99, -99, -99, -99]; wrapPos = false;
   } else { console.warn('unknown beat type', T); }
 
@@ -261,8 +261,77 @@ function shift(it: Item, dx: number, dy: number) {
   (it as any).shifted = true;
 }
 
-export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: (t: number) => number[][] = () => [], screenOf: (k: string, t: number) => number[] | null = () => null) {
+// ---------------------------------------------------------------- dynamic face avoidance
+// Every overlay keeps clear of EVERY visible actor's face rect (head + 20%, in screen space, moving with the camera) on every frame.
+// A per-item timeline (24 Hz) picks an offset (nearest free spot, sticky so it does not jitter), then an optional 0.8 scale, else the item is hidden for those frames.
+// At render time the interpolated state is re-checked against the exact faces of that frame; if it is not clear, a sampled state that is, or nothing, is shown.
+const ROT0: Record<string, number> = { stamp: 8, number: 3, letter: 2, banner: 2, photo: 3, price: 6, clapper: 4 };
+const SKIP_DYN = new Set(['arrow', 'throw', 'sfx']);
+interface St { dx: number; dy: number; s: number; hide: boolean }
+const SR = 24;
+function planDynamic(items: Item[], faces: (t: number) => number[][], screenOf: (k: string, t: number) => number[] | null, dur: number) {
+  const fcache = new Map<number, number[][]>(); const facesK = (k: number) => { let v = fcache.get(k); if (!v) { v = faces(k / SR); fcache.set(k, v); } return v; };
+  const basePos = (it: any, t: number): [number, number] => {
+    if (it.b.follow && it.b.on) { const p = screenOf(it.b.on, t); if (p) return [p[0] + (it.b.ox ?? 0), p[1] + (it.b.oy ?? -26)]; }
+    return [it.X + (it.wrapPos ? it.sdx : 0), it.Y + (it.wrapPos ? it.sdy : 0)];
+  };
+  const rectsAt = (it: any, t: number, st: St): number[][] => {
+    const [bx, by] = basePos(it, t), px = bx + st.dx, py = by + st.dy; const P = 9, rot = Math.abs((it.b.rot ?? ROT0[it.b.type] ?? 1.5) + 2) * Math.PI / 180; const map = (r: number[]) => { const hw = (r[2] - r[0]) / 2 * st.s, hh = (r[3] - r[1]) / 2 * st.s; return [px + (r[0] - it.X) * st.s - P - Math.sin(rot) * hh, py + (r[1] - it.Y) * st.s - P - Math.sin(rot) * hw, px + (r[2] - it.X) * st.s + P + Math.sin(rot) * hh, py + (r[3] - it.Y) * st.s + P + Math.sin(rot) * hw]; };   // the tilt (+ a little wobble) grows the box   // +9: tape, drop shadow, wobble and tilt stick out of the nominal rect
+    const out = [map(it.r0)]; if (it.subs) for (const c of it.subs) if (t >= c.t + 0.05) out.push(map(c.rect)); return out;
+  };
+  const isDoc = (it: any) => it.b.type === 'doc';
+  const okEdges = (it: any, rs: number[][]) => isDoc(it) || rs.every((r) => r[0] >= 10 && r[2] <= W - 10 && r[1] >= 10 && r[3] <= CAP_BAND[1]);
+  const clearFaces = (rs: number[][], fs: number[][], m: number) => rs.every((r) => fs.every((fr) => !hit(r, fr, m)));
+  const dyn = items.filter((it) => !SKIP_DYN.has(it.b.type) && it.rect[0] > -90);
+  for (const it of dyn as any[]) { it.sdx = it.dx || 0; it.sdy = it.dy || 0; it.r0 = [it.rect[0] - it.sdx, it.rect[1] - it.sdy, it.rect[2] - it.sdx, it.rect[3] - it.sdy]; it.subs = (it.wrap as any).__subs; }
+  const placed: any[] = [];
+  for (const it of dyn as any[]) {
+    const k0 = Math.floor(it.t0 * SR), k1 = Math.ceil(Math.min(it.t1 + 0.45, dur + 0.5) * SR); it.k0 = k0; it.tl = [] as St[];
+    const others = placed.filter((o) => o.t0 < it.t1 && it.t0 < o.t1 && (['stamp', 'tick', 'cross'].includes(it.b.type) ? true : o.text && it.text));
+    const pin = !!it.b.pin; let prev: St = { dx: 0, dy: 0, s: 1, hide: false };
+    const free = (st: St, k: number, m: number, useOthers: boolean) => {
+      const t = k / SR, rs = rectsAt(it, t, st); if (!okEdges(it, rs) || !clearFaces(rs, facesK(k), m)) return false;
+      if (useOthers) for (const o of others) { const os = o.tl[k - o.k0]; if (!os || os.hide) continue; if (rs.some((r) => rectsAt(o, t, os).some((q) => hit(r, q, 6)))) return false; }
+      return true;
+    };
+    for (let k = k0; k <= k1; k++) {
+      const base: St = { dx: 0, dy: 0, s: 1, hide: false };
+      let cur: St | null = null;
+      if (free(base, k, 14, true)) cur = base;                                          // back home as soon as it is comfortably clear
+      else if (!prev.hide && free(prev, k, 2, true)) cur = prev;                       // else stay where we were (sticky)
+      else if (!prev.hide && free(prev, k, 2, false) && !free(base, k, 2, false)) cur = prev;
+      if (!cur) {
+        const variants: Array<[number, boolean]> = pin ? [[1, true], [0.8, true], [1, false], [0.8, false]] : [[1, false], [0.8, false]];   // [scale, x-only]: a pinned item keeps its y band if it can
+        for (const useOthers of [true, false]) { for (const [sc, xOnly] of variants) {
+          let best: St | null = null, bs = 1e9;
+          for (let r = 8; r <= 640; r += 8) { const na = xOnly ? 2 : 32; for (let a = 0; a < na; a++) {
+            const th = xOnly ? (a ? Math.PI : 0) : (a / na) * Math.PI * 2; const dx = Math.cos(th) * r, dy = xOnly ? 0 : Math.sin(th) * r * 0.8;
+            const c = { dx, dy, s: sc, hide: false }; const score = Math.hypot(dx - (prev.hide ? 0 : prev.dx), dy - (prev.hide ? 0 : prev.dy)) * 0.6 + Math.hypot(dx, dy) * 0.4 + (sc < 1 ? 60 : 0);
+            if (score < bs && free(c, k, 2, useOthers)) { bs = score; best = c; } } }
+          if (best) { cur = best; break; } } if (cur) break; }
+      }
+      if (!cur) cur = { dx: 0, dy: 0, s: 1, hide: true };
+      it.tl.push(cur); prev = cur;
+    }
+    placed.push(it);
+  }
+  // render-time resolver
+  return (it: any, t: number): St | null => {
+    if (!it.tl) return null;
+    const kf = t * SR, k = Math.floor(kf), u = kf - k, a = it.tl[k - it.k0], b = it.tl[k + 1 - it.k0];
+    if (!a || !b) return a || b ? { ...(a || b) } : null;
+    if (a.hide || b.hide) return { dx: 0, dy: 0, s: 1, hide: true };
+    const e = u * u * (3 - 2 * u); const fs = faces(t); const ok = (st: St) => okEdges(it, rectsAt(it, t, st)) && clearFaces(rectsAt(it, t, st), fs, 0);
+    const m: St = { dx: lerp(a.dx, b.dx, e), dy: lerp(a.dy, b.dy, e), s: lerp(a.s, b.s, e), hide: false };
+    if (ok(m)) return m; if (ok(a)) return a; if (ok(b)) return b;
+    const fsOnly = (st: St) => clearFaces(rectsAt(it, t, st), fs, 0); if (fsOnly(m)) return m; if (fsOnly(a)) return a; if (fsOnly(b)) return b;
+    return { dx: 0, dy: 0, s: 1, hide: true };
+  };
+}
+
+export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: (t: number) => number[][] = () => [], screenOf: (k: string, t: number) => number[] | null = () => null, dur = 120) {
   const items = beats.map((b) => build(b)); layout(items, warn, faces);
+  const resolve = planDynamic(items, faces, screenOf, dur);
   const tl = gsap.timeline({ paused: true });
   for (const it of items) {
     const T = it.b.type;
@@ -271,5 +340,20 @@ export function createOverlays(beats: Beat[], warn: (s: string) => void, faces: 
     else tl.fromTo(it.wrap, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: 'power1.out' }, inT);
     if (outT < 1e8) tl.to(it.wrap, { opacity: 0, duration: 0.4 }, outT);
   }
-  return { items, update(t: number) { tl.time(t); for (const it of items) { if ((it as any).wrapPos) { let px = (it as any).X + ((it as any).dx || 0), py = (it as any).Y + ((it as any).dy || 0); if (it.b.follow && it.b.on) { const p = screenOf(it.b.on, t); if (p) { px = p[0] + (it.b.ox ?? 0); py = p[1] + (it.b.oy ?? -26); (it as any).dx = px - (it as any).X; (it as any).dy = py - (it as any).Y; } } it.wrap.setAttribute('transform', `translate(${f(px)} ${f(py)})`); } it.update(t); } } };
+  return { items, update(t: number) {
+    tl.time(t);
+    for (const it of items as any[]) {
+      const live = t >= it.t0 - 0.05 && t <= it.t1 + 0.45; const st: St | null = live && it.tl ? resolve(it, t) : null;
+      if (st && st.hide) { it.wrap.style.visibility = 'hidden'; it.update(t); continue; }
+      it.wrap.style.visibility = '';
+      if (it.wrapPos) {
+        let px = it.X + (it.dx || 0), py = it.Y + (it.dy || 0);
+        if (it.b.follow && it.b.on) { const p = screenOf(it.b.on, t); if (p) { px = p[0] + (it.b.ox ?? 0); py = p[1] + (it.b.oy ?? -26); } }
+        if (st) { if (it.b.follow && it.b.on) { px += st.dx; py += st.dy; } else { px = it.X + it.sdx + st.dx; py = it.Y + it.sdy + st.dy; } }
+        it.dx = px - it.X; it.dy = py - it.Y;
+        it.wrap.setAttribute('transform', `translate(${f(px)} ${f(py)})` + (st && st.s !== 1 ? ` scale(${f(st.s)})` : ''));
+      } else if (st && it.tl) it.wrap.setAttribute('transform', `translate(${f(it.X + st.dx)} ${f(it.Y + st.dy)}) scale(${f(st.s)}) translate(${f(-it.X)} ${f(-it.Y)})`);
+      it.update(t);
+    }
+  } };
 }
