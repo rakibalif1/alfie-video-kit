@@ -202,3 +202,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Allowed at the end: a recap, a general "subscribe for more guides" line, the disclaimer. NOT allowed: "Next time: ...", "Next: ...", "Coming up...", "In the next video...".
 - In mkep_*.py leave the "next" field empty/absent and do not write a closing N/A line that names a topic. Add a check: grep the script and specs for "next time|next video|coming up|next:" before voicing (qa_lint W-rule to add).
 - Video B (UK student work hours) still contains the old ending "Next time: do students really not pay council tax?" and a "Next: students and council tax" banner; remove if re-rendered (owner has not asked yet).
+
+## OWNER RULE: REAL PICTURES FOR HISTORY AND CULTURE (Dec 12 2026)
+- When a video shows history or culture, show real things (public-domain/CC photos, engravings, objects, maps), not drawn guesses.
+- Internet fonts and GSAP at render time are fine.
+- Tools live in vendor/collage-skill (MIT, from github.com/prakhar2603/collage-skill): photos.mjs search/get writes CREDITS.txt; paste credits into the description.
+- Voice stays Chatterbox. Free tools only.
