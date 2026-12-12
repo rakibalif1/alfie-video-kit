@@ -2,8 +2,8 @@
 import re, json, sys
 sys.path.insert(0, "/home/user/alfie-video-kit/tools")
 from pron import say_text
-LET = {"SAM": "A", "ALIF": "S", "N": "N", "A": "A", "S": "S", "SID": "X", "C": "C", "M": "M"}
-SAY = [("Alif", "Aleef"), ("CAS", "C A S"), ("TB test", "T B test"), ("ID Check", "I D Check"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot U K"), ("DWP", "D W P"), ("HMRC", "H M R C"),
+LET = {"SAM": "A", "ALFIE": "S", "N": "N", "A": "A", "S": "S", "SID": "X", "C": "C", "M": "M"}
+SAY = [("CAS", "C A S"), ("TB test", "T B test"), ("ID Check", "I D Check"), ("UKCISA", "U K C I S A"), ("FCA", "F C A"), ("CCJ", "C C J"), ("NHS", "N H S"), ("GOV.UK", "gov dot U K"), ("DWP", "D W P"), ("HMRC", "H M R C"),
        ("StepChange", "Step Change"), ("MoneyHelper", "Money Helper"), ("UNiDAYS", "Uni Days"), ("TOTUM", "Toe tum"), ("Railcard", "Rail card"), ("Sid", "Sid"), ("PCSO", "P C S O"),
        ("101", "one oh one"), ("999", "nine nine nine"), ("6am", "six a m"), ("9pm", "nine p m"), ("Gen Z", "Gen Zed"), ("P45", "P forty-five"), ("IAA", "I A A"), ("eVisa", "e-visa"), ("UKVI", "you-kay vee eye"), ("DBS", "D B S"), ("CV", "C V"), ("PhD", "P H D"), ("NI number", "N I number"), ("LinkedIn", "Linked In"), ("16-25", "sixteen to twenty-five"), ("2026", "twenty twenty-six"), ("Trap one", "Trap number one"), ("Trap two", "Trap number two"), ("Trap three", "Trap number three"), ("Trap four", "Trap number four"), ("Take two", "Take number two")]
 
@@ -38,7 +38,7 @@ V = {"N": ["bf_isabella", 1.0, "en-gb", -1.0], "A": ["bm_lewis", 1.05, "en-gb"],
      "F": ["bm_george", 1.0, "en-gb"], "D": ["bm_daniel", 1.0, "en-gb"], "O": ["bf_emma", 1.0, "en-gb"], "U": ["af_sarah", 1.0, "en-us"], "C": ["bf_emma", 1.0, "en-gb"], "M": ["bm_george", 1.0, "en-gb"]}
 base = json.load(open("/home/user/sample15/episode.json"))
 ep = {"title": "Applied for a UK Visa? Here's What Happens Next", "narrator": "N", "voices": V, "emo": base["emo"], "pace": base["pace"], "chain": base["chain"], "month": "December 2026", "badge": True,
-      "locations": locs, "checks": {}, "next": "", "music": {"bed_db": -27, "duck_db": 4}, "speakers": {"A": {"key": "alif", "name": "SAM"}, "S": {"key": "sam", "name": "ALIF"}, "C": {"key": "recruiter", "name": "CAREERS ADVISER"}, "M": {"key": "warehouse_supervisor", "name": "MANAGER"}}, "lines": lines}
+      "locations": locs, "checks": {}, "next": "", "music": {"bed_db": -27, "duck_db": 4}, "speakers": {"A": {"key": "alif", "name": "SAM"}, "S": {"key": "sam", "name": "ALFIE"}, "C": {"key": "recruiter", "name": "CAREERS ADVISER"}, "M": {"key": "warehouse_supervisor", "name": "MANAGER"}}, "lines": lines}
 ep["cbemo"] = {"calm": [0.40, 0.5, 1.0, 0.40], "kind": [0.40, 0.5, 1.0, 0.45], "dry": [0.45, 0.5, 1.0, 0.40], "confused": [0.55, 0.4, 1.0, 0.40],
  "panicked": [0.85, 0.3, 1.08, 0.35], "proud": [0.65, 0.35, 1.02, 0.40], "relieved": [0.45, 0.45, 1.0, 0.50], "thinking": [0.45, 0.45, 1.0, 0.45],
  "happy": [0.70, 0.35, 1.02, 0.40], "surprised": [0.75, 0.3, 1.05, 0.35], "excited": [0.80, 0.3, 1.05, 0.35], "sly": [0.50, 0.4, 1.0, 0.40],

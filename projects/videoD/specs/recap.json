@@ -596,6 +596,54 @@
    "until": {
     "line": 59
    }
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "Subscribe"
+   },
+   "type": "photo",
+   "src": "ramen",
+   "style": "collage",
+   "credit": "Shisma, CC BY 4.0",
+   "x": 830,
+   "y": 240,
+   "w": 210,
+   "rot": 3,
+   "until": {
+    "line": 62
+   }
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "Thanks"
+   },
+   "type": "collage",
+   "dur": 2.3,
+   "shape": "half",
+   "doodles": true,
+   "news": "DINNER",
+   "word": "NOODLES.",
+   "wordSize": 80,
+   "items": [
+    {
+     "src": "ramen",
+     "x": 470,
+     "y": 225,
+     "w": 260,
+     "rot": -4
+    },
+    {
+     "src": "mug_tea",
+     "x": 790,
+     "y": 225,
+     "w": 250,
+     "rot": 5
+    }
+   ],
+   "credit": "Shisma, CC BY 4.0; Acabashi, CC BY-SA 4.0",
+   "sfx": "thud"
   }
  ],
  "pace": "fast",
