@@ -9,3 +9,11 @@ For EVERY video, when the owner gives an idea, Claude is the director and drives
 5. Production: Opus directs and reviews; Sonnet workers build from a shared queue (/team). Run the watch-skill review again on the full cut before sending.
 
 House style that worked (WW2 v2 test): documentary collage. Real public-domain photos and maps with credits, a picture change every 2-4 s cut on the words, kinetic type, no copy-paste outros.
+
+## Trigger
+Any new chat reads MEMORY.md, so this rule is always on. Owner can also start with: `Director mode: <one-line idea>`.
+
+## Channel audit (Dec 12 2026, @desithinkersuk)
+- 8 long videos, 3-56 views (best: First 30 Days in the UK, 56). ~15 Shorts, about 8 titled "Untitled video".
+- Problems: topics jump (UK newcomer guides, student money, WW1, pyramids), so YouTube cannot find one audience; channel name "Desi Thinkers UK" fits newcomer/student guides, not world history; Shorts without titles; long 10-14 min videos for a brand-new channel.
+- Plan: pick ONE lane per channel (UK newcomer/student life = matches name and best performer); history on a second channel or as a clearly separate series; title every Short and link it to a long video.
