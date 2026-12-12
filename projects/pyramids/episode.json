@@ -1,0 +1,1171 @@
+{
+ "title": "How Were the Pyramids Actually Built? Myths vs Facts",
+ "series": "MYTHS VS FACTS",
+ "format": "landscape",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb",
+   -1.0
+  ],
+  "K": [
+   "bm_lewis",
+   1.05,
+   "en-gb"
+  ],
+  "C": [
+   "am_puck",
+   1.1,
+   "en-us"
+  ],
+  "M": [
+   "am_adam",
+   0.97,
+   "en-us"
+  ],
+  "B": [
+   "af_nicole",
+   1.05,
+   "en-us"
+  ]
+ },
+ "emo": {
+  "calm": [
+   1.0,
+   0,
+   1,
+   0.35
+  ],
+  "cheer": [
+   1.04,
+   0.2,
+   1,
+   0.3
+  ],
+  "excited": [
+   1.05,
+   0.3,
+   1.02,
+   0.28
+  ],
+  "surprised": [
+   1.03,
+   0.3,
+   1,
+   0.35
+  ],
+  "worried": [
+   0.98,
+   0.1,
+   1,
+   0.35
+  ],
+  "sad": [
+   0.94,
+   -0.3,
+   0.96,
+   0.45
+  ],
+  "angry": [
+   1.02,
+   -0.3,
+   1.05,
+   0.35
+  ],
+  "sly": [
+   0.97,
+   -0.2,
+   1,
+   0.3
+  ],
+  "hush": [
+   0.95,
+   -0.3,
+   0.94,
+   0.4
+  ],
+  "panic": [
+   1.06,
+   0.4,
+   1.04,
+   0.28
+  ],
+  "story": [
+   0.97,
+   -0.1,
+   1,
+   0.45
+  ]
+ },
+ "pace": {
+  "scene_lead": 0.7,
+  "short_gap": 0.2,
+  "short_lead": 0.0,
+  "q_gap": 0.15,
+  "ell_gap": 0.2
+ },
+ "chain": "highpass=f=65,equalizer=f=150:t=q:w=1:g=4.5,equalizer=f=3000:t=q:w=1.2:g=0.4,equalizer=f=7500:t=q:w=1:g=-3.5,acompressor=threshold=-26dB:ratio=3.5:attack=10:release=350:makeup=6,aecho=0.9:0.5:34|80:0.09|0.05,alimiter=limit=0.95",
+ "month": "November 2026",
+ "checks": {
+  "hook": "TIP: four myths, four quick checks",
+  "basics": "SOURCE: Great Pyramid of Giza (survey data)",
+  "quarry": "SOURCE: Bristol Museums (dolerite pounders)",
+  "sledges": "SOURCE: Physical Review Letters (wet sand, 2014)",
+  "boats": "SOURCE: Wadi al-Jarf papyri (Tallet)",
+  "papyri": "SOURCE: Diary of Merer (Wadi al-Jarf, 2013)",
+  "lifting": "SOURCE: Great Pyramid of Giza (casing and graffiti)",
+  "town": "SOURCE: AERA Giza workers' town",
+  "tombs": "SOURCE: workers' cemeteries at Giza",
+  "finds_in": "SOURCE: ScanPyramids (muon scans, 2017-2025)",
+  "finds_out": "SOURCE: Nile branch study (2024) · Hatnub ramp",
+  "scoreboard": "SCORE: humans 5, aliens 0"
+ },
+ "next": "Next: The Great Sphinx. What do we really know?",
+ "lines": [
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Aliens built the pyramids! Obviously!",
+   "scene": "hook",
+   "say": "Aliens built the pyramids! Obviously!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Sam. No.",
+   "scene": "hook",
+   "say": "Sam. No."
+  },
+  {
+   "who": "C",
+   "emotion": "sly",
+   "text": "Fine. Then slaves with whips. Lost laser machines. A secret room full of gold.",
+   "scene": "hook",
+   "say": "Fine. Then slaves with whips. Lost laser machines. A secret room full of gold."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Four big myths. Four quick checks.",
+   "scene": "hook",
+   "say": "Four big myths. Four quick checks."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth one. Aliens. But we have a human logbook, written by a boat crew leader.",
+   "scene": "hook",
+   "say": "Myth one. Aliens. But we have a human logbook, written by a boat crew leader."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth two. Slaves. But the builders were buried in tombs beside the pyramids.",
+   "scene": "hook",
+   "say": "Myth two. Slaves. But the builders were buried in tombs beside the pyramids."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth three. Lost technology. But we find stone pounders and quarry marks. Ordinary tools.",
+   "scene": "hook",
+   "say": "Myth three. Lost technology. But we find stone pounders and quarry marks. Ordinary tools."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth four. Secret chambers. Real hidden spaces exist. But no treasure has been found.",
+   "scene": "hook",
+   "say": "Myth four. Secret chambers. Real hidden spaces exist. But no treasure has been found."
+  },
+  {
+   "who": "C",
+   "emotion": "worried",
+   "text": "So... no aliens?",
+   "scene": "hook",
+   "say": "So... no aliens?"
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Let's check the evidence.",
+   "scene": "hook",
+   "say": "Let's check the evidence."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "This is how the Great Pyramid was really built.",
+   "scene": "hook",
+   "say": "This is how the Great Pyramid was really built."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "Do I at least get a refund on my alien hat?",
+   "scene": "hook",
+   "say": "Do I at least get a refund on my alien hat?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "First, the basics.",
+   "scene": "basics",
+   "say": "First, the basics."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The Great Pyramid belongs to Pharaoh Khufu. It is about 4,600 years old.",
+   "scene": "basics",
+   "say": "The Great Pyramid belongs to Fair oh Koo foo. It is about 4,600 years old."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "It once stood about 146 metres tall. Today, about 138. The shiny casing is gone.",
+   "scene": "basics",
+   "say": "It once stood about 146 metres tall. Today, about 138. The shiny casing is gone."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Inside are about 2.3 million blocks. Estimates run from two to 2.8 million.",
+   "scene": "basics",
+   "say": "Inside are about 2.3 million blocks. Estimates run from two to 2.8 million."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "And how long did that take?",
+   "scene": "basics",
+   "say": "And how long did that take?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Roughly twenty to twenty-five years. Scholars still debate it.",
+   "scene": "basics",
+   "say": "Roughly twenty to twenty-five years. Scholars still debate it."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "My back-of-envelope maths? About one block every five minutes, day and night.",
+   "scene": "basics",
+   "say": "My back-of-envelope maths? About one block every five minutes, day and night."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "Every five minutes?!",
+   "scene": "basics",
+   "say": "Every five minutes?!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Step one is planning. They cut the rock hill into steps and levelled the base.",
+   "scene": "basics",
+   "say": "Step one is planning. They cut the rock hill into steps and levelled the base."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The edge is flat to within about 21 millimetres.",
+   "scene": "basics",
+   "say": "The edge is flat to within about 21 millimetres."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "It faces true north within about a tenth of a degree.",
+   "scene": "basics",
+   "say": "It faces true north within about a tenth of a degree."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Scholars think posts in postholes helped. One theory says they used shadows at the equinox.",
+   "scene": "basics",
+   "say": "Scholars think posts in postholes helped. One theory says they used shadows at the ee kwih nocks."
+  },
+  {
+   "who": "C",
+   "emotion": "sly",
+   "text": "No GPS?",
+   "scene": "basics",
+   "say": "No GPS?"
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Just rope, sticks, sky and patience. The base is a few inches off square, by the way.",
+   "scene": "basics",
+   "say": "Just rope, sticks, sky and patience. The base is a few inches off square, by the way."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Skill. Not magic.",
+   "scene": "basics",
+   "say": "Skill. Not magic."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Step two. Stone.",
+   "scene": "quarry",
+   "say": "Step two. Stone."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Most blocks came from Giza limestone, right beside the site.",
+   "scene": "quarry",
+   "say": "Most blocks came from Gee zuh limestone, right beside the site."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "Local shopping. Love it.",
+   "scene": "quarry",
+   "say": "Local shopping. Love it."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The fine white casing came from Tura, about ten kilometres away across the Nile.",
+   "scene": "quarry",
+   "say": "The fine white casing came from Toor uh, about ten kilometres away across the Nile."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The granite came from Aswan. More than 900 kilometres south.",
+   "scene": "quarry",
+   "say": "The granite came from As wahn. More than 900 kilometres south."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Granite was only about 8,000 tonnes of the whole pyramid.",
+   "scene": "quarry",
+   "say": "Granite was only about 8,000 tonnes of the whole pyramid."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "How do you cut granite with no machines?",
+   "scene": "quarry",
+   "say": "How do you cut granite with no machines?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "You pound it with balls of a harder stone, called dolerite.",
+   "scene": "quarry",
+   "say": "You pound it with balls of a harder stone, called doll uh rite."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "At Aswan, the Unfinished Obelisk still shows those marks. It is younger than Khufu, but it shows the method.",
+   "scene": "quarry",
+   "say": "At As wahn, the Unfinished Obelisk still shows those marks. It is younger than Koo foo, but it shows the method."
+  },
+  {
+   "who": "C",
+   "emotion": "calm",
+   "text": "So. Rocks hitting rocks.",
+   "scene": "quarry",
+   "say": "So. Rocks hitting rocks."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Very patiently.",
+   "scene": "quarry",
+   "say": "Very patiently."
+  },
+  {
+   "who": "C",
+   "emotion": "sly",
+   "text": "I once failed to cut a pizza.",
+   "scene": "quarry",
+   "say": "I once failed to cut a pizza."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The average block weighs about two and a half tonnes.",
+   "scene": "quarry",
+   "say": "The average block weighs about two and a half tonnes."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "Each?!",
+   "scene": "quarry",
+   "say": "Each?!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Step three. Moving blocks on land.",
+   "scene": "sledges",
+   "say": "Step three. Moving blocks on land."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "Drag blocks over sand? Sand is the worst!",
+   "scene": "sledges",
+   "say": "Drag blocks over sand? Sand is the worst!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Dry sand, yes. Wet sand, no. In 2014, physicists showed damp sand cuts friction a lot.",
+   "scene": "sledges",
+   "say": "Dry sand, yes. Wet sand, no. In 2014, physicists showed damp sand cuts friction a lot."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "An Egyptian tomb painting shows a man pouring water in front of a sledge. It is from much later than the pyramids.",
+   "scene": "sledges",
+   "say": "An Egyptian tomb painting shows a man pouring water in front of a sledge. It is from much later than the pyramids."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "So it shows a trick they could have used. It does not prove it.",
+   "scene": "sledges",
+   "say": "So it shows a trick they could have used. It does not prove it."
+  },
+  {
+   "who": "C",
+   "emotion": "calm",
+   "text": "Fine. But how do you get a block up a pyramid?",
+   "scene": "sledges",
+   "say": "Fine. But how do you get a block up a pyramid?"
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Ramps. We know Egyptians used ramps when they built. But the Giza ramp? Unknown.",
+   "scene": "sledges",
+   "say": "Ramps. We know Egyptians used ramps when they built. But the Gee zuh ramp? Unknown."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "One theory says a long straight ramp. Another says a spiral on the outside. Another says a tunnel inside.",
+   "scene": "sledges",
+   "say": "One theory says a long straight ramp. Another says a spiral on the outside. Another says a tunnel inside."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Nobody has found the ramp, and experts are still arguing about its shape.",
+   "scene": "sledges",
+   "say": "Nobody has found the ramp, and experts are still arguing about its shape."
+  },
+  {
+   "who": "C",
+   "emotion": "sly",
+   "text": "A ramp mystery! Still not aliens.",
+   "scene": "sledges",
+   "say": "A ramp mystery! Still not aliens."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Step four. Boats.",
+   "scene": "boats",
+   "say": "Step four. Boats."
+  },
+  {
+   "who": "C",
+   "emotion": "calm",
+   "text": "The pyramid is in a desert. Where is the water?",
+   "scene": "boats",
+   "say": "The pyramid is in a desert. Where is the water?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "The Nile. Tura limestone and Aswan granite both travelled by boat.",
+   "scene": "boats",
+   "say": "The Nile. Toor uh limestone and As wahn granite both travelled by boat."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Without boats, no pyramid.",
+   "scene": "boats",
+   "say": "Without boats, no pyramid."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Let's meet a boat crew leader. Egypt, about 2600 BCE.",
+   "scene": "boats",
+   "say": "Let's meet a boat crew leader. Egypt, about 2600 B C E."
+  },
+  {
+   "who": "M",
+   "emotion": "cheer",
+   "text": "Hello, future people! I am Merer! I lead a boat crew!",
+   "scene": "boats",
+   "say": "Hello, future people! I am Meh rer! I lead a boat crew!"
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "He is talking!",
+   "scene": "boats",
+   "say": "He is talking!"
+  },
+  {
+   "who": "M",
+   "emotion": "cheer",
+   "text": "Animation is cheap time travel.",
+   "scene": "boats",
+   "say": "Animation is cheap time travel."
+  },
+  {
+   "who": "M",
+   "emotion": "cheer",
+   "text": "We load white Tura limestone, sail to Giza, and unload at a harbour basin near the pyramid.",
+   "scene": "boats",
+   "say": "We load white Toor uh limestone, sail to Gee zuh, and unload at a harbour basin near the pyramid."
+  },
+  {
+   "who": "M",
+   "emotion": "cheer",
+   "text": "Then we do it again. For months.",
+   "scene": "boats",
+   "say": "Then we do it again. For months."
+  },
+  {
+   "who": "C",
+   "emotion": "calm",
+   "text": "Sounds tiring.",
+   "scene": "boats",
+   "say": "Sounds tiring."
+  },
+  {
+   "who": "M",
+   "emotion": "sly",
+   "text": "The stone never complains. The crew complains enough for everybody.",
+   "scene": "boats",
+   "say": "The stone never complains. The crew complains enough for everybody."
+  },
+  {
+   "who": "M",
+   "emotion": "cheer",
+   "text": "Pull, team! Pull like it is beer day!",
+   "scene": "boats",
+   "say": "Pull, team! Pull like it is beer day!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Merer was a real inspector. And he kept a logbook.",
+   "scene": "boats",
+   "say": "Meh rer was a real inspector. And he kept a logbook."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "In 2013, a team led by Pierre Tallet found papyri at Wadi al-Jarf. An old Red Sea port.",
+   "scene": "papyri",
+   "say": "In 2013, a team led by Pee air Tah lay found pa pie rye at Wah dee al Jarf. An old Red Sea port."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "They are among the oldest inscribed papyri known.",
+   "scene": "papyri",
+   "say": "They are among the oldest inscribed pa pie rye known."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "It is Merer's diary. It dates to around year 26 or 27 of Khufu. The last years of his reign.",
+   "scene": "papyri",
+   "say": "It is Meh rer's diary. It dates to around year 26 or 27 of Koo foo. The last years of his reign."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "Dear diary. Today the boat was heavy.",
+   "scene": "papyri",
+   "say": "Dear diary. Today the boat was heavy."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Pretty much! The name Akhet-Khufu appears dozens of times.",
+   "scene": "papyri",
+   "say": "Pretty much! The name Ah khet Koo foo appears dozens of times."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The diary names a harbour pool, run by Ankhhaf. Khufu's half-brother.",
+   "scene": "papyri",
+   "say": "The diary names a harbour pool, run by Ankh haff. Koo foo's half-brother."
+  },
+  {
+   "who": "M",
+   "emotion": "cheer",
+   "text": "He runs things. I steer things.",
+   "scene": "papyri",
+   "say": "He runs things. I steer things."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "It shows a state project. Quarry crews, boats and officials, all working together.",
+   "scene": "papyri",
+   "say": "It shows a state project. Quarry crews, boats and officials, all working together."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Nearby, in this very museum, Khufu's own ship is on display.",
+   "scene": "papyri",
+   "say": "Nearby, in this very museum, Koo foo's own ship is on display."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "It was a ritual boat, not a cargo barge. But it shows great boat-building.",
+   "scene": "papyri",
+   "say": "It was a ritual boat, not a cargo barge. But it shows great boat-building."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "A real logbook! Take that, aliens!",
+   "scene": "papyri",
+   "say": "A real logbook! Take that, aliens!"
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Step five. Lifting and fitting.",
+   "scene": "lifting",
+   "say": "Step five. Lifting and fitting."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Inside, most blocks were only roughly shaped. Gaps were filled with mortar.",
+   "scene": "lifting",
+   "say": "Inside, most blocks were only roughly shaped. Gaps were filled with mortar."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "Not perfect?",
+   "scene": "lifting",
+   "say": "Not perfect?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Only the outer casing was fitted finely.",
+   "scene": "lifting",
+   "say": "Only the outer casing was fitted finely."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "White polished limestone. The pyramid once shone. Most of that casing was removed over the centuries.",
+   "scene": "lifting",
+   "say": "White polished limestone. The pyramid once shone. Most of that casing was removed over the centuries."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "The biggest stones are granite beams above the King's Chamber. They weigh up to about 80 tonnes.",
+   "scene": "lifting",
+   "say": "The biggest stones are granite beams above the King's Chamber. They weigh up to about 80 tonnes."
+  },
+  {
+   "who": "C",
+   "emotion": "panic",
+   "text": "Eighty?!",
+   "scene": "lifting",
+   "say": "Eighty?!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Scholars still debate exactly how they were lifted.",
+   "scene": "lifting",
+   "say": "Scholars still debate exactly how they were lifted."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Workers left graffiti in the chambers above. Gang names, like \"The white crown of Khnum-Khufu is powerful.\"",
+   "scene": "lifting",
+   "say": "Workers left graffiti in the chambers above. Gang names, like \"The white crown of Kuh noom Koo foo is powerful.\""
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "Team spirit! Where do I buy the shirt?",
+   "scene": "lifting",
+   "say": "Team spirit! Where do I buy the shirt?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "It was found in 1837, and it names Khufu.",
+   "scene": "lifting",
+   "say": "It was found in 1837, and it names Koo foo."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "So the core was rough. The skill was in the planning and the teamwork.",
+   "scene": "lifting",
+   "say": "So the core was rough. The skill was in the planning and the teamwork."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Now, the people. South of the plateau, archaeologists found a workers' town.",
+   "scene": "town",
+   "say": "Now, the people. South of the plateau, archaeologists found a workers' town."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Barracks, bakeries and offices.",
+   "scene": "town",
+   "say": "Barracks, bakeries and offices."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "Offices? In the desert?",
+   "scene": "town",
+   "say": "Offices? In the desert?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Scholars think a rotating crew of a couple of thousand lived there.",
+   "scene": "town",
+   "say": "Scholars think a rotating crew of a couple of thousand lived there."
+  },
+  {
+   "who": "B",
+   "emotion": "cheer",
+   "text": "Welcome to my bakery! Fresh bread! Hot from the pot!",
+   "scene": "town",
+   "say": "Welcome to my bakery! Fresh bread! Hot from the pot!"
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Do you sell beer?",
+   "scene": "town",
+   "say": "Do you sell beer?"
+  },
+  {
+   "who": "B",
+   "emotion": "sly",
+   "text": "Beer and bread were rations. My boss counts the jars. I count them twice.",
+   "scene": "town",
+   "say": "Beer and bread were rations. My boss counts the jars. I count them twice."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "Bread and beer. Best crew ever.",
+   "scene": "town",
+   "say": "Bread and beer. Best crew ever."
+  },
+  {
+   "who": "B",
+   "emotion": "cheer",
+   "text": "Hungry builders build slowly. Everybody knows that.",
+   "scene": "town",
+   "say": "Hungry builders build slowly. Everybody knows that."
+  },
+  {
+   "who": "B",
+   "emotion": "sly",
+   "text": "Also, dough rises. Builders rise too. At dawn. Not by choice.",
+   "scene": "town",
+   "say": "Also, dough rises. Builders rise too. At dawn. Not by choice."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "The state fed them and housed them. These were builders of the Giza pyramids.",
+   "scene": "town",
+   "say": "The state fed them and housed them. These were builders of the Gee zuh pyramids."
+  },
+  {
+   "who": "C",
+   "emotion": "calm",
+   "text": "So workers got snacks and a bed. Not whips.",
+   "scene": "town",
+   "say": "So workers got snacks and a bed. Not whips."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Right. The whip is a movie idea.",
+   "scene": "town",
+   "say": "Right. The whip is a movie idea."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "At night, the desert is quiet. Near the pyramids lie the workers' cemeteries.",
+   "scene": "tombs",
+   "say": "At night, the desert is quiet. Near the pyramids lie the workers' cemeteries."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Tombs with titles like \"overseer of the side of the pyramid\".",
+   "scene": "tombs",
+   "say": "Tombs with titles like \"overseer of the side of the pyramid\"."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "Wait. Workers had tombs next to the king?",
+   "scene": "tombs",
+   "say": "Wait. Workers had tombs next to the king?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "The archaeologist Zahi Hawass said it well. If they were slaves, they could not build tombs beside their king's.",
+   "scene": "tombs",
+   "say": "The archaeologist Zahi Hah wass said it well. If they were slaves, they could not build tombs beside their king's."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "Some tombs held jars of bread and beer for the next life.",
+   "scene": "tombs",
+   "say": "Some tombs held jars of bread and beer for the next life."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "The skeletons show hard work. Arthritis. Worn spines. And healed broken bones.",
+   "scene": "tombs",
+   "say": "The skeletons show hard work. Arthritis. Worn spines. And healed broken bones."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Healed bones mean someone treated them. They had medical care.",
+   "scene": "tombs",
+   "say": "Healed bones mean someone treated them. They had medical care."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "The slave story comes from Herodotus. He wrote about 2,000 years later.",
+   "scene": "tombs",
+   "say": "The slave story comes from Heh rod uh tus. He wrote about 2,000 years later."
+  },
+  {
+   "who": "C",
+   "emotion": "sad",
+   "text": "I owe the builders an apology.",
+   "scene": "tombs",
+   "say": "I owe the builders an apology."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "Not slaves in the Hollywood sense. Fed, housed, and buried with honour.",
+   "scene": "tombs",
+   "say": "Not slaves in the Hollywood sense. Fed, housed, and buried with honour."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Now, the latest discoveries. Only the confirmed ones.",
+   "scene": "finds_in",
+   "say": "Now, the latest discoveries. Only the confirmed ones."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "In 2017, scientists used particles called muons, a bit like an X-ray for giant stones.",
+   "scene": "finds_in",
+   "say": "In 2017, scientists used particles called mew onz, a bit like an X-ray for giant stones."
+  },
+  {
+   "who": "C",
+   "emotion": "surprised",
+   "text": "Muons? Where do they come from?",
+   "scene": "finds_in",
+   "say": "Muons? Where do they come from?"
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Space. Cosmic rays. Yes, space helped. Just not aliens.",
+   "scene": "finds_in",
+   "say": "Space. Cosmic rays. Yes, space helped. Just not aliens."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "They found a Big Void above the Grand Gallery. At least 30 metres long.",
+   "scene": "finds_in",
+   "say": "They found a Big Void above the Grand Gallery. At least 30 metres long."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "A secret chamber! Gold!",
+   "scene": "finds_in",
+   "say": "A secret chamber! Gold!"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Slow down. Nobody knows what it is. It is a void, not a treasure room.",
+   "scene": "finds_in",
+   "say": "Slow down. Nobody knows what it is. It is a void, not a treasure room."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "In 2023, a camera found a corridor behind the stones above the entrance. About nine metres long.",
+   "scene": "finds_in",
+   "say": "In 2023, a camera found a corridor behind the stones above the entrance. About nine metres long."
+  },
+  {
+   "who": "C",
+   "emotion": "hush",
+   "text": "What was inside?",
+   "scene": "finds_in",
+   "say": "What was inside?"
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Nothing. It was empty.",
+   "scene": "finds_in",
+   "say": "Nothing. It was empty."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "In late 2025, scans found two air-filled voids behind Menkaure's pyramid. The team said it was \"not yet a door.\"",
+   "scene": "finds_in",
+   "say": "In late 2025, scans found two air-filled voids behind Men kow ray's pyramid. The team said it was \"not yet a door.\""
+  },
+  {
+   "who": "C",
+   "emotion": "sad",
+   "text": "Everything is \"not yet\" with you people.",
+   "scene": "finds_in",
+   "say": "Everything is \"not yet\" with you people."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Science waits for evidence.",
+   "scene": "finds_in",
+   "say": "Science waits for evidence."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "And Khufu's stone sarcophagus is still here. His body was never found.",
+   "scene": "finds_in",
+   "say": "And Koo foo's stone sar koff uh gus is still here. His body was never found."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Next, a river that disappeared.",
+   "scene": "finds_out",
+   "say": "Next, a river that disappeared."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "In 2024, researchers used satellite radar and soil cores. They found an old Nile branch, about 64 kilometres long.",
+   "scene": "finds_out",
+   "say": "In 2024, researchers used satellite radar and soil cores. They found an old Nile branch, about 64 kilometres long."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Many pyramids sit along it. The authors think it helped move materials. That is their idea, not proven.",
+   "scene": "finds_out",
+   "say": "Many pyramids sit along it. The authors think it helped move materials. That is their idea, not proven."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "A lost river! Like a lost sock, but bigger.",
+   "scene": "finds_out",
+   "say": "A lost river! Like a lost sock, but bigger."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "In 2018, a team found a ramp at an alabaster quarry called Hatnub. It dates to Khufu's time.",
+   "scene": "finds_out",
+   "say": "In 2018, a team found a ramp at an al uh bas ter quarry called Hat noob. It dates to Koo foo's time."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "It has steep slopes and many postholes, which suggest ropes.",
+   "scene": "finds_out",
+   "say": "It has steep slopes and many postholes, which suggest ropes."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "But this is a quarry ramp. Not the pyramid ramp.",
+   "scene": "finds_out",
+   "say": "But this is a quarry ramp. Not the pyramid ramp."
+  },
+  {
+   "who": "C",
+   "emotion": "calm",
+   "text": "So the pyramid ramp is still missing.",
+   "scene": "finds_out",
+   "say": "So the pyramid ramp is still missing."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "In December 2025, workers began rebuilding Khufu's second boat in public. About 1,650 pieces.",
+   "scene": "finds_out",
+   "say": "In December 2025, workers began rebuilding Koo foo's second boat in public. About 1,650 pieces."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "The biggest jigsaw puzzle ever!",
+   "scene": "finds_out",
+   "say": "The biggest jigsaw puzzle ever!"
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "About four years of work.",
+   "scene": "finds_out",
+   "say": "About four years of work."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Time for the scoreboard.",
+   "scene": "scoreboard",
+   "say": "Time for the scoreboard."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth: aliens. Fact: Merer's logbook, the workers' town and the tombs.",
+   "scene": "scoreboard",
+   "say": "Myth: aliens. Fact: Meh rer's logbook, the workers' town and the tombs."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth: slaves. Fact: fed, housed, and buried beside the king.",
+   "scene": "scoreboard",
+   "say": "Myth: slaves. Fact: fed, housed, and buried beside the king."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth: lost technology. Fact: dolerite pounders, sledges, ramps and boats.",
+   "scene": "scoreboard",
+   "say": "Myth: lost technology. Fact: doll uh rite pounders, sledges, ramps and boats."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth: too precise for humans. Fact: a level base and fine casing, but a rough core.",
+   "scene": "scoreboard",
+   "say": "Myth: too precise for humans. Fact: a level base and fine casing, but a rough core."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Myth: secret treasure rooms. Fact: real voids, unknown purpose, no treasure found.",
+   "scene": "scoreboard",
+   "say": "Myth: secret treasure rooms. Fact: real voids, unknown purpose, no treasure found."
+  },
+  {
+   "who": "C",
+   "emotion": "excited",
+   "text": "Score! Humans, five. Aliens, zero.",
+   "scene": "scoreboard",
+   "say": "Score! Humans, five. Aliens, zero."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Sam, you have changed.",
+   "scene": "scoreboard",
+   "say": "Sam, you have changed."
+  },
+  {
+   "who": "C",
+   "emotion": "cheer",
+   "text": "I came for aliens. I stayed for the bread.",
+   "scene": "scoreboard",
+   "say": "I came for aliens. I stayed for the bread."
+  },
+  {
+   "who": "K",
+   "emotion": "calm",
+   "text": "Ordinary people. Extraordinary teamwork.",
+   "scene": "scoreboard",
+   "say": "Ordinary people. Extraordinary teamwork."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The pyramids were not magic. They were people, planning and patience.",
+   "scene": "scoreboard",
+   "say": "The pyramids were not magic. They were people, planning and patience."
+  },
+  {
+   "who": "K",
+   "emotion": "cheer",
+   "text": "Thanks for watching.",
+   "scene": "scoreboard",
+   "say": "Thanks for watching."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Next video. The Great Sphinx. What do we really know? Let's check the evidence.",
+   "scene": "scoreboard",
+   "say": "Next video. The Great Sfinks. What do we really know? Let's check the evidence."
+  }
+ ],
+ "badge": false
+}

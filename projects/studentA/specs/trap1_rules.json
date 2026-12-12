@@ -1,0 +1,285 @@
+{
+ "location": "lecture_hall",
+ "tod": "day",
+ "crowd": "light",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "pose": "sit"
+  },
+  {
+   "key": "alif",
+   "x": 640
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 6
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "Households"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 8
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "If your course"
+   },
+   "shot": "close",
+   "on": {
+    "x": 700,
+    "y": 150,
+    "z": 2.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "UKCISA"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "Student visa"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "apply"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 11
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 12
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 13
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 7,
+    "text": "Households"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "full-time"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "Even me"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "apply"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "forgets"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "tell the council"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 6,
+    "text": "Trap one"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 80,
+   "text": "TRAP 1: THE BILL",
+   "w": 360,
+   "shake": true,
+   "until": {
+    "line": 7,
+    "text": "Households"
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "a year or more"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 130,
+   "size": 19,
+   "w": 320,
+   "items": [
+    {
+     "text": "Full-time",
+     "mark": "tick",
+     "at": {
+      "line": 7,
+      "text": "full-time"
+     }
+    },
+    {
+     "text": "1 year or more",
+     "mark": "tick",
+     "at": {
+      "line": 9,
+      "text": "a year or more"
+     }
+    },
+    {
+     "text": "21 hours a week",
+     "mark": "tick",
+     "at": {
+      "line": 9,
+      "text": "21 hours"
+     }
+    }
+   ],
+   "until": {
+    "line": 10,
+    "text": "Student visa"
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "third test"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 255,
+   "size": 18,
+   "w": 300,
+   "text": "24 weeks a year (UKCISA)",
+   "until": {
+    "line": 10,
+    "text": "Student visa"
+   }
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "must apply"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 120,
+   "text": "YOU MUST APPLY",
+   "color": "#c4574f",
+   "until": {
+    "line": 11
+   }
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "Student visa"
+   },
+   "type": "cross",
+   "x": 150,
+   "y": 120,
+   "size": 50,
+   "until": {
+    "line": 11
+   }
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "fine"
+   },
+   "type": "tag",
+   "x": 780,
+   "y": 120,
+   "text": "Fine + repay. Ouch.",
+   "until": {
+    "line": 13
+   }
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "never forgets"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Council tax: it will find you.",
+   "until": "end"
+  }
+ ]
+}

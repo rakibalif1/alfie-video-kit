@@ -1,0 +1,331 @@
+{
+ "location": "lecture_hall",
+ "tod": "day",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "rest": "crossed"
+  },
+  {
+   "key": "alif",
+   "x": 650,
+   "flip": true
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 13
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 14
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 15
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 16
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 17
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 18
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 19
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 20
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 13
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "Outside"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "Some work"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 17
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 18
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "Exactly"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "full-time"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 15
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "Self-employment"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "Not"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "full-time"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "Exactly"
+   },
+   "who": "sam",
+   "expr": "cheer",
+   "dur": 1.6
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 14,
+    "text": "Outside"
+   },
+   "type": "card",
+   "x": 740,
+   "y": 90,
+   "text": "VACATION: FULL-TIME OK",
+   "sub": "official vacations",
+   "w": 380,
+   "until": {
+    "line": 16
+   },
+   "subSize": 20
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "Self-employment"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 100,
+   "size": 18,
+   "w": 330,
+   "items": [
+    {
+     "text": "Self-employment",
+     "mark": "cross",
+     "at": {
+      "line": 16,
+      "text": "Self-employment"
+     }
+    },
+    {
+     "text": "Professional sport",
+     "mark": "cross",
+     "at": {
+      "line": 16,
+      "text": "professional"
+     }
+    },
+    {
+     "text": "Entertainer",
+     "mark": "cross",
+     "at": {
+      "line": 16,
+      "text": "entertainer"
+     }
+    },
+    {
+     "text": "Permanent full-time job",
+     "mark": "cross",
+     "at": {
+      "line": 16,
+      "text": "permanent"
+     }
+    }
+   ],
+   "until": {
+    "line": 17
+   }
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "trainers"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 120,
+   "text": "NOT ALLOWED",
+   "color": "#c4574f",
+   "until": {
+    "line": 19
+   }
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "20 hours"
+   },
+   "type": "card",
+   "x": 740,
+   "y": 90,
+   "text": "TERM: 20 OR FEWER",
+   "sub": "vacation: full-time may be fine",
+   "w": 380,
+   "until": {
+    "line": 20
+   },
+   "subSize": 20
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "Always"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Check your own visa",
+   "until": "end"
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 9.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 16.0,
+   "look": 52
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 22.0,
+   "look": 63
+  }
+ ],
+ "gags": [
+  "sleeper_zzz",
+  "clock",
+  "plant"
+ ]
+}

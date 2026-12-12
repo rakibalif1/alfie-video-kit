@@ -1,0 +1,329 @@
+{
+ "location": "post_box_doorstep",
+ "tod": "day",
+ "crowd": "none",
+ "gags": [
+  "letterbox_pigeon",
+  "doormat",
+  "cat_window"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 300,
+   "held": "letter",
+   "rest": "hold"
+  },
+  {
+   "key": "fake_officer",
+   "x": 640,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 2,
+     "text": "dropped"
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 3,
+      "text": "Good"
+     },
+     "x": 1150
+    }
+   ]
+  },
+  {
+   "key": "debt_collector",
+   "x": 690,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 3,
+     "text": "Good"
+    }
+   }
+  },
+  {
+   "key": "alif",
+   "x": 600,
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 5,
+     "text": "Stop"
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 5,
+      "text": "Stop"
+     },
+     "x": 520
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 0
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "A council tax letter"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "static"
+  },
+  {
+   "at": {
+    "line": 1
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "dropped"
+   },
+   "shot": "wide",
+   "on": "fake_officer",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "One hundred"
+   },
+   "shot": "wide",
+   "on": "fake_officer",
+   "move": "static"
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Good morning"
+   },
+   "shot": "wide",
+   "on": "debt_collector",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 4
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "Do not pay"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "By the end"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "static"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 0,
+    "text": "letter"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "Universal"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "crisp"
+   },
+   "who": "fake_officer",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "eight"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "Stop"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 0,
+    "text": "council tax"
+   },
+   "type": "stamp",
+   "x": 130,
+   "y": 120,
+   "text": "COUNCIL TAX",
+   "color": "#c4574f",
+   "until": {
+    "line": 1,
+    "text": "Pay"
+   }
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "Pay"
+   },
+   "type": "chat",
+   "x": 790,
+   "y": 150,
+   "items": [
+    {
+     "from": "sid",
+     "name": "Sid",
+     "text": "Pay me today. I will get you Universal Credit.",
+     "at": {
+      "line": 1,
+      "text": "Pay"
+     }
+    }
+   ],
+   "until": {
+    "line": 2,
+    "text": "One hundred"
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "crisp packet"
+   },
+   "type": "tag",
+   "x": 790,
+   "y": 190,
+   "text": "Crisp Enforcement Unit (not a real unit)",
+   "until": {
+    "line": 3,
+    "text": "Good"
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "One hundred"
+   },
+   "type": "number",
+   "x": 800,
+   "y": 90,
+   "prefix": "£",
+   "from": 0,
+   "to": 100,
+   "size": 64,
+   "until": {
+    "line": 3,
+    "text": "Good"
+   }
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Good morning"
+   },
+   "type": "tag",
+   "x": 790,
+   "y": 190,
+   "text": "Very polite. Very there.",
+   "until": {
+    "line": 4,
+    "text": "eight"
+   }
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "eight"
+   },
+   "type": "banner",
+   "x": 480,
+   "y": 70,
+   "text": "8 A.M. !!",
+   "glow": true,
+   "until": {
+    "line": 5,
+    "text": "Stop"
+   }
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "By the end"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "3 MONEY TRAPS",
+   "sub": "and how to beat them",
+   "w": 330,
+   "shake": true,
+   "until": "end"
+  }
+ ],
+ "badge": false
+}

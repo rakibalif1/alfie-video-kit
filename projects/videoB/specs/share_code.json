@@ -1,0 +1,235 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "crowd": "none",
+ "gags": [
+  "cat",
+  "sock_lamp",
+  "laundry_pile",
+  "cat_poster"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 21
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "check"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 22
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Then apply"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 21,
+    "text": "Before"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "share code"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "usually"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 21
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "share code"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "ninety"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "You can"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "apply"
+   },
+   "who": "sam",
+   "expr": "cheer",
+   "dur": 1.4
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 21,
+    "text": "right to work"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Right to work check",
+   "until": {
+    "line": 22
+   }
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "share code"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "SHARE CODE",
+   "sub": "from your UKVI account",
+   "w": 320,
+   "shake": true,
+   "until": {
+    "line": 23
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "ninety days"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "SHARE CODE",
+   "sub": "valid 90 days",
+   "w": 320,
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "term dates"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 190,
+   "text": "EMPLOYER NEEDS",
+   "sub": "your term dates",
+   "w": 320,
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "National"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 90,
+   "text": "NI NUMBER?",
+   "sub": "you can start first",
+   "w": 320,
+   "until": "end"
+  }
+ ],
+ "extras": []
+}

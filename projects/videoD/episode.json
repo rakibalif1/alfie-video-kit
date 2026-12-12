@@ -1,0 +1,707 @@
+{
+ "title": "Applied for a UK Visa? Here's What Happens Next",
+ "narrator": "N",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb",
+   -1.0
+  ],
+  "A": [
+   "bm_lewis",
+   1.05,
+   "en-gb"
+  ],
+  "S": [
+   "am_puck",
+   1.1,
+   "en-us"
+  ],
+  "X": [
+   "am_michael",
+   1.0,
+   "en-us",
+   -1.0
+  ],
+  "F": [
+   "bm_george",
+   1.0,
+   "en-gb"
+  ],
+  "D": [
+   "bm_daniel",
+   1.0,
+   "en-gb"
+  ],
+  "O": [
+   "bf_emma",
+   1.0,
+   "en-gb"
+  ],
+  "U": [
+   "af_sarah",
+   1.0,
+   "en-us"
+  ],
+  "C": [
+   "bf_emma",
+   1.0,
+   "en-gb"
+  ],
+  "M": [
+   "bm_george",
+   1.0,
+   "en-gb"
+  ]
+ },
+ "emo": {
+  "calm": [
+   1.0,
+   0,
+   1,
+   0.35
+  ],
+  "cheer": [
+   1.04,
+   0.2,
+   1,
+   0.3
+  ],
+  "excited": [
+   1.05,
+   0.3,
+   1.02,
+   0.28
+  ],
+  "surprised": [
+   1.03,
+   0.3,
+   1,
+   0.35
+  ],
+  "worried": [
+   0.98,
+   0.1,
+   1,
+   0.35
+  ],
+  "sad": [
+   0.94,
+   -0.3,
+   0.96,
+   0.45
+  ],
+  "angry": [
+   1.02,
+   -0.3,
+   1.05,
+   0.35
+  ],
+  "sly": [
+   0.97,
+   -0.2,
+   1,
+   0.3
+  ],
+  "hush": [
+   0.95,
+   -0.3,
+   0.94,
+   0.4
+  ],
+  "panic": [
+   1.06,
+   0.4,
+   1.04,
+   0.28
+  ],
+  "story": [
+   0.97,
+   -0.1,
+   1,
+   0.45
+  ]
+ },
+ "pace": {
+  "scene_lead": 0.7,
+  "short_gap": 0.2,
+  "short_lead": 0.0,
+  "q_gap": 0.15,
+  "ell_gap": 0.2
+ },
+ "chain": "highpass=f=65,equalizer=f=150:t=q:w=1:g=4.5,equalizer=f=3000:t=q:w=1.2:g=0.4,equalizer=f=7500:t=q:w=1:g=-3.5,acompressor=threshold=-26dB:ratio=3.5:attack=10:release=350:makeup=6,aecho=0.9:0.5:34|80:0.09|0.05,alimiter=limit=0.95",
+ "month": "December 2026",
+ "badge": true,
+ "locations": {
+  "hook": "bedroom_laptop",
+  "prepare": "kitchen",
+  "timing": "campus_quad",
+  "apply": "bedroom_laptop",
+  "the_wait": "student_house",
+  "long_wait": "lecture_hall",
+  "dont_travel": "supermarket",
+  "decision": "kitchen",
+  "recap": "campus_quad"
+ },
+ "checks": {},
+ "next": "",
+ "music": {
+  "bed_db": -27,
+  "duck_db": 4
+ },
+ "speakers": {
+  "A": {
+   "key": "alif",
+   "name": "SAM"
+  },
+  "S": {
+   "key": "sam",
+   "name": "ALIF"
+  },
+  "C": {
+   "key": "recruiter",
+   "name": "CAREERS ADVISER"
+  },
+  "M": {
+   "key": "warehouse_supervisor",
+   "name": "MANAGER"
+  }
+ },
+ "lines": [
+  {
+   "who": "S",
+   "emotion": "panicked",
+   "text": "Day nine. Zero emails. Sam, they've lost me!",
+   "scene": "hook",
+   "say": "Day nine. Zero emails. Sam, they've lost me!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Alif. Quiet is not lost. And a long wait, on its own, is not a refusal.",
+   "scene": "hook",
+   "say": "Aleef. Quiet is not lost. And a long wait, on its own, is not a refusal."
+  },
+  {
+   "who": "S",
+   "emotion": "confused",
+   "text": "Then why do I want to cry into my noodles?",
+   "scene": "hook",
+   "say": "Then why do I want to cry into my noodles?"
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "Because nobody explains the road. Whether you've applied, or you're about to, here's all of it.",
+   "scene": "hook",
+   "say": "Because nobody explains the road. Whether you've applied, or you're about to, here's all of it."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Seven stages. And stay till the end. There's one thing you must never do while you wait.",
+   "scene": "hook",
+   "say": "Seven stages. And stay till the end. There's one thing you must never do while you wait."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "Is it refreshing my email?",
+   "scene": "hook",
+   "say": "Is it refreshing my email?"
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "That's a different crime, Alif.",
+   "scene": "hook",
+   "say": "That's a different crime, Aleef."
+  },
+  {
+   "who": "S",
+   "emotion": "excited",
+   "text": "Sam, I'm applying tomorrow! I've practised my smile.",
+   "scene": "prepare",
+   "say": "Sam, I'm applying tomorrow! I've practised my smile."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Smile later, Alif. Stage one is paperwork.",
+   "scene": "prepare",
+   "say": "Smile later, Aleef. Stage one is paperwork."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "For study, you need a CAS from your university. For work, a certificate of sponsorship from your employer.",
+   "scene": "prepare",
+   "say": "For study, you need a C A S from your university. For work, a certificate of sponsorship from your employer."
+  },
+  {
+   "who": "S",
+   "emotion": "confused",
+   "text": "So a good smile is not enough?",
+   "scene": "prepare",
+   "say": "So a good smile is not enough?"
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "A passport helps more.",
+   "scene": "prepare",
+   "say": "A passport helps more."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Students also need the money in the bank for twenty-eight days in a row.",
+   "scene": "prepare",
+   "say": "Students also need the money in the bank for twenty-eight days in a row."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "Twenty-eight days? My bank account is mostly noodles.",
+   "scene": "prepare",
+   "say": "Twenty-eight days? My bank account is mostly noodles."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "And some countries need a TB test. Check the list on GOV.UK.",
+   "scene": "prepare",
+   "say": "And some countries need a T B test. Check the list on gov dot U K."
+  },
+  {
+   "who": "S",
+   "emotion": "proud",
+   "text": "Paper. Passport. Patience. Look at me, Sam.",
+   "scene": "prepare",
+   "say": "Paper. Passport. Patience. Look at me, Sam."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "Can I apply the night before my flight? For drama?",
+   "scene": "timing",
+   "say": "Can I apply the night before my flight? For drama?"
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "That's a plot twist, Alif. Not a plan.",
+   "scene": "timing",
+   "say": "That's a plot twist, Aleef. Not a plan."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Student visa from outside the UK? Up to six months before your course. From inside the UK, up to three months.",
+   "scene": "timing",
+   "say": "Student visa from outside the you-kay? Up to six months before your course. From inside the you-kay, up to three months."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Skilled Worker and Health and Care Worker? Up to three months before your start date.",
+   "scene": "timing",
+   "say": "Skilled Worker and Health and Care Worker? Up to three months before your start date."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "And if I'm already here, switching jobs or visas?",
+   "scene": "timing",
+   "say": "And if I'm already here, switching jobs or visas?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Check your own window on GOV.UK. Every route has rules.",
+   "scene": "timing",
+   "say": "Check your own window on gov dot U K. Every route has rules."
+  },
+  {
+   "who": "S",
+   "emotion": "confused",
+   "text": "Now I post it? By pigeon?",
+   "scene": "apply",
+   "say": "Now I post it? By pigeon?"
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "Online, Alif. The pigeon is unpaid. Start at GOV.UK, never a copycat site.",
+   "scene": "apply",
+   "say": "Online, Aleef. The pigeon is unpaid. Start at gov dot U K, never a copycat site."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Most people pay a fee and a health surcharge. Health and Care Worker applicants skip the surcharge.",
+   "scene": "apply",
+   "say": "Most people pay a fee and a health surcharge. Health and Care Worker applicants skip the surcharge."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Stage four, prove it's you. Some passports can use the ID Check app. Most people give fingerprints and a photo at an appointment.",
+   "scene": "apply",
+   "say": "Stage four, prove it's you. Some passports can use the I D Check app. Most people give fingerprints and a photo at an appointment."
+  },
+  {
+   "who": "S",
+   "emotion": "panicked",
+   "text": "Biometrics? Is that a pop band?",
+   "scene": "apply",
+   "say": "Biometrics? Is that a pop band?"
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "Fingers and a face, Alif. Natural face. Just blink.",
+   "scene": "apply",
+   "say": "Fingers and a face, Aleef. Natural face. Just blink."
+  },
+  {
+   "who": "S",
+   "emotion": "excited",
+   "text": "Done! Applied! I've refreshed forty times!",
+   "scene": "the_wait",
+   "say": "Done! Applied! I've refreshed forty times!"
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "Alif. The Home Office cannot hear you refreshing.",
+   "scene": "the_wait",
+   "say": "Aleef. The Home Office cannot hear you refreshing."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "From outside the UK, a decision usually takes about three weeks. From inside, about eight weeks.",
+   "scene": "the_wait",
+   "say": "From outside the you-kay, a decision usually takes about three weeks. From inside, about eight weeks."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Usually. Not a promise.",
+   "scene": "the_wait",
+   "say": "Usually. Not a promise."
+  },
+  {
+   "who": "S",
+   "emotion": "sad",
+   "text": "Mum called again. She asked, did they reply? I said soon. Third time this week.",
+   "scene": "the_wait",
+   "say": "Mum called again. She asked, did they reply? I said soon. Third time this week."
+  },
+  {
+   "who": "S",
+   "emotion": "sad",
+   "text": "I left home for this, Sam. What if I let them down?",
+   "scene": "the_wait",
+   "say": "I left home for this, Sam. What if I let them down?"
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "You did the work, Alif. That part is yours, and it counts. Nobody can promise a visa. Not me, not a forum, not your cousin who knows a guy.",
+   "scene": "the_wait",
+   "say": "You did the work, Aleef. That part is yours, and it counts. Nobody can promise a visa. Not me, not a forum, not your cousin who knows a guy."
+  },
+  {
+   "who": "S",
+   "emotion": "relieved",
+   "text": "Okay. Okay. I can breathe to that.",
+   "scene": "the_wait",
+   "say": "Okay. Okay. I can breathe to that."
+  },
+  {
+   "who": "S",
+   "emotion": "panicked",
+   "text": "Week ten! Long wait means no!",
+   "scene": "long_wait",
+   "say": "Week ten! Long wait means no!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Long wait means long wait. A kettle takes longer when the tank is full.",
+   "scene": "long_wait",
+   "say": "Long wait means long wait. A kettle takes longer when the tank is full."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "GOV.UK lists reasons. Extra evidence. Document checks. An interview. Checks on personal circumstances.",
+   "scene": "long_wait",
+   "say": "gov dot U K lists reasons. Extra evidence. Document checks. An interview. Checks on personal circumstances."
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "And it says you'll be contacted if yours will take longer.",
+   "scene": "long_wait",
+   "say": "And it says you'll be contacted if yours will take longer."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Inside the normal time, you don't need to chase. Past it, and nobody's contacted you? Then contact UKVI.",
+   "scene": "long_wait",
+   "say": "Inside the normal time, you don't need to chase. Past it, and nobody's contacted you? Then contact you-kay vee eye."
+  },
+  {
+   "who": "S",
+   "emotion": "relieved",
+   "text": "So silence is not a verdict.",
+   "scene": "long_wait",
+   "say": "So silence is not a verdict."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Right. And don't read forums at midnight.",
+   "scene": "long_wait",
+   "say": "Right. And don't read forums at midnight."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "It's only a little bit of midnight.",
+   "scene": "long_wait",
+   "say": "It's only a little bit of midnight."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "Sam, I packed. Cheaper crisps abroad.",
+   "scene": "dont_travel",
+   "say": "Sam, I packed. Cheaper crisps abroad."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Here's the thing I promised. If you applied inside the UK, don't leave the UK, Ireland, the Channel Islands or the Isle of Man until you get a decision.",
+   "scene": "dont_travel",
+   "say": "Here's the thing I promised. If you applied inside the you-kay, don't leave the you-kay, Ireland, the Channel Islands or the Isle of Man until you get a decision."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Or your application is withdrawn.",
+   "scene": "dont_travel",
+   "say": "Or your application is withdrawn."
+  },
+  {
+   "who": "S",
+   "emotion": "surprised",
+   "text": "Withdrawn? Not even for crisps?",
+   "scene": "dont_travel",
+   "say": "Withdrawn? Not even for crisps?"
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "Not even for crisps.",
+   "scene": "dont_travel",
+   "say": "Not even for crisps."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "And watch out for emails, calls or letters pretending to be the Home Office.",
+   "scene": "dont_travel",
+   "say": "And watch out for emails, calls or letters pretending to be the Home Office."
+  },
+  {
+   "who": "S",
+   "emotion": "excited",
+   "text": "It came! Sam, it came!",
+   "scene": "decision",
+   "say": "It came! Sam, it came!"
+  },
+  {
+   "who": "S",
+   "emotion": "surprised",
+   "text": "I spat my tea. On the laptop. Sorry, laptop.",
+   "scene": "decision",
+   "say": "I spat my tea. On the laptop. Sorry, laptop."
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "Tissue. Deep breath. Read it slowly.",
+   "scene": "decision",
+   "say": "Tissue. Deep breath. Read it slowly."
+  },
+  {
+   "who": "S",
+   "emotion": "sad",
+   "text": "I'm shaking, Sam. Is it good news?",
+   "scene": "decision",
+   "say": "I'm shaking, Sam. Is it good news?"
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "I can't tell from here. But whichever way it goes, you'll know your next step.",
+   "scene": "decision",
+   "say": "I can't tell from here. But whichever way it goes, you'll know your next step."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Your email explains what proof you get. Today it's usually an eVisa, in your UKVI account. Check every detail is correct.",
+   "scene": "decision",
+   "say": "Your email explains what proof you get. Today it's usually an e-visa, in your you-kay vee eye account. Check every detail is correct."
+  },
+  {
+   "who": "S",
+   "emotion": "happy",
+   "text": "Name. Dates. Passport. All right. Mum! I finally have an answer!",
+   "scene": "decision",
+   "say": "Name. Dates. Passport. All right. Mum! I finally have an answer!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Quick recap, Alif. Paperwork first. Time it. Apply online. Prove it's you.",
+   "scene": "recap",
+   "say": "Quick recap, Aleef. Paperwork first. Time it. Apply online. Prove it's you."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Wait kindly. Long waits happen. Don't travel while you wait inside the UK. Then check your eVisa.",
+   "scene": "recap",
+   "say": "Wait kindly. Long waits happen. Don't travel while you wait inside the you-kay. Then check your e-visa."
+  },
+  {
+   "who": "S",
+   "emotion": "proud",
+   "text": "Fourteen thousand refreshes. Personal best.",
+   "scene": "recap",
+   "say": "Fourteen thousand refreshes. Personal best."
+  },
+  {
+   "who": "A",
+   "emotion": "dry",
+   "text": "Please stop.",
+   "scene": "recap",
+   "say": "Please stop."
+  },
+  {
+   "who": "A",
+   "emotion": "kind",
+   "text": "If this helped, subscribe for more guides on building a good life in the UK.",
+   "scene": "recap",
+   "say": "If this helped, subscribe for more guides on building a good life in the you-kay."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "This is general information, not legal advice. Check GOV.UK or a regulated immigration adviser on the IAA register.",
+   "scene": "recap",
+   "say": "This is general information, not legal advice. Check gov dot U K or a regulated immigration adviser on the I A A register."
+  },
+  {
+   "who": "S",
+   "emotion": "happy",
+   "text": "Thanks, Sam. Now, noodles.",
+   "scene": "recap",
+   "say": "Thanks, Sam. Now, noodles."
+  }
+ ],
+ "cbemo": {
+  "calm": [
+   0.4,
+   0.5,
+   1.0,
+   0.4
+  ],
+  "kind": [
+   0.4,
+   0.5,
+   1.0,
+   0.45
+  ],
+  "dry": [
+   0.45,
+   0.5,
+   1.0,
+   0.4
+  ],
+  "confused": [
+   0.55,
+   0.4,
+   1.0,
+   0.4
+  ],
+  "panicked": [
+   0.85,
+   0.3,
+   1.08,
+   0.35
+  ],
+  "proud": [
+   0.65,
+   0.35,
+   1.02,
+   0.4
+  ],
+  "relieved": [
+   0.45,
+   0.45,
+   1.0,
+   0.5
+  ],
+  "thinking": [
+   0.45,
+   0.45,
+   1.0,
+   0.45
+  ],
+  "happy": [
+   0.7,
+   0.35,
+   1.02,
+   0.4
+  ],
+  "surprised": [
+   0.75,
+   0.3,
+   1.05,
+   0.35
+  ],
+  "excited": [
+   0.8,
+   0.3,
+   1.05,
+   0.35
+  ],
+  "sly": [
+   0.5,
+   0.4,
+   1.0,
+   0.4
+  ],
+  "worried": [
+   0.55,
+   0.4,
+   1.0,
+   0.45
+  ],
+  "sad": [
+   0.35,
+   0.4,
+   0.92,
+   0.7
+  ]
+ }
+}

@@ -1,0 +1,573 @@
+{
+ "title": "Visa Taking Months? What To Do While You Wait (UK)",
+ "narrator": "N",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb",
+   -1.0
+  ],
+  "A": [
+   "bm_lewis",
+   1.05,
+   "en-gb"
+  ],
+  "S": [
+   "am_puck",
+   1.1,
+   "en-us"
+  ],
+  "X": [
+   "am_michael",
+   1.0,
+   "en-us",
+   -1.0
+  ],
+  "F": [
+   "bm_george",
+   1.0,
+   "en-gb"
+  ],
+  "D": [
+   "bm_daniel",
+   1.0,
+   "en-gb"
+  ],
+  "O": [
+   "bf_emma",
+   1.0,
+   "en-gb"
+  ],
+  "U": [
+   "af_sarah",
+   1.0,
+   "en-us"
+  ],
+  "C": [
+   "bf_emma",
+   1.0,
+   "en-gb"
+  ],
+  "M": [
+   "bm_george",
+   1.0,
+   "en-gb"
+  ]
+ },
+ "emo": {
+  "calm": [
+   1.0,
+   0,
+   1,
+   0.35
+  ],
+  "cheer": [
+   1.04,
+   0.2,
+   1,
+   0.3
+  ],
+  "excited": [
+   1.05,
+   0.3,
+   1.02,
+   0.28
+  ],
+  "surprised": [
+   1.03,
+   0.3,
+   1,
+   0.35
+  ],
+  "worried": [
+   0.98,
+   0.1,
+   1,
+   0.35
+  ],
+  "sad": [
+   0.94,
+   -0.3,
+   0.96,
+   0.45
+  ],
+  "angry": [
+   1.02,
+   -0.3,
+   1.05,
+   0.35
+  ],
+  "sly": [
+   0.97,
+   -0.2,
+   1,
+   0.3
+  ],
+  "hush": [
+   0.95,
+   -0.3,
+   0.94,
+   0.4
+  ],
+  "panic": [
+   1.06,
+   0.4,
+   1.04,
+   0.28
+  ],
+  "story": [
+   0.97,
+   -0.1,
+   1,
+   0.45
+  ]
+ },
+ "pace": {
+  "scene_lead": 0.7,
+  "short_gap": 0.2,
+  "short_lead": 0.0,
+  "q_gap": 0.15,
+  "ell_gap": 0.2
+ },
+ "chain": "highpass=f=65,equalizer=f=150:t=q:w=1:g=4.5,equalizer=f=3000:t=q:w=1.2:g=0.4,equalizer=f=7500:t=q:w=1:g=-3.5,acompressor=threshold=-26dB:ratio=3.5:attack=10:release=350:makeup=6,aecho=0.9:0.5:34|80:0.09|0.05,alimiter=limit=0.95",
+ "month": "December 2026",
+ "badge": true,
+ "locations": {
+  "hook": "bedroom_laptop",
+  "arriving": "campus_quad",
+  "the_rule": "lecture_hall",
+  "applying_waiting": "kitchen",
+  "the_email": "bedroom_laptop",
+  "while_waiting": "supermarket",
+  "forums": "student_house",
+  "decision": "kitchen",
+  "after_approval": "campus_quad",
+  "lessons": "campus_quad"
+ },
+ "checks": {},
+ "next": "",
+ "music": {
+  "bed_db": -27,
+  "duck_db": 4
+ },
+ "speakers": {
+  "A": {
+   "key": "alif",
+   "name": "SAM"
+  },
+  "S": {
+   "key": "sam",
+   "name": "ALIF"
+  },
+  "C": {
+   "key": "recruiter",
+   "name": "CAREERS ADVISER"
+  },
+  "M": {
+   "key": "warehouse_supervisor",
+   "name": "MANAGER"
+  }
+ },
+ "lines": [
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "Five months. No decision. And one email saying my application was \"exceptionally complex\".",
+   "scene": "hook",
+   "say": "Five months. No decision. And one email saying my application was \"exceptionally complex\"."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Alif, breathe. A long wait feels awful, but it is not a refusal.",
+   "scene": "hook",
+   "say": "Aleef, breathe. A long wait feels awful, but it is not a refusal."
+  },
+  {
+   "who": "A",
+   "emotion": "story",
+   "text": "If you are waiting on a UK visa right now, this story is for you. It follows Alif, a made-up newcomer who found a sponsor, applied, and then waited much longer than expected.",
+   "scene": "hook",
+   "say": "If you are waiting on a you-kay visa right now, this story is for you. It follows Aleef, a made-up newcomer who found a sponsor, applied, and then waited much longer than expected."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Here is what Alif did, what Alif learned, and how it ended.",
+   "scene": "hook",
+   "say": "Here is what Aleef did, what Aleef learned, and how it ended."
+  },
+  {
+   "who": "A",
+   "emotion": "story",
+   "text": "Alif arrived in the UK to study. After graduating, Alif moved onto the Graduate visa and started working in care.",
+   "scene": "arriving",
+   "say": "Aleef arrived in the you-kay to study. After graduating, Aleef moved onto the Graduate visa and started working in care."
+  },
+  {
+   "who": "S",
+   "emotion": "happy",
+   "text": "And then my care company offered me a sponsored job!",
+   "scene": "arriving",
+   "say": "And then my care company offered me a sponsored job!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Yes. That meant Alif could apply to switch to a Health and Care Worker visa without leaving the country.",
+   "scene": "arriving",
+   "say": "Yes. That meant Aleef could apply to switch to a Health and Care Worker visa without leaving the country."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "Sam, is that easy to get?",
+   "scene": "arriving",
+   "say": "Sam, is that easy to get?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "It is a big step. It is not easy to find a sponsor, and it is not cheap for the employer either.",
+   "scene": "arriving",
+   "say": "It is a big step. It is not easy to find a sponsor, and it is not cheap for the employer either."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Here is the rule Alif had to meet. Since July 2025, switching into a care worker role means you must already have worked legally for that sponsor, in that kind of job, for at least three months.",
+   "scene": "the_rule",
+   "say": "Here is the rule Aleef had to meet. Since July 2025, switching into a care worker role means you must already have worked legally for that sponsor, in that kind of job, for at least three months."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "Mine started with induction and shadowing. Then I moved onto regular shifts.",
+   "scene": "the_rule",
+   "say": "Mine started with induction and shadowing. Then I moved onto regular shifts."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "So the exact start date really mattered, Alif. And the evidence would be checked.",
+   "scene": "the_rule",
+   "say": "So the exact start date really mattered, Aleef. And the evidence would be checked."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "So my payslips and rotas have to match my dates?",
+   "scene": "the_rule",
+   "say": "So my payslips and rotas have to match my dates?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Exactly. That is why Alif kept every record from day one.",
+   "scene": "the_rule",
+   "say": "Exactly. That is why Aleef kept every record from day one."
+  },
+  {
+   "who": "A",
+   "emotion": "story",
+   "text": "Alif applied from inside the UK, paid the fee, and gave biometrics. GOV.UK says you will usually get a decision within three weeks.",
+   "scene": "applying_waiting",
+   "say": "Aleef applied from inside the you-kay, paid the fee, and gave biometrics. gov dot U K says you will usually get a decision within three weeks."
+  },
+  {
+   "who": "S",
+   "emotion": "calm",
+   "text": "Three weeks passed. Then eight.",
+   "scene": "applying_waiting",
+   "say": "Three weeks passed. Then eight."
+  },
+  {
+   "who": "A",
+   "emotion": "story",
+   "text": "Then came an email. In this story, it said the application raised \"exceptionally complex issues\", and gave no new date.",
+   "scene": "applying_waiting",
+   "say": "Then came an email. In this story, it said the application raised \"exceptionally complex issues\", and gave no new date."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "No date at all, Sam?",
+   "scene": "applying_waiting",
+   "say": "No date at all, Sam?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "No date. And that is when the real waiting began.",
+   "scene": "applying_waiting",
+   "say": "No date. And that is when the real waiting began."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "That email feels scary. But it is not a refusal, and it is not an approval either.",
+   "scene": "the_email",
+   "say": "That email feels scary. But it is not a refusal, and it is not an approval either."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "So what is it?",
+   "scene": "the_email",
+   "say": "So what is it?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Complex cases can get extra checks, and then a decision takes longer. There may be no target date at all.",
+   "scene": "the_email",
+   "say": "Complex cases can get extra checks, and then a decision takes longer. There may be no target date at all."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Later, the Home Office asked Alif's employer for proof of the three months of work, and for an extra payment.",
+   "scene": "the_email",
+   "say": "Later, the Home Office asked Aleef's employer for proof of the three months of work, and for an extra payment."
+  },
+  {
+   "who": "S",
+   "emotion": "curious",
+   "text": "A payment? Does that mean I passed?",
+   "scene": "the_email",
+   "say": "A payment? Does that mean I passed?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "No, Alif. A payment request is just admin. It does not mean the application has passed.",
+   "scene": "the_email",
+   "say": "No, Aleef. A payment request is just admin. It does not mean the application has passed."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Alif did five things while waiting.",
+   "scene": "while_waiting",
+   "say": "Aleef did five things while waiting."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "First, stay in the UK. Leaving the UK, Ireland, the Channel Islands or the Isle of Man before a decision means the application is withdrawn.",
+   "scene": "while_waiting",
+   "say": "First, stay in the you-kay. Leaving the you-kay, Ireland, the Channel Islands or the Isle of Man before a decision means the application is withdrawn."
+  },
+  {
+   "who": "S",
+   "emotion": "happy",
+   "text": "Second, I kept working under my existing visa conditions.",
+   "scene": "while_waiting",
+   "say": "Second, I kept working under my existing visa conditions."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Third, ask your employer for copies of everything sent to the Home Office.",
+   "scene": "while_waiting",
+   "say": "Third, ask your employer for copies of everything sent to the Home Office."
+  },
+  {
+   "who": "S",
+   "emotion": "calm",
+   "text": "Fourth, I collected my contract, payslips, rotas, training records and tax records.",
+   "scene": "while_waiting",
+   "say": "Fourth, I collected my contract, payslips, rotas, training records and tax records."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "And fifth, plan for the worst. If a refusal ever comes, you have only fourteen days to ask for an administrative review if you are in the UK.",
+   "scene": "while_waiting",
+   "say": "And fifth, plan for the worst. If a refusal ever comes, you have only fourteen days to ask for an administrative review if you are in the you-kay."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "What is that, exactly?",
+   "scene": "while_waiting",
+   "say": "What is that, exactly?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "It checks for caseworker mistakes. It is not an appeal. An appeal may only be possible if you are not eligible for a review. So good evidence helps either way.",
+   "scene": "while_waiting",
+   "say": "It checks for caseworker mistakes. It is not an appeal. An appeal may only be possible if you are not eligible for a review. So good evidence helps either way."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "I read the forums. Two weeks. Six months. Ten months. Everyone said something different!",
+   "scene": "forums",
+   "say": "I read the forums. Two weeks. Six months. Ten months. Everyone said something different!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "That is the problem, Alif. There is no official data on complex switching cases, and a few online posts are not statistics.",
+   "scene": "forums",
+   "say": "That is the problem, Aleef. There is no official data on complex switching cases, and a few online posts are not statistics."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "So I stopped comparing, and I focused on what I could control.",
+   "scene": "forums",
+   "say": "So I stopped comparing, and I focused on what I could control."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Good records, honest answers, and patience.",
+   "scene": "forums",
+   "say": "Good records, honest answers, and patience."
+  },
+  {
+   "who": "S",
+   "emotion": "happy",
+   "text": "I also booked a one-off chat with a regulated immigration adviser, just to be prepared.",
+   "scene": "forums",
+   "say": "I also booked a one-off chat with a regulated immigration adviser, just to be prepared."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Smart. You can check an adviser is registered with the Immigration Advice Authority on GOV.UK.",
+   "scene": "forums",
+   "say": "Smart. You can check an adviser is registered with the Immigration Advice Authority on gov dot U K."
+  },
+  {
+   "who": "A",
+   "emotion": "story",
+   "text": "After almost six months, the email finally came.",
+   "scene": "decision",
+   "say": "After almost six months, the email finally came."
+  },
+  {
+   "who": "S",
+   "emotion": "excited",
+   "text": "Approved! Permission granted for five years!",
+   "scene": "decision",
+   "say": "Approved! Permission granted for five years!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "The notice listed the conditions. Work for your sponsor in the job on your certificate. No claiming public funds. And a digital eVisa, not a physical card, for most people.",
+   "scene": "decision",
+   "say": "The notice listed the conditions. Work for your sponsor in the job on your certificate. No claiming public funds. And a digital e-visa, not a physical card, for most people."
+  },
+  {
+   "who": "S",
+   "emotion": "relieved",
+   "text": "I felt so much relief. And then I checked every single detail.",
+   "scene": "decision",
+   "say": "I felt so much relief. And then I checked every single detail."
+  },
+  {
+   "who": "A",
+   "emotion": "cheer",
+   "text": "Good habit, Alif.",
+   "scene": "decision",
+   "say": "Good habit, Aleef."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Next, Alif did four things.",
+   "scene": "after_approval",
+   "say": "Next, Aleef did four things."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "One, check the eVisa details are correct.",
+   "scene": "after_approval",
+   "say": "One, check the e-visa details are correct."
+  },
+  {
+   "who": "S",
+   "emotion": "calm",
+   "text": "Two, I gave my employer a share code for a new right to work check.",
+   "scene": "after_approval",
+   "say": "Two, I gave my employer a share code for a new right to work check."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Three, agree an honest start date for the new contract. Never backdate anything.",
+   "scene": "after_approval",
+   "say": "Three, agree an honest start date for the new contract. Never backdate anything."
+  },
+  {
+   "who": "S",
+   "emotion": "thinking",
+   "text": "And four, learn the rules for extra work.",
+   "scene": "after_approval",
+   "say": "And four, learn the rules for extra work."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Up to twenty hours a week in another eligible job or your own business, as long as you keep doing the sponsored job. Check the exact conditions with an adviser before you start anything extra.",
+   "scene": "after_approval",
+   "say": "Up to twenty hours a week in another eligible job or your own business, as long as you keep doing the sponsored job. Check the exact conditions with an adviser before you start anything extra."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "So, what did Alif learn? Be patient, because a long wait is not a refusal.",
+   "scene": "lessons",
+   "say": "So, what did Aleef learn? Be patient, because a long wait is not a refusal."
+  },
+  {
+   "who": "S",
+   "emotion": "calm",
+   "text": "Keep your evidence organised.",
+   "scene": "lessons",
+   "say": "Keep your evidence organised."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Always be honest in dates and paperwork.",
+   "scene": "lessons",
+   "say": "Always be honest in dates and paperwork."
+  },
+  {
+   "who": "S",
+   "emotion": "calm",
+   "text": "Do not travel while your application is pending.",
+   "scene": "lessons",
+   "say": "Do not travel while your application is pending."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "And get advice before big decisions. Every case is different, and this story does not promise any outcome. But waiting well can make a real difference.",
+   "scene": "lessons",
+   "say": "And get advice before big decisions. Every case is different, and this story does not promise any outcome. But waiting well can make a real difference."
+  },
+  {
+   "who": "S",
+   "emotion": "happy",
+   "text": "That helped, Sam. Thank you.",
+   "scene": "lessons",
+   "say": "That helped, Sam. Thank you."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "If this helped you, subscribe for more guides on building a good life in the UK. This is general information, not legal advice. Check GOV.UK or speak to a regulated immigration adviser.",
+   "scene": "lessons",
+   "say": "If this helped you, subscribe for more guides on building a good life in the you-kay. This is general information, not legal advice. Check gov dot U K or speak to a regulated immigration adviser."
+  }
+ ]
+}

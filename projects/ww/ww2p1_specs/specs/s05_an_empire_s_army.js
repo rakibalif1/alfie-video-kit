@@ -1,0 +1,2 @@
+window.SPVAR = '';
+buildSceneI("s05_an_empire_s_army", {"set": "indian_recruit_town", "cast": [{"key": "indian_soldier_ww2", "x": 640}], "gags": [], "cam": [{"l": 0, "shot": "establish", "dur": 0.01, "len": 8}, {"l": 0, "shot": "medium", "dur": 1.4, "dt": 3.0, "key": "indian_soldier_ww2"}], "beats": [{"t": "act", "key": "indian_soldier_ww2", "l": 0, "dt": 3.2, "clip": "reach"}, {"l": 0, "dt": 0.6, "t": "card", "x": 900, "y": 170, "w": 700, "h": 96, "html": "More than 2,000,000 volunteers", "size": 34, "bg": "#f4efe0", "until": 0}], "mocap": true});

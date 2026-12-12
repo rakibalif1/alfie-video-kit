@@ -1,0 +1,723 @@
+{
+ "location": "student_house",
+ "tod": "day",
+ "crowd": "normal",
+ "gags": [
+  "pizza_tower",
+  "tv_static",
+  "basket_cat"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "rest": "hold",
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 28
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 29,
+      "text": "refreshing"
+     },
+     "x": 300
+    },
+    {
+     "at": {
+      "line": 32,
+      "text": "again"
+     },
+     "x": 420
+    },
+    {
+     "at": {
+      "line": 33,
+      "text": "left"
+     },
+     "x": 300
+    },
+    {
+     "at": {
+      "line": 35,
+      "text": "breathe"
+     },
+     "x": 380
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 650,
+   "flip": true,
+   "held": "mug",
+   "moves": [
+    {
+     "at": {
+      "line": 30,
+      "text": "outside"
+     },
+     "x": 720
+    },
+    {
+     "at": {
+      "line": 34,
+      "text": "work"
+     },
+     "x": 560
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 14.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 21.0,
+   "look": 41
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 28.0,
+   "look": 52
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 9,
+   "x": 900,
+   "held": "phone"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 28
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "Applied"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 30
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "From"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 32
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Third"
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "week"
+   },
+   "freeze": 0.7,
+   "caption": "THIRD TIME!",
+   "on": "sam",
+   "scratch": true,
+   "shot": "close"
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 34
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Nobody"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "cousin"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "breathe"
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 28
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "Applied"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "who": "alif",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "hear"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 30
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "inside"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.2
+  },
+  {
+   "at": {
+    "line": 32
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 2.8
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Mum"
+   },
+   "who": "sam",
+   "held": "phone"
+  },
+  {
+   "at": {
+    "line": 32
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 3.0
+  },
+  {
+   "at": {
+    "line": 33
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 34
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "work"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Nobody"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "cousin"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "cousin"
+   },
+   "who": "alif",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "breathe"
+   },
+   "who": "sam",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "Done"
+   },
+   "who": "sam",
+   "held": "phone"
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "refreshing"
+   },
+   "who": "sam",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "cannot"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "decision"
+   },
+   "who": "alif",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "weeks"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 31,
+    "text": "promise"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "down"
+   },
+   "who": "sam",
+   "gesture": "headhold"
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "left"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "work"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "promise"
+   },
+   "who": "sam",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "Nobody"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "Okay"
+   },
+   "who": "alif",
+   "gesture": "point"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 28
+   },
+   "type": "tag",
+   "x": 860,
+   "y": 40,
+   "text": "Stage 5 of 7",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 28
+   },
+   "type": "number",
+   "x": 380,
+   "y": 74,
+   "prefix": "Refreshes ",
+   "from": 212,
+   "to": 2380,
+   "comma": true,
+   "size": 26,
+   "until": {
+    "line": 30
+   },
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "Applied"
+   },
+   "type": "card",
+   "x": 700,
+   "y": 100,
+   "w": 290,
+   "text": "APPLIED!",
+   "sub": "Now the wait",
+   "until": {
+    "line": 29
+   }
+  },
+  {
+   "at": {
+    "line": 29,
+    "text": "cannot"
+   },
+   "type": "card",
+   "x": 345,
+   "y": 128,
+   "w": 290,
+   "text": "REFRESHING DOESN'T HELP",
+   "sub": "They can't hear it",
+   "until": {
+    "line": 30
+   },
+   "size": 16,
+   "subSize": 16,
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "outside"
+   },
+   "type": "card",
+   "x": 345,
+   "y": 128,
+   "w": 290,
+   "text": "OUTSIDE THE UK",
+   "sub": "Usually about 3 weeks",
+   "until": {
+    "line": 31
+   },
+   "size": 18,
+   "subSize": 18,
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "inside"
+   },
+   "type": "card",
+   "x": 170,
+   "y": 180,
+   "w": 290,
+   "text": "INSIDE THE UK",
+   "sub": "Usually about 8 weeks",
+   "until": {
+    "line": 32
+   },
+   "size": 18,
+   "subSize": 18
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "decision"
+   },
+   "type": "photo",
+   "src": "lunar_house_croydon",
+   "credit": "Loz Pycock, CC BY-SA 2.0",
+   "x": 840,
+   "y": 160,
+   "w": 260,
+   "rot": 3,
+   "until": {
+    "line": 31
+   }
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "type": "banner",
+   "x": 720,
+   "y": 100,
+   "text": "Usually. Not a promise.",
+   "until": {
+    "line": 32
+   }
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "Mum"
+   },
+   "type": "card",
+   "x": 640,
+   "y": 100,
+   "w": 290,
+   "text": "MUM CALLING",
+   "sub": "Third time this week",
+   "until": {
+    "line": 33
+   },
+   "size": 20,
+   "subSize": 20
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "You"
+   },
+   "type": "list",
+   "x": 780,
+   "y": 110,
+   "size": 19,
+   "w": 340,
+   "items": [
+    {
+     "text": "The work: yours",
+     "mark": "tick",
+     "at": {
+      "line": 34,
+      "text": "work"
+     }
+    },
+    {
+     "text": "It counts",
+     "mark": "tick",
+     "at": {
+      "line": 34,
+      "text": "counts"
+     }
+    },
+    {
+     "text": "Promise of a visa: nobody",
+     "mark": "cross",
+     "at": {
+      "line": 34,
+      "text": "Nobody"
+     }
+    }
+   ],
+   "until": {
+    "line": 35
+   }
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "work"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 560,
+   "y": 300,
+   "x2": 320,
+   "y2": 300,
+   "dur": 0.7
+  }
+ ],
+ "pace": "fast"
+}
