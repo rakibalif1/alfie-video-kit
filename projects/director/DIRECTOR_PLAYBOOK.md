@@ -17,3 +17,6 @@ Any new chat reads MEMORY.md, so this rule is always on. Owner can also start wi
 - 8 long videos, 3-56 views (best: First 30 Days in the UK, 56). ~15 Shorts, about 8 titled "Untitled video".
 - Problems: topics jump (UK newcomer guides, student money, WW1, pyramids), so YouTube cannot find one audience; channel name "Desi Thinkers UK" fits newcomer/student guides, not world history; Shorts without titles; long 10-14 min videos for a brand-new channel.
 - Plan: pick ONE lane per channel (UK newcomer/student life = matches name and best performer); history on a second channel or as a clearly separate series; title every Short and link it to a long video.
+
+## Style library step (owner rule Dec 13 2026)
+In step 2 (the plan), always search the C++ 3D Styles library (github.com/petergpt/cpp-3d-styles, MIT, 630 looks): skill `code-to-video-cpp`, vendored in vendor/cpp-3d-styles (recipes + index, no preview clips). Run `python3 scripts/styles.py find "<look>"` from the skill folder, `show <id>`, `sample <id> ./ref.mp4` for motion. Pick a style only if it fits the topic; say why in the plan. Also check the other installed skills (kinetic-typography, chart-animation, earshot, video-qa, depth-parallax, rembg). Ignore the repo's "GPT reviewer" step: our review = video-qa + watch + dense sheets.

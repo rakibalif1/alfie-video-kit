@@ -8,6 +8,7 @@ L "$K/vendor/skills-extra/image-well" image-well
 L "$K/vendor/earshot-skill/earshot" earshot
 L "$K/vendor/earshot-skill/real-sound" real-sound
 L "$K/vendor/kinetic-typography-skills/skills/kinetic-typography" kinetic-typography
+L "$K/vendor/cpp-3d-styles/code-to-video-cpp" code-to-video-cpp
 for k in chart-animation animated-infographic lower-thirds; do L "$K/vendor/motion-skills/skills/$k" "$k"; done
 # Python tools: rembg (cut-outs; use -m isnet-general-use or u2net, NEVER bria-rmbg = non-commercial), earshot (SFX), depth-parallax deps
 V="$HOME/.alfie/mediavenv"
