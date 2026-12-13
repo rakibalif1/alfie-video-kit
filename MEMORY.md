@@ -247,6 +247,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## OWNER DECISIONS (Dec 13 2026, driving-licence video)
 - Brand palette created (owner had no hex codes): projects/director/BRAND.md (navy #14213D, cream #F4EDE1, saffron #F2A541, blue #3A6EA5, teal #2A9D8F, red #D1495B). Use on every video.
-- Voice for this video: calm, appealing FEMALE BRITISH voice (Chatterbox cloned from a Kokoro bf_ reference clip), still 1.15x.
+- Voice for this video: calm, appealing FEMALE BRITISH voice = Chatterbox cloned from Kokoro bf_isabella reference (owner picked B, Dec 13), still 1.15x.
 - No affiliate links.
 - Driving video: projects/driving (demand.md, plan.md, script_v1.md). Angle = 12-month clock + UAE licence swaps with no test.
