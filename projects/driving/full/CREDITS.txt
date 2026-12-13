@@ -36,3 +36,34 @@ students_hull | File:University of Hull graduates and Blade.jpg | CC BY-SA 4.0 |
 terraced | File:Terraced houses on East Street - geograph.org.uk - 8079595.jpg | CC BY-SA 2.0 | Philip Jeffrey | commons.wikimedia.org
 theory_centre | File:Driving Theory Test Centre in Oxford - geograph.org.uk - 6931707.jpg | CC BY-SA 2.0 | David Hillas | commons.wikimedia.org
 unionbridge | File:Union Bridge, Scotland to England. Car on the road deck.jpg | CC BY-SA 4.0 | Rosser1954 | commons.wikimedia.org
+gov_nongb_B.png | screenshot of www.gov.uk/driving-nongb-licence, Dec 2026 | Contains public sector information licensed under the Open Government Licence v3.0 | GOV.UK
+# --- task 02 (parts C/D) ---
+sky_au | File:Sydney Opera House - Dec 2008.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
+sky_ca | File:Toronto skyline viewed from Trillium Park.jpg | CC BY-SA 4.0 | Maksim Sokolov (maxergon.com) | commons.wikimedia.org
+sky_jp | File:Shibuya crossing (12214).jpg | CC0 | Syced | commons.wikimedia.org
+sky_sg | File:Singapore Skyline-01.jpg | CC BY-SA 3.0 | CEphoto, Uwe Aranas | commons.wikimedia.org
+sky_ch | File:Zurich skyline blue hour.jpg | CC BY-SA 4.0 | Kuhnmi | commons.wikimedia.org
+sky_tw | File:Taipei Taiwan Taipei-101-Tower-01.jpg | CC BY-SA 3.0 | CEphoto, Uwe Aranas | commons.wikimedia.org
+sky_ua | File:Kyiv skyline (15688086793).jpg | CC BY-SA 2.0 | Sergey Galyonkin from Raleigh, USA | commons.wikimedia.org
+sky_zw | File:View of Harare from Chiremba road.jpg | CC BY-SA 4.0 | Itaisibanda | commons.wikimedia.org
+sky_hk | File:Victoria Harbour skyscrapers.jpg | CC0 | Wilfredo Rodríguez (Wilfredor) | commons.wikimedia.org
+sky_nz | File:Auckland skyline PA01.jpg | CC0 | Paora | commons.wikimedia.org
+sky_ad | File:Andorra l Vella-20100128-RM-174506.jpg | CC BY-SA 4.0 | Ermell | commons.wikimedia.org
+sky_bb | File:Bridgetown aerial.JPG | CC0 | P.Lechien | commons.wikimedia.org
+sky_bb2 | File:Beach, Barbados (7021734043).jpg | CC BY 2.0 | Berit from Redhill/Surrey, UK | commons.wikimedia.org
+dubai_sky | File:Dubai Skyline and Burj Khalifa - 25072008.jpg | CC BY 2.0 | petter palander | commons.wikimedia.org
+dubai_burj | File:Burj Khalifa from a ferry, Dubai.jpg | CC BY-SA 4.0 | Jpbowen | commons.wikimedia.org
+dubai_workers | File:Dubai constr workers.jpg | CC BY 2.0 | unknown | commons.wikimedia.org
+dubai_workers2 | File:Dubai workers angsana burj.jpg | CC BY-SA 3.0 | Piotr Zarobkiewicz | commons.wikimedia.org
+theory_bodmin | File:Driving Test Theory Centre, 26 Fore Street, Bodmin, Cornwall - January 2023.jpg | CC BY-SA 4.0 | Mutney | commons.wikimedia.org
+theory_oxford | File:Driving Theory Test Centre in Oxford - geograph.org.uk - 6931707.jpg | CC BY-SA 2.0 | David Hillas | commons.wikimedia.org
+lplate_car | File:White VW Polo RED driving school car with dual L-plates crossing Gillingham Level Crossing on Ingram Road, Gillingham, registration GF24 XNM.jpg | CC0 | OathOn | commons.wikimedia.org
+lplate_car2 | File:Compact Learner Car Parked in UK Park.jpg | CC0 | TudorTulok | commons.wikimedia.org
+testcentre | File:Driving Test Centre - geograph.org.uk - 6785346.jpg | CC BY-SA 2.0 | N Chadwick | commons.wikimedia.org
+calendar2 | File:WallCalendar.jpg | Public domain | Claudio Elias | commons.wikimedia.org
+phone | File:Smartphone Use.jpg | CC0 | Océanos y dados | commons.wikimedia.org
+checklist | File:Questionnaire-checklist-completed.png | CC0 | https://pixabay.com/users/472301-472301/ | commons.wikimedia.org
+sky_za | File:Cape Town (ZA), Table Mountain -- 2024 -- 3437.jpg | CC BY-SA 4.0 | Dietmar Rabich | commons.wikimedia.org
+sky_zw_c | File:Eastgate Centre, Harare, Zimbabwe.jpg | CC BY-SA 3.0 | David Brazier | commons.wikimedia.org
+lic_prov_uk | File:UK provisional driving licence dec 2021.jpg | CC BY-SA 3.0 | DVLA | commons.wikimedia.org
+gov_list, gov_nongb, gov_provisional, gov_booktest | screenshots of www.gov.uk pages (Dec 13 2026) | Contains public sector information licensed under the Open Government Licence v3.0 | GOV.UK / Crown copyright | www.gov.uk
