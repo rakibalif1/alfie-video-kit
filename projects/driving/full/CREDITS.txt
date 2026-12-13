@@ -69,3 +69,7 @@ lic_prov_uk | File:UK provisional driving licence dec 2021.jpg | CC BY-SA 3.0 | 
 gov_list, gov_nongb, gov_provisional, gov_booktest | screenshots of www.gov.uk pages (Dec 13 2026) | Contains public sector information licensed under the Open Government Licence v3.0 | GOV.UK / Crown copyright | www.gov.uk
 banknote | File:Generic sterling banknote.png | Public domain | Calorus | commons.wikimedia.org
 dashboard | File:Gfp-kia-optima-steering-wheel.jpg | Public Domain | Yinan Chen | commons.wikimedia.org
+takeoff | File:Air Canada B777-300ER taking off from runway 06L - panoramio.jpg | CC BY 3.0 | Jiaqian AirplaneFan | commons.wikimedia.org
+
+== part C (task 12) ==
+Real GOV.UK screenshots (gov_list crop, gov_provisional, gov_booktest, gov_nongb): Contains public sector information licensed under the Open Government Licence v3.0. All photos as in full/assets/MAP_CD.md sections; credits in task 02 block above.
