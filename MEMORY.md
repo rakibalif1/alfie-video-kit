@@ -235,3 +235,11 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Topic shortlist Dec 12: (1) 10-year earned settlement: does student/Graduate time still count? (2) Graduate visa cut to 18 months from 1 Jan 2027: apply before? (3) Your uni loses its sponsor licence (BNU Dec 2026): what happens to you. Verify on GOV.UK before scripting.
 - Owner (Dec 12): channel gets a 2-week trial from now (until ~Dec 26 2026); if no growth at all, stop. Look for the channel now = collage-skill led.
 - SETTLEMENT VIDEO DONE (Dec 12): /home/user/settlement/full/student_years_count_zero_collage_hyperframes_chatterbox.mp4 (5:31, -14.2 LUFS, 6 chapters, check.py 12/12 pass, median shot 2.7 s). Built by 3 Sonnet workers in parts (full/BRIEF.md) from test template; credits in projects/settlement/CREDITS_all.txt. ASR flags to listen: plant/plan, "or a solicitor", "Royall", end of line 63 "gov dot you-kay" may be cut.
+
+## OWNER RULE: VIDEO D REMAKE IN COLLAGE STYLE (Dec 13 2026)
+- Owner rejected Video D v4 (line art + collage mix). Line-art cartoon style is not working; remake Video D fully in documentary COLLAGE style. Job folder /home/user/videoE.
+- Jokes: keep only deadpan jokes that still work said completely flat by TTS (or pure on-screen visual gags). If none work, no jokes.
+- Every photo must literally match the words (bad example: red postbox shown for "long wait").
+- New script from search research: informative guide for newcomers / student visa / work visa applicants, 5-6 min, fast pace (speed up rather than drag), reel-style attention (picture change every 2-4 s, re-hooks).
+- Claude has full creative control as director; may find and install new free code-based video skills from GitHub.
+- (Dec 13) Director mode always searches the C++ 3D Styles library (skill code-to-video-cpp, vendor/cpp-3d-styles) and the Dec 13 skill-hunt tools; see DIRECTOR_PLAYBOOK "Style library step". Voice speed for Video D remake: Chatterbox at 1.15x (owner OK).
