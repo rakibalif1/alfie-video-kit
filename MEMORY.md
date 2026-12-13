@@ -243,3 +243,4 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - New script from search research: informative guide for newcomers / student visa / work visa applicants, 5-6 min, fast pace (speed up rather than drag), reel-style attention (picture change every 2-4 s, re-hooks).
 - Claude has full creative control as director; may find and install new free code-based video skills from GitHub.
 - (Dec 13) Director mode always searches the C++ 3D Styles library (skill code-to-video-cpp, vendor/cpp-3d-styles) and the Dec 13 skill-hunt tools; see DIRECTOR_PLAYBOOK "Style library step". Voice speed for Video D remake: Chatterbox at 1.15x (owner OK).
+- Settlement video (Dec 13): owner chose thumbnail B (5 -> 10, packs3d/settlement/thumbB_5_to_10_pillow.jpg); keeps name Alif and current voice lines for THIS video only. Fixed 10->10 counter bug + COUNT? caption clash (part1 re-render).
