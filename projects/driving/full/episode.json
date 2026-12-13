@@ -1,0 +1,306 @@
+{
+ "narrator": "Z",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb"
+  ]
+ },
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "You landed in Britain with a driving licence in your bag. And a clock just started ticking.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "For twelve months, you can drive here. After that, your insurance may not cover you.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If you're from India, Pakistan, Bangladesh or Nigeria, this video is especially for you.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "So which rule is yours? It depends on one thing. Where your licence comes from.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "This video is for Great Britain. England, Scotland and Wales. Northern Ireland has separate rules.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "There are three groups. Blue, green and red.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Blue. A licence from the European Union or European Economic Area. You can drive until you turn seventy, if you were under sixty-seven when you became a resident. Swapping it is optional.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Green. A designated country. Swap your licence for a British one with no test, if you do it within five years of becoming a resident. Leave it longer, and you take the tests.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Red. Everyone else. India, Pakistan, Bangladesh, Nigeria, the U S A. None of them are designated.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "It's the country that issued your licence that counts. Not your passport.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Find your colour. Everything after this depends on it.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Now the clock. If you're visiting, you can drive small vehicles on your full, valid licence for twelve months.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Twelve months from when? From the last time you entered Great Britain. Not the first. The last.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Example, for a visitor. You land in March, fly home in June, and land again in September. Your twelve months run from September.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Living here with a licence from any other country? Same twelve months. Then you must get a British provisional licence, and pass the theory test and the practical test.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Students are the same. Drive for twelve months on your full valid licence. Then provisional, and both tests.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Twelve months sounds long. It isn't, once you add the provisional licence, the theory test and the practical test.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "After twelve months, driving without the right British licence is driving without a valid licence. Your insurance may not cover you.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "This is where it hurts. After a crash, your insurer may look at your licence. If it isn't valid, you could be on your own.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "So don't gamble on the last day.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Now the list that decides whether you sit a test at all. One name on it surprises people.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Andorra, Australia, Barbados, Canada, Hong Kong, Japan, New Zealand, Singapore, South Africa, Switzerland, Taiwan, Ukraine, Zimbabwe.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "And a few more on gov dot you-kay.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "And the United Arab Emirates.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Some Desi workers spend years in Dubai first. If that's you, listen closely.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Did you get a licence in Dubai before you came? If you're inside the five-year window, that licence can be swapped with no test.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One catch. Check the D V L A rules if your licence was itself an exchange.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Notice who's missing. India, Pakistan, Bangladesh, Nigeria, the U S A. Not designated. No swap. Tests.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If you must retest, here are the four steps.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step one. Apply for a provisional licence. You can apply once you've been given permission to live in Great Britain for at least one hundred and eighty-five days. It costs thirty-four pounds online. Forty-three by post.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step two. Pass the theory test. It stays valid for two years.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step three. The practical test. Sixty-two pounds on a weekday. Seventy-five pounds on an evening, weekend or bank holiday. You can take it once you've lived here at least one hundred and eighty-five days.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Add it up. Thirty-four pounds online, plus sixty-two on a weekday. Ninety-six pounds, before the theory test and any lessons.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Step four. Book it right. Since this year, there are new rules from D V S A.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Only the learner can book. Nobody can book for you. You can change a booking twice at most. And you can only move a test to the three nearest centres. Book only on gov dot you-kay.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Waiting times change, so check when you book.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Four mistakes. Each one costs money, or cover.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One. Counting from your first entry. For a visitor, the clock runs from your last.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Two. Waiting until the last week. Plan your theory and practical before the clock runs out.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Three. Missing the five-year window on a designated licence. After that, it's tests.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Four. Letting someone else book your test. Only the learner can book.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Today, do three things. Find your colour on gov dot you-kay. Write down the date you last entered Great Britain. And put the twelve-month date in your phone.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Twelve months. One clock. Know your colour, and you know your move.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Quick recap. Blue, European Union or European Economic Area: drive until seventy, swap if you like.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Green, designated country: swap with no test, within five years.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Red, everyone else: twelve months, then provisional, theory, practical.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "For visitors, the clock runs from your last entry. And after twelve months, your insurance may not cover you.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Always check gov dot you-kay for your own case. This is general information, not legal advice.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Subscribe to Desi Thinkers you-kay for more guides like this.",
+   "scene": 7
+  }
+ ]
+}
