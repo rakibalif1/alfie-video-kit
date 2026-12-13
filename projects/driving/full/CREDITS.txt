@@ -67,3 +67,4 @@ sky_za | File:Cape Town (ZA), Table Mountain -- 2024 -- 3437.jpg | CC BY-SA 4.0 
 sky_zw_c | File:Eastgate Centre, Harare, Zimbabwe.jpg | CC BY-SA 3.0 | David Brazier | commons.wikimedia.org
 lic_prov_uk | File:UK provisional driving licence dec 2021.jpg | CC BY-SA 3.0 | DVLA | commons.wikimedia.org
 gov_list, gov_nongb, gov_provisional, gov_booktest | screenshots of www.gov.uk pages (Dec 13 2026) | Contains public sector information licensed under the Open Government Licence v3.0 | GOV.UK / Crown copyright | www.gov.uk
+banknote | File:Generic sterling banknote.png | Public domain | Calorus | commons.wikimedia.org

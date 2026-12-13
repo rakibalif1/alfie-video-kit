@@ -1,0 +1,21 @@
+
+◆  Rendering part_C → /home/user/alfie-video-kit/projects/driving/full/part_C/part_C.mp4
+   30fps · looks (CRF 16) · 1 workers
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 74 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: env
+  Waiting for another render to finish (pid 20864, project /home/user/alfie-video-kit/projects/driving/full/part_B, running 4m 43s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: /root/.cache/hyperframes/locks/render.lock
+  Waiting for another render to finish (pid 23426, project /home/user/alfie-video-kit/projects/driving/full/part_D, running 1m 17s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: /root/.cache/hyperframes/locks/render.lock
+  Waiting for another render to finish (pid 21477, project /home/user/alfie-video-kit/projects/driving/full/part_A, running 17m 41s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: /root/.cache/hyperframes/locks/render.lock
+  Waiting for another render to finish (pid 25452, project /home/user/alfie-video-kit/projects/driving/full/part_D, running 8m 20s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: /root/.cache/hyperframes/locks/render.lock
+  Waiting for another render to finish (pid 24184, project /home/user/alfie-video-kit/projects/driving/full/part_B, running 27m 27s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: /root/.cache/hyperframes/locks/render.lock
