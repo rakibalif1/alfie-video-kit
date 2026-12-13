@@ -244,3 +244,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Claude has full creative control as director; may find and install new free code-based video skills from GitHub.
 - (Dec 13) Director mode always searches the C++ 3D Styles library (skill code-to-video-cpp, vendor/cpp-3d-styles) and the Dec 13 skill-hunt tools; see DIRECTOR_PLAYBOOK "Style library step". Voice speed for Video D remake: Chatterbox at 1.15x (owner OK).
 - Settlement video (Dec 13): owner chose thumbnail B (5 -> 10, packs3d/settlement/thumbB_5_to_10_pillow.jpg); keeps name Alif and current voice lines for THIS video only. Fixed 10->10 counter bug + COUNT? caption clash: FINAL = /home/user/settlement/full/student_years_count_zero_collage_hyperframes_chatterbox_v2.mp4 (check.py pass). Upload pack in packs3d/settlement.
+
+## OWNER DECISIONS (Dec 13 2026, driving-licence video)
+- Brand palette created (owner had no hex codes): projects/director/BRAND.md (navy #14213D, cream #F4EDE1, saffron #F2A541, blue #3A6EA5, teal #2A9D8F, red #D1495B). Use on every video.
+- Voice for this video: calm, appealing FEMALE BRITISH voice (Chatterbox cloned from a Kokoro bf_ reference clip), still 1.15x.
+- No affiliate links.
+- Driving video: projects/driving (demand.md, plan.md, script_v1.md). Angle = 12-month clock + UAE licence swaps with no test.
