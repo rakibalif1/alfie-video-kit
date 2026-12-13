@@ -68,3 +68,4 @@ sky_zw_c | File:Eastgate Centre, Harare, Zimbabwe.jpg | CC BY-SA 3.0 | David Bra
 lic_prov_uk | File:UK provisional driving licence dec 2021.jpg | CC BY-SA 3.0 | DVLA | commons.wikimedia.org
 gov_list, gov_nongb, gov_provisional, gov_booktest | screenshots of www.gov.uk pages (Dec 13 2026) | Contains public sector information licensed under the Open Government Licence v3.0 | GOV.UK / Crown copyright | www.gov.uk
 banknote | File:Generic sterling banknote.png | Public domain | Calorus | commons.wikimedia.org
+dashboard | File:Gfp-kia-optima-steering-wheel.jpg | Public Domain | Yinan Chen | commons.wikimedia.org
