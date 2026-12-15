@@ -8,7 +8,9 @@
 ## Description
 You did 3 years of study and 18 months on a Graduate visa. Under the UK government's new settlement plan, that time could count as zero. Here is what is confirmed, what is only announced, and what you can do now.
 
-⚠️ General information, not legal or immigration advice. Info as of December 2026. Many of these changes are announced, not final. Always check GOV.UK or speak to a regulated adviser (OISC-registered adviser or solicitor) before making decisions.
+Updated 15 Dec after the rules were published 10 Dec: the 5-year Skilled Worker route at a salary of £50,271 or more (sponsor must still need you) IS in the Immigration Rules from 27 Jan 2027. The 3-year £125,141 route, the £12,571 10-year route and the Student/Graduate changes are still only announced.
+
+⚠️ General information, not legal or immigration advice. Info as of December 2026. Some of these changes are announced, not final. Always check GOV.UK or speak to a regulated adviser (OISC-registered adviser or solicitor) before making decisions.
 
 Chapters
 0:00 Could your student years count as zero?
@@ -35,7 +37,7 @@ GOV.UK text re-typeset under the Open Government Licence v3.0. Hansard quotes un
 uk settlement 10 years, earned settlement, ilr 10 years, indefinite leave to remain 2026, graduate visa 18 months, international students uk, student visa uk, skilled worker visa ilr, long residence route closed, uk immigration changes december 2026, does student visa count towards ilr
 
 ## Pinned comment
-Quick note: these rules are announced, not final. We'll pin updates here when the Home Office publishes the student part. Which part worries you most: the 10 years, the salary lanes or English B2?
+Updated 15 Dec: the 5-year Skilled Worker lane (salary £50,271+, sponsor still needs you) is in the rules from 27 Jan 2027; the 3-year £125,141 lane and the Student/Graduate changes are still only announced, not final. We'll pin updates here when the Home Office publishes the student part. Which part worries you most: the 10 years, the salary lanes or English B2?
 
 ## Shorts (upload 1 every 3-4 days, link each to the main video)
 1. short1_count_as_zero_ffmpeg.mp4: "Your student years might count as ZERO 😳 #shorts #ukimmigration"
