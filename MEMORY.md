@@ -259,3 +259,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## OWNER RULE (Dec 15 2026): UPLOAD PACK = everything at once
 - Upload pack = 00_START_HERE step guide, full video, .srt, 3 punchy thumbnails, title/description/tags/pinned comment .md, Shorts, numbered in sequence (tools/make_upload_pack.py). Never just the .md. Owner chose rules video angle: "what you would face after your studies" (HC 791).
+
+## OWNER RULE (Dec 15 2026): STORY + DIALOGUE MIX, MIX-AND-MATCH VISUALS
+- Every video = storytelling (narration over imagery, a mini story/scenario) mixed with occasional Sam/Alfie conversations. Never only dialogue.
+- Visual quality benchmark = Crunchyroll/Netflix manga anime (bar only, no copying); score every test with the 12-point checklist (projects/director/study_restricted_and_benchmark_dec15.md); realistic target 14-17/24.
+- Director mode: take only the best bits from ALL vendored skills; show the owner several 10 s clips (settlement/clips10: recipes A painted-collage, B ink-storybook, C 3D-world, D collage+finish) and let the owner pick.
