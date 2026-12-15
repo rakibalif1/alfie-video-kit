@@ -75,14 +75,14 @@ VISUAL: Stamp "SPEECH, NOT LAW".
 CUT TO: Street / bank-of-numbers set.
 
 ## 6. THE FAST LANES (3:50-4:50)
-VISUAL: Three big numbers slam in with counters (gsap): "£125,141 -> 3 YEARS", "£50,271 -> 5 YEARS", "£12,571 -> 10 YEARS". Cut-out coins, a hospital and a school cut-out for public service.
+VISUAL: Three big numbers slam in with counters (gsap): "£125,141 -> 3 YEARS" (orange ANNOUNCED), "£50,271 -> 5 YEARS" (green IN THE RULES), "£12,571 -> 10 YEARS" (orange ANNOUNCED). Cut-out coins, a hospital and a school cut-out for public service.
 
 SAM: [upbeat] Now the good news. Ten years is the default. There are faster lanes.
-SAM: [clear] Three years for the highest earners: at least one hundred twenty-five thousand, one hundred forty-one pounds.
-SAM: [clear] Five years for higher earners: at least fifty thousand, two hundred seventy-one pounds. That matches the higher rate of income tax.
+SAM: [clear] Three years for the highest earners: at least one hundred twenty-five thousand, one hundred forty-one pounds. That one is announced, not yet in the rules.
+SAM: [clear] Five years for higher-paid skilled workers: a salary of at least fifty thousand, two hundred seventy-one pounds when you apply, and your sponsor must still need you. This one is now in the Immigration Rules, from the twenty-seventh of January.
 ALIF: [wide-eyed] And ten for everyone else?
 SAM: [clear] Ten years is the default for a sustained contribution of twelve thousand, five hundred seventy-one pounds.
-VISUAL: Small text card: "5-year lane: £50,271 in 3 of the last 5 years." Marked "ANNOUNCED".
+VISUAL: Small text card: "5-year lane: salary £50,271+ when you apply · sponsor still needs you." Tag green "IN THE RULES · 27 JAN 2027".
 SAM: [clear] There is also a five-year path for eligible public service jobs. Think doctors, nurses and teachers.
 ALIF: [curious] Does volunteering shorten it?
 SAM: [firm] No. The government says it will not use volunteering to reduce the period.
@@ -129,7 +129,7 @@ SAM: [warm] Four: work on B two English, and avoid benefits and breaches.
 SAM: [warm] Five: check gov dot you-kay and talk to a regulated adviser.
 
 ## 11. RECAP + DISCLAIMER + SIGN-OFF (6:50-7:10)
-VISUAL: Recap cards fast: "10 years default / Student + Graduate announced NOT to count / Skilled Worker phase 27 Jan 2027 / fast lanes £50,271 and £125,141". Disclaimer card returns (same text as section 2). Subscribe card.
+VISUAL: Recap cards fast: "10 years default / Student + Graduate announced NOT to count / Skilled Worker phase 27 Jan 2027 / £50,271 in the rules · £125,141 announced". Disclaimer card returns (same text as section 2). Subscribe card.
 
 SAM: [clear] Recap. Ten years is the default. Student and Graduate time is announced not to count. Only the Skilled Worker part is in the rules, from the twenty-seventh of January.
 ALIF: [proud] And I have a plan. Folder, job, English. Thanks, Sam.
@@ -147,8 +147,10 @@ ALIF: [laughing] Subscribe for more guides. My plant says thanks.
 | Skilled Worker first phase in rules from 27 Jan 2027; phased in 2027; final model 2028 | Section 1, S4, S5, S6 |
 | Decided under rules at decision date | Section 1, S1 ch.8 |
 | Student/Graduate part not in rules, no start date; mid-way transition not published | Section 2 UNCONFIRMED |
-| 3 yrs £125,141; 5 yrs £50,271; 10 yrs default with £12,571 | Section 3, S1 ch.2 |
-| £50,271 in 3 of last 5 years | Section 3 |
+| 3 yrs £125,141 and 10 yrs with £12,571: ANNOUNCED only, not in HC 791 rules text | Section 3, S1 ch.2; rules.txt checked 15 Dec |
+| 5 yrs Skilled Worker settlement at salary >= £50,271 when you apply, sponsor must still need you: IN THE RULES from 27 Jan 2027 | HC 791 rules SW 21.1, SW 23A.1-3 (rows C/D); EM 5.4, 5.14 |
+| Health/care/education rows A/B: £25,000 salary + £25,000 earnings (public service lane): in rules | HC 791 SW 23A.3 rows A/B |
+| "£50,271 in 3 of last 5 years": REMOVED, not in the rules text | rules.txt 15 Dec |
 | Public service 5 years (doctors, nurses, teachers) | Section 3, S2, S3, EM 5.5 |
 | Volunteering will not shorten | Section 3, S1 |
 | Public funds -> 20 years; wording conflict; benefits list later | Section 3 CONFLICT |

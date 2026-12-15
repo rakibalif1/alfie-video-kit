@@ -254,3 +254,17 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## Driving series follow-up (Dec 15 2026)
 - Owner's full 3-part series prompt saved in projects/driving/SERIES_PROMPT.md (standing rules win over it). Part 1 done; Part 2 insurance + Part 3 car finance still to make, each a stand-alone ~6 min collage video.
 - Thumbnails: 3 punchy true click-bait variants per video, recipe projects/driving/thumbs/README.md (t.html + shot.js). Licence video thumbs A/B/C made.
+
+## Repos installed Dec 15 2026
+- Vendored and linked in install.sh (details projects/director/NEW_REPOS.md): vox-explainer + camera-3d-captions (hyperframes-community-skills, Apache), explainer-video (MIT, 132 templates), bang-motion (MIT), herk-edit-kit (MIT; 5 unique skills linked), video-shotcraft (Apache, text reference), huashu-art-motion (MIT), claude-drawing-skill (MIT).
+- Large demo/docs/media dropped; not tested yet. Read each SKILL.md first (third-party skills have full agent permissions).
+- SKIPPED: anything2explainer and video-talkcraft (PolyForm Noncommercial), remotion-dev/skills (no licence), cpp-3d-styles update (same skill already vendored).
+- Owner to confirm the guessed repos for "Claude drawing skill" and "Huashu art motion".
+
+## OWNER RULE (Dec 15 2026): UPLOAD PACK = everything at once
+- Upload pack = 00_START_HERE step guide, full video, .srt, 3 punchy thumbnails, title/description/tags/pinned comment .md, Shorts, numbered in sequence (tools/make_upload_pack.py). Never just the .md. Owner chose rules video angle: "what you would face after your studies" (HC 791).
+
+## OWNER RULE (Dec 15 2026): STORY + DIALOGUE MIX, MIX-AND-MATCH VISUALS
+- Every video = storytelling (narration over imagery, a mini story/scenario) mixed with occasional Sam/Alfie conversations. Never only dialogue.
+- Visual quality benchmark = Crunchyroll/Netflix manga anime (bar only, no copying); score every test with the 12-point checklist (projects/director/study_restricted_and_benchmark_dec15.md); realistic target 14-17/24.
+- Director mode: take only the best bits from ALL vendored skills; show the owner several 10 s clips (settlement/clips10: recipes A painted-collage, B ink-storybook, C 3D-world, D collage+finish) and let the owner pick.
