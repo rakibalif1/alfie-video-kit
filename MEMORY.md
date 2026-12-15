@@ -250,3 +250,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Voice for this video: calm, appealing FEMALE BRITISH voice = Chatterbox cloned from Kokoro bf_isabella reference (owner picked B, Dec 13), still 1.15x.
 - No affiliate links.
 - Driving video: projects/driving (demand.md, plan.md, script_v1.md). Angle = 12-month clock + UAE licence swaps with no test.
+
+## Driving series follow-up (Dec 15 2026)
+- Owner's full 3-part series prompt saved in projects/driving/SERIES_PROMPT.md (standing rules win over it). Part 1 done; Part 2 insurance + Part 3 car finance still to make, each a stand-alone ~6 min collage video.
+- Thumbnails: 3 punchy true click-bait variants per video, recipe projects/driving/thumbs/README.md (t.html + shot.js). Licence video thumbs A/B/C made.
