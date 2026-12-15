@@ -250,3 +250,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Voice for this video: calm, appealing FEMALE BRITISH voice = Chatterbox cloned from Kokoro bf_isabella reference (owner picked B, Dec 13), still 1.15x.
 - No affiliate links.
 - Driving video: projects/driving (demand.md, plan.md, script_v1.md). Angle = 12-month clock + UAE licence swaps with no test.
+
+## Repos installed Dec 15 2026
+- Vendored and linked in install.sh (details projects/director/NEW_REPOS.md): vox-explainer + camera-3d-captions (hyperframes-community-skills, Apache), explainer-video (MIT, 132 templates), bang-motion (MIT), herk-edit-kit (MIT; 5 unique skills linked), video-shotcraft (Apache, text reference), huashu-art-motion (MIT), claude-drawing-skill (MIT).
+- Large demo/docs/media dropped; not tested yet. Read each SKILL.md first (third-party skills have full agent permissions).
+- SKIPPED: anything2explainer and video-talkcraft (PolyForm Noncommercial), remotion-dev/skills (no licence), cpp-3d-styles update (same skill already vendored).
+- Owner to confirm the guessed repos for "Claude drawing skill" and "Huashu art motion".

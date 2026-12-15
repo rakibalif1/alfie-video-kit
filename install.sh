@@ -15,6 +15,14 @@ ln -sfn "$ROOT/vendor/claude-animated-shorts" "$SK/cartoon-3d-short"
 ln -sfn "$ROOT/vendor/ffmpeg-skill" "$SK/ffmpeg-skill"
 for d in "$ROOT"/vendor/gsap-skills/skills/*/; do ln -sfn "${d%/}" "$SK/$(basename "$d")"; done
 for d in "$ROOT"/vendor/skills-extra/*/; do [ -f "$d/SKILL.md" ] && ln -sfn "${d%/}" "$SK/$(basename "$d")"; done
+V="$ROOT/vendor"
+for n in vox-explainer camera-3d-captions; do ln -sfn "$V/hyperframes-community-skills/skills/$n" "$SK/$n"; done
+ln -sfn "$V/explainer-video/skills/explainer-video" "$SK/explainer-video"
+ln -sfn "$V/bang-motion" "$SK/bang-motion"
+ln -sfn "$V/video-shotcraft" "$SK/video-shotcraft"
+ln -sfn "$V/huashu-art-motion" "$SK/huashu-art-motion"
+ln -sfn "$V/claude-drawing-skill" "$SK/claude-drawing-skill"
+for n in hyperframes-video-beats style-library motion-showreel video-storytelling short-form-video; do ln -sfn "$V/herk-edit-kit/.claude/skills/$n" "$SK/$n"; done
 (cd "$ROOT/projects/vid3/libs" && [ -d node_modules/d3-geo ] || npm install --silent --no-audit --no-fund) 2>/dev/null || echo "vid3 libs install failed; continuing"
 bash "$ROOT/projects/vid3/bootstrap.sh" || echo "vid3 bootstrap failed; continuing"
 echo "alfie-video-kit ready (use: $ROOT/make.sh <episode-folder>)"
