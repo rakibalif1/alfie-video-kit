@@ -96,6 +96,7 @@ tl.to('#stageE',{scale:1.62,duration:tB-tSt,ease:'none'},tSt+.4);
 face('#fa','T',tSt);pivot('#fa','.arR',0,tSt,.2);pivot('#fa','.arL',130,tSt,.4);
 face('#fa','S',tScare-.05);tl.to('#fa .bd',{y:'-=6',duration:.12,yoyo:true,repeat:1},tScare);pivot('#fa','.arL',20,tScare,.25);
 tl.to('#fs .hd',{y:'+=5',duration:.25,yoyo:true,repeat:1,ease:'sine.inOut'},tSt+.2);
+face('#fa','N',${w(1,11,'b')}+.15);pivot('#fa','.arL',0,${w(1,11,'b')}+.1,.3);
 // SHOT 6: HC 791 page, highlighter on '28 days'
 shot('#sh6',tB,tAlfie,{push:0});
 tl.fromTo('#doc',{opacity:0,y:120,rotation:6},{opacity:1,y:0,rotation:-1.5,duration:.35,ease:'back.out(1.4)'},tB);
