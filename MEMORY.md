@@ -256,3 +256,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Large demo/docs/media dropped; not tested yet. Read each SKILL.md first (third-party skills have full agent permissions).
 - SKIPPED: anything2explainer and video-talkcraft (PolyForm Noncommercial), remotion-dev/skills (no licence), cpp-3d-styles update (same skill already vendored).
 - Owner to confirm the guessed repos for "Claude drawing skill" and "Huashu art motion".
+
+## OWNER RULE (Dec 15 2026): UPLOAD PACK = everything at once
+- Upload pack = 00_START_HERE step guide, full video, .srt, 3 punchy thumbnails, title/description/tags/pinned comment .md, Shorts, numbered in sequence (tools/make_upload_pack.py). Never just the .md. Owner chose rules video angle: "what you would face after your studies" (HC 791).

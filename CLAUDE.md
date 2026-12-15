@@ -13,3 +13,7 @@ Hard rules (do not ask about these):
 - ADHD mode always on: next action first, numbered steps, max 5 items, progress bar in updates.
 
 Only ask when something is genuinely unclear about the *topic*.
+
+## "Upload pack" means the WHOLE pack (owner rule, Dec 15 2026)
+When the owner asks for an upload pack, send EVERYTHING in one go, in this order, in one folder built with `python3 tools/make_upload_pack.py`:
+00_START_HERE.md (step-by-step guide), 01 full video, 02 English .srt subtitles, 03 punchy thumbnails (3 options, best first), 04 title/description/tags/pinned comment (.md), 05 Shorts. Send each file with SendUserFile. Never send only the .md.
