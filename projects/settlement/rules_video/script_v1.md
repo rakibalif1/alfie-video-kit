@@ -24,10 +24,10 @@ SAM: [clear] The new rules start on the twenty-seventh of January, twenty twenty
 ALFIE: [curious] Five years, right?
 SAM: [careful] Not by default. The default is ten years, continuous. Five years is the exception.
 ALFIE: [thinking] Which exception?
-SAM: [clear] One. A salary of at least fifty thousand, two hundred seventy-one pounds, plus the going rate for the job. Two. Certain public service jobs, like health and education, with a lower floor of twenty-five thousand pounds. The explanatory memorandum says these are degree-level jobs.
+SAM: [clear] One. A salary of at least fifty thousand, two hundred seventy-one pounds, and at least the going rate for the job. You need both. Two. Certain public service jobs, like health and education, with a lower floor of twenty-five thousand pounds. The explanatory memorandum says these are degree-level jobs.
 VISUAL: Two lanes drawn on a road photo: "5 YEARS: £50,271+" and "PUBLIC SERVICE: £25,000+ floor". Tape "IN THE RULES".
 ALFIE: [wide-eyed] So the pay number matters a lot.
-SAM: [kind] It does. Applications made before the twenty-seventh of January are decided under the old rules.
+SAM: [kind] It does. Settlement applications made before the twenty-seventh of January are decided under the old rules.
 
 ## 4. RE-HOOK: YOUR SPONSOR MUST STILL NEED YOU (1:55-2:55)
 VISUAL: Hard cut to black, ransom type "YOUR BOSS CAN BLOCK YOU". Photo: an office door with a nameplate; a closed-sign on a shopfront; a signature on paper.
@@ -87,6 +87,8 @@ SAM: [warm] Subscribe for more U K guides. This is general information, not lega
 |---|---|
 | HC 791 laid 10 Dec 2026; no change to Student route or Graduate visa | header; "Biggest finding"; section 1 Students/Graduate |
 | Settlement rules effective 27 Jan 2027; applications before then decided under old rules | section 1 Skilled Worker (intro); section 4 "4 Jan wrong" |
+| Transition: HC 791 Implementation: APP SW10 to SW13 (28-day rule, SW 23A, settlement) take effect 27 Jan 2027; applications for permission to stay made before then are decided under rules in force 26 Jan 2027. Other SW changes (APP SW1, SW3-9, SW14-17, TSL1, ISL1) start 1 Jan 2027 and are tied to CoS issue date before 1 Jan 2027, NOT to application date | rules.txt Implementation, lines 165-218 |
+| 5-year salary: SW 23A.3 rows A-D each need BOTH a general salary (25,000 or 50,271) AND the going rate | rules.txt SW 23A.3 table (checked Dec 15) |
 | Default 10 years continuous (SW 21.1(b), EM 5.3) | section 2 table row 5 |
 | 5 years only at £50,271+ with going rate, or public-service RQF6+ Table 3 job at £25,000 floor | section 1 SW12 rows B-D; section 2 (EM 5.4, 5.5) |
 | Sponsor still approved at decision (SW 23A.1); confirms need for foreseeable future and pay (SW 23A.2) | section 1 SW12; section 3 trap 3 |
@@ -101,7 +103,7 @@ SAM: [warm] Subscribe for more U K guides. This is general information, not lega
 
 ## QA FLAGS
 - Say "explanatory memorandum" once only; "RQF 6" avoided in voice.
-- Check "going rate" line against HTML SW 23A.3 before voicing.
+- DONE Dec 15: going rate line checked vs SW 23A.3 (rules.txt): both salary AND going rate required. Section 3 transition line now says 'Settlement applications' (APP SW10-13 only); do NOT say all Skilled Worker changes wait until 27 Jan (the 1 Jan changes depend on the CoS date).
 - Section 7 title says "two paper tags" but only two are listed: drop to two.
 - No next-video line: grep "next time|next video|coming up|next:" before voicing.
 - Not read by me: playbook and the two youtube skills (token saving); hook/format follow MEMORY rules and prior script.
