@@ -18,7 +18,7 @@ Chapters
 0:45 5 years becomes 10
 1:30 Confirmed vs only announced
 2:10 House of Lords, fast lanes and tips
-4:01 Traps, unknowns, your move
+4:11 Traps, unknowns, your move
 
 Official sources
 - Earned settlement, government response (2 Nov 2026): https://www.gov.uk (search "earned settlement")
