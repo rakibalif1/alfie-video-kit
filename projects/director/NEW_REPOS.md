@@ -31,3 +31,6 @@ All cloned shallow, .git removed, LICENSE kept, files >20 MB, videos, node_modul
 - anything2explainer, video-talkcraft: PolyForm Noncommercial, channel is monetised.
 - remotion-dev/skills: licence unstated, Remotion not used.
 - Other huashu-* and anidoodle/animate repos: not requested/unchecked.
+
+## Study-only clones (Dec 15)
+- anything2explainer, video-talkcraft (PolyForm Noncommercial) and remotion-dev/skills (no licence) were cloned OUTSIDE the repo to /home/user/restricted_study for reading ideas only. Never copy code or assets into the repo or videos; gone when the container resets.
