@@ -1,0 +1,58 @@
+[
+ {
+  "i": 0,
+  "who": "N",
+  "text": "You landed in Britain with a driving licence in your bag. And a clock just started ticking.",
+  "heard": "You landed in Britain with a driving license in your bag, and a clock just started ticking.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "who": "N",
+  "text": "For twelve months, you can drive here. After that, your insurance may not cover you.",
+  "heard": "for 12 months you can drive here.  After that, your insurance may not cover you.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "who": "N",
+  "text": "So which rule is yours? It depends on one thing. Where your licence comes from.",
+  "heard": "So which rule is yours?  It depends on one thing.  Where your license comes from.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "who": "N",
+  "text": "Blue. A licence from the European Union or European Economic Area. You can drive until you turn seventy, if you were under sixty-seven when you became a resident. Swapping it is optional.",
+  "heard": "Blue. A license from the European Union or European Economic Area. You can drive until  you turn 70 if you were under 67 when you became a resident. Swapping it is optional.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "seventy",
+    "70"
+   ],
+   [
+    "sixty seven",
+    "67"
+   ]
+  ]
+ }
+]

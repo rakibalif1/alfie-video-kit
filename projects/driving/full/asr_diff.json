@@ -1,0 +1,558 @@
+[
+ {
+  "i": 0,
+  "who": "N",
+  "text": "You landed in Britain with a driving licence in your bag. And a clock just started ticking.",
+  "heard": "You landed in Britain with a driving license in your bag, and a clock just started ticking.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "who": "N",
+  "text": "For twelve months, you can drive here. After that, your insurance may not cover you.",
+  "heard": "for 12 months you can drive here.  After that, your insurance may not cover you.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "who": "N",
+  "text": "So which rule is yours? It depends on one thing. Where your licence comes from.",
+  "heard": "So which rule is yours?  It depends on one thing.  Where your license comes from.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "who": "N",
+  "text": "Blue. A licence from the European Union or European Economic Area. You can drive until you turn seventy, if you were under sixty-seven when you became a resident. Swapping it is optional.",
+  "heard": "Blue. A license from the European Union or European Economic Area. You can drive until  you turn 70 if you were under 67 when you became a resident. Swapping it is optional.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "seventy",
+    "70"
+   ],
+   [
+    "sixty seven",
+    "67"
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "who": "N",
+  "text": "Green. A designated country. Swap your licence for a British one with no test, if you do it within five years of becoming a resident. Leave it longer, and you take the tests.",
+  "heard": "Green, a designated country.  Swap your license for a British one with no test.  If you do it within five years of becoming a resident,  leave it longer and you took the tests.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "take",
+    "took"
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "who": "N",
+  "text": "Red. Everyone else. India, Pakistan, Bangladesh, Nigeria, the U S A. None of them are designated.",
+  "heard": "Red. Everyone else. India. Pakistan. Bangladesh. Nigeria. The USA. None of them are designated.",
+  "diff": [
+   [
+    "u s a",
+    "usa"
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "who": "N",
+  "text": "It's the country that issued your licence that counts. Not your passport.",
+  "heard": "It's the country that issued your license that counts, not your passport.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "who": "N",
+  "text": "Now the clock. If you're visiting, you can drive small vehicles on your full, valid licence for twelve months.",
+  "heard": "Now the clock. If you're visiting, you can drive small vehicles on your full, valid license  for 12 months.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "who": "N",
+  "text": "Twelve months from when? From the last time you entered Great Britain. Not the first. The last.",
+  "heard": "12 months from when? From the last time you entered Great Britain, not the first, the last.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "who": "N",
+  "text": "Example, for a visitor. You land in March, fly home in June, and land again in September. Your twelve months run from September.",
+  "heard": "Example for a visitor.  You land in March, fly home in June  and land again in September.  Your 12 months run from September.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 14,
+  "who": "N",
+  "text": "Living here with a licence from any other country? Same twelve months. Then you must get a British provisional licence, and pass the theory test and the practical test.",
+  "heard": "Living here with a license from any other country, same 12 months, then you must get  a British provisional license and pass the theory test and the practical test.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "twelve",
+    "12"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 15,
+  "who": "N",
+  "text": "Students are the same. Drive for twelve months on your full valid licence. Then provisional, and both tests.",
+  "heard": "Students are the same, drive for 12 months on your full valid license, then provisional  and both tests.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 16,
+  "who": "N",
+  "text": "Twelve months sounds long. It isn't, once you add the provisional licence, the theory test and the practical test.",
+  "heard": "12 months sounds long, it isn't.  Once you add the provisional license,  the theory test and the practical test.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 17,
+  "who": "N",
+  "text": "After twelve months, driving without the right British licence is driving without a valid licence. Your insurance may not cover you.",
+  "heard": "After 12 months, driving without the right British license is driving without a valid  license.  Your insurance may not cover you.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ],
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 18,
+  "who": "N",
+  "text": "This is where it hurts. After a crash, your insurer may look at your licence. If it isn't valid, you could be on your own.",
+  "heard": "This is where it hurts.  After a crash, your insurer may look at your license.  If it isn't valid, you could be on your own.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 21,
+  "who": "N",
+  "text": "Andorra, Australia, Barbados, Canada, Hong Kong, Japan, New Zealand, Singapore, South Africa, Switzerland, Taiwan, Ukraine, Zimbabwe.",
+  "heard": "Andora, Australia, Barbados, Canada, Hong Kong, Japan, New Zealand, Singapore, South  Africa, Switzerland, Taiwan, Ukraine, Zimbabwe.",
+  "diff": [
+   [
+    "andorra",
+    "andora"
+   ]
+  ]
+ },
+ {
+  "i": 22,
+  "who": "N",
+  "text": "And a few more on gov dot you-kay.",
+  "heard": "and a few more on gov.uk.",
+  "diff": [
+   [
+    "dot you kay",
+    "uk"
+   ]
+  ]
+ },
+ {
+  "i": 24,
+  "who": "N",
+  "text": "Some Desi workers spend years in Dubai first. If that's you, listen closely.",
+  "heard": "Some DZ workers spend years in Dubai first.  If that's you, listen closely.",
+  "diff": [
+   [
+    "desi",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "i": 25,
+  "who": "N",
+  "text": "Did you get a licence in Dubai before you came? If you're inside the five-year window, that licence can be swapped with no test.",
+  "heard": "Did you get a license in Dubai before you came?  If you're inside the five-year window, that license can be swapped with no test.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 26,
+  "who": "N",
+  "text": "One catch. Check the D V L A rules if your licence was itself an exchange.",
+  "heard": "One catch, check the DVLA rules if your license was itself an exchange.",
+  "diff": [
+   [
+    "d v l a",
+    "dvla"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 27,
+  "who": "N",
+  "text": "Notice who's missing. India, Pakistan, Bangladesh, Nigeria, the U S A. Not designated. No swap. Tests.",
+  "heard": "Notice who's missing.  India, Pakistan, Bangladesh, Nigeria, the USA,  not designated, no swap.  Tests.",
+  "diff": [
+   [
+    "u s a",
+    "usa"
+   ]
+  ]
+ },
+ {
+  "i": 29,
+  "who": "N",
+  "text": "Step one. Apply for a provisional licence. You can apply once you've been given permission to live in Great Britain for at least one hundred and eighty-five days. It costs thirty-four pounds online. Forty-three by post.",
+  "heard": "Step one, apply for a provisional license.  You can apply once you've been given permission  to live in Great Britain for at least 185 days.  It costs 34 pounds online.  43 by post.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ],
+   [
+    "one hundred and eighty five",
+    "185"
+   ],
+   [
+    "thirty four",
+    "34"
+   ],
+   [
+    "forty three",
+    "43"
+   ]
+  ]
+ },
+ {
+  "i": 30,
+  "who": "N",
+  "text": "Step two. Pass the theory test. It stays valid for two years.",
+  "heard": "Step 2. Pass the theory test. It stays valid for two years.",
+  "diff": [
+   [
+    "two",
+    "2"
+   ]
+  ]
+ },
+ {
+  "i": 31,
+  "who": "N",
+  "text": "Step three. The practical test. Sixty-two pounds on a weekday. Seventy-five pounds on an evening, weekend or bank holiday. You can take it once you've lived here at least one hundred and eighty-five days.",
+  "heard": "Step three, the practical test.  62 pounds on a weekday,  75 pounds on an evening,  weekend or bank holiday.  You can take it once you've lived here at least 185 days.",
+  "diff": [
+   [
+    "sixty two",
+    "62"
+   ],
+   [
+    "seventy five",
+    "75"
+   ],
+   [
+    "one hundred and eighty five",
+    "185"
+   ]
+  ]
+ },
+ {
+  "i": 32,
+  "who": "N",
+  "text": "Add it up. Thirty-four pounds online, plus sixty-two on a weekday. Ninety-six pounds, before the theory test and any lessons.",
+  "heard": "Add it up. \u00a334 online, plus \u00a362 on a weekday.  \u00a396 before the theory test and any lessons.",
+  "diff": [
+   [
+    "thirty four pounds",
+    "\u00a334"
+   ],
+   [
+    "sixty two",
+    "\u00a362"
+   ],
+   [
+    "ninety six pounds",
+    "\u00a396"
+   ]
+  ]
+ },
+ {
+  "i": 33,
+  "who": "N",
+  "text": "Step four. Book it right. Since this year, there are new rules from D V S A.",
+  "heard": "Step 4. Book it right. Since this year, there are new rules from DVSA.",
+  "diff": [
+   [
+    "four",
+    "4"
+   ],
+   [
+    "d v s a",
+    "dvsa"
+   ]
+  ]
+ },
+ {
+  "i": 34,
+  "who": "N",
+  "text": "Only the learner can book. Nobody can book for you. You can change a booking twice at most. And you can only move a test to the three nearest centres. Book only on gov dot you-kay.",
+  "heard": "Only the learner can book.  Nobody can book for you.  You can change your booking twice at most.  And you can only move a test to the three nearest centres.  Book only on gov.uk.",
+  "diff": [
+   [
+    "a",
+    "your"
+   ],
+   [
+    "dot you kay",
+    "uk"
+   ]
+  ]
+ },
+ {
+  "i": 37,
+  "who": "N",
+  "text": "One. Counting from your first entry. For a visitor, the clock runs from your last.",
+  "heard": "1. Counting from your first entry. For a visitor, the clock runs from your last.",
+  "diff": [
+   [
+    "one",
+    "1"
+   ]
+  ]
+ },
+ {
+  "i": 39,
+  "who": "N",
+  "text": "Three. Missing the five-year window on a designated licence. After that, it's tests.",
+  "heard": "3. Missing the 5-year window on a designated license.  After that, it's tests.",
+  "diff": [
+   [
+    "three",
+    "3"
+   ],
+   [
+    "five",
+    "5"
+   ],
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 40,
+  "who": "N",
+  "text": "Four. Letting someone else book your test. Only the learner can book.",
+  "heard": "4. Letting someone else book your test. Only the learner can book.",
+  "diff": [
+   [
+    "four",
+    "4"
+   ]
+  ]
+ },
+ {
+  "i": 41,
+  "who": "N",
+  "text": "Today, do three things. Find your colour on gov dot you-kay. Write down the date you last entered Great Britain. And put the twelve-month date in your phone.",
+  "heard": "Today, do three things.  Find your colour on gov.uk.  Write down the date you last entered Great Britain  and put the 12 month date in your phone.",
+  "diff": [
+   [
+    "dot you kay",
+    "uk"
+   ],
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 42,
+  "who": "N",
+  "text": "Twelve months. One clock. Know your colour, and you know your move.",
+  "heard": "12 months, 1 o'clock.  Know your colour and you know your move.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ],
+   [
+    "one",
+    "1 o"
+   ]
+  ]
+ },
+ {
+  "i": 43,
+  "who": "N",
+  "text": "Quick recap. Blue, European Union or European Economic Area: drive until seventy, swap if you like.",
+  "heard": "Quick recap.  Blue, European Union or European Economic Area.  Drive until 70.  Swap if you like.",
+  "diff": [
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ {
+  "i": 45,
+  "who": "N",
+  "text": "Red, everyone else: twelve months, then provisional, theory, practical.",
+  "heard": "read, everyone else, 12 months, then provisional, theory, practical.",
+  "diff": [
+   [
+    "red",
+    "read"
+   ],
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 46,
+  "who": "N",
+  "text": "For visitors, the clock runs from your last entry. And after twelve months, your insurance may not cover you.",
+  "heard": "For visitors, the clock runs from your last entry, and after 12 months, your insurance  may not cover you.",
+  "diff": [
+   [
+    "twelve",
+    "12"
+   ]
+  ]
+ },
+ {
+  "i": 47,
+  "who": "N",
+  "text": "Always check gov dot you-kay for your own case. This is general information, not legal advice.",
+  "heard": "Always check gov.uk for your own case.  This is general information,  quantitative, not legal advice.",
+  "diff": [
+   [
+    "dot you kay",
+    "uk"
+   ],
+   [
+    "",
+    "quantitative"
+   ]
+  ]
+ },
+ {
+  "i": 48,
+  "who": "N",
+  "text": "Subscribe to Desi Thinkers you-kay for more guides like this.",
+  "heard": "Subscribe to Deasy Thinkers, UK for more guides like this.",
+  "diff": [
+   [
+    "desi",
+    "deasy"
+   ],
+   [
+    "you kay",
+    "uk"
+   ]
+  ]
+ }
+]
