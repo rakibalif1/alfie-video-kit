@@ -20,3 +20,6 @@ Any new chat reads MEMORY.md, so this rule is always on. Owner can also start wi
 
 ## Style library step (owner rule Dec 13 2026)
 In step 2 (the plan), always search the C++ 3D Styles library (github.com/petergpt/cpp-3d-styles, MIT, 630 looks): skill `code-to-video-cpp`, vendored in vendor/cpp-3d-styles (recipes + index, no preview clips). Run `python3 scripts/styles.py find "<look>"` from the skill folder, `show <id>`, `sample <id> ./ref.mp4` for motion. Pick a style only if it fits the topic; say why in the plan. Also check the other installed skills (kinetic-typography, chart-animation, earshot, video-qa, depth-parallax, rembg). Ignore the repo's "GPT reviewer" step: our review = video-qa + watch + dense sheets.
+
+## Thumbnails (owner ask Dec 15 2026)
+After the full video, make 3 punchy click-bait thumbnails (true, question-style) with the recipe in projects/driving/thumbs/README.md (html + playwright, brand palette) and put them in the upload pack.
