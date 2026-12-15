@@ -25,4 +25,5 @@ ln -sfn "$V/claude-drawing-skill" "$SK/claude-drawing-skill"
 for n in hyperframes-video-beats style-library motion-showreel video-storytelling short-form-video; do ln -sfn "$V/herk-edit-kit/.claude/skills/$n" "$SK/$n"; done
 (cd "$ROOT/projects/vid3/libs" && [ -d node_modules/d3-geo ] || npm install --silent --no-audit --no-fund) 2>/dev/null || echo "vid3 libs install failed; continuing"
 bash "$ROOT/projects/vid3/bootstrap.sh" || echo "vid3 bootstrap failed; continuing"
+bash "$ROOT/tools/study_clones.sh" || true
 echo "alfie-video-kit ready (use: $ROOT/make.sh <episode-folder>)"

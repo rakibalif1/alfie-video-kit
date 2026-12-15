@@ -48,14 +48,21 @@ SAM: [firm] And it is one-off. Miss the window, or be refused on an application 
 ALFIE: [quiet] One chance.
 SAM: [kind] One chance. That is why you diary it.
 
-## 6. SHORTAGE LISTS CHANGE (3:50-4:25)
-VISUAL: Photos: electrician, plumber, bricklayer at work, a data analyst at a laptop. Stamp "OLD LIST CLOSED 1 JAN 2027". Card "NEW TEMPORARY SHORTAGE LIST: 27 JOBS".
-SAM: [clear] One more change. On the first of January, twenty twenty-seven, the Immigration Salary List is deleted. A new Temporary Shortage List starts, with twenty-seven occupations, like electricians, plumbers and data analysts.
-ALFIE: [curious] So I can use the old list?
-SAM: [careful] No. The old list only protects people already in those jobs. And the new list only counts if your sponsor issues the certificate of sponsorship by the thirty-first of July, twenty twenty-eight.
+## 6. THE NEW SHORTAGE LIST: WHICH JOBS (3:50-4:50)
+VISUAL: Photo montage matched to each job named: electrician at a fuse box, plumber under a sink, bricklayer on a wall, welder with sparks, roofer, painter and decorator, carpenter, plasterer, data analyst at a laptop, ship's officer on a bridge. Stamp "OLD LIST CLOSED 1 JAN 2027". Card "NEW TEMPORARY SHORTAGE LIST: 28 JOB GROUPS · UNTIL 31 JULY 2028". Last card: sponsor + calendar "CoS by 31 JULY 2028".
+SAM: [clear] One more change. On the first of January, twenty twenty-seven, the old Immigration Salary List is deleted. In its place comes a Temporary Shortage List.
+ALFIE: [curious] What is a shortage list, Sam?
+SAM: [clear] A list of jobs the Home Office is short of. For these jobs, a lower skills level can be accepted for a Skilled Worker visa. Most jobs on it are trades and technicians, not office jobs.
+SAM: [clear] Twenty-eight job groups. Trades: electricians, plumbers, bricklayers, carpenters and joiners, roofers, plasterers, painters and decorators, welders, pipe fitters and floorers.
+SAM: [clear] Technicians: electrical, engineering, building and civil engineering, and C A D and architectural technicians. Also data analysts, database administrators, telecoms installers and ship officers.
+ALFIE: [wide-eyed] Data analysts. That one could be me.
+SAM: [careful] Maybe. Two limits. The list only counts if your sponsor issues your certificate of sponsorship by the thirty-first of July, twenty twenty-eight. And some groups, like electrical trades and building trades, only cover certain jobs, such as overhead line workers.
+ALFIE: [thinking] And what about the old list?
+SAM: [careful] The old list no longer opens new doors. It only protects people already in those jobs, who are extending with the same sort of job.
+SAM: [kind] Always check the exact job code on gov dot you-kay. A job title on a list is not the same as a visa.
 
 ## 7. WHAT IS STILL ANNOUNCED, NOT FINAL (4:25-4:45)
-VISUAL: Orange tape "ANNOUNCED" vs green tape "IN THE RULES". Five paper tags drop: "how student time counts", "the rest of the ten-year system".
+VISUAL: Orange tape "ANNOUNCED" vs green tape "IN THE RULES". Two paper tags drop: "how student time counts", "the rest of the ten-year system".
 SAM: [honest] Two things are not answered here. H C seven nine one does not say how student or Graduate time counts towards the ten years. And the government says more rule changes for settlement come later in twenty twenty-seven. Guidance on gov dot you-kay may lag behind.
 ALFIE: [calm] So: not everything is decided yet.
 
@@ -85,7 +92,7 @@ SAM: [warm] Subscribe for more U K guides. This is general information, not lega
 | Sponsor still approved at decision (SW 23A.1); confirms need for foreseeable future and pay (SW 23A.2) | section 1 SW12; section 3 trap 3 |
 | 28 days (SW 19.2(e)(ii)(1)); applies even if overstay disregarded (SW 19.2(f)); permission-held alternatives (2) and (3) | section 1 SW10; section 3 trap 1 |
 | One-off: miss window or refused on/after 27 Jan 2027 = no second 5-year application | section 1 SW10; section 3 trap 2 |
-| ISL deleted 1 Jan 2027; Temporary Shortage List 27 occupations; CoS by 31 July 2028 | section 1 Sponsors (ISL1, TSL1); section 3 trap 6 |
+| ISL deleted 1 Jan 2027; Temporary Shortage List 28 occupation groups (Appendix TSL1, counted from rules text; list verified Dec 15); CoS by 31 July 2028 | section 1 Sponsors (ISL1, TSL1); section 3 trap 6 |
 | Old list only for people already in those jobs (SW 11.1) | section 2 table last row |
 | HC 791 silent on how student/Graduate time counts; more rules phased in 2027 (EM 5.14); guidance lags (EM 8.2) | section 2 row 1; section 4; header |
 | Tips (evidence folder, sponsor check, diary, regulated adviser) | practical advice from traps 1,3,4; no claims |
@@ -95,6 +102,6 @@ SAM: [warm] Subscribe for more U K guides. This is general information, not lega
 ## QA FLAGS
 - Say "explanatory memorandum" once only; "RQF 6" avoided in voice.
 - Check "going rate" line against HTML SW 23A.3 before voicing.
-- Section 7 title says "five paper tags" but only two are listed: drop to two.
+- Section 7 title says "two paper tags" but only two are listed: drop to two.
 - No next-video line: grep "next time|next video|coming up|next:" before voicing.
 - Not read by me: playbook and the two youtube skills (token saving); hook/format follow MEMORY rules and prior script.
