@@ -268,3 +268,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Every video = storytelling (narration over imagery, a mini story/scenario) mixed with occasional Sam/Alfie conversations. Never only dialogue.
 - Visual quality benchmark = Crunchyroll/Netflix manga anime (bar only, no copying); score every test with the 12-point checklist (projects/director/study_restricted_and_benchmark_dec15.md); realistic target 14-17/24.
 - Director mode: take only the best bits from ALL vendored skills; show the owner several 10 s clips (settlement/clips10: recipes A painted-collage, B ink-storybook, C 3D-world, D collage+finish) and let the owner pick.
+
+## RULES VIDEO DONE (Dec 16 2026)
+- "What You Would Face After Your Studies" (4:54, A2 look: painted collage + ink puppets + anime_finish, Chatterbox, check.py youtube 12/12, -14.4 LUFS) + 83-cue SRT + 3 Shorts + 3 thumbs + pack sent. Files /home/user/settlement/rules_full/UPLOAD_PACK; code projects/settlement/rules_full_code; stitch: rules_full/stitch.py. Weak: no music bed, bare 0.3 s pages between some cards, non-UK stock photos, GONE used twice, voice/motion unheard. Thumbnail A pill says AFTER YEAR 5 (fixed: not "visa ends").
