@@ -51,7 +51,7 @@ const html = HEAD(D, css) + `
    <div class="big" id="b18" style="left:600px;top:225px;font-size:130px;color:#F4EDE1">18 MONTHS</div>
    ${bar('bar4', 620, 430)}<div class="mlab" id="ml4" style="left:622px;top:488px;color:#D1495B">6 MONTHS GONE</div></div>
  <div class="shot" id="sh5">${stage('B', fig('ba', 'alif', 140, 150, .75, false), fig('bs', 'sam', 885, 150, .75, true))}
-   <div class="tag sf" id="tQ" style="left:640px;top:70px;font-size:54px;transform:rotate(3deg)">6 MONTHS</div><div class="tag red" id="tQ2" style="left:640px;top:150px;font-size:54px;transform:rotate(-2deg)">FOR 1 DAY?</div></div>
+   <div class="tag sf" id="tQ" style="left:380px;top:50px;font-size:54px;transform:rotate(3deg)">6 MONTHS</div><div class="tag red" id="tQ2" style="left:380px;top:130px;font-size:54px;transform:rotate(-2deg)">FOR 1 DAY?</div></div>
  <div class="shot" id="sh6">${stage('C', fig('ca', 'alif', 140, 150, .75, false), fig('cs', 'sam', 885, 150, .75, true))}
    <div class="tag teal" id="tOne" style="left:150px;top:110px;font-size:54px;transform:rotate(-3deg)">YES, 1 DAY</div></div>
  <div class="shot" id="sh7"><div class="ph"><img src="assets/fw_col.jpg" style="transform:scale(1.2) translateX(8%)"/></div><div class="ov" style="background:rgba(20,33,61,.62)"></div><div class="dots"></div>
