@@ -6,7 +6,7 @@ HONEST ANGLE: we urge people to apply EARLY IF ELIGIBLE. We do NOT say everybody
 ---
 ## 1. HOOK (0:00-0:25)
 VISUAL: New Year fireworks photo + wall calendar 31 Dec / 1 Jan; two paper tags "APPLY 31 DEC: 2 YEARS" and "APPLY 1 JAN: 18 MONTHS". Alfie and Sam puppets.
-SAM: [serious] One day. Same degree. Same you. Apply on the thirty-first of December, and your Graduate visa lasts two years. Apply one day later, and it lasts eighteen months.
+SAM: [serious] Six months of your life in the U K can disappear on the first of January. Same degree. Same you. Apply on the thirty-first of December, and your Graduate visa lasts two years. Apply one day later, and it lasts eighteen months.
 ALFIE: [surprised] Six months, for one day?
 SAM: [calm] For one day, Alfie. And there is a catch, and a twist. Stay with me.
 
