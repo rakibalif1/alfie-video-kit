@@ -271,3 +271,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## RULES VIDEO DONE (Dec 16 2026)
 - "What You Would Face After Your Studies" (4:54, A2 look: painted collage + ink puppets + anime_finish, Chatterbox, check.py youtube 12/12, -14.4 LUFS) + 83-cue SRT + 3 Shorts + 3 thumbs + pack sent. Files /home/user/settlement/rules_full/UPLOAD_PACK; code projects/settlement/rules_full_code; stitch: rules_full/stitch.py. Weak: no music bed, bare 0.3 s pages between some cards, non-UK stock photos, GONE used twice, voice/motion unheard. Thumbnail A pill says AFTER YEAR 5 (fixed: not "visa ends").
+
+## VIDEO D COLLAGE REMAKE UPLOADED (Dec 17 2026)
+- Owner uploaded "UK Student & Work Visa Explained Simply (4 Paths, 2026)" (5:18, v2 with camera re-framed so text is not cropped; tools projects/videoE/qa/clip_audit.js + solve.js). Thumbnails: 3 pack options + 4 clickbait (projects/videoE/thumbs). Known leftovers: WITHDRAWN stamp wider than screen (3:28), "YES" touches right edge (3:52), no Shorts made.
