@@ -114,7 +114,7 @@ tl.fromTo('#Bfar',{x:0},{x:-14,duration:tShot6-tShot5,ease:'none'},tShot5);tl.fr
 document.querySelectorAll('.win.wB').forEach((e,i)=>tl.set(e,{opacity:.35+H(i,2)*.65},tShot5));
 tl.fromTo('#ba',{opacity:0,x:-60},{opacity:1,x:0,duration:.25,ease:E},tShot5-.02);tl.fromTo('#bs',{opacity:0,x:60},{opacity:1,x:0,duration:.25,ease:E},tShot5);
 idle('#ba',0,tShot5,tShot6);idle('#bs',1,tShot5,tShot6);flap('#ba','S',tShot5,tShot6);face('#ba','S',tShot5+.05);face('#bs','N',tShot5);
-tl.fromTo('#stB',{scale:1,transformOrigin:'250px 330px'},{scale:1.5,duration:.7,ease:'power2.inOut'},tShot5);tl.to('#stB',{scale:1.6,duration:tShot6-tShot5-.7,ease:'none'},tShot5+.7);
+tl.fromTo('#stB',{scale:1,y:0,transformOrigin:'250px 330px'},{scale:1.12,y:-60,duration:.7,ease:'power2.inOut'},tShot5);tl.to('#stB',{scale:1.18,y:-70,duration:tShot6-tShot5-.7,ease:'none'},tShot5+.7);
 tl.fromTo('#tQ',{opacity:0,y:-40},{opacity:1,y:0,duration:.2,ease:E},${w(1,0)}+.1);tl.fromTo('#tQ2',{opacity:0,y:-40},{opacity:1,y:0,duration:.2,ease:E},${w(1,2)});
 tl.set('#tQ,#tQ2',{x:360},0);
 pivot('#ba','.arL',130,${w(1,2)},.4);pivot('#ba','.arL',0,${w(1,4)}+.2,.3);face('#ba','C',${w(1,4)}+.35);
@@ -124,7 +124,7 @@ tl.fromTo('#Cfar',{x:0},{x:-14,duration:tShot7-tShot6,ease:'none'},tShot6);tl.fr
 document.querySelectorAll('.win.wC').forEach((e,i)=>tl.set(e,{opacity:.35+H(i,3)*.65},tShot6));
 tl.fromTo('#ca',{opacity:0},{opacity:1,duration:.1},tShot6-.02);tl.fromTo('#cs',{opacity:0},{opacity:1,duration:.1},tShot6);
 idle('#ca',0,tShot6,tShot7);idle('#cs',1,tShot6,tShot7);flap('#cs','A',tShot6,tShot7);face('#ca','N',tShot6);face('#cs','N',tShot6);
-tl.set('#stC',{transformOrigin:'1000px 330px'},tShot6);tl.fromTo('#stC',{scale:1.2},{scale:1.65,duration:tShot7-tShot6,ease:'power1.inOut'},tShot6);
+tl.set('#stC',{transformOrigin:'1000px 330px'},tShot6);tl.fromTo('#stC',{scale:1.1,y:-60},{scale:1.2,y:-70,duration:tShot7-tShot6,ease:'power1.inOut'},tShot6);
 tl.fromTo('#tOne',{opacity:0,x:-50},{opacity:1,x:0,duration:.2,ease:E},${w(2,1)});tl.set('#tOne',{x:0},0);
 pivot('#cs','.arR',-60,${w(2,0)}+.2,.3);tiltH('#cs',-4,${w(2,3)},.3);
 // SHOT 7: catch + twist on fireworks
