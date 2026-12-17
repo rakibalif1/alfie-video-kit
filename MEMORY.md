@@ -274,3 +274,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## VIDEO D COLLAGE REMAKE UPLOADED (Dec 17 2026)
 - Owner uploaded "UK Student & Work Visa Explained Simply (4 Paths, 2026)" (5:18, v2 with camera re-framed so text is not cropped; tools projects/videoE/qa/clip_audit.js + solve.js). Thumbnails: 3 pack options + 4 clickbait (projects/videoE/thumbs). Known leftovers: WITHDRAWN stamp wider than screen (3:28), "YES" touches right edge (3:52), no Shorts made.
+
+## OWNER RULE (Dec 17 2026): DIRECTOR FIXES ITS OWN WEAKNESSES, DELIVERS ONE FINAL MASTER
+- The owner uploaded the rules video BEFORE I fixed the weak spots I had listed (no music bed, bare 0.3 s pages, non-UK photos, GONE twice). Never again: after the first full render, do a director QA pass on the whole video (dense sheets, audio, ASR), list every weakness, FIX THEM YOURSELF, re-render, re-check, and only then deliver ONE final MASTER copy (name it ..._MASTER.mp4) plus the pack. Do not send a draft and a list of excuses; do not ask permission to fix.
+- Always include a quiet background music bed (26-30 dB under the voice, light duck; free/CC0 or synthesised) in every video's master.
+- Pre-send checklist: music present, no bare/empty pages (>0.15 s), no repeated impact stamp, photos literal and (for UK topics) UK-looking where possible, captions readable, loudness -14, SRT, thumbs, Shorts, pack. Fix, then deliver.
