@@ -1,0 +1,701 @@
+{
+ "location": "kitchen",
+ "tod": "day",
+ "crowd": "normal",
+ "gags": [
+  "kettle",
+  "toaster",
+  "cat_awake"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "rest": "hip",
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 7
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 7,
+      "text": "practised"
+     },
+     "x": 400
+    },
+    {
+     "at": {
+      "line": 10,
+      "text": "enough"
+     },
+     "x": 300
+    },
+    {
+     "at": {
+      "line": 13,
+      "text": "Twenty-eight"
+     },
+     "x": 260
+    },
+    {
+     "at": {
+      "line": 15,
+      "text": "Look"
+     },
+     "x": 390
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 600,
+   "flip": true,
+   "moves": [
+    {
+     "at": {
+      "line": 11,
+      "text": "passport"
+     },
+     "x": 560
+    },
+    {
+     "at": {
+      "line": 14,
+      "text": "TB"
+     },
+     "x": 580
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 6.0,
+   "look": "student_c"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 12.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 18.0,
+   "look": 31
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 14,
+   "x": 900,
+   "held": "phone"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 7
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "practised"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 8
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 9
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "certificate"
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 10
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 11
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 12
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "twenty-eight"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 13
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 14
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "GOV.UK"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 15
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Look"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push",
+   "punch": true
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 7,
+    "text": "Sam"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "smile"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 7,
+    "text": "tomorrow"
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "later"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.3
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "paperwork"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "CAS"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "CAS"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.4
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "certificate"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "enough"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "gesture": "shrug",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "passport"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "helps"
+   },
+   "who": "alif",
+   "expr": "sly",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "more"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "bank"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "Students"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "Twenty-eight"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "noodles"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "noodles"
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "TB"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "Check"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Paper"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "gesture": "big",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Look"
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "paperwork"
+   },
+   "who": "alif",
+   "held": "folder"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "passport"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "passport",
+    "offset": 0.8
+   },
+   "who": "sam",
+   "held": "form"
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "bank"
+   },
+   "who": "sam",
+   "held": "phone"
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Paper"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "Smile"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 10,
+    "text": "enough"
+   },
+   "who": "alif",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "more"
+   },
+   "who": "sam",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "Twenty-eight",
+    "offset": 0.3
+   },
+   "who": "sam",
+   "gesture": "headhold"
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Patience"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "Students"
+   },
+   "who": "sam",
+   "gesture": "point"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 7
+   },
+   "type": "tag",
+   "x": 880,
+   "y": 40,
+   "text": "Stage 1 of 7",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 7
+   },
+   "type": "number",
+   "x": 290,
+   "y": 70,
+   "size": 42,
+   "from": 0,
+   "to": 212,
+   "comma": false,
+   "label": "refreshes",
+   "count": 2.2,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 8,
+    "text": "Stage"
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "Stage 1: Paperwork first",
+   "w": 340,
+   "until": {
+    "line": 9,
+    "text": "For"
+   }
+  },
+  {
+   "at": {
+    "line": 9,
+    "text": "study"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 135,
+   "size": 17,
+   "w": 300,
+   "items": [
+    {
+     "text": "Study = CAS",
+     "mark": "tick",
+     "at": {
+      "line": 9,
+      "text": "CAS"
+     }
+    },
+    {
+     "text": "Work = certificate",
+     "mark": "tick",
+     "at": {
+      "line": 9,
+      "text": "certificate"
+     }
+    }
+   ],
+   "until": {
+    "line": 10
+   }
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "passport"
+   },
+   "type": "photo",
+   "src": "passport_uk",
+   "credit": "Paulwidnes1, CC BY-SA 4.0",
+   "x": 850,
+   "y": 170,
+   "w": 220,
+   "rot": -3,
+   "until": {
+    "line": 12,
+    "text": "Students",
+    "offset": 0.8
+   }
+  },
+  {
+   "at": {
+    "line": 12,
+    "text": "Students"
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "28 DAYS IN A ROW",
+   "sub": "Money in the bank",
+   "w": 320,
+   "until": {
+    "line": 13
+   }
+  },
+  {
+   "at": {
+    "line": 13,
+    "text": "noodles"
+   },
+   "type": "note",
+   "x": 800,
+   "y": 135,
+   "text": "balance: noodles",
+   "until": {
+    "line": 14
+   }
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "TB"
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "TB test?",
+   "sub": "Check the list on GOV.UK",
+   "w": 320,
+   "until": {
+    "line": 15
+   }
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Paper"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 135,
+   "size": 18,
+   "w": 240,
+   "items": [
+    {
+     "text": "Paper",
+     "mark": "tick",
+     "at": {
+      "line": 15,
+      "text": "Paper"
+     }
+    },
+    {
+     "text": "Passport",
+     "mark": "tick",
+     "at": {
+      "line": 15,
+      "text": "Passport"
+     }
+    },
+    {
+     "text": "Patience",
+     "mark": "tick",
+     "at": {
+      "line": 15,
+      "text": "Patience"
+     }
+    }
+   ],
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 11,
+    "text": "passport"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 560,
+   "y": 300,
+   "x2": 300,
+   "y2": 300,
+   "dur": 0.7
+  }
+ ],
+ "pace": "fast"
+}

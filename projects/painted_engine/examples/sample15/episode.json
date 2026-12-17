@@ -1,0 +1,13 @@
+{
+ "title": "sample15",
+ "narrator": "N",
+ "month": "December 2026",
+ "badge": false,
+ "voices": {"N": ["bf_isabella", 1.0, "en-gb"], "A": ["bm_lewis", 1.05, "en-gb"], "S": ["am_puck", 1.1, "en-us"]},
+ "speakers": {"N": {"name": "NARRATOR"}, "A": {"key": "alif", "name": "ALIF"}, "S": {"key": "sam", "name": "SAM"}},
+ "lines": [
+  {"who": "N", "emotion": "story", "text": "Council tax. Sam just opened a letter, and he is panicking.", "scene": "s1", "pause": 0.1},
+  {"who": "S", "emotion": "worried", "text": "Alif! The council wants nine hundred pounds!", "say": "Aleef! The council wants nine hundred pounds!", "scene": "s1"},
+  {"who": "A", "emotion": "calm", "text": "Relax, Sam. Full-time students are usually exempt. Ask your university for a council tax letter.", "scene": "s1", "pause": 0.6}
+ ]
+}

@@ -1,0 +1,4 @@
+All textures in this folder are CC0 1.0 (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/
+ambientcg/ : from https://ambientcg.com (licence page https://docs.ambientcg.com/license/) - 1K JPG PBR sets
+polyhaven/ : from https://polyhaven.com (https://polyhaven.com/license) - 1K diffuse/normal/roughness JPG
+No attribution required.

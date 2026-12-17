@@ -1,0 +1,308 @@
+{
+ "location": "supermarket",
+ "tod": "day",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 650
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 8
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 16
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 24
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 32
+  }
+ ],
+ "gags": [
+  "plant",
+  "clock"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 25
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 26
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 27
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 28
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 30
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 32
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 25
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 26
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "Leaving"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 27
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.5
+  },
+  {
+   "at": {
+    "line": 28
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "Third"
+   },
+   "who": "sam",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
+  },
+  {
+   "at": {
+    "line": 30
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "worst"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 31
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 32
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "evidence"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 25
+   },
+   "type": "list",
+   "x": 720,
+   "y": 200,
+   "title": "Five things",
+   "items": [
+    {
+     "text": "Stay in the UK",
+     "mark": "tick",
+     "at": {
+      "line": 26,
+      "text": "First"
+     }
+    },
+    {
+     "text": "Keep working",
+     "mark": "tick",
+     "at": {
+      "line": 27,
+      "text": "Second"
+     }
+    },
+    {
+     "text": "Ask for copies",
+     "mark": "tick",
+     "at": {
+      "line": 28,
+      "text": "Third"
+     }
+    },
+    {
+     "text": "Collect evidence",
+     "mark": "tick",
+     "at": {
+      "line": 29,
+      "text": "Fourth"
+     }
+    },
+    {
+     "text": "Plan for the worst",
+     "mark": "tick",
+     "at": {
+      "line": 30,
+      "text": "fifth"
+     }
+    }
+   ],
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "fourteen"
+   },
+   "type": "number",
+   "x": 260,
+   "y": 120,
+   "from": 0,
+   "to": 14,
+   "suffix": " days",
+   "label": "Administrative review",
+   "until": {
+    "line": 31
+   }
+  },
+  {
+   "at": {
+    "line": 32,
+    "text": "not"
+   },
+   "type": "card",
+   "x": 260,
+   "y": 120,
+   "w": 320,
+   "text": "Review is not appeal",
+   "sub": "Checks caseworker mistakes",
+   "until": "end"
+  }
+ ]
+}

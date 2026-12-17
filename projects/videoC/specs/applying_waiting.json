@@ -1,0 +1,346 @@
+{
+ "location": "kitchen",
+ "tod": "day",
+ "crowd": "normal",
+ "gags": [
+  "kettle",
+  "toaster",
+  "cat"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 8.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 16.0,
+   "look": 27
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 24.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 32.0,
+   "look": 33
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 14
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "paid"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 15
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 16
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "exceptionally"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 17
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 18
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "real"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 14,
+    "text": "applied"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "paid"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "three"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "Three"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 15,
+    "text": "eight"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 15,
+    "offset": 0.8
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "email"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "exceptionally"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "no new date"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "date"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 17,
+    "offset": 0.6
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "No date"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "waiting"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 18,
+    "offset": 2.6
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.6
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 14
+   },
+   "type": "card",
+   "x": 700,
+   "y": 85,
+   "w": 300,
+   "text": "APPLY IN THE UK",
+   "sub": "Fee and biometrics",
+   "until": {
+    "line": 15
+   }
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "biometrics"
+   },
+   "type": "card",
+   "x": 780,
+   "y": 150,
+   "w": 280,
+   "text": "BIOMETRICS",
+   "sub": "Fingerprints and photo",
+   "until": {
+    "line": 15
+   }
+  },
+  {
+   "at": {
+    "line": 14,
+    "text": "three"
+   },
+   "type": "card",
+   "x": 740,
+   "y": 85,
+   "w": 330,
+   "text": "ABOUT 3 WEEKS",
+   "sub": "Official target",
+   "until": {
+    "line": 16
+   }
+  },
+  {
+   "at": {
+    "line": 15
+   },
+   "type": "number",
+   "x": 760,
+   "y": 130,
+   "prefix": "Week ",
+   "from": 0,
+   "to": 8,
+   "label": "passed",
+   "until": {
+    "line": 16
+   }
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "email"
+   },
+   "type": "letter",
+   "x": 760,
+   "y": 160,
+   "head": "EMAIL",
+   "lines": [
+    "\"exceptionally complex issues\""
+   ],
+   "sub": "No new date",
+   "until": {
+    "line": 17
+   }
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "date"
+   },
+   "type": "card",
+   "x": 720,
+   "y": 90,
+   "w": 300,
+   "text": "NO DATE",
+   "sub": "The real waiting began",
+   "until": "end"
+  }
+ ]
+}

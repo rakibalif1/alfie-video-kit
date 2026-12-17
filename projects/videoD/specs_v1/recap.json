@@ -1,0 +1,617 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "clipboard",
+   "moves": [
+    {
+     "at": {
+      "line": 58,
+      "text": "Long"
+     },
+     "x": 260
+    },
+    {
+     "at": {
+      "line": 59,
+      "text": "Personal"
+     },
+     "x": 440
+    },
+    {
+     "at": {
+      "line": 61,
+      "text": "subscribe"
+     },
+     "x": 560
+    },
+    {
+     "at": {
+      "line": 63,
+      "text": "Thanks"
+     },
+     "x": 600
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 620,
+   "held": "mug",
+   "enter": {
+    "from": "right",
+    "at": 0
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 60,
+      "text": "stop"
+     },
+     "x": 740
+    },
+    {
+     "at": {
+      "line": 62,
+      "text": "regulated"
+     },
+     "x": 780
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 19
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 10
+  },
+  {
+   "kind": "cyclist",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 24
+  },
+  {
+   "kind": "sitter",
+   "look": "student_a",
+   "x": 130,
+   "lane": "far"
+  }
+ ],
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 57
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Paperwork"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 58
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "eVisa"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 59
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 60
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "stop"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 61
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "UK"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 62
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "regulated"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 63
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "noodles"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Quick"
+   },
+   "punch": 0.16,
+   "on": "alif",
+   "shot": "medium"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "regulated"
+   },
+   "punch": 0.2,
+   "on": "alif",
+   "shot": "medium"
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "noodles"
+   },
+   "punch": 0.2,
+   "on": "alif",
+   "shot": "medium"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 57
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "recap"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Time"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "Wait"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "Long"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 59
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "Personal"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 60
+   },
+   "who": "alif",
+   "expr": "sly",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "stop"
+   },
+   "who": "alif",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "subscribe"
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "subscribe"
+   },
+   "who": "alif",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "GOV.UK"
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "adviser"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 63
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "noodles"
+   },
+   "who": "alif",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "Please"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "Please"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "stop"
+   },
+   "who": "alif",
+   "held": "clipboard"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "subscribe"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "Now"
+   },
+   "who": "sam",
+   "held": "cup"
+  },
+  {
+   "at": {
+    "line": 58,
+    "text": "happen"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "Fourteen"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "Please"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "guides"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "legal"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 63,
+    "text": "noodles"
+   },
+   "who": "sam",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 57
+   },
+   "type": "tag",
+   "text": "All 7 stages",
+   "x": 860,
+   "y": 40,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 59,
+    "text": "Fourteen"
+   },
+   "type": "number",
+   "prefix": "Refreshes: ",
+   "from": 9999,
+   "to": 14000,
+   "comma": true,
+   "x": 520,
+   "y": 100,
+   "until": {
+    "line": 60
+   },
+   "size": 60
+  },
+  {
+   "at": {
+    "line": 57,
+    "text": "Quick"
+   },
+   "type": "strip",
+   "style": "flow",
+   "x": 572,
+   "y": 82,
+   "until": {
+    "line": 59
+   },
+   "items": [
+    {
+     "text": "Paperwork",
+     "at": {
+      "line": 57,
+      "text": "Paperwork"
+     }
+    },
+    {
+     "text": "Time it",
+     "at": {
+      "line": 57,
+      "text": "Time"
+     }
+    },
+    {
+     "text": "Apply",
+     "at": {
+      "line": 57,
+      "text": "Apply"
+     }
+    },
+    {
+     "text": "Prove it",
+     "at": {
+      "line": 57,
+      "text": "Prove"
+     }
+    },
+    {
+     "text": "Wait",
+     "at": {
+      "line": 58,
+      "text": "Wait"
+     }
+    },
+    {
+     "text": "Long wait",
+     "at": {
+      "line": 58,
+      "text": "Long"
+     }
+    },
+    {
+     "text": "Decision",
+     "at": {
+      "line": 58,
+      "text": "eVisa"
+     }
+    }
+   ],
+   "size": 12,
+   "bw": 72,
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 61,
+    "text": "subscribe"
+   },
+   "type": "banner",
+   "text": "Subscribe for more guides",
+   "x": 480,
+   "y": 80,
+   "until": {
+    "line": 62
+   }
+  },
+  {
+   "at": {
+    "line": 62,
+    "text": "general"
+   },
+   "type": "card",
+   "text": "General information, not legal advice",
+   "x": 480,
+   "y": 90,
+   "w": 420,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 60,
+    "text": "Please"
+   },
+   "type": "throw",
+   "item": "clipboard",
+   "x": 440,
+   "y": 290,
+   "x2": 740,
+   "y2": 290,
+   "dur": 0.6,
+   "arc": 120
+  }
+ ],
+ "pace": "fast"
+}

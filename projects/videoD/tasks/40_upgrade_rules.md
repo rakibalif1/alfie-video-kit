@@ -1,0 +1,13 @@
+# Upgrade pass (owner chose "option 1"). Goal: readable on a PHONE, less clutter, grabbier.
+Specs: /home/user/videoD/specs/<scene>.json (backup of the old version in specs_v1/). Engine schema: /home/user/alfie-video-kit/projects/lineart_engine/README.md lines 40-100.
+CAST KEYS SWAPPED: on-screen SAM (calm, glasses, dark coat) = key "alif"; on-screen ALIF (student, beige coat) = key "sam".
+Timing anchors {line,text}: lines/words in /home/user/videoD/audio/lines.json (voice is final; do not change text).
+Rules for every scene:
+1. CAMERA: characters must be big. Use "medium" as the floor, plus many "single" / "ots" / "close" on whoever speaks or reacts (close on punchlines and reactions). "wide" only for max 1.5 s when a scene starts (hook: no wide at all). A new shot every 2-4 s. Keep existing freezes/whips/punches. qa_lint rule E2 (opening shot must be wide) may fire for the hook: tell me in the report instead of forcing a wide.
+2. ONE CARD AT A TIME: at most one card/letter/list/doc/note/banner/photo on screen at any moment. Give each an "until" so it leaves before the next appears. Delete cards that only repeat the spoken words; keep the ones that add info (lists, stage takeaways, photos, the decision letter, the 4 freeze captions). Target: about half the current number of cards.
+3. COUNTERS/TAGS: keep the stage tag. Keep refresh counters only in hook, the_wait and recap. "badge":false on every scene except hook.
+4. Faces free: nothing may cover a face in single/close shots; put cards on the empty side of the frame.
+5. Keep all moves, enters, props, throws and acts from the interaction pass unless they fight rule 1.
+Scene-specific: hook must open (t=0) on a CLOSE shot of ALIF (key "sam") lit by his phone, Alif's panic line in close-up, then a cut/whip to SAM's single for "Quiet is not lost". Hook "tod": change "night" to a warmer look ("golden" or add "tones":[{"at":{"line":0,"text":"Day"},"tod":"warm"}]) so it is not dull blue-grey.
+Build lock: before build_lineart.py do `mkdir /home/user/videoD/claims/build_lock` (retry every 20 s if it exists), rmdir after.
+Check: check_specs + qa_lint 0 errors (except an E2 hook note). Then build and snapshot 4 stills per scene at 960x540 (SNAPS at 15/40/65/90% of the scene duration from segs_la/manifest.json): `SNAPS=a,b,c,d SIZE=960x540 node /home/user/alfie-video-kit/projects/lineart_engine/render_lineart_scene.js /home/user/videoD/segs_la/<scene>`. Read each still and fix: small figures, covered faces, 2+ cards at once, clipped text. Report reports/<task>.md with before/after card counts and shot counts, reply in 3 lines.

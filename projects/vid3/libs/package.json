@@ -1,0 +1,1 @@
+{"name":"vid3-libs","private":true,"version":"1.0.0","description":"Optional visual libraries for the 3D/2D explainer pages (bundle with esbuild --format=iife when needed)","dependencies":{"@lottiefiles/dotlottie-web":"^0.83.2","d3-geo":"^3.1.2","manim-web":"^0.42.0","postprocessing":"^6.39.6","three":"^0.171.0","troika-three-text":"^0.54.0"}}

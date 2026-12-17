@@ -1,0 +1,259 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "crowd": "none",
+ "gags": [
+  "cat",
+  "plant",
+  "clock"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "held": "phone",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620,
+   "flip": true
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 0
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 1
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "A long wait"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 2
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "this story"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 3
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 0
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "exceptionally"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "breathe"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "not"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "story"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "Alif"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "newcomer"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Here"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 3
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 3,
+    "offset": 0.8
+   },
+   "who": "sam",
+   "gesture": "nod"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 0
+   },
+   "type": "card",
+   "x": 700,
+   "y": 90,
+   "w": 300,
+   "text": "5 MONTHS",
+   "sub": "No decision",
+   "until": {
+    "line": 1
+   }
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "exceptionally"
+   },
+   "type": "letter",
+   "x": 760,
+   "y": 170,
+   "head": "EMAIL",
+   "lines": [
+    "\"exceptionally complex\""
+   ],
+   "sub": "Home Office",
+   "until": {
+    "line": 1
+   }
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "not"
+   },
+   "type": "card",
+   "x": 760,
+   "y": 90,
+   "w": 300,
+   "text": "Not a refusal",
+   "sub": "Just a long wait",
+   "until": {
+    "line": 2
+   }
+  },
+  {
+   "at": {
+    "line": 2
+   },
+   "type": "calendar",
+   "x": 780,
+   "y": 130,
+   "until": {
+    "line": 3
+   }
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Here"
+   },
+   "type": "list",
+   "x": 780,
+   "y": 110,
+   "size": 19,
+   "w": 300,
+   "items": [
+    {
+     "text": "What Alif did",
+     "mark": "none",
+     "at": {
+      "line": 3,
+      "text": "did"
+     }
+    },
+    {
+     "text": "What Alif learned",
+     "mark": "none",
+     "at": {
+      "line": 3,
+      "text": "learned"
+     }
+    },
+    {
+     "text": "How it ended",
+     "mark": "none",
+     "at": {
+      "line": 3,
+      "text": "ended"
+     }
+    }
+   ],
+   "until": "end"
+  }
+ ],
+ "wind": true
+}

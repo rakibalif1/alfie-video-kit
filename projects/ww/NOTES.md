@@ -1,0 +1,1 @@
+- PRON (Nov 29, WW1): tools/pron_test.py synth|check tests words with Kokoro + faster-whisper. Added Togoland, Grunshi, Khudadad, Baluchis, Kut, Kamau, Toutou, Lettow-Vorbeck to pron_map. Acceptable as is: Ypres, Gallipoli, Gurkhas, Tsingtao, Taranto, Versailles, Sarajevo, Franz Ferdinand, Marne, Accra.

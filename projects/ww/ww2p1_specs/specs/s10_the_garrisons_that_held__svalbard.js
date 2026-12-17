@@ -1,0 +1,2 @@
+window.SPVAR = '';
+buildSceneI("s10_the_garrisons_that_held__svalbard", {"set": "svalbard_arctic", "cast": [{"key": "kiran", "x": 190}], "gags": [], "cam": [{"l": 0, "shot": "establish", "dur": 0.01, "len": 9}, {"l": 1, "shot": "medium", "dur": 1.4, "key": "kiran"}], "beats": [{"l": 0, "dt": 0.8, "t": "card", "x": 840, "y": 170, "w": 700, "h": 84, "html": "4 September 1945 · Svalbard", "size": 30, "bg": "#f4efe0", "until": 0}, {"t": "enter", "key": "kiran", "how": "walk", "from": "left", "l": 1}], "mocap": true});
