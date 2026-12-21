@@ -287,3 +287,10 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## OWNER RULE (Dec 21 2026): INTERNATIONAL JOKES ONLY
 - Audience = international English speakers; British banter does not land. Pop references only from global hits (Titanic, Christopher Nolan, Marvel; Michael Jackson, Shakira). See CLAUDE.md section "Jokes and references must be INTERNATIONAL". Check every joke in a script against it.
+
+## OWNER RULE (Dec 21 2026): SUPER-FAMOUS NAMES + LAUGH TRACK
+- Only globally famous names in jokes (Batman, Superman, Spider-Man, Mandela, Michael Jackson, King Charles). Every joke gets a sitcom laugh track after the punchline; mark jokes [JOKE] in scripts; mixer places laugh (tools/laugh_track.py). See CLAUDE.md.
+- Insurance video (Part 2) APPROVED Dec 21: script projects/insurance/script_v1.md with the 2 international jokes; now building the 40 s test clip.
+
+## OWNER RULE (Dec 21 2026): SAM = FEMALE HOST CHARACTER
+- Owner: Sam's voice is female, so her body must be female (blonde, blue eyes, friendly presenter look). I agreed to the female host but declined the exaggerated/sexualised body and suggestive thumbnails (policy + trust reasons); owner not yet told whether they accept. See CLAUDE.md. Insurance full build = first video with the female Sam; puppet 'sam' female variant to build in the ink-puppet kit.

@@ -27,3 +27,13 @@ Viewers are international English speakers, not only British. British banter doe
 - No UK-only references (UK TV, comedians, slang, football banter, local brands) unless the line explains itself.
 - Test: would a viewer in Pakistan, Nigeria, India, Brazil or the Gulf who knows English get it with no explanation? If not, cut it or swap it.
 - Keep jokes short, deadpan-safe for TTS, and never on a legal or money fact. Only one reference per scene, and no real song lyrics or film clips (title or name only).
+
+## Only SUPER-famous names, and a laugh track on every joke (owner, Dec 21 2026)
+- Names in jokes must be known by everyone on Earth: Batman, Superman, Spider-Man, Nelson Mandela, Michael Jackson, King Charles, Titanic, Christopher Nolan. If a viewer could say "who?", do not use it. No "a bit famous" people.
+- EVERY joke gets a short sitcom-style laugh track (quiet audience laugh, 1-2 s) right after the punchline, so viewers know it is a joke and not a fact. On-screen [TEXT] gags get a laugh too.
+- Never put a laugh on a legal, money or visa fact. Only on lines the script marks as jokes. Mark them `[JOKE]` in the script so the mixer can place the laugh.
+- Laugh sound must be free: synthesise it (tools/laugh_track.py) or use a CC0 clip with the licence kept in vendor/. Mix about 12-15 dB under the voice, then the music bed stays 26-30 dB under.
+
+## SAM IS A FEMALE HOST (owner, Dec 21 2026)
+- Sam's voice is a calm, warm, appealing British female (receptionist / customer-care tone), so Sam's on-screen character must be FEMALE in every video: blonde hair, blue eyes, friendly, smart-casual or business-casual outfit, confident open pose. Alfie stays the young male student. Old male 'sam/alif' puppet models must not be used for Sam.
+- Make her attractive in the way a TV presenter is (styled hair, clear face, nice outfit). Do NOT exaggerate or sexualise her body (no huge bust/hips, no suggestive poses) and no suggestive thumbnails: YouTube's policies limit sexually suggestive thumbnails and advertisers avoid them, and it would hurt a visa/finance guide's trust. Thumbnails get their click from the hook text, not the body.
