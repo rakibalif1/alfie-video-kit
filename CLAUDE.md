@@ -20,3 +20,10 @@ When the owner asks for an upload pack, send EVERYTHING in one go, in this order
 
 ## Director QA rule (owner, Dec 17 2026)
 Deliver ONE final MASTER only. After the first render, review the whole video yourself, fix every weakness (music bed, empty pages, repeated stamps, weak photos, captions) and re-render BEFORE sending. Never send a draft with a "weak spots" list. Every video has a quiet music bed.
+
+## Jokes and references must be INTERNATIONAL (owner, Dec 21 2026)
+Viewers are international English speakers, not only British. British banter does not land.
+- Pop-culture references only from worldwide-famous things: movies like Titanic, Christopher Nolan films (Inception, Interstellar, The Dark Knight), Marvel (Avengers, Spider-Man, Iron Man); songs/artists like Michael Jackson, Shakira, Beyonce, Queen, ABBA.
+- No UK-only references (UK TV, comedians, slang, football banter, local brands) unless the line explains itself.
+- Test: would a viewer in Pakistan, Nigeria, India, Brazil or the Gulf who knows English get it with no explanation? If not, cut it or swap it.
+- Keep jokes short, deadpan-safe for TTS, and never on a legal or money fact. Only one reference per scene, and no real song lyrics or film clips (title or name only).

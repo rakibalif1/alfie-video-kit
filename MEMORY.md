@@ -284,3 +284,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "Graduate Visa: You Could Lose 6 Months on 1 January (Apply by 31 Dec 2026)": 3:55, same A2 look, Chatterbox 1.15x, music bed (tools/music_bed.py, -24 dB under voice), check.py youtube 12/12, -14.4 LUFS. Files /home/user/graduate18/video/UPLOAD_PACK, code projects/graduate18 (script_v1.md, packaging.md, stitch.py, scenes_code). Hook, title and 3 thumbnails share ONE promise (packaging.md): owner rule, they must match.
 - Facts: GOV.UK 2y if apply on/before 31 Dec 2026, 18m on/after 1 Jan 2027, PhD 3y; date = online submission date; fee 937, IHS 2070 vs 1552.50. Budget 28 Oct 2026 'high-compliance universities keep 2 years' is press-reported only (The PIE), shown as REPORTED/NOT YET IN THE RULES; re-check GOV.UK before relying on it.
 - Director QA fixes done before sending: dark first frames per scene (stitch.py fixdark), certificate/name-tag/Treasury shots, tag covering Sam's face. Watcher: Monitor on voice progress with auto-restart.
+
+## OWNER RULE (Dec 21 2026): INTERNATIONAL JOKES ONLY
+- Audience = international English speakers; British banter does not land. Pop references only from global hits (Titanic, Christopher Nolan, Marvel; Michael Jackson, Shakira). See CLAUDE.md section "Jokes and references must be INTERNATIONAL". Check every joke in a script against it.
