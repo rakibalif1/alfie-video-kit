@@ -1,64 +1,58 @@
 import fs from 'node:fs';
 import { FIGCSS, timing, captions, CAPJS, BADGE, HEAD, PUP, AFJS } from '../common/lib.mjs';
-import { tile, row, pair, PTCSS } from '../common/pt.mjs';
+import { row, pair, bgd, photo, PTCSS } from '../common/pt.mjs';
 const T = timing('s1', 0, 21.35), D = T.D, w = T.w;
 const C = captions(T, [[0,'How much money can',0,3],[0,'a student really make',4,7],[0,'in the UK?',8,10],[0,'Real numbers.',11,12],[0,'Seven jobs,',13,14],[0,'from about 1,100 pounds',15,19],[0,'a month to about 1,300',20,25],
  [1,'One job on almost',0,3],[1,'every list is not',4,7],[1,'even allowed on your visa.',8,12],[1,'I will show you which.',13,17],[1,'Stay to the end.',18,21],
  [2,'Sam, explain it',0,2],[2,'like I am 5,',3,6],[2,'I want to get this right.',7,12],[3,'Deal, Alfie.',0,1],[3,'Easy words,',2,3],[3,'real examples.',4,5]]);
-const t1 = w(0,16)-.1, t2 = w(1,0)-.05, t3 = w(2,0)-.05, t4 = w(3,0)-.05;
+const B = [0, w(0,8)-.1, w(0,11)-.1, w(0,15)-.05, w(0,22)-.05, w(1,0)-.05, w(1,10)-.05, w(2,0)-.05, w(3,0)-.05, D];
+const ids = ['h1','h2','h3','h4','h5','h6','h7','h8','h9'];
 const css = `${FIGCSS}${PTCSS}`;
-const ph = (id, extra = '', ov = .58) => `<div class="ph"><img src="assets/fw_col.jpg" style="${extra}"/></div><div class="ov" style="background:rgba(20,33,61,${ov})"></div><div class="dots"></div>`;
 const html = HEAD(D, css) + `
 <div id="root" data-composition-id="main" data-start="0" data-duration="${D}" data-width="1280" data-height="720">
- <div class="shot" id="sh1">${ph()}${row('HOW MUCH?', 70, 50, 120, 96, 0, 'tile r28 h1')}<div class="tag sf" id="tR" style="left:80px;top:230px;font-size:50px;transform:rotate(-3deg)">REAL NUMBERS</div>
-   ${row('7JOBS', 300, 380, 190, 150, 2, 'tile r28 j7')}</div>
- <div class="shot" id="sh2">${ph('transform:scaleX(-1)', .66)}${row('£1,100', 60, 70, 150, 120, 3, 'tile r28 a1')}<div class="tag teal" id="tM" style="left:880px;top:90px;font-size:58px;transform:rotate(4deg)">A MONTH</div>
-   <div class="tag navy" id="tTo" style="left:560px;top:290px;font-size:54px;transform:rotate(-3deg)">TO</div>${row('£1,300', 470, 400, 150, 120, 1, 'tile r28 a2')}</div>
- <div class="shot" id="sh3">${ph('', .72)}<div class="tape" id="tpN" style="left:150px;top:200px;font-size:80px;background:#D1495B;color:#F4EDE1;transform:rotate(-4deg)">1 JOB IS NOT ALLOWED</div>
-   <div class="tag sf" id="tV" style="left:330px;top:420px;font-size:56px;transform:rotate(3deg)">ON YOUR VISA</div><div class="tag navy" id="tSt" style="left:420px;top:520px;font-size:50px;transform:rotate(-2deg)">STAY TO THE END</div></div>
- <div class="shot" id="sh4">${pair('A')}<div class="tag sf" id="tL" style="left:420px;top:50px;font-size:62px;transform:rotate(-3deg)">LIKE I AM 5</div></div>
- <div class="shot" id="sh5">${pair('B')}<div class="tag teal" id="tE" style="left:130px;top:50px;font-size:54px;transform:rotate(-3deg)">EASY WORDS</div><div class="tag sf" id="tX" style="left:760px;top:50px;font-size:54px;transform:rotate(3deg)">REAL EXAMPLES</div></div>
- ${C.html}${BADGE}<div class="flash" id="flash"></div><div id="paper"><img src="assets/paper.jpg"/></div>
+ <div class="shot" id="h1">${pair('A')}${row('HOW MUCH?', 70, 30, 120, 96, 0, 'tile r28 h1t')}</div>
+ <div class="shot" id="h2">${photo('campus.jpg', .35)}<div class="dots"></div><div class="tag sf" id="a2" style="left:60px;top:60px;font-size:64px;transform:rotate(-3deg)">A STUDENT IN THE UK</div></div>
+ <div class="shot" id="h3">${photo('bar.jpg', .5)}<div class="dots"></div><div class="tag sf" id="a3" style="left:60px;top:50px;font-size:54px;transform:rotate(-3deg)">REAL NUMBERS</div>${row('7JOBS', 330, 340, 190, 150, 2, 'tile r28 j7')}</div>
+ <div class="shot" id="h4">${photo('pounds.jpg', .45)}<div class="dots"></div>${row('£1,100', 60, 60, 150, 120, 3, 'tile r28 a1')}<div class="tag teal" id="a4" style="left:880px;top:280px;font-size:62px;transform:rotate(4deg)">A MONTH</div></div>
+ <div class="shot" id="h5">${photo('pounds.jpg', .6, 'transform:scaleX(-1)')}<div class="dots"></div><div class="tag navy" id="a5" style="left:560px;top:90px;font-size:58px;transform:rotate(-3deg)">TO</div>${row('£1,300', 300, 260, 150, 120, 1, 'tile r28 a2')}</div>
+ <div class="shot" id="h6">${pair('B')}<div class="tape" id="tpN" style="left:150px;top:40px;font-size:76px;background:#D1495B;color:#F4EDE1;transform:rotate(-3deg)">1 JOB IS NOT ALLOWED</div><div class="tag sf" id="a6" style="left:470px;top:150px;font-size:50px;transform:rotate(3deg)">ON YOUR VISA</div></div>
+ <div class="shot" id="h7">${photo('campus.jpg', .6, 'transform:scaleX(-1)')}<div class="dots"></div><div class="tag navy" id="a7" style="left:380px;top:80px;font-size:84px;transform:rotate(-2deg)">STAY TO THE END</div><div class="tag sf" id="a7b" style="left:420px;top:230px;font-size:56px;transform:rotate(2deg)">I WILL SHOW YOU WHICH</div></div>
+ <div class="shot" id="h8">${pair('C')}<div class="tag sf" id="a8" style="left:420px;top:50px;font-size:62px;transform:rotate(-3deg)">LIKE I AM 5</div></div>
+ <div class="shot" id="h9">${pair('D')}<div class="tag teal" id="a9" style="left:130px;top:50px;font-size:54px;transform:rotate(-3deg)">EASY WORDS</div><div class="tag sf" id="a9b" style="left:760px;top:50px;font-size:54px;transform:rotate(3deg)">REAL EXAMPLES</div></div>
+ ${C.html}${BADGE}<div id="paper"><img src="assets/paper.jpg"/></div>
 </div>
 <script>${AFJS}</script>
 <script>
 const W=${JSON.stringify(T.W)},CH=${JSON.stringify(C.ch)},WT=${JSON.stringify(C.wtimes)},D=${D};
+const B=${JSON.stringify(B)},IDS=${JSON.stringify(ids)};
 const tl=gsap.timeline({paused:true});
 AnimeFinish.mount({root:'#root',W:1280,H:720,dur:D,tl,grade:'warm'});
 ${PUP}
-const pop=(q,t,r)=>tl.fromTo(q,{opacity:0,scale:1.9,rotation:r-10},{opacity:1,scale:1,rotation:r,duration:.22,ease:'back.out(2)'},t);
-const flashAt=t=>tl.fromTo('#flash',{opacity:.85},{opacity:0,duration:.18,immediateRender:false},t);
-const tiles=(q,t,st)=>document.querySelectorAll(q).forEach((e,i)=>tl.fromTo(e,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.2,ease:'back.out(2)'},t+i*st));
-// SHOT 1: first frame already has HOW MUCH? tiles
-tl.set('#sh1',{opacity:1},0).set('#sh1',{opacity:0},${t1});tl.fromTo('#sh1 .ph',{scale:1},{scale:1.1,duration:${t1},ease:'none'},0);
-document.querySelectorAll('#sh1 .h1').forEach((e,i)=>tl.fromTo(e,{opacity:1,scale:1.3,y:-18},{opacity:1,scale:1,y:0,duration:.22,ease:'power4.out'},i*.04));
-pop('#tR',${w(0,11)},-3);tiles('#sh1 .j7',${w(0,13)},.08);flashAt(${w(0,13)});
-// SHOT 2
-tl.set('#sh2',{opacity:1},${t1}).set('#sh2',{opacity:0},${t2});tl.fromTo('#sh2 .ph',{scale:1.08},{scale:1,duration:${t2 - t1},ease:'none'},${t1});flashAt(${t1});
-tiles('#sh2 .a1',${w(0,17)},.07);pop('#tM',${w(0,21)},4);pop('#tTo',${w(0,22)},-3);tiles('#sh2 .a2',${w(0,24)},.07);
-// SHOT 3
-tl.set('#sh3',{opacity:1},${t2}).set('#sh3',{opacity:0},${t3});tl.fromTo('#sh3 .ph',{scale:1},{scale:1.12,duration:${t3 - t2},ease:'none'},${t2});flashAt(${t2});
-tl.fromTo('#tpN',{opacity:0,y:-80,rotation:-10},{opacity:1,y:0,rotation:-4,duration:.28,ease:'back.out(1.6)'},${t2}+.1);pop('#tV',${w(1,6)},3);pop('#tSt',${w(1,18)},-2);
-// SHOT 4: Alfie
-tl.set('#sh4',{opacity:1},${t3}).set('#sh4',{opacity:0},${t4});
-tl.fromTo('#Afar',{x:0},{x:-14,duration:${t4 - t3},ease:'none'},${t3});tl.fromTo('#Anear',{x:0},{x:-26,duration:${t4 - t3},ease:'none'},${t3});
-document.querySelectorAll('.win.wA').forEach((e,i)=>tl.set(e,{opacity:.35+H(i,1)*.65},${t3}));
-tl.fromTo('#Aa',{opacity:0,x:-60},{opacity:1,x:0,duration:.25,ease:E},${t3}-.02);tl.fromTo('#As',{opacity:0,x:60},{opacity:1,x:0,duration:.25,ease:E},${t3});
-idle('#Aa',0,${t3},${t4});idle('#As',1,${t3},${t4});flap('#Aa','S',${t3},${t4});face('#Aa','H',${t3}+.1);face('#As','N',${t3});
-tl.fromTo('#stA',{scale:1,transformOrigin:'250px 330px'},{scale:1.1,duration:${t4 - t3},ease:'none'},${t3});
-pop('#tL',${w(2,3)},-3);pivot('#Aa','.arL',140,${w(2,1)},.3);
-// SHOT 5: Sam
-tl.set('#sh5',{opacity:1},${t4}).set('#sh5',{opacity:0},D);
-tl.fromTo('#Bfar',{x:0},{x:-14,duration:D-${t4},ease:'none'},${t4});tl.fromTo('#Bnear',{x:0},{x:-26,duration:D-${t4},ease:'none'},${t4});
-document.querySelectorAll('.win.wB').forEach((e,i)=>tl.set(e,{opacity:.35+H(i,2)*.65},${t4}));
-tl.set('#Ba,#Bs',{opacity:1},${t4});idle('#Ba',0,${t4},D);idle('#Bs',1,${t4},D);flap('#Bs','A',${t4},D);face('#Ba','H',${t4});face('#Bs','N',${t4});
-tl.set('#stB',{transformOrigin:'1000px 330px'},${t4});tl.fromTo('#stB',{scale:1.05},{scale:1.15,duration:D-${t4},ease:'none'},${t4});
-pop('#tE',${w(3,2)},-3);pop('#tX',${w(3,4)},3);tiltH('#Bs',-4,${w(3,0)},.3);
+const pop=(q,t,r)=>tl.fromTo(q,{opacity:0,scale:1.9,rotation:r-10},{opacity:1,scale:1,rotation:r,duration:.22,ease:'back.out(2)',immediateRender:false},t);
+const tiles=(q,t,st)=>document.querySelectorAll(q).forEach((e,i)=>tl.fromTo(e,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.2,ease:'back.out(2)',immediateRender:false},t+i*st));
+IDS.forEach((id,i)=>{tl.set('#'+id,{opacity:1},B[i]).set('#'+id,{opacity:0},B[i+1]);const p='#'+id+' .ph';if(document.querySelector(p))tl.fromTo(p,{scale:i%2?1.12:1},{scale:i%2?1:1.12,duration:B[i+1]-B[i],ease:'none'},B[i]);if(i)tl.fromTo('#'+id,{scale:1.05},{scale:1,duration:.18,ease:'power3.out',immediateRender:false},B[i])});
+const puppets=(p,i,sp,fa,fs)=>{const t0=B[i],t1=B[i+1],d=t1-t0;
+ tl.fromTo('#'+p+'far',{x:0},{x:-14,duration:d,ease:'none'},t0);tl.fromTo('#'+p+'near',{x:0},{x:-26,duration:d,ease:'none'},t0);
+ document.querySelectorAll('.win.w'+p).forEach((e,k)=>tl.set(e,{opacity:.35+H(k,2)*.65},t0));
+ tl.set('#'+p+'a,#'+p+'s',{opacity:1},t0);if(i>0){tl.fromTo('#'+p+'a',{x:-60},{x:0,duration:.25,ease:E,immediateRender:false},t0);tl.fromTo('#'+p+'s',{x:60},{x:0,duration:.25,ease:E,immediateRender:false},t0)}
+ idle('#'+p+'a',0,t0,t1);idle('#'+p+'s',1,t0,t1);flap('#'+p+(sp==='S'?'a':'s'),sp,t0,t1);face('#'+p+'a',fa,t0);face('#'+p+'s',fs,t0);
+ tl.set('#st'+p,{transformOrigin:(sp==='S'?'250px':'1000px')+' 330px'},t0);tl.fromTo('#st'+p,{scale:1.04},{scale:1.13,duration:d,ease:'none'},t0)};
+// 1 Sam serious
+document.querySelectorAll('#h1 .h1t').forEach((e,i)=>tl.fromTo(e,{opacity:1,scale:1.3,y:-18},{opacity:1,scale:1,y:0,duration:.22,ease:'power4.out'},i*.04));
+puppets('A',0,'A','N','N');face('#As','N',0);
+pop('#a2',B[1]+.15,-3);
+pop('#a3',B[2]+.1,-3);tiles('#h3 .j7',${w(0,13)},.08);
+tiles('#h4 .a1',B[3]+.05,.07);pop('#a4',${w(0,21)},4);
+pop('#a5',B[4]+.1,-3);tiles('#h5 .a2',${w(0,24)},.07);
+puppets('B',5,'A','N','N');tl.fromTo('#tpN',{opacity:0,y:-80,rotation:-10},{opacity:1,y:0,rotation:-3,duration:.28,ease:'back.out(1.6)',immediateRender:false},B[5]+.1);pop('#a6',${w(1,6)},3);
+pop('#a7',B[6]+.1,-2);pop('#a7b',${w(1,13)},2);
+puppets('C',7,'S','H','N');pop('#a8',${w(2,3)},-3);pivot('#Ca','.arL',140,${w(2,1)},.3);
+puppets('D',8,'A','H','N');pop('#a9',${w(3,2)},-3);pop('#a9b',${w(3,4)},3);tiltH('#Ds',-4,${w(3,0)},.3);
 ${CAPJS}
 AnimeFinish.twos(tl,['.tag','.tape','.tile'],12,1.6);
 tl.to({},{duration:D},0);
 window.__timelines=window.__timelines||{};window.__timelines['main']=tl;
 </script></body></html>`;
 fs.writeFileSync('index.html', html);
-fs.writeFileSync('cues.json', JSON.stringify([{t:0,fx:'pop',g:1},{t:w(0,13),fx:'pop',g:.8},{t:t1,fx:'whoosh',g:.5},{t:w(0,24),fx:'pop',g:.6},{t:w(1,6),fx:'pop',g:.8},{t:t3,fx:'paper-tap',g:.5},{t:w(3,2),fx:'pop',g:.5}]));
-console.log('D', D);
+fs.writeFileSync('cues.json', JSON.stringify([{t:0,fx:'pop',g:1},{t:w(0,13),fx:'pop',g:.8},{t:B[3],fx:'whoosh',g:.5},{t:B[5]+.1,fx:'pop',g:.8},{t:B[7],fx:'paper-tap',g:.5},{t:w(3,2),fx:'pop',g:.5}]));
+console.log('D', D, B.map(x=>+x.toFixed(1)).join(' '));
