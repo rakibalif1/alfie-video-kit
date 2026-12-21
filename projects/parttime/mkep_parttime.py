@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""script_v4.md -> /home/user/parttime/video/episode.json (same voices/chain/cbemo as graduate18)."""
+"""script_v5.md -> /home/user/parttime/video/episode.json (same voices/chain/cbemo as graduate18)."""
 import json,re,os,shutil
-SRC='/home/user/alfie-video-kit/projects/parttime/script_v4.md'
+SRC='/home/user/alfie-video-kit/projects/parttime/script_v5.md'
 G='/home/user/graduate18/video'; V='/home/user/parttime/video'
 os.makedirs(V+'/audio/refs',exist_ok=True)
 for f in os.listdir(G+'/audio/refs'): shutil.copy(G+'/audio/refs/'+f,V+'/audio/refs/'+f)
