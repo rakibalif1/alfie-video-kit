@@ -5,7 +5,7 @@ import { row, PTCSS } from '../common/pt.mjs';
 import { GCSS, bg, ticker, floaters, BGJS, MCSS, MOVEJS, note, coin } from '../common/pt2.mjs';
 const WN = JSON.parse(fs.readFileSync('../../audio/windows.json'));
 const T = timing('s4', WN.s4[0], WN.s4[1]), D = T.D, w = T.w;
-const K = D / 35.64;
+const K = D / 35.92;
 const n = li => T.W.filter(x => x.li === li).length - 1;
 const L = T.lines.map(l => l.i); const [A, B, Cc, Dd, E] = L; // 28..32
 const nb = n(B);
@@ -15,7 +15,7 @@ const C = captions(T, [
  [Cc,'At minimum wage,',0,1],[Cc,'about 251 of 254.',2,5],[Cc,'My rounded sums,',6,10],[Cc,'so check your payslip.',11,14],
  [Dd,'And for a whole year?',0,4],
  [E,'20 hours a week,',0,3],[E,'52 weeks, at 12.71',4,8],[E,'is about 13,200 pounds.',9,12],[E,'The tax on that',13,16],[E,'is only about 130 pounds.',17,20],[E,'Most students work',21,24],[E,'fewer weeks, so even less.',25,n(E)]]);
-const seq0 = [[0,'hmrc.jpg'],[2.2,'pounds.jpg'],[4.4,'laptop.jpg'],[6.5,'hmrc.jpg'],[8.3,'studwalk.jpg'],[10.3,'campus.jpg'],[12.2,'pounds.jpg'],[14.2,'laptop.jpg'],[16.5,'note20.jpg'],[18.8,'pounds.jpg'],[21.7,'calendar.jpg'],[24.2,'clock.jpg'],[26.8,'pounds.jpg'],[29.3,'calendar.jpg'],[31.6,'studwalk.jpg'],[33.5,'hmrc.jpg']];
+const seq0 = [[0,'hmrc.jpg'],[2.2,'pounds.jpg'],[4.4,'hmrc.jpg'],[6.5,'hmrc.jpg'],[8.3,'studwalk.jpg'],[10.3,'campus.jpg'],[12.2,'pounds.jpg'],[14.2,'campus.jpg'],[16.5,'note20.jpg'],[18.8,'pounds.jpg'],[21.7,'calendar.jpg'],[24.2,'clock.jpg'],[26.8,'pounds.jpg'],[29.3,'calendar.jpg'],[31.6,'studwalk.jpg'],[33.5,'hmrc.jpg']];
 const seq = seq0.map(([a,b]) => [+(a * K).toFixed(2), b]);
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
 const g = (id, cls, x, y, fs, txt) => `<div class="glass ${cls}" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px">${txt}</div>`;
@@ -42,7 +42,7 @@ const html = HEAD(D, css) + `
  ${g('g12','n',360,80,46,'20 HOURS x 52 WEEKS')}<div class="yr" id="yr" style="left:380px;top:170px">${wk}</div>
  <div class="glass s" id="g13" style="left:400px;top:360px;font-size:92px;padding:8px 30px 12px">£<span id="cv">0</span></div>
  <div class="bar" id="bar" style="left:360px;top:300px"><i></i></div>${g('g14','r',420,370,56,'TAX ONLY ~£130')}${g('g15','t',400,90,48,'FEWER WEEKS = EVEN LESS')}
- ${pic('p1','hmrc.jpg',700,330,210,140,3)}${pic('p2','laptop.jpg',350,340,210,140,-3)}${pic('p3','pounds.jpg',680,340,210,140,4)}${pic('p4','calendar.jpg',360,350,200,140,-3)}${pic('p5','campus.jpg',690,340,210,140,3)}
+ ${pic('p1','hmrc.jpg',700,330,210,140,3)}${pic('p2','campus.jpg',350,340,210,140,-3)}${pic('p3','pounds.jpg',680,340,210,140,4)}${pic('p4','calendar.jpg',360,350,200,140,-3)}${pic('p5','campus.jpg',690,340,210,140,3)}
  ${note('n1', 560, 330, 20)}${note('n2', 400, 320, 10)}${coin('c1', 500, 340)}${coin('c2', 620, 350)}
  ${fig('Aa', 'alif', 60, 120, .78, false)}${figF('As', 'samf', 940, 120, .78, true)}
  ${ticker('tk', '£12,570 TAX-FREE A YEAR  ·  £242 A WEEK NO NI  ·  £254 -> £251  ·  ~£13,200 A YEAR, ~£130 TAX')}
@@ -69,14 +69,14 @@ nod('#As',${w(A,15)},2);shrug('#Aa',${w(A,12)});
 // L29 relief + Nolan joke
 const j0=${w(B,5)};
 pop('#g6',${w(B,0)},j0,-2);face('#Aa','H',${w(B,0)});jump('#Aa',${w(B,0)}+.1,80);
-pop('#g7',j0,${w(B,10)},-2);pop('#g8',${w(B,10)},${w(B,nb,'b')}+1.6,2);
-tl.fromTo('#sp',{opacity:0,scale:.2,rotation:0},{opacity:1,scale:1,duration:.3,ease:'back.out(2)',immediateRender:false},j0);tl.to('#sp',{rotation:720,duration:3,ease:'none'},j0);tl.set('#sp',{opacity:0},${w(B,nb,'b')}+1.6);
-tl.fromTo('#tp0',{opacity:0,scale:.3},{opacity:1,scale:1,duration:.3,ease:'back.out(2)',immediateRender:false},${w(B,9)});tl.to('#tp0',{rotation:25,x:14,duration:.18,yoyo:true,repeat:9,ease:'sine.inOut'},${w(B,9)}+.3);tl.set('#tp0',{opacity:0},${w(B,nb,'b')}+1.6);
+pop('#g7',j0,${w(B,10)},-2);pop('#g8',${w(B,10)},${w(B,nb,'b')}+1.0,2);
+tl.fromTo('#sp',{opacity:0,scale:.2,rotation:0},{opacity:1,scale:1,duration:.3,ease:'back.out(2)',immediateRender:false},j0);tl.to('#sp',{rotation:720,duration:3,ease:'none'},j0);tl.set('#sp',{opacity:0},${w(B,nb,'b')}+1.0);
+tl.fromTo('#tp0',{opacity:0,scale:.3},{opacity:1,scale:1,duration:.3,ease:'back.out(2)',immediateRender:false},${w(B,9)});tl.to('#tp0',{rotation:25,x:14,duration:.18,yoyo:true,repeat:9,ease:'sine.inOut'},${w(B,9)}+.3);tl.set('#tp0',{opacity:0},${w(B,nb,'b')}+1.0);
 spin('#Aa',${w(B,10)});face('#As','T',${w(B,0)});
 // laugh breathing room: grin + smirk
 face('#Aa','H',${w(B,nb,'b')}-.1);bounce('#Aa',${w(B,nb,'b')},4);face('#As','H',${w(B,nb,'b')}+.1);nod('#As',${w(B,nb,'b')}+.2,2);
 // L30 payslip
-pop('#g9',${w(Cc,0)}+1.0,${w(Cc,5)},-2);tl.fromTo('#sl',{opacity:0,y:-120,rotation:-10},{opacity:1,y:0,rotation:-3,duration:.35,ease:'back.out(1.6)',immediateRender:false},${w(Cc,3)});tl.set('#sl',{opacity:0},${w(Cc,6)}+3.4);
+pop('#g9',${w(Cc,0)}+1.3,${w(Cc,5)},-2);tl.fromTo('#sl',{opacity:0,y:-120,rotation:-10},{opacity:1,y:0,rotation:-3,duration:.35,ease:'back.out(1.6)',immediateRender:false},${w(Cc,3)});tl.set('#sl',{opacity:0},${w(Cc,6)}+3.4);
 pop('#g10',${w(Cc,6)},${w(Cc,6)}+3.4,2);face('#Aa','C',${w(Cc,6)});point('#As',${w(Cc,12)},'.arR',1.0);sticker('#p3',${w(Cc,1)},${w(Cc,3)}+.2,4);
 face('#Aa','N',${w(Cc,6)}+2.6);
 // L31 year question

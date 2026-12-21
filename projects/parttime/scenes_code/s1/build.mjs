@@ -1,13 +1,17 @@
 import fs from 'node:fs';
 import { FIGCSS, timing, captions, CAPJS, BADGE, HEAD, PUP, AFJS, fig } from '../common/lib.mjs';
+import { fig as figF } from '../common/figf.mjs';
 import { row, PTCSS } from '../common/pt.mjs';
 import { GCSS, bg, ticker, floaters, BGJS, MCSS, MOVEJS, note, coin } from '../common/pt2.mjs';
-const T = timing('s1', 0, 21.16), D = T.D, w = T.w;
+const WN = JSON.parse(fs.readFileSync('../../audio/windows.json'));
+const T = timing('s1', WN.s1[0], WN.s1[1]), D = T.D, w = T.w;
+const K = D / 21.16;
 const C = captions(T, [[0,'How much money can',0,3],[0,'a student really make',4,7],[0,'in the UK?',8,10],[0,'Real numbers.',11,12],[0,'Seven jobs,',13,14],[0,'from about 1,100 pounds',15,19],[0,'a month to about 1,300',20,25],
  [1,'One job on almost',0,3],[1,'every list is not',4,7],[1,'even allowed on your visa.',8,12],[1,'I will show you which.',13,17],[1,'Stay to the end.',18,21],
- [2,'Wait, which job',0,2],[2,'is not allowed?',3,5],[2,'Tell me.',6,7],[3,'Stay to the end, Alfie.',0,4],[3,'First, the money.',5,8]]);
+ [2,'Wait, which job',0,2],[2,'is not allowed?',3,5],[2,'Tell me.',6,7],[3,'Stay to the end, Alfie.',0,4],[3,'But first, the pay.',5,8]]);
 const photos = ['campus.jpg','studwalk.jpg','pounds.jpg','bar.jpg','barista.jpg','oxford.jpg','mmu.jpg','bar.jpg','studwalk.jpg','bigben.jpg','campus.jpg','pounds.jpg','barista.jpg'];
-const ptimes = [0, 1.7, 3.2, 4.2, 5.4, 7.0, 8.8, 10.4, 12.2, 13.4, 14.6, 17.0, 18.8];
+const ptimes0 = [0, 1.7, 3.2, 4.2, 5.4, 7.0, 8.8, 10.4, 12.2, 13.4, 14.6, 17.0, 18.8];
+const ptimes = ptimes0.map(x => +(x * K).toFixed(2));
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
 const css = `${FIGCSS}${PTCSS}${GCSS}${MCSS}.tape{position:absolute;z-index:26;font:400 64px 'Anton';letter-spacing:3px;padding:6px 28px 8px;background:rgba(209,73,91,.92);color:#F4EDE1;outline:3px solid #1B1613;transform:rotate(-3deg);opacity:0;box-shadow:6px 7px 0 rgba(20,33,61,.5)}`;
 const html = HEAD(D, css) + `
@@ -23,22 +27,22 @@ const html = HEAD(D, css) + `
  <div class="tape" id="tp" style="left:330px;top:170px">1 JOB IS NOT ALLOWED</div>
  <div class="glass n" id="g6" style="left:390px;top:90px;font-size:50px">I WILL SHOW YOU WHICH</div>
  <div class="glass r" id="g7" style="left:400px;top:230px;font-size:62px">STAY TO THE END</div>
- <div class="glass s" id="g8" style="left:420px;top:90px;font-size:62px">FIRST, THE MONEY</div>
+ <div class="glass s" id="g8" style="left:420px;top:90px;font-size:62px">BUT FIRST, THE PAY</div>
  ${pic('p1','barista.jpg',350,330,230,150,-4)}${pic('p2','oxford.jpg',640,330,230,150,4)}${pic('p3','bigben.jpg',350,340,150,200,-3)}${pic('p4','mmu.jpg',700,340,230,150,3)}${pic('p5','bar.jpg',350,330,230,150,-3)}
  ${note('n1', 560, 330, 20)}${note('n2', 400, 300, 10)}${note('n3', 620, 400, 20)}${coin('c1', 420, 380)}${coin('c2', 520, 400)}${coin('c3', 620, 380)}
- ${fig('Aa', 'alif', 40, 120, .78, false)}${fig('As', 'sam', 960, 120, .78, true)}
+ ${fig('Aa', 'alif', 40, 120, .78, false)}${figF('As', 'samf', 960, 120, .78, true)}
  ${ticker('tk', '7 JOBS  ·  £1,100 - £1,300 A MONTH  ·  REAL PAY, REAL RULES')}
  ${C.html}${BADGE}<div id="paper"><img src="assets/paper.jpg"/></div>
 </div>
 <script>${AFJS}</script>
 <script>
-const W=${JSON.stringify(T.W)},CH=${JSON.stringify(C.ch)},WT=${JSON.stringify(C.wtimes)},D=${D};
+const K=${K};const W=${JSON.stringify(T.W)},CH=${JSON.stringify(C.ch)},WT=${JSON.stringify(C.wtimes)},D=${D};
 const tl=gsap.timeline({paused:true});
 AnimeFinish.mount({root:'#root',W:1280,H:720,dur:D,tl,grade:'warm'});
 ${PUP}${BGJS}${MOVEJS}
-const pop=(q,a,b,r)=>{tl.fromTo(q,{opacity:0,scale:1.7,rotation:r-8},{opacity:1,scale:1,rotation:r,duration:.22,ease:'back.out(2)',immediateRender:false},a);tl.to(q,{opacity:0,duration:.12},b-.12)};
-const tiles=(q,a,b,st)=>document.querySelectorAll(q).forEach((e,i)=>{tl.fromTo(e,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.2,ease:'back.out(2)',immediateRender:false},a+i*st);tl.set(e,{opacity:0},b)});
-const sticker=(q,a,b,r)=>{tl.fromTo(q,{opacity:0,scale:.3,rotation:r-30},{opacity:1,scale:1,rotation:r,duration:.3,ease:'back.out(2)',immediateRender:false},a);tl.to(q,{y:-12,duration:.5,yoyo:true,repeat:Math.max(1,Math.floor((b-a)/.5)),ease:'sine.inOut'},a+.3);tl.set(q,{opacity:0},b)};
+const pop=(q,a,b0,r)=>{const b=b0*K;tl.fromTo(q,{opacity:0,scale:1.7,rotation:r-8},{opacity:1,scale:1,rotation:r,duration:.22,ease:'back.out(2)',immediateRender:false},a);tl.to(q,{opacity:0,duration:.12},b-.12)};
+const tiles=(q,a,b0,st)=>{const b=b0*K;return document.querySelectorAll(q).forEach((e,i)=>{tl.fromTo(e,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.2,ease:'back.out(2)',immediateRender:false},a+i*st);tl.set(e,{opacity:0},b)})};
+const sticker=(q,a,b0,r)=>{const b=b0*K;tl.fromTo(q,{opacity:0,scale:.3,rotation:r-30},{opacity:1,scale:1,rotation:r,duration:.3,ease:'back.out(2)',immediateRender:false},a);tl.to(q,{y:-12,duration:.5,yoyo:true,repeat:Math.max(1,Math.floor((b-a)/.5)),ease:'sine.inOut'},a+.3);tl.set(q,{opacity:0},b)};
 bgseq('bgA',0,D,${JSON.stringify(ptimes)});floatUp('f1',0,D);tick('tk',0,D);
 // puppets: Alfie runs in from left, Sam walks in from right
 tl.set('#Aa,#As',{opacity:1},0);
