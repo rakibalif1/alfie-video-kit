@@ -1,0 +1,1 @@
+Adapt projects/driving/full/assemble.py + post.py: concat parts, pad bed, music bed -27 dB, laughs from audio/laughs.json, mux, loudnorm -14, SRT, chapters, dense sheets, name ..._MASTER.mp4. Then director QA, fix, re-render parts as needed.
