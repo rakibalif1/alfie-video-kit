@@ -13,14 +13,13 @@ const cal=(l,t,w,h,rot,crosses,circle,o={})=>{
 const bg=(dark)=>`<div class="bg" style="background-image:url(sky_dusk.jpg)"></div><div class="bg" style="background-image:url(far_dusk.png)"></div><div class="bg" style="background-image:url(near_dusk.png)"></div><div class="bg" style="background-image:url(ground_dusk.png)"></div><div class="bg" style="background:linear-gradient(90deg,rgba(20,33,61,${dark}),rgba(20,33,61,.15) 70%)"></div>`;
 const T=(txt,l,t,fs,col='#F4EDE1',rot=0)=>`<div class="t" style="left:${l}px;top:${t}px;font-size:${fs}px;color:${col};transform:rotate(${rot}deg)">${txt}</div>`;
 const V={
-A:`${bg(.62)}${T('£254',20,0,330,'#F4EDE1')}${T('£360',640,0,330,'#F2A541')}
-<div class="pill" style="left:60px;top:340px;background:#F4EDE1;color:#14213D;transform:rotate(-3deg)">AT £12.71/HOUR</div><div class="pill" style="left:720px;top:340px;background:#F2A541;color:#14213D;transform:rotate(3deg)">AT £18/HOUR</div>
-<div class="pill" style="left:20px;top:600px;background:#D1495B;color:#F4EDE1;font-size:62px;transform:rotate(-2deg)">SAME 20 HOURS</div>${F('a','alif',480,285,.66,false,'fS')}`,
+A:`${bg(.62)}${T('£1,300',20,0,300,'#F4EDE1')}${T('A MONTH',20,250,200,'#F2A541')}
+<div class="pill" style="left:40px;top:520px;background:#F4EDE1;color:#14213D;font-size:54px;transform:rotate(-2deg)">7 JOBS · BEFORE TAX</div>${F('a','alif',900,290,.66,false,'fS')}`,
 B:`${bg(.7)}${T('HIGH-PAYING',30,10,200,'#F4EDE1')}${T('STUDENT JOBS',30,190,150,'#F2A541')}
 <div class="tapeR" style="left:-40px;top:430px;width:900px;transform:rotate(-5deg);height:96px;font:68px B;color:#14213D;line-height:96px;letter-spacing:8px;text-align:center;white-space:nowrap;background:#F2A541;border:6px solid #14213D">NOT ALLOWED  NOT ALLOWED</div>
-<div class="pill" style="left:40px;top:560px;background:#D1495B;color:#F4EDE1;font-size:54px;transform:rotate(-2deg)">SELF-EMPLOYED?</div>${F('s','sam',930,290,.68,false,'fS')}`,
-C:`${bg(.7)}${T('£20/HOUR?',30,0,260,'#F4EDE1')}<svg style="position:absolute;left:20px;top:10px" width="1000" height="260" viewBox="0 0 1000 260"><path d="M20 20 L980 240 M980 20 L20 240" stroke="#D1495B" stroke-width="14" opacity=".9" stroke-linecap="round"/></svg>
-${T('ONLY 1 IN 10',30,280,170,'#F2A541')}<div class="pill" style="left:40px;top:520px;background:#F4EDE1;color:#14213D;font-size:48px;transform:rotate(-2deg)">OFFICIAL ONS DATA</div>${F('a','alif',860,300,.62,false,'fT')}`};
+<div class="pill" style="left:40px;top:560px;background:#D1495B;color:#F4EDE1;font-size:54px;transform:rotate(-2deg)">1 JOB ON EVERY LIST</div>${F('s','sam',930,290,.68,false,'fS')}`,
+C:`${bg(.7)}${T('£20/HOUR?',30,0,260,'#F4EDE1')}<svg style="position:absolute;left:20px;top:10px" width="1000" height="260" viewBox="0 0 1000 260"><path d="M20 20 L980 240 M980 20 L20 240" stroke="#D1495B" stroke-width="14" stroke-linecap="round" opacity=".9"/></svg>
+${T('ONLY 1 IN 10',30,280,170,'#F2A541')}<div class="pill" style="left:40px;top:520px;background:#F4EDE1;color:#14213D;font-size:48px;transform:rotate(-2deg)">REAL ONS PAY · 7 JOBS</div>${F('a','alif',860,300,.62,false,'fT')}`};
 const k=process.argv[2];
 fs.writeFileSync('t.html',`<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:B;src:url(Bangers-Regular.ttf)}@font-face{font-family:K;src:url(baloo.ttf);font-weight:100 900}

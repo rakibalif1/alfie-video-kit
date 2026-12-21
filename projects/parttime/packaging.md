@@ -1,8 +1,7 @@
-# Packaging (one promise: "the £254 gap and the banned jobs")
-TITLE (45): Highest-Paying Student Jobs UK: The £254 Trap
-Alt: Highest-Paying Student Jobs UK (Banned Ones Exposed)
-HOOK (spoken, 0:00): "Same visa. Same twenty hours. One student earns £254 a week. Another £360."
-THUMB A: giant "£254" vs "£360", tag "SAME 20 HOURS", Sam shocked face (left), red arrow.
-THUMB B: red "NOT ALLOWED" tape over "HIGH-PAYING JOBS", small "SELF-EMPLOYED?" 
-THUMB C: "£20/HOUR?" crossed, small "ONLY 1 IN 10" (ONS p90 TA £19.99, care £19.83).
-All true: £254.20 = 20h x £12.71; £360 = 20h x £18 (top-quartile TA/care pay, ONS p75 £16.83-16.34, p90 ~£20, so £18 is plausible but a "what if" example: card says "AT £18/HOUR").
+# Packaging (v3, proven formula; one promise: "7 student jobs, real pay, about £1,100-£1,300 a month, one not allowed")
+TITLE (46): Highest-Paying Student Jobs UK (Real Pay 2026)
+Alt: Highest-Paying Student Jobs UK: 7 Jobs, Real Pay Per Month
+HOOK (spoken, 0:00): "How much can a student really make in the UK? Seven jobs, about £1,100 to £1,300 a month. And one job on almost every list is not allowed."
+THUMB A: "£1,300 A MONTH" + "7 JOBS · BEFORE TAX" + Alfie shocked. (best job at 20h: TA median £15.23 x 20 x 52/12 = £1,320)
+THUMB B: "HIGH-PAYING STUDENT JOBS" + red tape NOT ALLOWED + "1 JOB ON EVERY LIST" + Sam.
+THUMB C: crossed "£20/HOUR?" + "ONLY 1 IN 10" + "REAL ONS PAY · 7 JOBS".

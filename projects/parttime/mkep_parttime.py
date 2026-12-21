@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""script_v2.md -> /home/user/parttime/video/episode.json (same voices/chain/cbemo as graduate18)."""
+"""script_v3.md -> /home/user/parttime/video/episode.json (same voices/chain/cbemo as graduate18)."""
 import json,re,os,shutil
-SRC='/home/user/alfie-video-kit/projects/parttime/script_v2.md'
+SRC='/home/user/alfie-video-kit/projects/parttime/script_v3.md'
 G='/home/user/graduate18/video'; V='/home/user/parttime/video'
 os.makedirs(V+'/audio/refs',exist_ok=True)
 for f in os.listdir(G+'/audio/refs'): shutil.copy(G+'/audio/refs/'+f,V+'/audio/refs/'+f)
-e=json.load(open(G+'/episode.json')); e['title']='Highest-Paying Student Jobs UK: The 254 Trap'; e['lines']=[]
+e=json.load(open(G+'/episode.json')); e['title']='Highest-Paying Student Jobs UK: Real Pay 2026'; e['lines']=[]
 for k,v in {'story':'calm','excited':'surprised','sceptical':'thinking','worried':'careful'}.items(): e['cbemo'][k]=e['cbemo'][v]
 sc=None; who={'SAM':'A','ALFIE':'S'}
 def say(t):
