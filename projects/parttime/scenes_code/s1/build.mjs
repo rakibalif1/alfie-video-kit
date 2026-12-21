@@ -9,7 +9,7 @@ const K = D / 21.16;
 const C = captions(T, [[0,'How much money can',0,3],[0,'a student really make',4,7],[0,'in the UK?',8,10],[0,'Real numbers.',11,12],[0,'Seven jobs,',13,14],[0,'from about 1,100 pounds',15,19],[0,'a month to about 1,300',20,25],
  [1,'One job on almost',0,3],[1,'every list is not',4,7],[1,'even allowed on your visa.',8,12],[1,'I will show you which.',13,17],[1,'Stay to the end.',18,21],
  [2,'Wait, which job',0,2],[2,'is not allowed?',3,5],[2,'Tell me.',6,7],[3,'Stay to the end, Alfie.',0,4],[3,'But first, the pay.',5,8]]);
-const photos = ['campus.jpg','studwalk.jpg','pounds.jpg','bar.jpg','barista.jpg','oxford.jpg','mmu.jpg','bar.jpg','studwalk.jpg','bigben.jpg','campus.jpg','pounds.jpg','barista.jpg'];
+const photos = ['exeter.jpg','studwalk.jpg','pounds.jpg','bar.jpg','barista.jpg','oxford.jpg','mmu.jpg','warehouse.jpg','bigben.jpg','kitchen.jpg','deliv2.jpg','sains.jpg','jobc1.jpg'];
 const ptimes0 = [0, 1.7, 3.2, 4.2, 5.4, 7.0, 8.8, 10.4, 12.2, 13.4, 14.6, 17.0, 18.8];
 const ptimes = ptimes0.map(x => +(x * K).toFixed(2));
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
@@ -28,7 +28,7 @@ const html = HEAD(D, css) + `
  <div class="glass n" id="g6" style="left:390px;top:90px;font-size:50px">I WILL SHOW YOU WHICH</div>
  <div class="glass r" id="g7" style="left:400px;top:230px;font-size:62px">STAY TO THE END</div>
  <div class="glass s" id="g8" style="left:420px;top:90px;font-size:62px">BUT FIRST, THE PAY</div>
- ${pic('p1','barista.jpg',350,330,230,150,-4)}${pic('p2','oxford.jpg',640,330,230,150,4)}${pic('p3','bigben.jpg',350,340,150,200,-3)}${pic('p4','mmu.jpg',700,340,230,150,3)}${pic('p5','bar.jpg',350,330,230,150,-3)}
+ ${pic('p1','library.jpg',350,330,230,150,-4)}${pic('p2','lecture.jpg',640,330,230,150,4)}${pic('p3','deliv1.jpg',350,340,150,200,-3)}${pic('p4','classroom.jpg',700,340,230,150,3)}${pic('p5','railpub.jpg',350,330,230,150,-3)}
  ${note('n1', 560, 330, 20)}${note('n2', 400, 300, 10)}${note('n3', 620, 400, 20)}${coin('c1', 420, 380)}${coin('c2', 520, 400)}${coin('c3', 620, 380)}
  ${fig('Aa', 'alif', 40, 120, .78, false)}${figF('As', 'samf', 960, 120, .78, true)}
  ${ticker('tk', '7 JOBS  ·  £1,100 - £1,300 A MONTH  ·  REAL PAY, REAL RULES')}

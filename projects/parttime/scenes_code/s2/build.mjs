@@ -15,7 +15,7 @@ const C = captions(T, [
  [10,'And if I work 22 hours?',0,5],[11,'Then you went over the limit.',0,5],[11,'Do not do that in term time.',6,12],[11,'Count your hours every single week.',13,18],
  [12,'For 20 hours, not even Superman',0,5],[12,'could fit a second job.',6,10],[13,'Exactly. Even he needs sleep.',0,4],[13,'Count your hours.',5,7]]);
 const P = (a) => a; // photo seq [time, file]
-const seq0 = [[0,'clock.jpg'],[1.4,'mmu.jpg'],[3.0,'studwalk.jpg'],[4.6,'campus.jpg'],[5.4,'bigben.jpg'],[7.2,'oxford.jpg'],[8.1,'mmu.jpg'],[9.6,'studwalk.jpg'],[10.8,'campus.jpg'],[12.6,'clock.jpg'],[14.2,'mmu.jpg'],[16.0,'campus.jpg'],[17.2,'pounds.jpg'],[18.9,'oxford.jpg'],[20.4,'barista.jpg'],[21.8,'pounds.jpg'],[23.2,'studwalk.jpg'],[24.7,'pounds.jpg'],[26.2,'oxford.jpg'],[27.9,'barista.jpg'],[29.6,'bar.jpg'],[31.1,'studwalk.jpg'],[32.8,'campus.jpg'],[34.6,'mmu.jpg'],[36.0,'bar.jpg'],[37.4,'pounds.jpg'],[39.0,'clock.jpg'],[40.0,'bar.jpg'],[41.9,'bigben.jpg'],[43.5,'mmu.jpg'],[45.3,'clock.jpg'],[47.1,'clock.jpg'],[49.0,'campus.jpg'],[50.8,'studwalk.jpg'],[52.6,'oxford.jpg']];
+const seq0 = [[0.0,'clock.jpg'],[2.1,'mmu.jpg'],[4.2,'tulane_f.jpg'],[6.3,'bigben.jpg'],[8.4,'oxford.jpg'],[10.4,'lecture.jpg'],[12.5,'classroom.jpg'],[14.6,'library.jpg'],[16.7,'oxhs.jpg'],[18.8,'oxrose.jpg'],[20.9,'lbus.jpg'],[23.0,'exeter.jpg'],[25.1,'pounds.jpg'],[27.2,'jobc1.jpg'],[29.3,'jobc2.jpg'],[31.3,'sains.jpg'],[33.4,'waitrose.jpg'],[35.5,'warehouse.jpg'],[37.6,'bar.jpg'],[39.7,'barista.jpg'],[41.8,'kitchen.jpg'],[43.9,'deliv1.jpg'],[46.0,'deliv2.jpg'],[48.1,'railpub.jpg'],[50.2,'armpub.jpg']];
 const seq = seq0.map(([a,b]) => [+(a * K).toFixed(2), b]);
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
 const g = (id, cls, x, y, fs, txt) => `<div class="glass ${cls}" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px">${txt}</div>`;
@@ -41,7 +41,7 @@ const html = HEAD(D, css) + `
  ${g('g20','r',470,90,70,'22 HOURS?')}<div class="tape" id="tp2" style="left:340px;top:200px">OVER THE LIMIT</div>${g('g21','n',390,310,48,'NOT IN TERM TIME')}${g('g22','s',390,400,52,'COUNT YOUR HOURS')}
  ${g('g23','n',330,90,56,'NOT EVEN SUPERMAN')}${g('g24','t',400,90,50,'EVEN HE NEEDS SLEEP')}${g('g25','s',420,170,60,'COUNT YOUR HOURS')}
  <div class="cape" id="cape"></div>
- ${pic('p1','barista.jpg',360,340,210,140,-4)}${pic('p2','oxford.jpg',650,340,210,140,4)}${pic('p3','bigben.jpg',380,310,140,190,-3)}${pic('p4','bar.jpg',660,340,210,140,3)}${pic('p5','mmu.jpg',360,420,170,110,-3)}${pic('p6','studwalk.jpg',650,330,210,140,4)}
+ ${pic('p1','classroom.jpg',360,340,210,140,-4)}${pic('p2','oxhs.jpg',650,340,210,140,4)}${pic('p3','deliv1.jpg',380,310,140,190,-3)}${pic('p4','armpub.jpg',660,340,210,140,3)}${pic('p5','library.jpg',360,420,170,110,-3)}${pic('p6','lecture.jpg',650,330,210,140,4)}
  ${note('n1', 440, 200, 20)}${note('n2', 620, 160, 10)}${note('n3', 520, 360, 20)}${note('n4', 700, 300, 10)}${note('n5', 380, 330, 20)}${coin('c1', 560, 330)}${coin('c2', 640, 350)}${coin('c3', 480, 300)}${coin('c4', 740, 360)}
  ${fig('Aa', 'alif', 60, 120, .78, false)}${figF('As', 'samf', 940, 120, .78, true)}
  ${ticker('tk', '20 HOURS A WEEK  ·  £12.71 PER HOUR  ·  £254.20 A WEEK  ·  HOLIDAYS: FULL-TIME')}
