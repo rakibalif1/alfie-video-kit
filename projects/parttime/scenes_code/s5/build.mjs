@@ -15,7 +15,7 @@ const C = captions(T, [
  [b+4,'If you are self-employed,',0,4],[b+4,'yes, that is the problem.',5,9],[b+4,'Many lists show those jobs.',10,14],[b+4,'If a company employs you',15,19],[b+4,'and gives you a payslip,',20,25],[b+4,'that is different.',26,28],[b+4,'Not sure? Ask your',29,32],[b+4,"university's international team first.",33,36],
  [b+5,'Entertainer is banned too,',0,3],[b+5,'so no Michael Jackson',4,7],[b+5,'career for me.',8,10],
  [b+6,'Not on a student visa, Alfie.',0,5],[b+6,'Not even the moonwalk.',6,9]]);
-const seq = [[0,'bar.jpg'],[w(b,7)-.1,'barista.jpg'],[w(b,15)-.1,'freelance.jpg'],[w(b,21)-.1,'pounds.jpg'],[w(b+1,0),'pounds.jpg'],[w(b+2,2),'office.jpg'],[w(b+2,13),'freelance.jpg'],[w(b+2,19),'football.jpg'],[w(b+2,25),'stage.jpg'],[w(b+2,29),'office.jpg'],[w(b+3,0),'pounds.jpg'],[w(b+4,0),'freelance.jpg'],[w(b+4,15),'bar.jpg'],[w(b+4,29),'campus_x'],[w(b+5,0),'stage.jpg'],[w(b+5,6),'stage.jpg'],[w(b+6,0),'bar.jpg']].filter(s => s[1] !== 'campus_x');
+const seq = [[0,'bar.jpg'],[w(b,7)-.1,'barista.jpg'],[w(b,12)-.1,'payslip.jpg'],[w(b,15)-.1,'freelance.jpg'],[w(b,21)-.1,'metpay.jpg'],[w(b+2,13)-.1,'shopowner.jpg'],[w(b+2,19),'football.jpg'],[w(b+2,25),'alexpal.png'],[w(b+2,29),'office.jpg'],[w(b+3,0),'tutor.jpg'],[w(b+4,0),'market.jpg'],[w(b+4,15),'starmugs.jpg'],[w(b+5,0),'stage.jpg'],[w(b+6,0),'fish.jpg']];
 // ensure strictly increasing times
 for (let i = 1; i < seq.length; i++) if (seq[i][0] <= seq[i-1][0] + .3) seq[i][0] = seq[i-1][0] + .35;
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
@@ -31,8 +31,8 @@ const html = HEAD(D, css) + `
  ${g('g6','s',440,90,60,'OFFER 2!!')}
  <div class="tape" id="tp1" style="left:350px;top:60px">NOT ALLOWED</div>
  ${g('c1','r',340,190,38,'1. SELF-EMPLOYED')}${g('c2','r',340,248,38,'2. BUSINESS ACTIVITY')}${g('c3','r',340,306,38,'3. PRO SPORT / COACH')}${g('c4','r',340,364,38,'4. ENTERTAINER')}${g('c5','r',340,422,38,'5. PERMANENT FULL-TIME')}
- ${pic('p1','football.jpg',690,320,220,148,4)}${pic('p2','stage.jpg',690,320,220,148,-3)}${pic('p3','office.jpg',690,320,220,148,3)}${pic('p4','freelance.jpg',690,130,220,148,3)}
- ${g('g7','n',350,90,46,'FREELANCING?')}${g('g8','n',350,160,42,'OWN TUTORING BUSINESS?')}
+ ${pic('p1','football.jpg',690,320,220,148,4)}${pic('p2','stage.jpg',690,320,220,148,-3)}${pic('p3','office.jpg',690,320,220,148,3)}
+ ${g('g7','n',350,400,46,'FREELANCING?')}${g('g8','n',350,460,42,'OWN TUTORING BUSINESS?')}
  ${g('g9','r',340,80,40,'SELF-EMPLOYED = NOT OK')}${g('g10','t',340,150,40,'EMPLOYED + PAYSLIP = OK')}${g('g11','n',340,220,40,'NOT SURE? ASK YOUR UNI')}${g('g12','s',340,290,40,'INTERNATIONAL TEAM FIRST')}
  ${g('g13','r',360,90,46,'ENTERTAINER = BANNED')}${g('g14','s',360,160,46,'MICHAEL JACKSON?')}<div class="glove" id="gl" style="left:830px;top:150px">&#129508;</div>
  ${g('g15','r',350,90,48,'NOT ON A STUDENT VISA')}${g('g16','s',350,160,60,'NOT EVEN THE MOONWALK')}
@@ -73,7 +73,7 @@ const WK=(li,k)=>W.find(x=>x.li===li&&x.k===k).a;
 sticker('#p1',${w(b+2,19)},${w(b+2,25)},4);sticker('#p2',${w(b+2,25)},${w(b+2,29)},-3);sticker('#p3',${w(b+2,29)},EN(2),3);
 point('#As',${w(b+2,7)},'.arL',1);
 // freelancing question
-pop('#g7',${w(b+3,0)},EN(3),-2);pop('#g8',${w(b+3,2)},EN(3),2);sticker('#p4',${w(b+3,1)},EN(3),3);face('#Aa','T',${w(b+3,0)});tiltH('#Aa',-8,${w(b+3,0)},.2);tiltH('#Aa',0,EN(3),.3);
+pop('#g7',${w(b+3,0)},EN(3),-2);pop('#g8',${w(b+3,2)},EN(3),2);face('#Aa','T',${w(b+3,0)});tiltH('#Aa',-8,${w(b+3,0)},.2);tiltH('#Aa',0,EN(3),.3);
 // sam answers
 pop('#g9',${w(b+4,0)},${w(b+4,15)},-2);pop('#g10',${w(b+4,15)},${w(b+4,29)},2);nod('#As',${w(b+4,26)},2);face('#Aa','H',${w(b+4,26)});
 pop('#g11',${w(b+4,29)},EN(4),-2);pop('#g12',${w(b+4,31)},EN(4),2);face('#As','C',${w(b+4,0)});
