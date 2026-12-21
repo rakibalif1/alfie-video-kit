@@ -1,0 +1,94 @@
+{
+ "narrator": "N",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb"
+  ],
+  "A": [
+   "bf_isabella",
+   1.0,
+   "en-gb"
+  ],
+  "S": [
+   "am_adam",
+   1.0,
+   "en-us"
+  ]
+ },
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Three hundred pounds and six points.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "That's the penalty for driving with no insurance.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "But you can pay for insurance... and still get nothing back.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "In this video, five legal ways to lower your quote. And three tricks that can void your cover.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One of them is probably in your feed right now.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Meet Aisha. She moved from Karachi to the you-kay for her masters.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "She has a clean licence and five years of careful driving.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "She gets her first you-kay quote. And stares.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Her classmate, same age, same car, sees a much lower number.",
+   "scene": 8
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "Sam, is the quote wrong? Why is it so high?",
+   "scene": 9
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Good question, Alfie. It's not wrong. It's how insurers think.",
+   "scene": 9
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "So Sam, my cousin says just give a cheaper address. Problem solved?",
+   "scene": 10
+  }
+ ]
+}
