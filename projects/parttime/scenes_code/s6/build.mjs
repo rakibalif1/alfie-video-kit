@@ -14,7 +14,7 @@ const C = captions(T, [
  [Q,'What should the CV say?',0,4],
  [R,'Keep it short and clear.',0,4],[R,'Name, contact details,',5,9],[R,'education,',10,11],[R,'and any work or volunteering.',12,15],[R,'Leave out your age',16,19],[R,'and date of birth.',20,23],[R,'Then ask the employer one thing:',24,30],[R,'what is the hourly pay?',31,35],
  [M,'Want more money?',0,2],[M,'In the holidays,',3,5],[M,'you can work full-time.',6,10],[M,'40 hours at 12.71',11,14],[M,'is £508.40 before tax.',15,19],[M,'A work placement',20,23],[M,'that is part of your course',24,29],[M,'can also be paid.',30,33]]);
-const seq0 = [[0,'jobc.jpg'],[2.4,'pounds.jpg'],[5.0,'jobc.jpg'],[8.0,'note20.jpg'],[10.2,'campus.jpg'],[12.6,'jobc.jpg'],[14.7,'shop.jpg'],[16.8,'bar.jpg'],[18.6,'barista.jpg'],[20.6,'campus.jpg'],[22.4,'paper.jpg'],[26.2,'calendar.jpg'],[29.0,'jobc.jpg'],[32.2,'pounds.jpg'],[34.2,'calendar.jpg'],[36.4,'pounds.jpg'],[38.8,'note20.jpg'],[41.0,'campus.jpg'],[43.0,'pounds.jpg']];
+const seq0 = [[0,'jobc.jpg'],[3.0,'jc2.jpg'],[5.8,'jc3.jpg'],[8.6,'oxhigh.jpg'],[10.2,'mmu.jpg'],[14.7,'shop.jpg'],[16.8,'bar.jpg'],[18.6,'barista.jpg'],[20.6,'coffee.jpg'],[22.4,'paper.jpg'],[28.0,'calendar.jpg'],[31.0,'note20.jpg'],[34.2,'pounds.jpg'],[38.8,'boe2.jpg'],[41.0,'campus.jpg'],[43.4,'boe.jpg']];
 const seq = seq0.map(([a,b]) => [+(a * K).toFixed(2), b]);
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
 const g = (id, cls, x, y, fs, txt) => `<div class="glass ${cls}" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px">${txt}</div>`;
@@ -38,7 +38,7 @@ const html = HEAD(D, css) + `
  ${g('g12','n',400,80,56,'WANT MORE MONEY?')}<div class="sun2" id="sun" style="left:830px;top:90px"></div>${g('g13','s',360,170,50,'HOLIDAYS = FULL-TIME')}
  ${g('g14','n',340,80,46,'40 HOURS x £12.71 =')}<div class="glass s" id="g15" style="left:400px;top:170px;font-size:100px;padding:8px 30px 12px">£<span id="cv2">0.00</span></div>${g('g16','t',470,310,46,'BEFORE TAX')}
  ${g('g17','r',330,90,50,'WORK PLACEMENT')}${g('g18','s',400,180,56,'CAN BE PAID TOO')}
- ${pic('p1','pounds.jpg',700,340,210,140,3)}${pic('p2','campus.jpg',360,340,210,140,-3)}${pic('p3','shop.jpg',360,350,210,140,-4)}${pic('p4','bar.jpg',620,340,200,140,3)}${pic('p5','barista.jpg',700,380,200,140,-3)}${pic('p6','jobc.jpg',380,350,210,140,3)}
+ ${pic('p1','dstreet.jpg',700,340,210,140,3)}${pic('p2','classroom.jpg',360,340,210,140,-3)}${pic('p3','shop.jpg',360,350,210,140,-4)}${pic('p4','bar.jpg',620,340,200,140,3)}${pic('p5','barista.jpg',700,380,200,140,-3)}${pic('p6','jobc.jpg',380,350,210,140,3)}
  ${note('n1', 560, 330, 20)}${note('n2', 400, 320, 10)}${coin('c1', 500, 350)}${coin('c2', 620, 350)}${note('n3', 700, 300, 20)}
  ${fig('Aa', 'alif', 60, 120, .78, false)}${figF('As', 'samf', 940, 120, .78, true)}
  ${ticker('tk', 'STEP 1 FIND A JOB  ·  STEP 2 CAREERS SERVICE  ·  STEP 3 WALK IN  ·  40 HRS x £12.71 = £508.40')}

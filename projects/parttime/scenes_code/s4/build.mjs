@@ -15,7 +15,7 @@ const C = captions(T, [
  [Cc,'At minimum wage,',0,1],[Cc,'about 251 of 254.',2,5],[Cc,'My rounded sums,',6,10],[Cc,'so check your payslip.',11,14],
  [Dd,'And for a whole year?',0,4],
  [E,'20 hours a week,',0,3],[E,'52 weeks, at 12.71',4,8],[E,'is about 13,200 pounds.',9,12],[E,'The tax on that',13,16],[E,'is only about 130 pounds.',17,20],[E,'Most students work',21,24],[E,'fewer weeks, so even less.',25,n(E)]]);
-const seq0 = [[0,'hmrc.jpg'],[2.2,'pounds.jpg'],[4.4,'hmrc.jpg'],[6.5,'hmrc.jpg'],[8.3,'studwalk.jpg'],[10.3,'campus.jpg'],[12.2,'pounds.jpg'],[14.2,'campus.jpg'],[16.5,'note20.jpg'],[18.8,'pounds.jpg'],[21.7,'calendar.jpg'],[24.2,'clock.jpg'],[26.8,'pounds.jpg'],[29.3,'calendar.jpg'],[31.6,'studwalk.jpg'],[33.5,'hmrc.jpg']];
+const seq0 = [[0,'hmrc.jpg'],[2.4,'pounds.jpg'],[5.0,'taxret.jpg'],[7.4,'treas.jpg'],[10.3,'campus.jpg'],[12.4,'boe.jpg'],[14.5,'boe2.jpg'],[17.5,'note20.jpg'],[21.7,'calendar.jpg'],[25.5,'clock.jpg'],[29.5,'oxhigh.jpg']];
 const seq = seq0.map(([a,b]) => [+(a * K).toFixed(2), b]);
 const pic = (id, src, x, y, wd, h, r) => `<div class="pic" id="${id}" style="left:${x}px;top:${y}px;width:${wd}px;height:${h}px;transform:rotate(${r}deg)"><img src="assets/${src}"/></div>`;
 const g = (id, cls, x, y, fs, txt) => `<div class="glass ${cls}" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px">${txt}</div>`;
@@ -42,7 +42,7 @@ const html = HEAD(D, css) + `
  ${g('g12','n',360,80,46,'20 HOURS x 52 WEEKS')}<div class="yr" id="yr" style="left:380px;top:170px">${wk}</div>
  <div class="glass s" id="g13" style="left:400px;top:360px;font-size:92px;padding:8px 30px 12px">£<span id="cv">0</span></div>
  <div class="bar" id="bar" style="left:360px;top:300px"><i></i></div>${g('g14','r',420,370,56,'TAX ONLY ~£130')}${g('g15','t',400,90,48,'FEWER WEEKS = EVEN LESS')}
- ${pic('p1','hmrc.jpg',700,330,210,140,3)}${pic('p2','campus.jpg',350,340,210,140,-3)}${pic('p3','pounds.jpg',680,340,210,140,4)}${pic('p4','calendar.jpg',360,350,200,140,-3)}${pic('p5','campus.jpg',690,340,210,140,3)}
+ ${pic('p1','dstreet.jpg',700,330,210,140,3)}${pic('p2','jc3.jpg',350,340,210,140,-3)}${pic('p3','barista.jpg',680,340,210,140,4)}${pic('p4','jc2.jpg',360,350,200,140,-3)}${pic('p5','bar.jpg',690,340,210,140,3)}
  ${note('n1', 560, 330, 20)}${note('n2', 400, 320, 10)}${coin('c1', 500, 340)}${coin('c2', 620, 350)}
  ${fig('Aa', 'alif', 60, 120, .78, false)}${figF('As', 'samf', 940, 120, .78, true)}
  ${ticker('tk', '£12,570 TAX-FREE A YEAR  ·  £242 A WEEK NO NI  ·  £254 -> £251  ·  ~£13,200 A YEAR, ~£130 TAX')}
