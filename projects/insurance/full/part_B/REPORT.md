@@ -1,0 +1,4 @@
+# part_B (scene 3 WHY HIGH) - NOT RENDERED YET, waiting for audio/words.json + sections.json
+Built: build.py (anchors on Whisper words, auto-cuts <=2.9 s, puppets Sam+Alfie in the 2 dialogue shots with blink/talk/arm), lib.py, style.css, pup.json (via pup.mjs), assets -> ../assets symlink. Lint 0 errors. Preview with PROVISIONAL timing checked on snapshots.
+To finish: when audio/words.json + sections.json (key "WHY HIGH") exist run `python3 build.py` (fix any "MISSING anchor"/"ORDER" line by editing the anchor phrases near SH=[]), then `CHROME=/opt/pw-browsers/chromium setsid nohup npx hyperframes render --workers 1 -o part_B.mp4 &`, then check a dialogue frame mid-line (mouth/arm animation not eyeballed) and the 3 s cap.
+Weak: no UK photo of a driver at a wheel (modern Jaguar wheel used), traffic photos mix colour bus + 1950s B&W, calculator photo is a Sharp calculator in a case. Voice/laugh not heard (none in this scene).

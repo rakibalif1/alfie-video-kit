@@ -1,0 +1,13 @@
+
+◆  Rendering part_D → /home/user/alfie-video-kit/projects/insurance/full/part_D/part_D.mp4
+   30fps · looks (CRF 16) · 1 workers
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 77 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: env
+  Waiting for another render to finish (pid 11275, project /home/user/alfie-video-kit/projects/insurance/full/part_B, running 2s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: /root/.cache/hyperframes/locks/render.lock
