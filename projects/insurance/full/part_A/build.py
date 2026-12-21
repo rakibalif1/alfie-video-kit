@@ -46,11 +46,11 @@ def std(img,col,words,pos="50% 50%",lab="",side="L",size=150,tg=None,fit_="cover
 def kin(words,col_blk,size=190,tg=None,img=None,qc=False):
     def f(t):
         b=block(1050,130,740,780,col_blk,2,0,3,True)
-        if qc: b+=f'<div class="cw pop" data-at="{t+0.2}" style="left:1090px;top:200px"><div class="qc" style="position:relative;width:640px;height:560px"><div class="qh">YOUR QUOTE</div><div class="qv" style="font-size:230px">£££</div><div class="qa" style="font-size:130px;color:{RED}">▲</div></div></div>'
-        if img: b+=photo(img,1000,170,820,660,2,"50% 50%",t+0.1,kb=1.05)
+        if qc: b+=f'<div class="cw pop" data-at="{t+0.08}" style="left:1090px;top:200px"><div class="qc" style="position:relative;width:640px;height:560px"><div class="qh">YOUR QUOTE</div><div class="qv" style="font-size:230px">£££</div><div class="qa" style="font-size:130px;color:{RED}">▲</div></div></div>'
+        if img: b+=photo(img,1000,170,820,660,2,"50% 50%",t+0.02,kb=1.05)
         y=170
         for i,wd in enumerate(words):
-            b+=ransom(wd,120,y,size,[-3,3,-2][i%3],t+0.1+0.3*i); y+=size*1.55
+            b+=ransom(wd,120,y,size,[-3,3,-2][i%3],t+0.02+0.3*i); y+=size*1.55
         if tg: b+=tag(tg,1090,430,t+0.7,SAF,NAVY,56,-4)
         return b
     return f
@@ -70,20 +70,20 @@ def dlg(a,b,txtA,txtB):
     return f
 
 def hook1(t):
-    return block(70,130,1780,780,CREAM,-1,0,41,False)+ransom("£300",150,170,300,-3,t+0.05,stag=.03)+ransom("+ 6 POINTS",160,520,210,2,t+0.4)+f'<div class="void pop" data-at="{t+0.9}" style="position:absolute;left:1080px;top:720px;font:700 100px Bangers;color:{RED};border:12px solid {RED};padding:10px 30px;transform:rotate(-8deg);background:rgba(255,255,255,.6)">NO INSURANCE</div>'
+    return block(70,130,1780,780,CREAM,-1,0,41,False)+ransom("£300",150,170,300,-3,t+0.05,stag=.03)+ransom("+ 6 POINTS",160,520,210,2,t+0.15)+f'<div class="void pop" data-at="{t+0.9}" style="position:absolute;left:1080px;top:720px;font:700 100px Bangers;color:{RED};border:12px solid {RED};padding:10px 30px;transform:rotate(-8deg);background:rgba(255,255,255,.6)">NO INSURANCE</div>'
 def police(t): return std("police_uk.jpg",RED,["NO","INSURANCE"],"50% 50%","UK ROADSIDE STOP",size=100)(t)
 def certv(t):
-    return block(60,120,1800,800,NAVY,0,0,42,False)+cert(560,230,t+0.1,void_at=t+1.6)+ransom("PAID ≠ COVERED",330,740,120,-2,t+1.7)
+    return block(60,120,1800,800,NAVY,0,0,42,False)+cert(560,230,t+0.02,void_at=t+1.6)+ransom("PAID ≠ COVERED",330,740,120,-2,t+1.7)
 def split(t):
-    return block(60,130,1800,780,NAVY,0,0,43,False)+ticks(150,300,t+0.1,"✓",TEAL,3,["LEGAL FIX 1","LEGAL FIX 2","LEGAL FIX 3"])+ticks(1050,300,t+1.0,"✗",RED,3,["TRAP 1","TRAP 2","TRAP 3"])+ransom("5 LEGAL · 3 VOID",420,170,110,-2,t+0.2,cols=[(CREAM,NAVY),(SAF,NAVY)])
+    return block(60,130,1800,780,NAVY,0,0,43,False)+ticks(150,300,t+0.02,"✓",TEAL,3,["LEGAL FIX 1","LEGAL FIX 2","LEGAL FIX 3"])+ticks(1050,300,t+1.0,"✗",RED,3,["TRAP 1","TRAP 2","TRAP 3"])+ransom("5 LEGAL · 3 VOID",420,170,110,-2,t+0.08,cols=[(CREAM,NAVY),(SAF,NAVY)])
 def feed(t): return std("phone_feed.jpg",SAF,["IN YOUR","FEED?"],"50% 50%","A SOCIAL FEED",side="R",size=130)(t)
 def aisha(t):
     return block(1000,130,820,780,SAF,2,0,44,True)+photo("karachi.jpg",90,130,950,700,-2,"50% 50%",t,label="KARACHI",kb=1.06)+ransom("AISHA",1060,200,200,3,t+0.3)+tag("FICTIONAL EXAMPLE",1090,520,t+0.9,NAVY,CREAM,50,-3)
 def licpass(t): return std("passports.jpg",BLUE,["CLEAN","LICENCE"],"50% 50%","LICENCE + PASSPORT",size=130)(t)
 def licyrs(t): return kin(["5 YEARS","CAREFUL"],TEAL,150,tg="CLEAN RECORD",img="learner_car.jpg")(t)
 def quote(t):
-    return block(60,130,1800,780,NAVY,0,0,45,False)+f'<div class="cw pop" data-at="{t+0.1}" style="left:560px;top:180px"><div class="qc" style="position:relative;width:800px;height:640px"><div class="qh">YOUR QUOTE</div><div class="qv" style="font-size:260px;color:{RED}">£???</div><div class="qa" style="font-size:150px;color:{RED}">▲</div></div></div>'+ransom("STARES",130,150,150,-4,t+0.5)
-def classmate(t): return std("students_uk.jpg",TEAL,["MUCH","LOWER?"],"50% 50%","SAME AGE · SAME CAR",side="R",size=150)(t)
+    return block(60,130,1800,780,NAVY,0,0,45,False)+f'<div class="cw pop" data-at="{t+0.02}" style="left:560px;top:180px"><div class="qc" style="position:relative;width:800px;height:640px"><div class="qh">YOUR QUOTE</div><div class="qv" style="font-size:260px;color:{RED}">£???</div><div class="qa" style="font-size:150px;color:{RED}">▲</div></div></div>'+ransom("STARES",130,150,150,-4,t+0.5)
+def classmate(t): return std("learner_car.jpg",TEAL,["MUCH","LOWER?"],"50% 50%","SAME AGE · SAME CAR",side="R",size=150)(t)
 def mistake(t): return std("puzzled.jpg",RED,["MISTAKE?"],"50% 40%","AISHA",size=170)(t)
 SH=[]
 def S(anchors,bg,*lays): SH.append((anchors,bg,list(lays)))

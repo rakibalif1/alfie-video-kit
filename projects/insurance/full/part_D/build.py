@@ -51,35 +51,35 @@ def P(img,col,words,lab,side="L",size=150,tg=None,pos="50% 50%"):
     return std(img,col,words,pos,lab,side,size,tg)
 def certL(void,col=TEAL):
     def f(t):
-        b=block(60,140,1800,780,col,0,0,41,False)+cert(330,70,t+0.1,t+0.9 if void else None).replace('class="cert pop"','class="cert pop" data-z="1"',1).replace('style="','style="zoom:1.9;',1)
+        b=block(60,140,1800,780,col,0,0,41,False)+cert(330,70,t+0.02,t+0.9 if void else None).replace('class="cert pop"','class="cert pop" data-z="1"',1).replace('style="','style="zoom:1.9;',1)
         return b+ransom("VOID" if void else "COVER?",90,200,150,-3,t+0.3) if False else b
     return f
 def big(words,col,size=170,tg=None,img=None,ix=1000):
     def f(t):
         b=block(60,130,1800,780,col,0,0,hash(str(words))%40,False)
-        if img: b+=photo(img,ix,170,820,660,2,"50% 50%",t+0.1,kb=1.05)
+        if img: b+=photo(img,ix,170,820,660,2,"50% 50%",t+0.02,kb=1.05)
         y=190
         for i,wd in enumerate(words):
-            b+=ransom(wd,110,y,size,[-3,3,-2][i%3],t+0.1+0.3*i); y+=size*1.5
+            b+=ransom(wd,110,y,size,[-3,3,-2][i%3],t+0.02+0.3*i); y+=size*1.5
         if tg: b+=tag(tg,110,min(y+30,740),t+0.8,SAF if col!=SAF else NAVY,NAVY if col!=SAF else CREAM,56,-3)
         return b
     return f
 def lst(items,col,sym,symcol,title=None,size=1):
     def f(t):
         b=block(60,130,1800,780,col,0,0,43,False)
-        if title: b+=ransom(title,120,160,110,-2,t+0.1)
-        return b+ticks(220,330,t+0.4,sym,symcol,len(items),items)
+        if title: b+=ransom(title,120,160,110,-2,t+0.02)
+        return b+ticks(220,330,t+0.15,sym,symcol,len(items),items)
     return f
 def gag1(t):
-    return block(0,0,1920,1080,NAVY,0,0,45,False)+photo("titanic.jpg",110,130,820,760,-3,"50% 50%",t+0.1,label="NOT A REAL FACT, A JOKE",kb=1.05)+ransom("FRONTING:",980,200,130,3,t+0.2)+ransom("THE TITANIC",980,420,125,-3,t+0.55)+ransom("OF INSURANCE",980,640,125,2,t+0.9)
+    return block(0,0,1920,1080,NAVY,0,0,45,False)+photo("titanic.jpg",110,130,820,760,-3,"50% 50%",t+0.02,label="NOT A REAL FACT, A JOKE",kb=1.05)+ransom("FRONTING:",980,200,100,3,t+0.08)+ransom("THE TITANIC",980,400,88,-3,t+0.55)+ransom("OF INSURANCE",980,600,80,2,t+0.9)
 def gag2(t):
-    return block(0,0,1920,1080,NAVY,0,0,46,False)+photo("titanic.jpg",110,130,820,760,-3,"50% 50%",t,label="NOT A REAL FACT, A JOKE",kb=1.05)+ransom("LOOKS FINE",980,230,150,3,t+0.1)+ransom("UNTIL IT",980,450,150,-3,t+0.4)+ransom("DOESN'T.",980,670,160,2,t+0.7,cols=[(RED,"#fff"),(CREAM,RED)])
+    return block(0,0,1920,1080,NAVY,0,0,46,False)+photo("titanic.jpg",110,130,820,760,-3,"50% 50%",t,label="NOT A REAL FACT, A JOKE",kb=1.05)+ransom("LOOKS FINE",980,230,100,3,t+0.02)+ransom("UNTIL IT",980,450,110,-3,t+0.15)+ransom("DOESN'T.",980,670,115,2,t+0.7,cols=[(RED,"#fff"),(CREAM,RED)])
 def disc(t):
-    return block(0,0,1920,1080,NAVY,0,0,47,False)+f'<div class="cw pop" data-at="{t+0.1}" style="left:200px;top:230px;width:1520px;color:#fff;text-align:center"><div style="font:700 96px Bangers;letter-spacing:4px;color:{SAF}">GENERAL INFORMATION</div><div style="font:600 66px Inter,sans-serif;line-height:1.3;margin-top:30px">Not financial or legal advice.<br>Check GOV.UK and the FCA<br>for your own case.</div></div>'
+    return block(0,0,1920,1080,NAVY,0,0,47,False)+f'<div class="cw pop" data-at="{t+0.02}" style="left:200px;top:230px;width:1520px;color:#fff;text-align:center"><div style="font:700 96px Bangers;letter-spacing:4px;color:{SAF}">GENERAL INFORMATION</div><div style="font:600 66px Inter,sans-serif;line-height:1.3;margin-top:30px">Not financial or legal advice.<br>Check GOV.UK and the FCA<br>for your own case.</div></div>'
 def sub(t):
-    return block(0,0,1920,1080,NAVY,0,0,48,False)+ransom("SUBSCRIBE",260,230,220,-2,t+0.1)+tag("DESI THINKERS UK - MORE GUIDES LIKE THIS",330,640,t+0.7,SAF,NAVY,58,-2)
+    return block(0,0,1920,1080,NAVY,0,0,48,False)+ransom("SUBSCRIBE",260,230,220,-2,t+0.02)+tag("DESI THINKERS UK - MORE GUIDES LIKE THIS",330,640,t+0.7,SAF,NAVY,58,-2)
 def aisha(t):
-    b=block(60,130,1800,780,TEAL,0,0,49,False)+photo("karachi.jpg",110,170,860,680,-2,"50% 50%",t+0.1,label="AISHA'S STORY",kb=1.05)
+    b=block(60,130,1800,780,TEAL,0,0,49,False)+photo("karachi.jpg",110,170,860,680,-2,"50% 50%",t+0.02,label="AISHA'S STORY",kb=1.05)
     return b+ransom("REAL",1060,200,190,3,t+0.3)+ransom("PAYS OUT",1010,450,170,-3,t+0.7)+tag("COMPARED WIDELY. TRUE DETAILS.",1010,720,t+1.2,SAF,NAVY,44,-3)
 def dlg(*a):
     def f(t):

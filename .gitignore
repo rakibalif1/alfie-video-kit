@@ -10,3 +10,6 @@ projects/insurance/full/part_*/work-*/
 projects/insurance/full/part_*/.part_*.hf-transaction-*/
 projects/insurance/full/part_*/render.log
 projects/insurance/full/part_*/*.mp4
+projects/insurance/full/*.mp4
+projects/insurance/full/audio/*.wav
+projects/insurance/full/part_*/.part_*

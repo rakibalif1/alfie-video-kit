@@ -45,11 +45,11 @@ def std(img,col,words,pos="50% 50%",lab="",side="L",size=150,tg=None,fit_="cover
 def kin(words,col_blk,size=190,tg=None,img=None,qc=False):
     def f(t):
         b=block(1050,130,740,780,col_blk,2,0,3,True)
-        if qc: b+=f'<div class="cw pop" data-at="{t+0.2}" style="left:1090px;top:200px"><div class="qc" style="position:relative;width:640px;height:560px"><div class="qh">YOUR QUOTE</div><div class="qv" style="font-size:230px">£££</div><div class="qa" style="font-size:130px;color:{RED}">▲</div></div></div>'
-        if img: b+=photo(img,1000,170,820,660,2,"50% 50%",t+0.1,kb=1.05)
+        if qc: b+=f'<div class="cw pop" data-at="{t+0.08}" style="left:1090px;top:200px"><div class="qc" style="position:relative;width:640px;height:560px"><div class="qh">YOUR QUOTE</div><div class="qv" style="font-size:230px">£££</div><div class="qa" style="font-size:130px;color:{RED}">▲</div></div></div>'
+        if img: b+=photo(img,1000,170,820,660,2,"50% 50%",t+0.02,kb=1.05)
         y=170
         for i,wd in enumerate(words):
-            b+=ransom(wd,120,y,size,[-3,3,-2][i%3],t+0.1+0.3*i); y+=size*1.55
+            b+=ransom(wd,120,y,size,[-3,3,-2][i%3],t+0.02+0.3*i); y+=size*1.55
         if tg: b+=tag(tg,1090,430,t+0.7,SAF,NAVY,56,-4)
         return b
     return f
@@ -59,7 +59,7 @@ def numcard(n,words,col,img,lab,tg=None,side="L",size=130):
         px=90 if side=="L" else 830; rx=1030 if side=="L" else 110
         s=block(60 if side=="L" else 800,120,1060 if side=="L" else 1060,800,col,2,0,40+n,True)
         s+=photo(img,px+30,170,900,700,-2 if side=="L" else 2,"50% 50%",t,label=lab,kb=1.06) if side=="L" else photo(img,px+130,170,900,700,2,"50% 50%",t,label=lab,kb=1.06)
-        s+=f'<div class="tk pop" data-at="{t+0.2}" style="left:{1000 if side=="L" else 100}px;top:160px"><i style="background:{TEAL};width:150px;height:150px;line-height:156px;font-size:110px">{n}</i></div>'
+        s+=f'<div class="tk pop" data-at="{t+0.08}" style="left:{1000 if side=="L" else 100}px;top:160px"><i style="background:{TEAL};width:150px;height:150px;line-height:156px;font-size:110px">{n}</i></div>'
         y=360
         for i,wd in enumerate(words):
             s+=ransom(wd,rx if side=="L" else 110,y,size,[3,-3][i%2],t+0.35+0.3*i); y+=size*1.6
@@ -74,7 +74,7 @@ def tickcard(n,labs,col=TEAL):
     return f
 def tickall(t):
     labs=["COMPARE WIDELY","CHECK BEFORE RENEWAL","PAY ANNUALLY IF YOU CAN","TELL THE TRUTH","ASK 2 QUESTIONS"]
-    return block(280,110,1360,820,NAVY,0,0,70,True)+ransom("5 LEGAL FIXES",360,150,120,-2,t)+ticks(420,330,t+0.4,"✓",TEAL,5,labs)
+    return block(280,110,1360,820,NAVY,0,0,70,True)+ransom("5 LEGAL FIXES",360,150,120,-2,t)+ticks(420,330,t+0.15,"✓",TEAL,5,labs)
 def cooling(t):
     return block(1000,130,820,780,SAF,2,0,71,True)+photo("calendar.jpg",90,150,860,700,-2,"50% 50%",t,label="SHORT COOLING-OFF PERIOD",kb=1.05)+ransom("CHECK",1060,230,190,3,t+0.3)+ransom("YOURS",1060,480,190,-3,t+0.6)
 def dlg_(t):
@@ -87,19 +87,19 @@ def pup(idn,who,x,y,sc,flip=False):
     h=h.replace('left:0px;top:0px',f'left:{x}px;top:{y}px;opacity:1;')
     return h.replace('transform-origin:50% 96%',f'transform-origin:50% 96%;zoom:{sc}')
 PJ=json.load(open(HERE+"/pup.json"))
-def rn(t): return block(1000,130,820,780,RED,-2,0,72,True)+ransom("AUTO-RENEW",1030,200,105,-3,t)+ransom("= NO CHECK",1030,430,100,3,t+0.4)+photo("phone_feed.jpg",90,160,860,680,-2,"50% 50%",t,label="SET A PHONE REMINDER",kb=1.05)
-def anyes(t): return block(60,120,1800,800,BLUE,0,0,73,False)+ransom("MONTHLY",160,200,200,-3,t)+ransom("COSTS MORE",160,470,170,3,t+0.4)+f'<div class="cw pop" data-at="{t+0.8}" style="left:1280px;top:220px"><div class="qc" style="position:relative;width:480px;height:480px"><div class="qh">A.P.R.</div><div class="qv" style="font-size:150px">%</div><div class="qa" style="font-size:90px;color:{RED}">CHECK</div></div></div>'
-def paid(t): return block(60,120,1800,800,NAVY,0,0,74,False)+ransom("PAY ANNUALLY",160,180,170,-2,t)+ransom("IF YOU CAN",160,420,170,3,t+0.4)+tag("CAN'T? JUST KNOW THE COST",160,700,t+1.0,SAF,NAVY,56,-2)
+def rn(t): return block(1000,130,820,780,RED,-2,0,72,True)+ransom("AUTO-RENEW",1030,200,105,-3,t)+ransom("= NO CHECK",1030,430,100,3,t+0.15)+photo("phone_feed.jpg",90,160,860,680,-2,"50% 50%",t,label="SET A PHONE REMINDER",kb=1.05)
+def anyes(t): return block(60,120,1800,800,BLUE,0,0,73,False)+ransom("MONTHLY",160,200,200,-3,t)+ransom("COSTS MORE",160,470,170,3,t+0.15)+f'<div class="cw pop" data-at="{t+0.8}" style="left:1280px;top:220px"><div class="qc" style="position:relative;width:480px;height:480px"><div class="qh">A.P.R.</div><div class="qv" style="font-size:150px">%</div><div class="qa" style="font-size:90px;color:{RED}">CHECK</div></div></div>'
+def paid(t): return block(60,120,1800,800,NAVY,0,0,74,False)+ransom("PAY ANNUALLY",160,180,170,-2,t)+ransom("IF YOU CAN",160,420,170,3,t+0.15)+tag("CAN'T? JUST KNOW THE COST",160,700,t+1.0,SAF,NAVY,56,-2)
 def truth(t): return block(1020,130,800,780,TEAL,2,0,75,True)+photo("odometer.jpg",90,150,880,700,-2,"50% 50%",t,label="REAL MILEAGE",kb=1.06)+ransom("TRUTH",1060,200,200,3,t+0.3)+ransom("PRECISELY",1060,450,150,-3,t+0.7)
-def night(t): return block(90,130,780,780,SAF,-2,0,76,True)+ransom("WHERE IT",110,190,140,-3,t)+ransom("SLEEPS",120,400,170,3,t+0.4)+photo("terraced.jpg",900,150,900,700,2,"50% 50%",t,label="THE CAR'S OVERNIGHT SPOT",kb=1.06)
-def group(t): return block(1020,130,800,780,RED,2,0,77,True)+photo("hatch_uk.jpg",90,150,880,700,-2,"50% 50%",t,label="CHECK INSURANCE GROUP FIRST",kb=1.06)+ransom("BEFORE",1060,200,170,3,t)+ransom("YOU BUY",1060,440,170,-3,t+0.4)
-def claim(t): return block(90,130,780,780,BLUE,-2,0,78,True)+ransom("HONEST",110,190,170,-3,t)+ransom("= PROTECTED",110,430,120,3,t+0.4)+photo("forms.jpg",900,150,900,700,2,"50% 50%",t,label="AT CLAIM TIME",kb=1.06)
-def q1(t): return block(90,130,780,780,TEAL,-2,0,79,True)+ransom("Q1",110,180,230,-3,t)+ransom("OVERSEAS",110,470,140,3,t+0.3)+ransom("NO-CLAIMS?",110,650,100,-2,t+0.6)+photo("letterbox.jpg",900,150,900,700,2,"50% 50%",t,label="YOU MAY NEED A LETTER",kb=1.06)
+def night(t): return block(90,130,780,780,SAF,-2,0,76,True)+ransom("WHERE IT",110,190,140,-3,t)+ransom("SLEEPS",120,400,170,3,t+0.15)+photo("terraced.jpg",900,150,900,700,2,"50% 50%",t,label="THE CAR'S OVERNIGHT SPOT",kb=1.06)
+def group(t): return block(1020,130,800,780,RED,2,0,77,True)+photo("hatch_uk.jpg",90,150,880,700,-2,"50% 50%",t,label="CHECK INSURANCE GROUP FIRST",kb=1.06)+ransom("BEFORE",1060,200,170,3,t)+ransom("YOU BUY",1060,440,170,-3,t+0.15)
+def claim(t): return block(90,130,780,780,BLUE,-2,0,78,True)+ransom("HONEST",110,190,170,-3,t)+ransom("= PROTECTED",110,430,120,3,t+0.15)+photo("forms.jpg",900,150,900,700,2,"50% 50%",t,label="AT CLAIM TIME",kb=1.06)
+def q1(t): return block(90,130,780,780,TEAL,-2,0,79,True)+ransom("Q1",110,180,230,-3,t)+ransom("OVERSEAS",110,470,108,3,t+0.3)+ransom("NO-CLAIMS?",110,650,80,-2,t+0.6)+photo("letterbox.jpg",900,150,900,700,2,"50% 50%",t,label="YOU MAY NEED A LETTER",kb=1.06)
 def q2(t): return block(1020,130,800,780,SAF,2,0,80,True)+ransom("Q2",1060,180,230,3,t)+ransom("BLACK BOX?",1060,470,95,-3,t+0.3)+photo("blackbox.jpg",90,150,880,700,-2,"50% 50%",t,label="TELEMATICS: ASK THE RULES",kb=1.06)
-def compare(t): return block(60,120,1000,800,BLUE,-2,0,81,True)+photo("laptop.jpg",110,160,900,680,-2,"50% 50%",t,label="COMPARE WIDELY",kb=1.06)+ransom("COMPARE",1100,200,170,3,t+0.2)+ransom("THE COVER",1100,440,150,-3,t+0.6)+tag("NOT JUST THE PRICE",1100,700,t+1.1,SAF,NAVY,52,-3)
-def direct(t): return block(1000,130,820,780,NAVY,2,0,82,True)+photo("man_phone.jpg",90,150,880,700,-2,"50% 50%",t,label="SOME SELL ONLY DIRECT",kb=1.06)+ransom("NOT ON",1060,220,160,3,t)+ransom("COMPARISON",1060,430,100,-3,t+0.4)+ransom("SITES",1060,620,160,2,t+0.8)
-def sign(t): return block(60,120,1800,800,CREAM,0,0,83,False)+photo("signing.jpg",110,160,900,680,-2,"50% 50%",t,label="GET IT IN WRITING",kb=1.06)+ransom("IN",1100,230,200,3,t+0.2)+ransom("WRITING",1100,470,125,-3,t+0.5)
-def ugh(t): return block(60,120,1800,800,RED,0,0,84,False)+ransom("CHEAPEST WINDOW",160,200,130,-2,t)+ransom("WEEKS BEFORE",160,420,150,3,t+0.4)+tag("NO GUARANTEE",160,700,t+0.9,CREAM,NAVY,60,-3)
+def compare(t): return block(60,120,1000,800,BLUE,-2,0,81,True)+photo("laptop.jpg",110,160,900,680,-2,"50% 50%",t,label="COMPARE WIDELY",kb=1.06)+ransom("COMPARE",1100,200,170,3,t+0.08)+ransom("THE COVER",1100,440,150,-3,t+0.6)+tag("NOT JUST THE PRICE",1100,700,t+1.1,SAF,NAVY,52,-3)
+def direct(t): return block(1000,130,820,780,NAVY,2,0,82,True)+photo("man_phone.jpg",90,150,880,700,-2,"50% 50%",t,label="SOME SELL ONLY DIRECT",kb=1.06)+ransom("NOT ON",1060,220,160,3,t)+ransom("COMPARISON",1060,430,100,-3,t+0.15)+ransom("SITES",1060,620,160,2,t+0.8)
+def sign(t): return block(60,120,1800,800,CREAM,0,0,83,False)+photo("signing.jpg",110,160,900,680,-2,"50% 50%",t,label="GET IT IN WRITING",kb=1.06)+ransom("IN",1100,230,200,3,t+0.08)+ransom("WRITING",1100,470,125,-3,t+0.5)
+def ugh(t): return block(60,120,1800,800,RED,0,0,84,False)+ransom("CHEAPEST WINDOW",160,200,130,-2,t)+ransom("WEEKS BEFORE",160,420,150,3,t+0.15)+tag("NO GUARANTEE",160,700,t+0.9,CREAM,NAVY,60,-3)
 SH=[]
 def S(anchors,bg,*lays): SH.append((anchors,bg,list(lays)))
 S(("five legal fixes","five legal"),NAVY, tickall)
