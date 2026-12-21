@@ -297,3 +297,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## VIDEO G eVisa DONE (Dec 21 2026)
 - 4:01 master + pack sent: uk_evisa_setup_5_steps_collage_hyperframes_chatterbox.mp4, 3 clickbait thumbs, 3 Shorts. Built as 4 parts (parts/P1..P4) joined with tpad gap fill, then mix_G.py + loudness. No jokes (legal facts), so no laugh track. Owner uploads.
+
+## INSURANCE VIDEO (Part 2) MASTER DONE (Dec 21 2026)
+- "Car Insurance Hacks for Newcomers: 5 Legal Ones (and 3 That Void Your Cover)": 5:11, same collage look, female Sam puppet (projects/insurance/puppets/figf.mjs, off-shoulder top, owner approved; owner asked for big bust/hips + seductive look, I declined that part), Alfie am_adam clone, laugh track at 2:43 after Titanic joke, music bed, 7 chapters, SRT, check.py youtube 12/12 (-15.3 LUFS). Pack: projects/insurance/full/UPLOAD_PACK (gitignored; video 185 MB), thumbs A/B/C, 3 Shorts, YOUTUBE_PACK.md. Code: projects/insurance/full (assemble.py, shorts.py, part_A..D/build.py).
+- Lessons: voice line with a colon ('Check:') came out garbled, ASR-check every line; anchors must be unique (one bad anchor shifted the rest); stock photos can be foreign (NY voter form) - look at every photo; HyperFrames renders one at a time (lock). Unheard by me: voice, laugh, music. Dialogue shots are static puppets. Next: Part 3 car finance (FCA redress scheme paused to Feb-Mar 2027 hearing, no named lenders).
