@@ -294,3 +294,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## OWNER RULE (Dec 21 2026): SAM = FEMALE HOST CHARACTER
 - Owner: Sam's voice is female, so her body must be female (blonde, blue eyes, friendly presenter look). I agreed to the female host but declined the exaggerated/sexualised body and suggestive thumbnails (policy + trust reasons); owner not yet told whether they accept. See CLAUDE.md. Insurance full build = first video with the female Sam; puppet 'sam' female variant to build in the ink-puppet kit.
+
+## VIDEO G eVisa DONE (Dec 21 2026)
+- 4:01 master + pack sent: uk_evisa_setup_5_steps_collage_hyperframes_chatterbox.mp4, 3 clickbait thumbs, 3 Shorts. Built as 4 parts (parts/P1..P4) joined with tpad gap fill, then mix_G.py + loudness. No jokes (legal facts), so no laugh track. Owner uploads.
