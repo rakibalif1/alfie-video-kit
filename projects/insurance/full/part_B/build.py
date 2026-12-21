@@ -71,9 +71,9 @@ def pup(idn,who,x,y,sc,flip=False):
 def dlg(a,b,txtA,txtB):
     def f(t):
         s=block(60,120,1800,800,BLUE if a=="alf" else TEAL,0,0,31,False)
-        s+=f'<div class="dlgp" data-who="sam">{pup("samP"+str(int(t*10)),"sam",330,150,1.35)}</div>'
-        s+=f'<div class="dlgp" data-who="alf">{pup("alfP"+str(int(t*10)),"alf",1170,150,1.35)}</div>'
-        s+=nm("SAM",440,125,t,TEAL)+nm("ALFIE",1280,125,t,BLUE)
+        s+=f'<div class="dlgp" data-who="sam">{pup("samP"+str(int(t*10)),"sam",250,60,1.75)}</div>'
+        s+=f'<div class="dlgp" data-who="alf">{pup("alfP"+str(int(t*10)),"alf",1090,60,1.75)}</div>'
+        s+=nm("SAM",400,125,t,TEAL)+nm("ALFIE",1250,125,t,BLUE)
         return s
     return f
 def cousin(t):

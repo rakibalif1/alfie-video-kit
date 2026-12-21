@@ -49,5 +49,5 @@ def cert(x,y,at,void_at=None):
     return f'<div class="cert pop" data-at="{at}" style="left:{x}px;top:{y}px"><div class="chd">MOTOR INSURANCE CERTIFICATE</div><div class="cl">Policy holder: ______</div><div class="cl">Cover: ______</div><div class="ins">INSURED</div>{v}</div>'
 def ticks(x,y,at,sym,col,n,labs):
     o=''
-    for k in range(n): o+=f'<div class="tk pop" data-at="{at+0.25*k:.2f}" style="left:{x}px;top:{y+k*100}px"><i style="background:{col}">{sym}</i><span>{labs[k]}</span></div>'
+    for k in range(n): o+=f'<div class="tk pop" data-at="{at+0.25*k:.2f}" style="left:{x}px;top:{y+k*125}px"><i style="background:{col}">{sym}</i><span>{labs[k]}</span></div>'
     return o

@@ -30,7 +30,7 @@ for lt in json.load(open("audio/laughs.json"))["laughs"]:
     i=int(lt*vsr); vo=np.concatenate([vo,np.zeros(max(0,i+len(lg)-len(vo)))]); vo[i:i+len(lg)]+=lg
 sf.write("audio/vo_laugh.wav",vo.astype(np.float32),vsr)
 gain=r(vo)-28-r(bed/np.abs(bed).max()*0.5); print("bed gain dB",gain)
-sh(f'ffmpeg -v error -y -i audio/vo_laugh.wav -i audio/bed.wav -filter_complex "[1:a]volume={gain:.2f}dB,afade=t=out:st={ad-1:.2f}:d=2[b];[0:a]asplit[v1][v2];[b][v2]sidechaincompress=threshold=0.02:ratio=3:attack=20:release=400[d];[v1][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[m]" -map "[m]" -ar 44100 -ac 2 audio/mix.wav')
+sh(f'ffmpeg -v error -y -i audio/vo_laugh.wav -i audio/bed.wav -filter_complex "[1:a]volume={gain:.2f}dB,afade=t=out:st={ad-1:.2f}:d=2[b];[0:a]asplit[v1][v2];[b][v2]sidechaincompress=threshold=0.02:ratio=3:attack=20:release=400[d];[v1][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-12.8:TP=-1.5:LRA=9,alimiter=limit=0.84[m]" -map "[m]" -ar 44100 -ac 2 audio/mix.wav')
 # 4 mux full
 sh(f'ffmpeg -v error -y -i video_silent.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart {OUT}.mp4')
 sh(f'ffmpeg -v error -y -i {OUT}.mp4 -c:v libx264 -crf 31 -preset veryfast -c:a aac -b:a 96k -movflags +faststart {OUT}_small.mp4')

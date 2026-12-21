@@ -84,9 +84,9 @@ def aisha(t):
 def dlg(*a):
     def f(t):
         s=block(60,120,1800,800,BLUE,0,0,31,False)
-        s+=f'<div class="dlgp" data-who="sam">{pup("samP"+str(int(t*10)),"sam",330,150,1.35)}</div>'
-        s+=f'<div class="dlgp" data-who="alf">{pup("alfP"+str(int(t*10)),"alf",1170,150,1.35)}</div>'
-        return s+nm("SAM",440,125,t,TEAL)+nm("ALFIE",1280,125,t,BLUE)
+        s+=f'<div class="dlgp" data-who="sam">{pup("samP"+str(int(t*10)),"sam",250,60,1.75)}</div>'
+        s+=f'<div class="dlgp" data-who="alf">{pup("alfP"+str(int(t*10)),"alf",1090,60,1.75)}</div>'
+        return s+nm("SAM",400,125,t,TEAL)+nm("ALFIE",1250,125,t,BLUE)
     return f
 PJ=json.load(open(HERE+"/pup.json"))
 def pup(idn,who,x,y,sc,flip=False):
@@ -96,9 +96,9 @@ def pup(idn,who,x,y,sc,flip=False):
 def dlg(a,b,txtA,txtB):
     def f(t):
         s=block(60,120,1800,800,BLUE if a=="alf" else TEAL,0,0,31,False)
-        s+=f'<div class="dlgp" data-who="sam">{pup("samP"+str(int(t*10)),"sam",330,150,1.35)}</div>'
-        s+=f'<div class="dlgp" data-who="alf">{pup("alfP"+str(int(t*10)),"alf",1170,150,1.35)}</div>'
-        s+=nm("SAM",440,125,t,TEAL)+nm("ALFIE",1280,125,t,BLUE)
+        s+=f'<div class="dlgp" data-who="sam">{pup("samP"+str(int(t*10)),"sam",250,60,1.75)}</div>'
+        s+=f'<div class="dlgp" data-who="alf">{pup("alfP"+str(int(t*10)),"alf",1090,60,1.75)}</div>'
+        s+=nm("SAM",400,125,t,TEAL)+nm("ALFIE",1250,125,t,BLUE)
         return s
     return f
 
@@ -117,7 +117,7 @@ S(("no alfie","no alfie a named"),CREAM, D, who="sam")
 S(("two the cheaper","two"),NAVY, P("laptop_phone.jpg",BLUE,["WRONG","JOB"],"STUDENT? OR DELIVERY?",size=150), P("terraced.jpg",SAF,["FRIEND'S","ADDRESS"],"A CHEAPER POSTCODE",side="R",size=110,tg=("MISREPRESENTATION",CREAM)))
 S(("the law says","law says"),CREAM, P("laptop.jpg",TEAL,["TELL THE","TRUTH"],"REASONABLE CARE",size=120), big(["DELIBERATE =","NO CLAIMS"],RED,130,"INSURER KEEPS PREMIUM"))
 S(("you paid and","you paid"),NAVY, big(["PAID","GOT NOTHING"],RED,200))
-S(("even careless","careless"),CREAM, P("puzzled.jpg",BLUE,["EVEN","CARELESS"],"AN HONEST MISTAKE",size=150,tg=("CAN CUT YOUR PAYOUT",NAVY)))
+S(("even careless","careless"),CREAM, P("puzzled.jpg",BLUE,["EVEN","CARELESS"],"AN HONEST MISTAKE",size=118,tg=("CAN CUT YOUR PAYOUT",NAVY)))
 S(("three ghost","ghost brokers"),NAVY, P("phone_feed.jpg",RED,["GHOST","BROKERS"],"A STRANGER ONLINE",size=140), big(["TOO GOOD","TO BE TRUE"],SAF,160))
 S(("the f c a","the fca","fca has"),CREAM, P("man_phone.jpg",TEAL,["FAKE","COVER"],"SOLD ON SOCIAL MEDIA",side="R",size=150,tg=("FCA WARNING",CREAM)))
 S(("the policy may","policy may not"),NAVY, certL(False,RED), big(["MAY NOT","EXIST"],RED,200))
