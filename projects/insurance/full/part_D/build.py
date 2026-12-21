@@ -115,7 +115,7 @@ S(("that may mean","three hundred"),NAVY, big(["£300","+ 6 POINTS"],RED,180,"OR
 S(("but sam my uncle","but sam"),CREAM, D, who="alf")
 S(("no alfie","no alfie a named"),CREAM, D, who="sam")
 S(("two the cheaper","two"),NAVY, P("laptop_phone.jpg",BLUE,["WRONG","JOB"],"STUDENT? OR DELIVERY?",size=150), P("terraced.jpg",SAF,["FRIEND'S","ADDRESS"],"A CHEAPER POSTCODE",side="R",size=110,tg=("MISREPRESENTATION",CREAM)))
-S(("the law says","law says"),CREAM, P("forms.jpg",TEAL,["TELL THE","TRUTH"],"REASONABLE CARE",size=120), big(["DELIBERATE =","NO CLAIMS"],RED,130,"INSURER KEEPS PREMIUM"))
+S(("the law says","law says"),CREAM, P("laptop.jpg",TEAL,["TELL THE","TRUTH"],"REASONABLE CARE",size=120), big(["DELIBERATE =","NO CLAIMS"],RED,130,"INSURER KEEPS PREMIUM"))
 S(("you paid and","you paid"),NAVY, big(["PAID","GOT NOTHING"],RED,200))
 S(("even careless","careless"),CREAM, P("puzzled.jpg",BLUE,["EVEN","CARELESS"],"AN HONEST MISTAKE",size=150,tg=("CAN CUT YOUR PAYOUT",NAVY)))
 S(("three ghost","ghost brokers"),NAVY, P("phone_feed.jpg",RED,["GHOST","BROKERS"],"A STRANGER ONLINE",size=140), big(["TOO GOOD","TO BE TRUE"],SAF,160))
