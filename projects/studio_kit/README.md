@@ -7,7 +7,7 @@ Already inside: Sam + Alfie (moving, talking, faces), both voices (`sound/voice_
 1. Write `projects/name/video.md`: script lines plus `>` picture notes (syntax at the top of `engine/scene.mjs`).
 2. `python3 mkep.py projects/name/video.md V`, then in V: `setsid nohup PY tools/chatterbox_voice.py &` (about 1 min per line, resumes).
 3. Meanwhile check photos: `photos.py list`; get missing ones with `photos.py find` / `keep`. Drawn screens: `scr_*`.
-4. `PY timeline.py video.md V` (read the CHECK lines), `node engine/scene.mjs V` (fix the FIX list), `look.py page V s1` and open the sheet.
+4. `~/.alfie/asrvenv/bin/python timeline.py video.md V` (read the CHECK lines), `node engine/scene.mjs V` (fix the FIX list), `look.py page V s1` and open the sheet.
 5. `./render.sh V`, `PY mix.py V name` -> `V/final/name_MASTER.mp4` + `.srt`. `look.py video FILE PREFIX`.
 6. `./shorts.sh V name:from-to ...` (line numbers from 0), `node thumb.mjs thumbs.json V/thumbs`, then `tools/make_upload_pack.py`.
 

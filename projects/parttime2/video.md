@@ -37,7 +37,7 @@ SAM: [kind] I am telling you now, Alfie. Ten jobs, all the way up to number one.
   > @visa gag cross
 
 ## s2 mood=calm
-SAM: [clear] First, your limit. On a Student visa, at degree level, it is 20 hours a week in term time. Below degree level, it is 10. In the holidays, full-time.
+SAM: [clear] First, your limit. On a Student visa, at degree level, it is 20 hours a week in term time. Below degree level, it is 10. In the holidays, you can work full-time.
   > bg lecture clock library beach
   > @0 top n YOUR LIMIT
   > @20 word 20 HOURS
@@ -78,11 +78,15 @@ SAM: [clear] Number ten. Marketing assistant. You run social media, emails and e
   > bg phone_app sticky office
   > @0 job 10 | MARKETING ASSISTANT | £15.30 | TOP QUARTER: £19.29+
 SAM: [clear] Number nine. Bookkeeper. Perfect for accounting students. £16.06 an hour. And one in ten earns £25 or more.
-  > bg calculator folders
+  > bg calculator market folders
+  > @accounting mid n ACCOUNTING STUDENTS
   > @0 job 9 | BOOKKEEPER | £16.06 | 1 IN 10 EARN £25+
 SAM: [clear] Number eight. IT support. You fix laptops, passwords and printers. £16.12 an hour.
   > bg laptop_desk
   > @0 job 8 | IT SUPPORT | £16.12
+  > @laptops mid n LAPTOPS
+  > @passwords mid t PASSWORDS
+  > @printers mid s PRINTERS
 ALFIE: [thinking] So I just say, turn it off and on again?
   > bg laptop
   > @0 top n IT SUPPORT, DAY ONE
@@ -94,7 +98,8 @@ SAM: [calm] That is how Iron Man started, Alfie. [JOKE]
   > @0 top s IRON MAN DAY ONE
   > @Iron gag power
 SAM: [clear] Number seven. Nanny. You look after children in a family home. £17 an hour. The family must employ you properly, with payslips.
-  > bg street school
+  > bg street kitchen school
+  > @children mid n CHILDREN, IN A FAMILY HOME
   > @0 job 7 | NANNY | £17.00 | MUST BE A PAYSLIP JOB
 SAM: [clear] Number six. Graphic designer. £17.35 an hour. Show real work, not just a degree.
   > bg design homework_laptop
@@ -186,7 +191,7 @@ SAM: [clear] Number two. University teaching. £25.97 an hour in the middle. Tha
   > @but top n STUDENTS GET IN TOO
   > @students gag tick
 SAM: [clear] Many lab demonstrators are master's and PhD students. At Bristol University, a demonstrator gets £17.03 an hour. A graduate teacher gets up to £21.13. Holiday pay comes on top.
-  > bg lab lab2 gradcrowd
+  > bg lab edinburgh2 lab2 phds gradcrowd
   > @0 top n MASTER'S + PHD STUDENTS
   > @Bristol top s BRISTOL UNIVERSITY
   > @Bristol list LAB DEMONSTRATOR=£17.03 | GRADUATE TEACHER=£21.13
@@ -198,7 +203,7 @@ ALFIE: [excited] And number one? Tell me, tell me!
   > @0 word NUMBER 1?
   > @Tell top r TELL ME!
   > @0 act S jump
-SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a week, that is about £2,393 a month, before tax.
+SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a week, that is about £2,393 a month. That is before tax.
   > bg scr_code3 office_night scr_code4
   > @0 job 1 | SOFTWARE DEVELOPER | £27.62
   > @0 sfx riser .6
@@ -208,7 +213,7 @@ SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a w
   > @£2,393 word £2,393
   > @£2,393 low s A MONTH, BEFORE TAX
 SAM: [honest] Beginners start lower. But three in four part-time developers earn more than £16 an hour. So build two small projects. Put them online. Then apply for part-time and intern roles.
-  > bg phone_laptop hackathon contract
+  > bg phone_laptop hackathon cafe contract
   > @0 top n BEGINNERS START LOWER
   > @three mid s 3 IN 4 EARN
   > @£16 mid s £16+ AN HOUR
@@ -277,7 +282,7 @@ SAM: [calm] Not even the moonwalk, Alfie. [JOKE]
   > @0 act S moonwalk
 
 ## s7 mood=warm
-SAM: [clear] And the common jobs? You know them already. Teaching assistant, £15.23. Call centre, £14.73. Care worker, £14.16. Warehouse, £13.68. Shop, £13.28. Bar, £12.75. Good for starting. Not for staying.
+SAM: [clear] And the common jobs? You know them already. Teaching assistant, £15.23. Call centre, £14.73. Care worker, £14.16. Warehouse, £13.68. Shop, £13.28. And bar work, £12.75. Good for starting. Not for staying.
   > bg highst highst2 callcentre care warehouse shop pubbar2
   > @0 top n THE COMMON JOBS
   > @Teaching clear top
@@ -289,8 +294,8 @@ ALFIE: [curious] How much do I keep after tax?
   > bg taxform
   > @0 top n AFTER TAX?
   > @tax word I KEEP...?
-SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. So the better job still wins, by a lot.
-  > bg hmrc treasury bank
+SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. So the better job still wins. Easily.
+  > bg hmrc treasury cleaner bank
   > @0 top n BEFORE TAX
   > @£552 word £552
   > @£465 top t YOU KEEP, A WEEK
@@ -298,14 +303,14 @@ SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. S
   > @better clear mid
   > @better top s BETTER JOB
   > @wins word STILL WINS
-SAM: [clear] Here is your plan. One. Open Indeed, LinkedIn and your university job site. Two. Choose part-time, and type the exact job name. Three. Ask, am I an employee, with a payslip? If they say self-employed, walk away.
-  > bg jobcentre library2 passports
+SAM: [clear] Here is your plan. One. Open Indeed, LinkedIn and your university job site. Two. Choose part-time, and type the exact job name. Three. Ask, am I an employee, with a payslip? If they say self-employed, say no.
+  > bg jobcentre campus2 library2 arrivals2 passports
   > @0 top s YOUR PLAN
   > @0 act A run
   > @One steps INDEED + LINKEDIN + UNI SITE | TYPE THE EXACT JOB NAME | EMPLOYEE? PAYSLIP?
   > @If clear mid
   > @If top r SELF-EMPLOYED?
-  > @walk tape WALK AWAY
+  > @say tape SAY NO
 ALFIE: [excited] So I start with a normal job, learn one skill, then double my pay!
   > bg imperial2 gradsunset
   > @0 steps2 START WITH A NORMAL JOB@start | LEARN ONE SKILL@learn | DOUBLE MY PAY!@double
@@ -318,7 +323,7 @@ SAM: [warm] Exactly, Alfie. Same 20 hours. A better hour.
   > @better low s A BETTER HOUR
   > @Exactly act A jump
 SAM: [warm] Subscribe for more UK student guides. This is general information, not legal advice. Always check GOV.UK, or ask your university.
-  > bg redbus lbus oxford2 oxhs
+  > bg redbus lbus oxford2 clock_wall oxhs
   > @0 word SUBSCRIBE
   > @0 low s FOR MORE UK STUDENT GUIDES
   > @This top n GENERAL INFORMATION
