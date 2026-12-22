@@ -37,7 +37,7 @@ X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;
   else if(o.list){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .lst>div').forEach((x,i)=>tl.fromTo(x,{opacity:0,x:i%2?160:-160},{opacity:1,x:0,duration:.24,ease:'back.out(1.6)',immediateRender:true},o.list[i]))}
   else if(o.bars){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .bars>div').forEach((x,i)=>{tl.fromTo(x.querySelector('u'),{scaleY:0},{scaleY:1,duration:.5,ease:'back.out(1.4)',immediateRender:true},o.bars[i]);tl.fromTo(x.querySelector('b'),{opacity:0,y:20},{opacity:1,y:0,duration:.25,immediateRender:true},o.bars[i]+.3)})}
   else{const z=t<.03;tl.fromTo(q,{opacity:z?1:0,scale:z?1:1.6,rotation:z?r:r-8},{opacity:1,scale:1,rotation:r,duration:.2,ease:'back.out(2)',immediateRender:z},t);if(o.gag||o.img)tl.to(q,{y:-12,duration:.45,yoyo:true,repeat:Math.max(1,Math.floor((e-t-.3)/.45)-1),ease:'sine.inOut'},t+.25)}
-  if(o.cnt){const el=document.querySelector(q+' .cnt'),v={x:o.cnt*.35};tl.fromTo(v,{x:o.cnt*.35},{x:o.cnt,duration:.6,ease:'power2.out',immediateRender:false,onUpdate:()=>{el.textContent=o.cnt%1?v.x.toFixed(2):Math.round(v.x).toLocaleString('en-GB')}},t)}
+  if(o.cnt&&o.t>.3){const el=document.querySelector(q+' .cnt'),v={x:o.cnt*.7};tl.fromTo(v,{x:o.cnt*.7},{x:o.cnt,duration:.4,ease:'power2.out',immediateRender:false,onUpdate:()=>{el.textContent=o.cnt%1?v.x.toFixed(2):Math.round(v.x).toLocaleString('en-GB')}},t)}
   if(e<D-.05)tl.set(q,{opacity:0},e)}
  if(o.k==='money')document.querySelectorAll(o.q).forEach((x,i)=>{tl.fromTo(x,{opacity:0,y:-330,rotation:-40+i*11},{opacity:1,y:0,rotation:i*13-50,duration:.6,ease:'bounce.out',immediateRender:false},o.t+i*.06).to(x,{opacity:0,y:260,duration:.35,ease:'power2.in'},o.e-.35)})});
 // ---- puppets: talk, faces, automatic gestures around the scripted ones
@@ -49,7 +49,7 @@ X.ev.filter(o=>o.k==='act').forEach(o=>{busy[o.p].push([o.t,o.t+(LEN[o.w]||1)]);
 const free=(p,t,d)=>!busy[p].some(([a,b])=>t<b+.1&&t+d>a-.1),go=(p,w,t)=>{if(t+LEN[w]<D&&free(p,t,LEN[w])){busy[p].push([t,t+LEN[w]]);ACT[w](p,t)}};
 X.lines.forEach((l,i)=>{const s=l.who==='A'?'#pA':'#pS',o=s==='#pA'?'#pS':'#pA';face(s,F[l.em]||'N',Math.max(0,l.a-.05));face(o,l.em==='firm'?'S':i%3===1?'C':'N',Math.max(0,l.a));
   const g=['point','nod','wave','shrug','nod'];for(let t=l.a+.25,k=i;t<l.b-.8;t+=2.1,k++){go(s,s==='#pS'&&k%2===0?'bounce':g[k%5],t);if(k%2)go(o,'nod',t+.9)}
-  if(l.b-l.a>4)face(o,'H',l.a+(l.b-l.a)*.6);if(l.joke){face(s,'H',l.b);face(o,'H',l.b-.1);go(o,'bounce',l.b);go(s,'nod',l.b+.15)}});
+  if(l.b-l.a>4)face(o,l.em==='firm'?'T':'H',l.a+(l.b-l.a)*.6);if(l.joke){face(s,'H',l.b);face(o,'H',l.b-.1);go(o,'bounce',l.b);go(s,'nod',l.b+.15)}});
 X.ev.filter(o=>o.k==='face').forEach(o=>face(o.p,o.f,o.t+.02));
 // ---- captions
 X.caps.forEach((c,i)=>{const n=X.caps[i+1],t0=Math.max(0,c[0][0]-.06),t1=Math.min(n?n[0][0]-.07:D,c[c.length-1][1]+.35);tl.set('#c'+i,{opacity:1},t0);if(t1<D-.05)tl.set('#c'+i,{opacity:0},t1);tl.fromTo('#c'+i+' .pill',{scale:.92,y:8},{scale:1,y:0,duration:.12,ease:'back.out(2)',immediateRender:false},t0);c.forEach(([a,b],j)=>{const e=c[j+1]?c[j+1][0]:b+.1;tl.set('#w'+i+'_'+j,{color:'#F2A541'},a).set('#w'+i+'_'+j,{color:'#F4EDE1'},e)})});

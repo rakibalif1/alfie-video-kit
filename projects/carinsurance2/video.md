@@ -1,5 +1,5 @@
 # title: £1,234 or £595? Car Insurance UK, Foreign Licence (2026)
-# ticker: £1,234 OR £595  ·  7 LEGAL WAYS TO PAY LESS  ·  5 TRICKS CHECKED  ·  UK CAR INSURANCE 2026
+# ticker: £1,234 OR £595  ·  7 LEGAL WAYS TO PAY LESS  ·  VIRAL TRICKS CHECKED  ·  UK CAR INSURANCE 2026
 # short: Foreign licence? Double price.
 # chapters: £1,234 or £595? | The 12-month rule | Ways 7 to 4 | Ways 3 and 2 | Number 1: the big one | Viral tricks checked | Your 3-step plan
 
@@ -13,7 +13,7 @@ SAM: [firm] £1,234 for car insurance. Same age group, with a UK licence? £595.
   > @£595 price £595 | LESS THAN HALF
   > @£595 money
 ALFIE: [surprised] Less than half? Sam, I have a foreign licence!
-  > bg passports puzzled
+  > bg passports lic_de
   > @0 word HALF?!
   > @foreign clear mid
   > @foreign tape FOREIGN LICENCE
@@ -41,28 +41,41 @@ SAM: [firm] And we check the viral tricks. One of them is fraud. One can take yo
 SAM: [clear] First, the rule. On most foreign licences, you can drive here for 12 months. After you become a resident, that clock is running.
   > bg arrivals dashboard bigben_clock
   > @0 top n THE RULE
+  > @most low s EU LICENCE? USUALLY LONGER
   > @12 word 12 MONTHS
   > @resident low r FROM WHEN YOU BECOME A RESIDENT
   > @clock gag star
-  > @clock top s EU LICENCE? USUALLY LONGER
 SAM: [clear] India, Pakistan, Bangladesh, Nigeria? After 12 months, you need a UK licence, with a theory test and a driving test.
-  > bg flag_in flag_pk flag_bd flag_ng theory_centre practical_centre
+  > @0 bg flag_in
+  > @Pakistan bg flag_pk
+  > @Bangladesh bg flag_bd
+  > @Nigeria bg flag_ng
+  > @need bg lic_prov
+  > @theory bg theory_centre
+  > @driving bg practical_centre
   > @0 top n YOUR LICENCE IS FROM:
   > @India word INDIA
   > @Pakistan word PAKISTAN
   > @Bangladesh word BANGLADESH
   > @Nigeria word NIGERIA
-  > @After clear top
+  > @After clear top mid
   > @12 top r AFTER 12 MONTHS
   > @theory list THEORY TEST | DRIVING TEST
 SAM: [clear] Dubai, Canada, Australia, Hong Kong? You can swap it. No test. £43. And you have five years to do it.
-  > bg dubai_burj sky_ca sky_au sky_hk lic_uk
+  > @0 bg dubai_burj
+  > @Canada bg sky_ca
+  > @Australia bg sky_au
+  > @Hong bg sky_hk
+  > @swap bg lic_uk
+  > @five bg westminster
   > @0 top n YOUR LICENCE IS FROM:
   > @Dubai word DUBAI
   > @Canada word CANADA
   > @Australia word AUSTRALIA
   > @Hong word HONG KONG
+  > @swap clear mid
   > @swap top t JUST SWAP IT
+  > @No clear mid
   > @No mid s NO TEST
   > @£43 price £43 | 5 YEARS TO SWAP
 ALFIE: [excited] Back home, I drove for five years. I drive like Superman!
@@ -73,7 +86,8 @@ ALFIE: [excited] Back home, I drove for five years. I drive like Superman!
   > @Superman gag star
 SAM: [calm] Superman does not drive, Alfie. [JOKE]
   > bg sunset
-  > @0 tape HE FLIES
+  > @drive tape HE FLIES
+  > @0 top n SUPERMAN?
   > @0 gag star
 SAM: [firm] And never drive without insurance. You can get a fine of £300, and 6 points. And the police can take your car.
   > bg police_road police_cars
@@ -86,7 +100,7 @@ SAM: [firm] And never drive without insurance. You can get a fine of £300, and 
 
 ## s3 mood=steady
 SAM: [clear] Now, seven ways to pay less. Number seven. Never just accept the renewal price. Drivers who compared and switched saved £80 on average.
-  > bg taxform scr_quotes laptop
+  > bg scr_policy scr_quotes laptop
   > @0 word 7 WAYS
   > @Number clear mid
   > @Number rank 7 | DON'T ACCEPT THE RENEWAL
@@ -94,14 +108,13 @@ SAM: [clear] Now, seven ways to pay less. Number seven. Never just accept the re
   > @£80 clear low
   > @£80 price £80 | SAVED ON AVERAGE
 SAM: [clear] Number six. Pay for the year, not the month. If the year costs £1,000, paying monthly can make it £1,140. The extra is interest.
-  > bg bankcards scr_monthly bank
+  > bg bankcards calculator bank
   > @0 rank 6 | PAY YEARLY, NOT MONTHLY
   > @£1,000 bars YEARLY:1000 | MONTHLY:1140
   > @interest clear mid
   > @interest tape £140 = INTEREST
-  > @interest money
 SAM: [excited] Number five. Do not pick the smallest cover because it sounds cheap. Full cover can cost less. So always check both prices.
-  > bg crash_school hatch_uk scr_quotes
+  > bg crash_school hatch_uk homework_laptop
   > @0 rank 5 | CHECK FULL COVER
   > @smallest tape SMALLEST COVER = CHEAPEST?
   > @Full clear mid
@@ -135,7 +148,7 @@ SAM: [excited] Now the bigger savings. Number three. Add a careful, experienced 
   > @parent mid n PARENT OR PARTNER
   > @If mid r ONLY IF THEY REALLY DRIVE IT
 SAM: [clear] One young driver told a UK money website, the price was £5,000. With mum and dad added, it was £1,900. That is one person, not a promise. But a quote is free.
-  > bg puzzled scr_form homework_laptop
+  > bg lplate_smart scr_form homework_laptop
   > @0 top n ONE YOUNG DRIVER
   > @£5,000 price £5,000 | ALONE | r
   > @With clear mid low
@@ -154,7 +167,7 @@ SAM: [calm] Look at his repair bills, Alfie. [JOKE]
   > @0 tape REPAIR BILLS: MASSIVE
   > @0 gag bat
 SAM: [excited] Number two. This one costs nothing. Buy it about 25 days before it starts. One study looked at hundreds of thousands of quotes. On the last day, £708. 25 days early, £374. That is £334 less.
-  > bg scr_cal clock office scr_dash
+  > bg scr_cal scr_quotes clock scr_dash
   > @0 rank 2 | BUY IT 25 DAYS EARLY
   > @nothing mid t COSTS NOTHING
   > @25 word 25 DAYS
@@ -184,15 +197,22 @@ SAM: [excited] And number one. The biggest difference of all. The licence itself
   > @0 sfx riser .6
   > @biggest word THE BIGGEST
 SAM: [honest] One big comparison site shared real prices, for drivers aged 17 to 24. These are the cheaper deals. Foreign licence, £1,234. UK automatic licence, £878. Full UK licence, £595.
-  > bg scr_quotes redbus lic_uk
+  > @0 bg scr_quotes
+  > @cheaper bg carkeys
+  > @Foreign bg stamps_multi
+  > @automatic bg wheel_jag
+  > @£878 bg hatch_uk
+  > @Full bg lic_uk
   > @0 clear rank
-  > @0 top n REAL PRICES, AGED 17-24
+  > @0 top n REAL PRICES, 2026
+  > @drivers mid n 17 TO 24 YEARS OLD
   > @cheaper low s THE CHEAPER DEALS
-  > @Foreign clear low
+  > @Foreign clear low mid
   > @Foreign bars FOREIGN:1234 | UK AUTO:878 | FULL UK:595
+  > @automatic top s AUTOMATIC-ONLY: IN THE MIDDLE
   > @Full top t FULL UK LICENCE WINS
-SAM: [honest] That is £638 less. It is not only the card. UK driving history helps too. But this is your target.
-  > bg highst2 lookleft westminster
+SAM: [honest] That is more than £600 less. It is not only the card. UK driving history helps too. But this is your target.
+  > bg bank2 lookleft westminster
   > @0 price £638 | LESS A YEAR
   > @0 money
   > @not clear mid low
@@ -201,24 +221,31 @@ SAM: [honest] That is £638 less. It is not only the card. UK driving history he
   > @target clear top mid
   > @target word YOUR TARGET
 ALFIE: [curious] Sam, how much does the UK licence cost?
-  > bg lic_prov
+  > bg calculator
   > @0 top n THE UK LICENCE
   > @much word HOW MUCH?
 SAM: [clear] If you must take the tests, a provisional licence is £34. The theory test is £23. The driving test is £62. Total, £119, plus any lessons. You can take the test after 185 days here.
-  > bg lic_prov theory_centre lplate_car testcentre lplate_smart
+  > @0 bg lic_prov
+  > @theory bg theory_centre
+  > @driving bg lplate_car
+  > @Total bg testcentre
+  > @can bg lplate_smart
   > @0 top n IF YOU MUST TAKE THE TESTS
   > @provisional list PROVISIONAL LICENCE=£34 | THEORY TEST=£23 | DRIVING TEST=£62
   > @Total clear mid
   > @£119 price £119 | PLUS ANY LESSONS
-  > @You clear mid low
-  > @You top s YOU CAN TAKE THE TEST
+  > @can clear mid low
+  > @can top s YOU CAN TAKE THE TEST
   > @185 word 185 DAYS
-SAM: [excited] And here is the part people miss. Pass in a manual car, not an automatic. In those same prices, that was £282 cheaper. And you can drive both.
+SAM: [excited] And here is the part people miss. Pass in a manual car, not an automatic. In those same prices, that was almost £300 cheaper. And you can drive both.
   > bg dashboard learner_ford road_fork
   > @0 top s PEOPLE MISS THIS
   > @manual mid t PASS IN A MANUAL
-  > @£282 price £282 | CHEAPER THAN AUTO-ONLY
-  > @£282 money
+  > @automatic low r NOT AN AUTOMATIC
+  > @those clear low
+  > @£300 price £282 | CHEAPER THAN AUTO-ONLY
+  > @£300 money
+  > @those act S jump
   > @both clear mid low
   > @both word DRIVE BOTH
 ALFIE: [excited] I am brilliant at going backwards. Parking will be easy!
@@ -229,39 +256,48 @@ ALFIE: [excited] I am brilliant at going backwards. Parking will be easy!
 SAM: [calm] That is a moonwalk, Alfie. You are not Michael Jackson. [JOKE]
   > bg stage
   > @0 tape THAT IS A MOONWALK
+  > @Michael low n NOT MICHAEL JACKSON
+  > @Michael clear gag
   > @0 gag star
 
 ## s6 mood=suspense
 SAM: [firm] Now the viral tricks. Trick one. Put your dad as the main driver, but you drive every day. This is called fronting. It is fraud. Your insurance can be cancelled.
-  > bg phone_feed scr_form wheel_jag scr_policy
+  > bg phone_feed scr_form wheel_jag contract
   > @0 word VIRAL TRICKS
   > @Put clear mid
   > @Put top n DAD = MAIN DRIVER?
   > @called tape FRONTING = FRAUD
   > @fraud gag cross
+  > @cancelled clear gag
   > @cancelled low r COVER CANCELLED
 SAM: [firm] Trick two. Use a cheaper address, or a fake job. If you lie on purpose, the insurer can refuse every claim, and keep your money.
-  > bg terraces_air homeoffice crash_school
-  > @0 top n CHEAPER ADDRESS? FAKE JOB?
+  > bg terraces_air office crash_school
+  > @0 top n TRICK TWO
+  > @cheaper mid n A CHEAPER ADDRESS?
+  > @fake mid s OR A FAKE JOB?
+  > @lie clear mid
   > @lie tape LIE ON PURPOSE:
   > @refuse clear mid
   > @refuse nolist REFUSE EVERY CLAIM@refuse | KEEP YOUR MONEY@keep
-ALFIE: [curious] So I cannot use King Charles's address?
+ALFIE: [curious] So I cannot use the address of King Charles?
   > bg palace
   > @0 top n NEW ADDRESS?
   > @King word KING CHARLES
   > @King gag crown
 SAM: [calm] No. And he will not share his parking, Alfie. [JOKE]
-  > @0 tape NO SHARED PARKING
+  > @0 tape NO
+  > @share tape NO SHARED PARKING
   > @0 gag crown
 SAM: [clear] But a true job title is fine. The same person can be an illustrator, or an artist. Illustrator is often cheaper. Pick the best title that is really true.
   > bg design scr_form2 sticky
   > @0 top t A TRUE JOB TITLE IS FINE
   > @illustrator list ILLUSTRATOR | ARTIST
   > @often low s OFTEN CHEAPER
+  > @often money
   > @Pick clear mid low
   > @Pick tape BUT IT MUST BE TRUE
-  > @true gag tick
+  > @true/2 gag tick
+  > @true/2 clear low
 SAM: [firm] Trick three. Cheap insurance on Instagram or WhatsApp. These sellers are called ghost brokers. In one survey, half of young drivers had bought insurance through social media or chat apps. Some of those policies are completely fake.
   > bg scr_chat man_phone students_hull scr_policy
   > @0 top n CHEAP COVER ON SOCIAL MEDIA?
@@ -273,11 +309,10 @@ SAM: [firm] Trick three. Cheap insurance on Instagram or WhatsApp. These sellers
   > @fake tape SOME ARE FAKE
   > @fake gag cross
 SAM: [clear] So before you pay, search the seller on the FCA Firm Checker. It is free.
-  > bg scr_check canary
+  > bg scr_check phone_laptop
   > @0 top n BEFORE YOU PAY
   > @FCA mid t FCA FIRM CHECKER
-  > @free low s FREE
-  > @free gag tick
+  > @free low s IT IS FREE
 ALFIE: [curious] My friend has insurance. Can I drive his car?
   > bg hatch_uk
   > @0 top n FRIEND'S CAR?
@@ -296,14 +331,25 @@ SAM: [firm] And on a Student visa, be careful with delivery apps. If the work is
 
 ## s7 mood=warm
 SAM: [clear] Here is your plan. Number one. Today, check your 12 months on GOV.UK. Number two. 25 days before you need cover, compare at least two sites. Tell the truth on every question. Number three. Start your UK licence now, before the clock runs out.
-  > bg campus2 calendar13 laptop_desk scr_form lic_uk bigben_clock
+  > @0 bg campus2
+  > @Today bg calendar13
+  > @25 bg scr_cal
+  > @compare bg scr_quotes
+  > @truth bg scr_form
+  > @Start bg lic_uk
+  > @before/2 bg bigben_clock
   > @0 top s YOUR PLAN
+  > @GOV.UK low t CHECK ON GOV.UK
+  > @Number/2 clear low
+  > @compare low s COMPARE 2+ SITES
+  > @truth low t TELL THE TRUTH
+  > @Start clear low
   > @0 act A run
   > @Today steps2 CHECK YOUR 12 MONTHS@check | 25 DAYS EARLY, 2+ SITES@25 | START YOUR UK LICENCE@Start
-  > @before clear mid
-  > @before tape BEFORE THE CLOCK RUNS OUT
+  > @before/2 clear mid
+  > @before/2 tape BEFORE THE CLOCK RUNS OUT
 ALFIE: [excited] So I bring my letter, buy early, get my UK licence, and pass in a manual!
-  > bg gradsunset
+  > bg road_bridge learner_ford
   > @0 steps2 BRING MY LETTER@letter | BUY EARLY@early | UK LICENCE@licence | PASS IN A MANUAL@manual
   > @manual act S jump
   > @manual money
@@ -315,7 +361,7 @@ SAM: [warm] Exactly, Alfie. From £1,234, towards £595.
   > @£595 money
   > @Exactly act A jump
 SAM: [warm] Subscribe for more UK newcomer guides. This is general information, not financial or legal advice. Prices are different for everyone. Always check GOV.UK, and ask your insurer.
-  > bg lbus oxford2 redbus thames
+  > bg lbus oxford2 redbus thames london_night
   > @0 word SUBSCRIBE
   > @0 low s FOR MORE UK NEWCOMER GUIDES
   > @This top n GENERAL INFORMATION
