@@ -127,3 +127,48 @@ london_night | File:London_Skyline_(125508655).jpeg | CC BY-SA 3.0 | Ilya Grigor
 standrews | File:St_Salvator's_Chapel.jpg | CC BY-SA 3.0 | Sven Marnach | https://commons.wikimedia.org/wiki/File:St_Salvator's_Chapel.jpg
 dentalclinic | File:Dental_clinic.jpg | CC BY-SA 4.0 | AD Health Centre | https://commons.wikimedia.org/wiki/File:Dental_clinic.jpg
 hackathon | File:Wikimania_2014_Hackathon.jpg | CC BY 2.0 | Sebastiaan ter Burg | https://commons.wikimedia.org/wiki/File:Wikimania_2014_Hackathon.jpg
+dashcam | File:Dashcams P1210466.JPG | Public domain | Fernost | commons.wikimedia.org
+carkeys | File:Someone handing a key over.jpg | CC0 | @kaboompics | commons.wikimedia.org
+hatch_uk | File:Radio Leeds car.jpg | CC BY-SA 3.0 | Mtaylor848 | commons.wikimedia.org
+learner_ford | File:UK Learner Driver - geograph.org.uk - 5162673.jpg | CC BY-SA 2.0 | Gary | commons.wikimedia.org
+odometer | File:SEAT Alhambra Mk1 odometer.jpg | CC BY 2.0 | Andy / Andrew Fogg from near Cambridge, UK | commons.wikimedia.org
+police_cars | File:Metropolitan Police cars.jpg | CC BY-SA 3.0 | No machine-readable author provided. Dani 7C3 assumed (based on copyright claims | commons.wikimedia.org
+terraces_air | File:Street of terraced housing.jpg | CC BY-SA 3.0 | User Duncharris on en.wikipedia | commons.wikimedia.org
+wheel_jag | File:Steering Wheel - 2014 Jaguar XJL Supercharged (15578077105).jpg | CC BY 2.0 | Michael Sheehan | commons.wikimedia.org
+bankcards | File:Credit-cards.jpg | CC BY-SA 2.5 | Lotus Head from Johannesburg, Gauteng, South Africa | commons.wikimedia.org
+calendar13 | File:Manual scrollable wooden wall calendar.jpg | CC0 | Amitbalani | commons.wikimedia.org
+karachi | File:Karachi Skyline 2025.jpg | CC0 | Ktownboy103 | commons.wikimedia.org
+testcentre2 | File:Driving test centre - geograph.org.uk - 6432977.jpg | CC BY-SA 2.0 | N Chadwick | commons.wikimedia.org
+lic_uk | File:UK full licence dec 2021.jpg | CC BY-SA 3.0 | DVLA | commons.wikimedia.org
+lic_prov | File:UK provisional driving licence dec 2021.jpg | CC BY-SA 3.0 | DVLA | commons.wikimedia.org
+lic_de | File:DE Licence 2013 Front.jpg | Public domain | Bundesrepublik Deutschland, Bundesministerium des Innern | commons.wikimedia.org
+lic_no | File:Norway driving licence front (2018).jpg | Public domain | The Norwegian Government / Norwegian Public Roads Administration (Statens vegves | commons.wikimedia.org
+lic_at | File:A Licence 2013 Front.jpg | Public domain | Republik Österreich, Bundesministeriums für Verkehr, Innovation und Technologie | commons.wikimedia.org
+lplate_car | File:White VW Polo RED driving school car with dual L-plates crossing Gillingham Level Crossing on Ingram Road, Gillingham, registration GF24 XNM.jpg | CC0 | OathOn | commons.wikimedia.org
+lplate_smart | File:Compact Learner Car Parked in UK Park.jpg | CC0 | TudorTulok | commons.wikimedia.org
+practical_centre | File:Practical Driving Test Centre, Banbury - geograph.org.uk - 7013001.jpg | CC BY-SA 2.0 | David Hillas | commons.wikimedia.org
+theory_centre | File:Driving Theory Test Centre in Oxford - geograph.org.uk - 6931707.jpg | CC BY-SA 2.0 | David Hillas | commons.wikimedia.org
+testcentre | File:Driving Test Centre - geograph.org.uk - 6785346.jpg | CC BY-SA 2.0 | N Chadwick | commons.wikimedia.org
+crash_airbags | File:Car crash nobody hurt airbags deployed.jpg | CC0 | Tomwsulcer | commons.wikimedia.org
+police_road | File:Kent Police Skoda police cars on scene of motor vehicle accident.jpg | CC BY 2.0 | jf01350 | commons.wikimedia.org
+police_scene | File:Road accident response, Hull (geograph 7541484).jpg | CC BY-SA 2.0 | Paul Harrop | commons.wikimedia.org
+crash_school | File:Crashed driving school car on Raynville Road - geograph.org.uk - 5794470.jpg | CC BY-SA 2.0 | Stephen Craven | commons.wikimedia.org
+road_fork | File:Ashridge Fork - geograph.org.uk - 3782298.jpg | CC BY-SA 2.0 | Derek Harper | commons.wikimedia.org
+lookright | File:London Look Right.jpg | CC BY-SA 3.0 | Clemensfranz | commons.wikimedia.org
+calendar_wall | File:WallCalendar.jpg | Public domain | Claudio Elias | commons.wikimedia.org
+flag_bd | File:Flag of Bangladesh.jpg | CC BY-SA 2.0 | Fredrik Rubensson from Stockholm, Sweden | commons.wikimedia.org
+flag_in | File:Flag of India, New Delhi.jpg | CC BY-SA 4.0 | Yann Forget | commons.wikimedia.org
+flag_ng | File:Nigeria flag.jpg | CC BY-SA 4.0 | GeneralOS28 | commons.wikimedia.org
+dubai_burj | File:Burj Khalifa from a ferry, Dubai.jpg | CC BY-SA 4.0 | Jpbowen | commons.wikimedia.org
+dubai_sky | File:Dubai Skyline and Burj Khalifa - 25072008.jpg | CC BY 2.0 | petter palander | commons.wikimedia.org
+sky_au | File:Sydney Opera House - Dec 2008.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
+sky_ca | File:Toronto skyline viewed from Trillium Park.jpg | CC BY-SA 4.0 | Maksim Sokolov (maxergon.com) | commons.wikimedia.org
+sky_jp | File:Shibuya crossing (12214).jpg | CC0 | Syced | commons.wikimedia.org
+sky_hk | File:Victoria Harbour skyscrapers.jpg | CC0 | Wilfredo Rodríguez (Wilfredor) | commons.wikimedia.org
+sky_sg | File:Singapore Skyline-01.jpg | CC BY-SA 3.0 | CEphoto, Uwe Aranas | commons.wikimedia.org
+sky_za | File:Cape Town (ZA), Table Mountain -- 2024 -- 3437.jpg | CC BY-SA 4.0 | Dietmar Rabich | commons.wikimedia.org
+stamps_multi | File:US, UK, France, Belgium passport stamps.jpg | CC BY 2.0 | Jon Evans | commons.wikimedia.org
+road_bridge | File:Union Bridge, Scotland to England. Car on the road deck.jpg | CC BY-SA 4.0 | Rosser1954 | commons.wikimedia.org
+arrivals_t3 | File:Arrivals hall, Heathrow Terminal 3 - geograph.org.uk - 5762696.jpg | CC BY-SA 2.0 | Derek Harper | commons.wikimedia.org
+students_hull | File:University of Hull graduates and Blade.jpg | CC BY-SA 4.0 | Kim Dent-Brown | commons.wikimedia.org
+flag_pk | File:Flag of Pakistan (Pantone).png | CC BY-SA 4.0 | We moved to 8.12 | commons.wikimedia.org

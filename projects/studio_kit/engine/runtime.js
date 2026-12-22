@@ -37,7 +37,7 @@ X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;
   else if(o.list){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .lst>div').forEach((x,i)=>tl.fromTo(x,{opacity:0,x:i%2?160:-160},{opacity:1,x:0,duration:.24,ease:'back.out(1.6)',immediateRender:true},o.list[i]))}
   else if(o.bars){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .bars>div').forEach((x,i)=>{tl.fromTo(x.querySelector('u'),{scaleY:0},{scaleY:1,duration:.5,ease:'back.out(1.4)',immediateRender:true},o.bars[i]);tl.fromTo(x.querySelector('b'),{opacity:0,y:20},{opacity:1,y:0,duration:.25,immediateRender:true},o.bars[i]+.3)})}
   else{const z=t<.03;tl.fromTo(q,{opacity:z?1:0,scale:z?1:1.6,rotation:z?r:r-8},{opacity:1,scale:1,rotation:r,duration:.2,ease:'back.out(2)',immediateRender:z},t);if(o.gag||o.img)tl.to(q,{y:-12,duration:.45,yoyo:true,repeat:Math.max(1,Math.floor((e-t-.3)/.45)-1),ease:'sine.inOut'},t+.25)}
-  if(o.cnt){const el=document.querySelector(q+' .cnt'),v={x:o.cnt*.35};tl.fromTo(v,{x:o.cnt*.35},{x:o.cnt,duration:.6,ease:'power2.out',immediateRender:false,onUpdate:()=>{el.textContent=v.x.toFixed(2)}},t)}
+  if(o.cnt){const el=document.querySelector(q+' .cnt'),v={x:o.cnt*.35};tl.fromTo(v,{x:o.cnt*.35},{x:o.cnt,duration:.6,ease:'power2.out',immediateRender:false,onUpdate:()=>{el.textContent=o.cnt%1?v.x.toFixed(2):Math.round(v.x).toLocaleString('en-GB')}},t)}
   if(e<D-.05)tl.set(q,{opacity:0},e)}
  if(o.k==='money')document.querySelectorAll(o.q).forEach((x,i)=>{tl.fromTo(x,{opacity:0,y:-330,rotation:-40+i*11},{opacity:1,y:0,rotation:i*13-50,duration:.6,ease:'bounce.out',immediateRender:false},o.t+i*.06).to(x,{opacity:0,y:260,duration:.35,ease:'power2.in'},o.e-.35)})});
 // ---- puppets: talk, faces, automatic gestures around the scripted ones
