@@ -53,7 +53,7 @@ for (const S of TL.scenes) {
       else if (k === 'steps2' || k === 'nolist') { const it = a.split('|').map(s => s.trim().split('@')); add('mid', t, { h: `<div class="lst st ${k === 'nolist' ? 'no' : ''}">${it.map((x, i) => `<div><b>${k === 'nolist' ? '✕' : i + 1}</b><span>${esc(x[0])}</span></div>`).join('')}</div>`, list: it.map(x => at(x[1])), cls: it.length > 4 ? 'lt' : 'lt four' }); }
       else if (k === 'pic') { bgs.pics = 1; add('pic', t, { h: `<div class="pic"><img src="assets/${a}.jpg"/></div>`, img: a, fx: 'shutter', g: .7 }); }
       else if (k === 'gag') add('gag', t, { h: `<svg viewBox="0 0 200 200" width="210" height="210">${GAG[a] || (warn.push('no gag ' + a), '')}</svg>`, fx: 'pop', g: .9, gag: 1 });
-      else if (k === 'money') { for (let i = 0; i < 9; i++) html += `<div class="note r${n}" style="left:${320 + (i * 157) % 560}px;top:${70 + (i * 71) % 300}px">£${i % 2 ? 10 : 20}</div>`; ev.push({ k: 'money', q: `.r${n}`, t, e: Math.min(T1, t + 2.4) }); n++; hits.push(t); }
+      else if (k === 'money') { for (let i = 0; i < 9; i++) html += `<div class="note r${n}" style="left:${320 + (i * 157) % 560}px;top:${70 + (i * 71) % 300}px">£${i % 2 ? 10 : 20}</div>`; ev.push({ k: 'money', q: `.r${n}`, t, e: Math.min(D, t + 2.4) }); n++; hits.push(t); }
       else if (k === 'act') { const [p, w, ...r] = a.split(/\s+/); ev.push({ k: 'act', p: p === 'A' ? '#pA' : '#pS', w, r: r.map(Number), t }); }
       else if (k === 'face') { const [p, f] = a.split(/\s+/); ev.push({ k: 'face', p: p === 'A' ? '#pA' : '#pS', f, t }); }
       else if (k === 'sfx') fx.push({ t: Math.max(0, t - (a.startsWith('riser') ? 1.4 : 0)), fx: a.split(' ')[0], g: +(a.split(' ')[1] || .7) });

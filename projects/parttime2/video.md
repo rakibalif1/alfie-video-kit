@@ -44,8 +44,9 @@ SAM: [clear] First, your limit. On a Student visa, at degree level, it is 20 hou
   > @20 low s A WEEK IN TERM TIME
   > @Below top r BELOW DEGREE LEVEL
   > @10 word 10 HOURS
+  > @holidays clear mid low
   > @holidays top s IN THE HOLIDAYS
-  > @full-time word FULL-TIME
+  > @can word FULL-TIME
 SAM: [clear] Your hours are limited. So the pay per hour is everything. A bar job at £12.75 gives you £255 a week. A job at £27.62 gives you £552.
   > bg hourglass pub_out scr_code2
   > @0 top n HOURS ARE LIMITED
@@ -98,7 +99,7 @@ SAM: [calm] That is how Iron Man started, Alfie. [JOKE]
   > @0 top s IRON MAN DAY ONE
   > @Iron gag power
 SAM: [clear] Number seven. Nanny. You look after children in a family home. £17 an hour. The family must employ you properly, with payslips.
-  > bg street kitchen school
+  > bg street school
   > @children mid n CHILDREN, IN A FAMILY HOME
   > @0 job 7 | NANNY | £17.00 | MUST BE A PAYSLIP JOB
 SAM: [clear] Number six. Graphic designer. £17.35 an hour. Show real work, not just a degree.
@@ -192,7 +193,7 @@ SAM: [clear] Number two. University teaching. £25.97 an hour in the middle. Tha
   > @but top n STUDENTS GET IN TOO
   > @students gag tick
 SAM: [clear] Many lab demonstrators are master's and PhD students. At Bristol University, a demonstrator gets £17.03 an hour. A graduate teacher gets up to £21.13. Holiday pay comes on top.
-  > bg lab edinburgh2 lab2 phds gradcrowd
+  > bg lab lab2 phds gradcrowd
   > @0 top n MASTER'S + PHD STUDENTS
   > @Bristol top s BRISTOL UNIVERSITY
   > @Bristol list LAB DEMONSTRATOR=£17.03 | GRADUATE TEACHER=£21.13
@@ -295,9 +296,9 @@ SAM: [clear] And the common jobs? You know them already. Teaching assistant, £1
 ALFIE: [curious] How much do I keep after tax?
   > bg taxform
   > @0 top n AFTER TAX?
-  > @tax word I KEEP...?
+  > @tax word HOW MUCH?
 SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. So the better job still wins. Easily.
-  > bg hmrc treasury cleaner bank
+  > bg hmrc treasury bank
   > @0 top n BEFORE TAX
   > @£552 word £552
   > @£465 top t YOU KEEP, A WEEK
@@ -306,7 +307,7 @@ SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. S
   > @better top s BETTER JOB
   > @wins word STILL WINS
 SAM: [clear] Here is your plan. Number one. Open Indeed, LinkedIn and your university job site. Number two. Choose part-time, and type the exact job name. Number three. Will I be an employee, with a payslip? If they say self-employed, say no.
-  > bg jobcentre campus2 library2 arrivals2 passports
+  > bg jobcentre campus2 library2 passports
   > @0 top s YOUR PLAN
   > @0 act A run
   > @Open steps2 INDEED + LINKEDIN + UNI SITE@Open | TYPE THE EXACT JOB NAME@Choose | EMPLOYEE? PAYSLIP?@employee

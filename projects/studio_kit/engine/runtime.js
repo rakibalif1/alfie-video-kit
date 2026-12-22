@@ -39,7 +39,7 @@ X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;
   else{const z=t<.03;tl.fromTo(q,{opacity:z?1:0,scale:z?1:1.6,rotation:z?r:r-8},{opacity:1,scale:1,rotation:r,duration:.2,ease:'back.out(2)',immediateRender:z},t);if(o.gag||o.img)tl.to(q,{y:-12,duration:.45,yoyo:true,repeat:Math.max(1,Math.floor((e-t-.3)/.45)-1),ease:'sine.inOut'},t+.25)}
   if(o.cnt){const el=document.querySelector(q+' .cnt'),v={x:o.cnt*.35};tl.fromTo(v,{x:o.cnt*.35},{x:o.cnt,duration:.6,ease:'power2.out',immediateRender:false,onUpdate:()=>{el.textContent=v.x.toFixed(2)}},t)}
   if(e<D-.05)tl.set(q,{opacity:0},e)}
- if(o.k==='money')document.querySelectorAll(o.q).forEach((x,i)=>{tl.fromTo(x,{opacity:0,y:-330,rotation:-40+i*11},{opacity:1,y:0,rotation:i*13-50,duration:.6,ease:'bounce.out',immediateRender:false},o.t+i*.09).to(x,{opacity:0,y:260,duration:.35,ease:'power2.in'},o.e-.35)})});
+ if(o.k==='money')document.querySelectorAll(o.q).forEach((x,i)=>{tl.fromTo(x,{opacity:0,y:-330,rotation:-40+i*11},{opacity:1,y:0,rotation:i*13-50,duration:.6,ease:'bounce.out',immediateRender:false},o.t+i*.06).to(x,{opacity:0,y:260,duration:.35,ease:'power2.in'},o.e-.35)})});
 // ---- puppets: talk, faces, automatic gestures around the scripted ones
 const F={excited:'H',warm:'H',kind:'H',proud:'H',surprised:'S',alarmed:'S',worried:'S',curious:'C',thinking:'T',sceptical:'C',firm:'C',honest:'N',clear:'N',calm:'N'};
 idle('#pS',0,0,D);idle('#pA',1,0,D);flap('#pA','A',0,D);flap('#pS','S',0,D);
