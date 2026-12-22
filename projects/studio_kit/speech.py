@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""video.md parsing + display text -> spoken text. Every display token keeps its spoken words, so captions time themselves."""
+import re
+O="zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+T="_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+def num(n):
+    n=int(n)
+    if n<20: return O[n]
+    if n<100: return T[n//10]+('-'+O[n%10] if n%10 else '')
+    if n<1000: return O[n//100]+' hundred'+(' and '+num(n%100) if n%100 else '')
+    r=n%1000; return num(n//1000)+' thousand'+((' and ' if r<100 else ' ')+num(r) if r else '')
+def money(m):
+    p=int(m.group(1).replace(',','')); d=m.group(2)
+    s=num(p)+' pound'+('' if p==1 else 's')
+    if d and int(d): s+=(' and '+num(int(d))+' pence') if int(d)<10 else ' '+num(int(d))
+    return s
+MAP={'GOV.UK':'gov dot you-kay','UK':'you-kay','NHS':'N H S','IT':'I T','CV':'C V','LSE':'L S E','PhD':'P H D','SQL':'sequel','2026':'twenty twenty-six','2027':'twenty twenty-seven'}
+def tok(t):
+    m=re.match(r'^(\W*?)(£?[\w£.,\'-]*?\w)([.,?!:;]*)$',t)
+    if not m: return t
+    a,c,z=m.groups()
+    if c.startswith('£'): c=re.sub(r'£([\d,]+)(?:\.(\d\d))?',money,c)
+    elif c in MAP: c=MAP[c]
+    elif re.fullmatch(r'[\d,]+',c): c=num(c.replace(',',''))
+    return a+c+z
+def parse(path):
+    """-> dict(meta, scenes=[{id,mood,lines:[{who,emotion,text,say,toks,joke,beats}]}])"""
+    meta={};sc=[]
+    for ln in open(path,encoding='utf8'):
+        ln=ln.rstrip()
+        m=re.match(r'# (\w+): (.+)',ln)
+        if m: meta[m[1]]=m[2]; continue
+        m=re.match(r'## (\w+)(.*)',ln)
+        if m: sc.append(dict(id=m[1],lines=[],**dict(re.findall(r'(\w+)=(\S+)',m[2])))); continue
+        m=re.match(r'(SAM|ALFIE): \[([\w-]+)\] (.+)',ln)
+        if m:
+            t=m[3]; j='[JOKE]' in t; t=t.replace('[JOKE]','').strip(); k=t.split()
+            sc[-1]['lines'].append(dict(who={'SAM':'A','ALFIE':'S'}[m[1]],emotion=m[2],text=t,toks=k,say=re.sub(r'(^|[.?!] )([a-z])',lambda m:m[1]+m[2].upper(),' '.join(map(tok,k))),joke=j,beats=[])); continue
+        m=re.match(r'\s*> (.+)',ln)
+        if m: sc[-1]['lines'][-1]['beats'].append(m[1])
+    return dict(meta=meta,scenes=sc)
+if __name__=='__main__':
+    import sys
+    for s in parse(sys.argv[1])['scenes']:
+        for l in s['lines']: print(s['id'],l['who'],l['say'])

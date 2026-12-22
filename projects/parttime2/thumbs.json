@@ -1,0 +1,3 @@
+[{"name":"A_27_an_hour","photo":"scr_code2","dark":0.35,"text":[["£27",30,0,400,"#F2A541"],["AN HOUR",36,390,170,"#F4EDE1"]],"pill":["SAME 20 HOURS",44,574,"#D1495B","#F4EDE1",72],"figs":[["alif",700,20,1.9,false,"S"]]},
+ {"name":"B_12_vs_27","photo":"office_night","dark":0.55,"text":[["£12",40,30,300,"#C9C3B8"],["£27",40,330,380,"#F2A541",-3]],"pill":["STUDENT VISA OK",560,560,"#2A9D8F","#F4EDE1",64],"cross":[30,60,440,250],"figs":[["samf",880,40,1.15,true,"H"]]},
+ {"name":"C_not_bar_work","photo":"pubbar","dark":0.5,"text":[["STOP DOING",30,20,150,"#F4EDE1"],["£12 JOBS",30,190,250,"#F2A541",-3]],"pill":["10 STUDENT JOBS THAT PAY MORE",36,560,"#F4EDE1","#14213D",58],"figs":[["alif",900,130,1.05,false,"C"]]}]
