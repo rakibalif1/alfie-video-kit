@@ -17,7 +17,9 @@ def fixdark(n):
     return dst
 off={};t=0;vids=[]
 for n in order:
-    p=f'{S}/{n}/out.mp4';d=dur(p);p=fixdark(n);off[n]=t-win[n][0];vids.append(p);t+=d
+    p=fixdark(n);d=win[n][1]-win[n][0];c=f'{F}/conf_{n}.mp4'
+    if not (os.path.exists(c) and os.path.getmtime(c)>os.path.getmtime(f'{S}/{n}/out.mp4') and abs(dur(c)-d)<0.1): subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-vf',f'tpad=stop_mode=clone:stop_duration=3,trim=duration={d:.3f},setpts=PTS-STARTPTS,fps=24','-c:v','libx264','-crf','14','-preset','fast','-pix_fmt','yuv420p','-an',c],check=True)
+    off[n]=t-win[n][0];vids.append(c);t+=d
 D=t;print('total',D)
 open(F+'/list.txt','w').write(''.join(f"file '{v}'\n" for v in vids))
 subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',F+'/list.txt','-vf','fps=24,format=yuv420p','-c:v','libx264','-crf','17','-preset','medium','-an',F+'/silent.mp4'],check=True)
@@ -28,6 +30,17 @@ for l in L:
     inp+=['-i',R+'/audio/vo115.wav']
     parts.append(f"[{n}:a]atrim={s:.3f}:{s+l['dur']+.05:.3f},asetpts=PTS-STARTPTS,adelay={ms}|{ms}[v{n}]");lab.append(f'[v{n}]');n+=1
 vo_n=len(lab)
+sys.path.insert(0,'/home/user/alfie-video-kit/tools')
+from laugh_track import make_laugh
+import soundfile as sf
+EP=json.load(open(R+'/episode.json'))['lines']
+for l in L:
+    if EP[l['i']].get('joke'):
+        lw=f"{F}/laugh_{l['i']}.wav";sf.write(lw,make_laugh(1.8,l['i']+1),24000)
+        ms=int((l['start']+off[l['scene']]+l['dur']+0.12)*1000)
+        inp+=['-i',lw]
+        parts.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.22,adelay={ms}|{ms}[l{n}]");lab.append(f'[l{n}]');n+=1
+
 for nm in order:
     cf=f'{S}/{nm}/cues.json'
     if not os.path.exists(cf): continue

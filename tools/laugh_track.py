@@ -13,6 +13,7 @@ def one_laugher(dur,rng):
     f0=rng.uniform(110,260); rate=rng.uniform(4.5,6.5); start=rng.uniform(0,0.25)
     for k in range(int(dur*rate)):
         t0=start+k/rate+rng.normal(0,0.012)
+        if t0<0: t0=0
         if t0>=dur-0.1: break
         L=int(rng.uniform(.07,.12)*SR); i=int(t0*SR)
         if i+L>=n: break

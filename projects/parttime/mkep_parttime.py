@@ -17,5 +17,9 @@ for ln in open(SRC):
     m=re.match(r'(SAM|ALFIE): \[([\w-]+)\] (.+)',ln.strip())
     if m and sc:
         e['lines'].append({'who':who[m.group(1)],'emotion':m.group(2),'text':m.group(3),'say':say(m.group(3)),'scene':sc})
+JK=['Even he needs sleep','bat-coins','Christopher Nolan level','Not even the moonwalk']
+for l in e['lines']: l['joke']=any(x in l['text'] for x in JK)
 json.dump(e,open(V+'/episode.json','w'),indent=1)
+JK=['Even he needs sleep','bat-coins','Christopher Nolan level','Not even the moonwalk']
+for l in e['lines']: l['joke']=any(k in l['text'] for k in JK)
 print(len(e['lines']),'lines',sum(len(l['text'].split()) for l in e['lines']),'words')

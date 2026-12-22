@@ -8,7 +8,7 @@ VISUAL: slam cards "7 JOBS", "£1,100 - £1,300 A MONTH", red tape "1 IS NOT ALL
 SAM: [serious] How much money can a student really make in the U K? Real numbers. Seven jobs. From about eleven hundred pounds a month, to about thirteen hundred.
 SAM: [firm] And one job on almost every list is not even allowed on your visa. I will show you which. Stay to the end.
 ALFIE: [excited] Wait, which job is not allowed? Tell me!
-SAM: [kind] Stay to the end, Alfie. First, the money.
+SAM: [kind] Stay to the end, Alfie. But first, the pay.
 
 ## 2. THE 20-HOUR RULE (0:22-1:05)
 VISUAL: GOV.UK rules crop "20 hours per week during term-time"; big "20 HOURS" ransom tiles; week calendar Mon 4h / Wed 4h / Sat 12h filling to 20; sun "HOLIDAYS: FULL-TIME"; "£12.71 PER HOUR" tile; photo backdrops relevant to each line.
@@ -20,15 +20,15 @@ ALFIE: [thinking] So a better-paid job means more money for the same hours?
 SAM: [kind] Exactly right, Alfie. Here is a real week. Four hours on Monday. Four on Wednesday. Twelve on Saturday. That is twenty hours, and that is your week.
 ALFIE: [curious] And if I work twenty-two hours?
 SAM: [firm] Then you went over the limit. Do not do that in term time. Count your hours every single week.
-ALFIE: [wide-eyed] Twenty hours. So time is my enemy, like in Interstellar.
-SAM: [calm] Exactly. Except here, you can check the clock.
+ALFIE: [wide-eyed] Twenty hours. Not even Superman could fit a second job.
+SAM: [calm] Exactly. Even he needs sleep. Count your hours.
 
 ## 3. THE COUNTDOWN (1:05-3:35)
 VISUAL: countdown cards #7 to #1, each: matching photo, job name, "£/HOUR", "£/MONTH". Source tag "ONS ASHE April 2026, middle (median) pay, part-time jobs".
 SAM: [clear] Where do these numbers come from? The Office for National Statistics. They counted what real part-time workers get paid in April twenty twenty-six. I use the middle number, called the median.
 SAM: [clear] Number seven. Bar staff. You pour drinks and clear glasses. Twelve seventy-five an hour. About eleven hundred pounds a month.
-ALFIE: [excited] Bar staff! I could serve the Avengers after a mission.
-SAM: [calm] They would tip in dollars, Alfie. Next.
+ALFIE: [excited] Bar staff! I could serve Batman after a long night.
+SAM: [calm] He would tip in bat-coins, Alfie. Next.
 SAM: [clear] Number six. Shop assistant. You help people find things and use the till. Thirteen twenty-eight an hour. About eleven fifty a month.
 SAM: [clear] Number five. Cleaner. You keep places clean. Thirteen thirty-seven an hour. About eleven sixty a month.
 SAM: [clear] Number four. Warehouse worker. You find items and pack orders. Thirteen sixty-eight an hour. About twelve hundred a month.
@@ -43,7 +43,7 @@ SAM: [honest] Only the best-paid one in ten teaching assistants reach about twen
 ## 4. WHAT YOU KEEP (3:35-4:15)
 VISUAL: "TAX-FREE: £12,570 A YEAR" big tile; payslip card "£254.20 -> £250.73"; "£300 -> £283.71".
 SAM: [clear] Now tax. The good news: Income Tax is zero on your first twelve thousand five hundred and seventy pounds in a year. National Insurance is zero on your first two hundred and forty-two pounds a week.
-ALFIE: [relieved] So I keep nearly everything! That is an Inception level plot twist.
+ALFIE: [relieved] So I keep nearly everything! That is a Christopher Nolan level plot twist.
 SAM: [kind] At minimum wage, about two hundred and fifty-one pounds of two hundred and fifty-four. These are my rounded sums, so check your payslip.
 ALFIE: [curious] And for a whole year?
 SAM: [clear] Twenty hours every week for fifty-two weeks at twelve seventy-one is about thirteen thousand two hundred pounds. The tax on that is only about a hundred and thirty pounds. Most students work fewer weeks, so even less.
