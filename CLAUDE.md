@@ -14,6 +14,9 @@ Hard rules (do not ask about these):
 
 Only ask when something is genuinely unclear about the *topic*.
 
+## THE STANDARD RECIPE (owner, Dec 22 2026): every video is made like the part-time jobs video
+Read `projects/director/STANDARD_VIDEO_RECIPE.md` before every video: proven-formula topic, Sam (female host) + Alfie (student), 5-6 min, a different matching real-photo backdrop every 1.5-4 s, glass cards, mandatory super-famous jokes with visual gag + laugh track, quiet music bed, Chatterbox 1.15x, /team scene workers, director QA, full upload pack. Reference build: `projects/parttime`. Improve it, never drift from it silently.
+
 ## "Upload pack" means the WHOLE pack (owner rule, Dec 15 2026)
 When the owner asks for an upload pack, send EVERYTHING in one go, in this order, in one folder built with `python3 tools/make_upload_pack.py`:
 00_START_HERE.md (step-by-step guide), 01 full video, 02 English .srt subtitles, 03 punchy thumbnails (3 options, best first), 04 title/description/tags/pinned comment (.md), 05 Shorts. Send each file with SendUserFile. Never send only the .md.
