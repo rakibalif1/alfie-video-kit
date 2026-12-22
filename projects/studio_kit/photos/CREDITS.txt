@@ -117,7 +117,7 @@ scr_dash | drawn by studio_kit | own work
 scr_maths | drawn by studio_kit | own work
 palace | Buckingham Palace, London - April 2009 | CC BY-SA 3.0 | Diliff | https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg
 moon | File:FullMoon2010.jpg | CC BY-SA 3.0 | Gregory H. Revera | https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg
-web | File:Dewy_spider_web.jpg | CC BY-SA 3.0 | see file page | https://commons.wikimedia.org/wiki/File:Dewy_spider_web.jpg
+web | File:Dewy_spider_web.jpg | CC BY-SA 3.0 | author on Commons page File:Dewy_spider_web.jpg | https://commons.wikimedia.org/wiki/File:Dewy_spider_web.jpg
 design | File:Graphic_designer.jpg | CC BY-SA 4.0 | Ngwedi Mokgoro | https://commons.wikimedia.org/wiki/File:Graphic_designer.jpg
 lab | File:Chemistry_Laboratory_-_Bench.jpg | CC BY-SA 2.0 | Jean-Pierre from Cosne-Cours-sur-Loire | https://commons.wikimedia.org/wiki/File:Chemistry_Laboratory_-_Bench.jpg
 lab2 | File:Chemistry_lab.jpg | Public domain | Hariehkr | https://commons.wikimedia.org/wiki/File:Chemistry_lab.jpg
