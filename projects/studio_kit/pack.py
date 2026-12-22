@@ -4,7 +4,7 @@ Needs final/NAME_MASTER.mp4 + .srt, final/short_*.mp4, thumbs/*.jpg"""
 import sys,json,re,glob,os,shutil,subprocess
 K=os.path.dirname(os.path.abspath(__file__));P,V,N=sys.argv[1:4];T=json.load(open(V+'/timeline.json'));F=V+'/final'
 ch=[c.strip() for c in T['meta']['chapters'].split('|')];mm=lambda t:'%d:%02d'%(t//60,t%60)
-used=set(re.findall(r'\S+',' '.join(re.findall(r'^\s*> bg (.*)$',open(P+'/video.md').read(),re.M))))
+used=set(re.findall(r'\S+',' '.join(re.findall(r'^\s*> (?:@\S+ )?bg (.*)$',open(P+'/video.md').read(),re.M))))
 C={};full=[]
 for l in open(K+'/photos/CREDITS.txt'):
     p=[x.strip() for x in l.split('|')]
