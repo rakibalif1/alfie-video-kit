@@ -35,3 +35,7 @@ Dense sheet every 4 s of the whole video; text cut off; covered faces; repeated 
 
 ## 7. Open improvements the owner wants to keep working on
 More photo variety and tighter matches (a bigger photo pool beforehand), puppets moving more, louder visual gags, hearing-check of voice and laugh by the owner.
+
+
+## Update Dec 22 2026: built with the studio kit
+The whole recipe is now automatic in `projects/studio_kit` (README.md there). Write one `video.md` with picture notes; the kit does voice, scenes, sound, thumbnails, Shorts and the pack. Example: `projects/parttime2/video.md`. No scene workers needed.

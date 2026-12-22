@@ -125,7 +125,5 @@ nurse2 | File:Nurse.jpg | CC BY-SA 4.0 | Countvictor | https://commons.wikimedia
 tower | File:Tower_Bridge_London_Feb_2006.jpg | CC BY-SA 3.0 | Diliff | https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg
 london_night | File:London_Skyline_(125508655).jpeg | CC BY-SA 3.0 | Ilya Grigorik | https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg
 standrews | File:St_Salvator's_Chapel.jpg | CC BY-SA 3.0 | Sven Marnach | https://commons.wikimedia.org/wiki/File:St_Salvator's_Chapel.jpg
-hackathon | File:Hackathon.jpg | CC BY-SA 4.0 | Just something now | https://commons.wikimedia.org/wiki/File:Hackathon.jpg
-dentist | File:Dentist.jpg | CC BY 4.0 | unknown author | https://commons.wikimedia.org/wiki/File:Dentist.jpg
 dentalclinic | File:Dental_clinic.jpg | CC BY-SA 4.0 | AD Health Centre | https://commons.wikimedia.org/wiki/File:Dental_clinic.jpg
-dentalsurgery | File:Dental_surgery_aboard_USS_Eisenhower,_January_1990.JPEG | Public domain | JO3 Oscar Sosa | https://commons.wikimedia.org/wiki/File:Dental_surgery_aboard_USS_Eisenhower,_January_1990.JPEG
+hackathon | File:Wikimania_2014_Hackathon.jpg | CC BY 2.0 | Sebastiaan ter Burg | https://commons.wikimedia.org/wiki/File:Wikimania_2014_Hackathon.jpg

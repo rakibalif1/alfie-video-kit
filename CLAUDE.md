@@ -40,3 +40,9 @@ Viewers are international English speakers, not only British. British banter doe
 ## SAM IS A FEMALE HOST (owner, Dec 21 2026)
 - Sam's voice is a calm, warm, appealing British female (receptionist / customer-care tone), so Sam's on-screen character must be FEMALE in every video: blonde hair, blue eyes, friendly, smart-casual or business-casual outfit, confident open pose. Alfie stays the young male student. Old male 'sam/alif' puppet models must not be used for Sam.
 - Make her attractive in the way a TV presenter is (styled hair, clear face, nice outfit). Do NOT exaggerate or sexualise her body (no huge bust/hips, no suggestive poses) and no suggestive thumbnails: YouTube's policies limit sexually suggestive thumbnails and advertisers avoid them, and it would hurt a visa/finance guide's trust. Thumbnails get their click from the hook text, not the body.
+
+## USE THE STUDIO KIT, do not rebuild anything (owner, Dec 22 2026)
+Characters, voices, music, laughs, effects, cards, captions, 110+ credited photos, thumbnails, Shorts and the upload pack are saved in `projects/studio_kit` (read its README.md first). A new video = ONE new `video.md`. If something is missing, add it to the kit once, so the next video gets it free.
+
+## Lead with what viewers do NOT know (owner, Dec 22 2026)
+Every video must put the highest-value, least-known information first and give it most of the time (for example the highest-paid jobs, the real ceiling, a hopeful target). Things everyone already knows get one quick list. Do the research properly: official data, real adverts, job portals, and check any viral list the owner sends, item by item. Never remake a video that is already out there.

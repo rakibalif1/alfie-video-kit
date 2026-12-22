@@ -32,6 +32,7 @@ SAM: [kind] I am telling you now, Alfie. Ten jobs, all the way up to number one.
   > @Ten word 10 JOBS
   > @number low t UP TO NUMBER 1
   > @viral top r VIRAL LISTS
+  > @break clear low
   > @break tape THESE CAN BREAK YOUR VISA
   > @visa gag cross
 
@@ -61,13 +62,13 @@ ALFIE: [excited] That is like being paid for two jobs!
   > @paid top s SAME 20 HOURS
   > @0 act S jump
 SAM: [honest] These numbers come from the Office for National Statistics. Real part-time workers, April 2026. I use the middle pay. Half earn more, half earn less. So this is your target, not always your first payslip.
-  > bg westminster crowd dec25 thames
+  > bg westminster crowd thames
   > @0 top n OFFICE FOR NATIONAL STATISTICS
   > @Real mid s REAL PART-TIME PAY
   > @April low t APRIL 2026
   > @middle top s THE MIDDLE PAY
   > @Half list 50% EARN MORE | 50% EARN LESS
-  > @target clear mid
+  > @target clear mid low
   > @target top n USE IT AS A
   > @target word TARGET
   > @always low r NOT ALWAYS YOUR FIRST PAYSLIP
@@ -108,7 +109,7 @@ ALFIE: [excited] I made a poster once! People called it the Titanic of posters.
   > @Titanic word TITANIC
   > @Titanic gag ship
 SAM: [calm] Because it sank, Alfie. [JOKE]
-  > bg titanic_sink
+  > @0 sfx pop .3
   > @0 tape IT SANK
   > @0 gag ship
 
@@ -185,7 +186,7 @@ SAM: [clear] Number two. University teaching. £25.97 an hour in the middle. Tha
   > @but top n STUDENTS GET IN TOO
   > @students gag tick
 SAM: [clear] Many lab demonstrators are master's and PhD students. At Bristol University, a demonstrator gets £17.03 an hour. A graduate teacher gets up to £21.13. Holiday pay comes on top.
-  > bg lab manchester lab2 leeds gradcrowd
+  > bg lab lab2 gradcrowd
   > @0 top n MASTER'S + PHD STUDENTS
   > @Bristol top s BRISTOL UNIVERSITY
   > @Bristol list LAB DEMONSTRATOR=£17.03 | GRADUATE TEACHER=£21.13
@@ -207,7 +208,7 @@ SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a w
   > @£2,393 word £2,393
   > @£2,393 low s A MONTH, BEFORE TAX
 SAM: [honest] Beginners start lower. But three in four part-time developers earn more than £16 an hour. So build two small projects. Put them online. Then apply for part-time and intern roles.
-  > bg phone_laptop phds contract
+  > bg phone_laptop hackathon contract
   > @0 top n BEGINNERS START LOWER
   > @three mid s 3 IN 4 EARN
   > @£16 mid s £16+ AN HOUR
@@ -243,7 +244,7 @@ SAM: [clear] Airport staff, up to £22? It is real. One in five earns £22.99 or
   > @One mid s TOP 1 IN 5: £22.99+
   > @middle low n MIDDLE: £15
 ALFIE: [curious] What about a dental student?
-  > bg clock_wall
+  > bg dentalclinic
   > @0 top n DENTAL STUDENT?
   > @dental gag star
 SAM: [clear] You cannot work as a dentist until you qualify and register. But part-time dental nurses earn about £15 an hour.
@@ -252,7 +253,7 @@ SAM: [clear] You cannot work as a dentist until you qualify and register. But pa
   > @qualify mid n QUALIFY + REGISTER FIRST
   > @dental job - | PART-TIME DENTAL NURSE | £15.07
 SAM: [excited] Already qualified back home? Get your UK registration first. Then part-time nurses earn £24.11 an hour. Pharmacists earn £28.90. That is the real ceiling.
-  > bg takeoff nurse2 countdown sunset
+  > bg takeoff nurse2 sunset
   > @0 top s ALREADY QUALIFIED?
   > @UK mid t UK REGISTRATION FIRST
   > @nurses list NURSE=£24.11 | PHARMACIST=£28.90
@@ -263,7 +264,6 @@ SAM: [excited] Already qualified back home? Get your UK registration first. Then
 SAM: [firm] And freelance video editing, up to £100 an hour? Not on a Student visa. No self-employed work. No sports coaching. No entertainer jobs. No permanent full-time job.
   > bg cafe2 football tower bank2
   > @0 top n FREELANCE VIDEO EDITING
-  > @video gag star
   > @£100 mid s £100 AN HOUR?
   > @Not tape NOT ON A STUDENT VISA
   > @No top n ON A STUDENT VISA
@@ -299,7 +299,7 @@ SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. S
   > @better top s BETTER JOB
   > @wins word STILL WINS
 SAM: [clear] Here is your plan. One. Open Indeed, LinkedIn and your university job site. Two. Choose part-time, and type the exact job name. Three. Ask, am I an employee, with a payslip? If they say self-employed, walk away.
-  > bg jobcentre library2 forms passports
+  > bg jobcentre library2 passports
   > @0 top s YOUR PLAN
   > @0 act A run
   > @One steps INDEED + LINKEDIN + UNI SITE | TYPE THE EXACT JOB NAME | EMPLOYEE? PAYSLIP?

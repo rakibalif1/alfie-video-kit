@@ -311,3 +311,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## OWNER RULE (Dec 22 2026): THE PART-TIME JOBS VIDEO IS THE STANDARD RECIPE
 - Owner liked it and ordered it saved as the way ALL videos are made from now on (Sam female + Alfie, matching real-photo backdrops, jokes + laugh, music bed, etc). Full recipe: projects/director/STANDARD_VIDEO_RECIPE.md (also linked from CLAUDE.md). Reference code projects/parttime. Owner will keep improving it; update that file with each change.
+
+## OWNER RULES (Dec 22 2026, evening): STUDIO KIT + HIGHEST-VALUE FIRST
+- Owner asked to save the reusable parts (music, laughter, characters, voices) so tokens are not spent again: projects/studio_kit (README.md). New video = one video.md.
+- Owner: people already know common jobs; lead with the highest-paid ones and give hope (target, ceiling); common ones in one quick list. Applies to every topic: highest-value, least-known first.
+- Jobs video v2 (projects/parttime2): 10 highest-paid student jobs, ONS ASHE 2026 part-time medians, NHS bank pay, university demonstrator pay, viral list checked (freelance and self-employed work is not allowed on a Student visa).
+- Photo sources: Wikimedia searches are often refused from the cloud (shared address); Special:FilePath with a known file name works. Nappy.co and Flickr search forbid automated use. Do not put a laugh over pictures of real victims (Titanic sinking engraving).
