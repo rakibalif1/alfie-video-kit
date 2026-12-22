@@ -162,6 +162,7 @@ SAM: [kind] Yes. Number three. Healthcare assistant, on NHS weekend shifts. In E
   > @Number job 3 | HEALTHCARE ASSISTANT | -
   > @NHS mid t NHS WEEKEND SHIFTS
   > @£12.92 list NORMAL HOUR=£12.92 | NIGHT + SATURDAY=£18.22 | SUNDAY=£23.64
+  > @£23.64 money
 SAM: [clear] So one ten-hour Sunday is about £236. Search for these words. NHS bank, healthcare assistant. Bank means you pick your shifts.
   > bg london_night phone_clock
   > @0 top n ONE 10-HOUR SUNDAY
@@ -203,15 +204,16 @@ ALFIE: [excited] And number one? Tell me, tell me!
   > @0 word NUMBER 1?
   > @Tell top r TELL ME!
   > @0 act S jump
-SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a week, that is about £2,393 a month. That is before tax.
+SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a week, that is nearly £2,400 a month, and that is before tax.
   > bg scr_code3 office_night scr_code4
   > @0 job 1 | SOFTWARE DEVELOPER | £27.62
   > @0 sfx riser .6
   > @£27.62 money
   > @20 clear rank sub
   > @20 top n 20 HOURS A WEEK
-  > @£2,393 word £2,393
-  > @£2,393 low s A MONTH, BEFORE TAX
+  > @nearly top n 20 HOURS = NEARLY
+  > @£2,400 word £2,400
+  > @£2,400 low s A MONTH, BEFORE TAX
 SAM: [honest] Beginners start lower. But three in four part-time developers earn more than £16 an hour. So build two small projects. Put them online. Then apply for part-time and intern roles.
   > bg phone_laptop hackathon cafe contract
   > @0 top n BEGINNERS START LOWER
@@ -303,11 +305,11 @@ SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. S
   > @better clear mid
   > @better top s BETTER JOB
   > @wins word STILL WINS
-SAM: [clear] Here is your plan. One. Open Indeed, LinkedIn and your university job site. Two. Choose part-time, and type the exact job name. Three. Ask, am I an employee, with a payslip? If they say self-employed, say no.
+SAM: [clear] Here is your plan. Number one. Open Indeed, LinkedIn and your university job site. Number two. Choose part-time, and type the exact job name. Number three. Will I be an employee, with a payslip? If they say self-employed, say no.
   > bg jobcentre campus2 library2 arrivals2 passports
   > @0 top s YOUR PLAN
   > @0 act A run
-  > @One steps INDEED + LINKEDIN + UNI SITE | TYPE THE EXACT JOB NAME | EMPLOYEE? PAYSLIP?
+  > @Open steps2 INDEED + LINKEDIN + UNI SITE@Open | TYPE THE EXACT JOB NAME@Choose | EMPLOYEE? PAYSLIP?@employee
   > @If clear mid
   > @If top r SELF-EMPLOYED?
   > @say tape SAY NO
