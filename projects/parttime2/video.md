@@ -212,6 +212,7 @@ SAM: [excited] Number one. Software developer. £27.62 an hour. For 20 hours a w
   > @£27.62 money
   > @20 clear rank sub
   > @20 top n 20 HOURS A WEEK
+  > @nearly clear mid sub low
   > @nearly top n 20 HOURS = NEARLY
   > @£2,400 word £2,400
   > @£2,400 low s A MONTH, BEFORE TAX

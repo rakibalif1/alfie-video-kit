@@ -17,9 +17,9 @@ const GAG = { // generic drawings only, no copyrighted art
   cross: '<circle cx="100" cy="100" r="92" fill="#D1495B" stroke="#1B1613" stroke-width="7"/><path d="M62 62L138 138M138 62L62 138" stroke="#F4EDE1" stroke-width="22" stroke-linecap="round"/>',
   tick: '<circle cx="100" cy="100" r="92" fill="#2A9D8F" stroke="#1B1613" stroke-width="7"/><path d="M54 104L88 138L148 66" fill="none" stroke="#F4EDE1" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>' };
 const warn = [], VERT = !!process.env.SHORT;
-// SHORT="name:from-to" -> one vertical 720x1280 page (scenes_short/name) from script lines from..to
-if (VERT) { const [nm, r] = process.env.SHORT.split(':'), [a, b] = r.split('-').map(Number), ls = TL.scenes.flatMap(s => s.lines).filter(l => l.i >= a && l.i <= b), all = TL.scenes.flatMap(s => s.lines), nx = all.find(l => l.i === b + 1);
-  TL.scenes = [{ id: nm, t0: +(ls[0].a - .06).toFixed(3), t1: +Math.min(nx ? nx.a - .06 : TL.total, ls.at(-1).b + 1.7).toFixed(3), lines: ls }]; }
+// SHORT="name:from-to:Title" -> one vertical 720x1280 page (scenes_short/name) from script lines from..to
+if (VERT) { const [nm, r, ti] = process.env.SHORT.split(':'), [a, b] = r.split('-').map(Number), ls = TL.scenes.flatMap(s => s.lines).filter(l => l.i >= a && l.i <= b), all = TL.scenes.flatMap(s => s.lines), nx = all.find(l => l.i === b + 1);
+  if (ti) TL.meta.short = ti; TL.scenes = [{ id: nm, t0: +(ls[0].a - .06).toFixed(3), t1: +Math.min(nx ? nx.a - .06 : TL.total, ls.at(-1).b + 1.7).toFixed(3), lines: ls }]; }
 const PW = VERT ? 720 : 1280, PH = VERT ? 1280 : 720;
 for (const S of TL.scenes) {
   if (only.length && !only.includes(S.id)) continue;

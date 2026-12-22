@@ -1,5 +1,5 @@
 #!/bin/bash
-# shorts.sh VIDEO_DIR name:from-to ...   re-laid-out vertical Shorts (720x1280) made from script lines from..to; audio cut from the finished mix
+# shorts.sh VIDEO_DIR 'name:from-to:Title' ...   re-laid-out vertical Shorts (720x1280) made from script lines from..to; audio cut from the finished mix
 K=$(cd $(dirname $0);pwd); V=$1; shift; export CHROME=${CHROME:-/opt/pw-browsers/chromium}
 for x in "$@"; do n=${x%%:*}; SHORT=$x node $K/engine/scene.mjs $V || exit 1; [ -n "$PAGES_ONLY" ] && continue; cd $V/shorts/$n
  flock /tmp/hf_render.lock npx --yes hyperframes@0.9.102 render . -o out.mp4 --fps 24 --workers 3 > render.log 2>&1 || { tail -3 render.log; continue; }
