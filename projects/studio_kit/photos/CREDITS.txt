@@ -190,3 +190,4 @@ scr_text | drawn by studio_kit | own work
 scr_video | drawn by studio_kit | own work
 scr_video2 | drawn by studio_kit | own work
 scr_video3 | drawn by studio_kit | own work
+scr_ring | drawn by studio_kit | own work
