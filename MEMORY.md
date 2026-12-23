@@ -329,3 +329,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 1. Scams that target international students in the UK (STARTED Dec 23, projects/scams).
 2. Finding student housing without losing your deposit.
 3. UK universities ranked for international students (official data only, no insults to named universities).
+
+## SCAMS VIDEO (Dec 23 2026)
+- "£72,000 Gone! 7 UK Student Scams (2026)", 5:25, studio kit with the 3D photo camera, 5 jokes. Code, facts and research in projects/scams; 19 drawn phone/bank/chat screens added to the kit (projects/studio_kit/screens_scams.js draws them).
+- LESSON: check.py passed 12/12 on a film whose picture froze 42 s before the end (a killed mix left a half-written clip that was reused). mix.py now writes clips safely and stops if picture and sound lengths differ. ALWAYS look at the film sheet up to the last second.
+- LESSON: read every card on its own. "ASK FOR MONEY" next to the Home Office line said the opposite of the voice; write "NEVER ASKS FOR MONEY".
+- Drawn screens must keep their text between y 215 and 600 (cards sit above). In vertical Shorts the kit blurs wide scr_* screens.

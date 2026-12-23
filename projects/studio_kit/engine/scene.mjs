@@ -1,5 +1,5 @@
 // video timeline + beats -> one HyperFrames page per scene.  usage: node scene.mjs VIDEO_DIR [sN ...]
-import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { fig, FIGCSS } from './figf.mjs';
 const E = path.dirname(fileURLToPath(import.meta.url)), KIT = path.dirname(E), V = process.argv[2], only = process.argv.slice(3);
 const TL = JSON.parse(fs.readFileSync(V + '/timeline.json')), AF = fs.readFileSync(KIT + '/../../tools/anime_finish.js', 'utf8'), RT = fs.readFileSync(E + '/runtime.js', 'utf8'), CSS = fs.readFileSync(E + '/style.css', 'utf8');
@@ -20,7 +20,7 @@ const GAG = { // generic drawings only, no copyrighted art
 const flat = p => /^scr_/.test(p) || !fs.existsSync(`${KIT}/photos/depth/${p}.jpg`); // screens stay flat and sharp
 const warn = [], VERT = !!process.env.SHORT;
 // SHORT="name:from-to:Title" -> one vertical 720x1280 page (scenes_short/name) from script lines from..to
-if (VERT) { const [nm, r, ti] = process.env.SHORT.split(':'), [a, b] = r.split('-').map(Number), ls = TL.scenes.flatMap(s => s.lines).filter(l => l.i >= a && l.i <= b), all = TL.scenes.flatMap(s => s.lines), nx = all.find(l => l.i === b + 1);
+if (VERT) { const [nm, r, ti] = process.env.SHORT.match(/^([^:]*):([^:]*):(.*)$/).slice(1), [a, b] = r.split('-').map(Number), ls = TL.scenes.flatMap(s => s.lines).filter(l => l.i >= a && l.i <= b), all = TL.scenes.flatMap(s => s.lines), nx = all.find(l => l.i === b + 1);
   if (ti) TL.meta.short = ti; TL.scenes = [{ id: nm, t0: +(ls[0].a - .06).toFixed(3), t1: +Math.min(nx ? nx.a - .06 : TL.total, ls.at(-1).b + 1.7).toFixed(3), lines: ls }]; }
 const PW = VERT ? 720 : 1280, PH = VERT ? 1280 : 720;
 for (const S of TL.scenes) {
@@ -68,7 +68,7 @@ for (const S of TL.scenes) {
     for (const s in slot) { slot[s].sort((x, y) => x.t - y.t || (x.h ? 1 : 0) - (y.h ? 1 : 0)); slot[s].forEach((o, i) => { if (!o.h) return; const e = slot[s][i + 1] ? slot[s][i + 1].t : T1, q = id(); html += `<div class="slot ${s} ${o.cls || ''}" id="${q}">${o.h}</div>`; ev.push({ k: 'card', q: '#' + q, t: +o.t.toFixed(3), e: +e.toFixed(3), r: ((n * 7) % 5) - 2, cnt: o.cnt, ran: o.ran, bars: o.bars, list: o.list, gag: o.gag, img: o.img }); if (o.fx) fx.push({ t: o.t, fx: o.fx, g: o.g || .6 }); if (o.img && fs.existsSync(`${KIT}/photos/${o.img}.jpg`)) fs.copyFileSync(`${KIT}/photos/${o.img}.jpg`, `${dir}/assets/${o.img}.jpg`); else if (o.img) warn.push('missing photo ' + o.img); }); }
   });
   bgs.sort((a, b) => a[0] - b[0]); if (bgs[0] && bgs[0][0] > 0) bgs[0][0] = 0; if (!bgs.length) { warn.push(S.id + ' has no bg'); }
-  bgs.forEach(([, p]) => { const f = `${KIT}/photos/${p}.jpg`; if (fs.existsSync(f)) { fs.copyFileSync(f, `${dir}/assets/${p}.jpg`); if (!flat(p)) fs.copyFileSync(`${KIT}/photos/depth/${p}.jpg`, `${dir}/assets/d_${p}.jpg`); else if (!/^scr_/.test(p)) warn.push('no depth map, run depth.py: ' + p); } else warn.push('missing photo ' + p); });
+  bgs.forEach(([, p]) => { const f = `${KIT}/photos/${p}.jpg`; if (fs.existsSync(f)) { fs.copyFileSync(f, `${dir}/assets/${p}.jpg`); if (VERT && /^scr_/.test(p) && !/^scr_(ring|call|call2|mum|159)$/.test(p)) spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', f, '-vf', 'gblur=sigma=26', `${dir}/assets/${p}.jpg`]); /* wide screens would be cut in vertical: soft colours only */ if (!flat(p)) fs.copyFileSync(`${KIT}/photos/depth/${p}.jpg`, `${dir}/assets/d_${p}.jpg`); else if (!/^scr_/.test(p)) warn.push('no depth map, run depth.py: ' + p); } else warn.push('missing photo ' + p); });
   const use = {}; bgs.forEach(([, p]) => use[p] = (use[p] || 0) + 1); Object.entries(use).forEach(([p, c]) => c > 1 && warn.push(`${S.id}: photo ${p} used ${c}x`));
   const h2 = [...hits, ...bgs.map(b => b[0]), D].sort((a, b) => a - b); h2.forEach((t, i) => i && t - h2[i - 1] > 3.3 && warn.push(`${S.id}: static ${(t - h2[i - 1]).toFixed(1)}s from ${h2[i - 1].toFixed(1)}s`));
   for (const f of ['Anton', 'ArchivoBlack']) fs.copyFileSync(`${E}/${f}.woff2`, `${dir}/assets/${f}.woff2`); fs.copyFileSync(E + '/gsap.min.js', dir + '/gsap.min.js'); fs.copyFileSync(E + '/paper.jpg', dir + '/assets/paper.jpg');
