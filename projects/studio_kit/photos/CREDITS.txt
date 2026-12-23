@@ -278,3 +278,5 @@ deskroom | table-chair_P6MMDB86TO.jpg | CC0 | stocksnap.io | stocksnap.io
 shoesfloor | shoes-shoelace_YQPX2I7HI7.jpg | CC0 | stocksnap.io | stocksnap.io
 catcarpet | cat-animal_ZQ07XT5PHK.jpg | CC0 | stocksnap.io | stocksnap.io
 dirtypan | fryingpan-kitchen_Q348RIWA7C.jpg | CC0 | stocksnap.io | stocksnap.io
+scr_30 | drawn by studio_kit | own work
+scr_12 | drawn by studio_kit | own work
