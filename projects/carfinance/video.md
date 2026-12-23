@@ -75,7 +75,7 @@ SAM: [firm] The car is not yours. The finance company owns it. To keep it, you p
   > @To clear mid low
   > @To top n ONE MORE BILL
   > @£8,000 price £8,000 | THE BALLOON PAYMENT | r
-SAM: [clear] So the £20,000 car costs almost £23,000. That is what the monthly price hides.
+SAM: [clear] So a car for £20,000 costs almost £23,000. That is what the monthly price hides.
   > bg scr_total calculator
   > @£20,000 bars PRICE:20000 | YOU PAY:22709
   > @monthly low r THE MONTHLY PRICE HIDES THIS
@@ -91,15 +91,15 @@ SAM: [clear] Mistake number seven. You only ask, how much a month? A longer deal
   > @total clear mid
   > @total mid t TOTAL AMOUNT PAYABLE
   > @contract gag tick
-SAM: [clear] Number six. You forget the miles. With PCP, you promise a number of miles. Go over, and it is often about 10p a mile. So 5,000 extra miles is £500.
+SAM: [clear] Number six. You forget the miles. With PCP, you promise a number of miles. Go over, and it is often about 10 pence a mile. So 5,000 extra miles is £500.
   > @0 bg odometer
   > @promise bg road_bridge
   > @over bg dashboard
   > @5,000 bg road_fork
   > @0 rank 6 | FORGETTING THE MILES
   > @promise mid n YOU PROMISE A LIMIT
-  > @10p clear mid
-  > @10p word 10P A MILE
+  > @10 clear mid
+  > @10 word 10P A MILE
   > @5,000 clear mid
   > @5,000 low n 5,000 EXTRA MILES
   > @£500 price £500 | 5,000 EXTRA MILES | r
@@ -165,7 +165,7 @@ SAM: [firm] Number three. You sell the car before you finish paying. Do not do i
   > @crime gag cross
 SAM: [firm] Number two. You stop paying, and hope. If you paid less than one third, they may take the car without going to court. So call the lender early. Ask for a plan.
   > @0 bg man_phone
-  > @less bg tow2
+  > @less bg tow3
   > @court bg court
   > @call bg phone_laptop
   > @0 rank 2 | STOP PAYING, AND HOPE

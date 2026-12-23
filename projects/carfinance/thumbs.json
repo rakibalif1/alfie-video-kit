@@ -1,0 +1,3 @@
+[{"name":"A_3000_to_give_it_back","photo":"lot1","dark":0.55,"text":[["£3,000",30,20,300,"#F2A541",-3],["TO GIVE",34,330,170,"#F4EDE1"],["IT BACK",34,496,170,"#F4EDE1"]],"figs":[["alif",850,60,1.5,false,"S"]]},
+ {"name":"B_dont_sign_this","photo":"contract","dark":0.5,"text":[["DON'T",30,16,270,"#F4EDE1"],["SIGN THIS",30,290,190,"#F2A541",-3]],"pill":["CAR FINANCE UK",40,560,"#D1495B","#F4EDE1",72],"figs":[["samf",850,40,1.6,true,"S"]]},
+ {"name":"C_visa_ends_bill_stays","photo":"visa","dark":0.6,"text":[["VISA ENDS",30,24,190,"#F4EDE1"],["BILL STAYS",30,216,190,"#D1495B"],["£3,000",30,412,270,"#F2A541",-3]],"figs":[["alif",880,90,1.35,false,"S"]]}]
