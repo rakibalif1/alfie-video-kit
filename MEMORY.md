@@ -324,3 +324,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "£1,234 or £595? Car Insurance UK, Foreign Licence (2026)", 5:27, check.py youtube 12/12, -14.0 LUFS, 5 jokes, 3 Shorts, 3 thumbnails, full pack sent. Code, research and facts in projects/carinsurance2.
 - Kit additions: `@word bg PHOTO` (photo cuts exactly on a spoken word), `rank N | NAME`, `price £N | SUB | COLOUR`, gag car, drawn insurance screens (scr_quotes, scr_form, scr_cal, scr_chat, scr_policy, scr_check), 44 UK driving photos with credits. Alfie no longer smiles at firm warnings. pack.py credits word-timed photos too.
 - Lessons: Sam swallows "hundred" in numbers like 638 and 282 (say "more than £600", show the exact figure); use `@word bg` for lists of countries; look at page sheets before rendering (saved a re-render). YouTube blocks upload dates, channel sizes and comments from the cloud.
+
+## TOPIC QUEUE (owner approved Dec 23 2026, make in this order)
+1. Scams that target international students in the UK (STARTED Dec 23, projects/scams).
+2. Finding student housing without losing your deposit.
+3. UK universities ranked for international students (official data only, no insults to named universities).
