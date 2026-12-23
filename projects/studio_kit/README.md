@@ -12,3 +12,11 @@ Already inside: Sam + Alfie (moving, talking, faces), both voices (`sound/voice_
 6. `./shorts.sh V 'name:from-to:Title' ...` (line numbers from 0), `node thumb.mjs thumbs.json V/thumbs`, write `youtube.md`, then `python3 pack.py projects/name V name` (makes V/pack).
 
 Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, so use the library first; do not scrape sites whose terms forbid it (Nappy, Flickr search). No `bg` note on a line = the last photo stays.
+
+## 3D photo camera (Dec 23 2026)
+- Every photo with a depth map (`photos/depth/NAME.jpg`) moves in real 3D, and every third cut opens from near to far. Nothing to write in video.md.
+- After adding a photo: `~/.alfie/mediavenv/bin/python depth.py` (makes only the missing maps; the free model, Depth Anything V2 Small, Apache-2.0, downloads itself). scene.mjs warns when a map is missing. `scr_*` screens stay flat so text stays sharp.
+- Rendering is about 3 frames a second: allow about 45 minutes for a 5 minute video.
+- `photo_add.py OUTDIR name=File_name.jpg ...` downloads known Wikimedia Commons files with licence and author; look at them, then `photo_add.py OUTDIR keep name ...`. It waits when the site asks it to.
+- Finance screens: scr_letter, scr_letter2, scr_cal36, scr_total, scr_apr, scr_score, scr_card, scr_half (made by tools/draw_screens_finance.cjs).
+- In speech, avoid close decimals (12.9% then "£9,500"): the voice said 9,800. Say round amounts, show the exact figure on screen.

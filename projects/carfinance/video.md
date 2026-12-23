@@ -10,6 +10,7 @@ SAM: [firm] You get a car for £353 a month. 18 months later, your visa ends. Yo
   > @visa bg visa
   > @give bg lot1
   > @ask bg scr_letter
+  > @0 word £3,000 TRAP
   > @£353 price £353 | A MONTH
   > @visa clear mid low
   > @visa tape YOUR VISA ENDS
@@ -42,10 +43,11 @@ SAM: [hopeful] And stay for the good news. If you had car finance before, a lend
 ## s2 mood=calm
 SAM: [clear] First, how it works. One very common deal is called PCP. Take a car for £20,000. You pay £2,000 now.
   > @0 bg hatch_uk
-  > @PCP bg sign
+  > @PCP bg contract
   > @Take bg carkeys
   > @pay bg bankcards
   > @0 top n HOW IT WORKS
+  > @common mid s VERY COMMON
   > @PCP word PCP
   > @£20,000 clear top mid
   > @£20,000 price £20,000 | THE CAR
@@ -65,6 +67,8 @@ ALFIE: [excited] Yes! I will drive it like Batman!
 SAM: [calm] Batman paid cash, Alfie. [JOKE]
   > bg bigben_night
   > @0 tape BATMAN PAID CASH
+  > @Alfie clear gag
+  > @Alfie low n NO FINANCE
   > @0 gag bat
 SAM: [firm] The car is not yours. The finance company owns it. To keep it, you pay one more bill. £8,000.
   > @0 bg lot1
@@ -76,17 +80,18 @@ SAM: [firm] The car is not yours. The finance company owns it. To keep it, you p
   > @To top n ONE MORE BILL
   > @£8,000 price £8,000 | THE BALLOON PAYMENT | r
 SAM: [clear] So a car for £20,000 costs almost £23,000. That is what the monthly price hides.
-  > bg scr_total calculator
+  > bg scr_total coins
   > @£20,000 bars PRICE:20000 | YOU PAY:22709
-  > @monthly low r THE MONTHLY PRICE HIDES THIS
+  > @monthly top r THE MONTHLY PRICE HIDES THIS
 
 ## s3 mood=steady
 SAM: [clear] Mistake number seven. You only ask, how much a month? A longer deal looks cheap, but costs more. Ask for the total amount payable. It must be in the contract.
   > @0 bg dealer
   > @longer bg scr_cal36
-  > @Ask bg scr_total
+  > @Ask/2 bg scr_total
   > @contract bg contract
   > @0 rank 7 | ONLY ASKING "A MONTH?"
+  > @only mid n "HOW MUCH A MONTH?"
   > @longer tape LONGER = MORE INTEREST
   > @total clear mid
   > @total mid t TOTAL AMOUNT PAYABLE
@@ -97,8 +102,9 @@ SAM: [clear] Number six. You forget the miles. With PCP, you promise a number of
   > @over bg dashboard
   > @5,000 bg road_fork
   > @0 rank 6 | FORGETTING THE MILES
+  > @PCP low r COUNT YOUR MILES
   > @promise mid n YOU PROMISE A LIMIT
-  > @10 clear mid
+  > @10 clear mid low
   > @10 word 10P A MILE
   > @5,000 clear mid
   > @5,000 low n 5,000 EXTRA MILES
@@ -113,7 +119,7 @@ SAM: [calm] That only works for Michael Jackson. [JOKE]
   > @0 tape MICHAEL JACKSON ONLY
   > @0 gag star
 SAM: [excited] Number five. You miss the one penny trick. Pay a small part of the deposit with a credit card. If the car costs between £100 and £30,000, the card company can be responsible too, if something is wrong.
-  > @0 bg bankcards
+  > @0 bg coins
   > @credit bg scr_card
   > @car bg mot
   > @card/2 bg bank
@@ -137,16 +143,18 @@ SAM: [clear] Now the expensive ones. Number four. You accept the first interest 
   > @credit mid n ALMOST EMPTY CREDIT HISTORY
   > @higher clear mid
   > @higher word HIGHER RATE
-SAM: [honest] Look. Borrow £7,500 for four years. At 12.9 percent, you pay back about £9,500. At 21.9 percent, almost £11,000. Same car.
+SAM: [honest] Look. Borrow £7,500 for four years. At 12.9 percent, the interest is about £2,000. At 21.9 percent, it is more than £3,000. Same car.
   > bg coins scr_apr bank2 hatch_uk
   > @0 top n BORROW £7,500
   > @four low n FOR 4 YEARS
   > @12.9 clear low
-  > @12.9 bars 12.9% APR:9515 | 21.9% APR:10949
+  > @12.9 clear top
+  > @12.9 top n THE INTEREST
+  > @12.9 bars 12.9% APR:2015 | 21.9% APR:3449
   > @Same clear top
   > @Same top r £1,434 MORE. SAME CAR
 SAM: [clear] So get a loan quote before you visit the dealer. Ask for a soft search. It does not hurt your credit score.
-  > bg laptop scr_score wheel_jag
+  > bg laptop homework_laptop wheel_jag
   > @0 top s BEFORE THE DEALER
   > @loan mid n GET A LOAN QUOTE
   > @soft clear mid
@@ -161,6 +169,7 @@ SAM: [firm] Number three. You sell the car before you finish paying. Do not do i
   > @Do word DO NOT DO IT
   > @permission clear mid
   > @permission mid n NO PERMISSION?
+  > @Citizens low n CITIZENS ADVICE SAYS
   > @crime tape THIS IS A CRIME
   > @crime gag cross
 SAM: [firm] Number two. You stop paying, and hope. If you paid less than one third, they may take the car without going to court. So call the lender early. Ask for a plan.
@@ -181,14 +190,16 @@ ALFIE: [sceptical] Can I hide the car? Under the sea, like the Titanic?
   > @Titanic word TITANIC
   > @Titanic gag ship
 SAM: [calm] They found the Titanic too, Alfie. [JOKE]
-  > bg thames
+  > bg thames titanic
   > @0 tape THEY FOUND IT
+  > @Alfie clear gag
+  > @Alfie low n 3,800 METRES DOWN
   > @0 gag ship
 
 ## s5 mood=suspense
 SAM: [firm] And number one. The finance is longer than your visa. This one catches newcomers. Three year car. Two year visa.
   > @0 bg passports
-  > @finance bg scr_cal36
+  > @finance bg carkeys
   > @catches bg arrivals2
   > @Three bg lot1
   > @Two bg visa
@@ -197,8 +208,8 @@ SAM: [firm] And number one. The finance is longer than your visa. This one catch
   > @catches word NEWCOMERS
   > @Three clear mid
   > @Three list CAR = 3 YEARS | VISA = 2 YEARS
-SAM: [clear] But there is a legal way out. Most people never hear about it. It is called voluntary termination. The half rule.
-  > bg court sign library_old
+SAM: [clear] But there is a legal way out. Most people never hear about it. It is called voluntary termination. Or, in simple words, the half rule.
+  > bg court contract library_old
   > @0 top t A LEGAL WAY OUT
   > @never tape MOST PEOPLE NEVER HEAR THIS
   > @voluntary clear mid
@@ -212,13 +223,13 @@ SAM: [clear] You can end a PCP or hire purchase deal at any time, in writing. Wh
   > @give bg tow3
   > @pay bg road_bridge
   > @0 top n END IT ANY TIME
+  > @hire low n PCP OR HIRE PURCHASE
   > @writing mid s IN WRITING
   > @half clear mid
   > @half word HALF PAID?
   > @give clear mid
   > @give mid n GIVE THE CAR BACK
   > @pay low t USUALLY PAY NO MORE
-  > @pay gag tick
 SAM: [honest] But half of the total includes that big last bill. In our example, half is about £11,400. After 18 months, you have paid about £8,400. So you pay the difference. £3,000.
   > @0 bg scr_half
   > @example bg calculator
@@ -229,12 +240,14 @@ SAM: [honest] But half of the total includes that big last bill. In our example,
   > @big low r THE LAST BILL COUNTS TOO
   > @£11,400 clear low
   > @£11,400 bars HALF:11354 | PAID SO FAR:8354
+  > @After top n AFTER 18 PAYMENTS
+  > @£3,000 low r THE GAP
   > @£3,000 clear top mid
   > @£3,000 price £3,000 | THE TRAP | r
 SAM: [excited] Wait until month 27, and that bill is zero. So before you sign, ask one question. In which month do I reach half?
   > @0 bg calendar_wall
   > @zero bg sunset
-  > @before bg sign
+  > @before bg dealer
   > @month/2 bg scr_half
   > @0 word MONTH 27
   > @zero clear mid
@@ -254,7 +267,7 @@ SAM: [calm] Welcome to a Christopher Nolan movie. [JOKE]
   > @movie gag star
 SAM: [clear] Lenders look at your visa too. Many want the deal to finish before your visa ends. Some want about 12 months left. On a Student visa, it is harder. Every lender is different.
   > @0 bg office
-  > @finish bg passports
+  > @finish bg stamps_multi
   > @12 bg calendar13
   > @Student bg campus
   > @Every bg canary
@@ -267,7 +280,7 @@ SAM: [clear] Lenders look at your visa too. Many want the deal to finish before 
   > @Every low s ASK EACH LENDER
 
 ## s6 mood=suspense
-SAM: [firm] Now the viral claims. Claim one. Leave the car at the airport and fly home. No. The debt does not fly away. They sell the car, and you still owe the rest, plus costs.
+SAM: [firm] Now the viral claims. Claim one. Leave the car at the airport and fly home. No. The debt does not fly away. They sell the car. You still owe the rest. And you pay their costs.
   > @0 bg phone_feed
   > @airport bg airport
   > @fly bg takeoff
@@ -279,13 +292,14 @@ SAM: [firm] Now the viral claims. Claim one. Leave the car at the airport and fl
   > @No word NO
   > @No gag cross
   > @sell clear mid gag
-  > @sell steps2 THEY SELL THE CAR@sell | YOU OWE THE REST@owe | PLUS COSTS@costs
+  > @sell steps2 THEY SELL THE CAR@sell | YOU OWE THE REST@owe | AND THEIR COSTS@costs
 SAM: [clear] Claim two. Zero percent finance is free money. Sometimes it is good. But the car price, or the last bill, can be higher. So compare the total.
   > @0 bg dealer
   > @good bg wheel_jag
   > @price bg scr_total
   > @compare bg scr_apr
   > @0 top n 0% = FREE MONEY?
+  > @free tape FREE?
   > @good word SOMETIMES
   > @price clear mid
   > @price list CAR PRICE: HIGHER? | LAST BILL: HIGHER?
@@ -307,16 +321,18 @@ SAM: [clear] It is for finance from April 2007 to the 1st of November 2024. The 
   > @0 bg calendar_wall
   > @November bg carkeys
   > @£830 bg coins
-  > @promise bg forms
+  > @promise bg hourglass
   > @0 top n FINANCE FROM
   > @April mid s APRIL 2007 - 1 NOV 2024
   > @£830 clear top mid
   > @£830 price £830 | OLD AVERAGE ESTIMATE
+  > @average top n UNDER THE OLD PLAN
+  > @not clear low
   > @not low r NOT A PROMISE
 SAM: [firm] Complain to the lender yourself. It is free. Some claims companies take up to 36 percent. If the lender says no, the Financial Ombudsman is free too.
   > @0 bg scr_letter2
   > @claims bg callcentre
-  > @lender/2 bg scr_check
+  > @lender/2 bg man_phone
   > @Ombudsman bg library2
   > @0 top t COMPLAIN YOURSELF
   > @free word FREE
@@ -333,6 +349,7 @@ ALFIE: [curious] Can King Charles read my complaint?
 SAM: [calm] He has his own cars, Alfie. And no monthly payments. [JOKE]
   > bg downing
   > @0 tape NO MONTHLY PAYMENTS
+  > @monthly top s ROYAL DEAL
   > @0 gag crown
 
 ## s7 mood=warm
@@ -375,5 +392,6 @@ SAM: [warm] Subscribe for more UK newcomer guides. This is general information, 
   > @This mid r NOT FINANCIAL OR LEGAL ADVICE
   > @This clear low
   > @Always low t READ YOUR OWN CONTRACT
+  > @examples mid n NUMBERS ARE EXAMPLES
   > @0 act S wave
   > @0 act A wave
