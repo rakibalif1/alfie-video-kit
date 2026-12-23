@@ -9,9 +9,9 @@ C={};full=[]
 for l in open(K+'/photos/CREDITS.txt'):
     p=[x.strip() for x in l.split('|')]
     if p[0] not in used: continue
-    full.append(l);lic=next((x for x in p[2:] if re.search(r'CC|public|no restr',x,re.I)),None)
+    full.append(l);lic=next((x for x in p[2:] if re.search(r'CC|GFDL|public|no restr',x,re.I)),None)
     if lic: C.setdefault('Public domain' if re.search('public|CC0|no restr',lic,re.I) else lic,set()).add(re.sub(r'\s*\(talk\).*|\s*[\[(].*| from .*|https?\S+','',p[p.index(lic)+1] if len(p)>p.index(lic)+1 else '?').strip()[:40])
-cred='Wikimedia Commons, cropped and tinted. '+' | '.join(f"{k}: {', '.join(sorted(v))}" for k,v in sorted(C.items()) if k!='Public domain')+' | The rest: public domain. Changes made: cropped, darkened.'
+cred='Wikimedia Commons and CC0 photo sites, cropped and tinted. '+' | '.join(f"{k}: {', '.join(sorted(v))}" for k,v in sorted(C.items()) if k!='Public domain')+' | The rest: public domain. Changes made: cropped, darkened.'
 md=open(P+'/youtube.md').read().replace('{{CHAPTERS}}','\n'.join(f"{mm(s['t0'])} {c}" for s,c in zip(T['scenes'],ch))).replace('{{CREDITS}}',cred)
 d=md.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=md.split('# TAGS')[1].split('# PINNED')[0].strip();assert len(d)<=5000 and len(t)<=500,(len(d),len(t))
 open(F+'/youtube.md','w').write(md);s=F+'/shorts';shutil.rmtree(s,ignore_errors=True);os.makedirs(s)
