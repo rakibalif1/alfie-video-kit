@@ -37,7 +37,7 @@ SAM: [clear] This is not my opinion. These are government numbers, from real tax
 SAM: [clear] Most famous rankings look at things like research and reputation. Today we look at one thing. Pay.
   > bg lab2 library_old coins
   > @0 top n FAMOUS RANKINGS LOOK AT
-  > @research list RESEARCH | REPUTATION
+  > @research list RESEARCH@research | REPUTATION@reputation
   > @Today clear mid top
   > @Today top s WE LOOK AT ONE THING
   > @Pay word PAY
@@ -55,7 +55,7 @@ SAM: [honest] Be careful. The university numbers follow UK students, on bachelor
   > @0 top r BE CAREFUL
   > @UK mid n UK STUDENTS, BACHELOR'S DEGREES
   > @course clear mid top
-  > @course list YOUR COURSE | YOUR CITY | YOUR GRADES
+  > @course list YOUR COURSE@course | YOUR CITY@city | YOUR GRADES@grades
   > @International clear mid
   > @International tape INTERNATIONAL PAY: COMING UP
 ALFIE: [thinking] So what is normal?
@@ -146,7 +146,7 @@ SAM: [excited] Number two. Imperial College London. About £57,000. Science, eng
   > @Number rank 2 | IMPERIAL COLLEGE
   > @£57,000 price £57,100 | MIDDLE PAY, 5 YEARS ON
   > @Science clear mid low
-  > @Science list SCIENCE | ENGINEERING | MEDICINE | BUSINESS
+  > @Science list SCIENCE@Science | ENGINEERING@engineering | MEDICINE@medicine | BUSINESS@business
 SAM: [firm] And number one. The London School of Economics. Nearly £60,000. Just five years after a degree.
   > bg lse1 lse2
   > @0 sfx riser .5
@@ -218,7 +218,7 @@ SAM: [firm] And the same course can pay very differently. Business. At Bath, abo
 
 ## s7 mood=suspense
 SAM: [clear] Now, international students. These are students from outside Europe, mostly with a master's degree, who stayed and worked here. One year later, the middle pay is £28,500.
-  > bg arrivals_t3 airport students_hull office_night
+  > bg arrivals_t3 globe_af students_hull officeworker
   > @0 top s INTERNATIONAL STUDENTS
   > @master's mid n MOSTLY MASTER'S DEGREES
   > @One clear mid top
@@ -236,7 +236,7 @@ ALFIE: [worried] That is lower than I hoped.
   > bg man_phone
   > @lower word LOWER?
 SAM: [kind] It grows, Alfie. For an earlier group, five years later, the middle was £42,000. India, about £44,000. Nigeria, nearly £38,000. Pakistan, about £32,000. Bangladesh, £30,000.
-  > bg sunset office tower bigben
+  > bg jobsmile office tower bigben
   > @0 top t IT GROWS!
   > @five top t 5 YEARS LATER
   > @£42,000 price £42,100 | ALL, FROM OUTSIDE THE EU | t
@@ -288,7 +288,7 @@ SAM: [clear] Do three checks before you pay. One. Find your exact course on Disc
   > @0 top s 3 CHECKS BEFORE YOU PAY
   > @One steps2 DISCOVER UNI: YOUR COURSE@Discover | GOV.UK: STUDENT SPONSOR LIST@list | FEE AGAINST PAY@Compare
 SAM: [clear] Discover Uni is for bachelor's courses. For a master's, email the university. Ask one question. What jobs did last year's students get?
-  > bg phone_laptop library2 lecture2
+  > bg phone_laptop typing2 handshake1
   > @0 top n DISCOVER UNI = BACHELOR'S
   > @master's top s MASTER'S? SEND THIS EMAIL
   > @What mid t WHAT JOBS DID STUDENTS GET?
@@ -298,7 +298,7 @@ ALFIE: [excited] So I need the best course, not the biggest name!
   > @biggest low r NOT THE BIGGEST NAME
   > @best act S jump
 SAM: [warm] Exactly. And the middle is not your limit. After five years, one in four of those MBA graduates earned more than £110,000. Somebody has to be that one. Why not you?
-  > bg gradcaps office_night fireworks sunset
+  > bg gradcaps teamcheer fireworks2 sunset
   > @0 top t THE MIDDLE IS NOT YOUR LIMIT
   > @MBA top n MBA: THE TOP 1 IN 4
   > @£110,000 price £110,000 | OR MORE, AFTER 5 YEARS | t
