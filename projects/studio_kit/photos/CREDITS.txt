@@ -230,3 +230,4 @@ scr_photos | drawn by studio_kit | own work
 scr_photos2 | drawn by studio_kit | own work
 scr_three | drawn by studio_kit | own work
 scr_upfront | drawn by studio_kit | own work
+terrace3 | File:Terrace houses in Lloyd Street South, Moss Side, Manchester - panoramio.jpg | CC BY-SA 3.0 | Dai O'Nysius | commons.wikimedia.org
