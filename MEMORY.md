@@ -328,7 +328,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## TOPIC QUEUE (owner approved Dec 23 2026, make in this order)
 1. Scams that target international students in the UK (DONE Dec 23, projects/scams).
 2. Finding student housing without losing your deposit. (DONE Dec 23, projects/housing)
-3. UK universities ranked for international students (official data only, no insults to named universities). (IN PROGRESS Dec 23, chat "World War video hooks", projects/uniranked)
+3. UK universities ranked for international students (official data only, no insults to named universities). (DONE Dec 23, projects/uniranked)
 
 ## SCAMS VIDEO DONE (Dec 23 2026)
 - Full pack sent; owner uploads. Voice, laughs and motion not heard or watched by Claude. Text pack saved in projects/scams/pack.
@@ -345,3 +345,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "£1,000 Deposit Gone? UK Landlord May Owe You £4,000 (2026)", 5:14, studio kit, 6 jokes, 3 Shorts, 3 thumbnails. Code, facts and demand in projects/housing. England only; rules from the 1 May 2026 rental law, re-check GOV.UK before reusing.
 - OWNER RULE: use MORE pictures and mix real photos with our own drawings in every video. If Wikimedia refuses, use other free sites (projects/studio_kit/cc0.py) or download slowly.
 - Lessons: check each voice line for a repeated sentence (one line was said twice and had to be trimmed); cards must not cover drawn screens; read any text inside a photo (an immigration stamp was behind a council fine). Voice, laughs and motion not heard or watched by Claude.
+
+## UNIVERSITIES RANKED VIDEO DONE (Dec 23 2026)
+- "Top 10 UK Universities by REAL Pay (Oxford Is Not #1)", 6:07, studio kit + 3D photo camera, 5 jokes, 3 Shorts, 3 thumbnails, full pack sent. Facts and rerunnable ranking in projects/uniranked (DfE LEO data, tax year 2023-24, next release June 2027). Low-ranked universities are never named.
+- Kit additions: 25 real campus photos + 7 CC0 photos with depth maps, drawn screens scr_course / scr_sponsor / scr_feepay (screens_uni.js), `gag coin`. pack.py now also credits GFDL photos (it skipped them before).
+- PHOTO METHOD THAT WORKS when Commons search is busy: take file names from the place's Wikipedia page, then photo_add.py (slow, honours the site's waiting time). cc0.py for general subjects.
+- Lessons: deleting a script line renumbers the voice cache, so every later line is re-recorded (cut lines BEFORE voicing); time photos with `@word bg` when a place or a low number is named, so no real place sits behind someone else's bad number; use `list X=£n@word` so figures never appear before they are spoken; look for names, dates and foreign text inside photos (one payslip was Elvis Presley's).
