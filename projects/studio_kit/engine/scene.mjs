@@ -33,7 +33,7 @@ for (const S of TL.scenes) {
     const at = q => { if (q === '0') return T0; const [w, k = 1] = q.split('/'); const h = tk.filter(t => nrm(t.w) === nrm(w)); if (!h[k - 1]) { warn.push(`${S.id} line ${l.i}: no word "${q}"`); return T0; } return Math.max(T0, h[k - 1].a - .05); };
     // captions
     let cur = []; const flush = () => { if (cur.length) caps.push(cur); cur = []; };
-    tk.forEach((t, k) => { cur.push(t); const len = cur.map(x => x.w).join(' ').length; if (/[.?!,:]$/.test(t.w) && len > 8 || cur.length >= 6 || len > 25) flush(); }); flush();
+    tk.forEach((t, k) => { if (VERT && [...cur, t].map(x => x.w).join(' ').length > 26) flush(); cur.push(t); const len = cur.map(x => x.w).join(' ').length; if (/[.?!,:]$/.test(t.w) && len > 8 || cur.length >= 6 || len > 25) flush(); }); flush();
     const slot = {}, add = (s, t, o) => { slot[s] = slot[s] || []; slot[s].push({ t, ...o }); hits.push(t); };
     for (const b of l.beats) {
       let m;

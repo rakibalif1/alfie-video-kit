@@ -42,7 +42,7 @@ with open(F+'/'+NAME+'.srt','w') as f:
 ch=T['meta'].get('chapters','').split('|');h=[';FFMETADATA1','title='+T['meta'].get('title','')]
 for i,s in enumerate(T['scenes']): h+=['[CHAPTER]','TIMEBASE=1/1000',f"START={int(s['t0']*1000)}",f"END={int(s['t1']*1000)}",'title='+(ch[i].strip() if i<len(ch) else s['id'])]
 open(F+'/meta.txt','w').write('\n'.join(h)+'\n')
-j=json.loads(subprocess.run(['ffmpeg','-hide_banner','-i',F+'/mix.wav','-af','loudnorm=I=-14:TP=-1.3:LRA=9:print_format=json','-f','null','-'],capture_output=True,text=True).stderr.rsplit('{',1)[1].join(['{','']))
-ln=f"loudnorm=I=-14:TP=-1.3:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}"
+j=json.loads(subprocess.run(['ffmpeg','-hide_banner','-i',F+'/mix.wav','-af','loudnorm=I=-14:TP=-2:LRA=9:print_format=json','-f','null','-'],capture_output=True,text=True).stderr.rsplit('{',1)[1].join(['{','']))
+ln=f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}"
 r(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',F+'/list.txt','-i',F+'/mix.wav','-i',F+'/'+NAME+'.srt','-i',F+'/meta.txt','-map','0:v','-map','1:a','-map','2:s','-map_metadata','3','-c:v','copy','-af',ln,'-c:a','aac','-b:a','192k','-ar','48000','-c:s','mov_text','-metadata:s:s:0','language=eng','-movflags','+faststart',f'{F}/{NAME}_MASTER.mp4'])
 print('ok',f'{F}/{NAME}_MASTER.mp4',D)
