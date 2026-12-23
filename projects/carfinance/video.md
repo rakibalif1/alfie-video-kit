@@ -110,9 +110,9 @@ SAM: [clear] Number six. You forget the miles. With PCP, you promise a number of
   > @5,000 low n 5,000 EXTRA MILES
   > @£500 price £500 | 5,000 EXTRA MILES | r
 ALFIE: [curious] What if I drive it backwards? Do the miles go down?
-  > bg lookleft
+  > bg street
   > @0 top n FEWER MILES?
-  > @backwards word BACKWARDS
+  > @backwards low r BACKWARDS?
   > @backwards act S moonwalk
 SAM: [calm] That only works for Michael Jackson. [JOKE]
   > bg stage
@@ -171,7 +171,6 @@ SAM: [firm] Number three. You sell the car before you finish paying. Do not do i
   > @permission mid n NO PERMISSION?
   > @Citizens low n CITIZENS ADVICE SAYS
   > @crime tape THIS IS A CRIME
-  > @crime gag cross
 SAM: [firm] Number two. You stop paying, and hope. If you paid less than one third, they may take the car without going to court. So call the lender early. Ask for a plan.
   > @0 bg man_phone
   > @less bg tow3

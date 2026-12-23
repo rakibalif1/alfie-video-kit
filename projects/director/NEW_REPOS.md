@@ -34,3 +34,6 @@ All cloned shallow, .git removed, LICENSE kept, files >20 MB, videos, node_modul
 
 ## Study-only clones (Dec 15)
 - anything2explainer, video-talkcraft (PolyForm Noncommercial) and remotion-dev/skills (no licence): study-only clones in /home/user/restricted_study, re-created by tools/study_clones.sh (run by install.sh). Never commit them or copy code/assets from them (owner said ignore their README).
+
+## 3D photo camera (Dec 23)
+- vendor/depth-parallax (MIT) + Depth Anything V2 Small weights (Apache-2.0, not in the repo, downloads itself). In use in projects/studio_kit: flat photos open with a real near-to-far camera move. See the kit README.

@@ -335,3 +335,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - LESSON: check.py passed 12/12 on a film whose picture froze 42 s before the end (a killed mix left a half-written clip that was reused). mix.py now writes clips safely and stops if picture and sound lengths differ. ALWAYS look at the film sheet up to the last second.
 - LESSON: read every card on its own. "ASK FOR MONEY" next to the Home Office line said the opposite of the voice; write "NEVER ASKS FOR MONEY".
 - Drawn screens must keep their text between y 215 and 600 (cards sit above). In vertical Shorts the kit blurs wide scr_* screens.
+
+## CAR FINANCE VIDEO DONE (Dec 23 2026), Part 3 of the driving series
+- "Car Finance UK on a Visa: The £3,000 Trap (2026)", 5:09, studio kit + 3D photo camera, 5 jokes, 3 Shorts, 3 thumbnails. Code, facts and demand in projects/carfinance. The payout position (FCA dropped the big plan 15 Dec 2026) changes fast: re-check before reusing.
+- Lessons: Sam misreads some exact amounts, so say round ones and show the exact figure on a card; in a scene with `act S moonwalk` Alfie moves toward the middle, so use a `low` card, never `word`; a `gag` covers a `low` card, use one or the other; look for adverts (alcohol) inside street photos; look at the first frame full size.
