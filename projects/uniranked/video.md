@@ -5,7 +5,10 @@
 
 ## s1 mood=tense
 SAM: [firm] Which UK university makes its graduates the most money? It is not Oxford. It is not Cambridge.
-  > bg grads oxf1 camb1
+  > @0 bg grads
+  > @graduates bg gradcrowd
+  > @Oxford bg oxf1
+  > @Cambridge bg camb1
   > @0 sfx riser .4
   > @0 top n WHO EARNS THE MOST?
   > @Oxford mid r NOT OXFORD
@@ -16,7 +19,10 @@ ALFIE: [surprised] What? My uncle said, Oxford or nothing!
   > @Oxford tape OXFORD OR NOTHING
   > @0 act S jump
 SAM: [excited] Oxford is only number four. And graduates of Aston, in Birmingham, earn more than graduates of famous Manchester.
-  > bg oxford2 aston1 manc1
+  > @0 bg oxford2
+  > @Aston bg aston1
+  > @earn bg aston2
+  > @famous bg manc1
   > @0 top n OXFORD IS ONLY
   > @four word NUMBER 4
   > @Aston clear mid top
@@ -35,7 +41,7 @@ SAM: [clear] This is not my opinion. These are government numbers, from real tax
 
 ## s2 mood=calm
 SAM: [clear] Most famous rankings look at things like research and reputation. Today we look at one thing. Pay.
-  > bg lab2 library_old coins
+  > bg lab library_old coins
   > @0 top n FAMOUS RANKINGS LOOK AT
   > @research list RESEARCH@research | REPUTATION@reputation
   > @Today clear mid top
@@ -51,7 +57,7 @@ SAM: [clear] The government checked what graduates earned, five years after thei
   > @Half list HALF EARN MORE | HALF EARN LESS
   > @before low r BEFORE TAX
 SAM: [honest] Be careful. The university numbers follow UK students, on bachelor's degrees. Your course, your city and your grades matter too. International pay is coming, and it may surprise you.
-  > bg lecture2 classroom london_night passports
+  > bg lecture2 library london_night passports
   > @0 top r BE CAREFUL
   > @UK mid n UK STUDENTS, BACHELOR'S DEGREES
   > @course clear mid top
@@ -62,7 +68,7 @@ ALFIE: [thinking] So what is normal?
   > bg puzzled
   > @normal word NORMAL?
 SAM: [clear] About £33,000 a year. Remember that number. Every university in our top ten beats it by more than £12,000.
-  > bg payslip highst2 gowns
+  > bg calculator highst2 gowns
   > @0 top n NORMAL, AFTER 5 YEARS
   > @£33,000 price £33,300 | ALL FIRST DEGREES, ENGLAND
   > @Every clear mid low top
@@ -108,7 +114,7 @@ SAM: [clear] Number six. UCL, in London. Just over £50,000. Now we are close to
 
 ## s4 mood=suspense
 SAM: [firm] The top five. Number five is not a name you hear every day. St George's, in London. More than £50,000. It was a small medical school. Today it is part of City St George's.
-  > bg gradcrowd hospital lab ward2
+  > bg gowns stgeorge lab ward2
   > @0 top s THE TOP 5
   > @Number clear top
   > @Number rank 5 | ST GEORGE'S, LONDON
@@ -130,7 +136,7 @@ SAM: [calm] Not on the list, Alfie. They pay in gold coins. [JOKE]
   > bg library_old
   > @0 top r NO TAX RECORDS
   > @gold tape PAID IN GOLD COINS
-  > @gold gag star
+  > @gold gag coin
 ## s5 mood=suspense
 SAM: [clear] Number three. Cambridge. It beats Oxford by only £200 a year.
   > bg camb1 camb2 camb3
@@ -142,7 +148,7 @@ ALFIE: [excited] That is less than £4 a week!
   > @£4 price £4 | A WEEK
   > @£4 act S jump
 SAM: [excited] Number two. Imperial College London. About £57,000. Science, engineering, medicine and business. All in one place.
-  > bg imperial2 imperial1 hackathon
+  > bg imperial2 imperial1 lab hackathon
   > @Number rank 2 | IMPERIAL COLLEGE
   > @£57,000 price £57,100 | MIDDLE PAY, 5 YEARS ON
   > @Science clear mid low
@@ -185,16 +191,16 @@ SAM: [calm] Alfie. You take the bus for one stop. [JOKE]
   > @bus tape THE BUS. FOR ONE STOP.
 SAM: [clear] Aston, in Birmingham, and Surrey, near London. Both just over £40,000. Both beat Manchester, Leeds and Glasgow.
   > bg aston2 surrey1 surrey2
-  > @Aston list ASTON=£40,300 | SURREY=£40,100
+  > @Aston list ASTON=£40,300@Aston | SURREY=£40,100@Surrey
   > @Both top s TWO MORE GEMS
   > @beat clear mid
-  > @beat list LEEDS=£39,200 | MANCHESTER=£38,400 | GLASGOW=£38,400
+  > @beat list MANCHESTER=£38,400@Manchester | LEEDS=£39,200@Leeds | GLASGOW=£38,400@Glasgow
 SAM: [clear] And Strathclyde, in Glasgow. London salaries push up the London universities. When the government adjusts for where people live, Strathclyde jumps into the top ten.
-  > bg gradsunset london_night hourglass strath2
+  > bg gradsunset london_night scr_dash strath2
   > @0 top s STRATHCLYDE, GLASGOW
   > @London mid n LONDON PAYS MORE
   > @adjusts clear mid
-  > @adjusts mid n SAME PLACE, FAIR TEST
+  > @adjusts mid n ADJUSTED FOR CITY PAY
   > @jumps word TOP 10!
 SAM: [excited] But here is the real secret. The course can beat the university. The middle computing graduate from Aston earns nearly £59,000. The middle Oxford graduate, all courses together, earns £52,000.
   > bg library scr_code1 aston1 oxf_shel
@@ -236,28 +242,32 @@ ALFIE: [worried] That is lower than I hoped.
   > bg man_phone
   > @lower word LOWER?
 SAM: [kind] It grows, Alfie. For an earlier group, five years later, the middle was £42,000. India, about £44,000. Nigeria, nearly £38,000. Pakistan, about £32,000. Bangladesh, £30,000.
-  > bg jobsmile office tower bigben
+  > bg jobsmile office tower bigben sunset
   > @0 top t IT GROWS!
   > @five top t 5 YEARS LATER
   > @£42,000 price £42,100 | ALL, FROM OUTSIDE THE EU | t
   > @India clear mid low
-  > @India list INDIA=£43,900 | NIGERIA=£37,700 | PAKISTAN=£31,800 | BANGLADESH=£30,000
+  > @India list INDIA=£43,900@India | NIGERIA=£37,700@Nigeria | PAKISTAN=£31,800@Pakistan | BANGLADESH=£30,000@Bangladesh
 SAM: [honest] But be honest about this. Only about one in seven were still counted as working or studying here after five years. Many had gone home, or to another country.
-  > bg ba_planes crowd takeoff
+  > bg ba_planes crowd suitcases takeoff
   > @0 top r THE HONEST PART
   > @one word 1 IN 7
   > @working low n STILL WORKING OR STUDYING HERE
   > @Many clear mid low
   > @Many mid n MANY LEFT THE UK
 SAM: [excited] So which courses pay best? Maths, more than £70,000. An MBA, about £62,000. Economics, £57,000. Computing, £56,000. That is your target.
-  > bg scr_maths stage office_night codelaptop
+  > @0 bg gradcaps
+  > @Maths bg scr_maths
+  > @MBA bg canary
+  > @Economics bg lse2
+  > @Computing bg codelaptop
   > @0 top s BEST PAID AFTER 5 YEARS
-  > @Maths list MATHS=£73,600 | MBA=£61,900 | ECONOMICS=£57,100 | COMPUTING=£56,000
+  > @Maths list MATHS=£73,600@Maths | MBA=£61,900@MBA | ECONOMICS=£57,100@Economics | COMPUTING=£56,000@Computing
   > @target clear mid
   > @target word TARGET
   > @target money
 SAM: [firm] Why does this matter? Your visa. A Skilled Worker visa usually needs £41,700. Many new graduates can use a lower limit, from £33,400. So £28,500 is not enough.
-  > bg visa homeoffice contract stamps_multi
+  > bg visa homeoffice contract passports stamps_multi
   > @0 top r WHY IT MATTERS
   > @visa/1 word YOUR VISA
   > @Skilled clear mid top
@@ -266,7 +276,7 @@ SAM: [firm] Why does this matter? Your visa. A Skilled Worker visa usually needs
   > @not clear mid
   > @not tape NOT ENOUGH
 SAM: [firm] And if you apply for a Graduate visa from the first of January 2027, you get 18 months, not two years. So plan your job before you arrive.
-  > bg calendar13 hourglass bigben_clock
+  > bg fireworks hourglass bigben_clock notebook signing
   > @0 top n GRADUATE VISA
   > @first mid r FROM 1 JANUARY 2027
   > @18 word 18 MONTHS
@@ -284,17 +294,22 @@ SAM: [calm] The photo of the Titanic looked beautiful too. [JOKE]
   > @0 top s ALSO A NICE PHOTO
   > @Titanic gag ship
 SAM: [clear] Do three checks before you pay. One. Find your exact course on Discover Uni. It is the official website, and it is free. Two. Check the university is on the GOV.UK list of student sponsors. Three. Compare the fee with the pay.
-  > bg laptop_desk scr_form2 folders calculator
+  > @0 bg laptop_desk
+  > @Discover bg scr_course
+  > @free. bg library
+  > @Two bg folders
+  > @GOV.UK bg scr_sponsor
+  > @Three/2 bg scr_feepay
   > @0 top s 3 CHECKS BEFORE YOU PAY
   > @One steps2 DISCOVER UNI: YOUR COURSE@Discover | GOV.UK: STUDENT SPONSOR LIST@list | FEE AGAINST PAY@Compare
 SAM: [clear] Discover Uni is for bachelor's courses. For a master's, email the university. Ask one question. What jobs did last year's students get?
-  > bg phone_laptop typing2 handshake1
+  > bg phone_laptop typing2 officeworker
   > @0 top n DISCOVER UNI = BACHELOR'S
   > @master's top s MASTER'S? SEND THIS EMAIL
   > @What mid t WHAT JOBS DID STUDENTS GET?
 ALFIE: [excited] So I need the best course, not the biggest name!
   > bg oxf_shel
-  > @best word BEST COURSE
+  > @best mid t THE BEST COURSE
   > @biggest low r NOT THE BIGGEST NAME
   > @best act S jump
 SAM: [warm] Exactly. And the middle is not your limit. After five years, one in four of those MBA graduates earned more than £110,000. Somebody has to be that one. Why not you?
