@@ -327,7 +327,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## TOPIC QUEUE (owner approved Dec 23 2026, make in this order)
 1. Scams that target international students in the UK (DONE Dec 23, projects/scams).
-2. Finding student housing without losing your deposit. (IN PROGRESS Dec 23, chat "UK driving and car finance")
+2. Finding student housing without losing your deposit. (DONE Dec 23, projects/housing)
 3. UK universities ranked for international students (official data only, no insults to named universities). (IN PROGRESS Dec 23, chat "World War video hooks", projects/uniranked)
 
 ## SCAMS VIDEO DONE (Dec 23 2026)
@@ -340,3 +340,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## CAR FINANCE VIDEO DONE (Dec 23 2026), Part 3 of the driving series
 - "Car Finance UK on a Visa: The £3,000 Trap (2026)", 5:09, studio kit + 3D photo camera, 5 jokes, 3 Shorts, 3 thumbnails. Code, facts and demand in projects/carfinance. The payout position (FCA dropped the big plan 15 Dec 2026) changes fast: re-check before reusing.
 - Lessons: Sam misreads some exact amounts, so say round ones and show the exact figure on a card; in a scene with `act S moonwalk` Alfie moves toward the middle, so use a `low` card, never `word`; a `gag` covers a `low` card, use one or the other; look for adverts (alcohol) inside street photos; look at the first frame full size.
+
+## HOUSING DEPOSIT VIDEO DONE (Dec 23 2026)
+- "£1,000 Deposit Gone? UK Landlord May Owe You £4,000 (2026)", 5:14, studio kit, 6 jokes, 3 Shorts, 3 thumbnails. Code, facts and demand in projects/housing. England only; rules from the 1 May 2026 rental law, re-check GOV.UK before reusing.
+- OWNER RULE: use MORE pictures and mix real photos with our own drawings in every video. If Wikimedia refuses, use other free sites (projects/studio_kit/cc0.py) or download slowly.
+- Lessons: check each voice line for a repeated sentence (one line was said twice and had to be trimmed); cards must not cover drawn screens; read any text inside a photo (an immigration stamp was behind a council fine). Voice, laughs and motion not heard or watched by Claude.
