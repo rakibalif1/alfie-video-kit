@@ -45,7 +45,7 @@ PHOTOS
 #ukstudents #studenthousing #internationalstudents
 
 # TAGS
-uk student housing, student accommodation uk, tenancy deposit uk, landlord kept my deposit uk, get deposit back uk, deposit protection scheme, renters rights act 2026, renters rights act students, rent in advance uk, no guarantor uk, uk guarantor international student, international students uk 2026, renting in uk international students, student renting tips uk, unprotected deposit 3 times, tenancy deposit scheme dispute, cleaning deductions deposit, rental bidding ban, how to rent in uk, uk student visa
+uk student housing, student accommodation uk, tenancy deposit uk, landlord kept my deposit uk, get deposit back uk, deposit protection scheme, renters rights act 2026, renters rights act students, rent in advance uk, no guarantor uk, uk guarantor international student, international students uk 2026, renting in uk international students, student renting tips uk, unprotected deposit 3 times, tenancy deposit scheme dispute, cleaning deductions deposit, rental bidding ban
 
 # PINNED COMMENT
 Did a landlord ever keep your deposit? Tell us how much, and the reason they gave (no names or addresses please). 👇
