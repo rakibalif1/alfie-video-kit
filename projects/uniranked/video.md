@@ -71,11 +71,11 @@ SAM: [clear] About £33,000 a year. Remember that number. Every university in ou
 
 ## s3 mood=steady
 SAM: [excited] Let us go. Number ten is a tie. Durham, and Bristol. Both about £45,000.
-  > bg durham1 bristol1
+  > bg durham1 bristol1 bristol2
   > @ten rank 10 | DURHAM + BRISTOL
   > @£45,000 price £45,400 | IT IS A TIE!
 SAM: [clear] Number nine. King's College London. Nearly £46,000. It is right in the middle of the city.
-  > bg kcl1 thames
+  > bg kcl1 kcl2
   > @Number rank 9 | KING'S COLLEGE LONDON
   > @£46,000 price £45,800 | MIDDLE PAY, 5 YEARS ON
 SAM: [clear] Number eight. Warwick. About £47,000. And it is not in Warwick. It is in Coventry.
@@ -100,7 +100,7 @@ SAM: [excited] Number seven is the one people forget. Bath. £49,000. A small, b
   > @beats clear mid low
   > @beats list WARWICK=£47,200 | KING'S=£45,800 | EDINBURGH=£41,400
 SAM: [clear] Number six. UCL, in London. Just over £50,000. Now we are close to the top.
-  > bg ucl ucl_fair
+  > bg ucl1 ucl_fair
   > @Number rank 6 | UCL, LONDON
   > @£50,000 price £50,100 | MIDDLE PAY, 5 YEARS ON
   > @Now clear mid low
@@ -133,7 +133,7 @@ SAM: [calm] Not on the list, Alfie. They pay in gold coins. [JOKE]
   > @gold gag star
 ## s5 mood=suspense
 SAM: [clear] Number three. Cambridge. It beats Oxford by only £200 a year.
-  > bg camb1 camb2
+  > bg camb1 camb2 camb3
   > @Number rank 3 | CAMBRIDGE
   > @beats price £52,300 | JUST £200 MORE THAN OXFORD
 ALFIE: [excited] That is less than £4 a week!
@@ -165,7 +165,7 @@ SAM: [calm] Elon Musk is very worried, Alfie. [JOKE]
 
 ## s6 mood=steady
 SAM: [kind] Those places are hard to get into. So here are the hidden gems. Loughborough. Nearly £44,000. That is more than Edinburgh, and more than Manchester.
-  > bg gradsunset lboro2 lboro1 manc1
+  > bg gowns lboro2 lboro1 manc1
   > @0 top r VERY HARD TO GET IN
   > @hidden clear top
   > @hidden word HIDDEN GEMS
@@ -184,13 +184,13 @@ SAM: [calm] Alfie. You take the bus for one stop. [JOKE]
   > @0 top s ALFIE'S TRAINING
   > @bus tape THE BUS. FOR ONE STOP.
 SAM: [clear] Aston, in Birmingham, and Surrey, near London. Both just over £40,000. Both beat Manchester, Leeds and Glasgow.
-  > bg aston2 surrey1 aston1
+  > bg aston2 surrey1 surrey2
   > @Aston list ASTON=£40,300 | SURREY=£40,100
   > @Both top s TWO MORE GEMS
   > @beat clear mid
   > @beat list LEEDS=£39,200 | MANCHESTER=£38,400 | GLASGOW=£38,400
 SAM: [clear] And Strathclyde, in Glasgow. London salaries push up the London universities. When the government adjusts for where people live, Strathclyde jumps into the top ten.
-  > bg strath1 london_night scr_dash strath2
+  > bg gradsunset london_night hourglass strath2
   > @0 top s STRATHCLYDE, GLASGOW
   > @London mid n LONDON PAYS MORE
   > @adjusts clear mid

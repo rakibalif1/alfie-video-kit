@@ -237,3 +237,21 @@ kcl1 | File:King's College London Bush House Building 3.jpg | CC BY-SA 4.0 | Fil
 durham1 | File:Durham - Castle - 02.jpg | GFDL | Benjamin Smith | commons.wikimedia.org
 bristol1 | File:Bristol University from Cabot Tower.jpg | Public domain | Adrian Pingstone | commons.wikimedia.org
 terrace3 | File:Terrace houses in Lloyd Street South, Moss Side, Manchester - panoramio.jpg | CC BY-SA 3.0 | Dai O'Nysius | commons.wikimedia.org
+lboro1 | File:Loughborough University Stadium.jpg | GFDL | Cls14 | commons.wikimedia.org
+lboro2 | File:Lufbra HazleriggBuilding.jpg | CC BY-SA 4.0 | Zorin90 | commons.wikimedia.org
+aston1 | File:Astonmainbuilding.jpg | GFDL | Johand2222 | commons.wikimedia.org
+aston2 | File:Aston University Lake 2010.JPG | Public domain | Chemical Engineer | commons.wikimedia.org
+manc1 | File:The University Of Manchester Whitworth Hall.jpg | CC0 | Michael D Beckwith | commons.wikimedia.org
+strath2 | File:Andersonian Library .jpg | CC BY-SA 4.0 | J.A.Econ | commons.wikimedia.org
+camb1 | File:St John's College New Court 1, Cambridge, UK - Diliff.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
+camb2 | File:Bridge of Sighs, St John's College, Cambridge, UK - Diliff.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
+camb3 | File:Queens' College - Mathematical Bridge.jpg | CC BY-SA 4.0 | Rafa Esteve | commons.wikimedia.org
+oxf1 | File:1 oxford aerial panorama 2016.jpg | CC BY-SA 4.0 | Chensiyuan | commons.wikimedia.org
+oxf_hall | File:Christ Church Great Hall, July 25, 2023.jpg | CC BY-SA 4.0 | Jps3 | commons.wikimedia.org
+oxf_shel | File:Sheldonian Theatre Oxford 2023 02.jpg | CC BY 4.0 | Julian Herzog (Website) | commons.wikimedia.org
+surrey1 | File:Senate House, AA Building, University of Surrey, Cathedral.jpg | CC BY 2.0 | Tim Sheerman-Chase | commons.wikimedia.org
+surrey2 | File:Spine (sculpture), University of Surrey.jpg | CC BY-SA 3.0 | Rwendland | commons.wikimedia.org
+ucl1 | File:UCL Portico Building.jpg | GFDL | LordHarris at English Wikipedia | commons.wikimedia.org
+warwick2 | File:Warwick Business School Extension.JPG | CC BY-SA 4.0 | Euclidthalis | commons.wikimedia.org
+kcl2 | File:King's College London Chapel 2, London - Diliff.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
+bristol2 | File:Wills memorial library.JPG | CC BY 2.0 | Milla and Mark | commons.wikimedia.org
