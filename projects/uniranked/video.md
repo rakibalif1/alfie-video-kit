@@ -212,7 +212,11 @@ SAM: [excited] But here is the real secret. The course can beat the university. 
   > @Oxford clear mid low top
   > @Oxford bars ASTON COMPUTING:58600 | OXFORD, ALL COURSES:52100
 SAM: [firm] And the same course can pay very differently. Business. At Bath, about £64,000. At some other places, less than £25,000. So never ask, which university? Ask, which course, at which university?
-  > bg lecture bath2 classroom highst campus2
+  > @0 bg lecture
+  > @Bath bg bath2
+  > @other bg classroom
+  > @never bg library_old
+  > @course/2 bg campus
   > @0 top n SAME COURSE: BUSINESS
   > @£64,000 list BATH=£64,400 | SOME OTHERS=UNDER £25,000
   > @never clear mid top
