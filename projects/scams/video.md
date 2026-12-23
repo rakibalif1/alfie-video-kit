@@ -19,12 +19,12 @@ ALFIE: [surprised] £72,000? From one call? Sam, a strange number called me this
   > @strange tape UNKNOWN NUMBER
   > @0 act S jump
 SAM: [kind] Then this is for you, Alfie. That case was reported in 2018. But UK universities are still warning about the same trick this month.
-  > bg campus2 calendar_wall dec25
+  > bg campus2 oxford2 dec25
   > @0 top s THIS IS FOR YOU
   > @2018 word 2018
   > @still clear mid top
   > @still top r STILL GOING ROUND
-  > @this word DEC 2026
+  > @this/2 word DEC 2026
 SAM: [excited] So here are seven scams that target international students. How to spot each one in seconds. And how people get their money back.
   > bg students_hull arrivals scr_refund
   > @0 act A walk
@@ -68,7 +68,7 @@ SAM: [clear] Number seven. The flat that does not exist. Nice photos, low price.
   > @abroad mid n "I AM ABROAD, SORRY"
   > @pay mid r PAY THE DEPOSIT TODAY!
 SAM: [honest] In one year, people reported about 5,000 rental frauds. Nearly 9 million pounds was lost. Almost half the victims were aged 18 to 29.
-  > bg london_night crowd gradcrowd
+  > bg london_night edinburgh gradcrowd
   > @0 top n REPORTED IN ONE YEAR
   > @5,000 word 5,000
   > @5,000 low n RENTAL FRAUDS
@@ -88,7 +88,7 @@ SAM: [calm] Your neighbour is King Charles. Your landlord is a laptop. [JOKE]
   > @King gag crown
   > @landlord tape LANDLORD: A LAPTOP
 SAM: [clear] So never pay before you see the room. Not in the UK yet? Book university housing first, or ask your university to help you check.
-  > bg shop_old edinburgh2 campus
+  > bg highst2 edinburgh2 campus
   > @0 top t THE FIX
   > @never tape SEE IT, THEN PAY
   > @Not clear mid
@@ -108,14 +108,14 @@ SAM: [firm] You pay them back. Then the card payment is cancelled. So you lose t
   > @Only top t THE FIX
   > @Only mid t PAY YOUR UNIVERSITY DIRECTLY
 SAM: [clear] Number five. The easy money job. Receive money in your bank, send it on, keep a little. That is not a job. That is moving criminal money.
-  > bg scr_job coins police_scene
+  > bg scr_job coins police
   > @0 rank 5 | THE EASY MONEY JOB
   > @Receive mid s "KEEP £200 FOR YOU"
   > @not tape NOT A JOB
   > @criminal clear mid
   > @criminal mid r CRIMINAL MONEY
 SAM: [firm] You become a money mule. Your account can be closed. You can get a criminal record, and even go to prison. So never lend your bank account. Not even to a friend.
-  > bg bank police scr_closed hackathon
+  > bg bank scr_closed handcuffs hackathon
   > @0 top n THE NAME FOR IT
   > @mule word MONEY MULE
   > @account clear top
@@ -129,6 +129,7 @@ SAM: [firm] You become a money mule. Your account can be closed. You can get a c
 SAM: [firm] Now they get expensive. Number four. The visa job for sale. A BBC investigation found students who paid up to £17,000 for sponsorship papers.
   > bg contract scr_offer homeoffice
   > @0 rank 4 | THE VISA JOB FOR SALE
+  > @BBC mid n BBC INVESTIGATION
   > @paid mid n STUDENTS PAID UP TO
   > @£17,000 price £17,000 | FOR SPONSORSHIP PAPERS | r
 SAM: [clear] Many of those papers were worthless. And if you use forged documents, you can be banned from UK visas for ten years.
@@ -143,10 +144,10 @@ ALFIE: [worried] So how do I know a job offer is real?
   > bg phone_laptop
   > @0 top n JOB OFFER
   > @real word REAL OR FAKE?
-SAM: [clear] Easy test. A real employer never asks you to pay to get a visa. And a recruitment agency cannot charge you for finding you work. If they want money for the job, walk away.
+SAM: [clear] Easy test. A real company never asks you to pay to get a visa. And a recruitment agency cannot charge you for finding you work. If they want money for the job, walk away.
   > bg office highst jobcentre lookright
   > @0 top t EASY TEST
-  > @employer mid n REAL EMPLOYER: NO VISA FEE TO THEM
+  > @company mid n A REAL COMPANY NEVER ASKS THIS
   > @agency mid n AGENCY: NO FEE FOR FINDING WORK
   > @money clear mid top
   > @money tape PAY FOR A JOB? WALK AWAY
@@ -157,12 +158,14 @@ SAM: [firm] Number three. The voice that sounds like you. Scammers use AI to cop
   > @AI mid n AI COPIES YOUR VOICE
   > @call mid s THEY CALL YOUR FAMILY
   > @trouble clear mid
+  > @Send mid r "SEND MONEY NOW"
 SAM: [kind] So choose one secret family word today. No word, no money. And your family should always call you back, on your own number.
   > bg phone_app sunset takeoff
   > @0 top t THE FIX
   > @word word FAMILY WORD
   > @No clear mid top
   > @No tape NO WORD, NO MONEY
+  > @family/2 act A walk
   > @call clear mid
   > @call mid n CALL BACK ON YOUR REAL NUMBER
 ALFIE: [excited] Great idea! Ours is Spider-Man!
@@ -171,7 +174,7 @@ ALFIE: [excited] Great idea! Ours is Spider-Man!
   > @Spider-Man word SPIDER-MAN
   > @Spider-Man gag web
 SAM: [calm] It was, Alfie. You just told the internet. [JOKE]
-  > bg crowd
+  > bg phone_feed
   > @0 top r NOT SO SECRET NOW
   > @internet tape NEW WORD, PLEASE
 
@@ -204,16 +207,16 @@ ALFIE: [worried] And number one? The £72,000 one?
   > bg london_night
   > @0 word NUMBER 1?
   > @£72,000 clear mid
-  > @£72,000 price £72,000 | r | r
+  > @£72,000 price £72,000 | ONE STUDENT | r
 SAM: [firm] Number one. The fake police. They said they were police from Shanghai. They said the student was part of a crime. And the only way to prove it was a mistake? Move your money.
-  > bg scr_video police_cars forms bank
+  > bg scr_video phone_clock police_cars bank
   > @0 rank 1 | THE FAKE POLICE
   > @Shanghai mid n "POLICE FROM SHANGHAI"
   > @crime mid r "YOU ARE PART OF A CRIME"
   > @prove clear mid
   > @prove mid s "PROVE IT. MOVE YOUR MONEY"
 SAM: [clear] First £30,000. Days later, £31,000 more. Then £11,000. That is how £72,000 disappeared.
-  > bg calendar13 scr_out thames
+  > bg calendar13 bankcards thames
   > @0 top r IT WAS NOT ONE PAYMENT
   > @£30,000 list FIRST=£30,000 | DAYS LATER=£31,000 | THEN=£11,000
   > @That clear mid top
@@ -232,13 +235,13 @@ SAM: [clear] Today they add video calls, fake uniforms and fake documents. Some 
 
 ## s6 mood=suspense
 SAM: [excited] Now let us check what people believe. He had a uniform, so he was real. False.
-  > bg scr_video3 police_road
+  > bg scr_video3 police
   > @0 top n SCAM MYTHS, CHECKED
   > @uniform mid n "HE HAD A UNIFORM"
   > @False word FALSE
   > @False gag cross
 ALFIE: [thinking] But anyone can see it is a police uniform!
-  > bg crowd
+  > bg highst
   > @0 top n A UNIFORM MEANS...
   > @uniform word POLICE?
 SAM: [calm] I have seen five Supermans at one party, Alfie. None of them could fly. [JOKE]
@@ -246,9 +249,11 @@ SAM: [calm] I have seen five Supermans at one party, Alfie. None of them could f
   > @0 top s FIVE SUPERMANS
   > @Supermans gag star
   > @None tape NONE COULD FLY
+  > @None act S jump
 SAM: [clear] A text says your visa will expire soon. Is it always a scam? No. The Home Office does send some reminders. But a real one never asks you to reply, or to pay.
-  > bg scr_text calendar_wall phone_clock hmrc
+  > bg scr_text visa phone_app hmrc
   > @text clear mid
+  > @visa top n "YOUR VISA WILL EXPIRE"
   > @always top n ALWAYS A SCAM?
   > @No mid t NO, SOME ARE REAL
   > @never clear top
@@ -260,12 +265,14 @@ SAM: [excited] And the biggest myth. The money is gone forever. False! From Octo
   > @False clear mid top
   > @False word FALSE!
   > @October clear mid
+  > @2024 mid n OCT 2024 TO JUNE 2026
+  > @victims clear mid
   > @victims top s VICTIMS GOT BACK
   > @89% word 89%
   > @89% money
   > @claims low n OF MONEY IN COVERED CLAIMS
 SAM: [clear] The rule covers bank transfers inside the UK, up to £85,000. Most claims are closed within five working days. Money sent abroad, or in cash or crypto, is not covered by it. So be fast.
-  > bg bank scr_bank barista plane
+  > bg bank scr_bank clock_wall plane
   > @0 top t WHAT IS COVERED
   > @bank mid t UK BANK TRANSFERS
   > @£85,000 price £85,000 | THE MAXIMUM | t
@@ -285,18 +292,21 @@ ALFIE: [curious] So if it happens to me, what do I do first?
 SAM: [clear] Three steps. Number one. Call your bank. In the UK, you can dial 159. Number two. Tell Report Fraud. In Scotland, call the police on 101. Number three. Tell your university. They will not be angry. They have people who can help.
   > bg scr_159 westminster edinburgh ucl_fair lecture2
   > @0 top s YOUR 3 STEPS
-  > @Call steps2 CALL YOUR BANK: 159@Call | REPORT FRAUD (OR 101 IN SCOTLAND)@Tell | TELL YOUR UNIVERSITY@university
+  > @Call steps2 CALL YOUR BANK: 159@Call | REPORT FRAUD: 0300 123 2040@Tell | TELL YOUR UNIVERSITY@university
+  > @Scotland low t SCOTLAND: CALL 101
+  > @Number/3 clear low
   > @They clear mid top
   > @They mid t THEY ARE THERE TO HELP
 SAM: [kind] And it is not your fault. These are professional criminals. Clever people get caught too. So send this to one friend who just arrived.
   > bg gowns library2 arrivals_t3
   > @0 mid t IT IS NOT YOUR FAULT
   > @professional mid n PROFESSIONAL CRIMINALS
-  > @send clear mid
+  > @Clever top s CLEVER PEOPLE GET CAUGHT
+  > @send clear mid top
   > @send tape SEND THIS TO ONE FRIEND
   > @send act A run
 ALFIE: [excited] Hurry, secret, pay. Hear two, hang up! I feel like Iron Man!
-  > bg imperial2
+  > bg imperial2 gradsunset
   > @Hurry steps2 HURRY@Hurry | SECRET@secret | PAY@pay
   > @Hear clear mid
   > @Hear tape HANG UP!
@@ -305,11 +315,12 @@ ALFIE: [excited] Hurry, secret, pay. Hear two, hang up! I feel like Iron Man!
   > @Iron gag power
 SAM: [calm] Good. Iron Man has a strong password, Alfie. Yours is Alfie 123. [JOKE]
   > bg laptop_desk
-  > @0 top s ALFIE'S PASSWORD
+  > @0 top s GOOD!
+  > @strong top s STRONG PASSWORD
   > @Yours word ALFIE123
   > @Yours gag cross
 SAM: [warm] Subscribe for more UK student guides. This is general information, not legal advice. Always check GOV.UK, or ask your university.
-  > bg redbus lbus oxford2 oxhs
+  > bg redbus lbus oxford2 oxhs sunset
   > @0 word SUBSCRIBE
   > @0 low s FOR MORE UK STUDENT GUIDES
   > @This top n GENERAL INFORMATION
