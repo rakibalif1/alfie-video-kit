@@ -5,7 +5,7 @@
 
 ## s1 mood=tense
 SAM: [firm] You get a car for £353 a month. 18 months later, your visa ends. You give the car back. And they ask you for £3,000.
-  > @0 bg show1
+  > @0 bg dealer
   > @£353 bg carkeys
   > @visa bg visa
   > @give bg lot1
@@ -25,7 +25,7 @@ ALFIE: [alarmed] £3,000? For a car I do not have any more?
   > @0 act S jump
 SAM: [kind] Yes, Alfie. It is legal, and it is in the contract. So here are seven car finance mistakes. The biggest one is last.
   > @0 bg contract
-  > @seven bg dealer
+  > @seven bg calculator
   > @biggest bg hourglass
   > @legal top r IT IS LEGAL
   > @contract low n IT IS IN THE CONTRACT
@@ -41,7 +41,7 @@ SAM: [hopeful] And stay for the good news. If you had car finance before, a lend
 
 ## s2 mood=calm
 SAM: [clear] First, how it works. One very common deal is called PCP. Take a car for £20,000. You pay £2,000 now.
-  > @0 bg show2
+  > @0 bg hatch_uk
   > @PCP bg sign
   > @Take bg carkeys
   > @pay bg bankcards
@@ -67,7 +67,7 @@ SAM: [calm] Batman paid cash, Alfie. [JOKE]
   > @0 tape BATMAN PAID CASH
   > @0 gag bat
 SAM: [firm] The car is not yours. The finance company owns it. To keep it, you pay one more bill. £8,000.
-  > @0 bg lot3
+  > @0 bg lot1
   > @finance bg bank2
   > @To bg scr_letter
   > @not word NOT YOURS
@@ -146,7 +146,7 @@ SAM: [honest] Look. Borrow £7,500 for four years. At 12.9 percent, you pay back
   > @Same clear top
   > @Same top r £1,434 MORE. SAME CAR
 SAM: [clear] So get a loan quote before you visit the dealer. Ask for a soft search. It does not hurt your credit score.
-  > bg laptop scr_score bramley
+  > bg laptop scr_score wheel_jag
   > @0 top s BEFORE THE DEALER
   > @loan mid n GET A LOAN QUOTE
   > @soft clear mid
@@ -154,7 +154,7 @@ SAM: [clear] So get a loan quote before you visit the dealer. Ask for a soft sea
   > @not low t DOES NOT HURT YOUR SCORE
 SAM: [firm] Number three. You sell the car before you finish paying. Do not do it. Without permission from the lender, Citizens Advice says it is a crime.
   > @0 bg phone_app
-  > @finish bg sale
+  > @finish bg lot1
   > @permission bg contract
   > @crime bg police
   > @0 rank 3 | SELLING IT TOO EARLY
@@ -209,7 +209,7 @@ SAM: [clear] But there is a legal way out. Most people never hear about it. It i
 SAM: [clear] You can end a PCP or hire purchase deal at any time, in writing. When you have paid half of the total, you give the car back, and usually pay no more.
   > @0 bg scr_letter2
   > @half bg scr_half
-  > @give bg lot3
+  > @give bg tow3
   > @pay bg road_bridge
   > @0 top n END IT ANY TIME
   > @writing mid s IN WRITING
@@ -272,7 +272,7 @@ SAM: [firm] Now the viral claims. Claim one. Leave the car at the airport and fl
   > @airport bg airport
   > @fly bg takeoff
   > @debt bg scr_letter
-  > @sell bg sale
+  > @sell bg lot1
   > @0 word VIRAL CLAIMS
   > @Leave clear mid
   > @Leave top n LEAVE IT AT THE AIRPORT?
@@ -281,7 +281,7 @@ SAM: [firm] Now the viral claims. Claim one. Leave the car at the airport and fl
   > @sell clear mid gag
   > @sell steps2 THEY SELL THE CAR@sell | YOU OWE THE REST@owe | PLUS COSTS@costs
 SAM: [clear] Claim two. Zero percent finance is free money. Sometimes it is good. But the car price, or the last bill, can be higher. So compare the total.
-  > @0 bg show2
+  > @0 bg dealer
   > @good bg wheel_jag
   > @price bg scr_total
   > @compare bg scr_apr
@@ -305,7 +305,7 @@ SAM: [excited] Claim three. The car finance payout is dead. Not true. On the 15t
   > @still money
 SAM: [clear] It is for finance from April 2007 to the 1st of November 2024. The old plan expected about £830 each, on average. That is not a promise now.
   > @0 bg calendar_wall
-  > @November bg lot1
+  > @November bg carkeys
   > @£830 bg coins
   > @promise bg forms
   > @0 top n FINANCE FROM
