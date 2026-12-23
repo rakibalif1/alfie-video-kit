@@ -327,8 +327,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## TOPIC QUEUE (owner approved Dec 23 2026, make in this order)
 1. Scams that target international students in the UK (DONE Dec 23, projects/scams).
-2. Finding student housing without losing your deposit.
-3. UK universities ranked for international students (official data only, no insults to named universities).
+2. Finding student housing without losing your deposit. (IN PROGRESS Dec 23, chat "UK driving and car finance")
+3. UK universities ranked for international students (official data only, no insults to named universities). (IN PROGRESS Dec 23, chat "World War video hooks", projects/uniranked)
 
 ## SCAMS VIDEO DONE (Dec 23 2026)
 - Full pack sent; owner uploads. Voice, laughs and motion not heard or watched by Claude. Text pack saved in projects/scams/pack.

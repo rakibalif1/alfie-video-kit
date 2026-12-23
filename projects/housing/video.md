@@ -1,0 +1,361 @@
+# title: £1,000 Deposit Gone? UK Landlord May Owe You £4,000 (2026)
+# ticker: £1,000 DEPOSIT GONE?  ·  5 RULES YOUR LANDLORD HOPES YOU MISS  ·  NO MORE 12 MONTHS UPFRONT  ·  HOW TO GET IT BACK
+# short: Deposit gone? They may owe you £4,000.
+# chapters: The £4,000 rule | Is this your home? | Rules 5 and 4 | Rules 3 and 2 | Number 1: the £4,000 rule | Renting myths | Your 3-step plan
+
+## s1 mood=tense
+SAM: [firm] Your landlord keeps your deposit. £1,000, gone. But if they broke one rule, a court can make them pay you up to £4,000.
+  > @0 bg scr_keep
+  > @broke bg contract
+  > @court bg court
+  > @0 sfx riser .4
+  > @£1,000 price £1,000 | KEPT | r
+  > @broke clear mid low
+  > @broke tape THEY BROKE ONE RULE
+  > @court clear mid
+  > @£4,000 price £4,000 | THEY PAY YOU | t
+  > @£4,000 money
+ALFIE: [surprised] £4,000? My landlord kept my deposit last year!
+  > bg terraces_air scr_noreply
+  > @0 word £4,000?!
+  > @landlord clear mid
+  > @landlord tape HE KEPT MINE!
+  > @0 act S jump
+SAM: [kind] Then stay with me, Alfie. The rules in England changed in May 2026. Did anyone tell you?
+  > bg westminster campus2
+  > @0 top s THIS IS FOR YOU
+  > @May word MAY 2026
+  > @May low n THE RULES CHANGED
+  > @Did clear mid low top
+  > @Did tape DID ANYONE TELL YOU?
+SAM: [excited] Here are five rules your landlord hopes you never learn. Number two can save you a year of rent upfront. And number one can bring you up to £4,000.
+  > bg street scr_upfront court
+  > @0 act A walk
+  > @five word 5 RULES
+  > @Number/1 clear mid
+  > @Number/1 mid s NO. 2: NO YEAR UPFRONT
+  > @Number/2 clear mid
+  > @£4,000 word £4,000
+
+## s2 mood=calm
+SAM: [clear] First, is this your home? You rent a room, a flat or a house in England. Your landlord is private, and does not live with you. Then all five rules are for you.
+  > @0 bg terraces_air
+  > @room bg highst2
+  > @England bg manchester
+  > @private bg street
+  > @five bg london_night
+  > @0 top n IS THIS YOUR HOME?
+  > @room list ROOM, FLAT OR HOUSE@room | IN ENGLAND@England | PRIVATE LANDLORD@private | NOT LIVING WITH YOU@live
+  > @Then clear mid top
+  > @Then tape ALL 5 RULES ARE YOURS
+SAM: [honest] University halls and many private student halls have different rules. So does a landlord who lives with you. And Scotland, Wales and Northern Ireland have their own rules too.
+  > @0 bg campus
+  > @private bg library
+  > @lives bg kitchen
+  > @Scotland bg edinburgh
+  > @0 top r DIFFERENT RULES
+  > @University list UNIVERSITY HALLS@University | MANY PRIVATE HALLS@private | LANDLORD LIVES THERE@lives | SCOTLAND, WALES, N. IRELAND@Scotland
+ALFIE: [thinking] Mine is a private landlord. But he is like Batman.
+  > bg bigben_night
+  > @0 top n ALFIE'S LANDLORD
+  > @Batman word BATMAN?
+SAM: [curious] Why? Because he is strong and brave?
+  > bg moon
+  > @0 top s STRONG AND BRAVE?
+ALFIE: [calm] No. He only comes at night, and nobody knows his real name. [JOKE]
+  > bg london_night
+  > @0 top n HE ONLY COMES AT NIGHT
+  > @nobody tape REAL NAME: UNKNOWN
+  > @nobody gag bat
+
+## s3 mood=steady
+SAM: [clear] Number five. The price limit. For most homes, a deposit can be five weeks' rent. Not two months. Not three. If you pay £200 a week, that is £1,000.
+  > @0 bg coins
+  > @deposit bg scr_dep
+  > @two bg calendar13
+  > @pay bg calculator
+  > @0 rank 5 | THE DEPOSIT LIMIT
+  > @five mid t FIVE WEEKS' RENT
+  > @Not/1 clear mid
+  > @Not/1 mid r NOT 2 MONTHS
+  > @Not/2 mid r NOT 3 MONTHS
+  > @pay clear mid
+  > @pay mid n £200 A WEEK
+  > @£1,000 price £1,000 | THE LIMIT | t
+SAM: [firm] And these fees are banned. Paying for a reference check. Paying for admin. Paying to renew your contract. If they ask, say no.
+  > @0 bg scr_fee
+  > @reference bg folders
+  > @admin bg office
+  > @renew bg contract
+  > @say bg lookright
+  > @0 top r BANNED FEES
+  > @reference nolist REFERENCE CHECK@reference | ADMIN@admin | RENEWING@renew
+  > @say clear mid top
+  > @say word SAY NO
+ALFIE: [excited] My last room was so small, Spider-Man could touch every wall at once! [JOKE]
+  > bg web
+  > @0 top n ALFIE'S LAST ROOM
+  > @Spider-Man gag web
+  > @touch tape TOUCHING EVERY WALL
+  > @0 act S jump
+SAM: [clear] Number four. The price war. The advert says £800 a month. Then the agent says, someone offered £900. Can you offer more?
+  > @0 bg highst2
+  > @advert bg scr_adv
+  > @agent bg scr_bid
+  > @0 rank 4 | THE PRICE WAR
+  > @£800 price £800 | IN THE ADVERT | n
+  > @agent clear mid low
+  > @£900 price £900 | "CAN YOU OFFER MORE?" | r
+SAM: [firm] Not allowed. The advert must show one price. They cannot ask for more, and they cannot even accept more. The council can fine them up to £7,000.
+  > @0 bg scr_adv
+  > @ask bg phone_app
+  > @council bg westminster
+  > @0 gag cross
+  > @advert top t ONE PRICE ONLY
+  > @ask nolist CANNOT ASK FOR MORE@ask | CANNOT ACCEPT MORE@accept
+  > @council clear mid top
+  > @£7,000 price £7,000 | MAXIMUM FINE | r
+
+## s4 mood=tense
+SAM: [clear] Number three. The cleaning trick. You move out. Then they take money for cleaning, for old paint, for a tired carpet.
+  > @0 bg cleaner
+  > @move bg scr_moved
+  > @take bg scr_keep
+  > @0 rank 3 | THE CLEANING TRICK
+  > @cleaning/2 nolist CLEANING@cleaning/2 | OLD PAINT@paint | TIRED CARPET@carpet
+SAM: [honest] Cleaning is the biggest reason for deposit fights. If you left it dirty, they can charge you. But faded paint, or a flat carpet? That is usually normal wear.
+  > @0 bg kitchen
+  > @dirty bg scr_oven
+  > @faded bg scr_paint
+  > @normal bg scr_paint
+  > @0 top n THE BIGGEST FIGHT
+  > @biggest word CLEANING
+  > @dirty clear mid top
+  > @dirty mid r LEFT IT DIRTY? YOU PAY
+  > @faded clear mid
+  > @faded mid n FADED PAINT, FLAT CARPET
+  > @usually tape USUALLY NORMAL WEAR
+SAM: [clear] So the winner is the person with proof. Dated photos on the first day. The same photos on the last day.
+  > @0 bg scr_photos
+  > @first bg calendar13
+  > @last bg scr_photos2
+  > @proof word PROOF
+  > @Dated clear mid
+  > @Dated steps2 FIRST DAY: PHOTOS@first | LAST DAY: SAME PHOTOS@last
+ALFIE: [worried] There is a big hole in my wall. Can I say the Hulk did it?
+  > bg scr_hole
+  > @0 top r A BIG HOLE
+  > @Hulk word THE HULK?
+SAM: [calm] Only if the Hulk pays half the rent, Alfie. [JOKE]
+  > bg payslip
+  > @0 top s NEW FLATMATE
+  > @Hulk gag star
+  > @pays tape HULK PAYS HALF
+SAM: [excited] Number two. The big one for international students. No UK guarantor? Then pay six months now. Or twelve. That was common. For these homes, since May 2026, they cannot ask for it.
+  > @0 bg arrivals_t3
+  > @guarantor bg scr_upfront
+  > @common bg passports
+  > @cannot bg westminster
+  > @0 rank 2 | THE YEAR UPFRONT
+  > @guarantor mid n "NO UK GUARANTOR?"
+  > @six mid r "PAY 6 MONTHS NOW"
+  > @twelve mid r "OR 12"
+  > @May clear mid
+  > @May mid n SINCE 1 MAY 2026
+  > @cannot clear mid
+  > @cannot tape THEY CANNOT ASK
+SAM: [clear] No rent before you both sign. After you sign, one month's rent is the most they can ask before you move in. If they took more, the council can tell them to pay it back.
+  > @0 bg contract
+  > @After bg highst2
+  > @council bg westminster
+  > @0 mid t BEFORE YOU SIGN: £0 RENT
+  > @After clear mid
+  > @After top n AFTER YOU SIGN
+  > @one word 1 MONTH
+  > @one low t THE MOST THEY CAN ASK
+  > @took clear mid top low
+  > @took tape TOOK MORE?
+  > @council clear mid
+  > @council mid t COUNCIL CAN ORDER IT BACK
+SAM: [honest] They can still ask for a UK guarantor. So first, ask your university. Some will be your guarantor. Companies do it too, but prices are very different, so compare.
+  > @0 bg folders
+  > @university bg ucl
+  > @Companies bg phone_laptop
+  > @compare bg calculator
+  > @0 top r STILL ALLOWED
+  > @guarantor/1 mid n A UK GUARANTOR
+  > @first clear mid top
+  > @university steps2 ASK YOUR UNIVERSITY@university | COMPARE COMPANIES@Companies
+
+## s5 mood=suspense
+SAM: [firm] Number one. The missing deposit. Your landlord cannot just keep your deposit in their own pocket.
+  > @0 bg court
+  > @keep bg coins
+  > @0 rank 1 | THE MISSING DEPOSIT
+  > @cannot mid r NOT IN THEIR POCKET
+SAM: [clear] They must protect it in an approved scheme. And tell you which one. They have thirty days. There are only three schemes.
+  > @0 bg scr_ok
+  > @thirty bg calendar13
+  > @three bg scr_three
+  > @protect top t MUST BE PROTECTED
+  > @thirty word 30 DAYS
+  > @three clear mid top
+  > @three mid n ONLY 3 SCHEMES
+SAM: [firm] No protection? You can go to the county court. The judge can order them to give your deposit back. And pay you up to three times more.
+  > @0 bg scr_not
+  > @county bg court
+  > @deposit bg coins
+  > @three bg treasury
+  > @0 top r NOT PROTECTED?
+  > @county mid n COUNTY COURT
+  > @deposit clear mid top
+  > @deposit mid t DEPOSIT BACK
+  > @three clear mid
+  > @three word UP TO 3X
+  > @three low t ON TOP
+SAM: [excited] So, £1,000 back. Plus up to £3,000. That is £4,000. The court fee is under £400, and you can claim it back if you win.
+  > @0 bg scr_court
+  > @fee bg contract
+  > @win bg gradsunset
+  > @£1,000 list DEPOSIT=£1,000@£1,000 | UP TO 3X=£3,000@£3,000
+  > @That clear mid
+  > @£4,000 price £4,000 | THE MAXIMUM | t
+  > @£4,000 money
+  > @fee clear mid low
+  > @fee mid n COURT FEE: £387
+  > @claim mid t CLAIM IT BACK IF YOU WIN
+ALFIE: [excited] £4,000! I will live like King Charles!
+  > bg palace
+  > @0 word £4,000!
+  > @King clear mid
+  > @King top n LIKE KING CHARLES!
+  > @0 act S jump
+SAM: [calm] King Charles has a palace, Alfie. You have a mattress on the floor. [JOKE]
+  > bg scr_mattress
+  > @0 top s HE HAS A PALACE
+  > @King gag crown
+  > @mattress tape YOU: A MATTRESS
+SAM: [honest] It is not automatic. The judge decides the amount. So get free advice first, from your student union or Citizens Advice. And write to your landlord before court. It can be quicker, and cheaper.
+  > @0 bg court
+  > @free bg ucl_fair
+  > @write bg scr_letterme
+  > @0 top r NOT AUTOMATIC
+  > @judge mid n THE JUDGE DECIDES
+  > @free clear mid top
+  > @free list STUDENT UNION@union | CITIZENS ADVICE@Citizens
+  > @write clear mid
+  > @write tape START WITH A LETTER
+
+## s6 mood=suspense
+SAM: [excited] Now, let us check what people believe. The landlord said no, so the money is gone. False!
+  > @0 bg web
+  > @landlord bg scr_noreply
+  > @0 top n RENTING MYTHS, CHECKED
+  > @gone mid s "THE MONEY IS GONE"
+  > @False clear mid
+  > @False word FALSE!
+  > @False gag cross
+SAM: [clear] The schemes have a free service. If you both agree to use it, it decides who is right. In one big scheme last year, tenants got some or all of the disputed money in 95% of these cases.
+  > @0 bg scr_dispute
+  > @big bg office
+  > @tenants bg students_hull
+  > @95% bg coins
+  > @free mid t A FREE SERVICE DECIDES
+  > @tenants clear mid
+  > @tenants top n TENANTS GOT SOME OR ALL
+  > @95% word 95%
+  > @95% low n OF DECIDED CASES, 2025/26
+  > @95% money
+ALFIE: [curious] My mum paid my deposit. So the rule is not for me?
+  > bg scr_mum
+  > @0 top n MUM PAID IT
+  > @rule word NOT FOR ME?
+SAM: [clear] It is still protected. It does not matter who paid. Next myth. I signed for twelve months, so I must stay twelve months.
+  > @0 bg scr_ok
+  > @Next bg contract
+  > @stay bg calendar13
+  > @0 tape STILL PROTECTED
+  > @Next clear mid
+  > @Next top n NEXT MYTH
+  > @signed mid s "I SIGNED FOR 12 MONTHS"
+  > @must mid r "SO I MUST STAY"
+SAM: [firm] False! In these homes, contracts with an end date are gone. You can leave with two months' notice, in writing. But if you share one contract, one person's notice can usually end it for everyone. So talk first.
+  > @0 bg street
+  > @leave bg scr_notice
+  > @share bg gradcrowd
+  > @0 word FALSE!
+  > @contracts clear mid
+  > @contracts mid n NO END DATE NOW
+  > @two clear mid
+  > @two word 2 MONTHS
+  > @two low t NOTICE, IN WRITING
+  > @But clear mid low
+  > @share top r ONE SHARED CONTRACT?
+  > @one/2 mid n ONE PERSON CAN END IT
+  > @talk clear mid top
+  > @talk tape TALK FIRST
+ALFIE: [excited] When I leave, I will clean the floor like Michael Jackson!
+  > bg stage
+  > @0 top n MOVING OUT DAY
+  > @Michael word CLEAN!
+  > @0 act S moonwalk
+SAM: [calm] Good. Even he could not moonwalk on your sticky kitchen floor. [JOKE]
+  > bg kitchen
+  > @0 top s YOUR KITCHEN FLOOR
+  > @moonwalk gag star
+  > @sticky low r TOO STICKY
+
+## s7 mood=warm
+ALFIE: [curious] So what do I do, from the first day?
+  > bg campus
+  > @0 top n FROM DAY ONE
+  > @what word WHAT FIRST?
+SAM: [clear] Three steps. Step one. Day one. Take photos of every room, and inside the oven. Email them to your landlord, so there is a date.
+  > @0 bg clock_wall
+  > @photos bg scr_photos
+  > @oven bg scr_oven
+  > @Email bg laptop_desk
+  > @0 top s STEP 1: DAY ONE
+  > @photos list EVERY ROOM@every | INSIDE THE OVEN@oven | EMAIL THEM@Email
+SAM: [clear] Step two. Day thirty. Ask, which scheme has my deposit? Then check with that scheme yourself.
+  > @0 bg calendar13
+  > @which bg scr_ask
+  > @check bg scr_three
+  > @0 top s STEP 2: DAY 30
+  > @which tape WHICH SCHEME?
+  > @check clear mid
+  > @check mid t CHECK IT YOURSELF
+SAM: [clear] Step three. Moving out. Same photos again. Ask for your money in writing. No agreement? Use the free service.
+  > @0 bg scr_moved
+  > @photos bg scr_photos2
+  > @Ask bg scr_letterme
+  > @free bg scr_dispute
+  > @0 top s STEP 3: MOVING OUT
+  > @photos list SAME PHOTOS@photos | ASK IN WRITING@writing | FREE SERVICE@free
+SAM: [kind] And the simple ones. See the home before you pay. Read the contract. And if everyone at home is a full-time student, you do not pay council tax.
+  > @0 bg street
+  > @Read bg contract
+  > @everyone bg homework_laptop
+  > @0 top n THE SIMPLE ONES
+  > @See list SEE IT, THEN PAY@See | READ THE CONTRACT@Read | ALL STUDENTS: NO COUNCIL TAX@everyone
+ALFIE: [excited] I feel like Superman! I am leaving this flat with all my money!
+  > bg fireworks
+  > @0 top n ALFIE IS READY
+  > @Superman word SUPERMAN
+  > @0 act S run
+SAM: [calm] Superman always leaves his clothes behind, Alfie. Please take yours. [JOKE]
+  > bg sunset
+  > @0 top s ONE MORE THING
+  > @Superman gag power
+  > @clothes tape TAKE YOUR CLOTHES
+SAM: [warm] Send this to a friend who is looking for a room. And subscribe for more UK student guides. This is general information, not legal advice. Always check GOV.UK.
+  > bg redbus lbus oxford2 sunset
+  > @0 tape SEND THIS TO A FRIEND
+  > @subscribe clear mid
+  > @subscribe word SUBSCRIBE
+  > @This/2 clear mid
+  > @This/2 top n GENERAL INFORMATION
+  > @This/2 mid r NOT LEGAL ADVICE
+  > @Always low t CHECK GOV.UK
+  > @0 act S wave
+  > @0 act A wave
