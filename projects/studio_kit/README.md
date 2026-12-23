@@ -20,7 +20,7 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - `photo_add.py OUTDIR name=File_name.jpg ...` downloads known Wikimedia Commons files with licence and author; look at them, then `photo_add.py OUTDIR keep name ...`. It waits when the site asks it to.
 - Finance screens: scr_letter, scr_letter2, scr_cal36, scr_total, scr_apr, scr_score, scr_card, scr_half (made by tools/draw_screens_finance.cjs).
 - In speech, avoid close decimals (12.9% then "£9,500"): the voice said 9,800. Say round amounts, show the exact figure on screen.
-- `@w five CASH=+£11,000@word | LOAN=£554 | LEASE=-£1,980` = five small Alfies in different shirts with a value over each head (+ green and jumping, - red and shocked). Made for "same thing, five ways" comparisons (projects/carloan). `gag pumpkin` added. Thumbnails: a 7th value on a figure, `["#shirt","#shade"]`, changes the shirt colour.
+- `@w five CASH=+£11,000@word | LOAN=£554 | LEASE=-£1,980` = five small Alfies in different shirts with a value over each head (+ green and jumping, * the same without a plus sign for a winning cost, - red and shocked). Made for "same thing, five ways" comparisons (projects/carloan). `gag pumpkin` added. Thumbnails: a 7th value on a figure, `["#shirt","#shade"]`, changes the shirt colour.
 
 ## Added with the housing video (Dec 23 2026)
 - More photos: `cc0.py` finds and saves CC0 pictures from StockSnap, ISO Republic and Negative Space (`find OUTDIR "key=words"`, then `keep OUTDIR key#n:newname`, then `depth.py newname`). Use it when Wikimedia is rate limited.

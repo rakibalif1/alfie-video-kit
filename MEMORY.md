@@ -341,6 +341,10 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "Car Finance UK on a Visa: The £3,000 Trap (2026)", 5:09, studio kit + 3D photo camera, 5 jokes, 3 Shorts, 3 thumbnails. Code, facts and demand in projects/carfinance. The payout position (FCA dropped the big plan 15 Dec 2026) changes fast: re-check before reusing.
 - Lessons: Sam misreads some exact amounts, so say round ones and show the exact figure on a card; in a scene with `act S moonwalk` Alfie moves toward the middle, so use a `low` card, never `word`; a `gag` covers a `low` card, use one or the other; look for adverts (alcohol) inside street photos; look at the first frame full size.
 
+## FIVE WAYS TO PAY FOR A CAR DONE (Dec 23 2026)
+- "PCP vs HP vs Lease vs Cash: 2 Trap You (UK 2026)", 5:31, studio kit, 5 jokes, 3 Shorts, 3 thumbnails. Format: five coloured Alfies pay for the same £20,000 car in five ways, then all leave the UK in month 18; a sixth Alfie (used car, no loan) wins. Code, facts and demand in projects/carloan. New kit card `five` (README) fits any "same thing, five ways" topic.
+- Photos: cc0.py (StockSnap, ISO Republic, Negative Space) works when Wikimedia is busy; check for foreign plates, dollars and US taxis.
+- Lessons: a price is a cost, so never show it with a plus sign (use `*£220` for a winning cost); in Shorts keep the title under 28 letters or it covers the cards; never use the scr_check screen for car checks (it says "allowed to sell insurance").
 ## HOUSING DEPOSIT VIDEO DONE (Dec 23 2026)
 - "£1,000 Deposit Gone? UK Landlord May Owe You £4,000 (2026)", 5:14, studio kit, 6 jokes, 3 Shorts, 3 thumbnails. Code, facts and demand in projects/housing. England only; rules from the 1 May 2026 rental law, re-check GOV.UK before reusing.
 - OWNER RULE: use MORE pictures and mix real photos with our own drawings in every video. If Wikimedia refuses, use other free sites (projects/studio_kit/cc0.py) or download slowly.

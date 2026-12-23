@@ -57,7 +57,7 @@ X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;
   if(o.ran){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' i').forEach((x,i)=>tl.fromTo(x,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.18,ease:'back.out(2)',immediateRender:true},t+i*.05))}
   else if(o.list){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .lst>div').forEach((x,i)=>tl.fromTo(x,{opacity:0,x:i%2?160:-160},{opacity:1,x:0,duration:.24,ease:'back.out(1.6)',immediateRender:true},o.list[i]))}
   else if(o.five){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .five>div').forEach((x,i)=>{const v=x.querySelector('b'),g=x.querySelector('svg'),f=x.querySelector('i').textContent,has=v.textContent.trim();
-    const z0=t<.03;/* first frame of the film is never empty */tl.fromTo(g,{opacity:z0?1:0,y:z0?40:120},{opacity:1,y:0,duration:.3,ease:'back.out(1.6)',immediateRender:true},t+i*.09).fromTo(x.querySelector('em'),{opacity:z0?1:0},{opacity:1,duration:.12,immediateRender:true},t+i*.09+.1);
+    const z0=t<.03;/* first frame of the film is never empty */tl.fromTo(g,{opacity:z0?1:0,y:z0?0:120},{opacity:1,y:0,duration:.3,ease:'back.out(1.6)',immediateRender:true},t+i*.09).fromTo(x.querySelector('em'),{opacity:z0?1:0},{opacity:1,duration:.12,immediateRender:true},t+i*.09+.1);
     tl.fromTo(v,{opacity:0,scale:1.8},{opacity:has?1:0,scale:1,duration:.2,ease:'back.out(2)',immediateRender:true},o.five[i]);
     if(f!=='fN'&&has)tl.set(x.querySelectorAll('.face'),{opacity:0},o.five[i]).set(x.querySelector('.'+f),{opacity:1},o.five[i]);
     if(f==='fH')for(let k=0;k<3;k++)tl.to(g,{y:-22,duration:.15,ease:'power2.out'},o.five[i]+.05+k*.3).to(g,{y:0,duration:.15,ease:'power2.in'},o.five[i]+.2+k*.3);
