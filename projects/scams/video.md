@@ -197,9 +197,9 @@ SAM: [clear] They may know your name, your address, even your passport number. T
 SAM: [firm] Remember this sentence. GOV.UK says, the Home Office will never contact you to ask for money or personal details. Never.
   > bg westminster tower bigben
   > @0 top t REMEMBER THIS
-  > @Home mid n THE HOME OFFICE WILL NEVER
-  > @money mid s ASK FOR MONEY
-  > @personal mid s ASK FOR PERSONAL DETAILS
+  > @Home mid n THE HOME OFFICE
+  > @money mid s NEVER ASKS FOR MONEY
+  > @personal mid s NEVER ASKS FOR DETAILS
   > @Never/1 sfx pop .3
   > @details clear mid
   > @details word NEVER
