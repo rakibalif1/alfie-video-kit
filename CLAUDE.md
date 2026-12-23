@@ -46,3 +46,8 @@ Characters, voices, music, laughs, effects, cards, captions, 110+ credited photo
 
 ## Lead with what viewers do NOT know (owner, Dec 22 2026)
 Every video must put the highest-value, least-known information first and give it most of the time (for example the highest-paid jobs, the real ceiling, a hopeful target). Things everyone already knows get one quick list. Do the research properly: official data, real adverts, job portals, and check any viral list the owner sends, item by item. Never remake a video that is already out there.
+
+## OWNER RULE (Dec 23 2026): TOPICS COME FROM WHAT PEOPLE SEARCH
+- Before every new topic: (1) read the channel's video list and the topic queue so nothing is repeated; (2) run `tools/demand_scan.py` on several searches; (3) pick topics people search for every day, or a rule change with a near deadline, where similar videos already get strong views; (4) write the evidence (views, questions) in the project's demand.md.
+- The SCRIPT and the INFORMATION carry the video. It must be worth watching even with average pictures: a strong true hook, facts most people do not know, clear steps the viewer can use today, no filler. If the script would not hold someone as audio only, rewrite it before making pictures.
+- Titles, tags and hashtags must match the topic. Never use unrelated trending hashtags.
