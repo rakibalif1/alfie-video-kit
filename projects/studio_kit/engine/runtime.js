@@ -70,7 +70,7 @@ X.ev.filter(o=>o.k==='act').forEach(o=>{busy[o.p].push([o.t,o.t+(LEN[o.w]||1)]);
 const free=(p,t,d)=>!busy[p].some(([a,b])=>t<b+.1&&t+d>a-.1),go=(p,w,t)=>{if(t+LEN[w]<D&&free(p,t,LEN[w])){busy[p].push([t,t+LEN[w]]);ACT[w](p,t)}};
 X.lines.forEach((l,i)=>{const s=l.who==='A'?'#pA':'#pS',o=s==='#pA'?'#pS':'#pA';face(s,F[l.em]||'N',Math.max(0,l.a-.05));face(o,l.em==='firm'?'S':i%3===1?'C':'N',Math.max(0,l.a));
   const g=['point','nod','wave','shrug','nod'];for(let t=l.a+.25,k=i;t<l.b-.8;t+=2.1,k++){go(s,s==='#pS'&&k%2===0?'bounce':g[k%5],t);if(k%2)go(o,'nod',t+.9)}
-  if(l.b-l.a>4)face(o,l.em==='firm'?'T':'H',l.a+(l.b-l.a)*.6);if(l.joke){face(s,'H',l.b);face(o,'H',l.b-.1);go(o,'bounce',l.b);go(s,'nod',l.b+.15)}});
+  if(l.b-l.a>4)face(o,l.em==='firm'?'T':/clear|honest|worried/.test(l.em)?'C':'H',l.a+(l.b-l.a)*.6);if(l.joke){face(s,'H',l.b);face(o,'H',l.b-.1);go(o,'bounce',l.b);go(s,'nod',l.b+.15)}});
 X.ev.filter(o=>o.k==='face').forEach(o=>face(o.p,o.f,o.t+.02));
 // ---- captions
 X.caps.forEach((c,i)=>{const n=X.caps[i+1],t0=Math.max(0,c[0][0]-.06),t1=Math.min(n?n[0][0]-.07:D,c[c.length-1][1]+.35);tl.set('#c'+i,{opacity:1},t0);if(t1<D-.05)tl.set('#c'+i,{opacity:0},t1);tl.fromTo('#c'+i+' .pill',{scale:.92,y:8},{scale:1,y:0,duration:.12,ease:'back.out(2)',immediateRender:false},t0);c.forEach(([a,b],j)=>{const e=c[j+1]?c[j+1][0]:b+.1;tl.set('#w'+i+'_'+j,{color:'#F2A541'},a).set('#w'+i+'_'+j,{color:'#F4EDE1'},e)})});
