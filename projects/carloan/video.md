@@ -5,6 +5,7 @@
 
 ## s1 mood=tense
 SAM: [firm] Five Alfies. One £20,000 car. Five ways to pay. In 18 months, all five leave the UK. One goes home with £11,000. Two get a bill.
+  > @£20,000 bg hatch_uk
   > @0 bg dealer2
   > @Five/2 bg newcars
   > @months bg takeoff
@@ -24,10 +25,11 @@ ALFIE: [alarmed] Wait. Which one am I?
   > @0 word WHICH ONE?
   > @one act S jump
 SAM: [excited] Let us find out. Cash, bank loan, HP, PCP and lease. Four rounds. And the winner of round two is in big trouble in round three.
+  > @HP bg contract
   > @0 bg terraces_air
   > @Four bg clock_wall
   > @trouble bg hourglass
-  > @0 five CASH@Cash | LOAN | HP | PCP | LEASE
+  > @0 five CASH=1@Cash | LOAN=2@bank | HP=3@HP | PCP=4@PCP | LEASE=5@lease
   > @Four clear mid
   > @Four word 4 ROUNDS
   > @winner clear mid
@@ -95,7 +97,7 @@ SAM: [clear] And Lease Alfie pays about £220 a month. But it is only renting. T
   > @renting mid n IT IS RENTING
   > @never low r NEVER HIS CAR
 ALFIE: [excited] £220? I want that one!
-  > bg phone_feed
+  > bg dealer
   > @0 price £220 | THE CHEAPEST MONTH!
   > @want act S jump
 
@@ -109,13 +111,15 @@ SAM: [firm] That is round one. The monthly price. Lease wins. And this is where 
   > @adverts clear mid top
   > @adverts tape ADVERTS STOP HERE
 SAM: [excited] Round two. Three years later, how much did each Alfie really spend? First, a secret. The AA says a new car loses about 60 percent in three years. So our car is now worth £8,000.
+  > @secret bg bluedoor
+  > @secret mid n A SECRET
   > @0 bg calendar_wall
   > @spend bg coins
   > @new bg newcars
   > @worth bg lot1
   > @0 top s ROUND 2: THE REAL COST
   > @Three word 3 YEARS LATER
-  > @secret clear mid
+  > @spend clear mid
   > @60 clear top
   > @60 bars NEW:20000 | AFTER 3 YEARS:8000
   > @worth top r £12,000 GONE
@@ -130,6 +134,9 @@ SAM: [calm] Yes. But slowly. And with insurance. [JOKE]
   > @0 gag pumpkin
   > @insurance tape WITH INSURANCE
 SAM: [clear] So count what they paid, minus what the car is worth. Cash Alfie lost £12,000. Loan and HP, about £14,000. PCP, almost £15,000. And lease? Less than £10,000.
+  > @Loan bg signing
+  > @£14,000 bg office
+  > @£15,000 bg debtword
   > @0 bg scr_total
   > @Cash bg oxford2
   > @PCP bg westminster
@@ -142,15 +149,16 @@ ALFIE: [proud] Lease wins again! Lease Alfie is a genius!
   > @0 word GENIUS!
   > @wins act S spin
 SAM: [honest] For a brand new car, kept for the full three years, a lease can be the cheapest. But he has no car at the end. And there is a limit on the miles.
-  > @0 bg learner_ford
+  > @0 bg dashboard
   > @three bg scr_cal36
-  > @no bg lplate_car
+  > @no bg tow3
   > @limit bg odometer
   > @0 top t NEW CAR + FULL 3 YEARS
   > @cheapest mid s LEASE CAN WIN
   > @no clear mid
   > @no list NO CAR AT THE END | A LIMIT ON THE MILES
 SAM: [clear] And why does PCP cost more than HP, at the same 7 percent? You pay the car back slowly. So you pay interest for longer on more money.
+  > @7 bg calculator
   > @0 bg bank2
   > @slowly bg hourglass
   > @interest bg piggybank
@@ -191,6 +199,9 @@ SAM: [clear] Loan Alfie sells it too. He pays back the bank, and keeps about £1
   > @£1,500 clear low
   > @£1,500 price £1,543 | HE KEEPS THIS | t
 SAM: [clear] HP Alfie must ask first, because the car is not his. He asks for a settlement figure, pays it, and keeps about the same. Or he uses the half rule. He has paid half, so he can hand back the car, and usually owe nothing.
+  > @because low r NOT HIS YET
+  > @because bg wheel_jag
+  > @settlement clear low
   > @0 bg scr_letter2
   > @settlement bg contract
   > @half bg scr_letter
@@ -231,6 +242,7 @@ ALFIE: [alarmed] But he was the genius!
   > @0 word THE GENIUS?!
   > @0 act S jump
 SAM: [calm] Even Iron Man has a bad day, Alfie. [JOKE]
+  > @bad bg teamcheer
   > bg server
   > @0 tape IRON MAN HAS BAD DAYS TOO
   > @0 gag star
@@ -263,8 +275,12 @@ SAM: [clear] A bank loan can be hard at first. HP can be easier, because the len
   > @HP clear top
   > @HP top t HP: CAN BE EASIER
   > @soft word SOFT SEARCH
-  > @not low t DOES NOT HURT YOUR SCORE
+  > @not clear top
+  > @not top t DOES NOT HURT YOUR SCORE
 SAM: [excited] Here is a trick most newcomers miss. Are you from India, Pakistan, Bangladesh, Nigeria, or another Commonwealth country? If you live here on a visa, you can usually register to vote. And that can help your credit file.
+  > @live low n LIVING HERE ON A VISA?
+  > @visa bg visa
+  > @register clear low
   > @0 bg crowd
   > @India bg flag_in
   > @Pakistan bg flag_pk
@@ -285,6 +301,7 @@ ALFIE: [hopeful] Can King Charles lend me £20,000?
   > @£20,000 price £20,000 | PLEASE?
   > @King gag crown
 SAM: [calm] His face is already on the money, Alfie. He has done enough. [JOKE]
+  > @He bg treasury
   > bg coins
   > @0 tape HE HAS DONE ENOUGH
   > @0 gag crown
@@ -310,6 +327,7 @@ SAM: [excited] Now, the secret. There is a sixth Alfie. You will never see him i
   > @used clear mid
   > @£5,000 price £5,000 | USED CAR, NO LOAN
 SAM: [honest] Say it loses half its value in three years. That is £2,500. Not £14,000. He needs some money for repairs. But he can sell it any day, and go.
+  > @£14,000 bg newcars
   > @0 bg calculator
   > @£2,500 bg coins
   > @repairs bg piggybank
@@ -326,21 +344,26 @@ ALFIE: [sceptical] But James Bond does not drive an old car.
   > @old low r AN OLD CAR...
   > @Bond gag car
 SAM: [calm] James Bond does not pay for his own car, Alfie. [JOKE]
+  > @own bg sportscar
   > bg tunnelcar
   > @0 tape SOMEBODY ELSE PAYS
-  > @0 gag car
+  > @0 low n NOT JAMES BOND
 SAM: [firm] But before you pay, do two checks. One. Look at the MOT history. It is free, on GOV.UK. Two. Get a car history check, for up to £20. It shows if the seller still owes money on the car.
   > @0 bg phone_laptop
   > @MOT bg mot
   > @GOV.UK bg laptop
-  > @history/2 bg scr_check
+  > @history/2 bg odometer
   > @seller bg dealer2
   > @0 top r 2 CHECKS BEFORE YOU PAY
-  > @One steps2 MOT HISTORY: FREE@MOT | CAR HISTORY CHECK: £20@£20 | IS MONEY STILL OWED?@owes
+  > @One steps2 MOT HISTORY: FREE@MOT | CAR HISTORY CHECK: £20@£20
+  > @owes low r IS MONEY STILL OWED?
   > @0 act A point
 
 ## s7 mood=warm
 SAM: [clear] So, which Alfie are you? Not sure you will stay? A used car, in cash. Staying, with good credit? A bank loan. Bank says no? HP. A brand new car, for the full contract? Lease. And PCP, only if you are ready for the last bill.
+  > @cash bg coinstack
+  > @Staying bg bank
+  > @ready bg piggybank
   > @0 bg campus2
   > @used bg hatch_uk
   > @bank bg bank2
@@ -348,14 +371,15 @@ SAM: [clear] So, which Alfie are you? Not sure you will stay? A used car, in cas
   > @new bg dashboard
   > @PCP bg scr_letter
   > @0 top s WHICH ALFIE ARE YOU?
-  > @Not list NOT SURE = USED, CASH | GOOD CREDIT = BANK LOAN | BANK SAYS NO = HP | NEW CAR = LEASE | READY TO PAY = PCP
+  > @Not clear top
+  > @Not list NOT SURE = USED, CASH@Not | GOOD CREDIT = BANK LOAN@credit | BANK SAYS NO = HP@says | NEW CAR = LEASE@brand | BIG LAST BILL = PCP@PCP
 SAM: [firm] And before you sign anything, ask three questions. What is the total? Who owns the car? And what do I pay, if I leave early?
   > @0 bg contract
   > @total bg scr_total
   > @owns bg keyhand
   > @leave bg suitcasefeet
   > @0 top r ASK BEFORE YOU SIGN
-  > @total steps2 WHAT IS THE TOTAL?@total | WHO OWNS THE CAR?@owns | WHAT IF I LEAVE EARLY?@leave
+  > @total steps2 WHAT IS THE TOTAL?@total | WHO OWNS THE CAR?@owns | WHAT IF I LEAVE EARLY?@And/2
 ALFIE: [proud] I am Alfie number six! Used car, no loan, and I can go home happy!
   > bg road_fork suitcases
   > @0 word NUMBER 6!
@@ -371,6 +395,8 @@ SAM: [warm] Good choice, Alfie. And now you can choose too.
   > @choose tape NOW YOU CHOOSE
   > @0 act A jump
 SAM: [warm] Subscribe for more UK newcomer guides. This is general information, not financial advice. Our numbers are examples. Always read your own contract, and check GOV.UK.
+  > @own bg signing
+  > @check bg laptop
   > bg lbus oxford2 redbus london_night
   > @0 word SUBSCRIBE
   > @0 low s FOR MORE UK NEWCOMER GUIDES

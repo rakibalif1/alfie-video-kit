@@ -308,7 +308,7 @@ SAM: [clear] The schemes have a free service. If you both agree to use it, it de
   > @tenants top n TENANTS GOT SOME OR ALL
   > @95% word 95%
   > @95% low n OF DECIDED CASES, 2025/26
-  > @95% money
+  > @tenants money
 ALFIE: [curious] My mum paid my deposit. So the rule is not for me?
   > @0 bg scr_mum
   > @rule bg puzzled
@@ -332,7 +332,7 @@ SAM: [firm] False! In these homes, contracts with an end date are gone. You can 
   > @writing bg scr_notice
   > @share bg flatmates
   > @end/2 bg emptyroom
-  > @talk bg boystudy
+  > @talk bg livingroom
   > @0 word FALSE!
   > @contracts clear mid
   > @contracts mid n NO END DATE NOW
