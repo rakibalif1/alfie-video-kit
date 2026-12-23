@@ -107,7 +107,7 @@ SAM: [firm] That is round one. The monthly price. Lease wins. And this is where 
   > @monthly bg calculator
   > @adverts bg highst
   > @0 top s ROUND 1: THE MONTHLY PRICE
-  > @monthly five CASH=£0 | LOAN=£554 | HP=£554 | PCP=£353 | LEASE=+£220@Lease
+  > @monthly five CASH=£0 | LOAN=£554 | HP=£554 | PCP=£353 | LEASE=*£220@Lease
   > @adverts clear mid top
   > @adverts tape ADVERTS STOP HERE
 SAM: [excited] Round two. Three years later, how much did each Alfie really spend? First, a secret. The AA says a new car loses about 60 percent in three years. So our car is now worth £8,000.
@@ -143,7 +143,7 @@ SAM: [clear] So count what they paid, minus what the car is worth. Cash Alfie lo
   > @lease bg tower
   > @0 top n PAID - CAR VALUE = COST
   > @count clear mid
-  > @Cash five CASH=£12,000@£12,000 | LOAN=£13,945@£14,000 | HP=£13,945@£14,000 | PCP=£14,709@£15,000 | LEASE=+£9,700@£10,000
+  > @Cash five CASH=£12,000@£12,000 | LOAN=£13,945@£14,000 | HP=£13,945@£14,000 | PCP=£14,709@£15,000 | LEASE=*£9,700@£10,000
 ALFIE: [proud] Lease wins again! Lease Alfie is a genius!
   > bg sportscar
   > @0 word GENIUS!
