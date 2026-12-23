@@ -1,0 +1,7 @@
+// drawn screens for the universities video. node screens_uni.js
+const {chromium}=require('playwright');const O=__dirname+'/photos/';
+const card=(t,rows,c)=>`<body style="margin:0;font-family:Arial,Helvetica,sans-serif"><div style="background:#dfe6ef;width:1280px;height:720px;padding-top:318px;box-sizing:border-box"><div style="width:600px;margin:auto;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 40px #0004"><div style="background:${c};color:#fff;font-size:31px;font-weight:700;padding:14px 28px">${t}</div>${rows.map(r=>`<div style="display:flex;justify-content:space-between;font-size:27px;padding:16px 28px;border-top:2px solid #e4e8ee;color:#14213d"><span>${r[0]}</span><b style="color:${r[2]||'#14213d'}">${r[1]}</b></div>`).join('')}</div></div>`;
+const S={scr_course:card('Compare courses',[['My course','Computing'],['Pay after the course','Check ✓','#2a9d8f'],['Student views','Check ✓','#2a9d8f']],'#3a6ea5'),
+scr_sponsor:card('Student sponsor list',[['My university','On the list ✓','#2a9d8f'],['List updated','Daily'],['Cost to check','£0']],'#14213d'),
+scr_feepay:card('Fee against pay',[['Full course fee','£ ?'],['Living costs','£ ?'],['Middle pay after','£ ?','#2a9d8f']],'#d1495b')};
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});for(const k in S){await p.setContent(S[k]);await p.screenshot({path:O+k+'.jpg',type:'jpeg',quality:86})}await b.close()})()

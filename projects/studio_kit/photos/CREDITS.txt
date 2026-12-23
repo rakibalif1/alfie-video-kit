@@ -316,3 +316,7 @@ teamcheer | business-team_BXVO5YWHDY.jpg | CC0 | stocksnap.io | stocksnap.io
 typing2 | negative-space-laptop-office-type.jpg | CC0 | negativespace.co | negativespace.co
 officeworker | woman-working_HIOJW30YKD.jpg | CC0 | stocksnap.io | stocksnap.io
 fireworks2 | negative-space-fireworks-finale.jpg | CC0 | negativespace.co | negativespace.co
+stgeorge | File:St Georges's Hospital.jpg | CC BY-SA 4.0 | Hjamesberglen | commons.wikimedia.org
+scr_course | drawn by studio_kit | own work
+scr_sponsor | drawn by studio_kit | own work
+scr_feepay | drawn by studio_kit | own work
