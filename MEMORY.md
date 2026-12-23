@@ -326,11 +326,12 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Lessons: Sam swallows "hundred" in numbers like 638 and 282 (say "more than £600", show the exact figure); use `@word bg` for lists of countries; look at page sheets before rendering (saved a re-render). YouTube blocks upload dates, channel sizes and comments from the cloud.
 
 ## TOPIC QUEUE (owner approved Dec 23 2026, make in this order)
-1. Scams that target international students in the UK (STARTED Dec 23, projects/scams).
+1. Scams that target international students in the UK (DONE Dec 23, projects/scams).
 2. Finding student housing without losing your deposit.
 3. UK universities ranked for international students (official data only, no insults to named universities).
 
-## SCAMS VIDEO (Dec 23 2026)
+## SCAMS VIDEO DONE (Dec 23 2026)
+- Full pack sent; owner uploads. Voice, laughs and motion not heard or watched by Claude. Text pack saved in projects/scams/pack.
 - "£72,000 Gone! 7 UK Student Scams (2026)", 5:25, studio kit with the 3D photo camera, 5 jokes. Code, facts and research in projects/scams; 19 drawn phone/bank/chat screens added to the kit (projects/studio_kit/screens_scams.js draws them).
 - LESSON: check.py passed 12/12 on a film whose picture froze 42 s before the end (a killed mix left a half-written clip that was reused). mix.py now writes clips safely and stops if picture and sound lengths differ. ALWAYS look at the film sheet up to the last second.
 - LESSON: read every card on its own. "ASK FOR MONEY" next to the Home Office line said the opposite of the voice; write "NEVER ASKS FOR MONEY".
