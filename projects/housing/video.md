@@ -116,7 +116,7 @@ SAM: [clear] Number four. The price war. The advert says £800 a month. Then the
   > @0 bg street
   > @advert bg scr_adv
   > @agent bg scr_bid
-  > @offered bg womanphone
+  > @offered bg phone_feed
   > @0 rank 4 | THE PRICE WAR
   > @agent clear mid low
   > @£900 price £900 | "CAN YOU OFFER MORE?" | r
@@ -124,7 +124,7 @@ SAM: [firm] Not allowed. The advert must show one price. They cannot ask for mor
   > @0 bg highst
   > @ask bg phone_app
   > @accept bg typing
-  > @council bg stamp
+  > @council bg clipboard
   > @0 word NOT ALLOWED
   > @advert clear mid
   > @advert top t ONE PRICE ONLY
@@ -139,7 +139,6 @@ SAM: [clear] Number three. The cleaning trick. You move out. Then they take mone
   > @take bg scr_keep
   > @cleaning/2 bg sinkwin
   > @paint bg oldpaint
-  > @carpet bg catcarpet
   > @0 rank 3 | THE CLEANING TRICK
   > @cleaning/2 nolist CLEANING@cleaning/2 | OLD PAINT@paint | TIRED CARPET@carpet
 SAM: [honest] Cleaning is the biggest reason for deposit fights. If you left it dirty, they can charge you. But faded paint, or a flat carpet? That is usually normal wear.
@@ -147,7 +146,7 @@ SAM: [honest] Cleaning is the biggest reason for deposit fights. If you left it 
   > @dirty bg dirtypan
   > @charge bg ovenin
   > @faded bg scr_paint
-  > @flat bg shoesfloor
+  > @flat bg catcarpet
   > @usually bg emptychair
   > @0 top n THE BIGGEST FIGHT
   > @biggest word CLEANING
@@ -196,7 +195,7 @@ SAM: [clear] No rent before you both sign. After you sign, one month's rent is t
   > @After bg door62
   > @one bg bankcards
   > @before bg keyhand
-  > @took bg womanphone
+  > @took bg coinstack
   > @council bg folders
   > @0 mid t BEFORE YOU SIGN: £0 RENT
   > @After clear mid
@@ -231,7 +230,7 @@ SAM: [clear] They must protect it in an approved scheme. And tell you which one.
   > @thirty bg scr_30
   > @three bg scr_three
   > @protect top t MUST BE PROTECTED
-  > @thirty word 30 DAYS
+  > @thirty top t WITHIN 30 DAYS
   > @three clear mid top
   > @three top n ONLY 3 SCHEMES
 SAM: [firm] No protection? You can go to the county court. The judge can order them to give your deposit back. And pay you up to three times more.
@@ -325,7 +324,7 @@ SAM: [clear] It is still protected. It does not matter who paid. Next myth. I si
   > @Next top n NEXT MYTH
   > @signed mid s "I SIGNED FOR 12 MONTHS"
   > @must clear mid
-  > @must low r "SO I MUST STAY"
+  > @must top r "SO I MUST STAY"
 SAM: [firm] False! In these homes, contracts with an end date are gone. You can leave with two months' notice, in writing. But if you share one contract, one person's notice can usually end it for everyone. So talk first.
   > @0 bg terrace3
   > @contracts bg contract
@@ -405,7 +404,7 @@ ALFIE: [excited] I feel like Superman! I am leaving this flat with all my money!
 SAM: [calm] Superman always leaves his clothes behind, Alfie. Please take yours. [JOKE]
   > @0 bg gradsunset
   > @clothes bg messybed
-  > @Please bg washer
+  > @Please bg suitcases
   > @0 top s ONE MORE THING
   > @Superman gag star
   > @clothes tape TAKE YOUR CLOTHES
