@@ -1,7 +1,7 @@
 # title: Top 10 UK Universities by REAL Pay (Oxford Is Not #1)
 # ticker: OXFORD IS NOT NUMBER 1  ·  REAL GOVERNMENT PAY DATA  ·  TOP 10 + HIDDEN GEMS  ·  WHAT INTERNATIONAL STUDENTS EARN
 # short: Oxford is NOT number 1
-# chapters: Oxford is not number 1 | How we rank them | Numbers 10 to 6 | The top 5 | Hidden gems + the course secret | International student pay | 3 checks before you pay
+# chapters: Oxford is not number 1 | How we rank them | Numbers 10 to 6 | Numbers 5 and 4 | The top 3 | Hidden gems + the course secret | International student pay | 3 checks before you pay
 
 ## s1 mood=tense
 SAM: [firm] Which UK university makes its graduates the most money? It is not Oxford. It is not Cambridge.
@@ -94,7 +94,7 @@ SAM: [calm] Spider-Man is not a spider, Alfie. Nobody complains. [JOKE]
   > @spider gag web
   > @Nobody tape STILL A GREAT NAME
 SAM: [excited] Number seven is the one people forget. Bath. £49,000. A small, beautiful city. And it beats Warwick, King's, and Edinburgh.
-  > bg bath2 bath1 edinburgh
+  > bg bath2 edinburgh
   > @Number rank 7 | BATH
   > @£49,000 price £49,000 | THE ONE PEOPLE FORGET
   > @beats clear mid low
@@ -131,6 +131,7 @@ SAM: [calm] Not on the list, Alfie. They pay in gold coins. [JOKE]
   > @0 top r NO TAX RECORDS
   > @gold tape PAID IN GOLD COINS
   > @gold gag star
+## s5 mood=suspense
 SAM: [clear] Number three. Cambridge. It beats Oxford by only £200 a year.
   > bg camb1 camb2
   > @Number rank 3 | CAMBRIDGE
@@ -147,7 +148,7 @@ SAM: [excited] Number two. Imperial College London. About £57,000. Science, eng
   > @Science clear mid low
   > @Science list SCIENCE | ENGINEERING | MEDICINE | BUSINESS
 SAM: [firm] And number one. The London School of Economics. Nearly £60,000. Just five years after a degree.
-  > bg lse1 lse2 lse3
+  > bg lse1 lse2
   > @0 sfx riser .5
   > @one rank 1 | LSE, LONDON
   > @£60,000 price £59,700 | NUMBER 1 FOR PAY
@@ -162,7 +163,7 @@ SAM: [calm] Elon Musk is very worried, Alfie. [JOKE]
   > @0 top s ELON MUSK
   > @worried tape VERY WORRIED
 
-## s5 mood=steady
+## s6 mood=steady
 SAM: [kind] Those places are hard to get into. So here are the hidden gems. Loughborough. Nearly £44,000. That is more than Edinburgh, and more than Manchester.
   > bg gradsunset lboro2 lboro1 manc1
   > @0 top r VERY HARD TO GET IN
@@ -178,10 +179,10 @@ ALFIE: [excited] It is famous for sport! I can run like Usain Bolt!
   > @0 top n FAMOUS FOR SPORT
   > @Usain word USAIN BOLT!
   > @run act S run
-SAM: [calm] You took the lift to the first floor, Alfie. [JOKE]
-  > bg corridor
-  > @0 top s ONE FLOOR UP
-  > @lift tape HE TOOK THE LIFT
+SAM: [calm] Alfie. You take the bus for one stop. [JOKE]
+  > bg lbus
+  > @0 top s ALFIE'S TRAINING
+  > @bus tape THE BUS. FOR ONE STOP.
 SAM: [clear] Aston, in Birmingham, and Surrey, near London. Both just over £40,000. Both beat Manchester, Leeds and Glasgow.
   > bg aston2 surrey1 aston1
   > @Aston list ASTON=£40,300 | SURREY=£40,100
@@ -204,17 +205,8 @@ SAM: [excited] But here is the real secret. The course can beat the university. 
   > @£59,000 price £58,600 | COMPUTING, ASTON | t
   > @Oxford clear mid low top
   > @Oxford bars ASTON COMPUTING:58600 | OXFORD, ALL COURSES:52100
-ALFIE: [excited] I will study computing, and build a suit like Iron Man!
-  > bg server
-  > @0 top n ALFIE'S PLAN
-  > @Iron word IRON MAN
-  > @Iron gag power
-SAM: [calm] Alfie. You type with one finger. [JOKE]
-  > bg laptop
-  > @0 top s STEP ONE
-  > @one tape USE MORE FINGERS
 SAM: [firm] And the same course can pay very differently. Business. At Bath, about £64,000. At some other places, less than £25,000. So never ask, which university? Ask, which course, at which university?
-  > bg lecture bath1 classroom highst campus2
+  > bg lecture bath2 classroom highst campus2
   > @0 top n SAME COURSE: BUSINESS
   > @£64,000 list BATH=£64,400 | SOME OTHERS=UNDER £25,000
   > @never clear mid top
@@ -224,7 +216,7 @@ SAM: [firm] And the same course can pay very differently. Business. At Bath, abo
   > @course/2 top t ASK THIS
   > @course/2 mid t WHICH COURSE, WHERE?
 
-## s6 mood=suspense
+## s7 mood=suspense
 SAM: [clear] Now, international students. These are students from outside Europe, mostly with a master's degree, who stayed and worked here. One year later, the middle pay is £28,500.
   > bg arrivals_t3 airport students_hull office_night
   > @0 top s INTERNATIONAL STUDENTS
@@ -258,7 +250,7 @@ SAM: [honest] But be honest about this. Only about one in seven were still count
   > @Many clear mid low
   > @Many mid n MANY LEFT THE UK
 SAM: [excited] So which courses pay best? Maths, more than £70,000. An MBA, about £62,000. Economics, £57,000. Computing, £56,000. That is your target.
-  > bg scr_maths stage lse3 codelaptop
+  > bg scr_maths stage office_night codelaptop
   > @0 top s BEST PAID AFTER 5 YEARS
   > @Maths list MATHS=£73,600 | MBA=£61,900 | ECONOMICS=£57,100 | COMPUTING=£56,000
   > @target clear mid
@@ -282,7 +274,7 @@ SAM: [firm] And if you apply for a Graduate visa from the first of January 2027,
   > @plan clear mid low top
   > @plan mid t PLAN YOUR JOB EARLY
 
-## s7 mood=warm
+## s8 mood=warm
 ALFIE: [excited] I chose my university already. The photo looked beautiful!
   > bg beach
   > @0 top n ALFIE'S RESEARCH
@@ -300,11 +292,10 @@ SAM: [clear] Discover Uni is for bachelor's courses. For a master's, email the u
   > @0 top n DISCOVER UNI = BACHELOR'S
   > @master's top s MASTER'S? SEND THIS EMAIL
   > @What mid t WHAT JOBS DID STUDENTS GET?
-ALFIE: [excited] So not the biggest name. The best course, for me!
+ALFIE: [excited] So I need the best course, not the biggest name!
   > bg oxf_shel
-  > @0 mid r NOT THE BIGGEST NAME
-  > @best clear mid
   > @best word BEST COURSE
+  > @biggest low r NOT THE BIGGEST NAME
   > @best act S jump
 SAM: [warm] Exactly. And the middle is not your limit. After five years, one in four of those MBA graduates earned more than £110,000. Somebody has to be that one. Why not you?
   > bg gradcaps office_night fireworks sunset

@@ -229,3 +229,9 @@ scr_photos | drawn by studio_kit | own work
 scr_photos2 | drawn by studio_kit | own work
 scr_three | drawn by studio_kit | own work
 scr_upfront | drawn by studio_kit | own work
+lse1 | File:Centre Building, LSE from LSE Square.jpg | CC BY-SA 4.0 | Shadowssettle | commons.wikimedia.org
+lse2 | File:LSE main entrance.jpg | CC BY-SA 3.0 | Umezo KAMATA | commons.wikimedia.org
+bath2 | File:The Library, University of Bath - geograph.org.uk - 795438.jpg | CC BY-SA 2.0 | Philip Pankhurst | commons.wikimedia.org
+kcl1 | File:King's College London Bush House Building 3.jpg | CC BY-SA 4.0 | Fil Brit | commons.wikimedia.org
+durham1 | File:Durham - Castle - 02.jpg | GFDL | Benjamin Smith | commons.wikimedia.org
+bristol1 | File:Bristol University from Cabot Tower.jpg | Public domain | Adrian Pingstone | commons.wikimedia.org
