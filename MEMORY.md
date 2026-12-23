@@ -355,3 +355,12 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Kit additions: 25 real campus photos + 7 CC0 photos with depth maps, drawn screens scr_course / scr_sponsor / scr_feepay (screens_uni.js), `gag coin`. pack.py now also credits GFDL photos (it skipped them before).
 - PHOTO METHOD THAT WORKS when Commons search is busy: take file names from the place's Wikipedia page, then photo_add.py (slow, honours the site's waiting time). cc0.py for general subjects.
 - Lessons: deleting a script line renumbers the voice cache, so every later line is re-recorded (cut lines BEFORE voicing); time photos with `@word bg` when a place or a low number is named, so no real place sits behind someone else's bad number; use `list X=£n@word` so figures never appear before they are spoken; look for names, dates and foreign text inside photos (one payslip was Elvis Presley's).
+## OWNER RULE (Dec 23 2026): TOPICS COME FROM WHAT PEOPLE SEARCH
+- Before every new topic: (1) read the channel's video list and the topic queue so nothing is repeated; (2) run `tools/demand_scan.py` on several searches; (3) pick topics people search for every day, or a rule change with a near deadline, where similar videos already get strong views; (4) write the evidence (views, questions) in the project's demand.md.
+- The SCRIPT and the INFORMATION carry the video. It must be worth watching even with average pictures: a strong true hook, facts most people do not know, clear steps the viewer can use today, no filler. If the script would not hold someone as audio only, rewrite it before making pictures.
+- Titles, tags and hashtags must match the topic. Never use unrelated trending hashtags.
+
+## CHANNEL STATUS + NEW TOPIC IDEAS (Dec 23 2026)
+- Owner uploaded the eVisa and scams videos on Dec 23. The eVisa video went up with the wrong on-screen address (gov.uk/e-visa; correct is gov.uk/evisa): fix by pinned comment or a blur in YouTube Studio.
+- Posting plan offered: one long video a day at 12:00 UK, one Short a day at 17:00 UK, not two long videos a day.
+- New topics offered, owner has NOT chosen yet (projects/topics/research_2026-12-23.md): 1 settlement 5 or 10 years (rule starts 27 Jan 2027), 2 Life in the UK Test, 3 jobs that still get sponsorship in 2027, 4 real cost of a British passport, 5 credit score from zero.
