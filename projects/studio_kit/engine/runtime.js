@@ -54,7 +54,7 @@ document.querySelectorAll('.fl').forEach((e,i)=>{for(let t=H(i,1)*1.5;t<D;t+=2.6
 tl.fromTo('.tick div',{x:0},{x:-55*D,duration:D,ease:'none'},0);
 // ---- cards
 X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;
-  if(o.ran){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' i').forEach((x,i)=>tl.fromTo(x,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.18,ease:'back.out(2)',immediateRender:false},t+i*.05))}
+  if(o.ran){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' i').forEach((x,i)=>tl.fromTo(x,{opacity:0,scale:1.8,y:-30},{opacity:1,scale:1,y:0,duration:.18,ease:'back.out(2)',immediateRender:true},t+i*.05))}
   else if(o.list){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .lst>div').forEach((x,i)=>tl.fromTo(x,{opacity:0,x:i%2?160:-160},{opacity:1,x:0,duration:.24,ease:'back.out(1.6)',immediateRender:true},o.list[i]))}
   else if(o.bars){tl.set(q,{opacity:1},t);document.querySelectorAll(q+' .bars>div').forEach((x,i)=>{tl.fromTo(x.querySelector('u'),{scaleY:0},{scaleY:1,duration:.5,ease:'back.out(1.4)',immediateRender:true},o.bars[i]);tl.fromTo(x.querySelector('b'),{opacity:0,y:20},{opacity:1,y:0,duration:.25,immediateRender:true},o.bars[i]+.3)})}
   else{const z=t<.03;tl.fromTo(q,{opacity:z?1:0,scale:z?1:1.6,rotation:z?r:r-8},{opacity:1,scale:1,rotation:r,duration:.2,ease:'back.out(2)',immediateRender:z},t);if(o.gag||o.img)tl.to(q,{y:-12,duration:.45,yoyo:true,repeat:Math.max(1,Math.floor((e-t-.3)/.45)-1),ease:'sine.inOut'},t+.25)}

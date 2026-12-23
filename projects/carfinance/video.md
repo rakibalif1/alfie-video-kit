@@ -10,7 +10,7 @@ SAM: [firm] You get a car for £353 a month. 18 months later, your visa ends. Yo
   > @visa bg visa
   > @give bg lot1
   > @ask bg scr_letter
-  > @0 word £3,000 TRAP
+  > @0 top r £3,000 TRAP
   > @£353 price £353 | A MONTH
   > @visa clear mid low
   > @visa tape YOUR VISA ENDS
@@ -86,7 +86,7 @@ SAM: [clear] So a car for £20,000 costs almost £23,000. That is what the month
 
 ## s3 mood=steady
 SAM: [clear] Mistake number seven. You only ask, how much a month? A longer deal looks cheap, but costs more. Ask for the total amount payable. It must be in the contract.
-  > @0 bg dealer
+  > @0 bg dealer2
   > @longer bg scr_cal36
   > @Ask/2 bg scr_total
   > @contract bg contract
@@ -135,7 +135,7 @@ SAM: [excited] Number five. You miss the one penny trick. Pay a small part of th
 ## s4 mood=steady
 SAM: [clear] Now the expensive ones. Number four. You accept the first interest rate. New here? Your credit history is almost empty. So the rate can be higher.
   > @0 bg terraces_air
-  > @accept bg dealer
+  > @accept bg dealer2
   > @New bg arrivals
   > @credit bg scr_score
   > @0 top r THE EXPENSIVE ONES
@@ -247,7 +247,7 @@ SAM: [honest] But half of the total includes that big last bill. In our example,
 SAM: [excited] Wait until month 27, and that bill is zero. So before you sign, ask one question. In which month do I reach half?
   > @0 bg calendar_wall
   > @zero bg sunset
-  > @before bg dealer
+  > @before bg dealer2
   > @month/2 bg scr_half
   > @0 word MONTH 27
   > @zero clear mid
@@ -294,7 +294,7 @@ SAM: [firm] Now the viral claims. Claim one. Leave the car at the airport and fl
   > @sell clear mid gag
   > @sell steps2 THEY SELL THE CAR@sell | YOU OWE THE REST@owe | AND THEIR COSTS@costs
 SAM: [clear] Claim two. Zero percent finance is free money. Sometimes it is good. But the car price, or the last bill, can be higher. So compare the total.
-  > @0 bg dealer
+  > @0 bg dealer2
   > @good bg wheel_jag
   > @price bg scr_total
   > @compare bg scr_apr
