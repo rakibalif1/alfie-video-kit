@@ -172,3 +172,11 @@ road_bridge | File:Union Bridge, Scotland to England. Car on the road deck.jpg |
 arrivals_t3 | File:Arrivals hall, Heathrow Terminal 3 - geograph.org.uk - 5762696.jpg | CC BY-SA 2.0 | Derek Harper | commons.wikimedia.org
 students_hull | File:University of Hull graduates and Blade.jpg | CC BY-SA 4.0 | Kim Dent-Brown | commons.wikimedia.org
 flag_pk | File:Flag of Pakistan (Pantone).png | CC BY-SA 4.0 | We moved to 8.12 | commons.wikimedia.org
+scr_letter | drawn by studio_kit | own work
+scr_letter2 | drawn by studio_kit | own work
+scr_cal36 | drawn by studio_kit | own work
+scr_total | drawn by studio_kit | own work
+scr_apr | drawn by studio_kit | own work
+scr_score | drawn by studio_kit | own work
+scr_card | drawn by studio_kit | own work
+scr_half | drawn by studio_kit | own work

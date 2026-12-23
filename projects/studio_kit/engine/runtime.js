@@ -28,7 +28,28 @@ const flyIn=(q,x0,y0,x1,y1,t,d)=>tl.fromTo(q,{opacity:0,x:x0,y:y0,rotation:-40},
 const dropFall=(q,t,dist)=>tl.fromTo(q,{opacity:0,y:-300},{opacity:1,y:dist||0,duration:.5,ease:'bounce.out',immediateRender:false},t);
 
 // ---- backdrop photos: hard cut + punch zoom + slow drift
-const im=document.querySelectorAll('#bg img');X.bg.forEach((t,i)=>{const e=X.bg[i+1]||D;if(i){tl.set(im[i],{opacity:1},t).set(im[i-1],{opacity:0},t+.01);tl.fromTo('#bg',{scale:1.07},{scale:1,duration:.22,ease:'power3.out',immediateRender:false},t)}tl.fromTo(im[i],{scale:1,x:i%2?14:-14},{scale:1.07,x:i%2?-14:14,duration:e-t+.2,ease:'none',immediateRender:!i},t)});
+const im=document.querySelectorAll('#bg img.ph'),dm=document.querySelectorAll('#bg img.dp');
+X.bg.forEach((t,i)=>{if(!i)return;tl.set(im[i],{opacity:1},t).set(im[i-1],{opacity:0},t+.01);if(!X.rev[i])tl.fromTo('#bg',{scale:1.07},{scale:1,duration:.22,ease:'power3.out',immediateRender:false},t)});
+// 3D photo camera: near things move more than far things (depth maps from depth.py). Every third cut opens from near to far.
+(()=>{const cv=document.getElementById('cam'),gl=cv.getContext('webgl2',{preserveDrawingBuffer:true,antialias:false});if(!gl){cv.remove();return}
+const sh=(k,c)=>{const o=gl.createShader(k);gl.shaderSource(o,c);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o},P=gl.createProgram();
+gl.attachShader(P,sh(gl.VERTEX_SHADER,`#version 300 es
+in vec2 a;out vec2 p;void main(){p=a*.5;gl_Position=vec4(a,0,1);}`));
+gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;in vec2 p;out vec4 c;uniform sampler2D I,Z;uniform vec2 cov,off;uniform float z,flat_,rev;
+vec2 at(float l){return p/(1.09+z*l)-off*(l-.45);}
+vec2 uv(vec2 q){return clamp(vec2(.5+q.x*cov.x,.5-q.y*cov.y),.002,.998);}
+void main(){vec2 q=at(.45);float d=.5;if(flat_<.5){float l=1.,pl=1.,pd=0.;for(int i=0;i<24;i++){l=1.-float(i)/23.;d=textureLod(Z,uv(at(l)),0.).r;if(d>=l)break;pl=l;pd=l-d;}float k=pd/max(pd+d-l,1e-4);l=mix(pl,l,clamp(k,0.,1.));q=at(l);}
+float A=1.;vec3 g=texture(I,uv(q)).rgb;if(rev<1.){float e=1.25-rev*1.5;A=smoothstep(e-.02,e+.05,d+.12*length(p));g+=vec3(.95,.65,.25)*(1.-smoothstep(0.,.13,abs(d+.12*length(p)-e)))*.55;}c=vec4(g*A,A);}`));
+gl.linkProgram(P);gl.useProgram(P);const U=n=>gl.getUniformLocation(P,n),b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(P,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(P,'a'),2,gl.FLOAT,false,0,0);
+gl.uniform1i(U('I'),0);gl.uniform1i(U('Z'),1);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+const T={},tex=(e,k)=>{if(T[k])return T[k];if(!e.complete||!e.naturalWidth)return null;const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,e);}catch(x){return null}gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return T[k]=t};
+const MV=[[.026,0,.02,.12],[-.026,.004,.1,.03],[0,.018,.02,.17],[.024,-.01,.09,.09],[-.02,-.014,.03,.14]];
+const one=(i,t,rev)=>{const a=tex(im[i],'p'+i),flat=X.flat[i],z=flat?a:tex(dm[i],'d'+i);if(!a||!z)return false;const t0=X.bg[i],t1=X.bg[i+1]||D,u=Math.min(1.1,(t-t0)/Math.max(1.6,t1-t0)),m=MV[(i*2+(X.seed||0))%5],w=im[i].naturalWidth/im[i].naturalHeight,v=X.PW/X.PH;
+ gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,a);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,z);
+ gl.uniform2f(U('cov'),w>v?v/w:1,w>v?1:w/v);gl.uniform2f(U('off'),flat?0:m[0]*(1-2*u),flat?0:m[1]*(1-2*u));gl.uniform1f(U('z'),flat?-.06+.05*u:m[2]+(m[3]-m[2])*u);gl.uniform1f(U('flat_'),flat?1:0);gl.uniform1f(U('rev'),rev);gl.drawArrays(gl.TRIANGLES,0,3);return true};
+const draw=()=>{const t=tl.time();let i=0;while(i+1<X.bg.length&&X.bg[i+1]<=t+1e-4)i++;const r=X.rev[i]?(t-X.bg[i])/.42:1;gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);if(r<1)one(i-1,t,1);const ok=one(i,t,Math.min(1,r));cv.style.opacity=ok?1:0};
+const v={x:0};tl.fromTo(v,{x:0},{x:1,duration:D,ease:'none',onUpdate:draw},0);[...im,...dm].forEach(e=>e.complete||e.addEventListener('load',draw));addEventListener('load',draw);draw()})();
 document.querySelectorAll('.fl').forEach((e,i)=>{for(let t=H(i,1)*1.5;t<D;t+=2.6+H(i,3)){tl.fromTo(e,{opacity:0,y:30,rotation:-12},{opacity:.85,y:-80,rotation:12,duration:.9,ease:'sine.out',immediateRender:false},t).to(e,{opacity:0,y:-150,duration:1.1,ease:'sine.in'},t+.9)}});
 tl.fromTo('.tick div',{x:0},{x:-55*D,duration:D,ease:'none'},0);
 // ---- cards

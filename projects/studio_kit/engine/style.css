@@ -1,6 +1,6 @@
 @font-face{font-family:'Anton';src:url(assets/Anton.woff2) format('woff2')}@font-face{font-family:'Archivo Black';font-weight:400 900;src:url(assets/ArchivoBlack.woff2) format('woff2')}
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#14213D}
-#root{position:relative;width:1280px;height:720px;overflow:hidden}#bg{position:absolute;inset:0;overflow:hidden}#bg img{position:absolute;left:-4%;top:-4%;width:108%;height:108%;object-fit:cover}
+#root{position:relative;width:1280px;height:720px;overflow:hidden}#bg{position:absolute;inset:0;overflow:hidden}#bg img{position:absolute;left:-4%;top:-4%;width:108%;height:108%;object-fit:cover}#bg img.dp{opacity:0}#cam{position:absolute;inset:0;width:100%;height:100%}
 .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,33,61,.12),rgba(20,33,61,.24))}
 .fig{opacity:1;z-index:12}.slot{position:absolute;left:310px;width:660px;display:flex;justify-content:center;opacity:0;z-index:20}
 .top{top:58px}.mid{top:158px}.low{top:342px}.sub{top:410px}.rank{z-index:21}.slot.rank{left:318px;top:44px;width:130px}.jobname{left:456px;width:500px;top:62px}.slot.pic{top:392px;z-index:18}  .slot.gag{top:345px;z-index:22}.slot.tp{top:190px}.slot.lt{top:52px;z-index:23}

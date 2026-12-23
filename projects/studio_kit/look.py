@@ -12,7 +12,7 @@ def sheet(fs,step,out,per=36,c=6,w=320):
 t=tempfile.mkdtemp()
 if sys.argv[1]=='page':
     d=sys.argv[2]+('/' if '/' in sys.argv[3] else '/scenes/')+sys.argv[3];VT='shorts/' in d;st=float(sys.argv[4]) if len(sys.argv)>4 else 1.5
-    js=f"""const{{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:{720 if VT else 1280},height:{1280 if VT else 720}}}}});p.on('pageerror',e=>console.log('PAGE ERROR',e.message));await p.goto('file://{d}/index.html');await p.evaluate(()=>document.fonts.ready.then(()=>1));const D=await p.evaluate(()=>window.__timelines.main.duration());let i=0;const s0=Date.now();for(let t=.02;t<D;t+={st}){{await p.evaluate(t=>{{window.__timelines.main.seek(t,false)}},t);await p.screenshot({{path:'{t}/'+String(i++).padStart(4,'0')+'.jpg',type:'jpeg',quality:70}})}}await b.close()}})()"""
+    js=f"""const{{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch({{args:['--allow-file-access-from-files']}});const p=await b.newPage({{viewport:{{width:{720 if VT else 1280},height:{1280 if VT else 720}}}}});p.on('pageerror',e=>console.log('PAGE ERROR',e.message));await p.goto('file://{d}/index.html');await p.evaluate(()=>document.fonts.ready.then(()=>1));const D=await p.evaluate(()=>window.__timelines.main.duration());let i=0;const s0=Date.now();for(let t=.02;t<D;t+={st}){{await p.evaluate(t=>{{window.__timelines.main.seek(t,false)}},t);await p.screenshot({{path:'{t}/'+String(i++).padStart(4,'0')+'.jpg',type:'jpeg',quality:70}})}}await b.close()}})()"""
     subprocess.run(['node','-e',js],check=True);sheet(sorted(glob.glob(t+'/*.jpg')),st,f'{d}/look')
 else:
     st=float(sys.argv[4]) if len(sys.argv)>4 else 4

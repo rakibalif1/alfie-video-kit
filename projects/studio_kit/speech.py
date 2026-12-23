@@ -14,7 +14,7 @@ def money(m):
     s=num(p)+' pound'+('' if p==1 else 's')
     if d and int(d): s+=(' and '+num(int(d))+' pence') if int(d)<10 else ' '+num(int(d))
     return s
-MAP={'GOV.UK':'gov dot you-kay','UK':'you-kay','NHS':'N H S','IT':'I T','CV':'C V','LSE':'L S E','PhD':'P H D','SQL':'sequel','FCA':'F C A','EU':'E U','DVLA':'D V L A','VED':'V E D','2026':'twenty twenty-six','2027':'twenty twenty-seven'}
+MAP={'GOV.UK':'gov dot you-kay','UK':'you-kay','NHS':'N H S','IT':'I T','CV':'C V','LSE':'L S E','PhD':'P H D','SQL':'sequel','FCA':'F C A','EU':'E U','DVLA':'D V L A','VED':'V E D','PCP':'P C P','APR':'A P R','PIN':'pin','2026':'twenty twenty-six','2027':'twenty twenty-seven'}
 def tok(t):
     m=re.match(r'^(\W*?)(£?[\w£.,\'-]*?\w)([.,?!:;]*)$',t)
     if not m: return t
