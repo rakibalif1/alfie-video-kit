@@ -48,7 +48,7 @@ free.
 
 11
 00:00:34,585 --> 00:00:37,672
-Always start from gov.uk/e-visa.
+Always start from gov.uk/evisa.
 
 12
 00:00:37,922 --> 00:00:41,189
@@ -307,7 +307,7 @@ Check your details. Get a share code.
 
 66
 00:03:40,483 --> 00:03:45,696
-Only use links from gov.uk/e-visa.
+Only use links from gov.uk/evisa.
 Setting up is free.
 
 67

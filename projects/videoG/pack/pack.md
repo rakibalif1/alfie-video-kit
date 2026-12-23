@@ -1,6 +1,6 @@
 # TITLE (pick one, best first)
 1. Your UK BRP Has Expired: Set Up Your eVisa in 10 Minutes (2026)
-2. UK eVisa Step by Step: Do This Before You Lose Access (Dec 2026)
+2. UK eVisa Step by Step: 5 Steps and 3 Mistakes (Dec 2026)
 3. BRP Expired? 5 Steps to Prove Your UK Status Online
 
 # DESCRIPTION
@@ -17,7 +17,7 @@ Your plastic BRP card has expired, but your visa has not. Your proof of status i
 3:03 Three mistakes to avoid
 3:34 Quick recap and where to check
 
-Official page: gov.uk/e-visa (only use links from gov.uk/e-visa).
+Official page: gov.uk/evisa (only use links from gov.uk/evisa).
 General information as of December 2026. Not legal advice. Rules change, so check GOV.UK or a regulated adviser for your own case.
 All screens and cards in this video are examples with a fake name (ALEX SAMPLE).
 
@@ -27,7 +27,7 @@ All screens and cards in this video are examples with a fake name (ALEX SAMPLE).
 uk evisa, how to create ukvi account, brp expired, evisa not showing in ukvi account, uk share code, how long does share code last, set up evisa, uk visa proof of status, ukvi account, gov.uk evisa, brp card expired what to do, uk student visa, uk work visa, evisa step by step, view and prove immigration status
 
 # PINNED COMMENT
-Which step slowed you down: the ID check, linking your account, or the share code? Tell me and I will point you to the right official page. Reminder: only use links from gov.uk/e-visa, and never make a second account. Sign in first.
+Which step slowed you down: the ID check, linking your account, or the share code? Tell me and I will point you to the right official page. Reminder: only use links from gov.uk/evisa, and never make a second account. Sign in first.
 
 # CREDITS (photos)
 Photo credits (test clip / video G), from /home/user/videoE/photos/CREDITS.txt

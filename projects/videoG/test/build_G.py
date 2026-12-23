@@ -208,12 +208,12 @@ def what_is():
     bigno(B, "nfree", ox + 150, oy + 340, T("is", after=t_set) - 0.1, bg=YEL, fg=BLK, size=300, rot=-3, init="£0")
     ximg(B, "phone_evisa.png", ox + 1250, oy + 100, 420, 4, t_set - 0.1, "right")
     bransom(B, "FREE", ox + 160, oy + 700, 190, t_free - 0.1)
-    # w10 gov.uk/e-visa  -> browser w/ url reveal
+    # w10 gov.uk/evisa  -> browser w/ url reveal
     ox, oy = O(1, 2); go(B, 1, 2, t_gov - 0.3, 0.55)
     ximg(B, "laptop_gov_c.png", ox + 960, oy + 520, 860, 2, t_gov - 0.1, "right")
     bransom(B, "ALWAYS START HERE", ox + 130, oy + 150, 90, t_gov)
     btag(B, "the official site only", ox + 150, oy + 760, T("slash") - 0.2, rot=-3, size=56, bg=YEL)
-    B.add(f'<div id="urlb" class="url" style="left:{ox+130}px;top:{oy+380}px;font-size:96px;padding:18px 44px"><span id="urlt" style="display:inline-block">gov.uk/e-visa</span></div>')
+    B.add(f'<div id="urlb" class="url" style="left:{ox+130}px;top:{oy+380}px;font-size:96px;padding:18px 44px"><span id="urlt" style="display:inline-block">gov.uk/evisa</span></div>')
     FT("#urlb", {"opacity": 0, "y": 40}, {"opacity": 1, "y": 0}, T("gov") - 0.1, 0.3)
     tw(f'tl.fromTo("#urlt",{{clipPath:"inset(0 100% 0 0)"}},{{clipPath:"inset(0 0% 0 0)",duration:{max(E("visa",after=T("slash"))-T("gov"),0.8):.2f},ease:"none",immediateRender:false}},{T("gov"):.3f});')
     B.render()
