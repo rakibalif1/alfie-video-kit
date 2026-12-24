@@ -388,4 +388,10 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "UK Credit Score From ZERO: Your Bank Never Sees This Number (2026)", 6:42, studio kit, 3 jokes, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/creditscore/facts.md (HSBC country list and score scales change: re-check before reusing).
 - Kit: `tools/vert_fit.py NAME` makes a phone-shaped copy of any drawn screen for Shorts. `price` always adds a pound sign, so write percentages as `mid r 35% ...`; in a `list` the figure goes after `=` (`AT 6.5%=£1,687@£1,700`); a list of 5 covers the top card, so add `clear top`.
 - Do not use the photos `payslip` (Elvis Presley's name) or `keyhand` (car keys) for a normal salary or rent.
-- Queue now: uktest (voice recording).
+
+## LIFE IN THE UK TEST VIDEO DONE (Dec 24 2026), queue 4 of 4: THE APPROVED QUEUE IS EMPTY
+- "Failed 105,707 Times in a Year. Can You Pass? Life in the UK Test 2026", 7:33, a 10-question quiz, studio kit, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/uktest/facts.md (the Home Office is reviewing the test: re-check before reusing).
+- Kit: `node screens_quiz.js QUIZ.json` draws quiz cards over a blurred photo, options appear as they are read; `# floaters: none` in video.md removes the drifting pound signs; the bottom ticker no longer runs out in scenes over 70 s.
+- LESSON: read the ORIGINAL FILE NAME in photos/CREDITS.txt before using a photo. The kit photos `testcentre` and `testcentre2` are DRIVING test centres (small sign on the wall): only for driving videos. It is visible for a few seconds in the passport cost video.
+- The figure 105,707 counts failed TESTS, not people: never write "105,707 people failed".
+- Next: ask the owner for the next topics, after a fresh demand scan.
