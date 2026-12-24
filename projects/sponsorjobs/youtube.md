@@ -20,6 +20,11 @@ TOP 5 JOBS THAT REALLY GOT VISAS (from abroad, year to September 2026)
 4. Business analysts and management consultants 1,725
 5. IT business analysts, architects and data engineers 1,133
 
+GOOD TO KNOW
+- An employer normally pays an extra charge of £1,320 a year (£480 for a small one) to sponsor you. It is £0 if you switch while you still have your Student visa. A Graduate visa does not give this saving.
+- Visa and health charge inside the UK, up to 3 years: £4,048. The employer must pay its own licence, certificate and skills charge, not you.
+- From spring 2027 the going rates for each job are planned to go down and the general minimum may go up. The new figures are not published yet.
+
 YOUR 3 CHECKS
 1. Job code: search GOV.UK for "Skilled Worker visa: eligible occupations"
 2. Pay: https://www.gov.uk/skilled-worker-visa/your-job

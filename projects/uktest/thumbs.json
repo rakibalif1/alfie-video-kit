@@ -1,0 +1,3 @@
+[{"name":"A_105707_failed","photo":"testcentre","dark":0.55,"text":[["105,707",30,10,240,"#D1495B"],["FAILED THIS",30,270,150,"#F2A541",-3]],"pill":["CAN YOU PASS?",44,560,"#2A9D8F","#F4EDE1",76],"figs":[["alif",930,110,1.12,false,"S"]]},
+ {"name":"B_dragon","photo":"scr_flag","dark":0.15,"text":[["WHO IS",30,10,170,"#F4EDE1"],["MISSING?",30,200,220,"#F2A541",-3]],"pill":["£50 TEST QUESTION",40,565,"#D1495B","#F4EDE1",66],"figs":[["alif",940,110,1.12,false,"S"]]},
+ {"name":"C_big_ben","photo":"bigben_night","dark":0.4,"text":[["NOT A CLOCK",30,10,170,"#F2A541"],["NOT A TOWER",30,200,170,"#F4EDE1"]],"pill":["SO WHAT IS BIG BEN?",40,570,"#D1495B","#F4EDE1",58],"figs":[["samf",950,60,1.12,true,"H"]]}]
