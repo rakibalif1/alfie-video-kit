@@ -26,6 +26,8 @@ SAM: [excited] We will see. This is the Life in the UK Test. You need it for per
   > @0 top n LIFE IN THE UK TEST
   > @Ten clear top
   > @Ten word 10 TRAPS
+  > @passport bg passports
+  > @Ten bg notebook
 SAM: [clear] The real pass mark is 75 percent. So here you need eight. Count on your fingers, and write your score in the comments. Be honest.
   > @0 bg clipboard
   > @75 bg homework_laptop
@@ -34,6 +36,7 @@ SAM: [clear] The real pass mark is 75 percent. So here you need eight. Count on 
   > @honest bg candles
   > @0 top n REAL PASS MARK 75%
   > @eight word YOU NEED 8
+  > @comments bg phone_feed
 ## s2 mood=calm
 SAM: [clear] First, the question people search most. What happens if you fail? Good news. A failed test does not cancel your visa. You can try again, as many times as you need. But you pay £50 each time.
   > @0 bg laptop
@@ -123,6 +126,7 @@ SAM: [clear] It is the King. The Archbishop is the top priest, but the King is a
   > @Pope bg stgeorge
   > @Henry top n HENRY VIII
   > @wife mid r THE POPE SAID NO
+  > @church bg canterbury
 SAM: [clear] Question five. When did women get the vote at the same age as men? 1918, 1928, or 1948?
   > bg scr_q5
   > count 3
@@ -134,6 +138,7 @@ SAM: [clear] That is the trap. In 1918, only some women over 30 could vote. Equa
   > @Equal bg crowd
   > @test bg homework_laptop
   > @some list 1918, SOME WOMEN 30+@some | 1928, ALL WOMEN 21+@1928
+  > @Two bg suffrage
 SAM: [clear] Question six. One country is missing from the UK flag. Which one? England, Scotland, or Wales?
   > bg scr_q6
   > count 3
@@ -165,6 +170,7 @@ SAM: [excited] 1810! More than 200 years ago. His name was Dean Mahomet. He came
   > @immigrant bg arrivals
   > @name top n DEAN MAHOMET, 1810
   > @shampoo mid s CURRY + SHAMPOO
+  > @London bg indianfood
 SAM: [clear] Question eight. The biggest lake in the UK. Is it Windermere, Loch Ness, or Lough Neagh?
   > bg scr_q8
   > count 3
@@ -234,6 +240,7 @@ SAM: [honest] Nobody official explains why. The Home Office does not publish whi
   > @secret bg puzzled
   > @0 top n NO OFFICIAL LIST EXISTS
   > @pay mid r DO NOT BUY "REAL QUESTIONS"
+  > @pay bg phonecam
 ## s7 mood=tense
 SAM: [firm] Now, how to lose £50 without one wrong answer. One. The name on your booking does not match your ID, letter by letter. Two. You bring a photo of your passport, and not the real one. Three. You arrive late.
   > @0 bg coins

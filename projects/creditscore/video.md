@@ -20,6 +20,7 @@ SAM: [clear] That score in the app is made for you, not for the bank. The bank l
   > @report mid n THE BANK READS YOUR REPORT
   > @secret clear mid
   > @secret word SECRET SCORE
+  > @report bg folders
 SAM: [excited] So today we do not chase a number. We build the report. From zero, in 12 months, and most of the steps are free. The first one takes five minutes, and many students do not know that they are allowed to do it.
   > @0 bg highst
   > @build bg notebook
@@ -43,8 +44,8 @@ SAM: [clear] First, good news. When you land in the UK, your score is not bad. I
   > @exist top n IT DOES NOT EXIST YET
 SAM: [honest] But an empty page scares a lender. They cannot see if you pay your bills. So you can earn good money, and still get a no.
   > @0 bg emptyroom
-  > @bills bg taxform
-  > @money bg payslip
+  > @bills bg calculator
+  > @earn bg officeworker
   > @no bg stamp
   > @lender mid r NO HISTORY = RISK
   > @still clear mid
@@ -53,7 +54,10 @@ ALFIE: [thinking] So a rich man can have no credit score? Like Batman?
   > bg office_night
   > @Batman tape BATMAN, CREDIT SCORE 0
 SAM: [calm] Exactly. He pays cash for everything, and he will not give his real name. The computer says no. [JOKE]
-  > bg office_night
+  > @0 bg office_night
+  > @cash bg coins
+  > @real bg headhands
+  > @computer bg codescreen
   > @0 gag bat
 SAM: [clear] Here is why it matters. Borrow £10,000 for a car, over five years. At six and a half percent, you pay about £1,700 in interest. At 20 percent, more than £5,300. Same car. Same road.
   > @0 bg dealer
@@ -65,11 +69,13 @@ SAM: [clear] Here is why it matters. Borrow £10,000 for a car, over five years.
   > @Same bg carkeys
   > @road bg road_bridge
   > @0 top n BORROW £10,000, 5 YEARS
-  > @£1,700 list AT 6.5% *£1,687@£1,700 | AT 20% £5,358@£5,300
+  > @£1,700 list AT 6.5%=£1,687@£1,700 | AT 20%=£5,358@£5,300
 SAM: [clear] And there is not one score in the UK. There are three companies, and each one uses a different scale. Experian now goes up to 1,250. Equifax goes to 1,000. And TransUnion is changing from 710 to 999.
   > @0 bg thames
   > @three bg folders
-  > @Experian bg scr_scales
+  > @Experian bg scr_scales1
+  > @Equifax bg scr_scales2
+  > @TransUnion bg scr_scales3
   > @0 top n 3 COMPANIES, 3 SCALES
 SAM: [kind] So if your friend has 900 and you have 600, maybe you are the better one. Never compare numbers. Compare the word next to it. Low, fair, good, or excellent.
   > @0 bg flatmates
@@ -77,9 +83,11 @@ SAM: [kind] So if your friend has 900 and you have 600, maybe you are the better
   > @900 list FRIEND 900@900 | YOU 600@600
   > @Never clear mid
   > @Never top s COMPARE THE WORD, NOT THE NUMBER
+  > @Never bg scr_scales
+  > @Compare/2 bg scr_words
 ## s3 mood=steady
 SAM: [excited] Step one. It is free, and it takes about five minutes. Register to vote.
-  > @0 bg stage
+  > @0 bg westminster
   > @free bg coins
   > @minutes bg clock_wall
   > @Register bg scr_vote
@@ -98,6 +106,7 @@ SAM: [excited] Yes, you can! If you live here with a visa, and you are a citizen
   > @many bg crowd
   > @0 top s COMMONWEALTH CITIZENS CAN
   > @India list INDIA@India | PAKISTAN@Pakistan | BANGLADESH@Bangladesh | NIGERIA@Nigeria | GHANA, KENYA@Ghana
+  > @India clear top
 SAM: [clear] And if you live in Scotland or Wales, citizens of any country can register, if they have a visa. Why does it help? Because lenders use the list to check your name and your address. Experian says it improves your score.
   > @0 bg edinburgh
   > @Wales bg caernarfon
@@ -111,6 +120,7 @@ SAM: [clear] And if you live in Scotland or Wales, citizens of any country can r
   > @lenders clear mid top
   > @lenders top n WHY IT HELPS
   > @address list YOUR NAME@name | YOUR ADDRESS@address
+  > @help clear mid
 SAM: [firm] But if your country is not on the list, do not register. A false registration is a crime. Do this instead. Ask all three companies to add a note to your report. It says you cannot vote, but you can prove your address.
   > @0 bg stamps_multi
   > @false bg court
@@ -120,6 +130,7 @@ SAM: [firm] But if your country is not on the list, do not register. A false reg
   > @0 top r NOT ON THE LIST? DO NOT REGISTER
   > @instead clear top
   > @note top s ADD A FREE NOTE
+  > @prove bg bluedoor
 ## s4 mood=steady
 SAM: [clear] Step two. Your old country. Normally, a perfect record in Lagos or Delhi means nothing in London. The history does not travel with you.
   > @0 bg suitcases
@@ -138,9 +149,13 @@ SAM: [excited] But there is one door open. When you apply for a credit card, HSB
   > @Canada bg sky_ca
   > @0 top s ONE DOOR IS OPEN
   > @Nigeria list NIGERIA@Nigeria | KENYA@Kenya | PHILIPPINES@Philippines | BRAZIL@Brazil | CANADA, MEXICO@Canada
+  > @HSBC bg bank2
+  > @history bg folders
+  > @Nigeria clear top
 SAM: [honest] India was on the first list in 2023, but it is not on the page now. So check the page before you apply. And everyone should bring a copy of the credit report from home. Some lenders will read it.
   > @0 bg flag_in
-  > @check bg laptop
+  > @2023 bg calendar13
+  > @page/2 bg laptop
   > @everyone bg students_hull
   > @copy bg clipboard
   > @home bg airport
@@ -156,7 +171,7 @@ SAM: [clear] Step three. The credit builder card. It is a card for people with l
   > @none bg bankcards
   > @rule bg notebook
   > @0 top n STEP 3, A CREDIT BUILDER CARD
-  > @35 price 35% | INTEREST A YEAR
+  > @35 mid r 35% INTEREST A YEAR
   > @none clear mid
   > @none word PAY £0
 SAM: [firm] Spend a little, about £50 a month, on food that you buy anyway. Then set up a direct debit for the full amount. Not the minimum. The full amount.
@@ -166,6 +181,8 @@ SAM: [firm] Spend a little, about £50 a month, on food that you buy anyway. The
   > @0 top s SPEND ABOUT £50 A MONTH
   > @direct clear top
   > @direct top s PAY THE FULL AMOUNT
+  > @minimum bg coins
+  > @full/2 bg scr_ccfull
 ALFIE: [thinking] So I use the card, but I act like I have no card?
   > bg walletcards
   > @act word YES!
@@ -173,8 +190,9 @@ SAM: [clear] Perfect. After about six months, your report starts to look good. A
   > @0 bg calendar_wall
   > @report bg folders
   > @year bg calendar13
-  > @difference bg jobsmile
-  > @25 bg scr_limit
+  > @difference bg handshake1
+  > @25 bg bankcards
+  > @limit bg scr_limit
   > @six list 6 MONTHS, FIRST SIGNS@six | 1 YEAR, REAL DIFFERENCE@year
   > @25 clear mid
   > @25 top n STAY UNDER 25%
@@ -185,6 +203,7 @@ SAM: [firm] And never take cash from a credit card. The interest usually starts 
   > @looks bg emptychair
   > @0 top r NEVER TAKE CASH
   > @same mid r INTEREST FROM DAY ONE
+  > @interest bg clock
 SAM: [kind] One card can ask for a year at a UK address, and an income of £3,000 to £5,000. So use an eligibility checker first. It shows your chances, and other lenders cannot see it.
   > @0 bg bedroom1
   > @address bg bluedoor
@@ -198,7 +217,7 @@ SAM: [kind] One card can ask for a year at a UK address, and an income of £3,00
   > @other low s OTHER LENDERS CAN'T SEE IT
 ## s6 mood=steady
 SAM: [excited] Step four. Your rent. You pay it every month, and usually nobody writes it down. Now you can ask an app to report it. ClearScore and Canopy have free versions.
-  > @0 bg keyhand
+  > @0 bg doorkey
   > @every bg calendar_wall
   > @nobody bg notebook
   > @app bg phone_app
@@ -231,16 +250,18 @@ SAM: [clear] The question everyone asks! Most pay later plans do not change your
   > @0 bg phone_feed
   > @score bg chartlaptop
   > @missed bg debtword
-  > @build bg puzzled
+  > @build bg brickwall
   > @0 top n DOES KLARNA HURT YOU?
   > @build clear mid
   > @build list BUILD IT? NO@build | BREAK IT? YES@break
+  > @report bg folders
 SAM: [clear] And since July 2026, new plans with a separate lender have rules. They must check that you can afford it before they say yes.
   > @0 bg westminster
   > @lender bg bank
   > @yes bg handshake
   > @0 top n NEW RULES SINCE JULY 2026
   > @afford mid s THEY MUST CHECK FIRST
+  > @check bg calculator
 ## s7 mood=tense
 SAM: [firm] Step six is what not to do. A serious missed payment, called a default, stays for six years. Longer than your degree and your first job together.
   > @0 bg stage
@@ -249,6 +270,7 @@ SAM: [firm] Step six is what not to do. A serious missed payment, called a defau
   > @job bg officeworker
   > @0 top r STEP 6, DO NOT DO THIS
   > @six/2 word 6 YEARS
+  > @default bg debtword
 SAM: [clear] Mistake two. Five applications in one week. Each one leaves a mark that lenders can see for a year. Experian says, no more than one every three months.
   > @0 bg clipboard
   > @Five bg typing2
@@ -259,7 +281,7 @@ SAM: [clear] Mistake two. Five applications in one week. Each one leaves a mark 
   > @three word 1 IN 3 MONTHS
 SAM: [clear] Mistake three. A joint bank account with a flatmate, for the bills. Now your two reports are connected. If he stops paying his cards, a lender can look at him, and say no to you.
   > @0 bg flatmates
-  > @bills bg taxform
+  > @bills bg fusebox
   > @connected bg scr_linked
   > @stops bg debtword
   > @lender bg bank
@@ -269,8 +291,10 @@ ALFIE: [surprised] We are connected? Like Titanic?
   > bg titanic
   > @Titanic tape ONE DOOR, TWO PEOPLE
 SAM: [calm] Yes. There is room on the door for two. But only one of you will get the mortgage. [JOKE]
-  > bg titanic
-  > @0 gag cross
+  > @0 bg titanic
+  > @door bg door62
+  > @mortgage bg terrace3
+  > @mortgage gag cross
 SAM: [clear] Mistake four. Paid apps that promise a fast score. Some cost up to £25 a month. In 2025 the regulator looked at products like this, and found little evidence that they help most people. Start with the free steps.
   > @0 bg phone_app
   > @fast bg chartglow
@@ -279,21 +303,25 @@ SAM: [clear] Mistake four. Paid apps that promise a fast score. Some cost up to 
   > @0 top r PAID APPS
   > @£25 mid r UP TO £25 A MONTH
   > @little mid r LITTLE EVIDENCE THEY HELP
-  > @little bg puzzled
+  > @little bg folders
   > @free clear mid
   > @free word START FREE
+  > @£25 bg coinstack
 ALFIE: [curious] Does my salary count? And my savings? And my mum's score?
-  > @0 bg payslip
+  > @0 bg officeworker
   > @savings bg piggybank
   > @mum's bg livingroom
   > @salary list SALARY?@salary | SAVINGS?@savings | MUM'S SCORE?@mum's
 SAM: [clear] No, no, and no. Your salary and savings are not on the report. Parking fines are not there. And family at the same address does not matter, unless you share a joint account. And check your own score as often as you like. It never hurts.
   > @0 bg headhands
-  > @salary bg payslip
+  > @salary bg typing2
   > @savings bg piggybank
   > @Parking bg street
   > @family bg livingroom
   > @joint bg scr_linked
+  > @joint clear mid
+  > @joint clear top
+  > @joint top r EXCEPT A JOINT ACCOUNT
   > @check bg phone_app
   > @never bg teamcheer
   > @0 top n NOT ON YOUR REPORT
@@ -302,12 +330,15 @@ SAM: [clear] No, no, and no. Your salary and savings are not on the report. Park
   > @check top s CHECKING YOURSELF IS SAFE
 ## s8 mood=warm
 SAM: [excited] Now your plan. Take a photo of this. Week one, open a bank account, register to vote, or add the note. Month one, a SIM only contract, and your rent.
-  > @0 bg stage
+  > @0 bg notebook
   > @photo bg phonecam
-  > @Week bg scr_plan1
+  > @Week bg scr_plan1a
+  > @Month bg scr_plan1b
   > @0 top s TAKE A PHOTO
 SAM: [clear] Month three, use an eligibility checker, and get one card. Spend £50, and pay it all. Month six, read all three reports. They are free by law. If you see a mistake, ask them to fix it.
-  > @0 bg scr_plan2
+  > @0 bg calendar_wall
+  > @use bg scr_plan2a
+  > @Month/2 bg scr_plan2b
   > @law bg court
   > @mistake bg typing
   > @0 top s THEN KEEP GOING
@@ -319,11 +350,13 @@ SAM: [firm] And every time you move home, change your address everywhere. The ba
   > @computer bg codescreen
   > @0 top n WHEN YOU MOVE
   > @bank list BANK@bank | PHONE@phone | VOTING LIST@voting
+  > @bank bg bank
 ALFIE: [excited] So nobody gives Spider-Man a credit card. He is at a different address every night!
-  > bg london_night
+  > @0 bg london_night
+  > @different bg doorkey
   > @Spider-Man tape SPIDER-MAN, NO FIXED ADDRESS
 SAM: [calm] And he never uses the front door. [JOKE]
-  > bg london_night
+  > bg windowclimb
   > @0 gag web
 SAM: [warm] Remember, forget the number in the app. Pay on time, use a little, and stay at one address. That is the whole secret. Do the five minute step tonight, and send this video to a friend who just arrived.
   > @0 bg phone_app
