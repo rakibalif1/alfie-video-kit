@@ -469,7 +469,7 @@ face_shout | angry-man.jpg | CC0 | isorepublic.com | isorepublic.com
 face_win | woman-happy_TNAINDYWFM.jpg | CC0 | stocksnap.io | stocksnap.io
 face_deskman | male-professional_6QXAIH13O6.jpg | CC0 | stocksnap.io | stocksnap.io
 face_phonegirl | woman-smartphone_MLEPUKHYUU.jpg | CC0 | stocksnap.io | stocksnap.io
-face_coin | bitcoin-finance_QXVSHD5FLF.jpg | CC0 | stocksnap.io | stocksnap.io
+face_coin | (cut-out: coin redrawn as a pound coin) bitcoin-finance_QXVSHD5FLF.jpg | CC0 | stocksnap.io | stocksnap.io
 face_nurse | female-nurse_XYNYITNTU1.jpg | CC0 | stocksnap.io | stocksnap.io
 face_smile | negative-space-model-smile-headshot.jpg | CC0 | negativespace.co | negativespace.co
 carer1 | caregiver-nurse_TBEMNLXLVQ.jpg | CC0 | stocksnap.io | stocksnap.io

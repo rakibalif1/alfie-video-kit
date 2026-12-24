@@ -1,0 +1,676 @@
+1
+00:00:00,120 --> 00:00:04,380
+Last year in the UK, more than 730,000 tax refunds were never
+
+2
+00:00:04,400 --> 00:00:08,229
+claimed. The average one was £855.
+
+3
+00:00:08,249 --> 00:00:10,863
+£855? Who has it?
+
+4
+00:00:10,883 --> 00:00:12,043
+The tax office.
+
+5
+00:00:12,063 --> 00:00:14,163
+It is called HMRC.
+
+6
+00:00:14,183 --> 00:00:17,923
+And since May 2024, for most refunds, they do not just send you
+
+7
+00:00:17,943 --> 00:00:19,744
+the money. You have to ask for it.
+
+8
+00:00:19,764 --> 00:00:22,227
+So they owe me money, and I have to ask nicely?
+
+9
+00:00:22,247 --> 00:00:25,747
+Yes. But it is free, and you can do it from your phone.
+
+10
+00:00:25,767 --> 00:00:29,167
+Today I will show you why people pay too much, how to see it on
+
+11
+00:00:29,187 --> 00:00:31,867
+your payslip, and how to get it back.
+
+12
+00:00:31,887 --> 00:00:35,990
+Two small letters can cost you more than £1,100.
+
+13
+00:00:36,010 --> 00:00:38,210
+Tax is easy when you think about a pizza.
+
+14
+00:00:38,230 --> 00:00:43,030
+Every year, the first £12,570 that you earn is tax free.
+
+15
+00:00:43,050 --> 00:00:44,270
+That is your pizza.
+
+16
+00:00:44,290 --> 00:00:45,589
+Nobody can take a bite.
+
+17
+00:00:45,609 --> 00:00:47,520
+Can I have mine with extra cheese?
+
+18
+00:00:47,540 --> 00:00:48,840
+It is tax, Alfie.
+
+19
+00:00:48,860 --> 00:00:50,130
+It comes plain.
+
+20
+00:00:51,240 --> 00:00:54,520
+After the pizza, the tax office takes 20 pence from every extra
+
+21
+00:00:54,540 --> 00:00:58,160
+pound. If you earn a lot, they take more, and Scotland has its
+
+22
+00:00:58,180 --> 00:01:02,337
+own rates. But for most people, this is the whole idea.
+
+23
+00:01:02,357 --> 00:01:04,217
+Now, you are paid every month.
+
+24
+00:01:04,237 --> 00:01:06,697
+So the pizza is cut into 12 slices.
+
+25
+00:01:06,717 --> 00:01:08,777
+One slice for each month.
+
+26
+00:01:08,797 --> 00:01:12,097
+Each slice is about £1,000, tax free.
+
+27
+00:01:12,117 --> 00:01:13,317
+And here is the secret.
+
+28
+00:01:13,337 --> 00:01:16,737
+If you do not work for a few months, you do not lose those slices.
+
+29
+00:01:16,757 --> 00:01:17,908
+They wait for you.
+
+30
+00:01:17,928 --> 00:01:20,088
+The tax year starts on the 6th of April.
+
+31
+00:01:20,108 --> 00:01:23,828
+So if you come to the UK in September, and you live here, you
+
+32
+00:01:23,848 --> 00:01:25,588
+usually still get the whole pizza.
+
+33
+00:01:25,608 --> 00:01:26,608
+Not half of it.
+
+34
+00:01:26,628 --> 00:01:27,496
+All of it.
+
+35
+00:01:27,516 --> 00:01:31,193
+So a student who works only half the year may pay no tax at all?
+
+36
+00:01:31,213 --> 00:01:32,713
+Very often, yes.
+
+37
+00:01:32,733 --> 00:01:35,293
+So why did they take tax from the payslip?
+
+38
+00:01:35,313 --> 00:01:37,208
+That brings us to the two letters.
+
+39
+00:01:37,228 --> 00:01:39,928
+Your boss does not know how many slices to give you.
+
+40
+00:01:39,948 --> 00:01:42,488
+So HMRC sends a code.
+
+41
+00:01:42,508 --> 00:01:44,968
+Look at your payslip and find your tax code.
+
+42
+00:01:44,988 --> 00:01:47,388
+The normal one is 1257L.
+
+43
+00:01:47,408 --> 00:01:49,112
+It means you get the whole pizza.
+
+44
+00:01:49,132 --> 00:01:50,572
+Now look at the end of it.
+
+45
+00:01:50,592 --> 00:01:55,942
+If you see M1, or W1, or an X, that is an emergency tax code.
+
+46
+00:01:55,962 --> 00:01:58,059
+Emergency? Do I break the glass?
+
+47
+00:01:58,079 --> 00:01:59,239
+Put the hammer down.
+
+48
+00:01:59,259 --> 00:02:00,746
+It is only a payslip.
+
+49
+00:02:01,856 --> 00:02:05,496
+An emergency code gives you one slice this month, and it forgets
+
+50
+00:02:05,516 --> 00:02:07,435
+every slice that was waiting for you.
+
+51
+00:02:07,455 --> 00:02:09,835
+Wait. I started my job in October.
+
+52
+00:02:09,855 --> 00:02:11,638
+I earn £2,000 a month.
+
+53
+00:02:11,658 --> 00:02:14,878
+So from October to April, you earn £12,000.
+
+54
+00:02:14,898 --> 00:02:16,818
+That is smaller than your pizza.
+
+55
+00:02:16,838 --> 00:02:18,858
+Your tax for the whole year should be zero.
+
+56
+00:02:18,878 --> 00:02:22,738
+But with M1 on your payslip, they take about £190 every single
+
+57
+00:02:22,758 --> 00:02:27,198
+month. After six months, that is more than £1,100.
+
+58
+00:02:27,218 --> 00:02:29,069
+And all of it is yours.
+
+59
+00:02:29,089 --> 00:02:30,625
+That is my rent!
+
+60
+00:02:30,645 --> 00:02:32,125
+It can be worse.
+
+61
+00:02:32,145 --> 00:02:34,225
+BR means no pizza at all.
+
+62
+00:02:34,245 --> 00:02:35,945
+0T means no pizza at all.
+
+63
+00:02:35,965 --> 00:02:39,065
+On the same pay, that is £400 a month.
+
+64
+00:02:39,085 --> 00:02:42,217
+After six months, £2,400.
+
+65
+00:02:42,237 --> 00:02:45,437
+BR is normal on a second job, because your first job already ate
+
+66
+00:02:45,457 --> 00:02:48,857
+the pizza. On your only job, it is a red flag.
+
+67
+00:02:48,877 --> 00:02:53,317
+The good news is, HMRC often fixes the code in about 35 days,
+
+68
+00:02:53,337 --> 00:02:55,377
+and the money comes back in your pay.
+
+69
+00:02:55,397 --> 00:02:57,775
+The trouble starts when nobody fixes it.
+
+70
+00:02:57,795 --> 00:02:59,915
+So how do you get a bad code?
+
+71
+00:02:59,935 --> 00:03:03,095
+Very often, it is one tick on one form.
+
+72
+00:03:03,115 --> 00:03:06,489
+You got it on your first day, and you signed it in ten seconds.
+
+73
+00:03:06,509 --> 00:03:08,589
+It is called the starter checklist.
+
+74
+00:03:08,609 --> 00:03:11,009
+It has three boxes.
+
+75
+00:03:11,029 --> 00:03:15,329
+Box A means, this is my first job since the 6th of April.
+
+76
+00:03:15,349 --> 00:03:17,694
+Tick that, and you get the normal code.
+
+77
+00:03:17,714 --> 00:03:21,454
+Box B means, I had another job this tax year, but I do not have
+
+78
+00:03:21,474 --> 00:03:23,434
+the paper from my old boss.
+
+79
+00:03:23,454 --> 00:03:25,196
+That gives you the emergency code.
+
+80
+00:03:25,216 --> 00:03:28,376
+Box C means, I have another job right now.
+
+81
+00:03:28,396 --> 00:03:29,816
+That gives you BR.
+
+82
+00:03:29,836 --> 00:03:34,292
+No pizza. So if you tick C by mistake, you pay for it every month.
+
+83
+00:03:34,312 --> 00:03:36,386
+I think I just ticked the prettiest one.
+
+84
+00:03:36,406 --> 00:03:37,606
+Then check it today.
+
+85
+00:03:37,626 --> 00:03:40,926
+And that paper from your old boss is called a P45.
+
+86
+00:03:40,946 --> 00:03:43,906
+When you leave a job, always ask for it, and give it to the new
+
+87
+00:03:43,926 --> 00:03:47,074
+one. It tells them how many slices you have already eaten.
+
+88
+00:03:47,094 --> 00:03:48,634
+Now, let us get your money.
+
+89
+00:03:48,654 --> 00:03:50,414
+First, know the calendar.
+
+90
+00:03:50,434 --> 00:03:52,674
+The tax year ends on the 5th of April.
+
+91
+00:03:52,694 --> 00:03:54,694
+Then HMRC does the maths.
+
+92
+00:03:54,714 --> 00:03:57,484
+From June to the end of November, they send letters.
+
+93
+00:03:57,504 --> 00:03:59,404
+I check my letterbox every day.
+
+94
+00:03:59,424 --> 00:04:00,689
+Only pizza menus.
+
+95
+00:04:00,709 --> 00:04:02,511
+Keep one, for your homework.
+
+96
+00:04:03,781 --> 00:04:06,761
+If you get the letter, it is called a P800.
+
+97
+00:04:06,781 --> 00:04:10,621
+Go to GOV.UK, type the number from the letter and your National
+
+98
+00:04:10,641 --> 00:04:13,761
+Insurance number, and the money can be in your bank in five working
+
+99
+00:04:13,781 --> 00:04:16,355
+days. A cheque can take six weeks.
+
+100
+00:04:16,375 --> 00:04:18,535
+No letter? Do not wait.
+
+101
+00:04:18,555 --> 00:04:22,275
+Download the free HMRC app, or open your personal tax account
+
+102
+00:04:22,295 --> 00:04:27,395
+on GOV.UK. You can look at each year, see how much tax you paid,
+
+103
+00:04:27,415 --> 00:04:29,192
+and tell them if it is wrong.
+
+104
+00:04:29,212 --> 00:04:32,512
+If the mistake is from this year, do not wait for April.
+
+105
+00:04:32,532 --> 00:04:35,612
+Check your jobs and your tax code in the app, and fix what is
+
+106
+00:04:35,632 --> 00:04:40,012
+wrong. Then HMRC tells your boss, and the money usually comes
+
+107
+00:04:40,032 --> 00:04:41,211
+back in your pay.
+
+108
+00:04:41,231 --> 00:04:44,291
+If you stopped working, there is a claim called P50.
+
+109
+00:04:44,311 --> 00:04:47,931
+And if you are leaving the UK, it is called P85.
+
+110
+00:04:47,951 --> 00:04:50,911
+If you go home after your studies, do not forget it.
+
+111
+00:04:50,931 --> 00:04:55,498
+That refund comes as a cheque, so keep your UK bank account open.
+
+112
+00:04:55,518 --> 00:04:56,778
+And there is a deadline.
+
+113
+00:04:56,798 --> 00:04:58,658
+You can go back four tax years.
+
+114
+00:04:58,678 --> 00:05:02,198
+So the oldest year closes on the 5th of April 2027.
+
+115
+00:05:02,218 --> 00:05:04,879
+After that day, that money is gone.
+
+116
+00:05:04,899 --> 00:05:07,597
+And what if I open the app, and I owe them?
+
+117
+00:05:07,617 --> 00:05:08,677
+That happens too.
+
+118
+00:05:08,697 --> 00:05:12,217
+Say you have two jobs, and both bosses gave you a whole pizza.
+
+119
+00:05:12,237 --> 00:05:13,197
+You only have one.
+
+120
+00:05:13,217 --> 00:05:14,249
+So you ate two.
+
+121
+00:05:14,269 --> 00:05:15,309
+Two whole pizzas?
+
+122
+00:05:15,329 --> 00:05:16,723
+That explains my trousers.
+
+123
+00:05:16,743 --> 00:05:18,383
+The pizza is a tax problem.
+
+124
+00:05:18,403 --> 00:05:20,238
+The trousers are a separate problem.
+
+125
+00:05:21,348 --> 00:05:25,008
+Do not panic. If you owe less than £3,000, they usually take it
+
+126
+00:05:25,028 --> 00:05:29,208
+slowly from your pay, over 12 months, starting next April.
+
+127
+00:05:29,228 --> 00:05:32,752
+So if you owe £600, that is £50 a month.
+
+128
+00:05:32,772 --> 00:05:35,772
+If it is more, or they cannot take it from your pay, they write
+
+129
+00:05:35,792 --> 00:05:37,872
+to you and tell you how to pay.
+
+130
+00:05:37,892 --> 00:05:40,548
+Do not ignore that letter.
+
+131
+00:05:40,568 --> 00:05:42,968
+And here is something most people never hear.
+
+132
+00:05:42,988 --> 00:05:47,388
+If HMRC had the right information, did not use it, and told you
+
+133
+00:05:47,408 --> 00:05:50,468
+more than a year late, you can ask them to cancel the bill.
+
+134
+00:05:50,488 --> 00:05:53,508
+It is not automatic, and they can say no.
+
+135
+00:05:53,528 --> 00:05:55,821
+But you can ask, before you pay.
+
+136
+00:05:55,841 --> 00:05:56,881
+Now the danger.
+
+137
+00:05:56,901 --> 00:05:58,101
+You get a text.
+
+138
+00:05:58,121 --> 00:06:00,681
+Your tax refund is ready, tap here.
+
+139
+00:06:00,701 --> 00:06:03,581
+Do not tap. A message that offers a refund and wants your bank
+
+140
+00:06:03,601 --> 00:06:05,081
+card is a scam sign.
+
+141
+00:06:05,101 --> 00:06:07,688
+Close it, and open the real app yourself.
+
+142
+00:06:07,708 --> 00:06:10,608
+And be careful with refund companies.
+
+143
+00:06:10,628 --> 00:06:12,848
+One big company takes 36 percent.
+
+144
+00:06:12,868 --> 00:06:17,128
+From £855, that is more than £300.
+
+145
+00:06:17,148 --> 00:06:18,712
+For a claim that is free.
+
+146
+00:06:18,732 --> 00:06:21,332
+One more gift. Do you wash your own work uniform?
+
+147
+00:06:21,352 --> 00:06:22,632
+You can claim for that.
+
+148
+00:06:22,652 --> 00:06:25,232
+For many jobs, it is £12 a year.
+
+149
+00:06:25,252 --> 00:06:28,509
+For nurses and care workers, it is £25 a year.
+
+150
+00:06:28,529 --> 00:06:30,529
+And you can add the last four years.
+
+151
+00:06:30,549 --> 00:06:33,969
+So that is £60, or £125.
+
+152
+00:06:33,989 --> 00:06:35,329
+But remember that company?
+
+153
+00:06:35,349 --> 00:06:37,309
+Their smallest fee is £60.
+
+154
+00:06:37,329 --> 00:06:40,857
+So from a £60 refund, you would get nothing.
+
+155
+00:06:40,877 --> 00:06:42,997
+So here is your plan for tonight.
+
+156
+00:06:43,017 --> 00:06:45,937
+One. Find your payslip, and read the tax code.
+
+157
+00:06:45,957 --> 00:06:49,957
+Two. Open the HMRC app, and check your jobs and each of the last
+
+158
+00:06:49,977 --> 00:06:52,737
+four years. Have your passport and your National Insurance number
+
+159
+00:06:52,757 --> 00:06:57,015
+ready. Three. If they owe you, claim it yourself.
+
+160
+00:06:57,035 --> 00:06:59,535
+So, Alfie. What will you do with your refund?
+
+161
+00:06:59,555 --> 00:07:00,935
+Easy. I will buy a pizza.
+
+162
+00:07:00,955 --> 00:07:02,097
+All 12 slices.
+
+163
+00:07:02,117 --> 00:07:04,455
+At last, he understands tax.
+
+164
+00:07:05,725 --> 00:07:08,385
+Tell me in the comments, which tax code is on your payslip?
+
+165
+00:07:08,405 --> 00:07:11,145
+Just the code, never your personal details.
+
+166
+00:07:11,165 --> 00:07:13,695
+And send this to one friend who changed jobs this year.
+
+167
+00:07:13,715 --> 00:07:17,855
+Subscribe for more clear guides to life in the UK.
+
+168
+00:07:17,875 --> 00:07:21,535
+This is general information, not tax or financial advice.
+
+169
+00:07:21,555 --> 00:07:25,406
+Rules can change, so always check GOV.UK.
+
