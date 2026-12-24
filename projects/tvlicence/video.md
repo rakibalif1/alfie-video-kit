@@ -23,9 +23,11 @@ SAM: [clear] 46 million warning letters went out in one year. So do not be surpr
   > @surprised bg bluedoor
   > @46 low t 46 MILLION LETTERS
 ALFIE: [relieved] Oh, good. It is not for me. It is for somebody called Legal Occupier.
-  > @0 bg scr_tv_letter
+  > @0 bg bedroom1
+  > @somebody bg scr_tv_letter
 SAM: [calm] That is you, Alfie. It means, the person who lives here. [JOKE]
   > @0 bg scr_tv_letter
+  > @person bg door62
 SAM: [excited] Today, I will show you if you really need a licence, what to do with the letter, and what the officer at your door can and cannot do. And then, a surprise. What a TV licence fine can do to your visa.
   > @0 bg tvremote
   > @letter bg letterslot
