@@ -262,7 +262,7 @@ SAM: [honest] No, not automatically. For most visas, they look at the whole stor
 SAM: [careful] But two groups must be extra careful. For a visitor visa, a conviction in the last 12 months means a refusal. And for British citizenship, they look at every fine, and a new one counts more than an old one.
   > @0 bg airport
   > @visitor bg scr_tv_visa2
-  > @months bg calendar13
+  > @months bg calendar_wall
   > @refusal bg scr_tv_visa2
   > @British bg palace
   > @every bg scr_tv_visa3
