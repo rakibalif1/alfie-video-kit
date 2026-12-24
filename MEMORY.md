@@ -372,3 +372,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE (Dec 24 2026): ONE VIDEO AT A TIME
 - Never work on several videos side by side: same CPU, so it slows everything. Heavy jobs (voice, render, mix) run one after another, never two at once, and the CPU is never idle: the current video goes first, and the NEXT video's voice fills the gaps (studio_kit/tools/gate.sh NAME LINES pauses it whenever a render, mix or sheet runs). Research, facts, scripts and packs for the next videos may be done alongside, they use almost no CPU. Finish and send the current video before rendering the next.
 - Queue state Dec 24: (1) sponsorjobs in production. Waiting, script and screens ready, no voice yet: (2) passportcost, (3) creditscore, (4) uktest (photos still missing: isleman, caernarfon, canterbury, lochness, belfast, abbey, pankhurst, neagh, douglasharbour, mahomed, suffrage).
+
+## SPONSORED JOBS 2027 VIDEO DONE (Dec 24 2026), queue 1 of 4
+- "UK Visa Sponsorship 2027: 32 Jobs Cut, These Still Work", 7:36, studio kit, 4 jokes, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/sponsorjobs/facts.md (HC 791, short list of 28 jobs from 1 Jan 2027 to 31 Jul 2028; going rates planned to change in spring 2027, so re-check before reusing).
+- PRIVACY LESSON: the kit photo `visa` showed a real traveller's name and passport number; now cropped to the stamps only. It was visible for a few seconds in earlier videos (scams, carfinance, carloan, carinsurance2, parttime2, uniranked); owner told, can blur in YouTube Studio. Run `tools/photo_sheet.py VIDEO.md OUT` before rendering and look for names, numbers, foreign text and wrong years.
+- For a spoken date use a drawn calendar page (screens_jobs.js `cal`), never a photo of an old calendar.
+- Queue now: passportcost voice recording, then creditscore, then uktest.
