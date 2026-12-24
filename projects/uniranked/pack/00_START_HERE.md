@@ -1,4 +1,4 @@
-# Upload guide: Top 10 UK Universities by REAL Pay (Oxford Is Not #1)
+# Upload guide: UK Universities Ranked by Real Graduate Salary: Top 10 (2026)
 Do these in order (about 10 minutes):
 1. YouTube Studio > Create > Upload video: choose `01_VIDEO_uk_universities_ranked_by_real_pay_studiokit_chatterbox_MASTER.mp4`.
 2. Title, description, tags: copy from `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md` (use the recommended title).

@@ -1,9 +1,9 @@
 # TITLE (recommended)
-Top 10 UK Universities by REAL Pay (Oxford Is Not #1)
+UK Universities Ranked by Real Graduate Salary: Top 10 (2026)
 
 Other titles for a later test:
-- UK Universities Ranked by Real Graduate Salary (2026)
-- This UK University Beats Manchester: Ranked by Real Pay
+- Best UK Universities for Graduate Pay (2026): Oxford Is Only 4th
+- Top 10 UK Universities by Salary: What Graduates Earn (2026)
 
 # DESCRIPTION
 Oxford is only number 4. We ranked UK universities by one thing: what graduates really earn, using government data from tax records. Then the hidden gems, and what international students earn by course and by home country.
