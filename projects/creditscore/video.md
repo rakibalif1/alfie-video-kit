@@ -49,9 +49,9 @@ ALFIE: [thinking] So a rich man can have no credit score? Like Batman?
 SAM: [calm] Exactly. He pays cash for everything, and he will not give his real name. The computer says no. [JOKE]
   > bg office_night
   > @0 gag bat
-SAM: [clear] Here is why it matters. Borrow £10,000 for a car, over five years. At 6.5 percent, you pay about £1,700 in interest. At 20 percent, more than £5,300. Same car. Same road.
+SAM: [clear] Here is why it matters. Borrow £10,000 for a car, over five years. At six and a half percent, you pay about £1,700 in interest. At 20 percent, more than £5,300. Same car. Same road.
   > @0 bg newcars
-  > @6.5 bg greycar
+  > @six bg greycar
   > @20 bg sportscar
   > @Same bg carkeys
   > @0 top n BORROW £10,000, 5 YEARS

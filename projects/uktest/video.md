@@ -4,16 +4,16 @@
 # chapters: 105,707 people failed | The rules, and what happens if you fail | Round 1: three things you think you know | Round 2: power and the vote | Round 3: food, drink and lakes | Your score | How to lose £50 without one wrong answer | How to pass the first time
 
 ## s1 mood=tense
-SAM: [firm] In one year, people failed this test more than 105,000 times. Every try costs £50. That is more than £5 million, for wrong answers.
+SAM: [firm] In one year, people failed this test more than 105,000 times. Every try costs £50. That is more than five million pounds, for wrong answers.
   > @0 bg testcentre
   > @£50 bg coins
-  > @£5 bg coinstack
+  > @five bg coinstack
   > @wrong bg stamp
   > @0 sfx riser .4
   > @105,000 top r FAILED 105,707 TIMES
   > @£50 price £50 | EVERY TRY
-  > @£5 clear mid top
-  > @£5 price £5,285,350 | IN ONE YEAR
+  > @five clear mid top
+  > @five price £5,285,350 | IN ONE YEAR
 ALFIE: [happy] I live here! I drink tea! I will pass easily.
   > bg cafe
   > @tea tape TEA EXPERT
@@ -141,12 +141,12 @@ SAM: [excited] Round three. Food and fun. Question seven. When did the first cur
   > count 3
 ALFIE: [happy] 1960. My uncle says he started it.
   > bg indianfood
-SAM: [excited] 1810! More than 200 years ago. His name was Sake Dean Mahomet. He came from India, and opened it in London. And he also brought shampoo to Britain. Curry and clean hair, from one immigrant.
+SAM: [excited] 1810! More than 200 years ago. His name was Dean Mahomet. He came from India, and opened it in London. And he also brought shampoo to Britain. Curry and clean hair, from one immigrant.
   > @0 bg scr_a7
   > @name bg mahomed
   > @London bg indianfood
   > @shampoo bg taps
-  > @name top n SAKE DEAN MAHOMET
+  > @name top n DEAN MAHOMET, 1810
   > @shampoo mid s CURRY + SHAMPOO
 SAM: [clear] Question eight. The biggest lake in the UK. Is it Windermere, Loch Ness, or Lough Neagh?
   > bg scr_q8

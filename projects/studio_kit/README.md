@@ -28,3 +28,12 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - `list TEXT@word | TEXT@word`: each row appears on its spoken word. New gags: `fist`, `hat`.
 - Over a `scr_*` drawing use only a `top` card; `mid`, `low` and `word` cover its text.
 - Vertical Shorts now show drawn screens readable above the characters (`engine/vert_screen.py`).
+
+## Added with the sponsorship, passport, credit and test videos (Dec 24 2026)
+- One command after the pages are checked: `./finish.sh NAME OUTNAME` renders (re-starts itself), mixes, makes film sheets and runs every check. Log: V/finish.log.
+- `./sheets.sh V [sN ...]` makes review sheets of all scenes, two at a time. `node engine/scene.mjs V | python3 tools/static.py V` shows which words are spoken while a picture stands still; add `@word bg PHOTO` there.
+- Voice in the background: `tools/gate.sh NAME LINES` records the NEXT video's voice and pauses while a render, mix or sheet needs the CPU. Fix the script BEFORE voicing: the cache is numbered by line.
+- `count 3` under a quiz question adds a silent 3-2-1 countdown on screen.
+- Drawn screens: jobs (`screens_jobs.js`: scr_joblist, jobout, cos, register, jobcode, payrate, apply, jan1), passport (`screens_pass.js`: scr_bill0-4, 28days, exactday), credit (`screens_credit.js`: scr_app999, blankfile, scales, vote, note, ccfull, limit, plan1, plan2), quiz (`screens_quiz.js`: scr_q1-10, scr_a1-10, scr_flag). Keep the last row above y 580 (ticker).
+- Speech: years 1100-1999 are read as years, Lough/Loch/Neagh, SIM, HSBC, UKVI, ID and eVisa are known. Write "five million pounds", never "£5 million". Write decimals in words ("six and a half percent").
+- Look inside photos for foreign text: `forms` is a New York voter form and `payslip` is an American one from 1962. Do not use them for UK topics.

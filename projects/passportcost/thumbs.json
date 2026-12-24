@@ -1,3 +1,122 @@
-[{"name":"A_23508","photo":"passports","dark":0.5,"text":[["UK PASSPORT",30,15,150,"#F4EDE1"],["£23,508",30,190,290,"#F2A541",-3]],"pill":["NOT £102",44,560,"#D1495B","#F4EDE1",84],"figs":[["alif",900,110,1.2,false,"S"]]},
- {"name":"B_28_days","photo":"scr_28days","dark":0.0,"text":[["28 DAYS",30,10,205,"#14213D"],["OR LOSE IT",36,500,150,"#D1495B",-3]],"pill":["BRITISH CITIZENSHIP",40,625,"#2A9D8F","#F4EDE1",48],"figs":[["samf",960,60,1.12,true,"H"]]},
- {"name":"C_10k_or_23k","photo":"nurse2","dark":0.55,"text":[["£10,000",30,10,230,"#2A9D8F"],["OR £23,500?",30,255,185,"#F2A541",-3]],"pill":["SAME PASSPORT",40,555,"#D1495B","#F4EDE1",74],"figs":[["alif",920,130,1.05,false,"S"]]}]
+[
+ {
+  "name": "A_23508",
+  "photo": "passports",
+  "dark": 0.5,
+  "text": [
+   [
+    "UK PASSPORT",
+    30,
+    15,
+    150,
+    "#F4EDE1"
+   ],
+   [
+    "£23,508",
+    30,
+    190,
+    290,
+    "#F2A541",
+    -3
+   ]
+  ],
+  "pill": [
+   "NOT £102",
+   44,
+   560,
+   "#D1495B",
+   "#F4EDE1",
+   84
+  ],
+  "figs": [
+   [
+    "alif",
+    900,
+    110,
+    1.2,
+    false,
+    "S"
+   ]
+  ]
+ },
+ {
+  "name": "B_28_days",
+  "photo": "clock_wall",
+  "dark": 0.45,
+  "text": [
+   [
+    "28 DAYS",
+    30,
+    10,
+    250,
+    "#F2A541",
+    -3
+   ],
+   [
+    "OR LOSE IT",
+    36,
+    300,
+    175,
+    "#F4EDE1"
+   ]
+  ],
+  "pill": [
+   "BRITISH CITIZENSHIP",
+   40,
+   590,
+   "#D1495B",
+   "#F4EDE1",
+   62
+  ],
+  "figs": [
+   [
+    "samf",
+    960,
+    110,
+    1.12,
+    true,
+    "S"
+   ]
+  ]
+ },
+ {
+  "name": "C_10k_or_23k",
+  "photo": "nurse2",
+  "dark": 0.55,
+  "text": [
+   [
+    "£10,000",
+    30,
+    10,
+    230,
+    "#2A9D8F"
+   ],
+   [
+    "OR £23,500?",
+    30,
+    255,
+    185,
+    "#F2A541",
+    -3
+   ]
+  ],
+  "pill": [
+   "SAME PASSPORT",
+   40,
+   555,
+   "#D1495B",
+   "#F4EDE1",
+   74
+  ],
+  "figs": [
+   [
+    "alif",
+    920,
+    130,
+    1.05,
+    false,
+    "S"
+   ]
+  ]
+ }
+]
