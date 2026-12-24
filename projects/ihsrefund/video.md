@@ -7,7 +7,7 @@
 SAM: [firm] A cleaner in a hospital. A receptionist at a doctor's office. A student who works in a care home. All three paid the government more than £700 a year for healthcare. And all three can ask for it back.
   > @0 bg hospital
   > @cleaner bg cleaner
-  > @receptionist bg callcentre
+  > @receptionist bg officeworker
   > @student bg carer1
   > @paid bg homeoffice
   > @ask bg coinstack
@@ -98,7 +98,7 @@ SAM: [clear] Care assistants. Hospital receptionists. Hospital cleaners. People 
   > @must bg nurses
 ALFIE: [proud] Last week, I put a plaster on my flatmate. Is that healthcare?
   > @0 bg flatmates
-  > @plaster bg toolkit
+  > @plaster bg pills
 SAM: [calm] It was a sticker. With a dinosaur on it. [JOKE]
   > bg flatmates
 SAM: [clear] Your employer matters too. It should be the NHS, or a company registered with a health regulator. In England, that is the C Q C. Not sure? Search the name of your care home on the C Q C website, or ask your manager.
@@ -205,7 +205,7 @@ SAM: [firm] Now only 3 full pieces fit. The last one goes over the end of your v
   > @lost top r £517.50 LOST
 ALFIE: [determined] So start the job early, and count the months backwards from the end.
   > @0 bg calendar_wall
-  > @backwards bg countdown
+  > @backwards bg clock
 SAM: [proud] Alfie. That was correct. I need to sit down. [JOKE]
   > bg emptychair
 ## s6 mood=warm

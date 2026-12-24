@@ -132,7 +132,7 @@ SAM: [firm] But with M1 on your payslip, they take about £190 every single mont
   > @take bg coins
   > @every bg calendar_wall
   > @After bg clock_wall
-  > @£1,100 bg face_gasp
+  > @£1,100 bg face_scared
   > @yours bg jobsmile
   > @take mid r £190 A MONTH
   > @After clear mid
