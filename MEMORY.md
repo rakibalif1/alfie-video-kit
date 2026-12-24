@@ -364,3 +364,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Owner uploaded the eVisa and scams videos on Dec 23. The eVisa video went up with the wrong on-screen address (gov.uk/e-visa; correct is gov.uk/evisa): fix by pinned comment or a blur in YouTube Studio.
 - Posting plan offered: one long video a day at 12:00 UK, one Short a day at 17:00 UK, not two long videos a day.
 - APPROVED QUEUE (owner, Dec 23 night), full creative control, no waiting for "go", one after another in chat "UK driving and car finance / housing": (a) jobs that still get visa sponsorship in 2027 (projects/sponsorjobs, IN PROGRESS), (b) real cost of a British passport (projects/passportcost), (c) credit score from zero for newcomers (projects/creditscore), (d) Life in the UK Test (projects/uktest). Settlement 5 or 10 years was offered and NOT picked. Evidence: projects/topics/research_2026-12-23.md
+
+## OWNER RULE (Dec 24 2026): DEEP RESEARCH, LONGER VIDEOS ALLOWED
+- Owner: use as many tokens as needed, do extensive research, make informative videos, and let them run longer than 5 to 6 minutes when the information earns it. No filler.
+- Scripts, facts and packs for passportcost and creditscore are written (Dec 24); voice and render still to do, in queue order.

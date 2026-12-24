@@ -6,3 +6,9 @@
 - Visas by job: Home Office Occ_D02, 2025 Q4 to 2026 Q3, Skilled Worker + Health and Care (occ.py method: sum of grants by unit group).
 - Register: 122,648 Skilled Worker rows (121,978 different name+town), 35,473 London, file dated 2026-12-23.
 - Chefs, shop managers, restaurant managers: medium skilled, not on list since 22 Jul 2025. Care workers: overseas recruitment closed 22 Jul 2025.
+- Skills charge (sponsor guidance part 2, S5.8-S5.13): large sponsor 1,320 a year (480 small); none when the worker has current Student permission; Graduate visa is NOT exempt. 4 years = 5,280. Sponsor may not recoup it, nor the certificate or licence fee.
+- Budget 2026 (28 Oct 2026): going rates move from median to 25th percentile from spring 2027; general threshold uprated with 2026 wage data; PhD discount removed. New figures not published.
+- Care workers from abroad (6135): 4,158 visas year to Sep 2025, 14 year to Sep 2026.
+- Nationality (same table): India 5,511, Pakistan 1,116, Nigeria 1,019.
+- Removed jobs: EM 5.24-5.25. Protected if on Skilled Worker since before 22 Jul 2025 (or salary list entrants). Others need another eligible job at next application.
+- Costs inside the UK up to 3 years: 943 + 3 x 1,035 = 4,048.

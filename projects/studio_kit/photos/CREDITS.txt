@@ -359,3 +359,25 @@ scr_jobcode | drawn by studio_kit | own work
 scr_payrate | drawn by studio_kit | own work
 scr_apply | drawn by studio_kit | own work
 scr_jan1 | drawn by studio_kit | own work
+scr_bill0 | drawn by studio_kit | own work
+scr_bill1 | drawn by studio_kit | own work
+scr_bill2 | drawn by studio_kit | own work
+scr_bill3 | drawn by studio_kit | own work
+scr_bill4 | drawn by studio_kit | own work
+scr_28days | drawn by studio_kit | own work
+scr_exactday | drawn by studio_kit | own work
+babyfeet | baby-feet_ERFE4RDGMX.jpg | CC0 | stocksnap.io | stocksnap.io
+planeseats | seat-airplane_OAEMBYKPJC.jpg | CC0 | stocksnap.io | stocksnap.io
+sparkler | iso-republic-sparklers-hands-bokeh.jpg | CC0 | isorepublic.com | isorepublic.com
+coinrow | money-silver.jpg | CC0 | isorepublic.com | isorepublic.com
+mumchild | mother-child_EHXDKPHZ0C.jpg | CC0 | stocksnap.io | stocksnap.io
+dadchild | young-girl_C0WTUJ65SZ.jpg | CC0 | stocksnap.io | stocksnap.io
+scr_app999 | drawn by studio_kit | own work
+scr_blankfile | drawn by studio_kit | own work
+scr_scales | drawn by studio_kit | own work
+scr_vote | drawn by studio_kit | own work
+scr_note | drawn by studio_kit | own work
+scr_ccfull | drawn by studio_kit | own work
+scr_limit | drawn by studio_kit | own work
+scr_plan1 | drawn by studio_kit | own work
+scr_plan2 | drawn by studio_kit | own work

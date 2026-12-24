@@ -1,7 +1,7 @@
 # title: UK Visa Sponsorship 2027: 32 Jobs Cut, These Still Work
 # ticker: 32 JOBS LOSE SPONSORSHIP  ·  28 MEDIUM-SKILLED JOBS LEFT  ·  122,000 EMPLOYERS CAN SPONSOR  ·  THE £33,400 GRADUATE RULE
 # short: UK visa sponsorship 2027
-# chapters: 32 jobs are cut | What is cut, what is safe | The £33,400 graduate rule | Top 5 jobs that really got visas | The 28 jobs left | 122,000 employers | Your 3-step plan
+# chapters: 32 jobs are cut | What is cut, what is safe | The £33,400 rule + the £0 secret | Top 5 jobs that really got visas | The 28 jobs left | If your job was cut, and what you pay | 122,000 employers | Your 3-step plan
 
 ## s1 mood=tense
 SAM: [firm] From the first of January, 32 jobs lose UK visa sponsorship. IT support. HR officers. Book-keepers. Gone.
@@ -106,6 +106,15 @@ SAM: [firm] And some jobs closed to new people in July 2025. Chefs. Shop manager
   > @sells clear mid top
   > @sells top r SOMEBODY SELLS YOU ONE?
   > @walk word WALK AWAY
+SAM: [honest] The numbers are shocking. Care workers from abroad got more than 4,000 visas in one year. The next year, 14. Not 14,000. Fourteen.
+  > @0 bg care
+  > @4,000 bg corridor
+  > @Not bg emptychair
+  > @0 top n CARE WORKER VISAS
+  > @4,000 word 4,158
+  > @14 clear mid
+  > @14 word 14
+  > @Fourteen low r JUST FOURTEEN
 SAM: [clear] One exception. If your certificate of sponsorship was issued before the first of January, the old rules still count.
   > @0 bg signing
   > @certificate bg scr_cos
@@ -153,6 +162,47 @@ SAM: [honest] But be careful. This lower pay works for four years at most, and y
   > @0 top r BE CAREFUL
   > @four word 4 YEARS MAX
   > @Graduate low n GRADUATE VISA TIME COUNTS TOO
+SAM: [excited] Now a secret that can win you the job. When a company sponsors a worker, it usually pays an extra bill. It is called the immigration skills charge. A big company pays £1,320 a year.
+  > @0 bg handshake1
+  > @company bg teamtalk
+  > @bill bg calculator
+  > @big bg office_night
+  > @0 top s A SECRET FOR YOUR INTERVIEW
+  > @bill mid n THE SKILLS CHARGE
+  > @£1,320 clear mid
+  > @£1,320 price £1,320 | A YEAR, BIG COMPANY
+SAM: [excited] But if you switch straight from a Student visa, your employer pays zero. For a four year visa, that saves a big company more than £5,000.
+  > @0 bg gowns
+  > @employer bg handshake
+  > @four bg teamcheer
+  > @0 top s STRAIGHT FROM A STUDENT VISA
+  > @zero word £0
+  > @four clear mid
+  > @£5,000 price *£5,280 | SAVED OVER 4 YEARS
+  > @£5,000 money
+ALFIE: [curious] And from a Graduate visa?
+  > bg gradsunset
+  > @Graduate tape FROM A GRADUATE VISA?
+SAM: [honest] No. From a Graduate visa, they pay. So if you have an offer before your Student visa ends, ask about switching directly. Your course must be finished before the job starts.
+  > @0 bg calculator
+  > @offer bg contract
+  > @course bg gradcaps
+  > @0 top r GRADUATE VISA: THEY PAY
+  > @offer clear top
+  > @offer top s OFFER BEFORE IT ENDS?
+  > @directly word SWITCH DIRECTLY
+  > @course low n FINISH THE COURSE FIRST
+SAM: [excited] More good news may come. In the Budget, the government said it will lower the going rates for jobs, from spring 2027. But the general minimum may go up a little. The new numbers are not published yet, so check again in spring.
+  > @0 bg treasury
+  > @going bg chartlaptop
+  > @numbers bg calendar_wall
+  > @0 top s GOOD NEWS MAY COME
+  > @lower mid s GOING RATES TO GO DOWN
+  > @spring clear mid
+  > @spring word SPRING 2027
+  > @But clear mid
+  > @But mid r £41,700 MAY GO UP
+  > @not low n NOT PUBLISHED YET
 
 ## s4 mood=steady
 SAM: [excited] So which jobs really get visas? Not adverts. Real visas. This is Home Office data, for people who came from abroad, in one year.
@@ -194,6 +244,24 @@ SAM: [firm] And number one. Doctors. More than 3,000 visas, just for general doc
   > @0 top s NUMBER ONE
   > @Doctors rank 1 | DOCTORS
   > @3,000 low n 3,050 VISAS
+SAM: [clear] And health jobs have their own rules. For many of them, the minimum is £25,000, and you do not pay the yearly health charge. So nurses can qualify on NHS pay.
+  > @0 bg nurses
+  > @£25,000 bg ward2
+  > @nurses bg nurse2
+  > @0 top s HEALTH JOBS ARE DIFFERENT
+  > @£25,000 price £25,000 | USUAL MINIMUM
+  > @not clear mid
+  > @not mid s NO YEARLY HEALTH CHARGE
+  > @nurses clear mid
+  > @nurses word NHS PAY COUNTS
+SAM: [clear] Who gets the visas? People from India, first, with 5,500. Programmers and doctors lead. From Pakistan, doctors lead. From Nigeria, nurses and doctors.
+  > @0 bg arrivals2
+  > @India bg flag_in
+  > @programmers bg coder1
+  > @Pakistan bg flag_pk
+  > @Nigeria bg flag_ng
+  > @0 top n WHO GETS THEM?
+  > @India list INDIA 5,511@India | PAKISTAN 1,116@Pakistan | NIGERIA 1,019@Nigeria
 ALFIE: [thinking] What about Batman? He owns a big company.
   > bg rainnight
   > @Batman tape WHAT ABOUT BATMAN?
@@ -255,7 +323,55 @@ SAM: [firm] But read the small print. On the short list, new workers usually can
   > @ends top r THE LIST ENDS
   > @July word 31 JULY 2028
 
-## s6 mood=calm
+## s6 mood=tense
+ALFIE: [worried] Sam, my friend already works in IT support, on a visa. Must he leave?
+  > bg callcentre
+  > @friend tape ALFIE'S FRIEND
+SAM: [kind] No. His visa does not stop on the first of January. But his next application is the problem.
+  > @0 bg passports
+  > @next bg forms
+  > @0 top s THE VISA DOES NOT STOP
+  > @next mid r THE NEXT ONE IS THE PROBLEM
+SAM: [clear] If he has been a Skilled Worker since before the 22nd of July 2025, he is usually protected, and he can extend. If he came later, his next visa needs a different job, one that is still allowed.
+  > @0 bg calendar_wall
+  > @protected bg teamcheer
+  > @later bg arrivals
+  > @different bg interviewtwo
+  > @0 top n SKILLED WORKER SINCE
+  > @22nd mid n BEFORE 22 JULY 2025?
+  > @protected clear mid
+  > @protected word PROTECTED
+  > @later clear mid top
+  > @later top r CAME LATER?
+  > @different mid r NEEDS A DIFFERENT JOB
+SAM: [firm] So he should talk to his employer today, and get real advice. Not from a man on social media. From a registered adviser or a solicitor.
+  > @0 bg handshake1
+  > @social bg phone_app
+  > @registered bg signing
+  > @0 top s TALK TO THE EMPLOYER TODAY
+  > @social mid r NOT FROM SOCIAL MEDIA
+  > @registered clear mid
+  > @registered mid s A REGISTERED ADVISER
+SAM: [clear] Now, your costs. If you switch inside the UK, for up to three years, the visa fee is £943. Then the health charge, £1,035 for every year. For three years, about £4,000 in total.
+  > @0 bg coins
+  > @£943 bg typing
+  > @health bg hospital
+  > @total bg calculator
+  > @0 top n YOUR COSTS, 3 YEARS
+  > @£943 list VISA FEE £943@£943 | HEALTH CHARGE £3,105@£1,035
+  > @total clear mid
+  > @total price £4,048 | IN TOTAL
+SAM: [firm] But the licence, the certificate and the skills charge are the employer's bill. If they ask you to pay those, they can lose their licence.
+  > @0 bg contract
+  > @certificate bg scr_cos
+  > @ask bg man_phone
+  > @lose bg emptyroom
+  > @0 top s THE EMPLOYER PAYS
+  > @ask clear mid top
+  > @ask top r THEY ASK YOU TO PAY?
+  > @lose word THEY LOSE IT
+
+## s7 mood=calm
 SAM: [excited] Now, the free list. Search for, register of licensed sponsors, on GOV.UK. We counted about 122,000 employers for Skilled Worker visas.
   > @0 bg laptop
   > @register bg scr_register
@@ -302,7 +418,7 @@ SAM: [calm] King Charles. And he waited 73 years. [JOKE]
   > bg palace
   > @0 gag crown
 
-## s7 mood=warm
+## s8 mood=warm
 SAM: [clear] So here is your plan. Three steps. One. Find your four digit job code, and check it on GOV.UK. Degree level, or on the short list?
   > @0 bg notebook
   > @code bg scr_jobcode
@@ -320,11 +436,11 @@ SAM: [clear] Two. Check the pay. The normal rate, and your graduate rate. Three.
   > @graduate clear mid
   > @Three top s STEP 3
   > @apply word THEN APPLY
-SAM: [warm] And in every application, write one sentence. I may qualify for the new entrant salary rate. Many managers do not know it exists.
+SAM: [warm] And in every application, write one sentence. I may qualify for the new entrant salary rate. And if you are switching from a Student visa, write that there is no skills charge to pay.
   > bg typing2 contract headhands
   > @0 top s WRITE THIS SENTENCE
   > @may tape NEW ENTRANT SALARY RATE
-  > @Many low n MANY MANAGERS DO NOT KNOW IT
+  > @switching low s + NO SKILLS CHARGE
 ALFIE: [excited] So I stop the IT support jobs, and I apply for data analyst!
   > bg jobsmile
   > @data word DATA ANALYST!
