@@ -370,5 +370,5 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Scripts, facts and packs for passportcost and creditscore are written (Dec 24); voice and render still to do, in queue order.
 
 ## OWNER RULE (Dec 24 2026): ONE VIDEO AT A TIME
-- Never work on several videos side by side: same CPU, so it slows everything. Finish and send one video, then start the next. While a voice or render runs, only do work for THAT video.
+- Never work on several videos side by side: same CPU, so it slows everything. Heavy jobs (voice, render, mix) run one after another, never two at once, and the CPU is never idle: the current video goes first, and the NEXT video's voice fills the gaps (studio_kit/tools/gate.sh NAME LINES pauses it whenever a render, mix or sheet runs). Research, facts, scripts and packs for the next videos may be done alongside, they use almost no CPU. Finish and send the current video before rendering the next.
 - Queue state Dec 24: (1) sponsorjobs in production. Waiting, script and screens ready, no voice yet: (2) passportcost, (3) creditscore, (4) uktest (photos still missing: isleman, caernarfon, canterbury, lochness, belfast, abbey, pankhurst, neagh, douglasharbour, mahomed, suffrage).

@@ -130,7 +130,7 @@ SAM: [firm] Miss that window, and the five year chance is gone. You get one try.
   > @0 top r MISS IT?
   > @one word ONE TRY
   > @refuse low r REFUSED = NO SECOND CHANCE
-SAM: [kind] There is one kinder rule. If your visa today already runs past your five year date, you can apply any time before that visa ends. So check your dates tonight.
+SAM: [kind] There is one kinder rule. If the visa you hold on the 27th of January already runs past your five year date, you can apply any time before that visa ends. So check your dates tonight.
   > @0 bg calendar13
   > @apply bg typing
   > @check bg notebook
@@ -138,6 +138,17 @@ SAM: [kind] There is one kinder rule. If your visa today already runs past your 
   > @apply mid s APPLY BEFORE THAT VISA ENDS
   > @check clear mid
   > @check word CHECK YOUR DATES
+SAM: [honest] There is also an older road, called long residence. It counts ten years together, student time too. It is open today, but the government says it will close it. So do not build your whole plan on it.
+  > @0 bg road_fork
+  > @student bg library2
+  > @open bg door62
+  > @close bg stamp
+  > @0 top n LONG RESIDENCE
+  > @ten mid n 10 YEARS, STUDENT TIME COUNTS
+  > @open clear mid
+  > @open mid s OPEN TODAY
+  > @close clear mid
+  > @close word WILL CLOSE
 SAM: [clear] If you are on the ten year road, you pay the work visa and the health charge again. Another £7,000. That one rule is the biggest part of the bill.
   > @0 bg scr_bill3
   > @biggest bg coins
