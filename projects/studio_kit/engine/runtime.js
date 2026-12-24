@@ -50,7 +50,7 @@ const one=(i,t,rev)=>{const a=tex(im[i],'p'+i),flat=X.flat[i],z=flat?a:tex(dm[i]
  if(flat&&v<1&&w>v)gl.uniform2f(U('cov'),.66,.66*w/v);else gl.uniform2f(U('cov'),w>v?v/w:1,w>v?1:w/v);gl.uniform2f(U('off'),flat?0:m[0]*(1-2*u),flat?0:m[1]*(1-2*u));gl.uniform1f(U('z'),flat?(v>1&&X.scr&&X.scr[i]?-.09+.03*u:-.06+.05*u):m[2]+(m[3]-m[2])*u);gl.uniform1f(U('flat_'),flat?1:0);gl.uniform1f(U('rev'),rev);gl.drawArrays(gl.TRIANGLES,0,3);return true};
 const draw=()=>{const t=tl.time();let i=0;while(i+1<X.bg.length&&X.bg[i+1]<=t+1e-4)i++;const r=X.rev[i]?(t-X.bg[i])/.42:1;gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);if(r<1)one(i-1,t,1);const ok=one(i,t,Math.min(1,r));cv.style.opacity=ok?1:0};
 const v={x:0};tl.fromTo(v,{x:0},{x:1,duration:D,ease:'none',onUpdate:draw},0);[...im,...dm].forEach(e=>e.complete||e.addEventListener('load',draw));addEventListener('load',draw);draw()})();
-document.querySelectorAll('.fl').forEach((e,i)=>{for(let t=H(i,1)*1.5;t<D;t+=2.6+H(i,3)){tl.fromTo(e,{opacity:0,y:30,rotation:-12},{opacity:.85,y:-80,rotation:12,duration:.9,ease:'sine.out',immediateRender:false},t).to(e,{opacity:0,y:-150,duration:1.1,ease:'sine.in'},t+.9)}});
+document.querySelectorAll('.fl').forEach((e,i)=>{for(let t=H(i,1)*1.5;t<D;t+=2.6+H(i,3)){if(X.scr&&X.bg.some((b,j)=>X.scr[j]&&b<t+2&&(X.bg[j+1]||D)>t))continue;/* no floating signs over drawn screens */tl.fromTo(e,{opacity:0,y:30,rotation:-12},{opacity:.85,y:-80,rotation:12,duration:.9,ease:'sine.out',immediateRender:false},t).to(e,{opacity:0,y:-150,duration:1.1,ease:'sine.in'},t+.9)}});
 tl.fromTo('.tick div',{x:0},{x:-55*D,duration:D,ease:'none'},0);
 // ---- cards
 X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;

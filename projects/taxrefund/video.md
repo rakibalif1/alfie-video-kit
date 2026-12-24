@@ -160,15 +160,15 @@ SAM: [honest] BR is normal on a second job, because your first job already ate t
   > @first bg warehouse
   > @ate bg scr_pz0
   > @only bg office
-  > @flag bg stamp
+  > @flag bg worriedman
   > @good bg hmrc
   > @35 bg calendar_wall
   > @back bg coinstack
   > @trouble bg folders
-  > @normal low t OK ON A 2ND JOB
-  > @only clear low
-  > @only low r NOT OK ON YOUR ONLY JOB
-  > @good clear low
+  > @normal top t OK ON A 2ND JOB
+  > @only clear top
+  > @only top r NOT OK ON YOUR ONLY JOB
+  > @good clear top
   > @35 mid t OFTEN FIXED IN 35 DAYS
   > @trouble clear mid
 ## s4 mood=steady
@@ -250,7 +250,7 @@ SAM: [clear] If you stopped working, there is a claim called P50. And if you are
   > @home bg takeoff
   > @studies bg gradcaps
   > @cheque bg signing
-  > @keep bg bankcards
+  > @keep bg piggybank
   > @stopped list STOPPED WORK=P50@P50 | LEAVING THE UK=P85@P85
   > @home clear mid
   > @keep low n KEEP YOUR UK ACCOUNT OPEN
@@ -301,7 +301,7 @@ SAM: [firm] Now the danger. You get a text. Your tax refund is ready, tap here. 
   > @text bg phone_feed
   > @refund bg scr_txscam
   > @message bg womanphone
-  > @bank bg bankcards
+  > @bank bg walletcards
   > @scam bg handcuffs
   > @Close bg phonecam
   > @real bg phone_app

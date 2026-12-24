@@ -259,7 +259,7 @@ SAM: [clear] Step four. Send it, and wait. They answer by email within six weeks
   > @money bg scr_ih_time
   > @four top n STEP 4: SEND IT
 SAM: [alarmed] Now a big one. The money does not go to the bank account you choose. It goes back to the card that paid. Did an agent pay for you? Did your uncle pay? Then the money goes to the agent, or to your uncle.
-  > @0 bg bankcards
+  > @0 bg walletcards
   > @choose bg bank2
   > @card bg scr_ih_card
   > @agent/2 bg handshake1
@@ -267,7 +267,7 @@ SAM: [alarmed] Now a big one. The money does not go to the bank account you choo
   > @card low r BACK TO THE CARD THAT PAID
 SAM: [clear] So check who paid before you apply. And if that card is closed, call the helpline first. The number is on the same GOV.UK page.
   > @0 bg walletcards
-  > @closed bg bankcards
+  > @closed bg walletcards
   > @call bg man_phone
   > @call low n 0300 330 7693
 SAM: [excited] Step five is easy to forget. Put a date in your phone for six months from now. Then do it again. And again. One claim does not start the next one.
