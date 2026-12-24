@@ -14,6 +14,7 @@ norm=lambda s:re.sub(r'[^a-z0-9 ]','',s.lower().replace('-',' ')).split()
 for i,((s,l),v) in enumerate(zip(flat,L)):
     a=v['start']/SPEED;d=v['dur']/SPEED;nx=L[i+1]['start']/SPEED if i+1<len(L) else a+d+2.2
     gap=min(.42,max(.12,nx-a-d))+(LAUGH if l['joke'] else 0)
+    cd=[int(b.split()[1]) for b in l['beats'] if b.startswith('count ')]; gap+=cd[0]*.95+.25 if cd else 0  # quiz countdown
     if i+1==len(L): gap=3.2
     seg=A[int(a*SR):int((a+d)*SR)];pieces+=[seg,np.zeros(int(gap*SR),np.float32)]
     if not sc or sc[-1]['id']!=s['id']:

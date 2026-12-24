@@ -381,3 +381,28 @@ scr_ccfull | drawn by studio_kit | own work
 scr_limit | drawn by studio_kit | own work
 scr_plan1 | drawn by studio_kit | own work
 scr_plan2 | drawn by studio_kit | own work
+indianfood | india-curry.jpg | CC0 | isorepublic.com | isorepublic.com
+pubmeal | negative-space-guiness-beer-bowl-chips-crisps-tookapic-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+candles | candles-church.jpg | CC0 | isorepublic.com | isorepublic.com
+lakesunset | sunset-lake_8UOSAA3FRO.jpg | CC0 | stocksnap.io | stocksnap.io
+scr_q1 | drawn by studio_kit | own work
+scr_a1 | drawn by studio_kit | own work
+scr_q2 | drawn by studio_kit | own work
+scr_a2 | drawn by studio_kit | own work
+scr_q3 | drawn by studio_kit | own work
+scr_a3 | drawn by studio_kit | own work
+scr_q4 | drawn by studio_kit | own work
+scr_a4 | drawn by studio_kit | own work
+scr_q5 | drawn by studio_kit | own work
+scr_a5 | drawn by studio_kit | own work
+scr_q6 | drawn by studio_kit | own work
+scr_a6 | drawn by studio_kit | own work
+scr_q7 | drawn by studio_kit | own work
+scr_a7 | drawn by studio_kit | own work
+scr_q8 | drawn by studio_kit | own work
+scr_a8 | drawn by studio_kit | own work
+scr_q9 | drawn by studio_kit | own work
+scr_a9 | drawn by studio_kit | own work
+scr_q10 | drawn by studio_kit | own work
+scr_a10 | drawn by studio_kit | own work
+scr_flag | drawn by studio_kit | own work

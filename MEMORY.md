@@ -368,3 +368,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE (Dec 24 2026): DEEP RESEARCH, LONGER VIDEOS ALLOWED
 - Owner: use as many tokens as needed, do extensive research, make informative videos, and let them run longer than 5 to 6 minutes when the information earns it. No filler.
 - Scripts, facts and packs for passportcost and creditscore are written (Dec 24); voice and render still to do, in queue order.
+
+## OWNER RULE (Dec 24 2026): ONE VIDEO AT A TIME
+- Never work on several videos side by side: same CPU, so it slows everything. Finish and send one video, then start the next. While a voice or render runs, only do work for THAT video.
+- Queue state Dec 24: (1) sponsorjobs in production. Waiting, script and screens ready, no voice yet: (2) passportcost, (3) creditscore, (4) uktest (photos still missing: isleman, caernarfon, canterbury, lochness, belfast, abbey, pankhurst, neagh, douglasharbour, mahomed, suffrage).

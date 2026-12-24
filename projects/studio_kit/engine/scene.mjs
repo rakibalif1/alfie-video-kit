@@ -43,6 +43,7 @@ for (const S of TL.scenes) {
       let m;
       if (m = b.match(/^bg (.+)/)) { const f = m[1].split(/\s+/); f.forEach((p, i) => { bgs.push([+(T0 + (T1 - T0) * i / f.length).toFixed(3), p]); }); continue; }
       if (m = b.match(/^@(\S+) bg (\S+)$/)) { bgs.push([+at(m[1]).toFixed(3), m[2]]); continue; } // photo cut on a spoken word
+      if (m = b.match(/^count (\d)$/)) { for (let i = 0; i < +m[1]; i++) add('top', rel(l.b) + .15 + i * .95, { h: `<div class="glass ${'nsr'[Math.max(0, 3 - (m[1] - i))] || 'r'}" style="font-size:88px;min-width:120px;text-align:center">${m[1] - i}</div>`, fx: 'paper-tap', g: 1 }); continue; } // quiz countdown after the line
       if (!(m = b.match(/^@(\S+) (\w+) ?(.*)/))) { warn.push('bad beat: ' + b); continue; }
       const t = at(m[1]), k = m[2], a = m[3];
       if (['top', 'mid', 'low'].includes(k)) { const [, c, x] = a.match(/^(\w) (.+)/); const f = fit(x, { top: 54, mid: 104, low: 46 }[k]); add(k, t, { h: `<div class="glass ${c}" style="font-size:${f}px">${esc(x)}</div>`, fx: 'pop' }); }
