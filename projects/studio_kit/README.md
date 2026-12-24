@@ -37,3 +37,5 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - Drawn screens: jobs (`screens_jobs.js`: scr_joblist, jobout, cos, register, jobcode, payrate, apply, jan1), passport (`screens_pass.js`: scr_bill0-4, 28days, exactday), credit (`screens_credit.js`: scr_app999, blankfile, scales, vote, note, ccfull, limit, plan1, plan2), quiz (`screens_quiz.js`: scr_q1-10, scr_a1-10, scr_flag). Keep the last row above y 580 (ticker).
 - Speech: years 1100-1999 are read as years, Lough/Loch/Neagh, SIM, HSBC, UKVI, ID and eVisa are known. Write "five million pounds", never "£5 million". Write decimals in words ("six and a half percent").
 - Look inside photos for foreign text: `forms` is a New York voter form and `payslip` is an American one from 1962. Do not use them for UK topics.
+- Shorts crop the middle of a photo. If the person stands at the side, save an own crop as `photos/vert/NAME.jpg` and `photos/vert/d_NAME.jpg` (depth); Shorts then use it by themselves.
+- Never use a photo that shows a real person's name, passport or card number (visa.jpg was cropped for this on Dec 24).

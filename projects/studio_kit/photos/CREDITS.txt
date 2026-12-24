@@ -43,7 +43,7 @@ hospital | File:St Davids NHS Hospital, Cardiff (2).jpg | CC BY-SA 4.0 | Sionk |
 arrivals | File:Heathrow Airport , Terminal 5 - International Arrivals - geograph.org.uk - 4225750.jpg | CC BY-SA 2.0 | Lewis Clarke | commons.wikimedia.org
 gradcrowd | File:Edinburgh University Graduation Day - geograph.org.uk - 5017473.jpg | CC BY-SA 2.0 | Peter Evans | commons.wikimedia.org
 homeoffice | File:Home Office, 2 Marsham Street.jpg | CC BY-SA 2.0 | Steph Gray | commons.wikimedia.org
-visa | File:Brazil, Iceland, UK, US passport stamps.jpg | CC BY 2.0 | Jon Evans | commons.wikimedia.org
+visa | File:Brazil, Iceland, UK, US passport stamps.jpg | CC BY 2.0 | Jon Evans | commons.wikimedia.org (cropped)
 library_old | File:The John Rylands Library Reading Room Enclosure.jpg | CC0 | Michael D Beckwith | commons.wikimedia.org
 bigben_clock | File:London Big Ben Inner Clock Face 1070925-PSD.jpg | CC BY-SA 4.0 | Ermell | commons.wikimedia.org
 gradcaps | File:Square academic cap (graduation hats).JPG | CC BY-SA 4.0 | AKS.9955 | commons.wikimedia.org
@@ -359,6 +359,8 @@ scr_jobcode | drawn by studio_kit | own work
 scr_payrate | drawn by studio_kit | own work
 scr_apply | drawn by studio_kit | own work
 scr_jan1 | drawn by studio_kit | own work
+scr_jul28 | drawn by studio_kit | own work
+scr_jul25 | drawn by studio_kit | own work
 scr_bill0 | drawn by studio_kit | own work
 scr_bill1 | drawn by studio_kit | own work
 scr_bill2 | drawn by studio_kit | own work

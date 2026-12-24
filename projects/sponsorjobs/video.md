@@ -333,12 +333,12 @@ SAM: [excited] The highest pay on the short list? Ship officers. The going rate 
 SAM: [firm] But read the small print. On the short list, new workers usually cannot bring a partner or children. And the list ends on the 31st of July, 2028.
   > @0 bg contract
   > @partner bg airport
-  > @ends bg calendar_wall
+  > @ends bg hourglass
+  > @July bg scr_jul28
   > @0 top r READ THE SMALL PRINT
   > @partner mid r USUALLY NO PARTNER OR CHILDREN
   > @ends clear mid top
   > @ends top r THE LIST ENDS
-  > @July word 31 JULY 2028
   > @new bg clipboard
 
 ## s6 mood=tense
@@ -353,18 +353,16 @@ SAM: [kind] No. His visa does not stop on the first of January. But his next app
   > @next mid r THE NEXT ONE IS THE PROBLEM
   > @first bg scr_jan1
 SAM: [clear] If he has been a Skilled Worker since before the 22nd of July 2025, he is usually protected, and he can extend. If he came later, his next visa needs a different job, one that is still allowed.
-  > @0 bg calendar_wall
+  > @0 bg folders
+  > @22nd bg scr_jul25
   > @protected bg teamcheer
   > @later bg arrivals
   > @different bg interviewtwo
-  > @0 top n SKILLED WORKER SINCE
-  > @22nd mid n BEFORE 22 JULY 2025?
-  > @protected clear mid
+  > @0 top n SKILLED WORKER BEFORE THIS?
   > @protected word PROTECTED
   > @later clear mid top
   > @later top r CAME LATER?
   > @different mid r NEEDS A DIFFERENT JOB
-  > @July bg folders
 SAM: [firm] So he should talk to his employer today, and get real advice. Not from a man on social media. From a registered adviser or a solicitor.
   > @0 bg handshake1
   > @social bg phone_app
