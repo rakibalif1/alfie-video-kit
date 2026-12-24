@@ -36,6 +36,7 @@ SAM: [excited] And I will show you the free government list, with about 122,000 
   > @0 top s THE FREE GOVERNMENT LIST
   > @skilled word 122,000
   > @skilled low n EMPLOYERS WHO CAN SPONSOR
+  > @employers bg office_night
 
 ## s2 mood=suspense
 SAM: [clear] First, one question. Is your job degree level, or medium skilled? The Home Office decides, not your boss.
@@ -91,6 +92,7 @@ SAM: [calm] Sorry, Alfie. He moonwalked right off the list. [JOKE]
   > bg stage
   > @0 act S moonwalk
   > @0 gag hat
+  > @right bg emptychair
 SAM: [firm] And some jobs closed to new people in July 2025. Chefs. Shop managers. Restaurant managers. And care workers coming from abroad. If somebody sells you a new visa for one of these, walk away.
   > @0 bg calendar13
   > @Chefs bg chefkitchen
@@ -107,14 +109,16 @@ SAM: [firm] And some jobs closed to new people in July 2025. Chefs. Shop manager
   > @sells top r SOMEBODY SELLS YOU ONE?
   > @walk word WALK AWAY
 SAM: [honest] The numbers are shocking. Care workers from abroad got more than 4,000 visas in one year. The next year, 14. Not 14,000. Fourteen.
-  > @0 bg care
+  > @0 bg chartglow
   > @4,000 bg corridor
-  > @Not bg emptychair
+  > @Not bg emptyroom
   > @0 top n CARE WORKER VISAS
   > @4,000 word 4,158
   > @14 clear mid
   > @14 word 14
   > @Fourteen low r JUST FOURTEEN
+  > @Care bg livingroom
+  > @one bg coins
 SAM: [clear] One exception. If your certificate of sponsorship was issued before the first of January, the old rules still count.
   > @0 bg signing
   > @certificate bg scr_cos
@@ -157,6 +161,7 @@ SAM: [clear] Take a programmer. The normal going rate is £54,700. For you, abou
   > @less top s LESS FOR THE EMPLOYER
   > @less word -£16,000
   > @tell low s SO TELL THEM!
+  > @over bg coinstack
 SAM: [honest] But be careful. This lower pay works for four years at most, and your Graduate visa time counts too.
   > bg hourglass clock_wall passports
   > @0 top r BE CAREFUL
@@ -165,16 +170,17 @@ SAM: [honest] But be careful. This lower pay works for four years at most, and y
 SAM: [excited] Now a secret that can win you the job. When a company sponsors a worker, it usually pays an extra bill. It is called the immigration skills charge. A big company pays £1,320 a year.
   > @0 bg handshake1
   > @company bg teamtalk
-  > @bill bg calculator
+  > @bill bg taxform
   > @big bg office_night
   > @0 top s A SECRET FOR YOUR INTERVIEW
   > @bill mid n THE SKILLS CHARGE
   > @£1,320 clear mid
   > @£1,320 price £1,320 | A YEAR, BIG COMPANY
+  > @called bg folders
 SAM: [excited] But if you switch straight from a Student visa, your employer pays zero. For a four year visa, that saves a big company more than £5,000.
-  > @0 bg gowns
-  > @employer bg handshake
-  > @four bg teamcheer
+  > @0 bg grads
+  > @employer bg officeworker
+  > @four bg teamtalk2
   > @0 top s STRAIGHT FROM A STUDENT VISA
   > @zero word £0
   > @four clear mid
@@ -184,18 +190,19 @@ ALFIE: [curious] And from a Graduate visa?
   > bg gradsunset
   > @Graduate tape FROM A GRADUATE VISA?
 SAM: [honest] No. From a Graduate visa, they pay. So if you have an offer before your Student visa ends, ask about switching directly. Your course must be finished before the job starts.
-  > @0 bg calculator
-  > @offer bg contract
+  > @0 bg walletcards
+  > @offer bg jobsmile
   > @course bg gradcaps
   > @0 top r GRADUATE VISA: THEY PAY
   > @offer clear top
   > @offer top s OFFER BEFORE IT ENDS?
   > @directly word SWITCH DIRECTLY
   > @course low n FINISH THE COURSE FIRST
+  > @pay bg hmrc
 SAM: [excited] More good news may come. In the Budget, the government said it will lower the going rates for jobs, from spring 2027. But the general minimum may go up a little. The new numbers are not published yet, so check again in spring.
   > @0 bg treasury
   > @going bg chartlaptop
-  > @numbers bg calendar_wall
+  > @numbers bg sticky
   > @0 top s GOOD NEWS MAY COME
   > @lower mid s GOING RATES TO GO DOWN
   > @spring clear mid
@@ -203,6 +210,7 @@ SAM: [excited] More good news may come. In the Budget, the government said it wi
   > @But clear mid
   > @But mid r £41,700 MAY GO UP
   > @not low n NOT PUBLISHED YET
+  > @Budget bg downing
 
 ## s4 mood=steady
 SAM: [excited] So which jobs really get visas? Not adverts. Real visas. This is Home Office data, for people who came from abroad, in one year.
@@ -251,23 +259,28 @@ SAM: [clear] And health jobs have their own rules. For many of them, the minimum
   > @0 top s HEALTH JOBS ARE DIFFERENT
   > @£25,000 price £25,000 | USUAL MINIMUM
   > @not clear mid
+  > @not clear low
   > @not mid s NO YEARLY HEALTH CHARGE
   > @nurses clear mid
   > @nurses word NHS PAY COUNTS
+  > @many bg corridor
 SAM: [clear] Who gets the visas? People from India, first, with 5,500. Programmers and doctors lead. From Pakistan, doctors lead. From Nigeria, nurses and doctors.
   > @0 bg arrivals2
   > @India bg flag_in
-  > @programmers bg coder1
+  > @programmers bg hackathon
   > @Pakistan bg flag_pk
   > @Nigeria bg flag_ng
   > @0 top n WHO GETS THEM?
   > @India list INDIA 5,511@India | PAKISTAN 1,116@Pakistan | NIGERIA 1,019@Nigeria
+  > @first bg airport
 ALFIE: [thinking] What about Batman? He owns a big company.
   > bg rainnight
   > @Batman tape WHAT ABOUT BATMAN?
 SAM: [calm] Company directors are on the list, Alfie. But nobody can find his employer. He leaves by the window. [JOKE]
   > bg london_night
   > @0 gag bat
+  > @nobody bg office_night
+  > @window bg moon
 
 ## s5 mood=suspense
 SAM: [excited] Now the short list. The 28 medium skilled jobs that are left. And the best one for graduates is data analyst. Going rate, £34,900. For new graduates, from £33,400.
@@ -281,6 +294,8 @@ SAM: [excited] Now the short list. The 28 medium skilled jobs that are left. And
   > @£34,900 clear mid
   > @new clear mid
   > @£33,400 price £33,400 | NEW GRADUATE RATE
+  > @28 bg scr_joblist
+  > @best bg teamtalk
 SAM: [clear] Then the technical jobs. Engineering technicians. That includes wind turbines. CAD and drawing technicians. And database administrators.
   > @0 bg blueprint
   > @wind bg windfarm
@@ -308,11 +323,13 @@ ALFIE: [excited] And men who climb tall buildings? Spider-Man can apply!
 SAM: [calm] He can do the windows, Alfie. But he needs a safety certificate. [JOKE]
   > bg windowclimb
   > @0 gag web
+  > @needs bg clipboard
 SAM: [excited] The highest pay on the short list? Ship officers. The going rate is £58,300.
   > bg cargoship
   > @0 top s HIGHEST ON THE SHORT LIST
   > @£58,300 price £58,300 | SHIP OFFICER
   > @£58,300 money
+  > @going bg coins
 SAM: [firm] But read the small print. On the short list, new workers usually cannot bring a partner or children. And the list ends on the 31st of July, 2028.
   > @0 bg contract
   > @partner bg airport
@@ -322,16 +339,19 @@ SAM: [firm] But read the small print. On the short list, new workers usually can
   > @ends clear mid top
   > @ends top r THE LIST ENDS
   > @July word 31 JULY 2028
+  > @new bg clipboard
 
 ## s6 mood=tense
 ALFIE: [worried] Sam, my friend already works in IT support, on a visa. Must he leave?
-  > bg callcentre
+  > @0 bg callcentre
   > @friend tape ALFIE'S FRIEND
+  > @visa bg visa
 SAM: [kind] No. His visa does not stop on the first of January. But his next application is the problem.
   > @0 bg passports
-  > @next bg forms
+  > @next bg typing2
   > @0 top s THE VISA DOES NOT STOP
   > @next mid r THE NEXT ONE IS THE PROBLEM
+  > @first bg scr_jan1
 SAM: [clear] If he has been a Skilled Worker since before the 22nd of July 2025, he is usually protected, and he can extend. If he came later, his next visa needs a different job, one that is still allowed.
   > @0 bg calendar_wall
   > @protected bg teamcheer
@@ -344,6 +364,7 @@ SAM: [clear] If he has been a Skilled Worker since before the 22nd of July 2025,
   > @later clear mid top
   > @later top r CAME LATER?
   > @different mid r NEEDS A DIFFERENT JOB
+  > @July bg folders
 SAM: [firm] So he should talk to his employer today, and get real advice. Not from a man on social media. From a registered adviser or a solicitor.
   > @0 bg handshake1
   > @social bg phone_app
@@ -352,15 +373,19 @@ SAM: [firm] So he should talk to his employer today, and get real advice. Not fr
   > @social mid r NOT FROM SOCIAL MEDIA
   > @registered clear mid
   > @registered mid s A REGISTERED ADVISER
+  > @real bg teamtalk
 SAM: [clear] Now, your costs. If you switch inside the UK, for up to three years, the visa fee is £943. Then the health charge, £1,035 for every year. For three years, about £4,000 in total.
   > @0 bg coins
-  > @£943 bg typing
+  > @£943 bg walletcards
   > @health bg hospital
   > @total bg calculator
   > @0 top n YOUR COSTS, 3 YEARS
   > @£943 list VISA FEE £943@£943 | HEALTH CHARGE £3,105@£1,035
   > @total clear mid
   > @total price £4,048 | IN TOTAL
+  > @inside bg london_night
+  > @fee bg stamps_multi
+  > @every bg calendar13
 SAM: [firm] But the licence, the certificate and the skills charge are the employer's bill. If they ask you to pay those, they can lose their licence.
   > @0 bg contract
   > @certificate bg scr_cos
@@ -381,6 +406,7 @@ SAM: [excited] Now, the free list. Search for, register of licensed sponsors, on
   > @counted top n WE COUNTED ABOUT
   > @122,000 word 122,000
   > @Skilled low n SKILLED WORKER EMPLOYERS
+  > @GOV.UK bg typing
 SAM: [clear] More than 35,000 are in London. But look outside too. Birmingham, Manchester, Leicester, Glasgow, Bristol. Thousands more.
   > @0 bg london_night
   > @outside bg takeoff
@@ -389,6 +415,8 @@ SAM: [clear] More than 35,000 are in London. But look outside too. Birmingham, M
   > @Glasgow bg strath2
   > @Bristol bg bristol1
   > @0 top n 35,000+ IN LONDON
+  > @outside clear top
+  > @outside top s LOOK OUTSIDE TOO
   > @Birmingham list BIRMINGHAM@Birmingham | MANCHESTER@Manchester | GLASGOW@Glasgow | BRISTOL@Bristol
   > @Thousands low s THOUSANDS MORE
 SAM: [honest] Being on the list does not mean they are hiring. It means they can sponsor. So find the job first, then check the name.
@@ -417,6 +445,7 @@ ALFIE: [thinking] Has anybody got a job with no interview?
 SAM: [calm] King Charles. And he waited 73 years. [JOKE]
   > bg palace
   > @0 gag crown
+  > @waited bg hourglass
 
 ## s8 mood=warm
 SAM: [clear] So here is your plan. Three steps. One. Find your four digit job code, and check it on GOV.UK. Degree level, or on the short list?
@@ -426,6 +455,8 @@ SAM: [clear] So here is your plan. Three steps. One. Find your four digit job co
   > @0 top s STEP 1
   > @Degree clear mid
   > @Degree list DEGREE LEVEL?@Degree | ON THE SHORT LIST?@short
+  > @Find bg toolkit
+  > @check bg laptop
 SAM: [clear] Two. Check the pay. The normal rate, and your graduate rate. Three. Check the employer on the register. Then apply.
   > @0 bg calculator
   > @graduate bg scr_payrate
@@ -436,6 +467,7 @@ SAM: [clear] Two. Check the pay. The normal rate, and your graduate rate. Three.
   > @graduate clear mid
   > @Three top s STEP 3
   > @apply word THEN APPLY
+  > @normal bg coins
 SAM: [warm] And in every application, write one sentence. I may qualify for the new entrant salary rate. And if you are switching from a Student visa, write that there is no skills charge to pay.
   > bg typing2 contract headhands
   > @0 top s WRITE THIS SENTENCE
@@ -450,9 +482,11 @@ SAM: [warm] Now you sound like a graduate with a plan. Send this to a friend who
   > @0 top s A PLAN
   > @Send low n SEND THIS TO A FRIEND
 SAM: [warm] Subscribe for more UK student guides. This is general information, not legal advice. Always check GOV.UK before you apply.
-  > bg london_night bigben_night
+  > @0 bg london_night
+  > @general bg bigben_night
   > @0 top n UK STUDENT GUIDES
   > @Subscribe word SUBSCRIBE
   > @general clear mid
   > @general mid n NOT LEGAL ADVICE
   > @Always low s CHECK GOV.UK
+  > @check bg westminster

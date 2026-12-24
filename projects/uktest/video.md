@@ -7,7 +7,7 @@
 SAM: [firm] In one year, people failed this test more than 105,000 times. Every try costs £50. That is more than £5 million, for wrong answers.
   > @0 bg testcentre
   > @£50 bg coins
-  > @£5 bg coinrow
+  > @£5 bg coinstack
   > @wrong bg stamp
   > @0 sfx riser .4
   > @105,000 top r FAILED 105,707 TIMES
@@ -208,7 +208,7 @@ SAM: [honest] Nobody official explains why. The Home Office does not publish whi
 ## s7 mood=tense
 SAM: [firm] Now, how to lose £50 without one wrong answer. One. The name on your booking does not match your ID, letter by letter. Two. You bring a photo of your passport, and not the real one. Three. You arrive late.
   > @0 bg door62
-  > @name bg forms
+  > @name bg clipboard
   > @photo bg phonecam
   > @late bg clock
   > @0 top r LOSE £50 AT THE DOOR

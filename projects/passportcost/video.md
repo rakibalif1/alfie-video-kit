@@ -159,7 +159,7 @@ SAM: [clear] If you are on the ten year road, you pay the work visa and the heal
 ## s5 mood=steady
 SAM: [clear] Next, permanent stay. The name is indefinite leave to remain. The fee is £3,226. For each person.
   > @0 bg homeoffice
-  > @fee bg forms
+  > @fee bg clipboard
   > @each bg flatmates
   > @0 top n STEP 4, PERMANENT STAY
   > @£3,226 price £3,226 | EACH PERSON

@@ -38,7 +38,7 @@ SAM: [clear] First, good news. When you land in the UK, your score is not bad. I
   > @exist top n IT DOES NOT EXIST YET
 SAM: [honest] But an empty page scares a lender. They cannot see if you pay your bills. So you can earn good money, and still get a no.
   > @0 bg emptyroom
-  > @bills bg payslip
+  > @bills bg taxform
   > @no bg stamp
   > @lender mid r NO HISTORY = RISK
   > @still clear mid
@@ -118,7 +118,7 @@ SAM: [excited] But there is one door open. When you apply for a credit card, HSB
 SAM: [honest] India was on the first list in 2023, but it is not on the page now. So check the page before you apply. And everyone should bring a copy of the credit report from home. Some lenders will read it.
   > @0 bg flag_in
   > @check bg laptop
-  > @copy bg forms
+  > @copy bg clipboard
   > @0 top n INDIA? NOT ON THE PAGE NOW
   > @check clear top
   > @copy word BRING A COPY
@@ -156,7 +156,7 @@ SAM: [firm] And never take cash from a credit card. The interest usually starts 
   > @same mid r INTEREST FROM DAY ONE
 SAM: [kind] One card can ask for a year at a UK address, and an income of £3,000 to £5,000. So use an eligibility checker first. It shows your chances, and other lenders cannot see it.
   > @0 bg bedroom1
-  > @income bg payslip
+  > @income bg taxform
   > @eligibility bg laptop_desk
   > @0 top n BEFORE YOU APPLY
   > @eligibility clear mid
@@ -210,7 +210,7 @@ SAM: [firm] Step six is what not to do. A serious missed payment, called a defau
   > @0 top r STEP 6, DO NOT DO THIS
   > @six word 6 YEARS
 SAM: [clear] Mistake two. Five applications in one week. Each one leaves a mark that lenders can see for a year. Experian says, no more than one every three months.
-  > @0 bg forms
+  > @0 bg clipboard
   > @mark bg stamp
   > @three bg calendar_wall
   > @0 top r TOO MANY APPLICATIONS
@@ -231,7 +231,7 @@ SAM: [calm] Yes. There is room on the door for two. But only one of you will get
   > @0 gag cross
 SAM: [clear] Mistake four. Paid apps that promise a fast score. Some cost up to £25 a month. In 2025 the regulator looked at products like this, and found little evidence that they help most people. Start with the free steps.
   > @0 bg phone_app
-  > @£25 bg coinrow
+  > @£25 bg coinstack
   > @regulator bg canary
   > @free bg teamcheer
   > @0 top r PAID APPS
@@ -243,7 +243,7 @@ ALFIE: [curious] Does my salary count? And my savings? And my mum's score?
   > bg piggybank
   > @salary list SALARY?@salary | SAVINGS?@savings | MUM'S SCORE?@mum's
 SAM: [clear] No, no, and no. Your salary and savings are not on the report. Parking fines are not there. And family at the same address does not matter, unless you share a joint account. And check your own score as often as you like. It never hurts.
-  > @0 bg payslip
+  > @0 bg taxform
   > @Parking bg street
   > @family bg livingroom
   > @check bg phone_app
