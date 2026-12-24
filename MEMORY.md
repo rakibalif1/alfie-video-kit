@@ -377,4 +377,10 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "UK Visa Sponsorship 2027: 32 Jobs Cut, These Still Work", 7:36, studio kit, 4 jokes, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/sponsorjobs/facts.md (HC 791, short list of 28 jobs from 1 Jan 2027 to 31 Jul 2028; going rates planned to change in spring 2027, so re-check before reusing).
 - PRIVACY LESSON: the kit photo `visa` showed a real traveller's name and passport number; now cropped to the stamps only. It was visible for a few seconds in earlier videos (scams, carfinance, carloan, carinsurance2, parttime2, uniranked); owner told, can blur in YouTube Studio. Run `tools/photo_sheet.py VIDEO.md OUT` before rendering and look for names, numbers, foreign text and wrong years.
 - For a spoken date use a drawn calendar page (screens_jobs.js `cal`), never a photo of an old calendar.
-- Queue now: passportcost voice recording, then creditscore, then uktest.
+
+## BRITISH PASSPORT COST VIDEO DONE (Dec 24 2026), queue 2 of 4
+- "The REAL Cost of a British Passport: £23,508 (2026)", 7:21, studio kit, 5 jokes, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/passportcost/facts.md (fees of December 2026, HC 791 rules from 27 January 2027; re-check before reusing).
+- Before voicing, run `tools/anchor_miss.py VIDEO.md` (words or photos that do not exist) and `tools/anchors.py VIDEO.md` (word said twice: write `@word/2`). Before trusting the voice watcher, check that `episode.json` exists: a wrong emotion tag in the script means nothing gets recorded.
+- Aim for a new picture every 2 to 4 seconds (tools/static.py lists the still parts). For Shorts, tall drawn screens need a phone-shaped version in photos/vert (screens_pass_vert.js): the characters' heads cover anything low.
+- Tools: tools/shortswatch.sh NAME renders the Shorts and restarts if it stops.
+- Queue now: creditscore (script + pictures ready, voice recording), then uktest (script + pictures ready).
