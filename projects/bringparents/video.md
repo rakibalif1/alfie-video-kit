@@ -62,9 +62,9 @@ SAM: [calm] Remember, the officer never meets your mum. The officer does not kno
   > @garden bg mumscarf
   > @paper bg blankpaper
 ALFIE: [warm] My mum cannot even leave her kitchen. She thinks that I do not eat.
-  > @0 bg kitchen
+  > @0 bg spices
 SAM: [curious] Do you eat?
-  > bg kitchen
+  > bg spices
 ALFIE: [proud] Of course. I had some toast on Tuesday.
   > bg face_win
 SAM: [quiet] It is Friday, Alfie. [JOKE]
@@ -130,7 +130,7 @@ SAM: [serious] Dad writes, two weeks. You write, three months. Dad writes that h
   > @compares bg office
   > @doubts bg face_worry
 SAM: [clear] So call them. Agree on the dates, the address and who pays for what. Then write the same thing in both places.
-  > @0 bg womanphone
+  > @0 bg oldphone
   > @dates bg calendar_wall
   > @address bg door62
   > @pays bg walletcards
@@ -160,7 +160,7 @@ SAM: [careful] People say that there is a rule of six months in every twelve. Th
 ## s8 mood=tense
 SAM: [firm] Mistake number five is the worst one. Fake papers.
   > @0 bg scr_par_list5
-  > @Fake bg handcuffs
+  > @Fake bg scr_par_fake
 SAM: [serious] An agent says, no problem, I will make you a nice bank statement. Do not do it. If the officer finds a false document, the visa must be refused. And your parent can be refused for the next ten years.
   > @0 bg man_phone
   > @statement bg scr_par_fake
@@ -169,7 +169,7 @@ SAM: [serious] An agent says, no problem, I will make you a nice bank statement.
 SAM: [quiet] Ten years. That is your graduation, your wedding, and maybe the first birthday of your child.
   > @0 bg scr_par_ten
   > @graduation bg gradcaps
-  > @wedding bg candles
+  > @wedding bg weddinghands
   > @birthday bg mumbaby
 ## s9 mood=steady
 SAM: [excited] Now, let us apply the right way. The visa is called the Standard Visitor visa. It costs £135 for each person, for up to six months.
@@ -193,7 +193,7 @@ SAM: [careful] Do not pay for expensive flights before the answer. And if a pape
   > @translation bg scr_par_trans
 SAM: [firm] And buy travel insurance. Accident and emergency is free. But if a visitor has to stay in hospital in England, the bill can be one and a half times the normal price.
   > @0 bg suitcases
-  > @emergency bg hosp1
+  > @emergency bg hospital
   > @stay bg ward2
   > @bill bg scr_par_nhs
 ALFIE: [curious] And what about her suitcase? She is bringing two shirts, and 21 kilos of food.
@@ -203,7 +203,7 @@ SAM: [careful] Check it first. From outside the European Union, meat and milk pr
   > @0 bg scr_par_food1
   > @Fish bg scr_par_food2
 ALFIE: [alarmed] Please, never tell my mum about the fish. [JOKE]
-  > bg fishmarket
+  > bg freshfish
 ## s10 mood=suspense
 SAM: [serious] What if the answer is still no? For most visitor visas, you cannot appeal. And the review that students and workers can ask for does not cover visitors.
   > @0 bg scr_par_letter
@@ -240,7 +240,7 @@ ALFIE: [excited] Sam! My mum got the visa! She lands on Sunday!
 SAM: [warm] That is wonderful, Alfie! What is she bringing?
   > bg arrivals
 ALFIE: [quiet] 20 kilos of fish. [JOKE]
-  > bg fishmarket
+  > bg funnyfish
 SAM: [clear] This is general information, not legal advice. Rules and prices change, so always check GOV.UK. And if this helped, send it to somebody who misses their parents.
   > @0 bg bigben
   > @prices bg laptop

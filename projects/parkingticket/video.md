@@ -76,7 +76,7 @@ SAM: [clear] So let us start with the council ticket. Outside London, it is usua
   > @14 clear mid
 SAM: [honest] If the ticket is fair, pay the half price, and move on. But if it is wrong, fight it. It is free, and more people win than you think.
   > @0 bg walletcards
-  > @wrong bg face_shout
+  > @wrong bg face_phonesuit
   > @free bg typing
   > @win bg jobsmile
 SAM: [clear] Step one. Write to the council quickly, with photos. Step two. If they say no, wait for a letter called a notice to owner. You then have 28 days to send a formal challenge.

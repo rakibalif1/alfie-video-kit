@@ -421,6 +421,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 1. TV licence letter: do you need one, what happens if you ignore it (projects/tvlicence, IN PROGRESS).
 2. Parking ticket: council or private, pay or appeal (projects/parkingticket).
 3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents).
+- State Dec 24, 18:35: scripts, facts, drawn screens, photos, YouTube texts and thumbnails are READY for all three. Only voice, timeline, scenes, render, mix, Shorts and pack remain, one video at a time (tvlicence voice is recording).
+- Refusal rates come from the Home Office table Vis_D02 (own sums, never from blogs). Before cutting out a new face, check it is not an old kit face under another name (compare with photos/face_*.jpg). In thumbs.json the 4th `cut` number is the HEIGHT: use 740 or more so nobody floats.
 
 ## CAR VIDEOS: NEW THUMBNAILS + TITLES (Dec 24 2026)
 - carinsurance2, carfinance and carloan are not on the public channel yet. Each now has 3 real-face thumbnails (thumbs.json) and a new search-first title (youtube.md); these replace the car rows made earlier in thumbs_v2.

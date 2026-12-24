@@ -4,10 +4,10 @@
   "bgc": "linear-gradient(90deg,rgba(150,10,20,0.82) 0%,rgba(150,10,20,0.42) 45%,rgba(150,10,20,.05) 78%)",
   "cut": [
    [
-    "face_roar",
+    "face_phonesuit",
     560,
     10,
-    800,
+    740,
     0
    ]
   ],
@@ -81,14 +81,14 @@
   "bgc": "linear-gradient(90deg,rgba(10,40,110,0.82) 0%,rgba(10,40,110,0.42) 45%,rgba(10,40,110,.05) 78%)",
   "cut": [
    [
-    "face_hairpull_c",
-    620,
-    6,
-    760,
+    "face_dusk",
+    560,
+    10,
+    740,
     0
    ]
   ],
-  "lift": 1.1,
+  "lift": 1.35,
   "text": [
    [
     "PAY?",

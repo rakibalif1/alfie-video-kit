@@ -78,7 +78,7 @@ SAM: [clear] Trap one. Live sport on a streaming app. If you watch a match live 
   > @match low r LIVE MATCH = LICENCE
 SAM: [clear] Trap two. TV channels on YouTube. A normal video is fine. But if a news channel shows its live programme there, you need a licence.
   > @0 bg scr_tv_trap2
-  > @normal bg phone_feed
+  > @normal bg phone_app
   > @news bg tvpile
   > @need bg laptop
 ALFIE: [curious] I watch the cricket on a channel from my country. That is not British TV!
@@ -205,7 +205,7 @@ SAM: [firm] Yes. That paper is the main evidence. So read every line before you 
 ## s7 mood=suspense
 SAM: [serious] Now, the mistake from the beginning. In England and Wales, the next step can be a letter called a single justice procedure notice. It is not another reminder. It is a criminal charge. And you have 21 days to answer.
   > @0 bg gowns
-  > @England bg stgeorge
+  > @England bg westminster
   > @letter bg letterslot
   > @reminder bg court
   > @21 bg scr_tv_21
