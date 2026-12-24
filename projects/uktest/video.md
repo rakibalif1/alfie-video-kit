@@ -117,7 +117,7 @@ ALFIE: [happy] 1918! I remember this one.
 SAM: [clear] That is the trap. In 1918, only some women over 30 could vote. Equal voting, at 21, came in 1928. Two dates, ten years apart. The test loves this.
   > @0 bg scr_a5
   > @some bg pankhurst
-  > @Two bg calendar_wall
+  > @Two bg suffrage
   > @some list 1918, SOME WOMEN 30+@some | 1928, ALL WOMEN 21+@1928
 SAM: [clear] Question six. One country is missing from the UK flag. Which one? England, Scotland, or Wales?
   > bg scr_q6

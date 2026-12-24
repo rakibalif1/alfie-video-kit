@@ -103,9 +103,9 @@ SAM: [calm] Iron Man has no problem. He built his own transport. You came in sea
 ## s4 mood=suspense
 SAM: [firm] Now the fork in the road. From the 27th of January 2027, most Skilled Workers need ten years before permanent stay. Not five.
   > @0 bg road_fork
-  > @27th bg calendar_wall
+  > @27th bg scr_jan27
   > @ten bg hourglass
-  > @0 top r FROM 27 JANUARY 2027
+  > @0 top r THE NEW RULE
   > @ten word 10 YEARS
   > @Not low r NOT 5
 SAM: [excited] But some people keep the five year road. One. You earn at least £50,271. Two. You do a degree level public job, for example nurse, doctor or teacher in the official health and education list.

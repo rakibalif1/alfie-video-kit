@@ -11,5 +11,5 @@ scr_register:card('Licensed sponsors',[['Skilled Worker employers','about 122,00
 scr_jobcode:card('Job code check',[['Programmer','2134'],['Data analyst','3544'],['Electrician','5241']],'#3a6ea5'),
 scr_payrate:card('Programmer: pay needed',[['Normal rate','£54,700'],['New graduate rate','£38,290',G]],G),
 scr_apply:card('My application',[['Job code checked','✓',G],['Pay checked','✓',G],['Employer on the list','✓',G]],N),
-scr_jan1:cal('JANUARY 2027',1,'Friday'),scr_jul28:cal('JULY 2028',31,'Monday'),scr_jul25:cal('JULY 2025',22,'Tuesday')};
+scr_jan1:cal('JANUARY 2027',1,'Friday'),scr_jan27:cal('JANUARY 2027',27,'Wednesday'),scr_jul28:cal('JULY 2028',31,'Monday'),scr_jul25:cal('JULY 2025',22,'Tuesday')};
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});for(const k in S){await p.setContent(S[k]);await p.screenshot({path:O+k+'.jpg',type:'jpeg',quality:86})}await b.close()})()
