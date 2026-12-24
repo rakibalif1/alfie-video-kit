@@ -77,7 +77,7 @@ SAM: [clear] Many people think that there is a magic number. Put £5,000 in dad'
   > @0 bg face_coin
   > @£5,000 bg scr_par_bank1
   > @safe bg scr_par_bank1
-  > @Wrong bg face_gasp
+  > @Wrong bg face_scared
   > @book bg scr_par_nolevel
 SAM: [careful] And money that arrived last week looks strange. The officer can ask, where did this come from?
   > @0 bg scr_par_bank2

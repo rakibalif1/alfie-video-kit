@@ -15,7 +15,7 @@ SAM: [firm] You find a parking ticket on your car. £100. You pay it fast, becau
   > @fast clear mid
   > @lose word TOO LATE
 ALFIE: [alarmed] I paid my last one in four minutes!
-  > bg face_gasp
+  > bg face_head
 SAM: [excited] Then listen. Since 21 December 2026, there are new rules for private car parks. Some tickets should be cancelled. Some must drop from £100 to only £20. But nobody does it for you. You have to ask.
   > @0 bg garage1
   > @December bg calendar_wall

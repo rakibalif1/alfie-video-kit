@@ -261,7 +261,7 @@ SAM: [serious] And now, your visa. Many people think, it is only a fine, like a 
   > @Home bg homeoffice
   > @conviction bg folders
 ALFIE: [alarmed] So one cartoon, and I lose my visa?
-  > @0 bg face_gasp
+  > @0 bg kidtablet
   > @visa bg arrivals2
 SAM: [honest] No, not automatically. For most visas, they look at the whole story. How serious it was, and how long ago. They may refuse you, but they do not have to.
   > @0 bg face_smile
