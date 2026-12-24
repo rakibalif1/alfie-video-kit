@@ -410,3 +410,12 @@ scr_a10 | drawn by studio_kit | own work
 scr_flag | drawn by studio_kit | own work
 mahomed | File:Sake Dean Mahomed.jpg | Public domain | .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor | commons.wikimedia.org
 suffrage | File:Annie Kenney and Christabel Pankhurst.jpg | Public domain | Unknown authorUnknown author | commons.wikimedia.org
+windermere | File:Windermere Lake District from hill.JPG | CC BY 3.0 | Abbasi1111 | commons.wikimedia.org
+isleman | File:Loch Promenade - Douglas - Isle of Man - kingsley - 20-APR-09.jpg | CC BY-SA 3.0 | Gregory J Kingsley | commons.wikimedia.org
+caernarfon | File:Caernarfon Castle 1994.jpg | CC BY 4.0 | Herbert Ortner | commons.wikimedia.org
+canterbury | File:Canterbury Cathedral evening (4902497028).jpg | CC BY 2.0 | Tony Hisgett from Birmingham, UK | commons.wikimedia.org
+lochness | File:LochNessUrquhart.jpg | CC BY-SA 2.0 | Sam Fentress | commons.wikimedia.org
+belfast | File:Belfast City Hall - Belfast, Northern Ireland, UK - August 13, 2017 - 01.jpg | CC BY 4.0 | Giorgio Galeotti | commons.wikimedia.org
+abbey | File:Westminster Abbey, Westminster.jpg | GFDL | Antiquary | commons.wikimedia.org
+pankhurst | File:Emmeline Pankhurst addresses crowd.jpg | Public domain | Topical Press Agency, photographer unknown | commons.wikimedia.org
+douglasharbour | File:Douglas Douglas Head View to Douglas Harbour 03.jpg | CC BY 4.0 | Zairon | commons.wikimedia.org
