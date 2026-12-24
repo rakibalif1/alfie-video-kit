@@ -5,8 +5,13 @@
 
 ## s1 mood=tense
 SAM: [firm] Last year in the UK, more than 730,000 tax refunds were never claimed. The average one was £855.
-  > @0 bg thames
-  > @tax bg taxform
+  > @0 bg taxform
+  > @UK bg thames
+  > @730,000 bg highst
+  > @tax bg coinstack
+  > @0 top n REAL MONEY, NOBODY ASKED
+  > @730,000 clear top
+  > @730,000 word 730,000
   > @claimed bg emptychair
   > @average bg coins
   > @0 sfx riser .4
@@ -197,7 +202,7 @@ SAM: [kind] Then check it today. And that paper from your old boss is called a P
   > @give bg handshake1
   > @slices bg scr_pzwait
   > @P45 word P45
-  > @give clear word
+  > @give clear mid
 ## s5 mood=steady
 SAM: [excited] Now, let us get your money. First, know the calendar. The tax year ends on the 5th of April. Then HMRC does the maths. From June to the end of November, they send letters.
   > @0 bg coinstack
@@ -215,7 +220,7 @@ SAM: [clear] If you get the letter, it is called a P800. Go to GOV.UK, type the 
   > @0 bg scr_p800
   > @GOV.UK bg typing
   > @number bg scr_p800
-  > @National bg bankcards
+  > @National bg hmrc
   > @bank bg phonecam
   > @five bg calendar_wall
   > @cheque bg signing
@@ -265,6 +270,7 @@ SAM: [clear] That happens too. Say you have two jobs, and both bosses gave you a
   > @0 bg warehouse
   > @two bg barista
   > @both bg scr_pz2
+  > @ate top r TWO PIZZAS, ONE ALLOWED
 ALFIE: [surprised] Two whole pizzas? That explains my trousers.
   > bg scr_pz2
 SAM: [calm] The pizza is a tax problem. The trousers are a separate problem. [JOKE]
@@ -282,7 +288,8 @@ SAM: [clear] If it is more, or they cannot take it from your pay, they write to 
   > @ignore bg folders
   > @ignore low r DO NOT IGNORE IT
 SAM: [excited] And here is something most people never hear. If HMRC had the right information, did not use it, and told you more than a year late, you can ask them to cancel the bill. It is not automatic, and they can say no. But you can ask, before you pay.
-  > @0 bg crowd
+  > @0 bg lecture
+  > @right bg folders
   > @information bg dataroom
   > @year bg calendar13
   > @cancel bg contract
@@ -293,6 +300,8 @@ SAM: [firm] Now the danger. You get a text. Your tax refund is ready, tap here. 
   > @0 bg rainnight
   > @text bg phone_feed
   > @refund bg scr_txscam
+  > @message bg womanphone
+  > @bank bg bankcards
   > @scam bg handcuffs
   > @Close bg phonecam
   > @real bg phone_app
@@ -300,6 +309,9 @@ SAM: [firm] Now the danger. You get a text. Your tax refund is ready, tap here. 
 SAM: [careful] And be careful with refund companies. One big company takes 36 percent. From £855, that is more than £300. For a claim that is free.
   > @0 bg handshake1
   > @36 bg scr_txfee
+  > @£300 bg emptychair
+  > @£300 mid r THEY KEEP £308
+  > @claim clear mid
   > @claim bg typing
   > @free tape IT IS FREE!
 ## s7 mood=warm
@@ -317,12 +329,12 @@ SAM: [clear] And you can add the last four years. So that is £60, or £125. But
   > @£60 bg coinstack
   > @£125 bg coins
   > @company bg handshake
-  > @nothing bg emptychair
+  > @would bg emptychair
   > @four top t THIS YEAR + 4 YEARS BACK
   > @company clear top
   > @smallest mid r £60 REFUND, £60 FEE
-  > @nothing clear mid
-  > @nothing word £0
+  > @would clear mid
+  > @would word £0
 SAM: [warm] So here is your plan for tonight. One. Find your payslip, and read the tax code. Two. Open the HMRC app, and check your jobs and each of the last four years. Have your passport and your National Insurance number ready. Three. If they owe you, claim it yourself.
   > @0 bg sunset
   > @payslip bg scr_txm1
@@ -351,4 +363,7 @@ SAM: [warm] Tell me in the comments, which tax code is on your payslip? Just the
 SAM: [calm] Subscribe for more clear guides to life in the UK. This is general information, not tax or financial advice. Rules can change, so always check GOV.UK.
   > @0 bg tower
   > @general bg bigben
+  > @financial bg westminster
+  > @Rules bg canary
   > @check bg london_night
+  > @check low n ALWAYS CHECK GOV.UK
