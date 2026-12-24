@@ -36,10 +36,10 @@ SAM: [clear] It is a real government scheme, and it is on GOV.UK. Today I will s
   > @who bg nurseteam
   > @mistakes bg emptychair
   > @apply bg phonecam
-  > @visa bg passports
+  > @visa bg scr_ih_old
   > @who list 1. WHO CAN CLAIM@who | 2. MISTAKES THAT COST YOU@mistakes | 3. HOW TO APPLY@apply
   > @rule clear mid
-  > @rule low t YOUR OLD VISA COUNTS
+  > @rule top t YOUR OLD VISA COUNTS
 ## s2 mood=calm
 SAM: [warm] First, what is this money? When you apply for most UK visas, you pay a health surcharge. People call it the I H S. It lets you use the NHS.
   > @0 bg coins
@@ -61,7 +61,7 @@ SAM: [story] Now imagine a theme park. You buy a ticket. It is not cheap. One we
   > @job bg coaster2
   > @staff bg scr_ih_ticket0
   > @money bg coins
-  > @staff tape STAFF DO NOT PAY
+  > @staff top r STAFF DO NOT PAY
 ALFIE: [excited] So I work there now! Do I still have to wait in the queue?
   > @0 bg ferris1
   > @queue bg crowd
@@ -98,9 +98,9 @@ SAM: [clear] Care assistants. Hospital receptionists. Hospital cleaners. People 
   > @must bg nurses
 ALFIE: [proud] Last week, I put a plaster on my flatmate. Is that healthcare?
   > @0 bg flatmates
-  > @plaster bg pills
+  > @plaster bg scr_ih_dino
 SAM: [calm] It was a sticker. With a dinosaur on it. [JOKE]
-  > bg flatmates
+  > bg scr_ih_dino
 SAM: [clear] Your employer matters too. It should be the NHS, or a company registered with a health regulator. In England, that is the C Q C. Not sure? Search the name of your care home on the C Q C website, or ask your manager.
   > @0 bg hospital
   > @company bg care
@@ -115,7 +115,7 @@ SAM: [clear] More than one job can count. If you are self-employed, that can cou
   > @one low t 2 JOBS: OK
   > @volunteer low r UNPAID: NO
 SAM: [careful] And your visa? This is for visas where you choose your own job. A Graduate visa, a Student visa, or a visa as somebody's husband, wife or partner. If you have a Health and Care Worker visa, you never paid this money, so there is nothing to give back.
-  > @0 bg visa
+  > @0 bg stamp
   > @Graduate bg gradcaps
   > @Student bg studentroom
   > @husband bg dadchild
@@ -137,7 +137,7 @@ SAM: [clear] Now the two numbers that decide everything. Number one is 16. You n
   > @Number bg scr_ih_16
   > @every bg calendar_wall
   > @average bg scr_ih_416
-  > @average top n 16 x 26 WEEKS = 416 HOURS
+
 ALFIE: [worried] I did 12 hours last week. Is it finished?
   > bg sticky
 SAM: [relieved] No. A quiet week is fine if other weeks are busy. Add up the hours on your payslips. For 26 weeks, you need about 416 hours.
@@ -150,7 +150,7 @@ SAM: [careful] Students, be careful. In term time, most degree students can work
   > @term bg lecture
   > @safe bg scr_ih_road
   > @Never bg homeoffice
-  > @Never low r NEVER OVER 20 IN TERM
+  > @break low r NEVER OVER 20 IN TERM
 SAM: [clear] Number two is 28. In those six months, you cannot have more than 28 days with no job, or with unpaid leave. Paid holiday is fine. Sick pay is fine. Maternity leave is fine.
   > @0 bg calendar13
   > @28 bg scr_ih_28
@@ -164,20 +164,20 @@ ALFIE: [thinking] So if I go home to see my mum for six weeks, unpaid?
   > @unpaid bg arrivals
 SAM: [firm] Then those six months do not count. Go for four weeks, and hug her faster. [JOKE]
   > @0 bg scr_ih_28
-  > @hug bg dadchild
+  > @hug bg mumchild
 SAM: [clear] If you take a longer break, you do not lose everything. You start a new six months on the day you go back to work.
   > @0 bg takeoff
   > @start bg scr_ih_ticket4
   > @back bg carer2
-  > @new low t START A NEW 6 MONTHS
+  > @new top t START A NEW 6 MONTHS
 ## s5 mood=tense
 SAM: [serious] Now the part that is very easy to miss. The scheme goes back to the 31st of March 2020. And it is not only for the visa you have today. You can claim for an old visa too.
   > @0 bg hourglass
   > @31st bg scr_ih_old
-  > @today bg passports
+
   > @old bg scr_ih_old
   > @March top n BACK TO 31 MARCH 2020
-  > @old low t OLD VISA: YES
+  > @old top t OLD VISA: YES
 ALFIE: [wide-eyed] I worked in a care home when I was a student! Two years ago!
   > @0 bg carer1
   > @student bg studentroom
@@ -185,19 +185,22 @@ SAM: [excited] Then find those payslips. If you had the hours, that is another c
   > @0 bg folders
   > @hours bg scr_ih_416
   > @number bg scr_ih_ref
-  > @old low t USE THE OLD NUMBER
+  > @old top t USE THE OLD NUMBER
 SAM: [clear] How much is each piece? It depends on what you paid. About half of the price for one year.
   > @0 bg calculator
   > @paid bg coins
   > @half bg scr_ih_rates
 SAM: [clear] If you applied after February 2024, a piece is £517.50, or £388 for students. Before that, it was £312, or £235 for students.
   > @0 bg scr_ih_rates
+  > @£388 bg students_hull
+  > @£388 top t £388 FOR STUDENTS
+  > @Before clear top
   > @Before bg scr_ih_rates2
 SAM: [alarmed] And here is how you can lose a piece. The six months must fit fully inside your visa. Look. You have a 2 year visa, but you find a care job two months late.
   > @0 bg face_worry
   > @fit bg scr_ih_ticket4
   > @late bg scr_ih_t3
-  > @lose tape LOST?
+  > @lose top r HOW A PIECE IS LOST
 SAM: [firm] Now only 3 full pieces fit. The last one goes over the end of your visa, so it is gone. That is £517 lost, because of two months.
   > @0 bg scr_ih_t3
   > @gone bg emptyroom
@@ -225,10 +228,10 @@ ALFIE: [wide-eyed] £5,000! That is a car!
 SAM: [honest] It is a small, old car. But yes. Two warnings. If only your partner works in care, then your partner and the children can claim, but not you. And if your partner is British or settled here, then you must do the care work yourself.
   > @0 bg oldyellow
   > @warnings bg worriedman
-  > @partner bg carer1
-  > @British bg passports
+  > @partner bg scr_ih_rule1
+  > @British bg scr_ih_rule2
   > @yourself bg carer3
-  > @yourself low n YOU MUST DO THE CARE WORK
+
 ## s7 mood=steady
 SAM: [clear] Now let us apply. It takes 5 steps. Step one. Search for immigration health surcharge refund on GOV.UK. Choose the page for health and care.
   > @0 bg laptop
@@ -247,9 +250,9 @@ SAM: [careful] Step three. Payslips for all six months. They must show your name
   > @three top n STEP 3: PAYSLIPS
 ALFIE: [proud] Easy! I took a photo of mine. You can see my thumb, my lunch, and a bit of the payslip.
   > @0 bg phonecam
-  > @lunch bg kitchen
+  > @lunch bg scr_ih_thumb
 SAM: [calm] The lunch is very clear. [JOKE]
-  > bg kitchen
+  > bg scr_ih_thumb
 SAM: [clear] If your payslips do not show the hours, ask your employer for a signed letter. It needs your job title, your start date, your hours, and your National Insurance number.
   > @0 bg signing
   > @letter bg scr_ih_letter
@@ -264,7 +267,7 @@ SAM: [alarmed] Now a big one. The money does not go to the bank account you choo
   > @card bg scr_ih_card
   > @agent/2 bg handshake1
   > @uncle/2 bg manphone2
-  > @card low r BACK TO THE CARD THAT PAID
+  > @card top r BACK TO THE CARD THAT PAID
 SAM: [clear] So check who paid before you apply. And if that card is closed, call the helpline first. The number is on the same GOV.UK page.
   > @0 bg walletcards
   > @closed bg walletcards
@@ -283,12 +286,13 @@ SAM: [clear] You have 90 days to ask for a review. Maybe you just need a better 
   > @0 bg court
   > @letter bg scr_ih_letter
   > @child bg mumchild
-  > @90 low t 90 DAYS TO ASK
+  > @90 top t 90 DAYS TO ASK
+  > @child clear top
 SAM: [clear] Some refunds are automatic. Your visa was refused. You cancelled before they decided. Or you changed visa, and paid twice for the same six months or more. For those, you do nothing.
   > @0 bg stamp
   > @refused bg stamps_multi
   > @cancelled bg headhands
-  > @changed bg visa
+  > @changed bg walletcards
   > @nothing bg beach
   > @refused list VISA REFUSED@refused | CANCELLED IN TIME@cancelled | PAID TWICE, 6 MONTHS+@twice
 SAM: [honest] But if you leave the UK early, you do not get the rest back. And I could not find a clear rule for people who already left, or who are now settled. If that is you, call the helpline and ask.
@@ -300,7 +304,7 @@ SAM: [hopeful] So here is your plan for tonight. One, find your payslips. Two, a
   > @0 bg notebook
   > @payslips bg folders
   > @hours bg calculator
-  > @visa bg passports
+  > @visa bg stamp
   > @form bg laptop
   > @One list 1. FIND YOUR PAYSLIPS@payslips | 2. ADD UP THE HOURS@hours | 3. FIND YOUR IHS NUMBERS@number
 SAM: [warm] You look after people in this country. This money is for you. So ask for it. Alfie, what will you do with yours?
@@ -316,4 +320,5 @@ SAM: [kind] He understood everything. This is general information, not legal adv
   > @general bg bigben
   > @check bg laptop_desk
   > @send bg carer1
+  > @works bg nurseteam
   > @send low t SEND IT TO A CARER
