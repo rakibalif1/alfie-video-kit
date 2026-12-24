@@ -1,9 +1,9 @@
 # TITLE (recommended)
-PCP vs HP vs Lease vs Cash: 2 Trap You (UK 2026)
+PCP vs HP vs Lease vs Cash: Which Is Better? (UK 2026)
 
 Other titles for a later test:
-- 5 Ways to Pay for a Car in the UK: Only 1 Gets You Home Rich
-- Car Finance UK Explained: PCP, HP, Loan, Lease or Cash? (2026)
+- Best Way to Buy a Car in the UK: PCP, HP, Lease or Cash? (2026)
+- PCP vs Lease UK: What Happens If You Leave Early? (2026)
 
 # DESCRIPTION
 Five Alfies. One £20,000 car. Five ways to pay: cash, bank loan, HP, PCP and lease. Then, in month 18, all five have to leave the UK. One flies home with £11,000. Two get a bill. Which one would you be?

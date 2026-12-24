@@ -1,3 +1,120 @@
-[{"name":"A_3000_to_give_it_back","photo":"lot1","dark":0.55,"text":[["£3,000",30,20,300,"#F2A541",-3],["TO GIVE",34,330,170,"#F4EDE1"],["IT BACK",34,496,170,"#F4EDE1"]],"figs":[["alif",850,60,1.5,false,"S"]]},
- {"name":"B_dont_sign_this","photo":"contract","dark":0.5,"text":[["DON'T",30,16,270,"#F4EDE1"],["SIGN THIS",30,290,190,"#F2A541",-3]],"pill":["CAR FINANCE UK",40,560,"#D1495B","#F4EDE1",72],"figs":[["samf",850,40,1.6,true,"S"]]},
- {"name":"C_visa_ends_bill_stays","photo":"visa","dark":0.6,"text":[["VISA ENDS",30,24,190,"#F4EDE1"],["BILL STAYS",30,216,190,"#D1495B"],["£3,000",30,412,270,"#F2A541",-3]],"figs":[["alif",880,90,1.35,false,"S"]]}]
+[
+ {
+  "name": "A_3000_trap",
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.4) 45%,rgba(52,16,110,.05) 78%)",
+  "cut": [
+   [
+    "face_head",
+    590,
+    55,
+    700,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "£3,000",
+    35,
+    50,
+    230,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "TRAP",
+    45,
+    300,
+    240,
+    "#FFFFFF",
+    -3
+   ]
+  ],
+  "photo": "dealer",
+  "blur": 1.5
+ },
+ {
+  "name": "B_car_gone",
+  "bgc": "linear-gradient(90deg,rgba(130,10,20,0.8) 0%,rgba(130,10,20,0.4) 45%,rgba(130,10,20,.05) 78%)",
+  "cut": [
+   [
+    "face_meeting_c",
+    655,
+    10,
+    860,
+    0
+   ]
+  ],
+  "lift": 1.12,
+  "text": [
+   [
+    "CAR GONE",
+    40,
+    40,
+    185,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "STILL PAY",
+    40,
+    265,
+    185,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "photo": "dealer",
+  "blur": 1.5,
+  "pill": [
+   "£3,000 MORE",
+   40,
+   545,
+   "#14213D",
+   "#fff",
+   90
+  ]
+ },
+ {
+  "name": "C_353_month",
+  "bgc": "linear-gradient(90deg,rgba(0,80,110,0.8) 0%,rgba(0,80,110,0.4) 45%,rgba(0,80,110,.05) 78%)",
+  "cut": [
+   [
+    "puzzled",
+    640,
+    20,
+    900,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "£353",
+    40,
+    30,
+    270,
+    "#FFD60A",
+    -2
+   ],
+   [
+    "A MONTH?",
+    40,
+    335,
+    150,
+    "#FFFFFF",
+    -2
+   ]
+  ],
+  "photo": "dealer2",
+  "blur": 3,
+  "pill": [
+   "REAL PRICE: £22,709",
+   40,
+   545,
+   "#D1201F",
+   "#fff",
+   66
+  ]
+ }
+]

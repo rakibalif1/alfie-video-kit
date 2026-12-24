@@ -1,9 +1,9 @@
 # TITLE (recommended)
-Car Finance UK on a Visa: The £3,000 Trap (2026)
+Car Finance on a UK Visa: What If You Leave Early? (2026)
 
 Other titles for a later test:
-- Never Finance a Car in the UK Like This (2026)
-- £353 a Month? 7 Car Finance Mistakes Newcomers Make (UK)
+- Car Finance UK Explained: 7 Mistakes Newcomers Make (2026)
+- PCP Car Finance UK: How to Get Out Early (2026)
 
 # DESCRIPTION
 £353 a month sounds easy. Then your visa ends, you give the car back, and you still owe £3,000. Here are 7 car finance mistakes newcomers make in the UK, the legal way out (the half rule), and the truth about the car finance payout.

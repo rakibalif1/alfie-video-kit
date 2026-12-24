@@ -523,3 +523,7 @@ scr_ih_dino | drawn by studio_kit | own work | studio_kit | -
 scr_ih_thumb | drawn by studio_kit | own work | studio_kit | -
 scr_ih_rule1 | drawn by studio_kit | own work | studio_kit | -
 scr_ih_rule2 | drawn by studio_kit | own work | studio_kit | -
+face_laugh | negative-space-man-happy-smile-man-worker-pixabay-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+face_boss | business-man_0B9JNUXH33.jpg | CC0 | stocksnap.io | stocksnap.io
+face_look | negative-space-female-dress-fashion.jpg | CC0 | negativespace.co | negativespace.co
+face_side | iso-republic-model-urban-makeup.jpg | CC0 | isorepublic.com | isorepublic.com
