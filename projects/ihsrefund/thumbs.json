@@ -76,10 +76,10 @@
   "bgc": "radial-gradient(circle at 72% 45%,#f04438,#8d1414)",
   "cut": [
    [
-    "face_phone",
-    600,
-    -10,
-    1500,
+    "face_phone_c",
+    590,
+    40,
+    690,
     0
    ]
   ],
