@@ -707,3 +707,11 @@ scr_par_care | drawn by studio_kit | own work | studio_kit | -
 scr_par_plan1 | drawn by studio_kit | own work | studio_kit | -
 scr_par_plan2 | drawn by studio_kit | own work | studio_kit | -
 scr_par_plan3 | drawn by studio_kit | own work | studio_kit | -
+face_hands | prayer-1.jpg | CC0 | isorepublic.com | isorepublic.com
+face_pink | iso-republic-model-urban-makeup.jpg | CC0 | isorepublic.com | isorepublic.com
+face_fence | iso-republic-woman-thinking-black.jpg | CC0 | isorepublic.com | isorepublic.com
+face_pillow | negative-space-woman-lounge.jpg | CC0 | negativespace.co | negativespace.co
+face_hairpull | business-team_2C05UHUIR8.jpg | CC0 | stocksnap.io | stocksnap.io
+face_roar | angry-man.jpg | CC0 | isorepublic.com | isorepublic.com
+face_blue | hipster-man_ITSOCGEJFY.jpg | CC0 | stocksnap.io | stocksnap.io
+face_cowboy | cowboy-man_09YLYTDCOY.jpg | CC0 | stocksnap.io | stocksnap.io
