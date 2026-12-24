@@ -311,7 +311,7 @@ SAM: [excited] One more gift. Do you wash your own work uniform? You can claim f
   > @nurses bg nurses
   > @care bg care
   > @many list MANY UNIFORMS=£12 A YEAR@£12 | NURSES, CARERS=£25 A YEAR@£25
-SAM: [clear] And you can add the last four years. So that is £60, or £125. But remember that company? Their smallest fee is £60. So you would get nothing.
+SAM: [clear] And you can add the last four years. So that is £60, or £125. But remember that company? Their smallest fee is £60. So from a £60 refund, you would get nothing.
   > @0 bg washer
   > @four bg calendar13
   > @£60 bg coinstack
