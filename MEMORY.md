@@ -412,6 +412,11 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Kit: `tools/vert_fit.py` phone copies fill the whole frame (no band behind the card). Own phone crops made for `mumchild` and `oldyellow`: in Shorts the middle of a wide photo is used, so a person at the side is cut off unless `photos/vert/NAME.jpg` exists. `oldyellow` shows a number plate in Shorts without that crop.
 - Do not use the photo `passports` (foreign passports) or `visa` (US stamps) for UK visas: use `stamp` or a drawn screen.
 
+## NEW THUMBNAILS + TITLES FOR UNIVERSITIES AND STUDENT JOBS (Dec 24 2026)
+- 3 real-face thumbnails each (projects/uniranked/thumbs_v2.json, projects/parttime2/thumbs_v2.json; these replace the single ones in projects/thumbs_v2) and new search-first titles (their youtube.md). Faces now used up: face_glasses, face_curly, face_wow, face_redman, face_bigsmile, face_headphones.
+- Both videos showed the photo of a real person's visa page (name, number) for 3 seconds. Fixed by putting `stamp` into the scene's own assets folder and re-rendering that one scene. Upload only the files whose pack was rebuilt on Dec 24.
+- How to see what is on the channel: youtube.com/@desithinkersuk/videos with a consent cookie, or feeds/videos.xml?channel_id=... (last 15). On Dec 24 evening 16 long videos were up. NOT up: uniranked, parttime2, carinsurance2, carfinance, carloan, sponsorjobs, passportcost, creditscore, uktest, taxrefund, ihsrefund.
+
 ## TOPIC QUEUE (owner approved Dec 24 2026 evening, make in this order, full creative control, no "go" needed)
 1. TV licence letter: do you need one, what happens if you ignore it (projects/tvlicence, IN PROGRESS).
 2. Parking ticket: council or private, pay or appeal (projects/parkingticket).

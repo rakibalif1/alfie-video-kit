@@ -523,3 +523,9 @@ scr_ih_dino | drawn by studio_kit | own work | studio_kit | -
 scr_ih_thumb | drawn by studio_kit | own work | studio_kit | -
 scr_ih_rule1 | drawn by studio_kit | own work | studio_kit | -
 scr_ih_rule2 | drawn by studio_kit | own work | studio_kit | -
+face_glasses | man-glasses.jpg | CC0 | isorepublic.com | isorepublic.com
+face_curly | iso-republic-female-portrait-piercings-tattoos-smile.jpg | CC0 | isorepublic.com | isorepublic.com
+face_wow | negative-space-smiling-young-male-adult.jpg | CC0 | negativespace.co | negativespace.co
+face_redman | man-thumbsup_ZUAZ22R9AL.jpg | CC0 | stocksnap.io | stocksnap.io
+face_bigsmile | negative-space-model-happy-smile.jpg | CC0 | negativespace.co | negativespace.co
+face_headphones | negative-space-handsome-man-listening-music-headphones-bruce-mars-thumb-1.jpg | CC0 | negativespace.co | negativespace.co

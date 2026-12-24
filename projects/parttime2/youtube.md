@@ -1,9 +1,9 @@
 # TITLE (recommended)
-£27 an Hour? Highest-Paying Student Jobs UK (2026)
+Highest Paying Part-Time Jobs for Students in the UK (2026)
 
 Other titles for a later test:
-- 10 Student Jobs That Pay More Than Bar Work (UK 2026)
-- Stop Doing £12 Jobs: Highest-Paid Part-Time Jobs for UK Students
+- Part-Time Jobs for Students in the UK: Up to £27 an Hour (2026)
+- Best Paid Student Jobs UK 2026: Same 20 Hours, Double the Pay
 
 # DESCRIPTION
 £27.62 an hour, in the same 20 hours a week. These are the 10 highest-paid part-time jobs a UK student can aim for, with real 2026 pay, plus the viral "student jobs" that can break your Student visa.

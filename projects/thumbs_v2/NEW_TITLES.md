@@ -5,13 +5,13 @@ Change both in YouTube Studio: Content, click the video, change the title, uploa
 | Thumbnail file | New title |
 |---|---|
 | the 4 sponsorship pictures (A to D) | keep your title: UK Visa Sponsorship 2027: 32 Jobs Cut, These Still Work |
-| parttime2.jpg | Highest Paid Part-Time Jobs for Students in the UK (2026) |
+| projects/parttime2/thumbs_v2.json (3 new, A first) | Highest Paying Part-Time Jobs for Students in the UK (2026) |
 | scams.jpg | 7 UK Scams That Target International Students (2026) |
 | housing.jpg | UK Tenancy Deposit Not Protected? How to Claim (2026) |
 | creditscore.jpg | UK Credit Score From Zero: What Banks Really Check (2026) |
 | passportcost.jpg | British Passport Cost 2026: Every Fee From Visa to Citizen |
 | uktest.jpg | Life in the UK Test 2026: Practice Quiz With Answers |
-| uniranked.jpg | Best UK Universities for Graduate Pay: Top 10 (2026) |
+| projects/uniranked/thumbs_v2.json (3 new, A first) | UK Universities Ranked by Real Graduate Salary: Top 10 (2026) |
 | carinsurance2.jpg | Car Insurance UK: Foreign Licence vs UK Licence Price (2026) |
 | carfinance.jpg | Car Finance on a UK Visa: Watch Before You Sign (2026) |
 | carloan.jpg | PCP vs HP vs Lease vs Cash: Which Costs Least? (UK 2026) |
