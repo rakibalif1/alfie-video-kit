@@ -529,3 +529,7 @@ face_wow | negative-space-smiling-young-male-adult.jpg | CC0 | negativespace.co 
 face_redman | man-thumbsup_ZUAZ22R9AL.jpg | CC0 | stocksnap.io | stocksnap.io
 face_bigsmile | negative-space-model-happy-smile.jpg | CC0 | negativespace.co | negativespace.co
 face_headphones | negative-space-handsome-man-listening-music-headphones-bruce-mars-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+face_laugh | negative-space-man-happy-smile-man-worker-pixabay-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+face_boss | business-man_0B9JNUXH33.jpg | CC0 | stocksnap.io | stocksnap.io
+face_look | negative-space-female-dress-fashion.jpg | CC0 | negativespace.co | negativespace.co
+face_side | iso-republic-model-urban-makeup.jpg | CC0 | isorepublic.com | isorepublic.com

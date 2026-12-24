@@ -12,9 +12,9 @@ Change both in YouTube Studio: Content, click the video, change the title, uploa
 | passportcost.jpg | British Passport Cost 2026: Every Fee From Visa to Citizen |
 | uktest.jpg | Life in the UK Test 2026: Practice Quiz With Answers |
 | projects/uniranked/thumbs_v2.json (3 new, A first) | UK Universities Ranked by Real Graduate Salary: Top 10 (2026) |
-| carinsurance2.jpg | Car Insurance UK: Foreign Licence vs UK Licence Price (2026) |
-| carfinance.jpg | Car Finance on a UK Visa: Watch Before You Sign (2026) |
-| carloan.jpg | PCP vs HP vs Lease vs Cash: Which Costs Least? (UK 2026) |
+| use projects/carinsurance2/thumbs.json (A, B, C) | Car Insurance UK on a Foreign Licence: How to Pay Less (2026) |
+| use projects/carfinance/thumbs.json (A, B, C) | Car Finance on a UK Visa: What If You Leave Early? (2026) |
+| use projects/carloan/thumbs.json (A, B, C) | PCP vs HP vs Lease vs Cash: Which Is Better? (UK 2026) |
 
 ## On your Shorts
 Remove #sims4, #pokemon and #haveitoldyoulatelythatiloveyou. They tell YouTube to show a UK visa video to gamers. Use only: #ukvisa #internationalstudents #studyinuk #lifeinuk

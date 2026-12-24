@@ -421,3 +421,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 1. TV licence letter: do you need one, what happens if you ignore it (projects/tvlicence, IN PROGRESS).
 2. Parking ticket: council or private, pay or appeal (projects/parkingticket).
 3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents).
+
+## CAR VIDEOS: NEW THUMBNAILS + TITLES (Dec 24 2026)
+- carinsurance2, carfinance and carloan are not on the public channel yet. Each now has 3 real-face thumbnails (thumbs.json) and a new search-first title (youtube.md); these replace the car rows made earlier in thumbs_v2.
+- Faces now used too: face_side, face_look, face_meeting_c, puzzled, face_boss, face_laugh, face_laptophead_c. Pick new people next time.

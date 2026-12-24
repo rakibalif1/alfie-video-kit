@@ -1,9 +1,9 @@
 # TITLE (recommended)
-£1,234 or £595? Car Insurance UK, Foreign Licence (2026)
+Car Insurance UK on a Foreign Licence: How to Pay Less (2026)
 
 Other titles for a later test:
-- Cheap Car Insurance UK on a Foreign Licence: 7 Ways (2026)
-- Foreign Licence? 7 Legal Ways to Cut UK Car Insurance
+- Cheap Car Insurance UK for International Licence Holders (2026)
+- Car Insurance UK for New Drivers From Abroad (2026)
 
 # DESCRIPTION
 £1,234 a year on a foreign licence. £595 on a full UK licence, same age group. Here are 7 legal ways to pay less for car insurance in the UK, plus the viral tricks that are fraud.
@@ -36,6 +36,7 @@ Licence rules here are for Great Britain (Northern Ireland has its own service).
 
 PHOTOS
 {{CREDITS}}
+Thumbnail: used car lot by David Howard, CC BY-SA 2.0 (cropped, tinted)
 
 #carinsurance #drivinglicence #movingtouk
 
