@@ -320,3 +320,42 @@ stgeorge | File:St Georges's Hospital.jpg | CC BY-SA 4.0 | Hjamesberglen | commo
 scr_course | drawn by studio_kit | own work
 scr_sponsor | drawn by studio_kit | own work
 scr_feepay | drawn by studio_kit | own work
+electrician | electrician-electricity_3A5FXM89OG.jpg | CC0 | stocksnap.io | stocksnap.io
+fusebox | electrician-electricity_5OFPE51CY7.jpg | CC0 | stocksnap.io | stocksnap.io
+builder | construction-zone_6EAB6C3900.jpg | CC0 | stocksnap.io | stocksnap.io
+siteplans | iso-republic-hands-on-blueprints.jpg | CC0 | isorepublic.com | isorepublic.com
+grinder | worker-sparks.jpg | CC0 | isorepublic.com | isorepublic.com
+cranebuild | negative-space-city-construction-building.jpg | CC0 | negativespace.co | negativespace.co
+windowclimb | washing-building_EKUPU3W8IO.jpg | CC0 | stocksnap.io | stocksnap.io
+rooftiles | negative-space-archetectural-glass-rooftops.jpg | CC0 | negativespace.co | negativespace.co
+welder | welding.jpg | CC0 | isorepublic.com | isorepublic.com
+carpenter | negative-space-thumb-craftsman-wood-work-job-man-wooden-table-work-working-workplace-sander-cut.jpg | CC0 | negativespace.co | negativespace.co
+blueprint | blueprint-plan_M7MP0ATTWL.jpg | CC0 | stocksnap.io | stocksnap.io
+brickwall | negative-space-red-brick-texture-modern.jpg | CC0 | negativespace.co | negativespace.co
+cadwork | negative-space-engineer-josh-mixing-song.jpg | CC0 | negativespace.co | negativespace.co
+dataroom | negative-space-engineer-mixing-song.jpg | CC0 | negativespace.co | negativespace.co
+cargoship | negative-space-industrial-container-ship.jpg | CC0 | negativespace.co | negativespace.co
+doctor1 | doctor-patient_7NQJS4WWQW.jpg | CC0 | stocksnap.io | stocksnap.io
+doctor2 | doctor-dentist.jpg | CC0 | isorepublic.com | isorepublic.com
+doctors3 | health-care_QQ2YJGJJXJ.jpg | CC0 | stocksnap.io | stocksnap.io
+coder1 | woman-developer_64EKVZ4V2B.jpg | CC0 | stocksnap.io | stocksnap.io
+codescreen | iso-republic-colorful-programming-code.jpg | CC0 | isorepublic.com | isorepublic.com
+boardlaptop | webdeveloper-conferenceroom_0SC0SETYWA.jpg | CC0 | stocksnap.io | stocksnap.io
+chartlaptop | negative-space-data-charts-macbooks-Custom-1.jpg | CC0 | negativespace.co | negativespace.co
+chartglow | futuristic-data_U4TACBBYTL.jpg | CC0 | stocksnap.io | stocksnap.io
+windfarm | picography-solar-wind-turbines-1.jpg | CC0 | isorepublic.com | isorepublic.com
+mechanic | negative-space-mechanic-car-garage-fancycrave-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+chefkitchen | chef.jpg | CC0 | isorepublic.com | isorepublic.com
+teamtalk | business-office_IHBPBLYUFE.jpg | CC0 | stocksnap.io | stocksnap.io
+teamtalk2 | business-meeting_Z1ZIMB54UM.jpg | CC0 | stocksnap.io | stocksnap.io
+interviewtwo | picography-job-interview-1.jpg | CC0 | isorepublic.com | isorepublic.com
+toolkit | tool-kit.jpg | CC0 | isorepublic.com | isorepublic.com
+paintbrushes | negative-space-artist-color-tools-sascha-duser-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+scr_joblist | drawn by studio_kit | own work
+scr_jobout | drawn by studio_kit | own work
+scr_cos | drawn by studio_kit | own work
+scr_register | drawn by studio_kit | own work
+scr_jobcode | drawn by studio_kit | own work
+scr_payrate | drawn by studio_kit | own work
+scr_apply | drawn by studio_kit | own work
+scr_jan1 | drawn by studio_kit | own work
