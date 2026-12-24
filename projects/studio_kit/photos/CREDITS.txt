@@ -478,3 +478,41 @@ carer3 | caregiver-nurse_PMZZ7WLOAJ.jpg | CC0 | stocksnap.io | stocksnap.io
 nurseteam | health-care_8P49QWX4US.jpg | CC0 | stocksnap.io | stocksnap.io
 face_hat | negative-space-teen-male-hat.jpg | CC0 | negativespace.co | negativespace.co
 face_grad | education-graduation_XAL3MIM3OC.jpg | CC0 | stocksnap.io | stocksnap.io
+coaster1 | amusement-ride_5TGII102I1.jpg | CC0 | stocksnap.io | stocksnap.io
+coaster2 | rollercoaster-blue_PJVQXO59NH.jpg | CC0 | stocksnap.io | stocksnap.io
+ferris1 | ferriswheel-fair_XP6VR5P9RM.jpg | CC0 | stocksnap.io | stocksnap.io
+ferris2 | sunset-amusementpark_ZYD4UH25SU.jpg | CC0 | stocksnap.io | stocksnap.io
+hosp1 | doctor-patient_7NQJS4WWQW.jpg | CC0 | stocksnap.io | stocksnap.io
+hosp2 | wheelchair-person_KJIS7ELUI3.jpg | CC0 | stocksnap.io | stocksnap.io
+hosp3 | doctor-patient_WY8KTJHDJZ.jpg | CC0 | stocksnap.io | stocksnap.io
+doctor3 | male-doctor_SM1VMTYTTQ.jpg | CC0 | stocksnap.io | stocksnap.io
+mopfloor | mop-sweeping_J4C1WJDMMU.jpg | CC0 | stocksnap.io | stocksnap.io
+pills | pills-medicine_LKM1T38B6S.jpg | CC0 | stocksnap.io | stocksnap.io
+scr_ih_ticket0 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_ticket4 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_t1 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_t3 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_who1 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_who2 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_who3 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_who4 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_who5 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_who6 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_16 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_416 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_28 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_road | drawn by studio_kit | own work | studio_kit | -
+scr_ih_old | drawn by studio_kit | own work | studio_kit | -
+scr_ih_ref | drawn by studio_kit | own work | studio_kit | -
+scr_ih_rates | drawn by studio_kit | own work | studio_kit | -
+scr_ih_rates2 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_fam1 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_fam2 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_fam3 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_fam4 | drawn by studio_kit | own work | studio_kit | -
+scr_ih_search | drawn by studio_kit | own work | studio_kit | -
+scr_ih_slip | drawn by studio_kit | own work | studio_kit | -
+scr_ih_seven | drawn by studio_kit | own work | studio_kit | -
+scr_ih_letter | drawn by studio_kit | own work | studio_kit | -
+scr_ih_time | drawn by studio_kit | own work | studio_kit | -
+scr_ih_card | drawn by studio_kit | own work | studio_kit | -
