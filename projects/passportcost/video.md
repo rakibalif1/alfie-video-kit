@@ -202,7 +202,7 @@ ALFIE: [surprised] That is ten times more! Give me that business!
   > @ten word 10 TIMES
 SAM: [honest] The government says the extra money pays for the rest of the immigration system. And before you pay, pass the Life in the UK Test. £50. 24 questions. Every try costs £50 again.
   > @0 bg treasury
-  > @Life bg testcentre
+  > @Life bg classroom
   > @Every bg coins
   > @0 top n THE EXTRA MONEY?
   > @rest mid n PAYS FOR THE SYSTEM

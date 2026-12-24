@@ -6,7 +6,8 @@
 
 ## s1 mood=tense
 SAM: [firm] In one year, people failed this test more than 105,000 times. Every try costs £50. That is more than five million pounds, for wrong answers.
-  > @0 bg testcentre
+  > @0 bg headhands
+  > @0 top n ONE £50 TEST
   > @test bg classroom
   > @£50 bg coins
   > @five bg coinstack
@@ -267,7 +268,7 @@ ALFIE: [honest] I got zero. I want my tea back.
   > bg cafe2
   > @zero word 0 OUT OF 10
 SAM: [kind] Do not worry. 76 percent of tests were passed last year. But here is something strange. People who took it for permanent stay passed 82 percent. People who took it for citizenship, only 68 percent.
-  > @0 bg testcentre2
+  > @0 bg signing
   > @passed bg teamcheer
   > @strange bg chartlaptop
   > @permanent bg homeoffice
@@ -284,7 +285,7 @@ SAM: [honest] Nobody official explains why. The Home Office does not publish whi
 ## s7 mood=tense
 SAM: [firm] Now, how to lose £50 without one wrong answer. One. The name on your booking does not match your ID, letter by letter. Two. You bring a photo of your passport, and not the real one. Three. You arrive late.
   > @0 bg coins
-  > @without bg testcentre
+  > @without bg bluedoor
   > @name bg clipboard
   > @Two bg passports
   > @photo bg phonecam
@@ -301,7 +302,7 @@ SAM: [clear] If you have an eVisa, you book with a share code from your UKVI acc
   > @three clear mid
   > @three word 3 DAYS BEFORE
 SAM: [firm] And never send another person. In 2025, a woman went to prison for more than four years. She took the test for 13 people, with different wigs.
-  > @0 bg testcentre2
+  > @0 bg interviewtwo
   > @2025 bg police
   > @prison bg handcuffs
   > @wigs bg court
