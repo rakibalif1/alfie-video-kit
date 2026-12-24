@@ -1,5 +1,5 @@
 # TITLE (recommended)
-105,707 Failed This £50 Test Last Year. Can You Pass? (UK 2026)
+Failed 105,707 Times in a Year. Can You Pass? Life in the UK Test 2026
 
 Other titles for a later test:
 - Life in the UK Test 2026: 10 Trap Questions That Feel Easy

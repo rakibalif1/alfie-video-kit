@@ -1,7 +1,8 @@
-# title: 105,707 Failed This £50 Test Last Year. Can You Pass? Life in the UK Test 2026
+# title: Failed 105,707 Times in a Year. Can You Pass? Life in the UK Test 2026
+# floaters: none
 # ticker: LIFE IN THE UK TEST  ·  10 TRAP QUESTIONS  ·  YOU NEED 8 TO PASS
 # short: Could you pass this UK test?
-# chapters: 105,707 people failed | The rules, and what happens if you fail | Round 1: three things you think you know | Round 2: power and the vote | Round 3: food, drink and lakes | Your score | How to lose £50 without one wrong answer | How to pass the first time
+# chapters: The £50 test failed 105,707 times | The rules, and what happens if you fail | Round 1: three things you think you know | Round 2: power and the vote | Round 3: food, drink and lakes | Your score | How to lose £50 without one wrong answer | How to pass the first time
 
 ## s1 mood=tense
 SAM: [firm] In one year, people failed this test more than 105,000 times. Every try costs £50. That is more than five million pounds, for wrong answers.
@@ -69,13 +70,17 @@ SAM: [excited] And if you pass it for permanent stay, you do not take it again f
   > @One word 1 PASS, 2 USES
 ## s3 mood=suspense
 SAM: [clear] Question one. Which country is not part of Great Britain? Scotland, Wales, or Northern Ireland?
-  > bg scr_q1
+  > @0 bg edinburgh
+  > @country bg scr_q1_0
+  > @Scotland bg scr_q1_1
+  > @Wales bg scr_q1_2
+  > @Northern bg scr_q1
   > count 3
 ALFIE: [excited] Easy. Trick question. They are all in Great Britain!
   > bg redbus
 SAM: [clear] No. It is Northern Ireland. Great Britain is England, Scotland and Wales. The United Kingdom is those three, plus Northern Ireland. That is why the passport has such a long name.
   > @0 bg scr_a1
-  > @England bg belfast
+  > @England bg palace
   > @Scotland bg edinburgh
   > @Wales bg caernarfon
   > @United bg westminster
@@ -83,7 +88,10 @@ SAM: [clear] No. It is Northern Ireland. Great Britain is England, Scotland and 
   > @passport bg passports
   > @England top n GREAT BRITAIN + N. IRELAND = UK
 SAM: [clear] Question two. The Isle of Man uses pounds, and has the King. Is it part of the United Kingdom? Yes, or no?
-  > bg scr_q2
+  > @0 bg isleman
+  > @King bg scr_q2_0
+  > @Yes bg scr_q2_1
+  > @no bg scr_q2
   > count 3
 ALFIE: [thinking] They have the King. So, yes?
   > bg palace
@@ -93,7 +101,10 @@ SAM: [clear] No! The Isle of Man and the Channel Islands are close to the UK, bu
   > @own bg douglasharbour
   > @own mid n THEIR OWN GOVERNMENTS
 SAM: [clear] Question three. What is Big Ben? A clock, a tower, or a bell?
-  > bg scr_q3
+  > @0 bg scr_q3_0
+  > @clock bg scr_q3_1
+  > @tower bg scr_q3_2
+  > @bell bg scr_q3
   > count 3
 ALFIE: [excited] It is the clock! I have a photo with him.
   > bg bigben
@@ -108,12 +119,18 @@ ALFIE: [honest] I thought Big Ben was the brother of Hulk.
   > bg london_night
   > @Hulk tape BIG BEN + HULK
 SAM: [calm] He is loud, he is heavy, and nobody can move him. So, maybe. [JOKE]
-  > bg london_night
+  > @0 bg london_night
+  > @heavy bg bigben_clock
+  > @nobody bg bigben
   > @0 gag fist
 
 ## s4 mood=steady
 SAM: [clear] Round two. Power. Question four. Who is the head of the Church of England? The Pope, the King, or the Archbishop of Canterbury?
-  > bg scr_q4
+  > @0 bg canterbury
+  > @head bg scr_q4_0
+  > @Pope bg scr_q4_1
+  > @King bg scr_q4_2
+  > @Archbishop bg scr_q4
   > count 3
 ALFIE: [curious] The Archbishop. He has the hat.
   > bg canterbury
@@ -128,7 +145,11 @@ SAM: [clear] It is the King. The Archbishop is the top priest, but the King is a
   > @wife mid r THE POPE SAID NO
   > @church bg canterbury
 SAM: [clear] Question five. When did women get the vote at the same age as men? 1918, 1928, or 1948?
-  > bg scr_q5
+  > @0 bg crowd
+  > @women bg scr_q5_0
+  > @1918 bg scr_q5_1
+  > @1928 bg scr_q5_2
+  > @1948 bg scr_q5
   > count 3
 ALFIE: [excited] 1918! I remember this one.
   > bg suffrage
@@ -140,7 +161,11 @@ SAM: [clear] That is the trap. In 1918, only some women over 30 could vote. Equa
   > @some list 1918, SOME WOMEN 30+@some | 1928, ALL WOMEN 21+@1928
   > @Two bg suffrage
 SAM: [clear] Question six. One country is missing from the UK flag. Which one? England, Scotland, or Wales?
-  > bg scr_q6
+  > @0 bg london_night
+  > @missing bg scr_q6_0
+  > @England bg scr_q6_1
+  > @Scotland bg scr_q6_2
+  > @Wales bg scr_q6
   > count 3
 ALFIE: [thinking] Hmm. Missing? It is a cross on a cross on a cross.
   > bg scr_flag
@@ -158,7 +183,11 @@ SAM: [calm] I know. Game of Thrones would never do that. [JOKE]
 
 ## s5 mood=steady
 SAM: [excited] Round three. Food and fun. Question seven. When did the first curry house in Britain open? 1810, 1910, or 1960?
-  > bg scr_q7
+  > @0 bg indianfood
+  > @first bg scr_q7_0
+  > @1810 bg scr_q7_1
+  > @1910 bg scr_q7_2
+  > @1960 bg scr_q7
   > count 3
 ALFIE: [excited] 1960. My uncle says he started it.
   > bg indianfood
@@ -172,7 +201,10 @@ SAM: [excited] 1810! More than 200 years ago. His name was Dean Mahomet. He came
   > @shampoo mid s CURRY + SHAMPOO
   > @London bg indianfood
 SAM: [clear] Question eight. The biggest lake in the UK. Is it Windermere, Loch Ness, or Lough Neagh?
-  > bg scr_q8
+  > @0 bg scr_q8_0
+  > @Windermere bg scr_q8_1
+  > @Ness bg scr_q8_2
+  > @Neagh bg scr_q8
   > count 3
 ALFIE: [excited] Loch Ness! They need space for the monster.
   > bg lochness
@@ -189,7 +221,11 @@ SAM: [clear] It is Lough Neagh, in Northern Ireland. Windermere is the biggest i
   > @read clear mid
   > @read word READ SLOWLY
 SAM: [clear] Question nine. You are 16, in a restaurant in England, with your parents. Can you drink a beer with your meal? Yes, or no?
-  > bg scr_q9
+  > @0 bg pub_out
+  > @restaurant bg pubmeal
+  > @parents bg scr_q9_0
+  > @Yes bg scr_q9_1
+  > @no bg scr_q9
   > count 3
 ALFIE: [surprised] No way. The rule is 18!
   > bg pubbar
@@ -202,10 +238,14 @@ SAM: [clear] Yes, you can. To buy alcohol, you must be 18. But at 16 or 17, with
   > @adult/2 bg mandoor
   > @18 list BUY, 18@18 | WITH A MEAL, 16@16
 SAM: [clear] Last one. Question ten. Who was the first Prime Minister? Winston Churchill, Robert Walpole, or Oliver Cromwell?
-  > bg scr_q10
+  > @0 bg scr_q10_0
+  > @Winston bg scr_q10_1
+  > @Robert bg scr_q10_2
+  > @Oliver bg scr_q10
   > count 3
 ALFIE: [excited] Churchill. He is on the money.
-  > bg downing
+  > @0 bg downing
+  > @money bg coins
 SAM: [clear] Robert Walpole, in 1721. Churchill came more than 200 years later. When you see a very famous name in this test, slow down. It is often the trap.
   > @0 bg scr_a10
   > @Churchill bg westminster

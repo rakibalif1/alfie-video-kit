@@ -39,3 +39,5 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - Look inside photos for foreign text: `forms` is a New York voter form and `payslip` is an American one from 1962. Do not use them for UK topics.
 - Shorts crop the middle of a photo. If the person stands at the side, save an own crop as `photos/vert/NAME.jpg` and `photos/vert/d_NAME.jpg` (depth); Shorts then use it by themselves.
 - Never use a photo that shows a real person's name, passport or card number (visa.jpg was cropped for this on Dec 24).
+
+**Quiz videos:** `node screens_quiz.js QUIZ.json` draws `scr_qN_0/_1/_2/scr_qN` (options appear as they are read), the answer `scr_aN`, and phone-shaped copies, over a blurred photo. Header line `# floaters: none` removes the drifting £ signs (they cover answers); any other text replaces the £.
