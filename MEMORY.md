@@ -406,3 +406,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Kit: Sam and Alfie step aside when a drawn screen is up; floating pound signs no longer appear over drawn screens; `photos/vert/NAME.jpg` + `d_NAME.jpg` = own crop of a photo for Shorts.
 - LESSONS: look at the full film sheet before making Shorts (a card covered the pizza, an immigration stamp and a South African bank card sat behind tax lines). Over a drawn screen use only `top` cards, never `low`, `mid` or `tape`. Look at props in stock faces: one woman was holding a Bitcoin. The pack sheet copies thumbs/sheet.jpg, so rebuild it after changing thumbnails. A watcher loop lasts 2 hours: start it again if the job is longer.
 - OWNER RULE: thumbnails always have a real, relevant photo background, never a plain colour.
+
+## IHS (HEALTH SURCHARGE) REFUND VIDEO DONE (Dec 24 2026)
+- "IHS Refund 2026: Work in Care or the NHS? Claim Every 6 Months", 8:10, studio kit, the surcharge explained as a theme park ticket torn into 6-month pieces, 6 new jokes, 4 Shorts, 3 thumbnails with real photo backgrounds, full pack sent. Facts in projects/ihsrefund/facts.md (16 hours a week on average, 28 unpaid days, back to 31 March 2020: re-check before reusing).
+- Kit: `tools/vert_fit.py` phone copies fill the whole frame (no band behind the card). Own phone crops made for `mumchild` and `oldyellow`: in Shorts the middle of a wide photo is used, so a person at the side is cut off unless `photos/vert/NAME.jpg` exists. `oldyellow` shows a number plate in Shorts without that crop.
+- Do not use the photo `passports` (foreign passports) or `visa` (US stamps) for UK visas: use `stamp` or a drawn screen.
