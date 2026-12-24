@@ -99,7 +99,7 @@ SAM: [story] Trap four. Children. One father told the court that his son kept op
 SAM: [firm] So if you do not have a licence, take iPlayer off every phone, tablet and TV in your home.
   > @0 bg phone_app
   > @phone bg womanphone
-  > @tablet bg mumtablet
+  > @tablet bg livingroom
   > @home bg familysofa
   > @take low t REMOVE IPLAYER
 ## s4 mood=steady
@@ -107,6 +107,7 @@ SAM: [clear] What does it cost? £180 a year. You can also pay every month. It i
   > @0 bg coins
   > @£180 bg scr_tv_price1
   > @month bg scr_tv_price2
+  > @£15 bg coins
   > @student bg students_hull
   > @discount low r NO STUDENT DISCOUNT
 ALFIE: [thinking] And if I pay all that, and then I fall asleep during the match?
@@ -152,13 +153,15 @@ SAM: [careful] Two warnings. You now have to confirm it again every year. And th
   > @visit bg mandoor2
   > @BBC bg tvpile
   > @half bg popcorn
+  > @still/2 bg smarttv
   > @half low n ABOUT HALF STILL WATCHED
 SAM: [firm] And criminals copy these messages. So never pay from a link in an email or a text. Open your browser, and type the address yourself.
   > @0 bg face_phonegirl
   > @link bg scr_tv_scam
   > @browser bg laptop
   > @type bg typing2
-  > @never low r NO LINKS
+  > @never top r NO LINKS
+  > @browser clear top
 ALFIE: [proud] I already answered! I said, sorry, Legal Occupier is on holiday.
   > @0 bg blankpaper
   > @holiday bg beach
@@ -179,7 +182,7 @@ SAM: [clear] Officers made more than one point eight million visits in one year.
 SAM: [clear] They can only come in if you say yes, or if they have a search warrant from a court. If they have a warrant, do not stop them. Without one, you can ask to see their ID, say no thank you, and ask them to leave.
   > @0 bg bluedoor
   > @warrant bg court
-  > @stop bg emptyroom
+  > @stop bg mandoor
   > @ask bg scr_tv_door1
   > @no bg scr_tv_door2
   > @leave bg scr_tv_door3
@@ -189,18 +192,19 @@ SAM: [serious] Now listen carefully. If they start an interview, they must first
   > @court bg court
   > @answer bg scr_tv_door4
 SAM: [story] One woman said that she liked EastEnders, a BBC show, but she had not watched it for years. She told the court that the officer wrote down that she had watched it.
-  > @0 bg face_worry
+  > @0 bg livingroom
   > @EastEnders bg remote1
+  > @watched bg tvremote
   > @years bg clock_wall
   > @officer bg clipboard
   > @watched/2 bg scr_tv_record1
 ALFIE: [wide-eyed] So one sentence at the door can become the evidence.
   > bg mandoor
-SAM: [firm] Yes. That paper is the main evidence. So read every line before you sign. If something is wrong, ask them to correct it. If they do not, do not sign.
+SAM: [firm] Yes. That paper is the main evidence. So read every line before you sign. If something is wrong, ask them to correct it. If they do not, then do not sign it.
   > @0 bg scr_tv_record1
   > @read bg signing
   > @wrong bg scr_tv_record2
-  > @do/2 bg blankpaper
+  > @then bg blankpaper
   > @sign/2 top r WRONG? DO NOT SIGN
 ## s7 mood=suspense
 SAM: [serious] Now, the mistake from the beginning. In England and Wales, the next step can be a letter called a single justice procedure notice. It is not another reminder. It is a criminal charge. And you have 21 days to answer.
@@ -210,17 +214,20 @@ SAM: [serious] Now, the mistake from the beginning. In England and Wales, the ne
   > @reminder bg court
   > @21 bg scr_tv_21
   > @criminal low r A CRIMINAL CHARGE
+  > @21 clear low
 SAM: [clear] The form gives you two boxes. Guilty, or not guilty. The people who said, we only watch Netflix, chose guilty. Then they wrote a note to explain. But guilty means guilty.
   > @0 bg scr_tv_tick0
-  > @people bg worriedman
+  > @people bg letterslot
   > @Netflix bg smarttv
   > @guilty/3 bg scr_tv_tick1
   > @note bg blankpaper
   > @means bg scr_tv_tick1
 ALFIE: [thinking] Maybe they just wanted to say sorry, and finish it quickly.
-  > bg face_desk
+  > @0 bg blankpaper
+  > @finish bg clock_wall
 SAM: [honest] Maybe. So here is the rule. If you did it, a guilty answer can make the fine smaller, by up to a third. But if you did not do it, never choose guilty. Choose not guilty, and get free legal advice. Then a court must look at the evidence.
-  > @0 bg face_desk
+  > @0 bg notebook
+  > @answer bg signing
   > @fine bg coins
   > @third bg calculator
   > @did/2 bg scr_tv_tick0
@@ -237,6 +244,7 @@ SAM: [firm] And never ignore it. If you do not answer, they decide without you. 
   > @people low r 16,489 PEOPLE IN 2025
 SAM: [kind] And if you were convicted, but you never saw the letter, tell the court as soon as you find out. They can open the case again. You usually have 21 days.
   > @0 bg messybed
+  > @0 face A N
   > @letter bg letterslot
   > @court bg court
   > @open bg folders
@@ -266,15 +274,18 @@ SAM: [careful] But two groups must be extra careful. For a visitor visa, a convi
   > @refusal bg scr_tv_visa2
   > @British bg palace
   > @every bg scr_tv_visa3
+  > @new bg folders
 SAM: [firm] And the biggest mistake is to hide it. The form asks about convictions. Even if you got no fine, only a warning called a conditional discharge, you must say yes. If you hide it, they can refuse you for lying.
   > @0 bg clipboard
   > @form bg typing
+  > @Even bg blankpaper
   > @warning bg gowns
   > @yes bg scr_tv_yes
   > @lying bg emptyroom
   > @hide top r NEVER HIDE IT
 SAM: [kind] Already convicted? Talk to a registered immigration adviser before you send your next application.
-  > @0 bg face_meeting
+  > @0 bg folders
+  > @0 face A N
   > @adviser bg handshake1
 ## s9 mood=steady
 SAM: [excited] One more thing. All of this may change. On 16 December, the government announced a new plan. From January 2028, every household would pay £150 a year. It would not matter what you watch.
@@ -313,5 +324,9 @@ SAM: [calm] It says, dear Alfie Occupier. [JOKE]
 SAM: [warm] This is general information, not legal advice. Always check GOV.UK, because the rules can change. And if this helped you, subscribe for more simple guides to life in the UK.
   > @0 bg gradsunset
   > @GOV.UK bg laptop_desk
+  > @rules bg westminster
+  > @helped bg terrace3
   > @subscribe bg london_night
+  > @simple bg redbus
+  > @life bg bigben_night
   > @GOV.UK low t GOV.UK: TV LICENCE
