@@ -411,3 +411,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - "IHS Refund 2026: Work in Care or the NHS? Claim Every 6 Months", 8:10, studio kit, the surcharge explained as a theme park ticket torn into 6-month pieces, 6 new jokes, 4 Shorts, 3 thumbnails with real photo backgrounds, full pack sent. Facts in projects/ihsrefund/facts.md (16 hours a week on average, 28 unpaid days, back to 31 March 2020: re-check before reusing).
 - Kit: `tools/vert_fit.py` phone copies fill the whole frame (no band behind the card). Own phone crops made for `mumchild` and `oldyellow`: in Shorts the middle of a wide photo is used, so a person at the side is cut off unless `photos/vert/NAME.jpg` exists. `oldyellow` shows a number plate in Shorts without that crop.
 - Do not use the photo `passports` (foreign passports) or `visa` (US stamps) for UK visas: use `stamp` or a drawn screen.
+
+## TOPIC QUEUE (owner approved Dec 24 2026 evening, make in this order, full creative control, no "go" needed)
+1. TV licence letter: do you need one, what happens if you ignore it (projects/tvlicence, IN PROGRESS).
+2. Parking ticket: council or private, pay or appeal (projects/parkingticket).
+3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents).
