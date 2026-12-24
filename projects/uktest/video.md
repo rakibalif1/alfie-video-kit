@@ -330,6 +330,7 @@ SAM: [clear] Three. Do practice tests until you get 22 out of 24, three times in
   > @22 bg homework_laptop
   > @three/2 bg calendar_wall
   > @nervous bg worried
+  > @nervous clear mid
   > @45 bg clock_wall
   > @two bg hourglass
   > @0 top s 3. AIM FOR 22, NOT 18

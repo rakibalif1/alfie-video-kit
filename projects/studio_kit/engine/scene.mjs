@@ -86,7 +86,7 @@ for (const S of TL.scenes) {
 <div id="root" data-composition-id="main" data-start="0" data-duration="${D}" data-width="${PW}" data-height="${PH}">
 <div id="bg">${bgs.map(([, p], i) => `<img class="ph" src="assets/${p}.jpg" style="opacity:${i ? 0 : 1}"/><img class="dp" src="assets/${flat(p) ? p : 'd_' + p}.jpg"/>`).join('')}<canvas id="cam" width="${PW}" height="${PH}"></canvas><div class="sh"></div></div>${fl}
 ${fig('pS', 'alif', VERT ? 40 : 60, VERT ? 588 : 120, .78, false)}${fig('pA', 'samf', VERT ? 445 : 940, VERT ? 588 : 120, .78, true)}${html}
-<div class="tick"><div>${((TL.meta.ticker || '') + '  ·  ').repeat(6)}</div></div>
+<div class="tick"><div>${((TL.meta.ticker || '') + '  ·  ').repeat(16)}</div></div>
 ${caps.map((c, i) => `<div class="cap" id="c${i}"><span class="pill">${c.map((t, j) => `<span class="w" id="w${i}_${j}">${esc(t.w)}</span>`).join(' ')}</span></div>`).join('')}
 ${VERT && TL.meta.short ? `<div id="ttl">${esc(TL.meta.short)}</div>` : ''}<div id="badge">${TL.meta.badge || 'Info as of December 2026 - check GOV.UK'}</div><div id="paper"><img src="assets/paper.jpg"/></div></div>
 <script>${AF}</script><script>const X=${JSON.stringify(data)};${RT}</script></body></html>`);
