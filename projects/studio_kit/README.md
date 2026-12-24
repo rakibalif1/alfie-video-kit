@@ -41,3 +41,8 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - Never use a photo that shows a real person's name, passport or card number (visa.jpg was cropped for this on Dec 24).
 
 **Quiz videos:** `node screens_quiz.js QUIZ.json` draws `scr_qN_0/_1/_2/scr_qN` (options appear as they are read), the answer `scr_aN`, and phone-shaped copies, over a blurred photo. Header line `# floaters: none` removes the drifting £ signs (they cover answers); any other text replaces the £.
+
+## Thumbnails with real faces, and the joke check (Dec 24 2026)
+- `cutout.py NAME` (run with ~/.alfie/mediavenv/bin/python) cuts a person out of photos/NAME.jpg into photos/cut/NAME.png. thumb.mjs then takes `cut:[[name,x,y,height,flip]]`, `lift` (brightness), `bgc` (background), `html`, `arrow`. Example: projects/thumbs_v2/thumbs.json.
+- `tools/jokes.py all | VIDEO.md`: every joke ever used, and a check that fails on repeats. Rules: projects/director/THUMBNAIL_RULES.md.
+- `screens_tax.js`: pizza, payslip, checklist and calendar screens over blurred photos.

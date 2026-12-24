@@ -14,7 +14,7 @@ def money(m):
     s=num(p)+' pound'+('' if p==1 else 's')
     if d and int(d): s+=(' and '+num(int(d))+' pence') if int(d)<10 else ' '+num(int(d))
     return s
-MAP={'UKVI':'you-kay vee eye','SIM':'sim','HSBC':'H S B C','ID':'I D','Lough':'Lock','Loch':'Lock','Neagh':'Nay','eVisa':'E-visa','GOV.UK':'gov dot you-kay','UK':'you-kay','NHS':'N H S','IT':'I T','CV':'C V','LSE':'L S E','UCL':'U C L','MBA':'M B A','PhD':'P H D','SQL':'sequel','FCA':'F C A','EU':'E U','DVLA':'D V L A','VED':'V E D','PCP':'P C P','HP':'H P','MOT':'M O T','AA':'A A','APR':'A P R','PIN':'pin','AI':'A I','159':'one five nine','101':'one oh one','123':'one two three','2024':'twenty twenty-four','2018':'twenty eighteen','2026':'twenty twenty-six','2027':'twenty twenty-seven'}
+MAP={'HMRC':'H M R C','1257L':'twelve fifty-seven L','M1':'M one','W1':'W one','BR':'B R','0T':'zero T','P45':'P forty-five','P50':'P fifty','P85':'P eighty-five','P800':'P eight hundred','UKVI':'you-kay vee eye','SIM':'sim','HSBC':'H S B C','ID':'I D','Lough':'Lock','Loch':'Lock','Neagh':'Nay','eVisa':'E-visa','GOV.UK':'gov dot you-kay','UK':'you-kay','NHS':'N H S','IT':'I T','CV':'C V','LSE':'L S E','UCL':'U C L','MBA':'M B A','PhD':'P H D','SQL':'sequel','FCA':'F C A','EU':'E U','DVLA':'D V L A','VED':'V E D','PCP':'P C P','HP':'H P','MOT':'M O T','AA':'A A','APR':'A P R','PIN':'pin','AI':'A I','159':'one five nine','101':'one oh one','123':'one two three','2024':'twenty twenty-four','2018':'twenty eighteen','2026':'twenty twenty-six','2027':'twenty twenty-seven'}
 def tok(t):
     m=re.match(r'^(\W*?)(£?[\w£.,\'-]*?[\w%])([.,?!:;]*)$',t)
     if not m: return t

@@ -24,6 +24,9 @@ When the owner asks for an upload pack, send EVERYTHING in one go, in this order
 ## Director QA rule (owner, Dec 17 2026)
 Deliver ONE final MASTER only. After the first render, review the whole video yourself, fix every weakness (music bed, empty pages, repeated stamps, weak photos, captions) and re-render BEFORE sending. Never send a draft with a "weak spots" list. Every video has a quiet music bed.
 
+## NEVER REPEAT A JOKE, and thumbnails use real faces (owner, Dec 24 2026). This wins over the older joke rules below
+Read `projects/director/THUMBNAIL_RULES.md` before every script, title and thumbnail. Michael Jackson, the moonwalk, Batman, Superman, Spider-Man, King Charles, Titanic, Iron Man and Nolan are RETIRED. Jokes come from the topic and from Alfie; `tools/jokes.py` in the studio kit must say OK.
+
 ## Jokes and references must be INTERNATIONAL (owner, Dec 21 2026)
 Viewers are international English speakers, not only British. British banter does not land.
 - Pop-culture references only from worldwide-famous things: movies like Titanic, Christopher Nolan films (Inception, Interstellar, The Dark Knight), Marvel (Avengers, Spider-Man, Iron Man); songs/artists like Michael Jackson, Shakira, Beyonce, Queen, ABBA.

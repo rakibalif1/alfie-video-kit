@@ -39,7 +39,7 @@ You are my creative director. Make one finished YouTube video on the topic above
 3. SAM is the female host who explains. ALFIE is the curious student who asks, guesses wrong and reacts. They use each other's names. Mix story and conversation.
 4. Fast, plain, feel-good English for international viewers. Short sentences. Never "explain it like I am five", no childish comparisons.
 5. Line format: `SAM: [excited] text`. Emotions: excited, calm, clear, firm, kind, warm, honest, curious, surprised, thinking, worried.
-6. Jokes are mandatory: 4 to 6, at most one per scene, short and dry, marked `[JOKE]` at the end of the punchline. Only names the whole world knows (Batman, Superman, Spider-Man, Iron Man, Titanic, Michael Jackson, King Charles). Never joke on a legal, money or visa fact. Never a laugh over real victims.
+6. Jokes: 4 to 6, at most one per scene, short and dry, marked `[JOKE]` at the end of the punchline. They must be NEW: read `python3 tools/jokes.py all` first and follow projects/director/THUMBNAIL_RULES.md (retired heroes, jokes from the topic and from Alfie, one running joke). `python3 tools/jokes.py VIDEO.md` must say OK.
 7. End: recap, "Subscribe for more ... guides", "general information, not legal advice, check GOV.UK". NEVER announce the next video.
 
 ## Step 5. Pictures (the `>` notes under each line)

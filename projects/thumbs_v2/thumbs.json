@@ -1,0 +1,398 @@
+[
+ {
+  "name": "sponsorjobs",
+  "bgc": "radial-gradient(circle at 72% 45%,#f04438,#8d1414)",
+  "cut": [
+   [
+    "face_scared",
+    600,
+    -6,
+    740,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "32 JOBS",
+    45,
+    60,
+    195,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "CUT",
+    45,
+    290,
+    250,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "FROM 1 JANUARY",
+   45,
+   570,
+   "#fff",
+   "#D1201F",
+   70
+  ]
+ },
+ {
+  "name": "creditscore",
+  "bgc": "radial-gradient(circle at 72% 45%,#2f7de1,#0c2a66)",
+  "cut": [
+   [
+    "face_worry",
+    620,
+    -6,
+    740,
+    1
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "999",
+    45,
+    30,
+    350,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "cross": [
+   35,
+   120,
+   560,
+   230
+  ],
+  "pill": [
+   "YOUR BANK CAN'T SEE IT",
+   45,
+   520,
+   "#fff",
+   "#D1201F",
+   84
+  ]
+ },
+ {
+  "name": "uktest",
+  "bgc": "radial-gradient(circle at 72% 45%,#8a4fe0,#33106b)",
+  "cut": [
+   [
+    "face_hat",
+    655,
+    -6,
+    740,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "COULD",
+    45,
+    40,
+    200,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "YOU PASS?",
+    45,
+    255,
+    160,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "10 QUESTIONS",
+   45,
+   530,
+   "#fff",
+   "#33106b",
+   84
+  ]
+ },
+ {
+  "name": "passportcost",
+  "bgc": "radial-gradient(circle at 72% 45%,#2f7de1,#0c2a66)",
+  "cut": [
+   [
+    "face_desk",
+    830,
+    20,
+    830,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "\u00a323,508",
+    35,
+    50,
+    225,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "FOR ONE PASSPORT",
+   35,
+   540,
+   "#fff",
+   "#D1201F",
+   80
+  ]
+ },
+ {
+  "name": "parttime2",
+  "bgc": "radial-gradient(circle at 72% 45%,#1f9d6b,#0b4d3a)",
+  "cut": [
+   [
+    "face_win",
+    800,
+    -10,
+    850,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a327",
+    45,
+    30,
+    350,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "AN HOUR. STUDENTS!",
+   45,
+   510,
+   "#fff",
+   "#0b4d3a",
+   92
+  ]
+ },
+ {
+  "name": "scams",
+  "bgc": "radial-gradient(circle at 72% 45%,#f04438,#8d1414)",
+  "cut": [
+   [
+    "face_shout",
+    600,
+    60,
+    690,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a372,000",
+    35,
+    60,
+    215,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "GONE",
+    45,
+    300,
+    240,
+    "#FFFFFF",
+    -3
+   ]
+  ]
+ },
+ {
+  "name": "housing",
+  "bgc": "radial-gradient(circle at 72% 45%,#ff8a3d,#b63a00)",
+  "cut": [
+   [
+    "face_phonegirl",
+    800,
+    30,
+    830,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a34,000",
+    35,
+    40,
+    240,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "FROM YOUR LANDLORD?",
+   35,
+   540,
+   "#fff",
+   "#D1201F",
+   78
+  ]
+ },
+ {
+  "name": "uniranked",
+  "bgc": "radial-gradient(circle at 72% 45%,#19b3b3,#064a55)",
+  "cut": [
+   [
+    "face_deskman",
+    560,
+    150,
+    570,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "NOT",
+    45,
+    40,
+    210,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "OXFORD",
+    45,
+    255,
+    210,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "NO. 1 FOR PAY",
+   45,
+   540,
+   "#fff",
+   "#064a55",
+   78
+  ]
+ },
+ {
+  "name": "carinsurance2",
+  "bgc": "radial-gradient(circle at 72% 45%,#ffd84d,#f2a100)",
+  "cut": [
+   [
+    "face_smile",
+    560,
+    40,
+    700,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "\u00a31,234",
+    35,
+    40,
+    220,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "\u00a3595",
+    35,
+    320,
+    250,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "cross": [
+   25,
+   90,
+   560,
+   150
+  ]
+ },
+ {
+  "name": "carfinance",
+  "bgc": "radial-gradient(circle at 72% 45%,#8a4fe0,#33106b)",
+  "cut": [
+   [
+    "face_head",
+    590,
+    55,
+    700,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a33,000",
+    35,
+    50,
+    230,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "TRAP",
+    45,
+    300,
+    240,
+    "#FFFFFF",
+    -3
+   ]
+  ]
+ },
+ {
+  "name": "carloan",
+  "bgc": "radial-gradient(circle at 72% 45%,#2f7de1,#0c2a66)",
+  "cut": [
+   [
+    "face_suit",
+    880,
+    20,
+    830,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "PCP HP",
+    40,
+    40,
+    190,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "LEASE CASH",
+    40,
+    240,
+    150,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "2 OF THEM TRAP YOU",
+   40,
+   520,
+   "#D1201F",
+   "#fff",
+   86
+  ]
+ }
+]

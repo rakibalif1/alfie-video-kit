@@ -435,3 +435,46 @@ scr_plan1b | drawn by studio_kit | own work
 scr_plan2a | drawn by studio_kit | own work
 scr_plan2b | drawn by studio_kit | own work
 scr_words | drawn by studio_kit | own work
+face_suit | businessman-thinking_TGG4JHNHB8.jpg | CC0 | stocksnap.io | stocksnap.io
+face_phone | young-man_SEZ0BOQJBD.jpg | CC0 | stocksnap.io | stocksnap.io
+face_gasp | hat-woman_4HL8TN3VNN.jpg | CC0 | stocksnap.io | stocksnap.io
+face_worry | man-thinking_RI8VPT40DJ.jpg | CC0 | stocksnap.io | stocksnap.io
+face_desk | negative-space-attractive-woman-thinking-thought-pensive-serious-beautiful-desk-office-work-model-mentatdgt-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+face_head | negative-space-distressed-man-think-depression-despair-grief-nathan-cowley-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+scr_pz0 | drawn by studio_kit | own work | studio_kit | -
+scr_pz12 | drawn by studio_kit | own work | studio_kit | -
+scr_pzhalf | drawn by studio_kit | own work | studio_kit | -
+scr_pzwait | drawn by studio_kit | own work | studio_kit | -
+scr_pzgone | drawn by studio_kit | own work | studio_kit | -
+scr_pzfit | drawn by studio_kit | own work | studio_kit | -
+scr_pz2 | drawn by studio_kit | own work | studio_kit | -
+scr_tx1257 | drawn by studio_kit | own work | studio_kit | -
+scr_txm1 | drawn by studio_kit | own work | studio_kit | -
+scr_txbr | drawn by studio_kit | own work | studio_kit | -
+scr_tx0t | drawn by studio_kit | own work | studio_kit | -
+scr_abc | drawn by studio_kit | own work | studio_kit | -
+scr_abca | drawn by studio_kit | own work | studio_kit | -
+scr_abcb | drawn by studio_kit | own work | studio_kit | -
+scr_abcc | drawn by studio_kit | own work | studio_kit | -
+scr_txtime1 | drawn by studio_kit | own work | studio_kit | -
+scr_txtime2 | drawn by studio_kit | own work | studio_kit | -
+scr_p800 | drawn by studio_kit | own work | studio_kit | -
+scr_txyears | drawn by studio_kit | own work | studio_kit | -
+scr_txdead | drawn by studio_kit | own work | studio_kit | -
+scr_txowe | drawn by studio_kit | own work | studio_kit | -
+scr_txscam | drawn by studio_kit | own work | studio_kit | -
+scr_txfee | drawn by studio_kit | own work | studio_kit | -
+face_scared | frantic-eyes_M558J8TZDJ.jpg | CC0 | stocksnap.io | stocksnap.io
+face_shout | angry-man.jpg | CC0 | isorepublic.com | isorepublic.com
+face_win | woman-happy_TNAINDYWFM.jpg | CC0 | stocksnap.io | stocksnap.io
+face_deskman | male-professional_6QXAIH13O6.jpg | CC0 | stocksnap.io | stocksnap.io
+face_phonegirl | woman-smartphone_MLEPUKHYUU.jpg | CC0 | stocksnap.io | stocksnap.io
+face_coin | bitcoin-finance_QXVSHD5FLF.jpg | CC0 | stocksnap.io | stocksnap.io
+face_nurse | female-nurse_XYNYITNTU1.jpg | CC0 | stocksnap.io | stocksnap.io
+face_smile | negative-space-model-smile-headshot.jpg | CC0 | negativespace.co | negativespace.co
+carer1 | caregiver-nurse_TBEMNLXLVQ.jpg | CC0 | stocksnap.io | stocksnap.io
+carer2 | caregiver-nurse_QQEQNVMB0I.jpg | CC0 | stocksnap.io | stocksnap.io
+carer3 | caregiver-nurse_PMZZ7WLOAJ.jpg | CC0 | stocksnap.io | stocksnap.io
+nurseteam | health-care_8P49QWX4US.jpg | CC0 | stocksnap.io | stocksnap.io
+face_hat | negative-space-teen-male-hat.jpg | CC0 | negativespace.co | negativespace.co
+face_grad | education-graduation_XAL3MIM3OC.jpg | CC0 | stocksnap.io | stocksnap.io
