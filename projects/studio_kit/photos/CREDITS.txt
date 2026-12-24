@@ -643,7 +643,7 @@ scr_pk_visa2 | drawn by studio_kit | own work | studio_kit | -
 scr_pk_plan1 | drawn by studio_kit | own work | studio_kit | -
 scr_pk_plan2 | drawn by studio_kit | own work | studio_kit | -
 scr_pk_plan3 | drawn by studio_kit | own work | studio_kit | -
-warden | File:Traffic warden enforcing in Camden.jpg | GFDL | ? | commons.wikimedia.org
+warden | File:Traffic warden enforcing in Camden.jpg | CC BY-SA 3.0 | SalimFadhley | commons.wikimedia.org
 yellowline | File:Single yellow line.jpg | CC BY-SA 2.0 | Basher Eyre | commons.wikimedia.org
 mumscarf | granny-hood.jpg | CC0 | isorepublic.com | isorepublic.com
 mumfan | grandma.jpg | CC0 | isorepublic.com | isorepublic.com

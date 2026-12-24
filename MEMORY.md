@@ -419,8 +419,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## TOPIC QUEUE (owner approved Dec 24 2026 evening, make in this order, full creative control, no "go" needed)
 1. TV licence letter (projects/tvlicence, DONE Dec 24).
-2. Parking ticket: council or private, pay or appeal (projects/parkingticket, IN PROGRESS).
-3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents).
+2. Parking ticket: council or private, pay or appeal (projects/parkingticket, DONE Dec 24).
+3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents, IN PROGRESS).
 - State Dec 24, 18:35: scripts, facts, drawn screens, photos, YouTube texts and thumbnails are READY for all three. Only voice, timeline, scenes, render, mix, Shorts and pack remain, one video at a time (tvlicence voice is recording).
 - Refusal rates come from the Home Office table Vis_D02 (own sums, never from blogs). Before cutting out a new face, check it is not an old kit face under another name (compare with photos/face_*.jpg). In thumbs.json the 4th `cut` number is the HEIGHT: use 740 or more so nobody floats.
 
@@ -431,3 +431,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## TV LICENCE VIDEO DONE (Dec 24 2026), queue 1 of 3
 - "TV Licence Letter 2026: "We Only Watch Netflix" and Still Convicted", 7:51, studio kit, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/tvlicence/facts.md (the £150 plan for every household from January 2028 is not law yet: re-check before reusing).
 - LESSONS: read the END of every line in the speech check (one line lost its last words, "do not sign"). No stock faces under "convicted" or "guilty". Do not use the photo `face_gasp` (Christmas hat with mirrored writing). When stopping gate.sh also stop voicewatch.sh, or the voice runs beside the render. Watcher loops last 2 hours: start them again when they end.
+
+## PARKING TICKET VIDEO DONE (Dec 24 2026), queue 2 of 3
+- "Parking Ticket UK 2026: Don't Pay Yet! New Rules Cut £100 to £20", 6:47, studio kit, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/parkingticket/facts.md (new private parking rules only for parking from 21 December 2026: re-check before reusing).
+- LESSONS: never show the punchline picture before the punchline is spoken (the cows). `tools/onset.py V` proves that no first word is cut when the normal speech check misses one. A photo credit must never be "?": open the photo page and read the author.
