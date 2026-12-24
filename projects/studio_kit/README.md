@@ -46,3 +46,8 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - `cutout.py NAME` (run with ~/.alfie/mediavenv/bin/python) cuts a person out of photos/NAME.jpg into photos/cut/NAME.png. thumb.mjs then takes `cut:[[name,x,y,height,flip]]`, `lift` (brightness), `bgc` (background), `html`, `arrow`. Example: projects/thumbs_v2/thumbs.json.
 - `tools/jokes.py all | VIDEO.md`: every joke ever used, and a check that fails on repeats. Rules: projects/director/THUMBNAIL_RULES.md.
 - `screens_tax.js`: pizza, payslip, checklist and calendar screens over blurred photos.
+
+## Drawn screens: where text may go (Dec 24 2026)
+- In wide videos Alfie and Sam step aside by themselves while a `scr_*` picture is up (engine/runtime.js). Keep all text and drawings between x 250 and 1030 and y 215 and 580.
+- `tools/vert_fit.py scr_NAME ...` now also makes phone copies of screens drawn on a blurred photo (screens_lib.js, screens_tax.js).
+- To remove a `word` or `tape` use `clear mid` (there is no `clear word`).
