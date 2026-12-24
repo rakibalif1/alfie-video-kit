@@ -14,7 +14,7 @@ SAM: [firm] In one year, people failed this test more than 105,000 times. Every 
   > @£50 price £50 | EVERY TRY
   > @five clear mid top
   > @five price £5,285,350 | IN ONE YEAR
-ALFIE: [happy] I live here! I drink tea! I will pass easily.
+ALFIE: [excited] I live here! I drink tea! I will pass easily.
   > bg cafe
   > @tea tape TEA EXPERT
 SAM: [excited] We will see. This is the Life in the UK Test. You need it for permanent stay, and for a British passport. Today you play. Ten questions. In each one, the answer that feels right is wrong.
@@ -61,7 +61,7 @@ SAM: [excited] And if you pass it for permanent stay, you do not take it again f
 SAM: [clear] Question one. Which country is not part of Great Britain? Scotland, Wales, or Northern Ireland?
   > bg scr_q1
   > count 3
-ALFIE: [happy] Easy. Trick question. They are all in Great Britain!
+ALFIE: [excited] Easy. Trick question. They are all in Great Britain!
   > bg redbus
 SAM: [clear] No. It is Northern Ireland. Great Britain is England, Scotland and Wales. The United Kingdom is those three, plus Northern Ireland. That is why the passport has such a long name.
   > @0 bg scr_a1
@@ -81,14 +81,14 @@ SAM: [clear] No! The Isle of Man and the Channel Islands are close to the UK, bu
 SAM: [clear] Question three. What is Big Ben? A clock, a tower, or a bell?
   > bg scr_q3
   > count 3
-ALFIE: [happy] It is the clock! I have a photo with him.
+ALFIE: [excited] It is the clock! I have a photo with him.
   > bg bigben
 SAM: [clear] A bell. The big bell inside. The tower has a different name, the Elizabeth Tower. So you have a photo with a building, and Ben did not come out.
   > @0 bg scr_a3
   > @inside bg bigben_clock
   > @Elizabeth bg bigben_night
   > @Elizabeth top n ELIZABETH TOWER
-ALFIE: [sad] I thought Big Ben was the brother of Hulk.
+ALFIE: [honest] I thought Big Ben was the brother of Hulk.
   > bg london_night
   > @Hulk tape BIG BEN + HULK
 SAM: [calm] He is loud, he is heavy, and nobody can move him. So, maybe. [JOKE]
@@ -112,7 +112,7 @@ SAM: [clear] It is the King. The Archbishop is the top priest, but the King is a
 SAM: [clear] Question five. When did women get the vote at the same age as men? 1918, 1928, or 1948?
   > bg scr_q5
   > count 3
-ALFIE: [happy] 1918! I remember this one.
+ALFIE: [excited] 1918! I remember this one.
   > bg suffrage
 SAM: [clear] That is the trap. In 1918, only some women over 30 could vote. Equal voting, at 21, came in 1928. Two dates, ten years apart. The test loves this.
   > @0 bg scr_a5
@@ -139,7 +139,7 @@ SAM: [calm] I know. Game of Thrones would never do that. [JOKE]
 SAM: [excited] Round three. Food and fun. Question seven. When did the first curry house in Britain open? 1810, 1910, or 1960?
   > bg scr_q7
   > count 3
-ALFIE: [happy] 1960. My uncle says he started it.
+ALFIE: [excited] 1960. My uncle says he started it.
   > bg indianfood
 SAM: [excited] 1810! More than 200 years ago. His name was Dean Mahomet. He came from India, and opened it in London. And he also brought shampoo to Britain. Curry and clean hair, from one immigrant.
   > @0 bg scr_a7
@@ -151,7 +151,7 @@ SAM: [excited] 1810! More than 200 years ago. His name was Dean Mahomet. He came
 SAM: [clear] Question eight. The biggest lake in the UK. Is it Windermere, Loch Ness, or Lough Neagh?
   > bg scr_q8
   > count 3
-ALFIE: [happy] Loch Ness! They need space for the monster.
+ALFIE: [excited] Loch Ness! They need space for the monster.
   > bg lochness
   > @monster tape THE MONSTER NEEDS SPACE
 SAM: [clear] It is Lough Neagh, in Northern Ireland. Windermere is the biggest in England. So read slowly. If the question says England, the answer changes. One word can cost you £50.
@@ -175,7 +175,7 @@ SAM: [clear] Yes, you can. To buy alcohol, you must be 18. But at 16 or 17, with
 SAM: [clear] Last one. Question ten. Who was the first Prime Minister? Winston Churchill, Robert Walpole, or Oliver Cromwell?
   > bg scr_q10
   > count 3
-ALFIE: [happy] Churchill. He is on the money.
+ALFIE: [excited] Churchill. He is on the money.
   > bg downing
 SAM: [clear] Robert Walpole, in 1721. Churchill came more than 200 years later. When you see a very famous name in this test, slow down. It is often the trap.
   > @0 bg scr_a10
@@ -191,7 +191,7 @@ SAM: [excited] So, how many did you get? Eight, nine or ten, you pass. Seven or 
   > @Eight mid s 8, 9, 10 = PASS
   > @Seven clear mid
   > @Seven mid r 7 OR LESS = £50 GONE
-ALFIE: [sad] I got zero. I want my tea back.
+ALFIE: [honest] I got zero. I want my tea back.
   > bg cafe2
   > @zero word 0 OUT OF 10
 SAM: [kind] Do not worry. 76 percent of tests were passed last year. But here is something strange. People who took it for permanent stay passed 82 percent. People who took it for citizenship, only 68 percent.
@@ -246,7 +246,7 @@ SAM: [clear] Three. Do practice tests until you get 22 out of 24, three times in
   > @nervous bg worried
   > @45 bg clock_wall
   > @0 top s 3. AIM FOR 22, NOT 18
-  > @three word 3 IN A ROW
+  > @three/2 word 3 IN A ROW
   > @45 clear mid
   > @45 mid n 45 MINUTES, 24 QUESTIONS
 SAM: [clear] And maybe you do not need it. Under 18, or 65 and over, you do not take it. Some people with a long term health condition do not take it either.
@@ -261,7 +261,7 @@ SAM: [honest] One more thing. The Home Office says it is reviewing the test. No 
   > @reviewing mid r THE TEST MAY CHANGE
   > @ready clear mid
   > @ready word WHY WAIT?
-ALFIE: [happy] I will study. And next week, I will ask Big Ben to sign my photo.
+ALFIE: [excited] I will study. And next week, I will ask Big Ben to sign my photo.
   > bg bigben_clock
 SAM: [warm] Write your score in the comments, and send this to one friend who says it is easy. Subscribe for more UK guides. This is general information. Always check GOV.UK before you book.
   > bg london_night bigben_night

@@ -208,7 +208,7 @@ SAM: [firm] Step six is what not to do. A serious missed payment, called a defau
   > @default bg debtword
   > @degree bg gowns
   > @0 top r STEP 6, DO NOT DO THIS
-  > @six word 6 YEARS
+  > @six/2 word 6 YEARS
 SAM: [clear] Mistake two. Five applications in one week. Each one leaves a mark that lenders can see for a year. Experian says, no more than one every three months.
   > @0 bg clipboard
   > @mark bg stamp
@@ -265,7 +265,7 @@ SAM: [firm] And every time you move home, change your address everywhere. The ba
   > @computer bg codescreen
   > @0 top n WHEN YOU MOVE
   > @bank list BANK@bank | PHONE@phone | VOTING LIST@voting
-ALFIE: [happy] So nobody gives Spider-Man a credit card. He is at a different address every night!
+ALFIE: [excited] So nobody gives Spider-Man a credit card. He is at a different address every night!
   > bg london_night
   > @Spider-Man tape SPIDER-MAN, NO FIXED ADDRESS
 SAM: [calm] And he never uses the front door. [JOKE]
