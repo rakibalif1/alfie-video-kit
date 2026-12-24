@@ -35,4 +35,4 @@ The faces are CC0 models with no link to the topics. If a background below is CC
 - uniranked: File:1 oxford aerial panorama 2016.jpg, Chensiyuan, CC BY-SA 4.0
 - carinsurance2: File:Used car lot on the A1, Girtford - geograph.org.uk - 5329801.jpg, David Howard, CC BY-SA 2.0
 - carfinance: File:Man selling a car.jpg, Brian Teutsch, CC BY 2.0
-- carloan: File:Man selling a car.jpg, Brian Teutsch, CC BY 2.0
+- carloan: negative-space-handing-over-car-keys-Custom.jpg, negativespace.co, CC0
