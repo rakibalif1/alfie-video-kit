@@ -516,3 +516,6 @@ scr_ih_seven | drawn by studio_kit | own work | studio_kit | -
 scr_ih_letter | drawn by studio_kit | own work | studio_kit | -
 scr_ih_time | drawn by studio_kit | own work | studio_kit | -
 scr_ih_card | drawn by studio_kit | own work | studio_kit | -
+face_meeting | business-team_2C05UHUIR8.jpg | CC0 | stocksnap.io | stocksnap.io
+face_electric | electrician-electricity_QJ55PI34SY.jpg | CC0 | stocksnap.io | stocksnap.io
+face_laptophead | woman-working_N8RN8GIKZH.jpg | CC0 | stocksnap.io | stocksnap.io

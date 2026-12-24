@@ -1,7 +1,7 @@
 [
  {
   "name": "A_517",
-  "bgc": "radial-gradient(circle at 72% 45%,#1f9d6b,#0b4d3a)",
+  "bgc": "linear-gradient(90deg,rgba(6,80,58,0.8) 0%,rgba(6,80,58,0.4) 45%,rgba(6,80,58,.05) 78%)",
   "cut": [
    [
     "face_nurse",
@@ -29,11 +29,13 @@
    "#fff",
    "#D1201F",
    100
-  ]
+  ],
+  "photo": "hospital",
+  "blur": 1.5
  },
  {
   "name": "B_oldvisa",
-  "bgc": "radial-gradient(circle at 72% 45%,#8a4fe0,#33106b)",
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.4) 45%,rgba(52,16,110,.05) 78%)",
   "cut": [
    [
     "face_grad",
@@ -69,11 +71,13 @@
    "#fff",
    "#33106b",
    80
-  ]
+  ],
+  "photo": "gradcaps",
+  "blur": 1.5
  },
  {
   "name": "C_card",
-  "bgc": "radial-gradient(circle at 72% 45%,#f04438,#8d1414)",
+  "bgc": "linear-gradient(90deg,rgba(150,10,20,0.8) 0%,rgba(150,10,20,0.4) 45%,rgba(150,10,20,.05) 78%)",
   "cut": [
    [
     "face_phone_c",
@@ -102,6 +106,8 @@
     "#FFD60A",
     -2
    ]
-  ]
+  ],
+  "photo": "bank2",
+  "blur": 1.5
  }
 ]

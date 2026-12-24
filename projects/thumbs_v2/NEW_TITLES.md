@@ -4,7 +4,7 @@ Change both in YouTube Studio: Content, click the video, change the title, uploa
 
 | Thumbnail file | New title |
 |---|---|
-| sponsorjobs.jpg | UK Visa Sponsorship Jobs 2027: 32 Cut, These Still Work |
+| the 4 sponsorship pictures (A to D) | keep your title: UK Visa Sponsorship 2027: 32 Jobs Cut, These Still Work |
 | parttime2.jpg | Highest Paid Part-Time Jobs for Students in the UK (2026) |
 | scams.jpg | 7 UK Scams That Target International Students (2026) |
 | housing.jpg | UK Tenancy Deposit Not Protected? How to Claim (2026) |
@@ -20,4 +20,19 @@ Change both in YouTube Studio: Content, click the video, change the title, uploa
 Remove #sims4, #pokemon and #haveitoldyoulatelythatiloveyou. They tell YouTube to show a UK visa video to gamers. Use only: #ukvisa #internationalstudents #studyinuk #lifeinuk
 
 ## Photo credits
-All faces are CC0 (free, no credit needed): stocksnap.io, negativespace.co, isorepublic.com. The people in the photos are models and have no link to the topics.
+The faces are CC0 models with no link to the topics. If a background below is CC BY or CC BY-SA, add its line to that video's description, unless the photo is already listed there.
+
+- A_32jobs_visaoffice: File:Home Office, 2 Marsham Street.jpg, Steph Gray, CC BY-SA 2.0
+- B_28left_buildingsite: negative-space-city-construction-building.jpg, negativespace.co, CC0
+- C_33400_graduation: File:Students Oxford University.jpg, Mike Knell, CC BY-SA 2.0
+- D_32jobs_airport: File:Heathrow Airport , Terminal 5 - International Arrivals - geograph.org.uk - 4225750.jpg, Lewis Clarke, CC BY-SA 2.0
+- creditscore: File:Bank of England Facade.jpg, Michael, Public domain
+- uktest: File:Big Ben at sunset - 2014-10-27 17-30.jpg, Colin, CC BY-SA 4.0
+- passportcost: File:At London 2025 566 - Westminster Bridge with Palace of Westminster .jpg, Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0
+- parttime2: File:Cabot Square, Canary Wharf - June 2008.jpg, Diliff, CC BY-SA 3.0
+- scams: File:London_Skyline_(125508655).jpeg, Ilya Grigorik, CC BY-SA 3.0
+- housing: File:Terrace houses in Lloyd Street South, Moss Side, Manchester - panoramio.jpg, Dai O'Nysius, CC BY-SA 3.0
+- uniranked: File:1 oxford aerial panorama 2016.jpg, Chensiyuan, CC BY-SA 4.0
+- carinsurance2: File:Used car lot on the A1, Girtford - geograph.org.uk - 5329801.jpg, David Howard, CC BY-SA 2.0
+- carfinance: File:Man selling a car.jpg, Brian Teutsch, CC BY 2.0
+- carloan: File:Man selling a car.jpg, Brian Teutsch, CC BY 2.0

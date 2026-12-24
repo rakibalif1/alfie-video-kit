@@ -3,7 +3,7 @@
 ## Thumbnail (thumb.mjs)
 1. ONE real human face, big, strong feeling (`cut`). No cartoon Sam or Alfie on thumbnails.
 2. 2 to 4 huge words or ONE number. One small label at most (`pill`). Readable at phone size.
-3. One plain bold background colour (`bgc`). At most one object (letter, payslip).
+3. Background = a real photo that shows the topic (visa office, bank, building site), slightly blurred (`photo`, `blur` 1 to 2), with one strong colour fading from the text side (`bgc`). NEVER a plain colour (owner, Dec 24 2026). At most one object (letter, payslip). Text never covers the face.
 4. Thumbnail words must not repeat the title. Together they ask one question the video answers.
 5. A DIFFERENT person for each video. Look at the last 12 thumbnails first (projects/thumbs_v2, NAME/thumbs.json).
 6. CC0 faces only (never CC BY-SA). Never hint that the person did or said something. Check rings, hats, logos and text in the photo.

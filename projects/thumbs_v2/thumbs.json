@@ -1,47 +1,7 @@
 [
  {
-  "name": "sponsorjobs",
-  "bgc": "radial-gradient(circle at 72% 45%,#f04438,#8d1414)",
-  "cut": [
-   [
-    "face_scared",
-    600,
-    -6,
-    740,
-    0
-   ]
-  ],
-  "lift": 1.1,
-  "text": [
-   [
-    "32 JOBS",
-    45,
-    60,
-    195,
-    "#FFFFFF",
-    -2
-   ],
-   [
-    "CUT",
-    45,
-    290,
-    250,
-    "#FFD60A",
-    -2
-   ]
-  ],
-  "pill": [
-   "FROM 1 JANUARY",
-   45,
-   570,
-   "#fff",
-   "#D1201F",
-   70
-  ]
- },
- {
   "name": "creditscore",
-  "bgc": "radial-gradient(circle at 72% 45%,#2f7de1,#0c2a66)",
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.4) 45%,rgba(10,24,80,.05) 78%)",
   "cut": [
    [
     "face_worry",
@@ -75,11 +35,13 @@
    "#fff",
    "#D1201F",
    84
-  ]
+  ],
+  "photo": "bank",
+  "blur": 1.5
  },
  {
   "name": "uktest",
-  "bgc": "radial-gradient(circle at 72% 45%,#8a4fe0,#33106b)",
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.4) 45%,rgba(52,16,110,.05) 78%)",
   "cut": [
    [
     "face_hat",
@@ -115,11 +77,13 @@
    "#fff",
    "#33106b",
    84
-  ]
+  ],
+  "photo": "bigben",
+  "blur": 1.5
  },
  {
   "name": "passportcost",
-  "bgc": "radial-gradient(circle at 72% 45%,#2f7de1,#0c2a66)",
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.4) 45%,rgba(10,24,80,.05) 78%)",
   "cut": [
    [
     "face_desk",
@@ -147,11 +111,13 @@
    "#fff",
    "#D1201F",
    80
-  ]
+  ],
+  "photo": "westminster",
+  "blur": 1.5
  },
  {
   "name": "parttime2",
-  "bgc": "radial-gradient(circle at 72% 45%,#1f9d6b,#0b4d3a)",
+  "bgc": "linear-gradient(90deg,rgba(6,80,58,0.8) 0%,rgba(6,80,58,0.4) 45%,rgba(6,80,58,.05) 78%)",
   "cut": [
    [
     "face_win",
@@ -179,11 +145,13 @@
    "#fff",
    "#0b4d3a",
    92
-  ]
+  ],
+  "photo": "canary",
+  "blur": 1.5
  },
  {
   "name": "scams",
-  "bgc": "radial-gradient(circle at 72% 45%,#f04438,#8d1414)",
+  "bgc": "linear-gradient(90deg,rgba(150,10,20,0.8) 0%,rgba(150,10,20,0.4) 45%,rgba(150,10,20,.05) 78%)",
   "cut": [
    [
     "face_shout",
@@ -211,11 +179,13 @@
     "#FFFFFF",
     -3
    ]
-  ]
+  ],
+  "photo": "london_night",
+  "blur": 1.5
  },
  {
   "name": "housing",
-  "bgc": "radial-gradient(circle at 72% 45%,#ff8a3d,#b63a00)",
+  "bgc": "linear-gradient(90deg,rgba(170,56,0,0.8) 0%,rgba(170,56,0,0.4) 45%,rgba(170,56,0,.05) 78%)",
   "cut": [
    [
     "face_phonegirl",
@@ -243,11 +213,13 @@
    "#fff",
    "#D1201F",
    78
-  ]
+  ],
+  "photo": "terrace3",
+  "blur": 1.5
  },
  {
   "name": "uniranked",
-  "bgc": "radial-gradient(circle at 72% 45%,#19b3b3,#064a55)",
+  "bgc": "linear-gradient(90deg,rgba(4,70,80,0.8) 0%,rgba(4,70,80,0.4) 45%,rgba(4,70,80,.05) 78%)",
   "cut": [
    [
     "face_deskman",
@@ -283,11 +255,13 @@
    "#fff",
    "#064a55",
    78
-  ]
+  ],
+  "photo": "oxf1",
+  "blur": 1.5
  },
  {
   "name": "carinsurance2",
-  "bgc": "radial-gradient(circle at 72% 45%,#ffd84d,#f2a100)",
+  "bgc": "linear-gradient(90deg,rgba(200,120,0,0.8) 0%,rgba(200,120,0,0.4) 45%,rgba(200,120,0,.05) 78%)",
   "cut": [
    [
     "face_smile",
@@ -321,11 +295,13 @@
    90,
    560,
    150
-  ]
+  ],
+  "photo": "lot1",
+  "blur": 1.5
  },
  {
   "name": "carfinance",
-  "bgc": "radial-gradient(circle at 72% 45%,#8a4fe0,#33106b)",
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.4) 45%,rgba(52,16,110,.05) 78%)",
   "cut": [
    [
     "face_head",
@@ -353,11 +329,13 @@
     "#FFFFFF",
     -3
    ]
-  ]
+  ],
+  "photo": "dealer",
+  "blur": 1.5
  },
  {
   "name": "carloan",
-  "bgc": "radial-gradient(circle at 72% 45%,#2f7de1,#0c2a66)",
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.4) 45%,rgba(10,24,80,.05) 78%)",
   "cut": [
    [
     "face_suit",
@@ -393,6 +371,8 @@
    "#D1201F",
    "#fff",
    86
-  ]
+  ],
+  "photo": "dealer2",
+  "blur": 1.5
  }
 ]
