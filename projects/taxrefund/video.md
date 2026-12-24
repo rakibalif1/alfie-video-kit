@@ -76,7 +76,7 @@ SAM: [excited] And here is the secret. If you do not work for a few months, you 
   > @0 bg sticky
   > @work bg emptychair
   > @lose bg scr_pzwait
-  > @wait tape THEY WAIT!
+  > @wait top t THEY WAIT!
 SAM: [clear] The tax year starts on the 6th of April. So if you come to the UK in September, and you live here, you usually still get the whole pizza. Not half of it. All of it.
   > @0 bg calendar13
   > @April bg bigben
