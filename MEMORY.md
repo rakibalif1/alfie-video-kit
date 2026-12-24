@@ -383,4 +383,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Before voicing, run `tools/anchor_miss.py VIDEO.md` (words or photos that do not exist) and `tools/anchors.py VIDEO.md` (word said twice: write `@word/2`). Before trusting the voice watcher, check that `episode.json` exists: a wrong emotion tag in the script means nothing gets recorded.
 - Aim for a new picture every 2 to 4 seconds (tools/static.py lists the still parts). For Shorts, tall drawn screens need a phone-shaped version in photos/vert (screens_pass_vert.js): the characters' heads cover anything low.
 - Tools: tools/shortswatch.sh NAME renders the Shorts and restarts if it stops.
-- Queue now: creditscore (script + pictures ready, voice recording), then uktest (script + pictures ready).
+
+## CREDIT SCORE VIDEO DONE (Dec 24 2026), queue 3 of 4
+- "UK Credit Score From ZERO: Your Bank Never Sees This Number (2026)", 6:42, studio kit, 3 jokes, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/creditscore/facts.md (HSBC country list and score scales change: re-check before reusing).
+- Kit: `tools/vert_fit.py NAME` makes a phone-shaped copy of any drawn screen for Shorts. `price` always adds a pound sign, so write percentages as `mid r 35% ...`; in a `list` the figure goes after `=` (`AT 6.5%=£1,687@£1,700`); a list of 5 covers the top card, so add `clear top`.
+- Do not use the photos `payslip` (Elvis Presley's name) or `keyhand` (car keys) for a normal salary or rent.
+- Queue now: uktest (voice recording).
