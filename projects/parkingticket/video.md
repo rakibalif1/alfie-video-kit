@@ -7,7 +7,8 @@
 ## s1 mood=tense
 SAM: [firm] You find a parking ticket on your car. £100. You pay it fast, because it is cheaper today. And with that one payment, you may lose the right to fight it.
   > @0 bg scr_pk_wind
-  > @fast bg phonecam
+  > @£100 bg coinstack
+  > @fast bg man_phone
   > @cheaper bg walletcards
   > @lose bg emptylot
   > @0 sfx riser .4
@@ -44,6 +45,7 @@ SAM: [clear] Fine. For everybody else, today I will show you which ticket you ha
 SAM: [clear] First, look at the name on the ticket. There are two names, and they look almost the same. Both are called a PCN, so people mix them up.
   > @0 bg scr_pk_two0
   > @almost bg face_worry
+  > @Both bg scr_pk_wind
   > @mix bg road_fork
 SAM: [clear] A penalty charge notice. That word, penalty, means it comes from the council, the local government. It is official.
   > @0 bg scr_pk_two1
@@ -76,6 +78,7 @@ SAM: [clear] So let us start with the council ticket. Outside London, it is usua
   > @14 clear mid
 SAM: [honest] If the ticket is fair, pay the half price, and move on. But if it is wrong, fight it. It is free, and more people win than you think.
   > @0 bg walletcards
+  > @half bg coins
   > @wrong bg face_phonesuit
   > @free bg typing
   > @win bg jobsmile
@@ -86,7 +89,8 @@ SAM: [clear] Step one. Write to the council quickly, with photos. Step two. If t
   > @owner bg scr_pk_steps2
   > @28 bg calendar_wall
 SAM: [clear] Step three. If they say no again, you can go to an independent tribunal. That is a separate judge, not the council. You can do it online, and it costs nothing.
-  > @0 bg scr_pk_steps3
+  > @0 bg letterslot
+  > @independent bg scr_pk_steps3
   > @judge bg court
   > @online bg laptop
   > @nothing low t IT COSTS £0
@@ -111,7 +115,8 @@ SAM: [clear] Now the private ticket. The most it can be is £100. And if you pay
   > @14 bg calendar_wall
   > @£60 bg scr_pk_priv2
 ALFIE: [worried] So I must choose. Pay £60 now, or fight, and maybe pay £100.
-  > bg road_fork
+  > @0 bg road_fork
+  > @£100 bg scr_pk_priv1
 SAM: [excited] No! And this is what many people do not know. If you appeal in those first 14 days, and they say no, you get another 14 days to pay the lower price. So the first appeal is free, and you do not lose the discount.
   > @0 bg face_smile
   > @appeal bg typing
@@ -127,9 +132,10 @@ SAM: [firm] So remember this order. Appeal first. Pay later. Because when you pa
   > @gone bg emptylot
 ## s5 mood=steady
 SAM: [excited] Now, the new rules. When you drive into a private car park, you get at least five minutes to read the sign and decide. If you do not like it, you can leave. And when your time ends, you normally get ten more minutes to drive out.
-  > @0 bg garage1
+  > @0 bg notebook
+  > @drive bg garage3
   > @five bg scr_pk_five
-  > @leave bg greycar
+  > @leave bg road_bridge
   > @time bg clock_wall
   > @ten bg scr_pk_ten
 ALFIE: [thinking] Five minutes to decide? I need 20 minutes to choose a sandwich.
@@ -141,7 +147,8 @@ SAM: [clear] Next, tickets that should be cancelled, if you have proof. Your car
   > @broke bg mechanic
   > @ill bg scr_pk_can2
   > @doctor's bg doctor1
-  > @machine bg scr_pk_can4
+  > @machine bg scr_pk_broken
+  > @other bg scr_pk_can4
 SAM: [clear] Here is a funny one, but it is real. You typed your car number, and you used the letter O instead of a zero. That small mistake should be cancelled too.
   > @0 bg typing2
   > @letter bg scr_pk_zero_o
@@ -164,8 +171,9 @@ SAM: [clear] So how do you appeal? Start before you leave the car park. Take pho
   > @0 bg garage1
   > @photos bg phonecam
   > @sign bg scr_pk_sign
-  > @machine bg scr_pk_can4
-  > @receipt bg folders
+  > @machine bg scr_pk_machine
+  > @where bg lot1
+  > @receipt bg receipts
   > @screenshot bg man_phone
 SAM: [clear] Then send your appeal to the company. You normally have 28 days. Say what happened, in simple words. Add your proof. And ask them to cancel it, or to cut it to £20.
   > @0 bg laptop_desk
@@ -186,12 +194,13 @@ SAM: [honest] But be careful with this second step. If you lose it, the lower pr
   > @proof bg clipboard
 ## s7 mood=tense
 ALFIE: [curious] My uncle says, private tickets are not real. Just put them in the bin.
-  > @0 bg face_phonegirl
-  > @bin bg dirtypan
+  > @0 bg face_laugh
+  > @bin bg wheeliebin
 SAM: [firm] That is old advice, and it can cost you a lot. The government now says, do not ignore it. They can add up to £70. So £100 becomes £170. And then they can take you to court.
   > @0 bg folders
   > @government bg westminster
-  > @£70 bg scr_pk_170
+  > @£70 bg calculator
+  > @becomes bg scr_pk_170
   > @court bg court
   > @ignore top r DO NOT IGNORE IT
 SAM: [serious] If you get a court letter, answer it before the date on it. If you lose, and you do not pay within one month, it can stay on your credit record for six years. That can make it hard to get a loan or a phone contract.
@@ -206,9 +215,10 @@ SAM: [careful] And here is a trap for people who move house a lot. The company s
   > @letters bg letterslot
   > @old bg bluedoor
   > @change bg laptop_desk
-  > @free low t CHANGE IT ON GOV.UK
+  > @change low t CHANGE IT ON GOV.UK
 SAM: [firm] One more trap. Criminals put fake QR codes on parking machines. Before you pay, check that you are on the real website or app.
-  > @0 bg scr_pk_qr
+  > @0 bg garage2
+  > @fake bg scr_pk_qr
   > @check bg phone_app
 ## s8 mood=suspense
 ALFIE: [worried] And my visa? Will a parking ticket hurt it?
@@ -232,19 +242,24 @@ SAM: [excited] So, here is your plan. Step one. Read the name. Penalty is the co
   > @private bg garage1
   > @Step/2 bg scr_pk_plan2
   > @wrong bg typing
+  > @before bg scr_pk_order
 SAM: [firm] Step three. Never ignore it, and keep your address up to date.
   > @0 bg scr_pk_plan3
   > @address bg terrace3
 ALFIE: [worried] Sam, I need help. I went back to my secret parking place, and I cannot get out. They are all standing around my car.
   > @0 bg greycar
-  > @standing bg cows1
+  > @secret bg cowfield
+  > @cannot bg greycar
 SAM: [curious] Who? The parking company?
-  > bg cows1
+  > bg warden
 ALFIE: [quiet] No. The cows. [JOKE]
-  > bg cows2
+  > @0 bg cows1
+  > @cows bg cows2
 SAM: [warm] This is general information, not legal advice. Rules are different in Northern Ireland, and in Scotland for council tickets. Always check GOV.UK. And if this helped you, subscribe for more simple guides to life in the UK.
   > @0 bg gradsunset
+  > @Northern bg belfast
   > @Scotland bg edinburgh
   > @GOV.UK bg laptop_desk
-  > @subscribe bg london_night
+  > @subscribe bg redbus
+  > @simple bg london_night
   > @check low t GOV.UK: PARKING ON PRIVATE LAND
