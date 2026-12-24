@@ -419,3 +419,8 @@ belfast | File:Belfast City Hall - Belfast, Northern Ireland, UK - August 13, 20
 abbey | File:Westminster Abbey, Westminster.jpg | GFDL | Antiquary | commons.wikimedia.org
 pankhurst | File:Emmeline Pankhurst addresses crowd.jpg | Public domain | Topical Press Agency, photographer unknown | commons.wikimedia.org
 douglasharbour | File:Douglas Douglas Head View to Douglas Harbour 03.jpg | CC BY 4.0 | Zairon | commons.wikimedia.org
+scr_king | drawn by studio_kit | own work
+scr_king2 | drawn by studio_kit | own work
+scr_seat32 | drawn by studio_kit | own work
+scr_bill5 | drawn by studio_kit | own work
+scr_bill6 | drawn by studio_kit | own work

@@ -128,7 +128,7 @@ SAM: [clear] Wales. When the first flag was made, Wales was already joined to En
   > @0 bg scr_a6
   > @joined bg caernarfon
   > @crosses bg scr_flag
-ALFIE: [shocked] But the flag of Wales has a dragon! Who leaves out the dragon?
+ALFIE: [surprised] But the flag of Wales has a dragon! Who leaves out the dragon?
   > bg caernarfon
   > @dragon tape THEY HAD A DRAGON!
 SAM: [calm] I know. Game of Thrones would never do that. [JOKE]

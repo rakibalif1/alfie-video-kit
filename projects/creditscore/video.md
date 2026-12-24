@@ -223,7 +223,7 @@ SAM: [clear] Mistake three. A joint bank account with a flatmate, for the bills.
   > @stops bg debtword
   > @0 top r JOINT ACCOUNT WITH A FLATMATE
   > @connected word CONNECTED
-ALFIE: [shocked] We are connected? Like Titanic?
+ALFIE: [surprised] We are connected? Like Titanic?
   > bg titanic
   > @Titanic tape ONE DOOR, TWO PEOPLE
 SAM: [calm] Yes. There is room on the door for two. But only one of you will get the mortgage. [JOKE]
