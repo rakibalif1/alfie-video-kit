@@ -438,3 +438,11 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## PARENTS VISITOR VISA VIDEO DONE (Dec 25 2026), queue 3 of 3
 - "UK Visitor Visa for Parents 2026: 5 Mistakes That Get It Refused", 6:29, studio kit, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/bringparents/facts.md (Home Office figures to September 2026, fee £135: re-check before reusing).
 - LESSONS: the `# chapters:` line needs exactly ONE name per scene (12 names for 11 scenes gave the last chapter a wrong title). Do not use the photo `face_coin` for normal money (it is a Bitcoin). A `low` card covers a drawn letter: use `top`.
+
+## NEW DIRECTION, WAITING FOR THE OWNER'S DECISION (Dec 25 2026)
+- Owner uploaded all finished videos, one a day. Feedback: they all look the same (same look, same two voices). Wants different kinds of videos, each with its own look and voice.
+- Research, ranking and looks: projects/topics/new_direction_2026-12-25.md. Order proposed: UK cities ranked, UK history (built by newcomers), hackers and bank accounts, AI and UK jobs, first home, English stories, 3-day emergency kit. Cheating, jawline and hair go to a second channel.
+- YouTube's earning rules: channels that look made from a template, or use AI personas as experts on law or money, cannot earn. In guides Sam reports what GOV.UK says and never gives advice as an expert.
+- The Dec 12 rule "history confuses the algorithm" was too strict: UK history for newcomers fits.
+- Shorts must not carry unrelated hashtags (#pokemon, #sims4): YouTube may remove them.
+- `tools/small_channel_scan.py "search"` shows if small channels win on a topic.
