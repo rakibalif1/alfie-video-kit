@@ -5,7 +5,7 @@
 ## s1 mood=tense
 SAM: [serious] Welcome to the Pay League! The best universities in Britain. But tonight, nobody wins for being old, or famous. They win for one thing only. What their graduates really earn.
   > @0 bg camb2
-  > @old bg u_bwbooks
+  > @Britain bg u_bwbooks
   > @famous bg u_gradcrowd
   > @thing bg u_gradnight
   > @0 big 2.8
@@ -29,13 +29,13 @@ SAM: [serious] And graduates of Aston, in Birmingham, earn more than graduates o
 
 ## s2 mood=calm
 SAM: [story] Here are the rules. The government checked what graduates earned, five years after their degree. We take the middle one. Half earn more. Half earn less. All before tax.
-  > bg u_meeting u_calendar u_calc scr_sheet
+  > bg u_meeting v_calendar v_calc scr_sheet
   > @five card 5 YEARS AFTER THE DEGREE
   > @middle card THE MIDDLE GRADUATE
   > @Half rows HALF EARN=MORE@more | HALF EARN=LESS@less
   > @before stamp BEFORE TAX
 SAM: [honest] One warning. This table follows UK students, on bachelor's degrees. Your course, your city and your grades matter too. The international students have their own match, later. Do not miss it.
-  > bg u_desks u_city u_globe
+  > bg u_desks v_city u_globe
   > @UK card UK STUDENTS, BACHELOR'S DEGREES
   > @course rows YOUR COURSE=✓@course | YOUR CITY=✓@city | YOUR GRADES=✓@grades
   > @international stamp COMING UP LATER
@@ -58,7 +58,9 @@ SAM: [story] Number nine. King's College London. Nearly £46,000. Right in the m
   > @nine tab 9 | KING'S COLLEGE LONDON
   > @£46,000 pay £45,800 | MIDDLE PAY, 5 YEARS ON
 SAM: [story] Number eight. Warwick. About £47,000. And this one hides something. Warwick University is not in Warwick. It is in Coventry.
-  > bg campus warwick2
+  > @0 bg campus
+  > @University bg warwick_castle
+  > @It bg warwick2
   > @eight tab 8 | WARWICK
   > @£47,000 pay £47,200 | MIDDLE PAY, 5 YEARS ON
   > @Coventry stamp IT IS IN COVENTRY
@@ -70,6 +72,8 @@ SAM: [calm] Twice. The driver waves at you now. [JOKE]
   > @Twice stamp TWICE
 SAM: [story] Number seven is the one people forget. Bath. £49,000. A small, beautiful city. And it beats Warwick, King's, and Edinburgh.
   > @0 bg bath2
+  > @small bg bath_weir
+  > @beats bg bath_abbey
   > @Edinburgh bg edinburgh
   > @seven tab 7 | BATH
   > @£49,000 pay £49,000 | THE ONE PEOPLE FORGET
@@ -146,7 +150,7 @@ SAM: [story] Aston, in Birmingham, and Surrey, near London. Both just over £40,
   > @Aston card TWO MORE GEMS
   > @Both rows ASTON=£40,300 | SURREY=£40,100 | LEEDS=£39,200@Leeds | GLASGOW=£38,400@Glasgow
 SAM: [story] And Strathclyde, in Glasgow. London salaries push up the London names. When the government adjusts for where people live, Strathclyde jumps into the top ten.
-  > bg strath2 u_towerb u_map u_leap
+  > bg strath2 v_towerb u_map u_leap
   > @Strathclyde card STRATHCLYDE, GLASGOW
   > @adjusts card ADJUSTED FOR CITY PAY
   > @jumps stamp TOP 10
@@ -155,18 +159,18 @@ SAM: [serious] But here is the part they do not tell you. The course can beat th
   > @course stamp COURSE BEATS NAME
   > @£59,000 rows ASTON, COMPUTING=£58,600@£59,000 | OXFORD, ALL COURSES=£52,100@£52,000
 SAM: [firm] And the same course can pay very differently. Business. At Bath, about £64,000. At some other places, less than £25,000. So never ask, which university? Ask, which course, at which university?
-  > bg u_discuss u_business u_corridor u_arrows u_oneway
+  > bg u_discuss v_business u_corridor u_arrows u_oneway
   > @£64,000 rows BUSINESS AT BATH=£64,400@£64,000 | SOME OTHERS=UNDER £25,000@£25,000
   > @course/2 stamp WHICH COURSE, WHERE?
 
 ## s7 mood=suspense
 SAM: [serious] Now, the big match. International students. From outside Europe, mostly with a master's degree, who stayed and worked here. One year later, the middle pay is £28,500.
-  > bg u_jetbridge u_globe2 u_reader u_womanlap
+  > bg v_jetbridge u_globe2 u_reader u_womanlap
   > @International tab ★ | INTERNATIONAL STUDENTS
   > @master's card MOSTLY MASTER'S DEGREES
   > @£28,500 pay £28,500 | 1 YEAR LATER, OUTSIDE THE EU
 SAM: [story] By home country, it looks like this. Nigeria, £30,000. India, about £27,000. Pakistan, about £26,000. Bangladesh, about £24,000.
-  > @0 bg u_routemaster
+  > @0 bg v_routemaster
   > @Nigeria bg flag_ng
   > @India bg flag_in
   > @Pakistan bg flag_pk
@@ -174,15 +178,15 @@ SAM: [story] By home country, it looks like this. Nigeria, £30,000. India, abou
   > @home card 1 YEAR LATER
   > @Nigeria rows NIGERIA=£30,000@Nigeria | INDIA=£27,100@India | PAKISTAN=£26,400@Pakistan | BANGLADESH=£24,200@Bangladesh
 ALFIE: [worried] That is lower than I hoped.
-  > bg u_stress
+  > bg v_stress
   > @lower note LOWER?
 SAM: [kind] Wait for the second half. For an earlier group, five years later, the middle was £42,000. India, about £44,000. Nigeria, nearly £38,000. Pakistan, about £32,000. Bangladesh, £30,000.
-  > bg u_callman u_glass u_benup u_river
+  > bg v_callman u_glass u_benup u_river
   > @five stamp IT GROWS
   > @£42,000 pay £42,100 | 5 YEARS LATER, OUTSIDE THE EU
   > @India rows INDIA=£43,900@India | NIGERIA=£37,700@Nigeria | PAKISTAN=£31,800@Pakistan | BANGLADESH=£30,000@Bangladesh
 SAM: [honest] But let us be honest. Only about one in seven were still counted as working or studying here after five years. Many had gone home, or to another country.
-  > bg u_silh u_boardmen u_cases u_tail
+  > bg v_silh v_boardmen v_cases u_tail
   > @one stamp 1 IN 7
   > @working card STILL WORKING OR STUDYING HERE
   > @Many card MANY LEFT THE UK
@@ -196,12 +200,12 @@ SAM: [firm] So which courses pay best? Maths, more than £70,000. An MBA, about 
   > @Maths rows MATHS=£73,600@Maths | MBA=£61,900@MBA | ECONOMICS=£57,100@Economics | COMPUTING=£56,000@Computing
   > @target stamp YOUR TARGET
 SAM: [serious] Why does this matter? Your visa. A Skilled Worker visa usually needs £41,700. Many new graduates can use a lower limit, from £33,400. So £28,500 is not enough.
-  > bg u_pen u_desk u_feetup u_deadend
+  > bg u_pen u_desk v_feetup u_deadend
   > @visa/1 card YOUR VISA
   > @£41,700 rows USUAL MINIMUM=£41,700@£41,700 | MANY NEW GRADUATES=£33,400@£33,400 | MIDDLE PAY, YEAR 1=£28,500@£28,500
   > @not stamp NOT ENOUGH
 SAM: [firm] And if you apply for a Graduate visa from the first of January 2027, you get 18 months, not two years. So plan your job before you arrive.
-  > bg u_alarm u_phonecal u_orangeclock u_planner
+  > bg v_alarm v_phonecal v_orangeclock u_planner
   > @Graduate card GRADUATE VISA
   > @first card FROM 1 JANUARY 2027
   > @18 stamp 18 MONTHS
@@ -222,7 +226,7 @@ SAM: [clear] Do three checks before you pay. One. Find your exact course on Disc
   > @checks card 3 CHECKS BEFORE YOU PAY
   > @One rows 1. DISCOVER UNI=✓@Discover | 2. SPONSOR LIST=✓@sponsors | 3. FEE AGAINST PAY=✓@Compare
 SAM: [clear] Discover Uni is for bachelor's courses. For a master's, email the university. Ask one question. What jobs did last year's students get?
-  > bg u_dict u_type u_over
+  > bg u_dict v_type u_over
   > @master's card MASTER'S? SEND AN EMAIL
   > @What stamp ASK FOR JOBS
 ALFIE: [excited] So I need the best course, not the biggest name!
@@ -234,7 +238,7 @@ SAM: [warm] Exactly. And the middle is not your limit. After five years, one in 
   > @£110,000 pay £110,000 | MBA: TOP 1 IN 4, 5 YEARS ON
   > @Why stamp WHY NOT YOU?
 SAM: [warm] Subscribe for more UK student guides. This is general information, not legal advice. Always check GOV.UK, or ask your university.
-  > bg u_underground u_bridge u_phonebox u_pigeon u_taxibus
+  > bg u_underground v_bridge v_phonebox u_pigeon v_taxibus
   > @Subscribe stamp SUBSCRIBE
   > @general card GENERAL INFORMATION, NOT LEGAL ADVICE
   > @Always card CHECK GOV.UK OR YOUR UNIVERSITY

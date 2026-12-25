@@ -1,0 +1,104 @@
+[
+ {
+  "name": "A_90_vanished",
+  "photo": "stonehenge_sun",
+  "blur": 1,
+  "bgc": "linear-gradient(90deg,rgba(120,8,14,.80) 0%,rgba(120,8,14,.38) 48%,rgba(120,8,14,0) 78%)",
+  "cut": [
+   [
+    "face_oldwild",
+    650,
+    -40,
+    860,
+    0
+   ]
+  ],
+  "lift": 1.15,
+  "text": [
+   [
+    "90%",
+    40,
+    20,
+    330,
+    "#FFD60A",
+    -2
+   ],
+   [
+    "VANISHED",
+    40,
+    365,
+    165,
+    "#fff",
+    -2
+   ]
+  ]
+ },
+ {
+  "name": "B_who_was_first",
+  "photo": "stonehenge_day",
+  "blur": 1,
+  "bgc": "linear-gradient(90deg,rgba(6,50,90,.80) 0%,rgba(6,50,90,.36) 48%,rgba(6,50,90,0) 78%)",
+  "cut": [
+   [
+    "face_orangehair",
+    470,
+    -20,
+    1060,
+    0
+   ]
+  ],
+  "lift": 1.12,
+  "text": [
+   [
+    "WHO WAS",
+    40,
+    40,
+    175,
+    "#fff",
+    -2
+   ],
+   [
+    "FIRST?",
+    40,
+    235,
+    245,
+    "#FFD60A",
+    -2
+   ]
+  ]
+ },
+ {
+  "name": "C_we_all_arrived",
+  "photo": "stonehenge_cloud",
+  "blur": 1,
+  "bgc": "linear-gradient(90deg,rgba(10,70,50,.82) 0%,rgba(10,70,50,.38) 48%,rgba(10,70,50,0) 78%)",
+  "cut": [
+   [
+    "face_bluesky",
+    660,
+    0,
+    780,
+    0
+   ]
+  ],
+  "lift": 1.12,
+  "text": [
+   [
+    "WE ALL",
+    40,
+    40,
+    235,
+    "#fff",
+    -2
+   ],
+   [
+    "ARRIVED",
+    40,
+    290,
+    185,
+    "#FFD60A",
+    -2
+   ]
+  ]
+ }
+]

@@ -455,6 +455,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE (Dec 25 2026): EVERY SHOW HAS ITS OWN LOOK, CHARACTERS, VOICES AND MUSIC
 - Owner: the videos all look similar. From now on give each new series its own world and presenters. How: `# look:` and `# cast:` in video.md (projects/studio_kit/README.md, section LOOKS). Ready looks: road (road trip), case (detective board), show (TV game show). Do not put Sam and Alfie in everything.
 - The three car videos were remade with these looks on Dec 25 (new scripts, voices, music, all photos new inside each video). They replace the versions of Dec 22-23: carinsurance2 = road trip with Ben and Maya, carfinance = detective Nora and Omar, carloan = game show with Rex and five players.
+- All three were sent as full packs on Dec 25: insurance 5:39, car finance 5:15, five ways to pay 6:03. No Shorts. Voice, laughs, music and motion not heard or watched by Claude.
+- LESSONS: before a render, print each photo's ORIGINAL FILE NAME and look at every photo with money, cards or papers: one "coin" was a Bitcoin, one was euro notes, one showed a real bank card. `tools/rebeat.py VIDEO.md V` puts changed photos or cards into the timing without a new speech check; `tools/finishwatch.sh NAME OUT` renders, mixes and checks, and restarts itself.
 
 ## UK CITIES RANKED VIDEO DONE (Dec 25 2026): first video of the new direction, new look and new narrator
 - "Best UK Cities 2026: 51 Ranked by Money Left After Rent", 7:09, 1080p, "living map" look: a 3D map of the UK in code (three.js), coins fly from the pay tower to the tax office and the flats. One new narrator (Chatterbox, 1.08x), no Sam and Alfie. Owner said do not wait for "go". Pack: master, small copy, srt, 3 thumbnails, text, NO Shorts. Facts in projects/ukcities/facts.md (ONS pay 2026 first estimates, new figures autumn 2027). Engine, timing, sound, render and pack scripts: projects/ukcities/engine.
@@ -469,5 +471,14 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Before any render: write a picture list (one real picture for every place, person, object and event named) and get EVERY one. The render does not start until the list is complete. If one site is slow, use other open archives as well (museums, national libraries, Openverse, Europeana, CC0 sites) and ask for the most important first.
 - Start collecting pictures at the same time as the research, so the slow sites work while the script is written.
 - Chat messages: the owner uses "speak" (read aloud) in the app and it read numbers in Thai. Write numbers as English words in chat replies ("seven minutes", "fifty-one cities"), short plain sentences, few symbols, tables only when needed.
-- All three were sent as full packs on Dec 25: insurance 5:39, car finance 5:15, five ways to pay 6:03. No Shorts. Voice, laughs, music and motion not heard or watched by Claude.
-- LESSONS: before a render, print each photo's ORIGINAL FILE NAME and look at every photo with money, cards or papers: one "coin" was a Bitcoin, one was euro notes, one showed a real bank card. `tools/rebeat.py VIDEO.md V` puts changed photos or cards into the timing without a new speech check; `tools/finishwatch.sh NAME OUT` renders, mixes and checks, and restarts itself.
+
+## STUDENT JOBS + UNIVERSITIES REMADE (Dec 25 2026): two new looks
+- Student jobs = "Pay Tower" (fully drawn building, a lift goes up one floor per job, no photos), 5:59. Universities = "The Pay League" (night stadium, giant screen, commentator Max, Alfie on the fan cam with cardboard signs, league table that fills up), 6:15. New jokes, no Shorts, whole packs sent. They replace the older versions of both videos.
+- Engines: projects/studio_kit/engine/tower.mjs and league.mjs (beats listed at the top of each file). Build the look on a draft timeline while the voice records, then swap in the real timeline.json.
+- LESSONS: text that changes with a number must use a setter (`live()` in league_run.js), not onUpdate, or it can be wrong when the renderer jumps. Never rebuild pages while the same scene is rendering. Run photo_repeat.py again just before the final render: the other chat may have used the same stock photos meanwhile.
+- Football rankings go on a SECOND channel (see FOOTBALL CHANNEL below). Research: projects/topics/football_and_platforms_2026-12-25.md (tiny channels get 87,000 to 600,000 views; no match clips or badges). Facebook and Instagram: not worth it for money yet.
+
+## FOOTBALL CHANNEL (owner decision, Dec 25 2026): a second channel, made in its own chat
+- English football history and rankings, under the same Google account, same repo, same quality rules. Start prompt: projects/football/NEW_CHAT_PROMPT.md. All football work lives in projects/football/. That chat may commit and push to kit-v1.
+- The rules "only UK newcomers + student life", "Sam + Alfie" and the GOV.UK badge are for the first channel (@desithinkersuk) only. Football shows get their own looks, narrators and music.
+- No match clips, TV footage, commentary audio, club badges, league logos or press photos of players. No jokes about football disasters.

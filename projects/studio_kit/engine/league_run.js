@@ -1,3 +1,5 @@
+// text that follows a number: a setter, so it is right even when the renderer jumps straight to a frame
+const live=f=>({_v:0,get v(){return this._v},set v(x){this._v=x;f(x)}});
 const rp=d=>Math.max(1,Math.ceil(D/d)),qa=(s,f)=>document.querySelectorAll(s).forEach(f);
 qa('#world .hop',(e,i)=>tl.to(e,{y:-9,duration:.28+(i%5)*.05,yoyo:true,repeat:rp(.28)|1,ease:'sine.out'},0));qa('#fan .hop',(e,i)=>tl.to(e,{y:-22,duration:.3+(i%4)*.06,yoyo:true,repeat:rp(.3)|1,ease:'sine.out'},0));
 qa('.beam',(e,i)=>tl.fromTo(e,{rotation:i?6:-6},{rotation:i?-7:7,svgOrigin:(i?1850:150)+' 170',duration:4.5,yoyo:true,repeat:rp(4.5),ease:'sine.inOut'},0));
@@ -19,7 +21,7 @@ X.ev.filter(o=>o.k==='fan').forEach(o=>{const l=X.lines.find(l=>l.who==='S'&&Mat
 X.ev.filter(o=>o.k==='sign').forEach(o=>{tl.fromTo(o.q,{opacity:1,y:260,rotation:7},{opacity:1,y:0,rotation:-3,duration:.38,ease:'back.out(1.8)',immediateRender:false},o.t).to(o.q,{rotation:3,duration:.45,yoyo:true,repeat:Math.max(0,Math.floor((o.e-o.t-.4)/.45)-1),ease:'sine.inOut'},o.t+.4);if(o.e<D-.05)tl.set(o.q,{opacity:0},o.e)});
 // broadcast graphics
 const out=(q,e,v)=>{if(e<D-.05)tl.to(q,{opacity:0,...v,duration:.16,ease:'power2.in'},e-.08)};
-const cnt=(q,v,t)=>{const el=document.querySelector(q+' .ct'),o={v:0};tl.fromTo(o,{v:v*.6},{v,duration:.7,ease:'power2.out',onUpdate:()=>{el.textContent=Math.round(o.v).toLocaleString('en-GB')}},t)};
+const cnt=(q,v,t)=>{const o=live(x=>document.querySelector(q+' .ct').textContent=Math.round(x).toLocaleString('en-GB'));tl.fromTo(o,{v:v*.6},{v,duration:.7,ease:'power2.out'},t)};
 X.ev.forEach(o=>{if(o.k==='tab'){tl.fromTo(o.q,{opacity:1,x:-900},{opacity:1,x:0,duration:.4,ease:'power4.out',immediateRender:false},o.t);out(o.q,o.e,{x:-300})}
  if(o.k==='pay'){tl.fromTo(o.q,{opacity:1,x:-1100},{opacity:1,x:0,duration:.42,ease:'power4.out',immediateRender:false},o.t);cnt(o.q,o.v,o.t+.05);tl.fromTo(o.q+' b',{backgroundColor:'#ffffff'},{backgroundColor:'#160b33',duration:.4,immediateRender:false},o.t+.4);out(o.q,o.e,{x:-300})}
  if(o.k==='card'){tl.fromTo(o.q,{opacity:1,x:-800},{opacity:1,x:0,duration:.35,ease:'power4.out',immediateRender:false},o.t);out(o.q,o.e,{x:-300})}
@@ -28,6 +30,6 @@ X.ev.forEach(o=>{if(o.k==='tab'){tl.fromTo(o.q,{opacity:1,x:-900},{opacity:1,x:0
  if(o.k==='conf')qa('.cf',(e,i)=>tl.fromTo(e,{opacity:1,y:0,rotation:i*30},{y:800,rotation:i*30+500,x:(i%7-3)*30,duration:2.2+(i%5)*.3,ease:'power1.in',immediateRender:false},o.t+(i%9)*.12).set(e,{opacity:0},o.t+4.6))});
 // league table
 const TB=X.ev.filter(o=>o.k==='tb');TB.forEach((o,i)=>{const pv=TB[i-1],nx=TB[i+1],j=pv&&o.t-pv.e<.9;tl.fromTo('#tb',{opacity:1,x:j?0:380},{opacity:1,x:0,duration:.35,ease:'power4.out',immediateRender:false},o.t);if(!(nx&&nx.t-o.e<.9)&&o.e<D-.05)tl.to('#tb',{x:380,duration:.2},o.e-.1);
- if(o.r){const r='#r'+o.r,nm=document.querySelector(r+' .nm'),b=document.querySelector(r+' b'),p=X.ev.find(z=>z.k==='pay'&&z.t>=o.t-.6&&z.t<o.e);const s={v:0};tl.fromTo(s,{v:0},{v:1,duration:.01,onUpdate:()=>{nm.textContent=s.v>.5?nm.dataset.n:'? ? ?'}},o.t+.45);if(p){const u={v:0};tl.fromTo(u,{v:0},{v:1,duration:.01,onUpdate:()=>{b.textContent=u.v>.5?b.dataset.n:''}},p.t+.3)}tl.fromTo(r,{backgroundColor:'#C6FF3D',color:'#160b33'},{backgroundColor:'#6A35E8',color:'#fff',duration:.7,immediateRender:false},o.t+.45);if(o.e<D-.05)tl.set(r,{backgroundColor:'rgba(0,0,0,0)'},o.e)}});
+ if(o.r){const r='#r'+o.r,nm=document.querySelector(r+' .nm'),b=document.querySelector(r+' b'),p=X.ev.find(z=>z.k==='pay'&&z.t>=o.t-.6&&z.t<o.e);tl.fromTo(live(x=>nm.textContent=x>.5?nm.dataset.n:'? ? ?'),{v:0},{v:1,duration:.01},o.t+.45);if(p){tl.fromTo(live(x=>b.textContent=x>.5?b.dataset.n:''),{v:0},{v:1,duration:.01},p.t+.3)}tl.fromTo(r,{backgroundColor:'#C6FF3D',color:'#160b33'},{backgroundColor:'#6A35E8',color:'#fff',duration:.7,immediateRender:false},o.t+.45);if(o.e<D-.05)tl.set(r,{backgroundColor:'rgba(0,0,0,0)'},o.e)}});
 X.caps.forEach((c,i)=>{const n=X.caps[i+1],t0=Math.max(0,c[0][0]-.06),t1=Math.min(n?n[0][0]-.07:D,c[c.length-1][1]+.35);tl.set('#c'+i,{opacity:1},t0);if(t1<D-.05)tl.set('#c'+i,{opacity:0},t1);c.forEach(([a,b],j)=>{const e=c[j+1]?c[j+1][0]:b+.1;tl.set('#w'+i+'_'+j,{color:'#C6FF3D'},a).set('#w'+i+'_'+j,{color:'#ffffff'},e)})});
 tl.to({},{duration:D},0);window.__timelines=window.__timelines||{};window.__timelines['main']=tl;

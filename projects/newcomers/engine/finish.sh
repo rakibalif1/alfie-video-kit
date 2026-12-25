@@ -1,0 +1,15 @@
+#!/bin/bash
+# finish.sh : pic.mp4 + mix.wav -> MASTER (-14 LUFS, chapters, subtitles) + short cuts' sound
+cd /home/user/newcomers/full; mkdir -p final; N=where_british_people_come_from_living_paintings_webgl_chatterbox
+python3 - <<'P'
+import json
+T=json.load(open('tl.json'));s=[l['start'] for l in T['lines']]
+C=[(0,'The people who vanished'),(s[8],'When Britain was not an island'),(s[16],'The people of Stonehenge'),(s[22],'Word 1: a name older than Rome'),(s[26],'Word 2: the Romans'),(s[37],'Word 3: how England got its name'),(s[46],'Word 4: the Vikings'),(s[52],'Word 5: 1066'),(s[61],'Word 6: the refugees'),(s[70],'Word 7: the empire'),(s[77],'The last hundred years'),(s[84],'The sentence, complete')]
+o=';FFMETADATA1\ntitle=Where Do British People Come From? 10,000 Years of Newcomers\n'
+for (a,n),b in zip(C,[c[0] for c in C[1:]]+[T['dur']]): o+=f'[CHAPTER]\nTIMEBASE=1/1000\nSTART={int(a*1000)}\nEND={int(b*1000)}\ntitle={n}\n'
+open('chapters.txt','w').write(o);open('chapters_yt.txt','w').write('\n'.join('%d:%02d %s'%(a//60,a%60,n) for a,n in C))
+P
+J=$(ffmpeg -hide_banner -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=9:print_format=json -f null - 2>&1 | python3 -c "import sys,json;j=json.loads('{'+sys.stdin.read().rsplit('{',1)[1]);print(f\"measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}\")")
+ffmpeg -v error -y -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=9:$J,aresample=48000 loud.wav
+ffmpeg -v error -y -i pic.mp4 -i loud.wav -i full.srt -i chapters.txt -map 0:v -map 1:a -map 2:s -map_metadata 3 -map_chapters 3 -c:v copy -c:a aac -b:a 192k -c:s mov_text -metadata:s:s:0 language=eng -metadata:s:a:0 language=eng -movflags +faststart final/${N}_MASTER.mp4
+cp full.srt final/$N.srt; for x in v a; do ffprobe -v error -select_streams $x -show_entries stream=duration,nb_frames -of csv=p=0 final/${N}_MASTER.mp4; done; ls -la final
