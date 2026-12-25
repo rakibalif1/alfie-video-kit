@@ -271,7 +271,7 @@ SAM: [excited] So which courses pay best? Maths, more than £70,000. An MBA, abo
   > @target word TARGET
   > @target money
 SAM: [firm] Why does this matter? Your visa. A Skilled Worker visa usually needs £41,700. Many new graduates can use a lower limit, from £33,400. So £28,500 is not enough.
-  > bg visa homeoffice contract passports stamps_multi
+  > bg stamp homeoffice contract passports stamps_multi
   > @0 top r WHY IT MATTERS
   > @visa/1 word YOUR VISA
   > @Skilled clear mid top
