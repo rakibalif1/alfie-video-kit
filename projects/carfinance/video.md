@@ -394,6 +394,8 @@ NORA: [warm] Exactly, Omar. And the next car? That one, you may call Princess. [
   > @0 top t EXACTLY!
   > @Princess gag princess
 NORA: [warm] Subscribe for more UK newcomer guides. This is general information, not financial or legal advice. Our numbers are examples. Always read your own contract, and check GOV.UK.
+  > @contract bg bristol2
+  > @check bg standrews
   > @not bg airaerial
   > bg towerb
   > @This bg bigbengold
