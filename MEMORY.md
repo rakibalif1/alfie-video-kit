@@ -520,9 +520,15 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Dec 25 night: four more 30-second samples of one true story sent for the owner to pick from (projects/football/looks): newspaper, slide projector, sticker album, bold poster. WAITING for the pick before remaking the other films.
 - Photo sources that work: Europeana (Dutch Anefo match photos, full size at service.archief.nl), Internet Archive scans of Caras y Caretas (Argentina and the 1930 World Cup), KartaView and Panoramax (free street photos of today, CC BY-SA 4.0). Wikimedia may answer 'wait ten minutes': obey it.
 - Voice and render take turns (looks/auto2.sh idea): running both together makes the voice four times slower.
-- Film 4 (lost stadiums, paper version below) is finished but HELD BACK, never sent: same weaknesses. Rebuild the topic in the new way.
+- Film 4 (lost stadiums): the paper version stays unsent. The CHALK version is the real one (below).
 
 ## CLUBOPEDIA: TEN LOST STADIUMS (Dec 25 2026), PAPER VERSION HELD BACK
 - "10 Lost Football Stadiums: What Stands There Now?", 8:45, printed-paper world in three.js, Chalky the line-marking machine (bm_lewis) and Molly the pigeon (bf_alice), 23 real photos, 13 jokes, own string music. Code, facts and script in projects/football/stadiums. San Lorenzo's return to the Gasometro is a running story: re-check before reusing.
 - The engine paints white pitch lines over anything that stands on the old ground (riso.js). Good for any "what was here before" topic.
 - LESSONS: write foreign names in their normal spelling first (Buenos Aires, Montevideo); spellings with hyphens sound chopped. After the real timing is known, look at one still per shot and compare the PICTURE with the words: a word like "And" said twice can pull a picture in too early (write `word/2`). A light master is only needed when the finished file is over 400 MB.
+
+## CLUBOPEDIA: TEN LOST STADIUMS IN CHALK DONE (Dec 26 2026)
+- "10 Lost Football Stadiums: What Stands There Now?", 7:40, chalk drawings on real photos, one storyteller (bm_daniel), about 45 real photos, no laugh track, no sidekick, own guitar music. Code, script, credits in projects/football/stadiums2. Full pack sent. San Lorenzo's return to its old ground is a running story: re-check before reusing.
+- Engine: `engine/core.js` (pic, text, man, who, sign, house rows, print = a framed photo), scenes in a.js, b.js, d.js, each scene starts at a spoken word (`s8.1:Italy-.2`, second time the word is said = `word/2`). Good for any "then and now" film. MAXR=6200k for clubage/engine/deliver.sh keeps grainy films under 400 MB.
+- LESSONS: look at the FULL photo before saying what it shows (the column in Montevideo marks the centre spot, not the goal; the words "cero a cero" are written on the ground). "Nineteen minutes" sounded like "ninety minutes": say "in the nineteenth minute". While the render runs, look at sheets of the finished pieces, fix, delete the weak pieces: render.sh films them again at the end. Nobody may stand still for more than three seconds: let them walk in.
+- WIKIMEDIA: after a "wait 600" it opened again and gave nine photos in 1920 px within four minutes. Try again once after the wait, big photos first.
