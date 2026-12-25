@@ -82,7 +82,7 @@ s3:{cam:[
  ['s3.13:With-.1','st',1,[['chicken',215,{s:2.2}],['blackburn',300,{f:1,a:'up'}]],{z:2.7,cx:240}],
  ['s3.13:It-.1','st',1,[['chicken',110,{s:1.5,mv:[['s3.13:It-.1',400,3.4]],lin:1}],['ref',60,{mv:[['s3.13:It+.1',350,3.4]],lin:1,sp:14}],['purple',30,{mv:[['s3.13:It+.3',310,3.4]],lin:1,sp:13}]],{z:1.9}],
  ['s3.14-.12','st',1,[['zara',180,{talk:['s3.14','s3.14@end'],act:[['s3.14:chicken','cheer']]}],['chicken',265,{s:2}],['coin',320,{y:-30}],['coin',305,{y:-44}]],{z:2.6}]],
- cards:[['s3.4:two-.1',2.2,'0 - 2',{y:270,z:80,c0:'r'}],['s3.4:twice+.3',1.3,'2 - 2',{y:270,z:80,c0:'g'}],['s3.7:fair-.1',2,'FAIR PLAY AWARD',{y:240,z:54}],['s3.8:Twelve-.05',1.5,'12 DAYS LATER',{y:430}],['s3.9:fifty-.1',2,'50+ KM FROM HOME',{y:230,z:54}],['s3.10:twentyfive-.1',1.6,'25 YEARS',{y:250}],['s3.12:ninetyfive-.6',1.6,'1995',{y:220}],['s3.14:secret-.1',1.8,'SECRET FOUND',{y:230,z:54}]]},
+ cards:[['s3.4:two/2-.1',2.0,'0 - 2',{y:270,z:80,c0:'r'}],['s3.4:twice+.3',1.3,'2 - 2',{y:270,z:80,c0:'g'}],['s3.7:fair-.1',2,'FAIR PLAY AWARD',{y:240,z:54}],['s3.8:Twelve-.05',1.5,'12 DAYS LATER',{y:430}],['s3.9:fifty-.1',2,'50+ KM FROM HOME',{y:230,z:54}],['s3.10:twentyfive-.1',1.6,'25 YEARS',{y:250}],['s3.12:ninetyfive-.6',1.6,'1995',{y:220}],['s3.14:secret-.1',1.8,'SECRET FOUND',{y:230,z:54}]]},
 s4:{cam:[
  ['s4.0-.4','ttl',4,['palace','boro','forest','qpr','saints','ipswich','oldham']],
  ['s4.1-.15','p','selhurst',{z:[1.12,1.02]}],
@@ -118,7 +118,7 @@ s5:{cam:[
  ['s5.2:No-.1','tower',[['s5.2:No',2022],['s5.2@end',2022]],{hi:['oldham']}],
  ['s5.3-.15','p','oldham',{z:[1.02,1.12]}],
  ['s5.3:rowed-.3','st',3,[['oldham',240,{a:'sit',bob:2,y:-22,m:{hair:5,beard:1}}],['boat',240,{bob:2,s:1.3,y:-10}]],{z:2.2,sea:2,to:[1.8,240]}],
- ['s5.3:Alone-.05','st',5,[['boat',240,{bob:1,y:-22}]],{z:.8,sea:2,skyw:1}],
+ ['s5.3:Alone-.05','st',5,[['oldham',240,{a:'sit',bob:2,y:-22,m:{hair:5,beard:1}}],['boat',240,{bob:2,s:1.3,y:-10}]],{z:.9,sea:2,skyw:1}],
  ['s5.3:At/3-.1','st',4,[['oldham',240,{a:'sit',bob:2,y:-22,m:{hair:5,beard:1}}],['boat',240,{bob:2,s:1.3,y:-10}]],{z:2.7,sea:2,skyw:2}],
  ['s5.4-.12','Z','happy'],
  ['s5.5-.15','run','oldham',2022.5,2026.3,{k:[['s5.5:twentyfive',2024.6],['s5.5:up',2025]]}],

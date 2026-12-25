@@ -12,7 +12,7 @@ s1|A|curious|Is it? In that first season, Arsenal scored forty goals. That was t
 s1|A|clear|Chelsea do not own their own pitch. A company of supporters owns it. The fans even hold the rights to the name.
 s1|A|clear|Everton have a new stadium, and it stands inside an old dock. A ship brought sand from the sea to fill it. It made more than one hundred and thirty trips.
 s1|Z|excited|That is a very serious sandcastle. [JOKE]
-s1|A|story|Liverpool, two thousand and nine. A fan throws a beach ball onto the pitch. The other team shoots. The ball hits the beach ball, and goes in. The referee says, goal.
+s1|A|story|Liverpool, two thousand and nine. A fan throws a beach ball onto the pitch. The other team shoots. The ball hits the beach ball, and goes in. The referee says, that is a goal.
 s1|Z|curious|Did the beach ball sign a contract? [JOKE]
 s1|A|clear|Manchester United have had a player from their own youth team in every squad since nineteen thirty-seven. That is more than four thousand matches in a row.
 s1|A|clear|And Tottenham. In the summer of nineteen ninety-four they were told, you will start with minus twelve points. They fought the decision. By Christmas, they had all twelve back.
