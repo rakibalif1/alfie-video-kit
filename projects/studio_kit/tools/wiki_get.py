@@ -47,6 +47,12 @@ else:
         b=todo[k:k+25];need=[t for n,t in b if n not in J]
         if need:
             R={x['t']:x for x in rows(json.loads(g(P+'titles='+urllib.parse.quote('|'.join('File:'+t for t in need)) )))}
+            for W,lo,hi in((1280,1290,1921),(960,965,1290)): # smaller than 1920: ask for a ready-made size, originals are refused much sooner
+                small=[x['t'] for x in R.values() if '/thumb/' not in x['url'] and lo<=(x['w'] or 0)<hi]
+                if small:
+                    time.sleep(3)
+                    for x in rows(json.loads(g(P.replace('iiurlwidth=1920',f'iiurlwidth={W}')+'titles='+urllib.parse.quote('|'.join('File:'+t for t in small))))):
+                        if '/thumb/' in x['url']: R[x['t']]['url']=x['url']
             for n,t in b:
                 if t.replace('_',' ') in R: J[n]=R[t.replace('_',' ')]
                 elif n not in J: print(n,'NOT FOUND',t,flush=True)
