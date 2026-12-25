@@ -1,0 +1,90 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). [JOKE] = laugh after it. C = Clerk (Olive, an octopus), G = Goalkeeper (Leo)
+s0|C|story|A small place in Scotland once hung a sign at its football ground. The sign said, Champions of the World.
+s0|C|clear|They had beaten the winners of the English cup. They had a trophy. Today, there are houses on the pitch.
+s0|C|curious|Welcome to the lost property office of football. Every club that disappears leaves one thing behind. And I keep it.
+s0|G|sad|Excuse me. I lost.
+s0|C|warm|What did you lose?
+s0|G|quiet|Three nil. [JOKE]
+s0|C|clear|Ten objects. Ten lost clubs. The champions of the world are on the top shelf. So we start at the bottom.
+s0|G|careful|And my gloves. I also lost my gloves.
+s1|C|clear|Number ten. A postal order. It is like a very small cheque.
+s1|C|story|Thames, from East London. A company had a giant stadium, made for about a hundred thousand people, and it was empty on Saturdays. So they started a football club, to fill it.
+s1|C|curious|On the sixth of December, nineteen thirty, Thames played Luton Town, in thick fog. Four hundred and sixty-nine people paid to get in. It is the lowest crowd ever recorded in the Football League.
+s1|C|warm|Luton got a share of the ticket money. It was so small that they never spent it. They hung it on the wall.
+s1|G|curious|So nobody came, and nobody could see. That is my perfect game. [JOKE]
+s1|C|honest|Two years later, Thames finished last, and gave up. The giant stadium never found its team.
+s2|C|clear|Number nine. A souvenir from the seaside.
+s2|C|story|New Brighton, near Liverpool. They built a tower there, taller than the famous one in Blackpool. When it opened, it was the tallest building in Britain.
+s2|C|curious|In summer, the tourists came. In winter, nobody came. So the tower company had an idea. It made its own football club.
+s2|G|surprised|Wait. Did the tower play in goal? Because that is my job. [JOKE]
+s2|C|clear|They bought good players. In nineteen oh one, they finished fourth in the second division. They were close to the very top.||They bought good players. In nineteen-oh-one, they finished fourth in the second division. They were close to the very top.
+s2|C|serious|And that same summer, the company closed the club. It cost too much. The tower did not live long either. After the First World War, they took it down.
+s3|C|clear|Number eight. A piece of iron.
+s3|C|story|Middlesbrough Ironopolis. The name means, city of iron. The town already had a club, but some people wanted a second one, a professional one.||Middlesbrough Iron-opolis. The name means, city of iron. The town already had a club, but some people wanted a second one, a professional one.
+s3|C|curious|In four years, they were in the last eight of the F.A. Cup. They drew with the great Preston North End. Then they had to play them again. They lost seven nil.||In four years, they were in the last eight of the F-A Cup. They drew with the great Preston North End. Then they had to play them again. They lost seven nil.
+s3|G|warm|You see? It happens to everybody. [JOKE]
+s3|C|honest|They played one season in the Football League. One. Then the money was gone. The whole life of the club was shorter than five years.
+s4|C|clear|Number seven. A train ticket. Amsterdam to Milan.
+s4|C|curious|You know one club from Amsterdam. But in nineteen seventy-four, a different club from that city beat the great Inter Milan, in Milan. Two one.
+s4|C|story|It was called F.C. Amsterdam. It was only two years old. It was made from old clubs, and one of them had been champions of the Netherlands ten years before.||It was called F C Amsterdam. It was only two years old. It was made from old clubs, and one of them had been champions of the Netherlands ten years before.
+s4|C|serious|They reached the quarter-finals of the UEFA Cup. Four years later, they went down, and the fans stopped coming. In nineteen eighty-two, the club was closed.||They reached the quarter-finals of the You-ay-fa Cup. Four years later, they went down, and the fans stopped coming. In nineteen eighty-two, the club was closed.
+s4|G|thinking|So they beat Inter Milan, and they still lost everything. I only lost to a team of dentists. [JOKE]
+s5|C|clear|Number six. A school tie. From Argentina.
+s5|C|story|Before the famous clubs of Buenos Aires, there was a team of school friends. They came from the English High School. Their name was Alumni. It means, former pupils.
+s5|C|surprised|From nineteen hundred to nineteen eleven, there were twelve championships. Alumni won ten of them.
+s5|C|warm|And at least five of the players were brothers. The Brown family.
+s5|G|curious|Five brothers in one team. Imagine dinner at home. Can you pass the salt? No. Nobody passes. [JOKE]
+s5|C|quiet|They gave their ticket money to charity. But most of the players came from one school, and there were not enough new ones. In April nineteen thirteen, the best team in the country simply stopped.
+s6|C|clear|Number five. A football, painted white.
+s6|C|story|Third Lanark, from Glasgow. In nineteen sixty-one, they finished third in Scotland. They scored one hundred league goals in one season.
+s6|C|serious|Six years later, the club did not exist.
+s6|C|clear|It was badly run, and there was no money for new footballs. So they painted the old ones white, to make them look new.
+s6|G|honest|My coach did that too. He painted me, to look like a goalkeeper. [JOKE]
+s6|C|story|In the end, a builder who was still waiting for his money went to court. In nineteen sixty-seven, it was over.
+s6|C|quiet|But you can still visit their ground, Cathkin Park. The steps where the fans stood are still there. Now, trees grow between them.
+s7|C|clear|Number four. A donkey. With wings.
+s7|C|story|Chievo is a small part of the city of Verona, in Italy. About four and a half thousand people live there. The fans of the big club in the city used to laugh. They said, you will play against us in the top league when donkeys fly.||Key-ay-vo is a small part of the city of Verona, in Italy. About four and a half thousand people live there. The fans of the big club in the city used to laugh. They said, you will play against us in the top league when donkeys fly.
+s7|C|excited|In two thousand and one, Chievo went up to the top league. And everybody looked at the sky.||In two thousand and one, Key-ay-vo went up to the top league. And everybody looked at the sky.
+s7|G|sad|So a donkey can fly. And I cannot save a penalty. [JOKE]
+s7|C|clear|Five years later, they were in the Champions League qualifiers. But in twenty twenty-one, the club was thrown out of the league, because of unpaid tax.
+s7|C|warm|Their old captain did not accept it. He started a new team from zero. And in twenty twenty-four, that team bought the old name back. This box is empty now. I like empty boxes.
+s8|C|clear|Number three. A ticket for a cup final.
+s8|C|story|Gretna. A town of about three thousand people, on the border of Scotland and England. In two thousand and two, their little club joined the Scottish League.
+s8|C|excited|In two thousand and five, they went up. In two thousand and six, they went up again. In two thousand and seven, they went up again. Three titles in three years.
+s8|C|curious|And in the middle of all that, they reached the Scottish Cup final. They were a third division team. The game finished one one. They lost, on penalties.
+s8|G|quiet|Penalties. Of course. [JOKE]
+s8|C|serious|But the top league was too big. Their ground was too small, so they played their home games in another town. One day, only four hundred and thirty-one people came.
+s8|C|quiet|One man had paid for all of it. He became ill, and the money stopped. In two thousand and eight, one year after they reached the top, Gretna were gone.
+s8|C|warm|But look at the back of the ticket. Somebody wrote, see you next season. The fans had already started a new club.
+s9|C|clear|Number two. An empty space, in the shape of a cup.
+s9|C|story|Wanderers, from London. In eighteen seventy-two, they won the first F.A. Cup ever played. Then they won it four more times.||Wanderers, from London. In eighteen seventy-two, they won the first F-A Cup ever played. Then they won it four more times.
+s9|C|curious|And there was a rule. If you win the cup three times in a row, you can keep it. For ever. In eighteen seventy-eight, Wanderers did it.
+s9|C|warm|And they gave it back. They had only one condition. From now on, nobody can keep it.
+s9|G|firm|If I win a cup, I am not giving it back.
+s9|C|curious|How many cups have you won?
+s9|G|quiet|That is private information. [JOKE]
+s9|C|honest|Then their players left, one by one, to play for the teams of their old schools. A few years later, the first kings of the cup were gone.
+s10|C|curious|One more drawer, before the top shelf. These clubs did not die. They joined together, and the world forgot their old names.
+s10|C|clear|Alba, Fortitudo and Roman. In nineteen twenty-seven, they became Roma.
+s10|C|clear|Libertas, and the Sports Club of Florence. They became Fiorentina.||Libertas, and the Sports Club of Florence. They became Fiorenteena.
+s10|C|clear|Sampierdarenese and Andrea Doria. Half of one name, half of the other. Sampdoria.||Sampier-darenezay and Andrea Doria. Half of one name, half of the other. Samp-doria.
+s10|C|curious|And Paris F.C. and Stade Saint-Germain. You know that one. It happened in nineteen seventy.||And Paris F C and Stahd San Jermann. You know that one. It happened in nineteen seventy.
+s11|C|quiet|The top shelf. Number one.
+s11|C|story|Renton. A small place in the west of Scotland. In eighteen eighty-eight, they won the Scottish Cup. In England, the cup went to West Bromwich Albion.||Renton. A small place in the west of Scotland. In eighteen eighty-eight, they won the Scottish Cup. In England, the cup went to West Brommitch Albion.
+s11|C|excited|So the two winners met in Glasgow. And they called it, the championship of the world. Renton won four one.
+s11|C|honest|It was not official. No other country was invited.
+s11|G|excited|Nobody else was invited? Then I am the champion of my kitchen! [JOKE]
+s11|C|warm|But Renton hung up the sign. And two years later, they helped to start the Scottish League.
+s11|C|surprised|After about five games, they were thrown out. They had played a friendly match against a club that was banned for paying its players. That club was using a different name. Renton went to court. And they won.
+s11|C|quiet|But small places could not keep their best players for long. By the early nineteen twenties, the champions of the world were gone.
+s11|C|warm|In June twenty twenty-six, their trophy came back to the area for two weeks. People could stand in front of it, and see that the story is true.
+s12|C|warm|And not everything stays lost.
+s12|C|story|In two thousand and two, Wimbledon were allowed to move to another town. So the fans invited anybody who could play to a public park. More than two hundred people came. Nine years later, their new club was in the Football League.
+s12|C|clear|And Bury were thrown out in twenty nineteen, after a hundred and twenty-five years. In twenty twenty-three, they came home.||And Berry were thrown out in twenty nineteen, after a hundred and twenty-five years. In twenty twenty-three, they came home.
+s12|C|quiet|A club is not lost when the money is gone. A club is lost when nobody comes to look for it.
+s12|G|sad|And my gloves?
+s12|C|warm|Leo. Look at your hands. [JOKE]
+s12|G|surprised|Oh. They were with me all the time.
+s12|C|curious|Which lost club should we look for next? Tell us in the comments. Share this with a friend who loves football. And subscribe to Clubopedia.||Which lost club should we look for next? Tell us in the comments. Share this with a friend who loves football. And subscribe to Club-oh-pedia.
+s12|G|warm|Thank you, Olive. Goodbye.
+s12|C|warm|Goodbye, Leo. You forgot your hat. [JOKE]
