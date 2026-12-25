@@ -516,7 +516,10 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## CLUBOPEDIA: NEW DIRECTION (Dec 25 2026, evening), wins over the older Clubopedia looks
 - Owner watched films 2 (clay octopus) and 3 (pixel game): does not feel right, too complicated, jokes flat, wants REAL PICTURES. The age ranking (simple promise, 43 real photos) does best.
 - New rules: one storyteller, one simple promise, real photo full screen most of the time, one picture = one idea, talk to the viewer, humour only from true facts, NO laugh track, NO sidekick, a different material per film. Evidence and rules: projects/football/research/what_works_dec25.md
-- Sample made: chalk on real photos (projects/football/newlook). WAITING for the owner's answer before a whole film is made this way.
+- Owner LIKED the chalk sample (chalk drawings on real photos, projects/football/newlook): the lost stadiums film is being remade that way (projects/football/stadiums2).
+- Dec 25 night: four more 30-second samples of one true story sent for the owner to pick from (projects/football/looks): newspaper, slide projector, sticker album, bold poster. WAITING for the pick before remaking the other films.
+- Photo sources that work: Europeana (Dutch Anefo match photos, full size at service.archief.nl), Internet Archive scans of Caras y Caretas (Argentina and the 1930 World Cup), KartaView and Panoramax (free street photos of today, CC BY-SA 4.0). Wikimedia may answer 'wait ten minutes': obey it.
+- Voice and render take turns (looks/auto2.sh idea): running both together makes the voice four times slower.
 - Film 4 (lost stadiums, paper version below) is finished but HELD BACK, never sent: same weaknesses. Rebuild the topic in the new way.
 
 ## CLUBOPEDIA: TEN LOST STADIUMS (Dec 25 2026), PAPER VERSION HELD BACK
