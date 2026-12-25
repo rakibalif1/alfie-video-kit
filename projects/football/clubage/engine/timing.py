@@ -58,6 +58,12 @@ def digits(ws):
             u=100 if c(i+1)=='hundred' else 1000;q=val(c(i+3)) if c(i+2)=='and' and not e(i+1) and i+3<len(ws) else None
             if q is not None: o.append((a,f"{h*u+q}{e(i+3)}"));i+=4;continue
             if h>1: o.append((a,f"{h*u}{e(i+1)}"));i+=2;continue
+        if v is not None and not e(i) and c(i+1)=='point' and val(c(i+2)) is not None: # seven point six nine -> 7.69
+            j=i+2;f=''
+            while j<len(ws) and val(c(j)) is not None and val(c(j))<10:
+                f+=str(val(c(j)));j+=1
+                if e(j-1): break
+            o.append((a,f"{v}.{f}{e(j-1)}"));i=j;continue
         if v in(18,19) and c(i+1) in('twenties','thirties','eighties'): o.append((a,f"{v}{dict(twenties=20,thirties=30,eighties=80)[c(i+1)]}s{e(i+1)}"));i+=2;continue
         if v in(18,19) and not e(i) and c(i+1)=='oh': o.append((a,f"{v}0{val(c(i+2))}{e(i+2)}"));i+=3;continue
         if v in(18,19) and not e(i) and c(i+1)=='hundred': o.append((a,f"{v}00{e(i+1)}"));i+=2;continue
