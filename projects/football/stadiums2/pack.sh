@@ -20,7 +20,7 @@ for t in pack/03_THUMBNAIL_?_?_*; do mv $t $(echo $t | sed "s/_\([ABC]\)_\1_/_\1
 cp credits_all.txt pack/CREDITS_all.txt
 cat > pack/00_START_HERE.md <<'G'
 # Upload guide: 10 Lost Football Stadiums
-About 9 minutes of film. First look at the top right: the channel must be **Clubopedia**.
+The film is 7 minutes 40 seconds long. Uploading takes about 10 minutes. First look at the top right: the channel must be **Clubopedia**.
 
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, then the description (chapters and credits are inside).
