@@ -24,6 +24,7 @@ def rows(j):
     return sorted(o,key=lambda x:x['i'])
 P='https://commons.wikimedia.org/w/api.php?action=query&format=json&maxlag=5&prop=imageinfo&iiprop=url%7Csize%7Cmime%7Cextmetadata&iiurlwidth=1920&'
 if os.environ.get('WIKI')=='en': P=P.replace('commons.wikimedia','en.wikipedia') # WIKI=en : files that live on English Wikipedia only (check the licence: many are non-free)
+if os.environ.get('WIDTH'): P=P.replace('iiurlwidth=1920','iiurlwidth='+os.environ['WIDTH']) # WIDTH=500 : small ready-made copies come fast when the original (just a little larger) would take ten minutes each
 rows0=rows
 L=[l.strip().split(' = ',1) for l in open(sys.argv[2]) if ' = ' in l]
 if sys.argv[1]=='ask':
@@ -48,7 +49,7 @@ else:
         b=todo[k:k+25];need=[t for n,t in b if n not in J]
         if need:
             R={x['t']:x for x in rows(json.loads(g(P+'titles='+urllib.parse.quote('|'.join('File:'+t for t in need)) )))}
-            for W,lo,hi in((1280,1290,1921),(960,965,1290)): # smaller than 1920: ask for a ready-made size, originals are refused much sooner
+            for W,lo,hi in(() if os.environ.get('WIDTH') else ((1280,1290,1921),(960,965,1290))): # smaller than 1920: ask for a ready-made size, originals are refused much sooner
                 small=[x['t'] for x in R.values() if '/thumb/' not in x['url'] and lo<=(x['w'] or 0)<hi]
                 if small:
                     time.sleep(3)

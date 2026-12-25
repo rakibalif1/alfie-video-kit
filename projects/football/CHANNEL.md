@@ -3,6 +3,7 @@ Football clubs, explained. English football first, then Europe. Viewers: fans ev
 Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK badge, saffron/navy/cream palette.
 
 ## Brand
+- **CHANGING (Dec 25 2026, owner):** the owner does not like the first logo. New colours: RED, BLACK and WHITE. Five choices in `setup/logo_choices/` (made by `kit/logos.mjs`), waiting for the owner's number. Orange, green and the old mark below go away once it is chosen; then redraw profile picture, banner and watermark. Never copy a real club badge: ideas and colours only.
 - Logo: bold C (a book cover with page lines) holding a classic football. Source: `kit/mark.mjs`. Art: `node kit/art.mjs` (run in kit/), then `shot.cjs`.
 - Brand idea: an encyclopedia of clubs. Every club is a VOLUME with plain colours and a year on the spine. Never a badge.
 - Colours: Winter Ball Orange #FF5B1F (signature: ball used in snow), Pitch Ink #13231C, Chalk #FBF8F0, Grass #1E7A4C.
