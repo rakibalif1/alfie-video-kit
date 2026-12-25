@@ -513,7 +513,13 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Pixel engine: pix.js (figures, level worlds), run.js (kinds of shots), spec.js (what happens when), check.cjs, stills.cjs, sound.py. Good for any "who went up, who went down" topic. Small text must be VT323, the other pixel fonts are hard to read.
 - LESSONS: the cloud machine sleeps when the chat is quiet, even with a watcher that says nothing: let the watcher report every few minutes. chatterbox_voice.py does not write VOICE_DONE by itself: it ends with "NN lines". A time like 's3.4:two' means the FIRST time the word is said: "Two years later" caught a card meant for "two goals". Wikimedia: use WIDTH=960 or WIDTH=500 with wiki_get.py; asking page after page gives "too many requests".
 
-## CLUBOPEDIA: TEN LOST STADIUMS (Dec 25 2026)
+## CLUBOPEDIA: NEW DIRECTION (Dec 25 2026, evening), wins over the older Clubopedia looks
+- Owner watched films 2 (clay octopus) and 3 (pixel game): does not feel right, too complicated, jokes flat, wants REAL PICTURES. The age ranking (simple promise, 43 real photos) does best.
+- New rules: one storyteller, one simple promise, real photo full screen most of the time, one picture = one idea, talk to the viewer, humour only from true facts, NO laugh track, NO sidekick, a different material per film. Evidence and rules: projects/football/research/what_works_dec25.md
+- Sample made: chalk on real photos (projects/football/newlook). WAITING for the owner's answer before a whole film is made this way.
+- Film 4 (lost stadiums, paper version below) is finished but HELD BACK, never sent: same weaknesses. Rebuild the topic in the new way.
+
+## CLUBOPEDIA: TEN LOST STADIUMS (Dec 25 2026), PAPER VERSION HELD BACK
 - "10 Lost Football Stadiums: What Stands There Now?", 8:45, printed-paper world in three.js, Chalky the line-marking machine (bm_lewis) and Molly the pigeon (bf_alice), 23 real photos, 13 jokes, own string music. Code, facts and script in projects/football/stadiums. San Lorenzo's return to the Gasometro is a running story: re-check before reusing.
 - The engine paints white pitch lines over anything that stands on the old ground (riso.js). Good for any "what was here before" topic.
 - LESSONS: write foreign names in their normal spelling first (Buenos Aires, Montevideo); spellings with hyphens sound chopped. After the real timing is known, look at one still per shot and compare the PICTURE with the words: a word like "And" said twice can pull a picture in too early (write `word/2`). A light master is only needed when the finished file is over 400 MB.

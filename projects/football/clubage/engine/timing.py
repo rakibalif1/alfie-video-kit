@@ -16,7 +16,7 @@ for i,l in enumerate(S):
     if l['emo'] in('quiet','serious'): a+=.22
     AIR.append(a)
 AIR[-1]=4.2
-for i,a in {}.items(): AIR[i]=a
+for i,a in json.loads(__import__('os').environ.get('AIRX','{}')).items(): AIR[int(i)]=a  # own pauses: AIRX='{"2":2.6}'
 if MOCK:
     t=.25;st=[];en=[]
     for i,l in enumerate(S): d=len(l['text'])/15.2+.15;st.append(t);en.append(t+d);t+=d+AIR[i]
