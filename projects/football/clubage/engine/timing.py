@@ -52,10 +52,18 @@ def digits(ws):
     o=[];i=0;c=lambda j:ws[j][1].lower().strip('.,?!') if 0<=j<len(ws) else '';e=lambda j:re.search(r'[.,?!]*$',ws[j][1]).group()
     while i<len(ws):
         a,w=ws[i];v=val(w);v2=val(c(i+1)) if i+1<len(ws) else None
+        # four hundred and sixty-nine -> 469, a hundred and twenty-five -> 125, two hundred -> 200, two thousand and five -> 2005, nineteen twenties -> 1920s
+        h=1 if c(i)=='a' else v
+        if h and h<10 and not e(i) and c(i+1) in('hundred','thousand') and c(i+2)!='thousand' and (c(i+1)=='hundred' or h==2):
+            u=100 if c(i+1)=='hundred' else 1000;q=val(c(i+3)) if c(i+2)=='and' and not e(i+1) and i+3<len(ws) else None
+            if q is not None: o.append((a,f"{h*u+q}{e(i+3)}"));i+=4;continue
+            if h>1: o.append((a,f"{h*u}{e(i+1)}"));i+=2;continue
+        if v in(18,19) and c(i+1) in('twenties','thirties','eighties'): o.append((a,f"{v}{dict(twenties=20,thirties=30,eighties=80)[c(i+1)]}s{e(i+1)}"));i+=2;continue
         if v in(18,19) and not e(i) and c(i+1)=='oh': o.append((a,f"{v}0{val(c(i+2))}{e(i+2)}"));i+=3;continue
-        if v in(18,19) and not e(i) and v2 is not None and v2>=19: o.append((a,f"{v}{v2}{e(i+1)}"));i+=2;continue
+        if v in(18,19) and not e(i) and c(i+1)=='hundred': o.append((a,f"{v}00{e(i+1)}"));i+=2;continue
+        if v in(18,19) and not e(i) and v2 is not None and v2>=10: o.append((a,f"{v}{v2}{e(i+1)}"));i+=2;continue
         nu=lambda q:0 if q=='nil' else val(q) if q else None
-        if v==20 and not e(i) and v2 is not None and v2>=20: o.append((a,f"20{v2}{e(i+1)}"));i+=2;continue
+        if v==20 and not e(i) and v2 is not None and v2>=10: o.append((a,f"20{v2}{e(i+1)}"));i+=2;continue
         if nu(c(i)) is not None and nu(c(i))<20 and not e(i) and nu(c(i+1)) is not None and nu(c(i+1))<10 and e(i+1): o.append((a,f"{nu(c(i))}-{nu(c(i+1))}{e(i+1)}"));i+=2;continue # scores: six two -> 6-2
         if v is not None and v<10 and e(i) and i and ws[i-1][1][0].isupper() and not e(i-1) and i>1: o.append((a,f"{v}{e(i)}"));i+=1;continue # Ipswich one -> Ipswich 1
         if v is not None and c(i+1)=='thousand': o.append((a,f"{v},000{e(i+1)}"));i+=2;continue
