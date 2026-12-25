@@ -23,5 +23,6 @@ Ranking rule: the date that is generally accepted. Disputed dates are said aloud
 | 2 | Aston Villa | 1874 | Four men of a Wesleyan chapel cricket team, first match half rugby and half football, 1-0 | avfc.co.uk, Wikipedia |
 | 1 | Nottingham Forest | 1865 | Shinty players, Clinton Arms, Scrimshaw, twelve red caps, Garibaldi | nottinghamforest.co.uk, plaque on the building, Wikipedia |
 - Order inside 1878 (Ipswich, Everton, Man United) cannot be proven: said aloud.
+- Second check by another reader (Dec 25): Brentford's vote is 8 to 5 according to the club, 6 to 5 in one newspaper study, so we say "the club says". Fulham scored no run with the bat in the FIRST innings only. "Manchester Central" and the railway station is a story, not a record.
 - Sheffield FC, 24 October 1857: Wikipedia (Sheffield F.C.), nationalfootballmuseum.com.
 - Re-check the twenty clubs each August: promotion and relegation change the list.

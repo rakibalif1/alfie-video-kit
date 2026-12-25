@@ -6,7 +6,7 @@ Other titles for a later test:
 - The Oldest Club in the Premier League? All 20 Ranked by Age
 
 # DESCRIPTION
-Which Premier League club is the oldest? We rank all 20 clubs of the 2026/27 season by age, from the youngest to the oldest, and tell you how each one really began. A dog bite helped to create Chelsea. A lost dog helped to save Manchester United. A vote of eight to five kept Brentford away from rugby. And Crystal Palace say everybody has the date wrong.
+Which Premier League club is the oldest? We rank all 20 clubs of the 2026/27 season by age, from the youngest to the oldest, and tell you how each one really began. A dog bite helped to create Chelsea. A lost dog helped to save Manchester United. One small vote in a pub kept Brentford away from rugby. And Crystal Palace say everybody has the date wrong.
 
 We also keep score: how many clubs began in a pub, and how many in a church?
 
@@ -17,7 +17,7 @@ HOW WE MADE THE RANKING
 We use the founding date that is generally accepted. When historians disagree, we say so in the video: Crystal Palace (1905 or 1861), Sunderland (1879 or 1880), Fulham (1879 or later). Three clubs started in 1878 and nobody can prove their exact order. The "pubs against churches" score is just for fun.
 
 SOURCES
-Official history pages of the 20 clubs and of Sheffield F.C.
+Club history pages, local history sites, newspapers and published histories
 Fulham and the 1883 cricket match: Hammersmith and Fulham local history, https://www.lbhf.gov.uk
 Crystal Palace and 1861: https://www.cpfc.co.uk, Evening Standard (April 2020), The Times (April 2022)
 Arsenal's early days: https://www.arsenal.com and https://www.woolwicharsenal.co.uk

@@ -44,7 +44,7 @@ s7|R|curious|Houlding made his money from beer. Can I give that to the pubs?||Ho
 s7|K|firm|Beer is not a building.
 s7|R|quiet|It could be. If you stack it. [JOKE]
 s8|K|clear|Number twelve. Brentford. Eighteen eighty-nine.
-s8|K|story|A rowing club wanted a sport for the winter. Football, or rugby? They voted, in a pub next to the river. Football won. Eight votes to five.
+s8|K|story|A rowing club wanted a sport for the winter. Football, or rugby? They voted, in a pub next to the river. Football won. The club says it was eight votes to five.
 s8|K|curious|So if two people had changed their minds, Brentford would be a rugby club today.
 s8|R|firm|Pub! Three two.
 s9|K|story|Number eleven. Arsenal. Eighteen eighty-six.
@@ -71,7 +71,7 @@ s13|R|firm|But stop. Date check.
 s13|K|honest|The club says eighteen seventy-nine. But newspapers from that time point to eighteen eighty. If that is right, Sunderland and Manchester City are almost twins.
 s14|K|clear|Number six. Fulham. Also eighteen seventy-nine. The young people of Saint Andrew's church.
 s14|K|honest|This date is cloudy too. A local historian found that the first real proof is from eighteen eighty-three. And it is about cricket.
-s14|K|warm|In that match, the whole Fulham team scored zero. All of them. So football was probably a good idea. [JOKE]
+s14|K|warm|The first time Fulham batted in that match, not one player scored. Zero. All of them. So football was probably a good idea. [JOKE]
 s14|R|firm|Church! Five four.
 s15|K|clear|Now, three clubs from the same year. Eighteen seventy-eight. Nobody can prove the exact order, so this is our best reading.
 s15|K|story|Number five. Ipswich Town. Started in the Town Hall, with a member of parliament as president.
@@ -83,7 +83,7 @@ s17|K|story|Number three. Manchester United. They began as railway workers, in N
 s17|K|clear|In the first match we know about, they lost six nil. To Bolton's second team.
 s17|K|serious|By nineteen oh one, the club was drowning in debt. So they held a big sale to raise money, with a very popular helper. A Saint Bernard dog called Major, with a money box on his neck.||By nineteen-oh-one, the club was drowning in debt. So they held a big sale to raise money, with a very popular helper. A Saint Bernard dog called Major, with a money box on his neck.
 s17|K|story|Major got lost. And he led the club to a rich man called John Henry Davies. There are different versions of how. But Davies paid the debts, and the club got a new name.
-s17|K|curious|One idea was Manchester Central. They said no. It sounded like a railway station.
+s17|K|curious|One idea was Manchester Central. They said no. The story goes that it sounded like a railway station.
 s17|R|warm|Two dogs. One bites a man, and we get Chelsea. One gets lost, and we get Manchester United. And I still can't get mine to sit. [JOKE]
 s18|K|story|Number two. Aston Villa. Eighteen seventy-four. Four young men from a chapel cricket team, with nothing to do all winter.
 s18|K|warm|They stood and talked about it at night, the legend says, under a street lamp.

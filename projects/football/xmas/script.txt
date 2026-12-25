@@ -1,0 +1,36 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). [JOKE] = laugh after it. K = Keeper of the book, R = Referee
+s0|K|story|Christmas Day, nineteen forty. A football team arrives for a match. There is one small problem. Only five players came.
+s0|K|curious|So they borrow the rest. And some of them come from the crowd.
+s0|R|surprised|From the crowd? And how did that go?
+s0|K|honest|They lost. Eighteen nil. [JOKE]
+s0|K|clear|For more than seventy years, English clubs played football on Christmas Day. Then it stopped. And nobody ever banned it.
+s0|K|curious|So who took football away from Christmas?
+s1|K|clear|First, why play on Christmas Day at all? Because for working people, it was a rare day off. And homes were small, crowded and full of family.
+s1|R|warm|So people went to football to escape the family. Finally, an honest history book. [JOKE]
+s1|K|story|The first league match on Christmas Day was in eighteen eighty-nine. Preston three, Aston Villa two. About nine thousand people came.
+s2|K|curious|And then it got strange. Clubs often played the same opponent twice in two days. Once at home, and once away.
+s2|K|story|Christmas Day, nineteen thirty-four. Everton beat Sunderland, six two. The next day, they met again. And Sunderland won. Seven nil.
+s2|R|thinking|I know exactly what happened. Everton ate the pudding. [JOKE]
+s3|K|story|Christmas Day, nineteen thirty-seven. Chelsea against Charlton. The fog gets so thick that the match is stopped, and everybody goes inside.
+s3|K|warm|Everybody, except one. Charlton's goalkeeper, Sam Bartram. Nobody told him.
+s3|K|story|He later wrote that he was happy. The ball never came near him, so he thought his team was winning. Then a shape came out of the fog. It was a policeman.
+s3|R|warm|The best match of his life. No goals. No mistakes. No players. [JOKE]
+s4|K|curious|And in nineteen forty, Tommy Lawton played for two clubs on the same Christmas Day. Everton in the morning. Tranmere in the afternoon.
+s4|K|warm|He remembered that Tranmere were two men short. So they walked into the dressing room, and asked who wanted another game.
+s5|K|excited|But the craziest day was Boxing Day, the twenty-sixth of December, nineteen sixty-three. Ten games in the top division. Sixty-six goals.
+s5|K|clear|Fulham ten, Ipswich one. West Ham two, Blackburn eight. Burnley six, Manchester United one.
+s5|K|surprised|Two days later, some of them played again. Ipswich beat Fulham, four two. And United beat Burnley, five one.
+s5|R|firm|New rule. At Christmas, no score is final.
+s6|K|serious|So who took football away from Christmas Day? Look at the railway station.
+s6|K|clear|Little by little, the trains stopped, and the buses were cut back. The drivers wanted to be at home too. And if nobody can travel, nobody can play.
+s6|K|warm|Homes became more comfortable. Television arrived. And with floodlights, clubs could play on a normal evening instead.
+s6|K|story|The last full Christmas Day of football was in nineteen fifty-seven. The very last league match in England came in nineteen sixty-five. Blackpool four, Blackburn two. More than twenty thousand people were there.
+s6|K|quiet|And after that, the gates stayed closed.
+s7|K|curious|One club tried to bring it back. In nineteen eighty-three, Brentford planned a match for Christmas Day, at eleven in the morning. People complained. So it moved to Christmas Eve.
+s7|R|curious|And did they win, at least?
+s7|K|honest|No. They lost, four three. [JOKE]
+s8|K|warm|But Boxing Day football is still alive. And look at this. On Boxing Day, twenty twenty-six, Everton play Sunderland. Again.
+s8|R|firm|Somebody hide the pudding. [JOKE]
+s8|K|curious|Would you go to a match on Christmas Day? Tell us in the comments. And tell us what you want to see next.
+s8|K|warm|Share this with a friend who loves football. And subscribe to Clubopedia. Merry Christmas, from everybody in this book.||Share this with a friend who loves football. And subscribe to Club-oh-pedia. Merry Christmas, from everybody in this book.
+s8|R|warm|Merry Christmas. Now go and talk to your family. [JOKE]
