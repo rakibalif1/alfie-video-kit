@@ -95,7 +95,7 @@ for k,t in enumerate(Q['page']):
     if t>1: put(mix,turn(k),t-.02,vr*1.05)
 last=-9
 for t,x,h,n in sorted(Q['item']):
-    if t-last<.12: continue
+    if t<0 or t-last<.12: continue
     put(mix,S['paper-tap'],t+.2,.10+.02*h/4,max(-.4,min(.4,x/9)));last=t
 for t,x in Q['print']: put(mix,S['whoosh'],t-.05,.085);put(mix,S['paper-tap'],t+.36,.2)
 for t in Q['card']: put(mix,S['pop'],t,.12)
