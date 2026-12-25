@@ -463,3 +463,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - CREDITS: check where every map shape came from before writing the credit (ONS boundaries need "Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026").
 - PHOTOS: Geograph forbids automatic collecting (not used); Wikimedia now lets through about one photo in ten minutes, so ask for the most important place first; a drawn street replaces a generic house photo. Real Aberdeen harbour: studio_kit/photos/aberdeen_harbour.jpg.
 - Next on the list (projects/topics/new_direction_2026-12-25.md): 2 UK history built by newcomers, 3 hackers and bank accounts, 4 AI and your UK job. Open questions to the owner: record their own voice for one show? A second channel for the cheating, jawline and hair ideas?
+
+## OWNER RULE (Dec 25 2026): REAL PICTURES ARE NEVER SKIPPED, EVEN IF THEY ARE SLOW
+- Owner liked the UK cities video but said the missing real photos made it weaker: "visual is one of the most important things why people watch, we can't skip it and make our life easy". Wait for the photos, even for hours. A drawn or 3D stand-in is not an excuse.
+- Before any render: write a picture list (one real picture for every place, person, object and event named) and get EVERY one. The render does not start until the list is complete. If one site is slow, use other open archives as well (museums, national libraries, Openverse, Europeana, CC0 sites) and ask for the most important first.
+- Start collecting pictures at the same time as the research, so the slow sites work while the script is written.
+- Chat messages: the owner uses "speak" (read aloud) in the app and it read numbers in Thai. Write numbers as English words in chat replies ("seven minutes", "fifty-one cities"), short plain sentences, few symbols, tables only when needed.

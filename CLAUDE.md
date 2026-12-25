@@ -57,3 +57,8 @@ Every video must put the highest-value, least-known information first and give i
 - Before every new topic: (1) read the channel's video list and the topic queue so nothing is repeated; (2) run `tools/demand_scan.py` on several searches; (3) pick topics people search for every day, or a rule change with a near deadline, where similar videos already get strong views; (4) write the evidence (views, questions) in the project's demand.md.
 - The SCRIPT and the INFORMATION carry the video. It must be worth watching even with average pictures: a strong true hook, facts most people do not know, clear steps the viewer can use today, no filler. If the script would not hold someone as audio only, rewrite it before making pictures.
 - Titles, tags and hashtags must match the topic. Never use unrelated trending hashtags.
+
+## OWNER RULE (Dec 25 2026): REAL PICTURES ARE NEVER SKIPPED, EVEN IF THEY ARE SLOW
+- Owner liked the UK cities video but said the missing real photos made it weaker: "visual is one of the most important things why people watch, we can't skip it and make our life easy". Wait for the photos, even for hours. A drawn or 3D stand-in is not an excuse.
+- Before any render: write a picture list (one real picture for every place, person, object and event named) and get EVERY one. The render does not start until the list is complete. If one site is slow, use other open archives as well (museums, national libraries, Openverse, Europeana, CC0 sites) and ask for the most important first.
+- Start collecting pictures at the same time as the research, so the slow sites work while the script is written.

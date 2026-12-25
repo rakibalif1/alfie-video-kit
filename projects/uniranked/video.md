@@ -1,19 +1,24 @@
-# title: Best Universities in the UK by REAL Pay: Top 10 (2026)
-# look: desk
-# chapters: The file on Oxford | How the files work | Files 10 to 6 | Files 5 and 4 | The top 3 | Hidden gems + the course secret | International student pay | 3 checks before you pay
+# title: UK Universities Ranked by Real Graduate Salary: Top 10 (2026)
+# look: league
+# chapters: Oxford is not number 1 | How the league works | Numbers 10 to 6 | Numbers 5 and 4 | The top 3 | Hidden gems + the course secret | International student pay | 3 checks before you pay
 
 ## s1 mood=tense
-SAM: [serious] On this desk, there is a file on almost every university in Britain. And inside, there is one number that is not on the poster. What their graduates really earn.
-  > bg u_bwbooks camb2 u_gradnight
-  > @file card UNIVERSITY FILES
-  > @poster card NOT ON THE POSTER
+SAM: [serious] Welcome to the Pay League! The best universities in Britain. But tonight, nobody wins for being old, or famous. They win for one thing only. What their graduates really earn.
+  > @0 bg camb2
+  > @old bg u_bwbooks
+  > @famous bg u_gradcrowd
+  > @thing bg u_gradnight
+  > @0 big 2.8
+  > @0 cheer
+  > @Pay card THE PAY LEAGUE
+  > @famous card FAMOUS? NO POINTS
   > @earn stamp REAL PAY
 ALFIE: [surprised] My uncle says, Oxford or nothing!
   > bg u_uncle
   > @Oxford note UNCLE SAYS: OXFORD OR NOTHING!
-SAM: [story] Your uncle has not seen the file. Oxford is number four.
+SAM: [story] Your uncle has not seen the table. Oxford is number four.
   > bg oxf1
-  > @file tab 4 | OXFORD
+  > @table tab 4 | OXFORD
   > @four stamp NUMBER 4
 SAM: [serious] And graduates of Aston, in Birmingham, earn more than graduates of famous Manchester. This is not my opinion. It comes from real tax records.
   > @0 bg aston1
@@ -23,17 +28,17 @@ SAM: [serious] And graduates of Aston, in Birmingham, earn more than graduates o
   > @tax stamp TAX RECORDS
 
 ## s2 mood=calm
-SAM: [story] Here is how it works. The government checked what graduates earned, five years after their degree. We take the middle one. Half earn more. Half earn less. All before tax.
+SAM: [story] Here are the rules. The government checked what graduates earned, five years after their degree. We take the middle one. Half earn more. Half earn less. All before tax.
   > bg u_meeting u_calendar u_calc scr_sheet
   > @five card 5 YEARS AFTER THE DEGREE
   > @middle card THE MIDDLE GRADUATE
   > @Half rows HALF EARN=MORE@more | HALF EARN=LESS@less
   > @before stamp BEFORE TAX
-SAM: [honest] One warning. These files follow UK students, on bachelor's degrees. Your course, your city and your grades matter too. The file on international students is at the bottom of the pile. We will open it.
+SAM: [honest] One warning. This table follows UK students, on bachelor's degrees. Your course, your city and your grades matter too. The international students have their own match, later. Do not miss it.
   > bg u_desks u_city u_globe
   > @UK card UK STUDENTS, BACHELOR'S DEGREES
   > @course rows YOUR COURSE=✓@course | YOUR CITY=✓@city | YOUR GRADES=✓@grades
-  > @international stamp OPEN LATER
+  > @international stamp COMING UP LATER
 ALFIE: [thinking] So what is normal pay?
   > bg u_think
   > @normal note WHAT IS NORMAL?
@@ -43,11 +48,11 @@ SAM: [story] About £33,000 a year. Write that number down. Every university in 
   > @£12,000 stamp +£12,000
 
 ## s3 mood=steady
-SAM: [story] File number ten. Two names in one folder. Durham, and Bristol. Both about £45,000.
+SAM: [story] Number ten. And it is a draw! Durham, and Bristol. Both about £45,000.
   > @0 bg durham1
   > @Bristol bg bristol1
   > @ten tab 10 | DURHAM + BRISTOL
-  > @£45,000 pay £45,400 | A TIE
+  > @£45,000 pay £45,400 | A DRAW
 SAM: [story] Number nine. King's College London. Nearly £46,000. Right in the middle of the city.
   > bg kcl1 kcl2
   > @nine tab 9 | KING'S COLLEGE LONDON
@@ -69,7 +74,7 @@ SAM: [story] Number seven is the one people forget. Bath. £49,000. A small, bea
   > @seven tab 7 | BATH
   > @£49,000 pay £49,000 | THE ONE PEOPLE FORGET
 SAM: [story] Number six. UCL, in London. Just over £50,000. Now we are close to the top.
-  > bg ucl1 u_spiral
+  > bg ucl1 ucl_fair
   > @six tab 6 | UCL, LONDON
   > @£50,000 pay £50,100 | MIDDLE PAY, 5 YEARS ON
 
@@ -92,7 +97,7 @@ SAM: [calm] Oxford does not watch cat videos all night. [JOKE]
   > @cat stamp CAT VIDEOS
 
 ## s5 mood=suspense
-SAM: [story] Three files left. Number three. Cambridge. It beats Oxford by only £200 a year.
+SAM: [story] Only three places left. Number three. Cambridge. It beats Oxford by only £200 a year.
   > bg camb1 camb3
   > @three tab 3 | CAMBRIDGE
   > @£200 pay £52,300 | £200 MORE THAN OXFORD
@@ -106,7 +111,7 @@ SAM: [story] Number two. Imperial College London. About £57,000. Science, engin
   > @engineering bg u_circuit
   > @two tab 2 | IMPERIAL COLLEGE
   > @£57,000 pay £57,100 | MIDDLE PAY, 5 YEARS ON
-SAM: [quiet] And the last file. Number one.
+SAM: [quiet] And now, the winner. Number one.
   > bg u_keyhole
   > @one stamp NUMBER 1
 SAM: [firm] The London School of Economics. Nearly £60,000. Just five years after a degree.
@@ -123,6 +128,7 @@ SAM: [calm] You had £20 at breakfast. [JOKE]
 ## s6 mood=steady
 SAM: [kind] Those places are very hard to get into. So let me show you the hidden gems. Loughborough. Nearly £44,000. That is more than Edinburgh, and more than Manchester.
   > @0 bg u_chess
+  > @0 table
   > @Loughborough bg lboro2
   > @£44,000 bg lboro1
   > @Edinburgh bg u_stadium
@@ -144,7 +150,7 @@ SAM: [story] And Strathclyde, in Glasgow. London salaries push up the London nam
   > @Strathclyde card STRATHCLYDE, GLASGOW
   > @adjusts card ADJUSTED FOR CITY PAY
   > @jumps stamp TOP 10
-SAM: [serious] But here is the page they do not tell you about. The course can beat the university. The middle computing graduate from Aston earns nearly £59,000. The middle Oxford graduate, all courses together, earns £52,000.
+SAM: [serious] But here is the part they do not tell you. The course can beat the university. The middle computing graduate from Aston earns nearly £59,000. The middle Oxford graduate, all courses together, earns £52,000.
   > bg u_oldbooks u_pawn u_codeman oxf_hall
   > @course stamp COURSE BEATS NAME
   > @£59,000 rows ASTON, COMPUTING=£58,600@£59,000 | OXFORD, ALL COURSES=£52,100@£52,000
@@ -154,7 +160,7 @@ SAM: [firm] And the same course can pay very differently. Business. At Bath, abo
   > @course/2 stamp WHICH COURSE, WHERE?
 
 ## s7 mood=suspense
-SAM: [serious] Now, the bottom of the pile. International students. From outside Europe, mostly with a master's degree, who stayed and worked here. One year later, the middle pay is £28,500.
+SAM: [serious] Now, the big match. International students. From outside Europe, mostly with a master's degree, who stayed and worked here. One year later, the middle pay is £28,500.
   > bg u_jetbridge u_globe2 u_reader u_womanlap
   > @International tab ★ | INTERNATIONAL STUDENTS
   > @master's card MOSTLY MASTER'S DEGREES
@@ -170,12 +176,12 @@ SAM: [story] By home country, it looks like this. Nigeria, £30,000. India, abou
 ALFIE: [worried] That is lower than I hoped.
   > bg u_stress
   > @lower note LOWER?
-SAM: [kind] Turn the page. For an earlier group, five years later, the middle was £42,000. India, about £44,000. Nigeria, nearly £38,000. Pakistan, about £32,000. Bangladesh, £30,000.
+SAM: [kind] Wait for the second half. For an earlier group, five years later, the middle was £42,000. India, about £44,000. Nigeria, nearly £38,000. Pakistan, about £32,000. Bangladesh, £30,000.
   > bg u_callman u_glass u_benup u_river
   > @five stamp IT GROWS
   > @£42,000 pay £42,100 | 5 YEARS LATER, OUTSIDE THE EU
   > @India rows INDIA=£43,900@India | NIGERIA=£37,700@Nigeria | PAKISTAN=£31,800@Pakistan | BANGLADESH=£30,000@Bangladesh
-SAM: [honest] But be honest about this page. Only about one in seven were still counted as working or studying here after five years. Many had gone home, or to another country.
+SAM: [honest] But let us be honest. Only about one in seven were still counted as working or studying here after five years. Many had gone home, or to another country.
   > bg u_silh u_boardmen u_cases u_tail
   > @one stamp 1 IN 7
   > @working card STILL WORKING OR STUDYING HERE
