@@ -24,3 +24,4 @@ STATUS: full film made Dec 25 2026 (owner: "don't wait for my go").
 - Coventry: Jaguar Land Rover headquarters at Whitley (coventry.gov.uk/coventry-127/key-sectors). Milton Keynes: Santander UK, Network Rail, Red Bull Racing (council topic paper, Nov 2025). Concrete Cows, 1978, Liz Leyh: https://en.wikipedia.org/wiki/Concrete_Cows
 - Preston: BAE Systems aircraft factories at Warton and Samlesbury, both near the city: https://www.lancashirebusinessview.co.uk/latest-news-and-features/46bn-fighter-jet-contract-boosts-bae-systems-lancashire-programme
 - Worcester: Lea & Perrins sauce is still made there; Yamazaki Mazak has its European headquarters and factory there. Hull: Siemens Gamesa blades (news.hull.gov.uk).
+- Map shapes: ONS Local Authority Districts boundaries (Open Government Licence v3.0, contains OS data © Crown copyright and database right 2026).

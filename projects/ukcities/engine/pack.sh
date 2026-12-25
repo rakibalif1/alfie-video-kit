@@ -6,8 +6,8 @@ import json,re
 R='/home/user/alfie-video-kit/projects/ukcities/';C=json.load(open('/home/user/cities/ph/full_credits.json'))
 g={};full=[]
 for n,(by,lic,t) in C.items():
-    by=re.sub(r'\s*[:(].*$','',by).strip();full.append(f"{n} | {t} | {lic} | {by}\n");g.setdefault('CC0' if 'CC0' in lic else lic,[]).append(by)
-cr='Photos from Wikimedia Commons and free CC0 sites, cropped and darkened: '+' | '.join(f"{k}: {', '.join(sorted(set(v)))}" for k,v in sorted(g.items()))+'. Map shapes: Natural Earth, public domain.'
+    by=('Antony McCallum (WyrdLight.com)' if 'McCallum' in by else re.sub(r'\s*[:(].*$','',by).strip());full.append(f"{n} | {t} | {lic} | {by}\n");g.setdefault('CC0' if 'CC0' in lic else lic,[]).append(by)
+cr='Photos from Wikimedia Commons and free CC0 sites, cropped and darkened: '+' | '.join(f"{k}: {', '.join(sorted(set(v)))}" for k,v in sorted(g.items()))+'. Map and figures: Office for National Statistics, Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026.'
 ch=open('/home/user/cities/full/chapters_yt.txt').read()
 m=open(R+'youtube.md').read().replace('{{CHAPTERS}}',ch).replace('{{CREDITS}}',cr)
 d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].split('# PINNED')[0].strip();print('description',len(d),'tags',len(t));assert len(d)<5000 and len(t)<=500 and '<' not in d and '{{' not in m
@@ -27,6 +27,7 @@ About 10 minutes. Best time to publish: 12:00 UK.
 5. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
 6. Visibility: Public, or Schedule for 12:00 UK. Press Publish.
 7. Open the video, paste the pinned comment from file 04, then press the three dots > Pin.
+8. When people write their city, answer with its number from `06_ALL_51_CITIES_for_comments.md`.
 
 ## Shorts
 Make them in YouTube Studio: open the video > Edit > Clips / Create Short. Good moments: 0:00 London vs Derby, the minimum wage part (£6 left), Oxford vs Cambridge.
@@ -35,5 +36,6 @@ Make them in YouTube Studio: open the video > Edit > Clips / Create Short. Good 
 Look at Studio > Analytics > Reach. If the click rate is under 4%, change to thumbnail B.
 Facts are from December 2026. New pay figures come out in autumn 2027.
 G
-ffmpeg -v error -y -i $F/${N}_MASTER.mp4 -map 0:v -map 0:a -c:v libx264 -crf 30 -preset medium -vf scale=1280:-2 -c:a aac -b:a 96k -movflags +faststart pack/05_SMALL_COPY_$N.mp4
-du -h pack/*
+[ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4
+cp $R/full_ranking.md pack/06_ALL_51_CITIES_for_comments.md
+
