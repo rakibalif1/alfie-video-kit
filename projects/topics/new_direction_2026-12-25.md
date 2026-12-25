@@ -56,3 +56,7 @@ Each show keeps its own look, narrator, music and thumbnail style. Never two vid
 - The Pay Tower (student jobs, parttime2): fully drawn cut-open building, lift, one room per job. Sam + Alfie. `engine/tower.mjs`, `engine/rooms.mjs`
 - The Pay League (universities, uniranked): night stadium broadcast, giant photo screens, live league table, male commentator (voice reference from Kokoro bm_george), Alfie as the fan. `engine/league.mjs`
 - Road look and detective look: car videos, made in the "UK driving" chat.
+
+## Looks in use on the football channel Clubopedia (do not reuse on @desithinkersuk)
+- **Pop-up book** (projects/football/clubage/engine): paper sets that stand up from a real book, bookworm Keeper and a referee. Used for the twenty clubs and the Christmas film (Christmas mode).
+- **Lost Property Office** (projects/football/lostclubs/engine): clay stop motion at twelve pictures a second, octopus clerk Olive and goalkeeper Leo, shelf of objects, cork board for real photos.

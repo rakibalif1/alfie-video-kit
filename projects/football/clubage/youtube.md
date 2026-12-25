@@ -39,4 +39,4 @@ premier league clubs ranked by age, oldest premier league club, oldest football 
 
 # PINNED COMMENT
 Crystal Palace: 1905 or 1861? Tell us what you think, and which club you want next. 👇
-(Pubs and churches finished six all. The referee is still thirsty.)
+(Pubs seven, churches six. The referee decided, on the way to the pub.)
