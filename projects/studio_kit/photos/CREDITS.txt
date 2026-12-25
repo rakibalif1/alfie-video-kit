@@ -1342,3 +1342,12 @@ london_shard | shard-skyline.jpg | CC0 | isorepublic.com | isorepublic.com
 face_beard | business-man_7BQNRHB6EX.jpg | CC0 | stocksnap.io | stocksnap.io
 face_stress | hospital-patient_OHIFBU89LZ.jpg | CC0 | stocksnap.io | stocksnap.io
 face_visor | girl-sunglasses_ICTG923GZZ.jpg | CC0 | stocksnap.io | stocksnap.io
+friends_talk | women-working_K8V1WEIS2D.jpg | CC0 | stocksnap.io | stocksnap.io
+family_baby | negative-space-family-life-0335.jpg | CC0 | negativespace.co | negativespace.co
+stpauls_night | london-bridge-cathedral-thumb.jpg | CC0 | negativespace.co | negativespace.co
+friends_hill | group-friends_YBGQFVYDDC.jpg | CC0 | stocksnap.io | stocksnap.io
+curry_bowls | isorepublic-spicy-indian-1.jpg | CC0 | isorepublic.com | isorepublic.com
+westminster_dawn | architecture-building_D6QZ85NRJP.jpg | CC0 | stocksnap.io | stocksnap.io
+shard_night | shard-london_3IGCAQFWQC.jpg | CC0 | stocksnap.io | stocksnap.io
+dundee_law | File:DundeeSkyline2017.jpg | CC BY-SA 2.0 | Colin Smith | commons.wikimedia.org
+aberdeen_harbour | File:3rd Aug 2012- Abdn Harbour 2.JPG | CC BY-SA 3.0 | Ragazzi00 | commons.wikimedia.org

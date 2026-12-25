@@ -91,5 +91,5 @@ for i,q in enumerate(Q['sh']):
 # laughs, right after the three jokes
 J=[i for i in(17,40,44)]
 for k,i in enumerate(J):
-    x=make_laugh(1.7,k+11);x=np.interp(np.arange(int(len(x)*2))/2,np.arange(len(x)),x);x=x/np.sqrt((x**2).mean());put(mix,st(x),T['lines'][i]['end']+.1,vr*10**(-14/20))
+    x=make_laugh(min(1.7,T['lines'][i+1]['start']-T['lines'][i]['end']-.08),k+11);x=np.interp(np.arange(int(len(x)*2))/2,np.arange(len(x)),x);x=x/np.sqrt((x**2).mean());put(mix,st(x),T['lines'][i]['end']+.1,vr*10**(-14/20))
 sf.write('mix.wav',mix.astype(np.float32),SR,subtype='FLOAT');print('music vs voice dB',round(20*np.log10(rms(m)/vr),1),'length',round(len(mix)/SR,2),'peak',round(float(np.abs(mix).max()),2))

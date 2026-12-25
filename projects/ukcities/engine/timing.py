@@ -80,9 +80,13 @@ for i in range(N):
 w=lambda i,q,n=1:[a for a,x in lines[i]['words'] if nz(x)==nz(q)][n-1];s=lambda i:st[i]
 cue=dict(month=s(2)-.45,tax=s(2)+.55,rent=s(3)+.65,ten=w(6,'ten'),dmonth=w(6,'But')-.35,dtax=w(6,'But')-.2,drent=w(6,'rent')+.15,more=w(8,'five'),famous=w(10,'famous'))
 if not MOCK: assert cue['dtax']<cue['drent']
-ns={};src=open('/home/user/cities/rank.py').read();exec(src[:src.index('rent={}')],ns);cr={}
+ns={};src=open('/home/user/cities/rank.py').read();sys.modules.setdefault('openpyxl',type(sys)('openpyxl'));exec(src[:src.index('rent={}')],ns);cr={}
 cf='/home/user/cities/ph/credits.json'
 if os.path.exists(cf): cr=json.load(open(cf))
+for i in range(len(caps)-1,0,-1):
+    m=re.match(r"^(\S+\.) (.+)$",caps[i][2])
+    if m and not re.match(r'^(One|Two|Three|Four|Aberdeen|Bristol|\d+)\.',m[1]) and not re.search(r'[.?!]$',caps[i-1][2]) and len(caps[i-1][2]+m[1])<46:
+        k=caps[i][0]+(caps[i][1]-caps[i][0])*len(m[1])/len(caps[i][2]);caps[i-1]=(caps[i-1][0],k,caps[i-1][2]+' '+m[1]);caps[i]=(k,caps[i][1],m[2])
 T=dict(dur=round(D,3),open=round(en[10]+.75,3),lines=lines,cue={a:round(float(b),3) for a,b in cue.items()},caps=caps,nmw=ns['take'](12.71*37.5*52,False),sw=ns['take'](41700,False),cr=cr)
 json.dump(T,open('tl.json','w'));open('page/time.js','w').write('window.TL='+json.dumps(T,ensure_ascii=False))
 f=lambda t:('%02d:%02d:%06.3f'%(t//3600,t%3600//60,t%60)).replace('.',',')
