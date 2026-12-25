@@ -1,7 +1,7 @@
 # title: Car Finance on a UK Visa: What If You Leave Early? (2026)
 # chapters: The case of the £3,000 | How car finance really works | Clues 7 to 5 | Clues 4 to 2 | Clue number 1: the visa | Viral claims and the payout | Case closed: your plan
 # look: case
-# cast: NORA=A bf_emma | OMAR=S am_puck
+# cast: NORA=A bf_emma | OMAR=S am_michael
 
 ## s1 mood=tense
 NORA: [firm] Look at this. A car, for £353 a month. 18 months later, his visa ends. He gives the car back. And they still want £3,000.
