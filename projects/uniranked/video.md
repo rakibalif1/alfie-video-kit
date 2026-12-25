@@ -5,7 +5,7 @@
 ## s1 mood=tense
 SAM: [serious] Welcome to the Pay League! The best universities in Britain. But tonight, nobody wins for being old, or famous. They win for one thing only. What their graduates really earn.
   > @0 bg camb2
-  > @old bg u_bwbooks
+  > @Britain bg u_bwbooks
   > @famous bg u_gradcrowd
   > @thing bg u_gradnight
   > @0 big 2.8
@@ -58,7 +58,9 @@ SAM: [story] Number nine. King's College London. Nearly £46,000. Right in the m
   > @nine tab 9 | KING'S COLLEGE LONDON
   > @£46,000 pay £45,800 | MIDDLE PAY, 5 YEARS ON
 SAM: [story] Number eight. Warwick. About £47,000. And this one hides something. Warwick University is not in Warwick. It is in Coventry.
-  > bg campus warwick2
+  > @0 bg campus
+  > @University bg warwick_castle
+  > @It bg warwick2
   > @eight tab 8 | WARWICK
   > @£47,000 pay £47,200 | MIDDLE PAY, 5 YEARS ON
   > @Coventry stamp IT IS IN COVENTRY
@@ -70,6 +72,8 @@ SAM: [calm] Twice. The driver waves at you now. [JOKE]
   > @Twice stamp TWICE
 SAM: [story] Number seven is the one people forget. Bath. £49,000. A small, beautiful city. And it beats Warwick, King's, and Edinburgh.
   > @0 bg bath2
+  > @small bg bath_weir
+  > @beats bg bath_abbey
   > @Edinburgh bg edinburgh
   > @seven tab 7 | BATH
   > @£49,000 pay £49,000 | THE ONE PEOPLE FORGET

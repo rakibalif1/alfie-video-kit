@@ -1352,3 +1352,6 @@ shard_night | shard-london_3IGCAQFWQC.jpg | CC0 | stocksnap.io | stocksnap.io
 dundee_law | File:DundeeSkyline2017.jpg | CC BY-SA 2.0 | Colin Smith | commons.wikimedia.org
 aberdeen_harbour | File:3rd Aug 2012- Abdn Harbour 2.JPG | CC BY-SA 3.0 | Ragazzi00 | commons.wikimedia.org
 scr_cf_penny | drawn by studio_kit | own work | studio_kit | -
+bath_weir | File:Puente Pulteney, Bath, Inglaterra, 2014-08-12, DD 51.JPG | CC BY-SA 4.0 | Diego Delso, delso.photo | commons.wikimedia.org
+bath_abbey | File:Bath Abbey Exterior, Somerset, UK - Diliff.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
+warwick_castle | File:Warwick Castle - Engine House, Waterwheel, Weir, and Old Castle Bridge.jpg | CC BY-SA 4.0 | DeFacto | commons.wikimedia.org
