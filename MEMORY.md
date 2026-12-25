@@ -262,7 +262,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Owner to confirm the guessed repos for "Claude drawing skill" and "Huashu art motion".
 
 ## OWNER RULE (Dec 15 2026): UPLOAD PACK = everything at once
-- Upload pack = 00_START_HERE step guide, full video, .srt, 3 punchy thumbnails, title/description/tags/pinned comment .md, Shorts, numbered in sequence (tools/make_upload_pack.py). Never just the .md. Owner chose rules video angle: "what you would face after your studies" (HC 791).
+- Upload pack = 00_START_HERE step guide, full video, .srt, 3 punchy thumbnails, title/description/tags/pinned comment .md, numbered in sequence (tools/make_upload_pack.py). Never just the .md. Owner chose rules video angle: "what you would face after your studies" (HC 791).
 
 ## OWNER RULE (Dec 15 2026): STORY + DIALOGUE MIX, MIX-AND-MATCH VISUALS
 - Every video = storytelling (narration over imagery, a mini story/scenario) mixed with occasional Sam/Alfie conversations. Never only dialogue.
@@ -278,7 +278,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE (Dec 17 2026): DIRECTOR FIXES ITS OWN WEAKNESSES, DELIVERS ONE FINAL MASTER
 - The owner uploaded the rules video BEFORE I fixed the weak spots I had listed (no music bed, bare 0.3 s pages, non-UK photos, GONE twice). Never again: after the first full render, do a director QA pass on the whole video (dense sheets, audio, ASR), list every weakness, FIX THEM YOURSELF, re-render, re-check, and only then deliver ONE final MASTER copy (name it ..._MASTER.mp4) plus the pack. Do not send a draft and a list of excuses; do not ask permission to fix.
 - Always include a quiet background music bed (26-30 dB under the voice, light duck; free/CC0 or synthesised) in every video's master.
-- Pre-send checklist: music present, no bare/empty pages (>0.15 s), no repeated impact stamp, photos literal and (for UK topics) UK-looking where possible, captions readable, loudness -14, SRT, thumbs, Shorts, pack. Fix, then deliver.
+- Pre-send checklist: music present, no bare/empty pages (>0.15 s), no repeated impact stamp, photos literal and (for UK topics) UK-looking where possible, captions readable, loudness -14, SRT, thumbs, pack. Fix, then deliver.
 
 ## GRADUATE VISA VIDEO DONE (Dec 17 2026), first video under the "one MASTER" rule
 - "Graduate Visa: You Could Lose 6 Months on 1 January (Apply by 31 Dec 2026)": 3:55, same A2 look, Chatterbox 1.15x, music bed (tools/music_bed.py, -24 dB under voice), check.py youtube 12/12, -14.4 LUFS. Files /home/user/graduate18/video/UPLOAD_PACK, code projects/graduate18 (script_v1.md, packaging.md, stitch.py, scenes_code). Hook, title and 3 thumbnails share ONE promise (packaging.md): owner rule, they must match.
@@ -446,3 +446,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - The Dec 12 rule "history confuses the algorithm" was too strict: UK history for newcomers fits.
 - Shorts must not carry unrelated hashtags (#pokemon, #sims4): YouTube may remove them.
 - `tools/small_channel_scan.py "search"` shows if small channels win on a topic.
+
+## OWNER RULES (Dec 25 2026): NO SHORTS, NEW PICTURES EVERY TIME, PACK IN ONE GO
+- NO Shorts any more: the owner makes them in YouTube Studio. This wins over every older line here that mentions Shorts. Make them only if the owner asks again (the tools are in git history, see studio_kit/README.md).
+- NEVER repeat a picture: not inside a video, and not from earlier videos unless the line names that exact place. A count showed some photos in 14 videos. `tools/photo_repeat.py` in the studio kit checks it.
+- At the end send EVERYTHING together (guide, video, subtitles, thumbnails, description), also after a re-render: the owner does not want to scroll back for old files.

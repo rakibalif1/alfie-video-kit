@@ -48,7 +48,7 @@ Do these in order (about 10 minutes):
 4. Subtitles: Details > Show more > or the Subtitles tab > Add language English > Upload file > With timing > `02_SUBTITLES_english.srt`.
 5. Settings: Audience = not made for kids. Altered content = No. Paid promotion = No. Add chapters (they are in the description).
 6. Publish. Then post the pinned comment from file 04 and pin it.
-7. Shorts: post one from `05_SHORTS` every 3-4 days, each linking to the main video in its description.
+7. Want a Short? In YouTube Studio open the video and use its own Shorts tool.
 Always re-check GOV.UK facts within 24 h of upload (Info as of month on screen).
 """)
 print(sorted(os.listdir(o)))
