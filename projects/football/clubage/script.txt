@@ -20,7 +20,7 @@ s2|R|surprised|Excuse me? That would make them the oldest club on this list!
 s2|K|careful|Yes. So I am putting a bookmark in this page. We will need it at the very end.
 s3|K|curious|Number eighteen. Chelsea. Also nineteen oh five, but six months earlier. And Chelsea began backwards.||Number eighteen. Chelsea. Also nineteen-oh-five, but six months earlier. And Chelsea began backwards.
 s3|K|clear|Most clubs have a team, and need a stadium. A man called Gus Mears had a stadium, and no team. He offered it to Fulham. Fulham said no.||Most clubs have a team, and need a stadium. A man called Gus Meers had a stadium, and no team. He offered it to Fulham. Fulham said no.
-s3|K|story|Mears was ready to give up and sell the land. His friend Fred Parker was trying to stop him, when Mears's dog bit Parker on the leg.||Meers was ready to give up and sell the land. His friend Fred Parker was trying to stop him, when the dog bit Parker on the leg.
+s3|K|story|Mears was ready to give up and sell the land. His friend Fred Parker was trying to stop him, when the dog bit Parker on the leg.||Meers was ready to give up and sell the land. His friend Fred Parker was trying to stop him, when the dog bit Parker on the leg.
 s3|K|warm|There was blood. And Mears just said, Scotch terrier. Always bites before he speaks.||There was blood. And Meers just said, Scotch terrier. Always bites before he speaks.
 s3|K|story|Parker laughed. And Mears decided that a man who laughs at that is a man you can trust. Chelsea was founded in a pub across the road.||Parker laughed. And Meers decided that a man who laughs at that is a man you can trust. Chelsea was founded in a pub across the road.
 s3|R|firm|Pub! One all. And a yellow card for the dog. Late tackle. [JOKE]
@@ -30,7 +30,7 @@ s4|K|clear|Number sixteen. Brighton and Hove Albion. Nineteen oh one. Founded in
 s4|K|curious|Their first name was Brighton and Hove United. It did not last for a single match. Another local club complained, and United became Albion before anybody kicked a ball.
 s4|R|firm|Another pub! Two one.
 s5|K|honest|Number fifteen. Bournemouth. Eighteen ninety-nine. And nobody knows the day. We only know it was autumn.
-s5|K|clear|It was built from what was left of an older team, from the Saint John's Institute.
+s5|K|clear|It was built from what was left of an older club, from the Saint John's Institute.
 s5|R|careful|It is named after a saint. I am giving it to the churches. Two all.
 s6|K|story|Number fourteen. Newcastle United. Eighteen ninety-two.
 s6|K|clear|Newcastle had two rival clubs, East End and West End. You often hear that they joined together, and that is why they are called United.
@@ -55,7 +55,7 @@ s9|R|firm|And that is a pub. Four two.
 s10|K|curious|Number ten. Coventry City. Eighteen eighty-three. But they started with a different name. Singers.
 s10|K|clear|Not people who sing. Singer was a bicycle factory. A worker called Willie Stanley met seven friends in a pub, and they started a team.
 s10|R|firm|Pub! Five two! Churches, you need a miracle!
-s10|K|warm|Careful what you say to a church. [JOKE]
+s10|K|warm|Be careful what you say to a church. [JOKE]
 s11|K|story|Number nine. Tottenham Hotspur. Eighteen eighty-two. And look who is in charge. Schoolboys.
 s11|K|warm|They played cricket in the summer, and they did not want to say goodbye until spring. The story says they held their meetings at night, under a street lamp.
 s11|K|curious|And they had the best name of all. A real knight, Sir Henry Percy, was so quick to attack that everybody called him Hotspur. The boys named their club after him. He had been dead for almost five hundred years.
@@ -98,7 +98,7 @@ s19|K|warm|The same night, they agreed to buy twelve red caps. The red was named
 s19|K|curious|And the place where they met was called the Clinton Arms.
 s19|R|excited|Wait. Is that a pub? That is a pub! Six all! In the last minute!
 s20|K|careful|But we still have a bookmark. Crystal Palace, and eighteen sixty-one.
-s20|K|clear|There really was a Crystal Palace team in eighteen sixty-one. They helped to start the Football Association. They reached the semi-finals of the first ever F.A. Cup.||There really was a Crystal Palace team in eighteen sixty-one. They helped to start the Football Association. They reached the semi-finals of the first ever F A Cup.
+s20|K|clear|There really was a Crystal Palace team in eighteen sixty-one. They helped to start the Football Association. They reached the semi-finals of the first F.A. Cup ever played.||There really was a Crystal Palace team in eighteen sixty-one. They helped to start the Football Association. They reached the semi-finals of the first F-A Cup ever played.
 s20|K|serious|And then, around eighteen seventy-six, they disappear.
 s20|K|honest|The club says the same company was behind both teams, so it is one long story. The Football Association asked historians. The answer was that there is no clear and continuous link.
 s20|K|quiet|If Palace are right, they are number one, and they jump over eighteen clubs. If not, it is a new club with a beautiful old name. Tell us what you think.
@@ -106,5 +106,5 @@ s21|K|honest|And Forest are the oldest in this league, not in the world. That is
 s21|K|warm|So pubs and churches finish level. But there was a secret winner. Cricket. Villa, Everton, Tottenham and Newcastle all grew out of cricket teams, with nothing to do in the cold.
 s21|K|story|So one of the biggest leagues in the world began, in part, because some people were bored in winter.
 s21|K|curious|If you like the stories behind the clubs, subscribe to Clubopedia. Share this with a friend. And tell us in the comments what you want to see next. So, referee. Six all. Where shall we go to talk about it?||If you like the stories behind the clubs, subscribe to Club-oh-pedia. Share this with a friend. And tell us in the comments what you want to see next. So, referee. Six all. Where shall we go to talk about it?
-s21|R|warm|The pub.
+s21|R|warm|To the pub, of course.
 s21|K|warm|Then the pubs win. [JOKE]

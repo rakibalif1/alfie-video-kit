@@ -1,0 +1,4 @@
+// list every camera shot shorter than MIN (default .75) with its neighbours.  VD=... node shots.cjs [MIN]
+const fs=require('fs'),vm=require('vm'),D=(process.env.VD||'/home/user/clubage/full')+'/page/';const x={window:{},console,setTimeout,Math};x.window=x;vm.createContext(x);vm.runInContext(fs.readFileSync(D+'art.js','utf8')+'\n;this.A=A',x);vm.runInContext(fs.readFileSync(D+'time.js','utf8'),x);vm.runInContext(fs.readFileSync(D+'spec.js','utf8')+'\n;this.REFA=REFA;this.SCORE_ON=SCORE_ON',x);const b=fs.readFileSync(D+'book.js','utf8');vm.runInContext(b.slice(b.indexOf('// ---------- time'),b.indexOf('const INTRO_END'))+';this.at=at',x);
+const M=+process.argv[2]||.75,s=[];for(const k in x.SPEC)for(const c of x.SPEC[k].cam||[])s.push([x.at(c[0]),JSON.stringify(c)]);s.sort((a,b)=>a[0]-b[0]);
+s.forEach((c,i)=>{const l=(s[i+1]?s[i+1][0]:x.TL.dur)-c[0];if(l<M)console.log(l.toFixed(2),'|',[i-1,i,i+1,i+2].map(j=>s[j]?s[j][0].toFixed(2)+' '+s[j][1]:'').join('  '))});
