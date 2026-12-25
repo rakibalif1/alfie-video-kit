@@ -24,7 +24,7 @@ About 9 minutes. First look at the top right: the channel must be **Clubopedia**
 
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, then the description (chapters and credits are inside).
-3. Thumbnail: `03_THUMBNAIL_A` (the goal in the garden). If YouTube offers "Test & compare", add B and C.
+3. Thumbnail: `03_THUMBNAIL_A` (then and now, with a real photo). If YouTube offers "Test & compare", add B and C.
 4. "Show more": copy the tags. Audience: "No, it's not made for kids". Language: English. Category: Sports. AI question: No (our own printed-paper world, real photos and a computer voice that is no real person).
 5. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
 6. Visibility: Schedule for Sunday 3 January, 17:00 UK, three days after the film about the 22 clubs.
