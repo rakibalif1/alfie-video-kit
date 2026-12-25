@@ -25,6 +25,7 @@ REX: [excited] Five players. One £20,000 car. Five ways to pay. In 18 months, a
   > @Two clear mid low
   > @Two word TWO GET A BILL
 LINA: [excited] I am going to win! I pay only £220 a month!
+  > @only bg ferris2
   > bg partyblue
   > @0 price £220 | A MONTH
   > @0 five LEASE=£220
@@ -81,6 +82,8 @@ LINA: [curious] HP? Like a printer?
   > bg cardshop
   > @printer word A PRINTER?
 REX: [calm] Yes. You put money in, and it says it is empty. [JOKE]
+  > @says bg jar8
+  > @says word EMPTY
   > bg typew8
   > @0 mid n PLEASE ADD MONEY
 REX: [clear] Player four, PCP. Only £353 a month. Why so cheap? Because a big bill waits at the end. £8,000, if he wants to keep the car.
@@ -112,7 +115,7 @@ REX: [clear] And player five, lease. About £220 a month. But it is only renting
 ## s3 mood=steady
 REX: [excited] Round one. The monthly price. Lease wins. And this is where most adverts stop.
   > bg concertpink
-  > @monthly bg clock36
+  > @monthly bg calkeyboard
   > @adverts bg openneon
   > @0 word ROUND 1
   > @monthly clear mid
@@ -124,7 +127,7 @@ REX: [excited] Round one. The monthly price. Lease wins. And this is where most 
 REX: [excited] Round two. Three years later, how much did each player really spend? First, a secret. The AA says a new car loses about 60 percent in three years. So our car is now worth £8,000.
   > bg concertgold
   > @Three bg snowroad
-  > @spend bg calcglasses
+  > @spend bg phonecoins
   > @secret bg doorb
   > @new bg yellowfront
   > @worth bg oldwheel
@@ -141,6 +144,7 @@ LINA: [surprised] So it turns into a pumpkin, like in Cinderella?
   > @0 top n THE CAR?
   > @pumpkin gag pumpkin
 REX: [calm] Yes. But slowly. And the pumpkin needs insurance. [JOKE]
+  > @pumpkin bg pumpk1
   > bg pumpk2
   > @0 top s A SLOW PUMPKIN
   > @0 gag pumpkin
@@ -157,6 +161,7 @@ REX: [clear] So count what they paid, minus what the car is worth. Cash lost £1
   > @£15,000 mid r PCP: £15,000
   > @£10,000 mid t LEASE: UNDER £10,000
 LINA: [proud] I win again! I am a genius! Pete, do you want my autograph?
+  > @Pete bg meet6
   > bg showman
   > @0 word GENIUS!
   > @autograph low s FREE AUTOGRAPHS
@@ -170,6 +175,7 @@ REX: [honest] For a brand new car, kept for the full three years, a lease can be
   > @no clear mid
   > @no list NO CAR AT THE END | A LIMIT ON THE MILES
 REX: [clear] And why does PCP cost more than HP, at the same 7 percent? You pay the car back slowly. So you pay interest for longer, on more money.
+  > @7 bg jumpcables
   > bg spanners
   > @slowly bg horse_face
   > @interest bg campfire
@@ -195,7 +201,7 @@ REX: [firm] Round three. The one nobody tells newcomers. Month 18. Your visa end
 REX: [clear] We estimate the car is worth £11,000 now. Cash sells it, and flies home with £11,000.
   > bg bluerear
   > @sells bg driverhands
-  > @flies bg planenose
+  > @flies bg houses2
   > @0 top n MONTH 18, OUR ESTIMATE
   > @£11,000 price £11,000 | THE CAR TODAY
   > @Cash clear mid low top
@@ -227,7 +233,7 @@ REX: [clear] HP must ask first, because the car is not hers. She asks for a sett
   > @owe clear mid
   > @owe price £0 | HAND IT BACK, OWE NOTHING | t
 REX: [firm] PCP owes more than the car is worth. To leave, he pays about £2,250. And if he uses the half rule, £3,000.
-  > bg rainroad
+  > bg baretree
   > @leave bg departures
   > @half bg crash_airbags
   > @0 top n PCP
@@ -241,6 +247,7 @@ PETE: [worried] I should have read page nine.
   > bg rainstreet
   > @nine word PAGE 9
 REX: [firm] And our genius, lease? There is no half rule for her. The fee is often half of the payments that are left. That is almost £2,000. Some companies want all of them.
+  > @left bg lighttrails
   > bg concertred
   > @half bg chessfall
   > @fee bg mirrornight
@@ -259,6 +266,7 @@ LINA: [alarmed] A bill? But I was the genius!
   > bg undercover
   > @0 word A BILL?!
 PETE: [calm] Can I still have the autograph? On my bill? [JOKE]
+  > @bill bg card8
   > bg typew26
   > @0 low s SIGN HERE, GENIUS
 REX: [firm] So remember this board. If you are not sure you will stay, the cheap monthly price can be the expensive one.
@@ -296,6 +304,7 @@ REX: [clear] A bank loan can be hard at first. HP can be easier, because the len
   > @not clear top
   > @not top t DOES NOT HURT YOUR SCORE
 REX: [excited] Here is a trick most newcomers miss. Are you from India, Pakistan, Bangladesh, Nigeria, or another Commonwealth country? If you live here on a visa, you can usually register to vote. And that can help your credit file.
+  > @Are bg mapwoman
   > bg micwall
   > @India bg mapfinger
   > @Commonwealth bg sky_za
@@ -314,7 +323,8 @@ LINA: [hopeful] Can I just borrow £20,000 from my mum?
   > bg readfamily
   > @£20,000 price £20,000 | FROM MUM?
 REX: [calm] Yes. No interest. But she will mention it at every dinner, until you are 50. [JOKE]
-  > bg mumfan
+  > @until bg noodles
+  > bg womentalk
   > @0 mid t 0% INTEREST
   > @every low r EVERY DINNER, FOR LIFE
 REX: [kind] And many of you ask, is it halal? Cash has no interest. For the others, please ask a scholar you trust.
@@ -344,6 +354,7 @@ NIA: [warm] Hello everybody. Sorry I am late. The car is old.
   > @0 word HELLO!
   > @old low s THE CAR IS OLD
 REX: [honest] Say it loses half its value in three years. That is £2,500. Not £14,000. She needs some money for repairs. But she can sell it any day, and go.
+  > @years bg roade
   > bg mopfloor
   > @£2,500 bg glitter
   > @£14,000 bg chesswhite
@@ -363,6 +374,7 @@ NIA: [calm] They say, Nia, can you drive us to the airport? [JOKE]
   > bg sunplane
   > @airport word AIRPORT?
 REX: [firm] But before you pay, do two checks. One. Look at the MOT history. It is free, on GOV.UK. Two. Get a car history check, for up to £20. It shows if the seller still owes money on the car.
+  > @£20 bg kidwheel
   > bg micold
   > @MOT bg mot
   > @GOV.UK bg studentd
@@ -374,6 +386,7 @@ REX: [firm] But before you pay, do two checks. One. Look at the MOT history. It 
 
 ## s7 mood=warm stage=6
 REX: [clear] So, which player are you? Not sure you will stay? A used car, in cash. Staying, with good credit? A bank loan. Bank says no? HP. A brand new car, for the full contract? Lease. And PCP, only if you are ready for the last bill.
+  > @ready bg tree_wide
   > bg chessred
   > @used bg carlake
   > @Staying bg leeds
@@ -385,11 +398,14 @@ REX: [clear] So, which player are you? Not sure you will stay? A used car, in ca
   > @Not clear top
   > @Not list NOT SURE = USED, CASH@Not | GOOD CREDIT = BANK LOAN@credit | BANK SAYS NO = HP@says | NEW CAR = LEASE@brand | BIG LAST BILL = PCP@PCP
 REX: [firm] And before you sign anything, ask three questions. What is the total? Who owns the car? And what do I pay, if I leave early?
+  > @three bg poststamps
+  > @three mid n 3 QUESTIONS
   > bg studentc
   > @total bg paperbox
   > @owns bg bossthink
   > @leave bg railtunnel
   > @0 top r ASK BEFORE YOU SIGN
+  > @total clear mid
   > @total steps2 WHAT IS THE TOTAL?@total | WHO OWNS THE CAR?@owns | WHAT IF I LEAVE EARLY?@And/2
 LINA: [hopeful] So the best way is the one I can leave. Nia, can you drive me to the airport?
   > bg wingblue
@@ -401,13 +417,15 @@ NIA: [warm] Get in. But first, we push. [JOKE]
   > bg woodsun
   > @push word WE PUSH
 REX: [warm] And now you know more than the adverts tell you. Good night, players!
+  > @adverts bg taxineon
   > bg happy33
   > @night bg bokehpink
   > @0 mid t NOW YOU CHOOSE
   > @players word GOOD NIGHT!
 REX: [warm] Subscribe for more UK newcomer guides. This is general information, not financial advice. Our numbers are examples. Always read your own contract, and check GOV.UK.
+  > @not bg sky_sg
   > bg bus15
-  > @This bg gherkinst
+  > @This bg streetsun
   > @examples bg tubetrain
   > @Always bg portsun
   > @0 word SUBSCRIBE

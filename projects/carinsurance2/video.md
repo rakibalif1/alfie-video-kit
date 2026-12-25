@@ -5,6 +5,7 @@
 
 ## s1 mood=tense world=city sky=dawn
 BEN: [firm] £1,234 for car insurance. Same age group, with a UK licence? £595.
+  > @car bg redjeep
   > bg vauxfront
   > @UK bg lic_uk
   > @0 price £1,234 | FOREIGN LICENCE | r
@@ -34,7 +35,7 @@ BEN: [firm] And we test the viral tricks. One of them is fraud. One can cost you
 
 ## s2 mood=calm world=suburb sky=day
 BEN: [clear] First, the rule. On most foreign licences, you can drive here for 12 months. After you become a resident, that clock is running.
-  > bg arrivals
+  > bg tudorhouse
   > @drive bg bluecar
   > @resident bg romanclock
   > @0 top n THE RULE
@@ -80,6 +81,7 @@ MAYA: [proud] Back home, I drove for five years! Zero accidents. One tree came v
   > @tree low s ONE TREE
   > @tree world tree
 BEN: [calm] Trees do not come close. You did. [JOKE]
+  > @You bg sunwood
   > bg treealone
   > @0 mid n TREES DO NOT MOVE
 BEN: [firm] And never drive without insurance. You can get a fine of £300, and 6 points. And the police can take your car.
@@ -94,6 +96,8 @@ BEN: [firm] And never drive without insurance. You can get a fine of £300, and 
 
 ## s3 mood=steady world=motorway sky=day
 BEN: [clear] Now, seven ways to pay less. Number seven. Never just accept the renewal price. Drivers who compared and switched saved £80 on average.
+  > @accept bg redpen
+  > @Drivers bg cafephone
   > bg curvetrails
   > @Number bg clipletter
   > @compared bg calclaptop
@@ -104,6 +108,9 @@ BEN: [clear] Now, seven ways to pay less. Number seven. Never just accept the re
   > @£80 clear low
   > @£80 price £80 | SAVED ON AVERAGE | t
 BEN: [clear] Number six. Pay for the year, not the month. If the year costs £1,000, paying monthly can make it £1,140. The extra is interest.
+  > @paying bg jb_phoneman
+  > @month bg diaryglasses
+  > @£1,000 bg pinktext
   > bg cal01
   > @£1,000 bg calcbook
   > @extra bg walletblack
@@ -139,6 +146,7 @@ BEN: [kind] Perfect. Reply to the next one. Say thank you, and ask for the lette
 
 ## s4 mood=steady world=country sky=day
 BEN: [excited] Now the bigger savings. Number three. Add a careful, experienced driver to your policy. A parent, or your partner. If they really will drive the car.
+  > @experienced bg greendash
   > bg coastroad
   > @Number bg whiteseats
   > @parent bg couplelaugh
@@ -149,6 +157,7 @@ BEN: [excited] Now the bigger savings. Number three. Add a careful, experienced 
   > @parent mid n PARENT OR PARTNER
   > @If low r ONLY IF THEY REALLY DRIVE IT
 BEN: [clear] One young driver told a UK money website, the price was £5,000. With mum and dad added, it was £1,900. That is one person, not a promise. But a quote is free.
+  > @person bg manphone
   > bg lplate_smart
   > @mum bg oldcouple
   > @quote bg laptopthink
@@ -167,6 +176,7 @@ BEN: [calm] She has never had a car. [JOKE]
   > bg horse_brown
   > @0 mid r CARS: ALSO ZERO
 BEN: [excited] Number two. This one costs nothing. Buy it about 25 days before it starts. One study looked at hundreds of thousands of quotes. On the last day, £708. 25 days early, £374. That is £334 less.
+  > @That bg coinstack3
   > bg phonecal
   > @study bg piechart
   > @On bg redclock
@@ -188,6 +198,7 @@ MAYA: [thinking] So I buy it today, and it starts in 25 days? What do I drive un
   > @drive clear mid top
   > @drive mid s UNTIL THEN?
 BEN: [calm] The bus. From a seat. At the back. [JOKE]
+  > @back bg busdriver
   > bg citybus
   > @0 mid r THE BUS
   > @0 world bus
@@ -199,6 +210,8 @@ BEN: [excited] And number one. The biggest difference of all. The licence itself
   > @0 sfx riser .6
   > @biggest word THE BIGGEST
 BEN: [honest] One big comparison site shared real prices, for drivers aged 17 to 24. These are the cheaper deals. Foreign licence, £1,234. UK automatic licence, £878. Full UK licence, £595.
+  > @UK bg stickykeys
+  > @Full bg snowtrees
   > bg deskboy
   > @drivers bg laptoptrio
   > @Foreign bg lic_at
@@ -222,7 +235,7 @@ BEN: [honest] That is more than £600 less. It is not only the card. UK driving 
   > @UK mid n UK HISTORY HELPS TOO
   > @target clear top mid
   > @target word YOUR TARGET
-MAYA: [curious] Ben, how much does the UK licence cost?
+MAYA: [curious] And how much does the UK licence cost?
   > bg mugman
   > @much word HOW MUCH?
 BEN: [clear] If you must take the tests, a provisional licence is £34. The theory test is £23. The driving test is £62. Total, £119, plus any lessons. You can take the test after 185 days here.
@@ -249,11 +262,12 @@ BEN: [excited] And here is the part people miss. Pass in a manual car, not an au
   > @£300 price £282 | CHEAPER THAN AUTO-ONLY | t
   > @both clear mid low
   > @both word DRIVE BOTH
-MAYA: [worried] But a manual has three pedals. I only have two feet!
+MAYA: [worried] But a manual car has three pedals. I only have two feet!
   > bg shoesfloor
   > @three mid n 3 PEDALS
   > @two low r 2 FEET
 BEN: [calm] So does everybody. We hide it well. [JOKE]
+  > @well bg loafers
   > bg armsopen
   > @0 mid t EVERYBODY HAS TWO
 
@@ -299,6 +313,7 @@ BEN: [clear] But a true job title is fine. The same person can be an illustrator
   > @Pick clear mid low
   > @Pick mid r BUT IT MUST BE TRUE
 BEN: [firm] Trick three. Cheap insurance on Instagram or WhatsApp. These sellers are called ghost brokers. In one survey, half of young drivers had bought insurance through social media or chat apps. Some of those policies are completely fake.
+  > @WhatsApp bg womantext
   > bg cardman
   > @ghost bg airsilh
   > @half bg ldnstreet
@@ -334,6 +349,10 @@ BEN: [firm] And on a Student visa, be careful with delivery apps. If the work is
 
 ## s7 mood=warm world=city sky=night
 BEN: [clear] Here is your plan. Number one. Today, check your 12 months on GOV.UK. Number two. 25 days before you need cover, compare at least two sites. Tell the truth on every question. Number three. Start your UK licence now, before the clock runs out.
+  > @12 bg penwrite
+  > @Today bg suitphone
+  > @25 bg selfieph
+  > @least bg womanlap3
   > bg openbook
   > @Today bg deskcal
   > @25 bg calcdesk
@@ -345,6 +364,8 @@ BEN: [clear] Here is your plan. Number one. Today, check your 12 months on GOV.U
   > @before/2 clear mid
   > @before/2 mid r BEFORE THE CLOCK RUNS OUT
 MAYA: [excited] So I bring my letter, buy early, get my UK licence, pass in a manual, and smile at the trees!
+  > @buy bg envcolour
+  > @manual bg gearball
   > bg jumpman
   > @licence bg orangewin
   > @0 steps2 BRING MY LETTER@letter | BUY EARLY@early | UK LICENCE@licence | PASS IN A MANUAL@manual
@@ -358,6 +379,9 @@ BEN: [warm] Exactly, Maya. From £1,234, towards £595. And the trees are safe. 
   > @trees clear mid low top
   > @trees mid t THE TREES ARE SAFE
 BEN: [warm] Subscribe for more UK newcomer guides. This is general information, not financial or legal advice. Prices are different for everyone. Always check GOV.UK, and ask your insurer.
+  > @not bg lampterrace
+  > @Always bg duskroad
+  > @ask bg nightfly
   > bg boxnight
   > @This bg westnight
   > @Prices bg ldntrails

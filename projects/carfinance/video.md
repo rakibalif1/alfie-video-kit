@@ -36,6 +36,8 @@ NORA: [kind] Sit down, Omar. It is legal, and it is in your contract. But you le
   > @biggest clear mid
   > @biggest mid s THE BIGGEST IS LAST
 NORA: [hopeful] And stay until the end. If you had car finance before, a lender may owe you money.
+  > @If bg roadlake
+  > @If mid n HAD CAR FINANCE BEFORE?
   > bg autumnroad
   > @lender bg coinpile
   > @0 top t GOOD NEWS TOO
@@ -87,6 +89,8 @@ NORA: [clear] So a car for £20,000 costs almost £23,000. The monthly price hid
 
 ## s3 mood=steady
 NORA: [clear] Clue number seven. You only asked, how much a month? A longer deal looks cheap, but it costs more. Ask for the total amount payable. It must be in the contract.
+  > @month bg typew32
+  > @You mid s YOU ONLY ASKED THIS
   > bg waitcall
   > @longer bg vwtunnel
   > @Ask bg typedesk
@@ -145,7 +149,7 @@ NORA: [clear] Now the expensive clues. Number four. You took the first interest 
   > @higher word HIGHER RATE
 NORA: [honest] Look. Borrow £7,500 for four years. At 12.9 percent, the interest is about £2,000. At 21.9 percent, it is more than £3,000. Same car.
   > bg calccoins
-  > @12.9 bg coinbars
+  > @12.9 bg laptable
   > @21.9 bg scr_cf_rates
   > @Same bg silverlamp
   > @0 top n BORROW £7,500
@@ -166,6 +170,7 @@ NORA: [clear] So get a loan quote before you visit the dealer. Ask for a soft se
   > @soft word SOFT SEARCH
   > @not low t DOES NOT HURT YOUR SCORE
 NORA: [firm] Number three. You wanted to sell the car before you finished paying. Do not do it. Without permission from the lender, Citizens Advice says it is a crime.
+  > @Citizens bg tubewait
   > bg blueclassic
   > @finished bg chainlink
   > @permission bg greenlock
@@ -178,6 +183,7 @@ NORA: [firm] Number three. You wanted to sell the car before you finished paying
   > @crime mid r THIS IS A CRIME
   > @crime low n CITIZENS ADVICE
 NORA: [firm] Number two. You stopped paying, and hoped. If you paid less than one third, they may take the car without going to court. So call the lender early. Ask for a plan.
+  > @hoped bg windowsun
   > bg sofaman
   > @less bg greenchain
   > @court bg bookroom
@@ -195,6 +201,8 @@ OMAR: [sceptical] Can I hide Princess? Under a very big blanket?
   > @0 top n HIDE PRINCESS?
   > @blanket gag blanket
 NORA: [calm] A blanket with four wheels. We will never find it. [JOKE]
+  > @find bg catwindow
+  > @We mid s CASE UNSOLVED
   > bg dogblanket
   > @0 top r THE PERFECT CRIME
   > @0 gag blanket
@@ -235,6 +243,8 @@ NORA: [clear] You can end a PCP or hire purchase deal at any time, in writing. W
   > @give mid n GIVE THE CAR BACK
   > @pay low t USUALLY PAY NO MORE
 NORA: [honest] But half of the total includes that big last bill. In our example, half is about £11,400. After 18 months, you have paid about £8,400. So you pay the difference. £3,000.
+  > @So bg calc5
+  > @So mid n YOU PAY THE DIFFERENCE
   > bg jigsaw
   > @example bg blackcalc
   > @After bg scr_cf_half18
@@ -260,9 +270,11 @@ OMAR: [thinking] So on the first day, I ask how to say goodbye?
   > @0 top n DAY ONE
   > @goodbye word GOODBYE?
 NORA: [calm] Yes. It is the most romantic question in car finance. [JOKE]
+  > @romantic bg lakesunset
   > bg piersun
   > @0 mid s SO ROMANTIC
 NORA: [clear] Lenders look at your visa too. Many want the deal to finish before your visa ends. Some want about 12 months left. On a Student visa, it is harder. Every lender is different.
+  > @Many bg meet2
   > bg boardroom
   > @finish bg wingrun
   > @12 bg clockface
@@ -278,6 +290,8 @@ NORA: [clear] Lenders look at your visa too. Many want the deal to finish before
 
 ## s6 mood=suspense
 NORA: [firm] Now the viral claims. Claim one. Leave the car at the airport and fly home. No. The debt does not fly away. They sell the car. You still owe the rest. And you pay their costs.
+  > @owe bg coinsmacro
+  > @pay bg card7
   > bg mumtablet
   > @airport bg planefront
   > @fly bg planeland
@@ -290,6 +304,7 @@ NORA: [firm] Now the viral claims. Claim one. Leave the car at the airport and f
   > @sell clear mid
   > @sell steps2 THEY SELL THE CAR@sell | YOU OWE THE REST@owe | AND THEIR COSTS@costs
 NORA: [clear] Claim two. Zero percent finance is free money. Sometimes it is good. But the car price, or the last bill, can be higher. So compare the total.
+  > @Sometimes bg giftred
   > bg giftbox
   > @good bg redsport
   > @price bg wooddash
@@ -344,6 +359,7 @@ NORA: [calm] They help with money. Not with love. [JOKE]
 
 ## s7 mood=warm
 NORA: [clear] Case closed. Here is your plan. Number one. Ask for the total, not the month. Number two. Pick a deal that ends before your visa. Number three. Ask which month you reach half, and write it down.
+  > @Number/3 bg calc8
   > bg darkdesk
   > @total bg sums
   > @Pick bg stpancras
@@ -366,17 +382,19 @@ NORA: [kind] And if a cheaper car, paid in cash, takes you to work, that is a wi
   > @really word REALLY YOURS
 OMAR: [proud] So I check the total, my visa, and my half month. And I keep my £3,000!
   > bg leafroad
-  > @visa bg landing
+  > @visa bg hillpath
   > @half bg tealclock
   > @£3,000 bg tvcheer
   > @total steps2 THE TOTAL@total | MY VISA@visa | MY HALF MONTH@half
   > @keep clear mid
   > @£3,000 price £3,000 | STAYS WITH ME | t
 NORA: [warm] Exactly, Omar. And the next car? That one, you may call Princess. [JOKE]
+  > @That bg happyman
   > bg carsunset
   > @0 top t EXACTLY!
   > @Princess gag princess
 NORA: [warm] Subscribe for more UK newcomer guides. This is general information, not financial or legal advice. Our numbers are examples. Always read your own contract, and check GOV.UK.
+  > @not bg airaerial
   > bg towerb
   > @This bg bigbengold
   > @examples bg londondusk
