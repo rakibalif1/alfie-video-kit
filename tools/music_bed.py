@@ -46,12 +46,51 @@ def build(dur, mm):
     d = int(.28*SR); R[d:] = R[d:]*.7+R[:-d]*.3; L[d*2:] += L[:-d*2]*.25  # light echo/width
     st = np.stack([L, R], 1); st /= max(1e-9, np.abs(st).max())*1.0
     return st*.5
+# styles: a different band for each look (env MUSIC_STYLE=road|case|show). road = easy drive with shaker and walking pluck, case = slow night jazz, show = funky game show
+STYLES = {"road": dict(bpm=100, root=55, prog=[0, 7, 9, 5], third=[4, 4, 3, 4]), "case": dict(bpm=76, root=50, prog=[0, 5, 0, 7], third=[3, 3, 3, 4]), "show": dict(bpm=112, root=52, prog=[0, 0, 5, 7], third=[3, 3, 3, 4])}
+def styled(dur, mm, style):
+    Z = STYLES[style]; N = int(dur*SR); L = np.zeros(N+3*SR); R = np.zeros(N+3*SR); rng = np.random.default_rng(11); beat = 60/Z["bpm"]; bar = 4*beat
+    mm = sorted(mm, key=lambda x: x["t"]); mood = lambda t: [m for m in mm if m["t"] <= t+.01][-1:] or [mm[0]]
+    noise = rng.standard_normal(SR)
+    def put(t, x, g, pan=0):
+        i = int(t*SR)
+        if 0 <= i < N: L[i:i+len(x)] += x*g*(1-pan); R[i:i+len(x)] += x*g*(1+pan)
+    def note(m, d, dec, h=(1, .35, .12)):
+        t = np.arange(int(d*SR))/SR; return sum(a*np.sin(2*np.pi*f(m)*(k+1)*t)*np.exp(-t*dec*(1+k*.6)) for k, a in enumerate(h))*np.minimum(1, t/.004)*np.minimum(1, (d-t)/.03)
+    def hat(d, dec): t = np.arange(int(d*SR))/SR; x = noise[:len(t)]; return (x-np.roll(x, 1))*np.exp(-t*dec)
+    def kick(): t = np.arange(int(.22*SR))/SR; return np.sin(2*np.pi*(48*t+5*(1-np.exp(-t*30))))*np.exp(-t*16)
+    for k in range(int(np.ceil(dur/bar))):
+        t0 = k*bar; md = mood(t0)[0]["mood"]; tense = md in ("tense", "suspense"); c = Z["prog"][k % 4]; r = Z["root"]+c; th = 3 if tense and style == "road" else Z["third"][k % 4]
+        if style == "road" and tense: r -= 3
+        t = np.arange(int(bar*1.2*SR))/SR; env = np.minimum(1, t/.5)*np.minimum(1, (bar*1.2-t)/.6)
+        put(t0, sum(np.sin(2*np.pi*f(r+i)*t*(1+.0008*j)) for j, i in enumerate((0, th, 7, 10 if style != "road" else 12)))*env, .028)
+        if style == "road":
+            for j, i in enumerate((0, 7, 12, th+12, 7, 12, th+12, 7)): put(t0+j*beat/2, note(r+i, .9, 4.5), .085 if j % 2 == 0 else .06, .35*(-1)**j)
+            for b in (0, 2): put(t0+b*beat, note(r-12, beat*1.6, 2.2, (1, .2)), .16)
+            for j in range(8): put(t0+j*beat/2, hat(.07, 60), .012+.012*(j % 2), .3)
+            if not tense:
+                for b in (0, 2): put(t0+b*beat, kick(), .13)
+        elif style == "case":
+            walk = (0, th, 7, 9 if k % 2 else 10)
+            for b in range(4): put(t0+b*beat, note(r-12+walk[b], beat*.95, 2.6, (1, .3, .1)), .2)
+            for b, sw in ((0, 0), (1, 0), (1, .66), (2, 0), (3, 0), (3, .66)): put(t0+(b+sw)*beat, hat(.18, 22), .018 if sw == 0 else .011, -.3)
+            if k % 2 == 0:
+                for j in range(int(rng.integers(2, 5))): put(t0+(j*.66+.33)*beat, note(Z["root"]+12+int(rng.choice([0, 3, 5, 6, 7, 10, 12])), 1.8, 2, (1, .05, .25)), .06, .4)
+        else:
+            for j, i in enumerate((0, None, 0, 12, None, 10, 0, 7)):
+                if i is not None: put(t0+j*beat/2, note(r-12+i, beat*.42, 5, (1, .5, .3)), .17)
+            for b in range(4):
+                put(t0+b*beat, kick(), .16); put(t0+(b+.5)*beat, hat(.05, 70), .025, .2)
+                if b % 2 and not tense: put(t0+b*beat, hat(.12, 30), .045, -.1)
+            if not tense:
+                for j in (1.5, 3.5): put(t0+j*beat, sum(note(r+12+i, .22, 9, (1, .5, .35, .2)) for i in (0, th, 7)), .035, -.3)
+    st = np.stack([L[:N], R[:N]], 1); return st/max(1e-9, np.abs(st).max())*.5
 def save(p, st):
     with wave.open(p, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(st, -1, 1)*32767).astype("<i2").tobytes())
 if __name__ == "__main__":
     dur = float(sys.argv[1]); mm = json.load(open(sys.argv[2])) if len(sys.argv) > 3 else [{"t": 0, "mood": "calm"}]
-    out = sys.argv[-1]; tmp = out+".raw.wav"; save(tmp, build(dur, mm))
+    out = sys.argv[-1]; tmp = out+".raw.wav"; sty = os.environ.get('MUSIC_STYLE'); save(tmp, styled(dur, mm, sty) if sty in STYLES else build(dur, mm))
     if shutil.which("ffmpeg"):
         subprocess.run(["ffmpeg","-y","-loglevel","error","-i",tmp,"-af","loudnorm=I=-23:TP=-3:LRA=7","-ar","48000","-ac","2",out],check=True); os.remove(tmp)
     else: os.rename(tmp, out)

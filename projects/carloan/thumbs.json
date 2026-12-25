@@ -30,7 +30,7 @@
     -2
    ]
   ],
-  "photo": "keyhand",
+  "photo": "bokehred",
   "blur": 1.5,
   "pill": [
    "WHICH ONES?",
@@ -56,7 +56,7 @@
   "lift": 1.1,
   "text": [
    [
-    "£11,000",
+    "\u00a311,000",
     40,
     40,
     200,
@@ -72,7 +72,7 @@
     -2
    ]
   ],
-  "photo": "airport",
+  "photo": "planeland",
   "blur": 1.5,
   "pill": [
    "SAME CAR",
@@ -114,7 +114,7 @@
     -2
    ]
   ],
-  "photo": "dealer",
+  "photo": "dealer2",
   "blur": 1.5
  }
 ]

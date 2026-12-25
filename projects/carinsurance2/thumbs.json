@@ -14,7 +14,7 @@
   "lift": 1.35,
   "text": [
    [
-    "£1,234",
+    "\u00a31,234",
     35,
     40,
     220,
@@ -22,7 +22,7 @@
     -2
    ],
    [
-    "£595",
+    "\u00a3595",
     35,
     320,
     250,
@@ -36,7 +36,7 @@
    560,
    150
   ],
-  "photo": "lot1",
+  "photo": "carsunset",
   "blur": 1.5
  },
  {
@@ -70,7 +70,7 @@
     -2
    ]
   ],
-  "photo": "lot1",
+  "photo": "motorway",
   "blur": 1.5,
   "pill": [
    "FOREIGN LICENCE",
@@ -112,7 +112,7 @@
     -2
    ]
   ],
-  "photo": "street",
+  "photo": "roadd",
   "blur": 1.5,
   "pill": [
    "TO PAY LESS",

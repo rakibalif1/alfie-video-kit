@@ -36,7 +36,6 @@ Licence rules here are for Great Britain (Northern Ireland has its own service).
 
 PHOTOS
 {{CREDITS}}
-Thumbnail: used car lot by David Howard, CC BY-SA 2.0 (cropped, tinted)
 
 #carinsurance #drivinglicence #movingtouk
 

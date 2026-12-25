@@ -19,7 +19,7 @@ for i,((s,l),v) in enumerate(zip(flat,L)):
     seg=A[int(a*SR):int((a+d)*SR)];pieces+=[seg,np.zeros(int(gap*SR),np.float32)]
     if not sc or sc[-1]['id']!=s['id']:
         if sc: sc[-1]['t1']=round(t-.08,3)
-        sc.append(dict(id=s['id'],mood=s.get('mood','calm'),t0=round(t-.08,3) if i else 0,lines=[]))
+        sc.append({k:v for k,v in s.items() if k!='lines'}|dict(id=s['id'],mood=s.get('mood','calm'),t0=round(t-.08,3) if i else 0,lines=[]))
     sc[-1]['lines'].append(dict(i=i,who=l['who'],emotion=l['emotion'],joke=l['joke'],beats=l['beats'],toks=l['toks'],a=t,b=t+len(seg)/SR));t+=(len(seg)+int(gap*SR))/SR
 sc[-1]['t1']=round(t,3);W=np.concatenate(pieces)
 import soundfile as sf;sf.write(V+'/audio/vo115.wav',W,SR)
