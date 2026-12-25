@@ -1,6 +1,6 @@
 // node thumbs.mjs OUT : three 1280x720 thumbnails (real photos, red, black and white, one yellow word)
 import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');
-const O=process.argv[2],K='/home/user/alfie-video-kit/projects/football/kit/fonts/',P='/home/user/lostclubs/full/page/pics/',b=f=>fs.readFileSync(f).toString('base64'),jpg=n=>`data:image/jpeg;base64,${b(P+n+'.jpg')}`;
+const O=process.argv[2],K='/home/user/alfie-video-kit/projects/football/kit/fonts/',P='/home/user/lostclubs/full/page/pics/',b=f=>fs.readFileSync(f).toString('base64'),jpg=n=>`data:image/jpeg;base64,${b(n=='fcainter'?'/home/user/lostclubs/pics/big/d/fcainter.jpg':P+n+'.jpg')}`;
 const css=`<style>@font-face{font-family:A;src:url(data:font/woff2;base64,${b(K+'alfa.woff2')})}@font-face{font-family:B;src:url(data:font/woff2;base64,${b(K+'bc800.woff2')})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#111;font-family:A;color:#fff}.f{position:absolute;inset:0}.t{position:absolute;line-height:.98;white-space:nowrap;-webkit-text-stroke:20px #121113;paint-order:stroke fill;filter:drop-shadow(0 8px 0 rgba(0,0,0,.55))}.y{position:absolute;font:64px/1 B;background:#fff;color:#121113;padding:8px 18px 10px;box-shadow:0 8px 0 rgba(0,0,0,.45)}</style>`;
 const bg=(n,pos,size,fl='')=>`<div class=f style="background:url(${jpg(n)}) ${pos}/${size} no-repeat;filter:${fl}"></div>`,Y='color:#FFE14D';
 const T={

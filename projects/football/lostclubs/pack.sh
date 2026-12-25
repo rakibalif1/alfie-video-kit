@@ -26,7 +26,7 @@ About 10 minutes. First look at the top right: the channel must be **Clubopedia*
 3. Thumbnail: `03_THUMBNAIL_A` (the young player). If YouTube offers "Test & compare", add B and C.
 4. "Show more": copy the tags. Audience: "No, it's not made for kids". Language: English. Category: Sports. AI question: No (our own clay world, old photos and a computer voice that is no real person).
 5. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
-6. Visibility: Public, or Schedule for 17:00 UK. Leave two or three days after the last video.
+6. Visibility: Schedule for Monday 28 December, 17:00 UK. That gives the first two films time to be found.
 7. Open the video, paste the pinned comment from file 04, press the three dots > Pin.
 G
 [ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4; ls -la pack

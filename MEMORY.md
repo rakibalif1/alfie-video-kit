@@ -500,4 +500,10 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Shared tools in projects/football/clubage/engine: shots.cjs (short shots), allshots.cjs (one still per camera shot), look.sh (stills at chosen times), render.sh (4 workers, restarts itself), finish.sh, sound.py. Voices for a new cast: `VOICES='{"C":["bf_emma",0.98,"en-gb"]}' SCRIPT=... python3 clubage/mkep.py OUT`.
 - PHOTOS: `WIDTH=500 python3 projects/studio_kit/tools/wiki_get.py get LIST` brings a Wikimedia photo every 12 seconds. When Wikimedia search is busy, take the file names from Wikipedia pages (player pages hold the best ones, for example the F.C. Amsterdam striker after beating Inter Milan). WIDTH=960 also works for many.
 - LESSON: the app sends files up to 400 MB only. `clubage/engine/deliver.sh NAME` (background) makes a light master and the small copy after finish.sh. Do not take test pictures or encode while a film renders or a voice records: everything becomes many times slower.
-- NEXT FILM: "10 Football Clubs That No Longer Exist" (projects/football/lostclubs), clay stop-motion look, Olive the octopus and Leo the goalkeeper.
+- Uploaded by the owner on Dec 25 together with the Christmas film (youtube.com/@Clubopedia).
+
+## CLUBOPEDIA: TEN LOST CLUBS DONE (Dec 25 2026)
+- "10 Football Clubs That No Longer Exist (And What They Left Behind)", 9:31, clay stop-motion Lost Property Office, Olive the octopus (bf_emma) and Leo the goalkeeper (am_puck), 29 real photos, 13 jokes, own music. Full pack sent. Code and facts in projects/football/lostclubs. Owner should not get two films a day: suggested Monday 28 December.
+- Engine: spec.js describes each table (st), camera (cam) and cards; `check.cjs` finds wrong words, missing pictures and short shots without a browser; `stills.cjs` gives one picture per camera shot in 40 seconds (W=4). Camera `i` zoom: smaller number = wider. It films 12 pictures a second and reuses equal pictures, so ten minutes of film render in 27 minutes.
+- Order at the end: finish.sh, then deliver.sh (light master and small copy, background, about 6 minutes), then check.py, then pack.sh.
+- NEXT IDEAS with demand: how far the original 22 Premier League clubs fell, lost stadiums, why clubs have their names. Ask or decide after a fresh demand scan and the first view numbers.
