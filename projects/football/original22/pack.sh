@@ -4,13 +4,14 @@ cd /home/user/original22; F=full/final; N=original_22_premier_league_clubs_pixel
 python3 - <<'P'
 import json,re
 R='/home/user/alfie-video-kit/projects/football/original22/';D='/home/user/original22/';M=json.load(open(D+'pics/meta.json'));U=sorted(set(re.findall(r"'p','(\w+)'",open(R+'engine/spec.js').read()))|{'ayresome','wembley2'})
-cc=[];pd=[];full=[]
+g={};full=[]
 for n in U:
     m=M[n];by=re.sub(r'\s*\(.*','',(m['by'] or '')).replace('Unknown authorUnknown author','unknown').strip(' "');t=re.sub(r', Bestanddeelnr.*|\.\w+$','',m['t'])
-    full.append(f"{n} | {m['t']} | {m['lic']} | {by}\n");(cc if m['lic'].startswith('CC') else pd).append(f"{t}, {by}, {m['lic']}" if m['lic'].startswith('CC') else t)
-cr='Free licence photos, cropped (Wikimedia Commons): '+'; '.join(cc)+'.\nPublic domain (Wikimedia Commons): '+'; '.join(pd)+'.'
+    by=re.sub(r'@\S+| ~ .*| at English Wikipedia| from .*|Flickr user: |No machine-readable author provided. |~commonswiki assumed|, Manchester, UK','',by).strip();t=re.sub(r' ?- geograph.*| \(\d{6,}\)','',t).strip()
+    full.append(f"{n} | {m['t']} | {m['lic']} | {by}\n");g.setdefault((by,m['lic']) if m['lic'].startswith(('CC','No')) else ('public domain',''),[]).append(t)
+cr='Photos from Wikimedia Commons, cropped. '+'; '.join(f"{by}, {lic}: {', '.join(t)}" if lic else f"Public domain: {', '.join(t)}" for (by,lic),t in sorted(g.items(),key=lambda x:x[0][1]=='' ))+'.'
 m=open(R+'youtube.md').read().replace('{{CHAPTERS}}',open(D+'full/chapters_yt.txt').read()).replace('{{CREDITS}}',cr)
-d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].split('# PINNED')[0].strip();print('description',len(d),'tags',len(t));assert len(d)<5000 and len(t)<=500 and '<' not in d and '{{' not in m
+d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].split('# PINNED')[0].strip();print('description',len(d),'tags',len(t));print(cr);assert len(d)<5000 and len(t)<=500 and '<' not in d and '{{' not in m
 open(D+'full/final/youtube.md','w').write(m);open(D+'credits_all.txt','w').writelines(full);print(cr)
 P
 [ "$1" = text ] && exit
@@ -19,7 +20,7 @@ for t in pack/03_THUMBNAIL_?_?_*; do mv $t $(echo $t | sed "s/_\([ABC]\)_\1_/_\1
 cp credits_all.txt pack/CREDITS_all.txt
 cat > pack/00_START_HERE.md <<'G'
 # Upload guide: The 22 Original Premier League Clubs
-About 9 minutes. First look at the top right: the channel must be **Clubopedia**.
+About 8 minutes. First look at the top right: the channel must be **Clubopedia**.
 
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, then the description (chapters and credits are inside).

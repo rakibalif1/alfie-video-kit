@@ -173,7 +173,7 @@ s9:{cam:[
  ['s9.0:thirteen-.2','score',{d:0,only:['s9.0:thirteen',1]}],
  ['s9.0:Six-.1','score',{d:0,only:['s9.0:Six',2]}],
  ['s9.0:One-.1','score',{d:0,only:['s9.0:One',3,4]}],
- ['s9.0:And-.1','st',3,[['afcw',190,{a:'cheer'}],['afcw',240,{a:'cheer',m:{skin:2,hair:4}}],['afcw',290,{a:'cheer',m:{hair:3}}]],{z:2.6}],
+ ['s9.0:And/2-.1','st',3,[['afcw',190,{a:'cheer'}],['afcw',240,{a:'cheer',m:{skin:2,hair:4}}],['afcw',290,{a:'cheer',m:{hair:3}}]],{z:2.6}],
  ['s9.1-.15','tower',[['s9.1',1992],['s9.1:So',2026]],{}],
  ['s9.1:six/2-.3','st',1,[['arsenal',150],['chelsea',186],['everton',222],['liverpool',258],['united',294],['spurs',330]],{z:2.1}],
  ['s9.1:ones-.3','st',2,[['norwich',140,{a:'up'}],['ipswich',175,{a:'cheer'}],['palace',210,{a:'cheer'}],['coventry',245,{a:'cheer'}],['forest',280,{a:'cheer'}],['oldham',315,{a:'cheer'}],['shw',345,{a:'cheer'}]],{z:1.95}],
