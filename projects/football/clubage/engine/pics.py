@@ -6,7 +6,7 @@ R='/home/user/clubage/';P=R+'pics/d/';I=R+'ia/';O=R+'full/page/pics/'
 B={'stbernard':(I+'illustratedbooko00shawrich/d81.jpg',(29,39,414,546),0,4.227),'cycleclub':(I+'cyclingc00alberich/c111.jpg',(18,16,427,276),0,3.565),
 'rugbyscrum':(I+'shearman/x/s-333.jpg',(24,189,337,408),0,4.888),'corner':(I+'shearman/x/s-371.jpg',(12,60,354,560),-90,4.888),'heading':(I+'shearman/x/s-383.jpg',(9,180,344,448),0,4.888),'shot':(I+'shearman/x/s-381.jpg',(20,175,335,441),0,4.888),'goalmouth':(I+'shearman/x/s-393.jpg',(21,150,331,437),0,4.888),
 'smoky':(I+'cu31924052531781/m30.jpg',(62,173,316,326),0,6.04),'rowing':(I+'boatingb00woodrich/b47.jpg',(52,26,342,214),0,4.65),'brighton':(I+'pictorialdescrip00unse/t71.jpg',(20,16,348,190),0,4.18),'bournemouth':(I+'pictorialdescrip00war/w125.jpg',(74,24,608,310),0,2.857),'cricket':(I+'cricketc00steerich/k411.jpg',(44,14,596,354),0,2.766),'mill':(I+'cu31924052531781/m26.jpg',(45,34,335,238),0,7.93)}
-W={'liverpool1892':(0,0,1280,612),'singerad':(0,0,1280,1900),'united1905':(160,200,1760,1240),'newton1892':None,'palace1905':None,'clintonplaque':None,'hotspur':(250,300,1700,2000)}
+W={'sund1884':(0,0,500,374),'liverpool1892':(0,0,1280,612),'singerad':(0,0,1280,1900),'united1905':(160,200,1760,1240),'newton1892':None,'palace1905':None,'clintonplaque':None,'hotspur':(250,300,1700,2000)}
 S=R+'pics/s/d/'
 for f in os.listdir(S):
     if not os.path.exists(P+f): B.setdefault(f[:-4],(S+f,W.get(f[:-4]),0,1))
