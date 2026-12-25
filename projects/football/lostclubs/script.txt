@@ -14,7 +14,7 @@ s1|C|warm|Luton got a share of the ticket money. It was so small that they never
 s1|G|curious|So nobody came, and nobody could see. That is my perfect game. [JOKE]
 s1|C|honest|Two years later, Thames finished last, and gave up. The giant stadium never found its team.
 s2|C|clear|Number nine. A souvenir from the seaside.
-s2|C|story|New Brighton, near Liverpool. They built a tower there, taller than the famous one in Blackpool. When it opened, it was the tallest building in Britain.
+s2|C|story|The town is New Brighton, near Liverpool. They built a tower there, taller than the famous one in Blackpool. When it opened, it was the tallest building in Britain.
 s2|C|curious|In summer, the tourists came. In winter, nobody came. So the tower company had an idea. It made its own football club.
 s2|G|surprised|Wait. Did the tower play in goal? Because that is my job. [JOKE]
 s2|C|clear|They bought good players. In nineteen oh one, they finished fourth in the second division. They were close to the very top.||They bought good players. In nineteen-oh-one, they finished fourth in the second division. They were close to the very top.
