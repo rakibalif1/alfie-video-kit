@@ -40,7 +40,10 @@ if sys.argv[1]=='ask':
 else:
     F=H+'/meta.json';J=json.load(open(F)) if os.path.exists(F) else {}
     todo=[(n,t) for n,t in L if not os.path.exists(f'{H}/d/{n}.jpg')]
-    for k in range(0,len(todo),25):
+    LATE=[]
+    for LAST in (False,True):
+     if LAST: todo=LATE;print('ready-made sizes done, originals left:',len(LATE),flush=True)
+     for k in range(0,len(todo),25):
         b=todo[k:k+25];need=[t for n,t in b if n not in J]
         if need:
             R={x['t']:x for x in rows(json.loads(g(P+'titles='+urllib.parse.quote('|'.join('File:'+t for t in need)) )))}
@@ -51,9 +54,8 @@ else:
         for n,t in b:
             if n not in J: continue
             u=J[n]['url']
-            if '/thumb/' not in u and u.count('/commons/')==1: # small file: ask for a ready-made size (original files are refused much sooner)
-                w=next((x for x in (1280,960,500) if x<J[n]['w']),0)
-                if w: b=u.split('?')[0];f=b.split('/')[-1];u=b.replace('/commons/','/commons/thumb/')+f'/{w}px-{f}'+('.png' if f.lower().endswith(('.svg','.tif','.tiff')) else '')
+            if '/thumb/' not in u:  # small file = the original: that server refuses much sooner, so leave them to the end
+                if not LAST: LATE.append((n,t));continue
             r=g(u)
             if len(r)>5000: open(f'{H}/d/{n}.jpg','wb').write(r);print(n,len(r)//1000,'kB',J[n]['lic'],time.strftime('%H:%M:%S'),flush=True)
             time.sleep(int(os.environ.get("GAP","12")))
