@@ -121,7 +121,7 @@ NORA: [calm] The miles still count. But your legs will be famous. [JOKE]
   > @0 top r THE MILES STILL COUNT
   > @legs mid s FAMOUS LEGS
 NORA: [excited] Clue number five. You missed the one penny trick. Pay a small part of the deposit with a credit card. If the car costs between £100 and £30,000, the card company can be responsible too, if something is wrong.
-  > bg ringhand
+  > bg scr_cf_penny
   > @credit bg bluecard
   > @car bg headlamp
   > @card/2 bg cardmachine

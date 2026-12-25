@@ -1351,3 +1351,4 @@ westminster_dawn | architecture-building_D6QZ85NRJP.jpg | CC0 | stocksnap.io | s
 shard_night | shard-london_3IGCAQFWQC.jpg | CC0 | stocksnap.io | stocksnap.io
 dundee_law | File:DundeeSkyline2017.jpg | CC BY-SA 2.0 | Colin Smith | commons.wikimedia.org
 aberdeen_harbour | File:3rd Aug 2012- Abdn Harbour 2.JPG | CC BY-SA 3.0 | Ragazzi00 | commons.wikimedia.org
+scr_cf_penny | drawn by studio_kit | own work | studio_kit | -
