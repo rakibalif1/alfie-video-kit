@@ -1387,3 +1387,6 @@ face_oldwild | oldman-portrait_TTOM5R7SFF.jpg | CC0 | stocksnap.io | stocksnap.i
 face_bluesky | person-portrait_NDKEEMX5WP.jpg | CC0 | stocksnap.io | stocksnap.io
 face_orangehair | negative-space-black-model-fashion.jpg | CC0 | negativespace.co | negativespace.co
 olddoorhandle | door-wood_M37ERYAGYR.jpg | CC0 | stocksnap.io | stocksnap.io
+stonehenge_sun | Summer Solstice Sunrise over Stonehenge 2005.jpg | CC BY-SA 2.0 | Andrew Dunn | Wikimedia Commons
+stonehenge_day | Stonehenge2007 07 30.jpg | CC BY 2.0 | garethwiscombe | Wikimedia Commons
+stonehenge_cloud | Stonehenge cloudy sunset.jpg | CC BY-SA 3.0 | Jeffrey Pfau | Wikimedia Commons
