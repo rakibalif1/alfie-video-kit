@@ -29,7 +29,7 @@ About 10 minutes. First look at the top right: the channel must be **Clubopedia*
 3. Thumbnail: `03_THUMBNAIL_A` (the dog). If YouTube offers "Test & compare", add B and C.
 4. "Show more": copy the tags. Audience: "No, it's not made for kids". Language: English. Category: Sports. AI question: No (drawings, old photos and a computer voice that is no real person).
 5. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
-6. Visibility: Public, or Schedule for 17:00 UK. Publish.
+6. Visibility: Schedule for Sunday 27 December, 17:00 UK (two days after the Christmas film, so they do not fight each other). Or publish now, your choice.
 7. Open the video, paste the pinned comment from file 04, press the three dots > Pin.
 
 Best moments if you make Shorts in YouTube Studio: the dog that bit (Chelsea), the lost dog (Manchester United), the last-minute pub (Nottingham Forest).
