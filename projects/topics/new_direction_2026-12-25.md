@@ -51,3 +51,8 @@ Rerun with `python3 tools/small_channel_scan.py "search" ...`. Top 10 can hold s
 
 ## Rule for all shows
 Each show keeps its own look, narrator, music and thumbnail style. Never two videos with the same look in a row. Sam and Alfie stay only in the visa and rules guides.
+
+## Looks already used (one show = one look; add yours here before you start)
+- The Pay Tower (student jobs, parttime2): fully drawn cut-open building, lift, one room per job. Sam + Alfie. `engine/tower.mjs`, `engine/rooms.mjs`
+- The Pay League (universities, uniranked): night stadium broadcast, giant photo screens, live league table, male commentator (voice reference from Kokoro bm_george), Alfie as the fan. `engine/league.mjs`
+- Road look and detective look: car videos, made in the "UK driving" chat.
