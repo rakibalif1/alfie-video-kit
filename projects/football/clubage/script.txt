@@ -28,7 +28,7 @@ s4|K|clear|Number seventeen. Hull City. Nineteen oh four.||Number seventeen. Hul
 s4|K|story|Hull was a rugby city. It had two big rugby clubs, and football had tried and failed there before. This time, six thousand people came to watch one of the first games. Football stayed.
 s4|K|clear|Number sixteen. Brighton and Hove Albion. Nineteen oh one. Founded in a pub called the Seven Stars.||Number sixteen. Brighton and Hove Albion. Nineteen-oh-one. Founded in a pub called the Seven Stars.
 s4|K|curious|Their first name was Brighton and Hove United. It did not last for a single match. Another local club complained, and United became Albion before anybody kicked a ball.
-s4|R|firm|Pub! Two one.
+s4|R|firm|Another pub! Two one.
 s5|K|honest|Number fifteen. Bournemouth. Eighteen ninety-nine. And nobody knows the day. We only know it was autumn.
 s5|K|clear|It was built from what was left of an older team, from the Saint John's Institute.
 s5|R|careful|It is named after a saint. I am giving it to the churches. Two all.
@@ -51,7 +51,7 @@ s9|K|story|Number eleven. Arsenal. Eighteen eighty-six.
 s9|K|clear|An arsenal is a place where weapons are made. And that is where these men worked, in a giant factory in Woolwich, by the river Thames.||An arsenal is a place where weapons are made. And that is where these men worked, in a giant factory in Woolich, by the river Thames.
 s9|K|story|They won their first match, six nil. Then, the club says, they met in a pub called the Royal Oak, to choose a proper name. On Christmas Day.
 s9|R|sceptical|A meeting. On Christmas Day. That is not football. That is hiding from the washing-up. [JOKE]
-s9|R|firm|Pub. Four two.
+s9|R|firm|And that is a pub. Four two.
 s10|K|curious|Number ten. Coventry City. Eighteen eighty-three. But they started with a different name. Singers.
 s10|K|clear|Not people who sing. Singer was a bicycle factory. A worker called Willie Stanley met seven friends in a pub, and they started a team.
 s10|R|firm|Pub! Five two! Churches, you need a miracle!
