@@ -1,13 +1,12 @@
 #!/bin/bash
-# finish.sh : pic.mp4 + mix.wav -> MASTER (-14 LUFS, chapters, subtitles) + small copy.  run after render.sh and sound.py
-cd /home/user/clubage/full; mkdir -p final; N=premier_league_clubs_by_age_popup_book_threejs_chatterbox
-python3 - <<'P'
-import json
-T=json.load(open('tl.json'));s={}
+# finish.sh PROJECT : pic.mp4 + mix.wav -> MASTER (-14 LUFS, chapters, subtitles).  run after render.sh and sound.py.  PROJECT = folder in projects/football with meta.json
+M=/home/user/alfie-video-kit/projects/football/${1:-clubage}/meta.json; V=$(python3 -c "import json;print(json.load(open('$M'))['dir'])"); N=$(python3 -c "import json;print(json.load(open('$M'))['name'])"); cd $V/full; mkdir -p final
+python3 - $M <<'P'
+import json,sys
+T=json.load(open('tl.json'));Z=json.load(open(sys.argv[1]));s={}
 for l in T['lines']: s.setdefault(l['scene'],l['start'])
-n={0:'Pubs against churches',1:'20 to 18: Leeds, Palace, Chelsea',4:'17 to 15: Hull, Brighton, Bournemouth',6:'14 and 13: Newcastle, Liverpool',8:'12 and 11: Brentford, Arsenal',10:'10 and 9: Coventry, Tottenham',12:'8 and 7: Man City, Sunderland',14:'6 and 5: Fulham, Ipswich',16:'4 and 3: Everton, Man United',18:'2: Aston Villa',19:'1: The oldest club',20:'The Crystal Palace question',21:'The secret winner'}
-C=[(0 if k==0 else s[f's{k}']-.8,v) for k,v in n.items()]
-o=';FFMETADATA1\ntitle=Every Premier League Club Ranked by Age\n'
+C=[(0 if k=='0' else s['s'+k]-Z['lead'],v) for k,v in Z['chapters'].items()]
+o=';FFMETADATA1\ntitle=%s\n'%Z['title']
 for (a,n),b in zip(C,[c[0] for c in C[1:]]+[T['dur']]): o+=f'[CHAPTER]\nTIMEBASE=1/1000\nSTART={int(a*1000)}\nEND={int(b*1000)}\ntitle={n}\n'
 open('chapters.txt','w').write(o);open('chapters_yt.txt','w').write('\n'.join('%d:%02d %s'%(a//60,a%60,n) for a,n in C))
 P

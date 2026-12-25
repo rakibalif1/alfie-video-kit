@@ -39,20 +39,32 @@ def whis(n,d):
 @memo
 def brush(k):
     n=np.random.default_rng(k).normal(size=int(.09*SR))*np.exp(-tt(.09)*42);return st(sosfilt(butter(2,[2500/(SR/2),9000/(SR/2)],'band',output='sos'),n))
+@memo
+def cel(n,d): # music box
+    t=tt(d+.5);return st(edge(sum(a*np.sin(2*np.pi*hz(n)*h*t)*np.exp(-t*k) for h,a,k in((1,1,3.2),(4,.28,7),(9.2,.07,16)))))
+@memo
+def sleigh(k):
+    n=np.random.default_rng(k).normal(size=int(.16*SR));t=tt(.16);y=sosfilt(butter(2,[5200/(SR/2),11000/(SR/2)],'band',output='sos'),n);return st(edge(y*(np.exp(-t*30)+.6*np.exp(-np.abs(t-.055)*70)),.002,.03))
 def bell(f=520,d=3.2): t=tt(d);return st(edge(sum(a*np.sin(2*np.pi*f*r*t)*np.exp(-t*k) for r,a,k in((.5,.5,.9),(1,1,1.3),(1.19,.6,1.7),(1.5,.4,2),(2,.5,2.4),(2.74,.25,4)))))
 # original tune, G major waltz: 16 bars, 3 beats each. None = rest, '-' = hold
 CH=[[55,59,62],[55,59,62],[60,64,67],[55,59,62],[52,55,59],[57,60,64],[50,54,57],[50,54,60],[55,59,62],[55,59,62],[60,64,67],[59,62,67],[60,64,67],[55,59,62],[50,54,60],[55,59,62]]
 M='74 79 78|79 - 74|76 72 76|74 - -|71 74 79|76 - 72|69 74 72|71 69 -|74 79 78|79 - 83|84 83 81|83 79 -|76 81 79|78 74 71|72 69 66|67 - -'
 M=[b.split() for b in M.split('|')]
+# old carols, free for everybody: 'We Wish You a Merry Christmas' and 'Silent Night' (1818). a,b = two half beats
+TUNES={'tune':(M,CH,112),'soft':(M,CH,112),'minor':(M,CH,112),
+'wish':([b.split() for b in '79 79,81 79,78|76 76 76|81 81,83 81,79|78 74 74|83 83,84 83,81|79 76 74,74|76 81 78|79 - 74|79 79 79|78 - 78|79 78 76|74 - 81|83 81,81 79,79|86 74 74,74|76 81 78|79 - 74'.split('|')],[[55,59,62],[60,64,67],[57,61,64],[50,54,57],[59,63,66],[52,55,59],[50,54,60],[55,59,62],[55,59,62],[50,54,57],[57,60,64],[50,54,57],[55,59,62],[55,59,62],[50,54,60],[55,59,62]],138),
+'silent':([b.split() for b in '74 -,76 74|71 - -|74 -,76 74|71 - -|81 - 81|78 - -|79 - 79|74 - -|76 - 76|79 -,78 76|74 -,76 74|71 - -|76 - 76|79 -,78 76|74 -,76 74|71 - -|81 - 81|84 -,81 78|79 - -|83 - -|79 74 71|74 -,72 69|67 - -|67 - -'.split('|')],[[55,59,62]]*4+[[50,54,57]]*2+[[55,59,62]]*2+[[60,64,67]]*2+[[55,59,62]]*2+[[60,64,67]]*2+[[55,59,62]]*2+[[50,54,60]]*2+[[55,59,62]]*3+[[50,54,60]]+[[55,59,62]]*2,84)}
 MI=[[52,55,59],[52,55,59],[57,60,64],[52,55,59],[48,52,55],[57,60,64],[47,51,54],[47,51,57]] # e minor, for the serious pages
 L=T['lines'];sc={}
 for l in L: sc.setdefault(l['scene'],[l['start'],0]);sc[l['scene']][1]=l['end']
 P='bass pluck';STY={0:('tune',P+' reed brush'),1:('soft',P),2:('tune',P+' whis'),3:('tune','bass piano brush reed'),4:('tune','bass piano brush'),5:('soft','organ pluck'),6:('minor',P),7:('tune',P+' reed'),8:('tune','bass piano brush'),9:('soft','bass piano pluck'),10:('tune','bass piano brush reed'),11:('tune',P+' whis'),12:('soft','organ pluck'),13:('tune',P+' whis'),14:('soft','organ pluck'),15:('tune',P+' reed brush'),16:('soft','organ pluck bass'),17:('minor',P+' reed'),18:('tune','organ pluck bass'),19:('tune','bass piano pluck'),20:('minor','organ pluck'),21:('tune','bass piano brush reed whis')}
-bt=60/112;m=np.zeros((N,2));ks=[int(k[1:]) for k in sc]
+import os
+if os.path.exists('style.json'): STY={int(k):v for k,v in json.load(open('style.json')).items()}
+m=np.zeros((N,2));ks=[int(k[1:]) for k in sc]
 for j,k in enumerate(ks):
-    a=sc[f's{k}'][0]-(.9 if j else .1);b=sc[f's{ks[j+1]}'][0]-1.0 if j+1<len(ks) else D-.4;sty,la=STY[k];la=la.split();bar=0;tr=[0,0,2,0,-2,0,0,3][k%8] if sty!='minor' else 0
+    a=sc[f's{k}'][0]-(.9 if j else .1);b=sc[f's{ks[j+1]}'][0]-1.0 if j+1<len(ks) else D-.4;sty,la=STY[k];M,CH,bpm=TUNES[sty];bt=60/bpm;la=la.split();bar=0;tr=[0,0,2,0,-2,0,0,3][k%8] if sty!='minor' else 0
     while a+bar*3*bt<b-.6:
-        t=a+bar*3*bt;c=[n+tr for n in(MI[bar%8] if sty=='minor' else CH[bar%16])];hu=lambda:rng.uniform(0,.008);nb=min(3,(b-t)/bt)
+        t=a+bar*3*bt;c=[n+tr for n in(MI[bar%8] if sty=='minor' else CH[bar%len(CH)])];hu=lambda:rng.uniform(0,.008);nb=min(3,(b-t)/bt)
         if 'bass' in la: put(m,bass((c[0] if bar%2==0 else c[2]-12)-12 if c[0]>50 else c[0]-12+12*(bar%2==0)),t+hu(),.55)
         inst=piano if 'piano' in la else pluck
         if 'piano' in la or 'pluck' in la:
@@ -60,18 +72,17 @@ for j,k in enumerate(ks):
                 if q<nb: [put(m,inst(n),t+q*bt+hu()+.006*i,.13,(-.25,.1,.3)[i]) for i,n in enumerate(c)]
         if 'organ' in la: [put(m,organ(n,3*bt+.2),t,.06) for n in c]
         if 'brush' in la: [put(m,brush(q+bar%3),t+q*bt,.05 if q else .025,.15) for q in range(3)]
-        if sty=='tune' and (bar//16)%2==0 or (sty=='soft' and bar%8>=4):
-            bn=M[bar%16];q=0
-            while q<3:
-                if bn[q]=='-': q+=1;continue
-                d=1
-                while q+d<3 and bn[q+d]=='-': d+=1
-                n=int(bn[q])+tr
+        if 'sleigh' in la: [put(m,sleigh(q+bar%4),t+q*bt+h*bt/2,(.10 if q+h==0 else .05),.2) for q in range(3) for h in(0,1) if q<nb]
+        if sty=='tune' and (bar//16)%2==0 or (sty=='soft' and bar%8>=4) or sty in('wish','silent'):
+            ev=[];[ev.append([q+h/2,x]) for q,b in enumerate(M[bar%len(M)]) for h,x in enumerate(b.split(','))]
+            ev=[e for e in ev if e[1]!='-']
+            for e,(q,x) in enumerate(ev):
+                d=(ev[e+1][0] if e+1<len(ev) else 3)-q;n=int(x)+tr
                 if q<nb:
+                    if 'cel' in la: put(m,cel(n+12,d*bt),t+q*bt+hu(),.15,.1)
                     if 'whis' in la: put(m,whis(n+12,d*bt*.95),t+q*bt,.055,-.15)
                     elif 'reed' in la: put(m,reed(n,d*bt*.95),t+q*bt,.045,.2)
-                    else: put(m,inst(n+(12 if inst is pluck else 0),.9),t+q*bt+hu(),.17)
-                q+=d
+                    elif 'cel' not in la: put(m,inst(n+(12 if inst is pluck else 0),.9),t+q*bt+hu(),.17)
         bar+=1
 rms=lambda x:np.sqrt((x**2).mean());vr=rms(vo[np.abs(vo).max(1)>.02]);m*=vr/rms(m)*10**(MUS/20)
 e=np.convolve(np.abs(vo).max(1)[::480],np.ones(40)/40,'same');dk=1-.35*np.clip(np.interp(np.arange(N),np.arange(len(e))*480,e)/.12,0,1);fo=np.ones(N);fo[-int(2.5*SR):]=np.linspace(1,0,int(2.5*SR));mix+=m*(dk*fo)[:,None]
