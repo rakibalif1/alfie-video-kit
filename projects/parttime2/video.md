@@ -1,4 +1,4 @@
-# title: £27 an Hour? Highest-Paying Student Jobs UK (2026)
+# title: Highest Paying Part-Time Jobs for Students in the UK (2026)
 # ticker: £27.62 AN HOUR  ·  SAME 20 HOURS  ·  10 HIGHEST-PAID PART-TIME JOBS  ·  REAL PAY 2026
 # short: £27.62 an hour as a student?
 # chapters: Jobs that pay double | Your 20-hour limit | Jobs 10 to 6 | Jobs 5 to 3 | The two highest-paid | Viral lists checked | What you keep + your plan
@@ -27,7 +27,7 @@ ALFIE: [surprised] Double? For the same hours? Why did nobody tell me?
   > @why gag star
   > @Double act S jump
 SAM: [kind] I am telling you now, Alfie. Ten jobs, all the way up to number one. And the viral ones that can break your visa.
-  > bg bigben scr_dash phone_feed visa
+  > bg bigben scr_dash phone_feed stamp
   > @0 top s I AM TELLING YOU NOW
   > @Ten word 10 JOBS
   > @number low t UP TO NUMBER 1
@@ -92,12 +92,12 @@ ALFIE: [thinking] So I just say, turn it off and on again?
   > bg laptop
   > @0 top n IT SUPPORT, DAY ONE
   > @off word OFF AND ON
-  > @turn gag power
   > @turn act S spin
-SAM: [calm] That is how Iron Man started, Alfie. [JOKE]
+SAM: [calm] That fixes half of them. The other half were never plugged in. [JOKE]
   > bg server
-  > @0 top s IRON MAN DAY ONE
-  > @Iron gag power
+  > @0 top s HALF OF THEM: FIXED
+  > @other top r THE OTHER HALF
+  > @plugged tape NEVER PLUGGED IN
 SAM: [clear] Number seven. Nanny. You look after children in a family home. £17 an hour. The family must employ you properly, with payslips.
   > bg street school
   > @children mid n CHILDREN, IN A FAMILY HOME
@@ -109,15 +109,15 @@ SAM: [clear] Number six. Graphic designer. £17.35 an hour. Show real work, not 
   > @Show top n SHOW REAL WORK
   > @Show clear mid low
   > @Show gag tick
-ALFIE: [excited] I made a poster once! People called it the Titanic of posters.
-  > bg titanic
+ALFIE: [excited] I made a poster once! It was for my missing left shoe.
+  > bg shoesfloor
   > @0 top n ALFIE'S POSTER
-  > @Titanic word TITANIC
-  > @Titanic gag ship
-SAM: [calm] Because it sank, Alfie. [JOKE]
+  > @missing word MISSING!
+  > @shoe gag shoe
+SAM: [calm] You were wearing it. [JOKE]
   > @0 sfx pop .3
-  > @0 tape IT SANK
-  > @0 gag ship
+  > @0 top r CASE CLOSED
+  > @wearing tape HE WAS WEARING IT
 
 ## s4 mood=steady
 SAM: [excited] Now the big money. Number five. Tutor. £22.19 an hour. And one in five earns £34.63 or more. Good at maths, science or English? Start here.
@@ -130,23 +130,22 @@ SAM: [excited] Now the big money. Number five. Tutor. £22.19 an hour. And one i
   > @Good top n GOOD AT ONE OF THESE?
   > @maths list MATHS | SCIENCE | ENGLISH
 SAM: [firm] But be careful. A company or a school must employ you. Self-employed tutoring is not allowed on a Student visa.
-  > bg classroom payslip homeoffice
+  > bg classroom scr_ih_slip homeoffice
   > @0 top r BE CAREFUL
   > @company mid t EMPLOYED = OK
   > @company low n COMPANY OR SCHOOL
   > @Self-employed tape SELF-EMPLOYED = NOT ALLOWED
   > @Self-employed clear low
   > @Self-employed gag cross
-ALFIE: [excited] Could I tutor King Charles?
-  > bg palace
-  > @0 top n NEW STUDENT?
-  > @King word KING CHARLES
-  > @King gag crown
-  > @King act S wave
-SAM: [calm] He already got the job, Alfie. [JOKE]
-  > bg downing
-  > @0 tape JOB ALREADY TAKEN
-  > @0 gag crown
+ALFIE: [excited] I could teach maths! I am two hundred percent ready!
+  > bg scr_maths
+  > @0 top n NEW MATHS TUTOR
+  > @two word 200% READY
+  > @0 act S jump
+SAM: [calm] Then please start with percentages. [JOKE]
+  > bg boystudy
+  > @0 top r LESSON ONE
+  > @percentages tape PERCENTAGES
 SAM: [clear] Number four. Data analyst. £22.26 an hour. You turn messy numbers into clear charts. Learn Excel, then SQL.
   > bg scr_sheet callcentre2
   > @0 job 4 | DATA ANALYST | £22.26
@@ -173,17 +172,16 @@ SAM: [clear] So one ten-hour Sunday is about £236. Search for these words. NHS 
   > @NHS mid n NHS BANK
   > @healthcare low t HEALTHCARE ASSISTANT
   > @Bank/2 low s BANK = YOU PICK SHIFTS
-ALFIE: [excited] Night shifts! Just like Batman!
-  > bg bigben_night
-  > @0 word NIGHT SHIFTS
-  > @Batman gag bat
-  > @Batman top n LIKE BATMAN!
+ALFIE: [excited] A night shift, in a building full of beds? Perfect!
+  > bg corridor
+  > @0 word NIGHT SHIFT
+  > @beds top s SO MANY BEDS
+  > @Perfect gag star
   > @0 act S jump
-SAM: [calm] Yes. But you get paid. [JOKE]
-  > bg moon
-  > @0 top s BUT YOU
-  > @paid word GET PAID
-  > @0 gag bat
+SAM: [calm] None of them are for you. [JOKE]
+  > bg messybed
+  > @0 top n STAFF RULE 1
+  > @None tape NOT FOR YOU
 
 ## s5 mood=suspense
 SAM: [clear] Number two. University teaching. £25.97 an hour in the middle. That includes lecturers, but students get in too.
@@ -224,14 +222,15 @@ SAM: [honest] Beginners start lower. But three in four part-time developers earn
   > @build clear mid
   > @build top t HOW TO GET IN
   > @build steps2 BUILD 2 SMALL PROJECTS@build | PUT THEM ONLINE@Put | APPLY: PART-TIME + INTERN@apply
-ALFIE: [thinking] Wait. So Spider-Man is a web developer?
-  > bg web
-  > @Spider-Man top n SPIDER-MAN =
-  > @web word WEB DEVELOPER?
-  > @Wait gag web
-SAM: [calm] The original one, Alfie. [JOKE]
-  > @0 tape THE ORIGINAL ONE
-  > @0 gag web
+ALFIE: [thinking] I tried to write code once. The computer said error. 47 times.
+  > bg codescreen
+  > @0 top n ALFIE WRITES CODE
+  > @error word ERROR
+  > @47 low r 47 TIMES
+SAM: [calm] Good. Then you have finished day one. [JOKE]
+  > bg coder1
+  > @0 top t GOOD!
+  > @finished tape DAY ONE: DONE
 
 ## s6 mood=suspense
 SAM: [firm] Now, those viral job lists. Let us check them. Student ambassador, up to £25 an hour? I checked real adverts. £13.45 at Saint Andrews. £17.70 at LSE in London. A good job, but a smaller number.
@@ -277,13 +276,14 @@ SAM: [firm] And freelance video editing, up to £100 an hour? Not on a Student v
   > @Not tape NOT ON A STUDENT VISA
   > @No top n ON A STUDENT VISA
   > @No nolist NO SELF-EMPLOYED WORK@self-employed | NO SPORTS COACHING@sports | NO ENTERTAINER JOBS@entertainer | NO PERMANENT FULL-TIME JOB@permanent
-ALFIE: [worried] So, no Michael Jackson career for me?
+ALFIE: [worried] So nobody can pay me to sing?
   > bg stage
-  > @Michael top n MICHAEL JACKSON CAREER?
-  > @career gag star
-SAM: [calm] Not even the moonwalk, Alfie. [JOKE]
-  > @0 top r NOT EVEN THE MOONWALK
-  > @0 act S moonwalk
+  > @0 top n ALFIE SINGS?
+  > @sing gag star
+SAM: [calm] No. But your neighbours may pay you to stop. [JOKE]
+  > bg terrace3
+  > @0 top s THE NEIGHBOURS
+  > @stop tape PLEASE STOP
 
 ## s7 mood=warm
 SAM: [clear] And the common jobs? You know them already. Teaching assistant, £15.23. Call centre, £14.73. Care worker, £14.16. Warehouse, £13.68. Shop, £13.28. And bar work, £12.75. Good for starting. Not for staying.
@@ -308,7 +308,7 @@ SAM: [clear] From £552 a week, you keep about £465. From £255, about £251. S
   > @better top s BETTER JOB
   > @wins word STILL WINS
 SAM: [clear] Here is your plan. Number one. Open Indeed, LinkedIn and your university job site. Number two. Choose part-time, and type the exact job name. Number three. Will I be an employee, with a payslip? If they say self-employed, say no.
-  > bg jobcentre campus2 library2 passports
+  > bg jobcentre campus2 library2 signing
   > @0 top s YOUR PLAN
   > @0 act A run
   > @Open steps2 INDEED + LINKEDIN + UNI SITE@Open | TYPE THE EXACT JOB NAME@Choose | EMPLOYEE? PAYSLIP?@employee
@@ -320,12 +320,15 @@ ALFIE: [excited] So I start with a normal job, learn one skill, then double my p
   > @0 steps2 START WITH A NORMAL JOB@start | LEARN ONE SKILL@learn | DOUBLE MY PAY!@double
   > @double act S jump
   > @double money
-SAM: [warm] Exactly, Alfie. Same 20 hours. A better hour.
+SAM: [warm] Exactly, Alfie. Same 20 hours. A better hour. And both shoes. [JOKE]
   > bg bigben_clock
   > @0 top t EXACTLY!
   > @20 word 20 HOURS
   > @better low s A BETTER HOUR
   > @Exactly act A jump
+  > @both clear mid low
+  > @both top s AND BOTH SHOES
+  > @both gag shoe
 SAM: [warm] Subscribe for more UK student guides. This is general information, not legal advice. Always check GOV.UK, or ask your university.
   > bg redbus lbus oxford2 clock_wall oxhs
   > @0 word SUBSCRIBE
