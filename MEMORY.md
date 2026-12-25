@@ -474,4 +474,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Student jobs = "Pay Tower" (fully drawn building, a lift goes up one floor per job, no photos), 5:59. Universities = "The Pay League" (night stadium, giant screen, commentator Max, Alfie on the fan cam with cardboard signs, league table that fills up), 6:15. New jokes, no Shorts, whole packs sent. They replace the older versions of both videos.
 - Engines: projects/studio_kit/engine/tower.mjs and league.mjs (beats listed at the top of each file). Build the look on a draft timeline while the voice records, then swap in the real timeline.json.
 - LESSONS: text that changes with a number must use a setter (`live()` in league_run.js), not onUpdate, or it can be wrong when the renderer jumps. Never rebuild pages while the same scene is rendering. Run photo_repeat.py again just before the final render: the other chat may have used the same stock photos meanwhile.
-- OPEN QUESTION to the owner: football rankings on a second channel or this one. Research: projects/topics/football_and_platforms_2026-12-25.md (tiny channels get 87,000 to 600,000 views; no match clips or badges). Facebook and Instagram: not worth it for money yet.
+- Football rankings go on a SECOND channel (see FOOTBALL CHANNEL below). Research: projects/topics/football_and_platforms_2026-12-25.md (tiny channels get 87,000 to 600,000 views; no match clips or badges). Facebook and Instagram: not worth it for money yet.
+
+## FOOTBALL CHANNEL (owner decision, Dec 25 2026): a second channel, made in its own chat
+- English football history and rankings, under the same Google account, same repo, same quality rules. Start prompt: projects/football/NEW_CHAT_PROMPT.md. All football work lives in projects/football/. That chat may commit and push to kit-v1.
+- The rules "only UK newcomers + student life", "Sam + Alfie" and the GOV.UK badge are for the first channel (@desithinkersuk) only. Football shows get their own looks, narrators and music.
+- No match clips, TV footage, commentary audio, club badges, league logos or press photos of players. No jokes about football disasters.
