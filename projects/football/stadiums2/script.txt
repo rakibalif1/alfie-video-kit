@@ -45,12 +45,12 @@ s9|K|warm|The fans never accepted it. They marched, and they asked for a law, an
 s9|K|tell|But they still had to pay for the land. So the fans paid for it, one square metre at a time. In twenty nineteen, the supermarket was gone. In May twenty twenty-six, the last piece came back.
 s9|K|careful|There is no new stadium there yet. In December, the club asked the city if it may build one. I hope that soon, this part of the film will be wrong.
 s10|K|tell|And number one is a street in Montevideo, in Uruguay. Nobody passing by would stop here. But this is where it all began.
-s10|K|tense|The thirteenth of July, nineteen thirty. A small ground called Pocitos. France against Mexico. After nineteen minutes, Lucien Laurent hits the ball. || The thirteenth of July, nineteen thirty. A small ground called Posseetos. France against Mexico. After nineteen minutes, Loo-see-en Loh-ron hits the ball.
+s10|K|tense|The thirteenth of July, nineteen thirty. A small ground called Pocitos. France against Mexico. In the nineteenth minute, Lucien Laurent hits the ball. || The thirteenth of July, nineteen thirty. A small ground called Posseetos. France against Mexico. In the nineteenth minute, Lucien Lorahn hits the ball.
 s10|K|warm|It is the first goal in the history of the World Cup.
 s10|K|quiet|And then, the world lost it. The city grew, houses and streets covered the ground, and after seventy years, nobody could say exactly where it had happened.
 s10|K|tell|So an architect called Hector Benech went looking. He collected old plans, and old photographs taken from the air, and he laid them over the new streets. It took him four years. || So an architect called Hector Beh-neck went looking. He collected old plans, and old photographs taken from the air, and he laid them over the new streets. It took him four years.
 s10|K|warm|And then he could walk down an ordinary street, stop, and say: here. It was here.
-s10|K|tell|There is a work of art at the place now. It is called, where the spiders sleep. That is what they call the top corner of the goal, the place where no goalkeeper can reach.
+s10|K|tell|There are two works of art here now. One marks the middle of the pitch, and it is called, nil nil, and the ball in the centre. The other one marks the goal. It is called, where the spiders sleep. That is what they call the top corner, the place where no goalkeeper can reach.
 s11|K|warm|You can take away the stands, and you can take away the grass. But somebody always remembers where the goal was.
 s11|K|curious|So what stands on the old ground in your town? Tell me in the comments, and tell me what you want to see next.
 s11|K|warm|Subscribe to Clubopedia. And share this with a friend who still misses the old place. || Subscribe to Club-oh-pedia. And share this with a friend who still misses the old place.

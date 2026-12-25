@@ -17,7 +17,7 @@ scene('s0.2-.1',t=>{const k=K(t,'s0.2',5),T=at('s0.2:chalk-.25');pic('estate',[.
 // ten places
 scene('s0.3-.12',t=>{const k=K(t,'s0.3',3);pic('estate',[.45,.57,1.25+.1*k],{d:.42});const p=pr(t,'s0.3:ten-.1',.5);text('10',960,640,560,{p,c:YE});text('lost stadiums',960,850,190,{p:pr(t,'s0.3:places-.1',.7)})});
 const TAG=(n,v,s,r,g)=>scene(r,(t,u)=>{pic(n,[v[0],v[1],v[2]+.05*u],{},g);text(s,960,980,150,{p:cl(u/.45),rot:-.015})});
-TAG('goldnow',[.55,.62,1.25],'a car park','s0.3:car-.35');TAG('vetchnow',[.35,.5,1.9],'a vegetable garden','s0.3:vegetable-.35');TAG('trolleys',[.5,.5,1.05],'a supermarket','s0.3:supermarket-.35');
+TAG('goldnow',[.55,.62,1.25],'a car park','s0.3:car-.35');scene('s0.3:vegetable-.35',(t,u)=>{pic('vetchnow',[.5,.5,1.05+.05*u]);let i=0;for(const z of[9.5,7.2,5.6])for(let x=-9;x<=9;x+=1.7)bedG(x*z/6,z,1,i++,t);text('a vegetable garden',960,300,170,{p:cl(u/.45),rot:-.015})});TAG('trolleys',[.5,.5,1.05],'a supermarket','s0.3:supermarket-.35');
 scene('s0.3:walk-1',(t,u)=>{pic('estate',[.36,.72,1.5]);for(let i=0;i<9;i++){const p=cl(u*2.1-i*.42);if(p>0){const x=250+i*175,y=860-i*22+(i%2?52:-30),z=1.25;const f=(a,b)=>[x+a*z,y+b*z];fill([f(-40,-14),f(10,-20),f(42,-12),f(46,4),f(14,14),f(-38,12)],WH,{a:.85*p});fill([f(-78,-12),f(-52,-15),f(-52,12),f(-78,10)],WH,{a:.85*p})}}if(t>at('s0.3:come-.3'))text('come with me',960,480,170,{p:pr(t,'s0.3:come-.2',.8),c:YE})});
 // ---------- s1 Highbury
 GM.highnow={h:.5,f:1.0,k:1.6};GM.highlast={h:.36,f:1.4,k:1.7};
