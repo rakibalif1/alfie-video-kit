@@ -56,7 +56,7 @@ REX: [clear] Meet the players. Player one, cash. She pays £20,000 today. No int
   > @car clear mid low
   > @car mid t IT IS HER CAR
 REX: [clear] The other four pay £2,000 today. Player two borrows the rest from a bank. £554 a month, for three years. And the car is his, from day one.
-  > bg eurolock
+  > bg coinbars
   > @two bg roundtable
   > @£554 bg calc16
   > @car bg carfob
@@ -266,7 +266,7 @@ LINA: [alarmed] A bill? But I was the genius!
   > bg undercover
   > @0 top r A BILL?!
 PETE: [calm] Can I still have the autograph? On my bill? [JOKE]
-  > @bill bg card8
+  > @bill bg jb_spread
   > bg typew26
   > @0 low s SIGN HERE, GENIUS
 REX: [firm] So remember this board. If you are not sure you will stay, the cheap monthly price can be the expensive one.
@@ -428,6 +428,8 @@ REX: [warm] Subscribe for more UK newcomer guides. This is general information, 
   > @This bg streetsun
   > @examples bg tubetrain
   > @Always bg portsun
+  > @contract bg gherkinst
+  > @check bg kcl2
   > @0 word SUBSCRIBE
   > @This clear mid
   > @This top n GENERAL INFORMATION
