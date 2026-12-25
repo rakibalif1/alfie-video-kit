@@ -28,16 +28,20 @@ def tok(t):
 def parse(path):
     """-> dict(meta, scenes=[{id,mood,lines:[{who,emotion,text,say,toks,joke,beats}]}])"""
     meta={};sc=[]
+    cast={'SAM':'A','ALFIE':'S'}  # '# cast: BEN=A bm_george | MAYA=S af_heart' = other people and voices
     for ln in open(path,encoding='utf8'):
         ln=ln.rstrip()
         m=re.match(r'# (\w+): (.+)',ln)
-        if m: meta[m[1]]=m[2]; continue
+        if m:
+            meta[m[1]]=m[2]
+            if m[1]=='cast': cast={x.split('=')[0].strip():x.split('=')[1].split()[0] for x in m[2].split('|')}
+            continue
         m=re.match(r'## (\w+)(.*)',ln)
         if m: sc.append(dict(id=m[1],lines=[],**dict(re.findall(r'(\w+)=(\S+)',m[2])))); continue
-        m=re.match(r'(SAM|ALFIE): \[([\w-]+)\] (.+)',ln)
+        m=re.match(r'('+'|'.join(cast)+r'): \[([\w-]+)\] (.+)',ln)
         if m:
             t=m[3]; j='[JOKE]' in t; t=t.replace('[JOKE]','').strip(); k=t.split()
-            sc[-1]['lines'].append(dict(who={'SAM':'A','ALFIE':'S'}[m[1]],emotion=m[2],text=t,toks=k,say=re.sub(r'(^|[.?!] )([a-z])',lambda m:m[1]+m[2].upper(),' '.join(map(tok,k))),joke=j,beats=[])); continue
+            sc[-1]['lines'].append(dict(who=cast[m[1]],emotion=m[2],text=t,toks=k,say=re.sub(r'(^|[.?!] )([a-z])',lambda m:m[1]+m[2].upper(),' '.join(map(tok,k))),joke=j,beats=[])); continue
         m=re.match(r'\s*> (.+)',ln)
         if m: sc[-1]['lines'][-1]['beats'].append(m[1])
     return dict(meta=meta,scenes=sc)

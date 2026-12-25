@@ -70,13 +70,13 @@ X.ev.forEach(o=>{if(o.k==='card'){const {q,t,e,r}=o;
 // ---- puppets: talk, faces, automatic gestures around the scripted ones
 const F={excited:'H',warm:'H',kind:'H',proud:'H',surprised:'S',alarmed:'S',worried:'S',curious:'C',thinking:'T',sceptical:'C',firm:'C',honest:'N',clear:'N',calm:'N'};
 // wide video: both characters step aside while a drawn screen is up, so nobody stands on the text
-if(X.PW>X.PH&&X.scr){const R=[];X.bg.forEach((t,i)=>{if(!X.scr[i])return;const e=X.bg[i+1]||D,l=R[R.length-1];l&&t-l[1]<1.5?l[1]=e:R.push([t,e])});R.forEach(([t,e])=>{const d=t<.03?0:.3;[['#pS',-80],['#pA',90]].forEach(([p,m])=>{d?tl.to(p,{marginLeft:m,duration:d,ease:'power2.out'},t-.1):tl.set(p,{marginLeft:m},0);if(e<D-.4)tl.to(p,{marginLeft:0,duration:.3,ease:'power2.inOut'},e)})})}
-idle('#pS',0,0,D);idle('#pA',1,0,D);flap('#pA','A',0,D);flap('#pS','S',0,D);
-const busy={'#pA':[],'#pS':[]},LEN={walk:1.2,run:1,moonwalk:2,wave:1.2,point:1.2,jump:1,bounce:1,nod:.6,shrug:1.1,spin:.8};
+if(X.PW>X.PH&&X.scr&&!X.look){const R=[];X.bg.forEach((t,i)=>{if(!X.scr[i])return;const e=X.bg[i+1]||D,l=R[R.length-1];l&&t-l[1]<1.5?l[1]=e:R.push([t,e])});R.forEach(([t,e])=>{const d=t<.03?0:.3;[['#pS',-80],['#pA',90]].forEach(([p,m])=>{d?tl.to(p,{marginLeft:m,duration:d,ease:'power2.out'},t-.1):tl.set(p,{marginLeft:m},0);if(e<D-.4)tl.to(p,{marginLeft:0,duration:.3,ease:'power2.inOut'},e)})})}
+const PP=X.people||['A','S'];PP.forEach((c,i)=>{idle('#p'+c,c==='A'?1:c==='S'?0:.3+i*.23,0,D);flap('#p'+c,c,0,D)});
+const busy=Object.fromEntries(PP.map(c=>['#p'+c,[]])),LEN={walk:1.2,run:1,moonwalk:2,wave:1.2,point:1.2,jump:1,bounce:1,nod:.6,shrug:1.1,spin:.8};
 const ACT={wave:(p,t)=>wave(p,t),point:(p,t)=>point(p,t,p==='#pA'?'.arR':'.arR',.9),jump:(p,t)=>jump(p,t,80),bounce:(p,t)=>bounce(p,t,3),nod:(p,t)=>nod(p,t,2),shrug,spin,run:(p,t)=>walkIn(p,p==='#pA'?360:-360,0,t,t+.9,1),walk:(p,t)=>walkIn(p,p==='#pA'?360:-360,0,t,t+1.2,0),moonwalk:(p,t)=>{moonwalk(p,0,X.PW>800?250:120,t,t+1.6);tl.to(p,{x:0,duration:.3},t+1.7)}};
 X.ev.filter(o=>o.k==='act').forEach(o=>{busy[o.p].push([o.t,o.t+(LEN[o.w]||1)]);ACT[o.w](o.p,o.t)});
 const free=(p,t,d)=>!busy[p].some(([a,b])=>t<b+.1&&t+d>a-.1),go=(p,w,t)=>{if(t+LEN[w]<D&&free(p,t,LEN[w])){busy[p].push([t,t+LEN[w]]);ACT[w](p,t)}};
-X.lines.forEach((l,i)=>{const s=l.who==='A'?'#pA':'#pS',o=s==='#pA'?'#pS':'#pA';face(s,F[l.em]||'N',Math.max(0,l.a-.05));face(o,l.em==='firm'?'S':i%3===1?'C':'N',Math.max(0,l.a));
+X.lines.forEach((l,i)=>{const s='#p'+l.who,o=s==='#pA'?'#pS':'#pA';face(s,F[l.em]||'N',Math.max(0,l.a-.05));face(o,l.em==='firm'?'S':i%3===1?'C':'N',Math.max(0,l.a));
   const g=['point','nod','wave','shrug','nod'];for(let t=l.a+.25,k=i;t<l.b-.8;t+=2.1,k++){go(s,s==='#pS'&&k%2===0?'bounce':g[k%5],t);if(k%2)go(o,'nod',t+.9)}
   if(l.b-l.a>4)face(o,l.em==='firm'?'T':/excited|warm|proud|relieved|hopeful/.test(l.em)?'H':'C',l.a+(l.b-l.a)*.6);if(l.joke){face(s,'H',l.b);face(o,'H',l.b-.1);go(o,'bounce',l.b);go(s,'nod',l.b+.15)}});
 X.ev.filter(o=>o.k==='face').forEach(o=>face(o.p,o.f,o.t+.02));

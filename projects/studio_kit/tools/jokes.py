@@ -5,7 +5,7 @@ import re,sys,glob,os
 R=os.path.dirname(os.path.abspath(__file__))+'/../..'
 RETIRED='Michael Jackson|moonwalk|Batman|Superman|Spider-?Man|King Charles|Titanic|Iron Man|Nolan|Hulk|James Bond|Harry Potter'
 NAMES=RETIRED+'|Cinderella|Elon Musk|Usain Bolt|Game of Thrones|Mandela|Sherlock|Shakira|Beyonce|Einstein|Messi|Ronaldo|Avengers|Marvel|Thor|Dracula|Santa'
-def L(f): return [(m[1],re.sub(r'^\[[\w-]+\] ','',m[2])) for m in re.finditer(r'^(SAM|ALFIE): (.+)$',open(f,encoding='utf8').read(),re.M)]
+def L(f): return [(m[1],re.sub(r'^\[[\w-]+\] ','',m[2])) for m in re.finditer(r'^([A-Z]{2,}): (.+)$',open(f,encoding='utf8').read(),re.M)]
 def J(f):
     l=L(f); return [(l[i-1][1] if i else '',t) for i,(w,t) in enumerate(l) if '[JOKE]' in t]
 if sys.argv[1]=='all':
@@ -19,6 +19,6 @@ for n in sorted(set(x.lower() for x in re.findall(NAMES,t,re.I))):
 if len(set(re.findall(NAMES,t,re.I)))>1: bad+=1;print('FAIL more than one celebrity in one video')
 for a in ('moonwalk','gag bat','gag web','gag crown','gag ship','gag power'):
     if a in t: bad+=1;print('FAIL old visual gag:',a)
-j=J(f);x=[b for a,b in j if re.search(r', Alfie\.',b)]
+j=J(f);x=[b for a,b in j if re.search(r', [A-Z][a-z]+\.',b)]
 if len(x)>1: bad+=1;print('FAIL "..., Alfie." punchline used',len(x),'times')
 print(len(j),'jokes','OK' if not bad else 'NEEDS WORK');sys.exit(bad>0)
