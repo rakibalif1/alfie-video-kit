@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Bowlby;src:url(fonts/bowlby.ttf)}@font-face{font-family:Figtree;src:url(fonts/figtree.ttf);font-weight:300 900}
+*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#f3ead8;position:relative;font-family:Figtree;color:#1d2a52}canvas#c{position:absolute;inset:0;width:1920px;height:1080px}
+#cap{position:absolute;left:0;right:0;bottom:44px;text-align:center;font:800 52px/1.1 Figtree;color:#fffaf0;-webkit-text-stroke:13px #1d2a52;paint-order:stroke fill;z-index:9}#cap.g{color:#ffd45e}
+#tab{position:absolute;left:56px;top:46px;display:flex;align-items:stretch;z-index:6;filter:drop-shadow(8px 8px 0 rgba(29,42,82,.35))}#rk{background:#ee4b3a;color:#fffaf0;font:64px/104px Bowlby;padding:0 30px}#nb{background:#fffaf0;padding:12px 34px 0 26px}#nm{font:900 44px/46px Figtree;white-space:nowrap}#yr{font:700 30px/34px Figtree;color:#ee4b3a;white-space:nowrap}
+.slip{position:absolute;left:50%;background:#1d2a52;color:#fffaf0;font:78px/1.05 Bowlby;text-align:center;padding:24px 50px 26px;box-shadow:12px 12px 0 #ee4b3a;white-space:nowrap;z-index:7}.slip small{display:block;font:800 38px/1.2 Figtree;color:#ffd45e;padding-top:8px}.slip.top{top:176px}.slip.low{top:720px}.slip.y{background:#ffd45e;color:#1d2a52}.slip.y small{color:#1d2a52}
+.ph{position:absolute;background:#fffaf0;padding:22px 22px 78px;box-shadow:16px 16px 0 rgba(29,42,82,.85);z-index:4}.ph .w{position:relative;overflow:hidden;width:100%;height:100%}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ph b{position:absolute;left:26px;bottom:18px;font:800 36px/44px Figtree;color:#1d2a52;white-space:nowrap}.ph i{position:absolute;right:26px;bottom:16px;font:44px/48px Bowlby;color:#ee4b3a}
+#wipe{position:absolute;inset:0;z-index:8;pointer-events:none}.brand{display:flex;align-items:center;gap:34px;text-align:left}.brand small{color:#ffd45e}.mk{height:230px;width:230px}
+</style><canvas id=c width=1920 height=1080></canvas><div id=ph></div><div id=tab><div id=rk></div><div id=nb><div id=nm></div><div id=yr></div></div></div><div id=ov></div><canvas id=wipe width=1920 height=1080></canvas><div id=cap></div>
+<script src=three.iife.js></script><script src=time.js></script><script src=logo.js></script><script>
+(async()=>{await Promise.all(['40px Bowlby','800 40px Figtree','900 40px Figtree'].map(f=>document.fonts.load(f)));for(const f of['riso.js','props.js','spec.js','film.js'])await new Promise((r,j)=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=j;document.body.append(s)})})();
+window.seek=async t=>{const me=window.seek;while(window.seek===me)await new Promise(r=>setTimeout(r,30));return window.seek(t)};
+</script>
