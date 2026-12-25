@@ -70,3 +70,6 @@ Put two lines at the top of video.md. The whole kit (cards, photos, jokes, check
 - `# look: tower` = Pay Tower, drawn building with a lift: `node engine/tower.mjs VIDEO_DIR`. Fits any ranking of jobs, prices or levels.
 - `# look: league` = Pay League, night stadium broadcast: `node engine/league.mjs VIDEO_DIR`. Fits any top 10. Sounds `cheer` and `whistle` come from tools/crowd_sounds.py.
 - Beats are listed at the top of each engine file. Each look belongs to one show: do not use it for every video.
+
+## Pictures from many archives (Dec 25 2026)
+`open_pics.py find DIR "key=words" ...` searches nine free archives at the same time and makes a numbered sheet; `open_pics.py keep DIR key#n=newname` downloads the big file with licence, author and page. `SRC=eu,ia,wel` uses only some. Look at every picture and open its page before using it.
