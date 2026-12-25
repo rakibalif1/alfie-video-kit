@@ -64,3 +64,8 @@ Put two lines at the top of video.md. The whole kit (cards, photos, jokes, check
 - New look = one file `engine/looks/NAME.mjs` (exports files, word, page); build people with `person()` from people.mjs.
 - Before the voice exists: `tools/fake_timeline.py VIDEO.md OUT`, then `node engine/scene.mjs OUT` and `./sheets.sh OUT` show every page with guessed timing. `tools/static_words.py OUT` lists the words where a new photo is needed.
 - `tools/photo_repeat.py` also catches the same picture saved under two names.
+
+## Two more looks (Dec 25 2026)
+- `# look: tower` = Pay Tower, drawn building with a lift: `node engine/tower.mjs VIDEO_DIR`. Fits any ranking of jobs, prices or levels.
+- `# look: league` = Pay League, night stadium broadcast: `node engine/league.mjs VIDEO_DIR`. Fits any top 10. Sounds `cheer` and `whistle` come from tools/crowd_sounds.py.
+- Beats are listed at the top of each engine file. Each look belongs to one show: do not use it for every video.
