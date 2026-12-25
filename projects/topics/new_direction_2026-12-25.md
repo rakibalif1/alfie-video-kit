@@ -60,3 +60,5 @@ Each show keeps its own look, narrator, music and thumbnail style. Never two vid
 ## Looks in use on the football channel Clubopedia (do not reuse on @desithinkersuk)
 - **Pop-up book** (projects/football/clubage/engine): paper sets that stand up from a real book, bookworm Keeper and a referee. Used for the twenty clubs and the Christmas film (Christmas mode).
 - **Lost Property Office** (projects/football/lostclubs/engine): clay stop motion at twelve pictures a second, octopus clerk Olive and goalkeeper Leo, shelf of objects, cork board for real photos.
+- Clubopedia, the 22 original clubs: sixteen-bit pixel video game on canvas, arcade machine + player, chip music (projects/football/original22).
+- Clubopedia, lost stadiums: printed-paper (riso) world seen from above at an angle, halftone dots, white pitch lines painted over houses and shops, a line-marking machine + a pigeon (projects/football/stadiums).
