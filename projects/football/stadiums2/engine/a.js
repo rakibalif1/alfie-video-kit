@@ -1,5 +1,5 @@
 // ---------- s0 the street  (left side of the sample, new words)
-use('estate','goldnow','vetchnow','trolleys','highnow','highlast','turf','seedling_soil','dellnow','dellin','deln2','deln3','deln1','roker','leitch','dellout');
+use('estate','goldnow','vetchnow','trolleys','highnow','highlast','turf','seedling_soil','dellnow','dellin','deln2','deln3','deln1','roker','leitch');
 GM.estate={h:.545,f:.94,k:1.6};
 const bin=(x,y,k,hop,s)=>{const j=Math.abs(Math.sin(hop*7+s))*14*(hop>0?1:0),R=(a,b)=>[x+a*k,y-b*k-j];shade([R(0,.1),R(0,1)],k*.7,.4);fill([R(-.3,0),R(.3,0),R(.36,.95),R(-.36,.95)],s?'#6fae62':'#5d6470',{a:.92});line([R(-.3,0),R(.3,0),R(.36,.95),R(-.36,.95)],{close:1,w:6,s});line([R(-.42,1.0),R(.42,1.0),R(.3,1.14),R(-.34,1.12)],{close:1,w:6,s:s+3});for(const q of[-.2,.2])line(circ(...R(q,.0),k*.09),{w:6,s:s+q});fill(circ(...R(-.12,.6),k*.05),'#1b1f27');fill(circ(...R(.12,.6),k*.05),'#1b1f27');line(circ(...R(0,.44),k*.12,k*.06,8,.2,2.94),{w:5,j:1})};
 const GX=3.35; // the pitch of the sample: goal line on the right of the street
