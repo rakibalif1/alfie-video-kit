@@ -89,7 +89,7 @@ def synth(ph, who, exag, cfg, seed):
     global M
     import torch
     if M is None:
-        torch.set_num_threads(os.cpu_count() or 4)
+        torch.set_num_threads(int(os.environ.get("TTS_THREADS", 0)) or os.cpu_count() or 4)
         from chatterbox.tts import ChatterboxTTS
         M = ChatterboxTTS.from_pretrained(device="cpu")
     if "" not in CONDS: CONDS[""] = M.conds           # built-in default voice

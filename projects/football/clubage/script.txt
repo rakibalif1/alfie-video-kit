@@ -1,0 +1,110 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). [JOKE] = laugh after it. K = Keeper of the book, R = Referee
+s0|K|story|A dog bites a man on the leg. The story goes that without that bite, there is no Chelsea.
+s0|K|curious|Fifteen men who hit a ball with sticks walk into a pub. They walk out as a football club. Today, that club is in the Premier League.
+s0|K|serious|And one club says it is forty-four years older than the football authorities will admit.
+s0|K|clear|These are all twenty Premier League clubs, this season, from the youngest to the oldest.
+s0|K|curious|And we are keeping score. Because most of them began in one of two places. A pub. Or a church.
+s0|R|firm|Pubs against churches. Nil nil. And I am neutral. I sing in both. Badly. [JOKE]
+s1|K|clear|One rule. We use the date that is generally accepted. When historians disagree, the referee stops the game, and we tell you.
+s1|K|story|So. Number twenty. The baby of the league. Leeds United.
+s1|K|clear|Nineteen nineteen. The city already had a club, called Leeds City. It was accused of secretly paying players during the First World War. And it refused to hand over its papers.
+s1|K|serious|So eight games into the season, the league threw it out.
+s1|K|story|On the seventeenth of October, in a hotel, the players were sold to other clubs. One by one. Like furniture.
+s1|K|warm|That same evening, more than a thousand fans walked into a chapel. And they started again. That was Leeds United.
+s1|K|quiet|One day. One club sold. One club born.
+s1|R|firm|Chapel! The churches score first. One nil.
+s2|K|clear|Number nineteen. Crystal Palace. Nineteen oh five.||Number nineteen. Crystal Palace. Nineteen-oh-five.
+s2|K|story|The name is not a joke. There really was a palace made of glass. It was one of the wonders of Victorian London, and the club was born in its park.
+s2|K|curious|But the club does not say nineteen oh five. The club says eighteen sixty-one.||But the club does not say nineteen-oh-five. The club says eighteen sixty-one.
+s2|R|surprised|Excuse me? That would make them the oldest club on this list!
+s2|K|careful|Yes. So I am putting a bookmark in this page. We will need it at the very end.
+s3|K|curious|Number eighteen. Chelsea. Also nineteen oh five, but six months earlier. And Chelsea began backwards.||Number eighteen. Chelsea. Also nineteen-oh-five, but six months earlier. And Chelsea began backwards.
+s3|K|clear|Most clubs have a team, and need a stadium. A man called Gus Mears had a stadium, and no team. He offered it to Fulham. Fulham said no.||Most clubs have a team, and need a stadium. A man called Gus Meers had a stadium, and no team. He offered it to Fulham. Fulham said no.
+s3|K|story|Mears was ready to give up and sell the land. His friend Fred Parker was trying to stop him, when Mears's dog bit Parker on the leg.||Meers was ready to give up and sell the land. His friend Fred Parker was trying to stop him, when the dog bit Parker on the leg.
+s3|K|warm|There was blood. And Mears just said, Scotch terrier. Always bites before he speaks.||There was blood. And Meers just said, Scotch terrier. Always bites before he speaks.
+s3|K|story|Parker laughed. And Mears decided that a man who laughs at that is a man you can trust. Chelsea was founded in a pub across the road.||Parker laughed. And Meers decided that a man who laughs at that is a man you can trust. Chelsea was founded in a pub across the road.
+s3|R|firm|Pub! One all. And a yellow card for the dog. Late tackle. [JOKE]
+s4|K|clear|Number seventeen. Hull City. Nineteen oh four.||Number seventeen. Hull City. Nineteen-oh-four.
+s4|K|story|Hull was a rugby city. It had two big rugby clubs, and football had tried and failed there before. This time, six thousand people came to watch one of the first games. Football stayed.
+s4|K|clear|Number sixteen. Brighton and Hove Albion. Nineteen oh one. Founded in a pub called the Seven Stars.||Number sixteen. Brighton and Hove Albion. Nineteen-oh-one. Founded in a pub called the Seven Stars.
+s4|K|curious|Their first name was Brighton and Hove United. It did not last for a single match. Another local club complained, and United became Albion before anybody kicked a ball.
+s4|R|firm|Pub! Two one.
+s5|K|honest|Number fifteen. Bournemouth. Eighteen ninety-nine. And nobody knows the day. We only know it was autumn.
+s5|K|clear|It was built from what was left of an older team, from the Saint John's Institute.
+s5|R|careful|It is named after a saint. I am giving it to the churches. Two all.
+s6|K|story|Number fourteen. Newcastle United. Eighteen ninety-two.
+s6|K|clear|Newcastle had two rival clubs, East End and West End. You often hear that they joined together, and that is why they are called United.
+s6|R|firm|Stop the game! Date check.
+s6|K|honest|The club's own historian says that is wrong. West End ran out of money and closed. East End moved into their ground. Then they looked for a name that both sides of the city could love.
+s7|K|curious|Number thirteen. Liverpool. The same year. And this story starts with the rent.
+s7|K|story|Anfield already had a team. Its name was Everton.
+s7|K|clear|The landlord, John Houlding, wanted more money. So Everton packed up and left. And now he had an empty stadium.||The landlord, John Holding, wanted more money. So Everton packed up and left. And now he had an empty stadium.
+s7|K|curious|So he made his own team. And first, he tried to call it Everton too. The authorities said no. So he called it Liverpool.
+s7|R|curious|Houlding made his money from beer. Can I give that to the pubs?||Holding made his money from beer. Can I give that to the pubs?
+s7|K|firm|Beer is not a building.
+s7|R|quiet|It could be. If you stack it. [JOKE]
+s8|K|clear|Number twelve. Brentford. Eighteen eighty-nine.
+s8|K|story|A rowing club wanted a sport for the winter. Football, or rugby? They voted, in a pub next to the river. Football won. Eight votes to five.
+s8|K|curious|So if two people had changed their minds, Brentford would be a rugby club today.
+s8|R|firm|Pub! Three two.
+s9|K|story|Number eleven. Arsenal. Eighteen eighty-six.
+s9|K|clear|An arsenal is a place where weapons are made. And that is where these men worked, in a giant factory in Woolwich, by the river Thames.||An arsenal is a place where weapons are made. And that is where these men worked, in a giant factory in Woolich, by the river Thames.
+s9|K|story|They won their first match, six nil. Then, the club says, they met in a pub called the Royal Oak, to choose a proper name. On Christmas Day.
+s9|R|sceptical|A meeting. On Christmas Day. That is not football. That is hiding from the washing-up. [JOKE]
+s9|R|firm|Pub. Four two.
+s10|K|curious|Number ten. Coventry City. Eighteen eighty-three. But they started with a different name. Singers.
+s10|K|clear|Not people who sing. Singer was a bicycle factory. A worker called Willie Stanley met seven friends in a pub, and they started a team.
+s10|R|firm|Pub! Five two! Churches, you need a miracle!
+s10|K|warm|Careful what you say to a church. [JOKE]
+s11|K|story|Number nine. Tottenham Hotspur. Eighteen eighty-two. And look who is in charge. Schoolboys.
+s11|K|warm|They played cricket in the summer, and they did not want to say goodbye until spring. The story says they held their meetings at night, under a street lamp.
+s11|K|curious|And they had the best name of all. A real knight, Sir Henry Percy, was so quick to attack that everybody called him Hotspur. The boys named their club after him. He had been dead for almost five hundred years.
+s11|R|thinking|A street lamp. No walls. No roof. No door. I can only give that a corner kick. [JOKE]
+s12|K|serious|Number eight. Manchester City. Eighteen eighty.
+s12|K|clear|West Gorton was a poor, smoky place, next to Manchester. Not enough work, too much drinking, and gangs of boys who fought in the streets.
+s12|K|warm|People from Saint Mark's church wanted to give those boys something better to do. That little church team became Manchester City.
+s12|K|clear|In their first known match, they lost two one.
+s12|R|firm|Church! Five three.
+s13|K|curious|Number seven. Sunderland. Eighteen seventy-nine. Started by a teacher, James Allan. And at first, only teachers could play.
+s13|R|curious|So if you made a foul, you had to write it one hundred times. I must not kick John. [JOKE]
+s13|R|firm|But stop. Date check.
+s13|K|honest|The club says eighteen seventy-nine. But newspapers from that time point to eighteen eighty. If that is right, Sunderland and Manchester City are almost twins.
+s14|K|clear|Number six. Fulham. Also eighteen seventy-nine. The young people of Saint Andrew's church.
+s14|K|honest|This date is cloudy too. A local historian found that the first real proof is from eighteen eighty-three. And it is about cricket.
+s14|K|warm|In that match, the whole Fulham team scored zero. All of them. So football was probably a good idea. [JOKE]
+s14|R|firm|Church! Five four.
+s15|K|clear|Now, three clubs from the same year. Eighteen seventy-eight. Nobody can prove the exact order, so this is our best reading.
+s15|K|story|Number five. Ipswich Town. Started in the Town Hall, with a member of parliament as president.
+s15|K|surprised|For fifty-eight years, they did not pay a single player. Then they became professional. And in their very first season in the top division, they became champions of England.
+s16|K|story|Number four. Everton. A Methodist chapel called Saint Domingo's had a cricket team, and needed a sport for the winter.
+s16|K|clear|Then people from outside the chapel wanted to play too. So they took the name of the area. Everton.
+s16|R|excited|Church! Five all! I take it back! Miracles are allowed!
+s17|K|story|Number three. Manchester United. They began as railway workers, in Newton Heath. Their shirts were green and gold.
+s17|K|clear|In the first match we know about, they lost six nil. To Bolton's second team.
+s17|K|serious|By nineteen oh one, the club was drowning in debt. So they held a big sale to raise money, with a very popular helper. A Saint Bernard dog called Major, with a money box on his neck.||By nineteen-oh-one, the club was drowning in debt. So they held a big sale to raise money, with a very popular helper. A Saint Bernard dog called Major, with a money box on his neck.
+s17|K|story|Major got lost. And he led the club to a rich man called John Henry Davies. There are different versions of how. But Davies paid the debts, and the club got a new name.
+s17|K|curious|One idea was Manchester Central. They said no. It sounded like a railway station.
+s17|R|warm|Two dogs. One bites a man, and we get Chelsea. One gets lost, and we get Manchester United. And I still can't get mine to sit. [JOKE]
+s18|K|story|Number two. Aston Villa. Eighteen seventy-four. Four young men from a chapel cricket team, with nothing to do all winter.
+s18|K|warm|They stood and talked about it at night, the legend says, under a street lamp.
+s18|R|surprised|Another street lamp! Why did nobody go home?
+s18|K|clear|Their first match was against a rugby team. So they made a deal. The first half was rugby. The second half was football. Villa won, one nil.
+s18|R|excited|Church! Six five! After all that, the churches are in front!
+s19|K|quiet|One page left.
+s19|K|story|Number one. The oldest club in the Premier League. Nottingham Forest. Eighteen sixty-five.
+s19|K|clear|There were no telephones. There were no penalties. The goal did not even have a crossbar.
+s19|K|story|These men played shinty. It is an old game with curved sticks, a little like hockey. One of them, a man called Scrimshaw, said, let's try football.
+s19|K|warm|The same night, they agreed to buy twelve red caps. The red was named after Garibaldi, an Italian hero whose soldiers wore red shirts. More than a hundred and sixty years later, Forest still play in red.
+s19|K|curious|And the place where they met was called the Clinton Arms.
+s19|R|excited|Wait. Is that a pub? That is a pub! Six all! In the last minute!
+s20|K|careful|But we still have a bookmark. Crystal Palace, and eighteen sixty-one.
+s20|K|clear|There really was a Crystal Palace team in eighteen sixty-one. They helped to start the Football Association. They reached the semi-finals of the first ever F.A. Cup.||There really was a Crystal Palace team in eighteen sixty-one. They helped to start the Football Association. They reached the semi-finals of the first ever F A Cup.
+s20|K|serious|And then, around eighteen seventy-six, they disappear.
+s20|K|honest|The club says the same company was behind both teams, so it is one long story. The Football Association asked historians. The answer was that there is no clear and continuous link.
+s20|K|quiet|If Palace are right, they are number one, and they jump over eighteen clubs. If not, it is a new club with a beautiful old name. Tell us what you think.
+s21|K|honest|And Forest are the oldest in this league, not in the world. That is Sheffield F.C., from eighteen fifty-seven. They still play today, far away from the big stadiums.||And Forest are the oldest in this league, not in the world. That is Sheffield F C, from eighteen fifty-seven. They still play today, far away from the big stadiums.
+s21|K|warm|So pubs and churches finish level. But there was a secret winner. Cricket. Villa, Everton, Tottenham and Newcastle all grew out of cricket teams, with nothing to do in the cold.
+s21|K|story|So one of the biggest leagues in the world began, in part, because some people were bored in winter.
+s21|K|curious|If you like the stories behind the clubs, subscribe to Clubopedia. So, referee. Six all. Where shall we go to talk about it?||If you like the stories behind the clubs, subscribe to Club-oh-pedia. So, referee. Six all. Where shall we go to talk about it?
+s21|R|warm|The pub.
+s21|K|warm|Then the pubs win. [JOKE]

@@ -23,6 +23,7 @@ def rows(j):
         o.append(dict(t=p['title'][5:],i=p.get('index',0),lic=f('LicenseShortName'),by=f('Artist')[:90],date=f('DateTimeOriginal')[:30],desc=f('ImageDescription')[:140],w=ii.get('width'),h=ii.get('height'),url=ii.get('thumburl') or ii['url'],mime=ii.get('mime')))
     return sorted(o,key=lambda x:x['i'])
 P='https://commons.wikimedia.org/w/api.php?action=query&format=json&maxlag=5&prop=imageinfo&iiprop=url%7Csize%7Cmime%7Cextmetadata&iiurlwidth=1920&'
+if os.environ.get('WIKI')=='en': P=P.replace('commons.wikimedia','en.wikipedia') # WIKI=en : files that live on English Wikipedia only (check the licence: many are non-free)
 rows0=rows
 L=[l.strip().split(' = ',1) for l in open(sys.argv[2]) if ' = ' in l]
 if sys.argv[1]=='ask':
