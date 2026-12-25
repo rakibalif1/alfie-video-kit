@@ -14,7 +14,7 @@ const $=i=>document.getElementById(i),cur=(L,t)=>{let r=null;for(const x of L)if
 const IMG={};let PEND=0;for(const c of CAM)if('pb'.includes(c.k))for(const n of c.k=='b'?c.a.slice(0,2):[c.a[0]])if(!IMG[n]){PEND++;const i=new Image();i.onload=i.onerror=()=>PEND--;i.src='pics/'+n+'.jpg';IMG[n]=i}
 // camera: target, half height, turn, tilt
 function look(x,y,z,h,yaw=38,tilt=33){const a=yaw*Math.PI/180,b=tilt*Math.PI/180;cam.position.set(x+Math.sin(a)*Math.cos(b)*30,y+Math.sin(b)*30,z+Math.cos(a)*Math.cos(b)*30);cam.left=-h*16/9;cam.right=h*16/9;cam.top=h;cam.bottom=-h;cam.lookAt(x,y,z);cam.updateProjectionMatrix()}
-function shot(c,t,s){const k=cl((t-c.t)/Math.max(.6,c.e-c.t)),z=1-.06*io(k)*(c.out?-1:1),a=c.a,d=4*(k-.5);
+var shotOverride=null;function shot(c,t,s){if(shotOverride){const a=shotOverride;return look(a[1],a[2],a[3],a[0],a[4],a[5])}const k=cl((t-c.t)/Math.max(.6,c.e-c.t)),z=1-.06*io(k)*(c.out?-1:1),a=c.a,d=4*(k-.5);
  if(c.k=='w')return look(a[1]||0,a[2]??.4,a[3]||0,(a[0]||6.3)*z,(a[4]??38)+d,a[5]??33);
  if(c.k=='i'){const b=s.it[a[0]];const p=b.position;return look(p.x+(a[4]||0),p.y+b.H*(a[5]??.5),p.z,b.H*.98/(a[1]||1)*z,(a[2]??38)+d,a[3]??26)}
  if(c.k=='C'){const p=CH.position,y=CH.rotation.y*180/Math.PI;return look(p.x,p.y+.62*CH.scale.x,p.z,1.22*CH.scale.x*(a[0]||1)*z,y+(a[1]??22)+d*.6,a[2]??12)}
