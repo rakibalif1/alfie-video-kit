@@ -19,7 +19,7 @@ Read `projects/director/STANDARD_VIDEO_RECIPE.md` before every video: proven-for
 
 ## "Upload pack" means the WHOLE pack (owner rule, Dec 15 2026)
 When the owner asks for an upload pack, send EVERYTHING in one go, in this order, in one folder built with `python3 tools/make_upload_pack.py`:
-00_START_HERE.md (step-by-step guide), 01 full video, 02 English .srt subtitles, 03 punchy thumbnails (3 options, best first), 04 title/description/tags/pinned comment (.md), 05 Shorts. Send each file with SendUserFile. Never send only the .md.
+00_START_HERE.md (step-by-step guide), 01 full video, 02 English .srt subtitles, 03 punchy thumbnails (3 options, best first), 04 title/description/tags/pinned comment (.md). NO Shorts (owner, Dec 25 2026: YouTube Studio makes them; make them only when asked). Send each file with SendUserFile. Never send only the .md.
 
 ## Director QA rule (owner, Dec 17 2026)
 Deliver ONE final MASTER only. After the first render, review the whole video yourself, fix every weakness (music bed, empty pages, repeated stamps, weak photos, captions) and re-render BEFORE sending. Never send a draft with a "weak spots" list. Every video has a quiet music bed.
@@ -44,8 +44,11 @@ Viewers are international English speakers, not only British. British banter doe
 - Sam's voice is a calm, warm, appealing British female (receptionist / customer-care tone), so Sam's on-screen character must be FEMALE in every video: blonde hair, blue eyes, friendly, smart-casual or business-casual outfit, confident open pose. Alfie stays the young male student. Old male 'sam/alif' puppet models must not be used for Sam.
 - Make her attractive in the way a TV presenter is (styled hair, clear face, nice outfit). Do NOT exaggerate or sexualise her body (no huge bust/hips, no suggestive poses) and no suggestive thumbnails: YouTube's policies limit sexually suggestive thumbnails and advertisers avoid them, and it would hurt a visa/finance guide's trust. Thumbnails get their click from the hook text, not the body.
 
+## NEVER REPEAT A PICTURE (owner, Dec 25 2026)
+Every background is a NEW picture: never the same photo twice in one video, and never a photo that earlier videos already used, unless the line names that exact place or thing. `python3 tools/photo_repeat.py ../NAME/video.md` (in the studio kit) must show 0 repeats and at most 15 photos reused from other videos. Get new ones with `cc0.py` and `photo_add.py`.
+
 ## USE THE STUDIO KIT, do not rebuild anything (owner, Dec 22 2026)
-Characters, voices, music, laughs, effects, cards, captions, 110+ credited photos, thumbnails, Shorts and the upload pack are saved in `projects/studio_kit` (read its README.md first). A new video = ONE new `video.md`. If something is missing, add it to the kit once, so the next video gets it free.
+Characters, voices, music, laughs, effects, cards, captions, 110+ credited photos, thumbnails and the upload pack are saved in `projects/studio_kit` (read its README.md first). A new video = ONE new `video.md`. If something is missing, add it to the kit once, so the next video gets it free.
 
 ## Lead with what viewers do NOT know (owner, Dec 22 2026)
 Every video must put the highest-value, least-known information first and give it most of the time (for example the highest-paid jobs, the real ceiling, a hopeful target). Things everyone already knows get one quick list. Do the research properly: official data, real adverts, job portals, and check any viral list the owner sends, item by item. Never remake a video that is already out there.

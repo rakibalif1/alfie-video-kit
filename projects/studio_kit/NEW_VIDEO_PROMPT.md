@@ -13,7 +13,7 @@ You are my creative director. Make one finished YouTube video on the topic above
 ## Step 1. Find what is already going viral
 1. Run `python3 tools/demand_scan.py scan "seed 1" "seed 2" "seed 3" --out projects/NAME/demand.md --dates 10` (what people type into YouTube and Google, and which videos get views).
 2. Look for OUTLIERS: videos with far more views than that channel normally gets, above all from small channels in the last 12 months. Big channels get views on anything, so they prove less.
-3. For the best 10 write down: title, views, age, channel size, first sentence, thumbnail words, video length, and why people clicked. Do the same for Shorts and for viral lists on Facebook, TikTok and Instagram that I send or that you can find.
+3. For the best 10 write down: title, views, age, channel size, first sentence, thumbnail words, video length, and why people clicked. Do the same for viral lists on Facebook, TikTok and Instagram that I send or that you can find.
 4. Read the comments where you can. Repeated questions are what our video must answer.
 5. Write the pattern in 5 lines: the title shape, hook, promise and format that win. Use that proven pattern and explain it better. Do not hunt for a "unique angle".
 6. Copy the PATTERN only. Never download or reuse other people's clips, words or thumbnails (copyright strikes).
@@ -65,11 +65,10 @@ The full syntax is at the top of `projects/studio_kit/engine/scene.mjs`; copy th
 3. Fix every weakness and render again. I get ONE finished MASTER, never a draft with a list of problems.
 4. Be honest: you cannot hear audio or judge motion. Ask me to listen once.
 
-## Step 8. Shorts and upload pack
-1. Three vertical Shorts, 25 to 57 seconds, each with its own title and a strong first second: `./shorts.sh V '1_name:29-33:Title' '2_name:22-26:Title' '3_name:34-41:Title'` (numbers are script lines, from 0).
+## Step 8. Upload pack
 2. `node thumb.mjs ../NAME/thumbs.json V/thumbs`. Look at all 3.
 3. Write `projects/NAME/youtube.md`: title + 2 spare titles, a description whose first 2 lines sell the click, `{{CHAPTERS}}`, sources, `{{CREDITS}}`, tags, and a pinned comment that asks a question.
-4. `python3 pack.py ../NAME V FILENAME`, then send EVERY file with SendUserFile, full video first: start guide, video, .srt, 3 thumbnails, title/description/tags/pinned comment, 3 Shorts, small copy.
+4. `python3 pack.py ../NAME V FILENAME`, then send EVERY file with SendUserFile, full video first: start guide, video, .srt, 3 thumbnails, title/description/tags/pinned comment, small copy.
 5. Commit and push to `kit-v1`, and add a short note of decisions and lessons to `MEMORY.md`. No passwords, emails or personal details in the repo. I upload to YouTube myself.
 
 ## How to talk to me

@@ -9,7 +9,7 @@ Already inside: Sam + Alfie (moving, talking, faces), both voices (`sound/voice_
 3. Meanwhile check photos: `photos.py list`; get missing ones with `photos.py find` / `keep`. Drawn screens: `scr_*`.
 4. `~/.alfie/asrvenv/bin/python timeline.py video.md V` (read the CHECK lines), `node engine/scene.mjs V` (fix the FIX list), `look.py page V s1` and open the sheet.
 5. `./render.sh V`, `PY mix.py V name` -> `V/final/name_MASTER.mp4` + `.srt`. `look.py video FILE PREFIX`.
-6. `./shorts.sh V 'name:from-to:Title' ...` (line numbers from 0), `node thumb.mjs thumbs.json V/thumbs`, write `youtube.md`, then `python3 pack.py projects/name V name` (makes V/pack).
+6. `node thumb.mjs thumbs.json V/thumbs`, write `youtube.md`, then `python3 pack.py projects/name V name` (makes V/pack).
 
 Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, so use the library first; do not scrape sites whose terms forbid it (Nappy, Flickr search). No `bg` note on a line = the last photo stays.
 
@@ -27,7 +27,6 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - Drawings: `screens_housing.js` draws 24 rental pictures (deposit, rent advert, chats, day 30, hole in wall, mattress). Mix them with photos.
 - `list TEXT@word | TEXT@word`: each row appears on its spoken word. New gags: `fist`, `hat`.
 - Over a `scr_*` drawing use only a `top` card; `mid`, `low` and `word` cover its text.
-- Vertical Shorts now show drawn screens readable above the characters (`engine/vert_screen.py`).
 
 ## Added with the sponsorship, passport, credit and test videos (Dec 24 2026)
 - One command after the pages are checked: `./finish.sh NAME OUTNAME` renders (re-starts itself), mixes, makes film sheets and runs every check. Log: V/finish.log.
@@ -37,7 +36,6 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - Drawn screens: jobs (`screens_jobs.js`: scr_joblist, jobout, cos, register, jobcode, payrate, apply, jan1), passport (`screens_pass.js`: scr_bill0-4, 28days, exactday), credit (`screens_credit.js`: scr_app999, blankfile, scales, vote, note, ccfull, limit, plan1, plan2), quiz (`screens_quiz.js`: scr_q1-10, scr_a1-10, scr_flag). Keep the last row above y 580 (ticker).
 - Speech: years 1100-1999 are read as years, Lough/Loch/Neagh, SIM, HSBC, UKVI, ID and eVisa are known. Write "five million pounds", never "£5 million". Write decimals in words ("six and a half percent").
 - Look inside photos for foreign text: `forms` is a New York voter form and `payslip` is an American one from 1962. Do not use them for UK topics.
-- Shorts crop the middle of a photo. If the person stands at the side, save an own crop as `photos/vert/NAME.jpg` and `photos/vert/d_NAME.jpg` (depth); Shorts then use it by themselves.
 - Never use a photo that shows a real person's name, passport or card number (visa.jpg was cropped for this on Dec 24).
 
 **Quiz videos:** `node screens_quiz.js QUIZ.json` draws `scr_qN_0/_1/_2/scr_qN` (options appear as they are read), the answer `scr_aN`, and phone-shaped copies, over a blurred photo. Header line `# floaters: none` removes the drifting £ signs (they cover answers); any other text replaces the £.
@@ -51,3 +49,7 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 - In wide videos Alfie and Sam step aside by themselves while a `scr_*` picture is up (engine/runtime.js). Keep all text and drawings between x 250 and 1030 and y 215 and 580.
 - `tools/vert_fit.py scr_NAME ...` now also makes phone copies of screens drawn on a blurred photo (screens_lib.js, screens_tax.js).
 - To remove a `word` or `tape` use `clear mid` (there is no `clear word`).
+
+## Pictures and Shorts (Dec 25 2026)
+- `python3 tools/photo_repeat.py ../NAME/video.md`: 0 repeats inside a video and at most 15 photos that other videos used. Find new ones with `cc0.py find`, look at the sheet, `cc0.py keep`, then `depth.py`.
+- No Shorts are made now (owner uses YouTube Studio). If the owner asks again: `git checkout 21219f74 -- projects/studio_kit/shorts.sh projects/studio_kit/tools/shortswatch.sh`.
