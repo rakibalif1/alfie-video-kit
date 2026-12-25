@@ -15,6 +15,7 @@ open('/home/user/xmas/full/final/youtube.md','w').write(m);open('/home/user/xmas
 P
 [ "$1" = text ] && exit
 python3 $K/tools/make_upload_pack.py --out pack --video $F/${N}_MASTER.mp4 --title "Why Football Stopped on Christmas Day (Nobody Banned It)" --pack-md $F/youtube.md --thumbs $(ls thumbs/[ABC]_*.jpg) --srt $F/$N.srt
+for t in pack/03_THUMBNAIL_?_?_*; do mv $t $(echo $t | sed "s/_\([ABC]\)_\1_/_\1_/"); done
 cp credits_all.txt pack/CREDITS_all.txt
 cat > pack/00_START_HERE.md <<'G'
 # Upload guide: Why Football Stopped on Christmas Day

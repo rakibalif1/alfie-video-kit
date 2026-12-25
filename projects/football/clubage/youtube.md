@@ -13,6 +13,8 @@ We also keep score: how many clubs began in a pub, and how many in a church?
 CHAPTERS
 {{CHAPTERS}}
 
+Which club surprised you? Tell us in the comments, and tell us what you want to see next. Share this with a friend who loves football, and subscribe to Clubopedia.
+
 HOW WE MADE THE RANKING
 We use the founding date that is generally accepted. When historians disagree, we say so in the video: Crystal Palace (1905 or 1861), Sunderland (1879 or 1880), Fulham (1879 or later). Three clubs started in 1878 and nobody can prove their exact order. The "pubs against churches" score is just for fun.
 
