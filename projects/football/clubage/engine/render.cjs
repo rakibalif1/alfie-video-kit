@@ -3,7 +3,7 @@ const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_p
 (async()=>{const[,,out,a,b,v]=process.argv,FPS=24,F0=Math.round(+a*FPS),F1=Math.floor(+b*FPS),L=240;fs.mkdirSync(out,{recursive:true});
 const br=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--allow-file-access-from-files','--no-proxy-server']});
 const p=await br.newPage({viewport:v?{width:1080,height:1920}:{width:1920,height:1080}});let bad=null;p.on('pageerror',e=>{bad=e.message;console.log('ERR',e.message)});
-await p.goto('file:///home/user/clubage/full/page/index.html',{timeout:120000});
+await p.goto('file://'+(process.env.VD||'/home/user/clubage/full')+'/page/index.html',{timeout:120000});
 for(let c=0;F0+c*L<F1;c++){const n=`${out}/${String(c).padStart(4,'0')}`;if(fs.existsSync(n+'.mp4'))continue;try{fs.mkdirSync(n+'.lock')}catch(e){continue}
 const s=F0+c*L,e=Math.min(F1,s+L),ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',String(FPS),'-i','-','-c:v','libx264','-threads','1','-crf','17','-preset','medium','-g','48','-pix_fmt','yuv420p','-vf','scale=in_range=pc:out_color_matrix=bt709:out_range=tv,noise=alls=2:allf=t','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-f','mp4',n+'.tmp'],{stdio:['pipe','inherit','inherit']});const done=new Promise(r=>ff.on('close',r));
 for(let f=s;f<e;f++){await p.evaluate(t=>seek(t),f/FPS);const j=await p.screenshot({type:'jpeg',quality:95});if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once('drain',r))}

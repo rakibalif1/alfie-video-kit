@@ -24,6 +24,8 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - Hook first: a true surprise in the first seconds. End on a satisfying number 1. Never announce the next video.
 - Respect every club. No jokes about disasters, deaths, crime or fans' home towns. No joke that needs British knowledge.
 
+- LAST WORDS OF EVERY FILM (owner, Dec 25 2026): ask viewers to subscribe, share the film with a friend, and write in the comments what they want to see next. Logo card on screen. Never announce a next video ourselves.
+
 ## Facts
 - Two good sources for each date and number (club history, league, national records, museum, serious newspaper). Write them in the video's facts.md.
 - If a date is disputed, say it in the video. Say how the ranking is made in the first minute.

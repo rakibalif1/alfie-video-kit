@@ -483,4 +483,5 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - The rules "only UK newcomers + student life", "Sam + Alfie" and the GOV.UK badge are for the first channel (@desithinkersuk) only. Football shows get their own looks, narrators and music.
 - No match clips, TV footage, commentary audio, club badges, league logos or press photos of players. No jokes about football disasters.
 - NAME: **Clubopedia** (owner, Dec 25 2026). LOGO: the Little Devil (football with horns, its tail makes the C). Colours red, black, white only. Rules: projects/football/CHANNEL.md, art: projects/football/kit, upload files: projects/football/setup/pack.
+- The channel is created (owner, Dec 25 2026). Every film ends with: subscribe, share with a friend, comment what you want to see next. Also make films for special days (Christmas film Dec 25 2026: projects/football/xmas). Owner wants /team helpers used to go faster.
 - Logos and names: show the owner 3 to 5 choices on one sheet (big, round, tiny) with a recommendation BEFORE building the whole pack.

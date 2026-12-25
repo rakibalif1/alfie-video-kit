@@ -3,7 +3,7 @@ import json,re,sys,difflib,math
 import numpy as np
 MOCK='mock' in sys.argv;SP=1.08
 S=[]
-for r in open('/home/user/alfie-video-kit/projects/football/clubage/script.txt'):
+for r in open(__import__('os').environ.get('SCRIPT','/home/user/alfie-video-kit/projects/football/clubage/script.txt')):
     r=r.strip()
     if not r or r[0]=='#': continue
     sc,who,emo,tx=r.split('|',3);tx=tx.split('||')[0].strip();S.append(dict(scene=sc,who=who,emo=emo,joke='[JOKE]' in tx,text=tx.replace('[JOKE]','').strip()))

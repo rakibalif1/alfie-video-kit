@@ -105,6 +105,6 @@ s20|K|quiet|If Palace are right, they are number one, and they jump over eightee
 s21|K|honest|And Forest are the oldest in this league, not in the world. That is Sheffield F.C., from eighteen fifty-seven. They still play today, far away from the big stadiums.||And Forest are the oldest in this league, not in the world. That is Sheffield F C, from eighteen fifty-seven. They still play today, far away from the big stadiums.
 s21|K|warm|So pubs and churches finish level. But there was a secret winner. Cricket. Villa, Everton, Tottenham and Newcastle all grew out of cricket teams, with nothing to do in the cold.
 s21|K|story|So one of the biggest leagues in the world began, in part, because some people were bored in winter.
-s21|K|curious|If you like the stories behind the clubs, subscribe to Clubopedia. So, referee. Six all. Where shall we go to talk about it?||If you like the stories behind the clubs, subscribe to Club-oh-pedia. So, referee. Six all. Where shall we go to talk about it?
+s21|K|curious|If you like the stories behind the clubs, subscribe to Clubopedia. Share this with a friend. And tell us in the comments what you want to see next. So, referee. Six all. Where shall we go to talk about it?||If you like the stories behind the clubs, subscribe to Club-oh-pedia. Share this with a friend. And tell us in the comments what you want to see next. So, referee. Six all. Where shall we go to talk about it?
 s21|R|warm|The pub.
 s21|K|warm|Then the pubs win. [JOKE]

@@ -1,7 +1,7 @@
 #!/bin/bash
 # look.sh NAME t1,t2,... [cols]  -> /home/user/clubage/st/NAME.jpg (contact sheet)
 pkill -STOP pdftoppm; trap "pkill -CONT pdftoppm" EXIT
-O=/home/user/clubage/st/$1; rm -rf $O; echo "$O $2" > /home/user/clubage/ask.tmp; mv /home/user/clubage/ask.tmp /home/user/clubage/ask; for i in $(seq 600); do grep -q "DONE $O " /home/user/clubage/ask.log && break; sleep .1; done; cat /home/user/clubage/ask.log | tail -6; > /home/user/clubage/ask.log
+O=/home/user/clubage/st/$1; rm -rf $O; echo "$O $2 $VD" > /home/user/clubage/ask.tmp; mv /home/user/clubage/ask.tmp /home/user/clubage/ask; for i in $(seq 600); do grep -q "DONE $O " /home/user/clubage/ask.log && break; sleep .1; done; cat /home/user/clubage/ask.log | tail -6; > /home/user/clubage/ask.log
 python3 - $O ${3:-3} <<'P'
 import sys,glob
 from PIL import Image,ImageDraw,ImageFont
