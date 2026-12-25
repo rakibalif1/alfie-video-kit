@@ -451,3 +451,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - NO Shorts any more: the owner makes them in YouTube Studio. This wins over every older line here that mentions Shorts. Make them only if the owner asks again (the tools are in git history, see studio_kit/README.md).
 - NEVER repeat a picture: not inside a video, and not from earlier videos unless the line names that exact place. A count showed some photos in 14 videos. `tools/photo_repeat.py` in the studio kit checks it.
 - At the end send EVERYTHING together (guide, video, subtitles, thumbnails, description), also after a re-render: the owner does not want to scroll back for old files.
+
+## OWNER RULE (Dec 25 2026): EVERY SHOW HAS ITS OWN LOOK, CHARACTERS, VOICES AND MUSIC
+- Owner: the videos all look similar. From now on give each new series its own world and presenters. How: `# look:` and `# cast:` in video.md (projects/studio_kit/README.md, section LOOKS). Ready looks: road (road trip), case (detective board), show (TV game show). Do not put Sam and Alfie in everything.
+- The three car videos were remade with these looks on Dec 25 (new scripts, voices, music, all photos new inside each video). They replace the versions of Dec 22-23: carinsurance2 = road trip with Ben and Maya, carfinance = detective Nora and Omar, carloan = game show with Rex and five players.
