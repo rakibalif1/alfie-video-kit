@@ -63,7 +63,7 @@ for t in W: # each found word: bell chord + drum, then a soft tick when it lands
     put(mix,drum(48),t,vr*1.6);put(mix,bell(86,1.6),t+2.75,vr*.35)
 def noise(d,lo,hi,seed,f=.9):
     x=np.random.default_rng(seed).normal(size=(int(d*SR),2));x=sosfilt(butter(2,[lo/(SR/2),hi/(SR/2)],'band',output='sos'),x,axis=0);k=min(int(f*SR),len(x)//2);x[:k]*=np.linspace(0,1,k)[:,None];x[-k:]*=np.linspace(1,0,k)[:,None];return x/np.sqrt((x**2).mean())
-SEA='aivaz darkwater stormcoast ferriby roerich pillement doverwhite dovercliff lindis girtin wight turnerslave2 calmsea windrush guerande bayships edmund9 crossing larochelle'.split();last=-9
+SEA='lindispri waveblue emigr wight aivaz darkwater stormcoast ferriby roerich pillement doverwhite dovercliff lindis girtin wight turnerslave2 calmsea windrush guerande bayships edmund9 crossing larochelle'.split();last=-9
 for i,q in enumerate(Q['sh']):
     a=q['a'];d=min(q['b'],D)-a
     if d<.6: continue

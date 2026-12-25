@@ -83,7 +83,7 @@ const SEN=[['On ','Thursday',', ','they',' shared ','beef',' ','curry'],['with a
 const sty=(w)=>{const f=FT[w];return `font-family:${f[0]};font-size:${f[1]}em;font-weight:${f[2]||400};font-style:${f[3]||'normal'}`};
 $('#sent').innerHTML=SEN.map(r=>'<div>'+r.map(w=>FT[w]?`<s data-w="${w}"><span class=gold style="${sty(w)}">${w}</span></s>`:w).join('')+'</div>').join('');
 WD.forEach(w=>{w.a=at(w.l,w.q);w.el=$(`#sent s[data-w="${w.w}"] span`)});
-const DV=O.map(o=>{o.a=at(...o.t);o.b=o.u?at(...o.u):o.a+(o.d||4);if(o.g){o.tc=at(...o.at);return null}const e=document.createElement('div');e.className=o.k;e.innerHTML=o.h;$('#ovs').append(e);if(o.at)o.ts=o.at.map(q=>at(...q));if(o.top!=null)e.style.top=o.top+'px';return e});
+const DV=O.map(o=>{o.a=at(...o.t);o.b=o.u?at(...o.u):o.a+(o.d||4);if(o.k=='lab'&&!o.u){const q=S.find(x=>x.a<=o.a+.24&&x.b>o.a+.24);if(q){if(o.b>q.b-.05||q.b-o.a<4)o.b=q.b+.02;o.len=o.b-o.a}}if(o.g){o.tc=at(...o.at);return null}const e=document.createElement('div');e.className=o.k;e.innerHTML=o.h;$('#ovs').append(e);if(o.at)o.ts=o.at.map(q=>at(...q));if(o.top!=null)e.style.top=o.top+'px';return e});
 Y.forEach((y,i)=>{y.a=at(y[0],y[1])-.1;y.b=i+1<Y.length?at(Y[i+1][0],Y[i+1][1])-.1:1e9});SV.forEach(v=>{v.a=at(...v.t);v.b=at(...v.u)});
 let lastSent='';
 window.seek=t=>{t=Math.min(t,TL.dur);let i=0;while(i+1<S.length&&S[i+1].a<=t)i++;const s=S[i],pr=S[i-1],D=s.o.tr??.55,m=pr?cl((t-s.a)/D):1;c2.clearRect(0,0,1920,1080);
