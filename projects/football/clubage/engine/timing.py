@@ -48,6 +48,7 @@ def val(w):
     if w in TEN: return TEN.index(w)*10
     m=w.split('-')
     if len(m)==2 and m[0] in TEN and m[1] in ONE: return TEN.index(m[0])*10+ONE.index(m[1])
+DEC=dict(twenties=20,thirties=30,forties=40,fifties=50,sixties=60,seventies=70,eighties=80,nineties=90)
 def digits(ws):
     o=[];i=0;c=lambda j:ws[j][1].lower().strip('.,?!') if 0<=j<len(ws) else '';e=lambda j:re.search(r'[.,?!]*$',ws[j][1]).group()
     while i<len(ws):
@@ -64,7 +65,7 @@ def digits(ws):
                 f+=str(val(c(j)));j+=1
                 if e(j-1): break
             o.append((a,f"{v}.{f}{e(j-1)}"));i=j;continue
-        if v in(18,19) and c(i+1) in('twenties','thirties','eighties'): o.append((a,f"{v}{dict(twenties=20,thirties=30,eighties=80)[c(i+1)]}s{e(i+1)}"));i+=2;continue
+        if v in(18,19) and c(i+1) in DEC: o.append((a,f"{v}{DEC[c(i+1)]}s{e(i+1)}"));i+=2;continue
         if v in(18,19) and not e(i) and c(i+1)=='oh': o.append((a,f"{v}0{val(c(i+2))}{e(i+2)}"));i+=3;continue
         if v in(18,19) and not e(i) and c(i+1)=='hundred': o.append((a,f"{v}00{e(i+1)}"));i+=2;continue
         if v in(18,19) and not e(i) and v2 is not None and v2>=10: o.append((a,f"{v}{v2}{e(i+1)}"));i+=2;continue
