@@ -39,7 +39,9 @@ for s in T['scenes']:
 with open(F+'/'+NAME+'.srt','w') as f:
     for i,c in enumerate(srt):
         e=min(c[-1]['b']+.4,srt[i+1][0]['a']-.02 if i+1<len(srt) else D);f.write(f"{i+1}\n{ts(c[0]['a'])} --> {ts(e)}\n{' '.join(q['w'] for q in c)}\n\n".replace('.',',',0) if 0 else f"{i+1}\n{ts(c[0]['a']).replace('.',',')} --> {ts(e).replace('.',',')}\n{' '.join(q['w'] for q in c)}\n\n")
-ch=T['meta'].get('chapters','').split('|');h=[';FFMETADATA1','title='+T['meta'].get('title','')]
+ch=T['meta'].get('chapters','').split('|');
+if len(ch)!=len(T['scenes']): sys.exit(f"STOP: {len(ch)} chapter names for {len(T['scenes'])} scenes in video.md")
+h=[';FFMETADATA1','title='+T['meta'].get('title','')]
 for i,s in enumerate(T['scenes']): h+=['[CHAPTER]','TIMEBASE=1/1000',f"START={int(s['t0']*1000)}",f"END={int(s['t1']*1000)}",'title='+(ch[i].strip() if i<len(ch) else s['id'])]
 open(F+'/meta.txt','w').write('\n'.join(h)+'\n')
 j=json.loads(subprocess.run(['ffmpeg','-hide_banner','-i',F+'/mix.wav','-af','loudnorm=I=-14:TP=-2:LRA=9:print_format=json','-f','null','-'],capture_output=True,text=True).stderr.rsplit('{',1)[1].join(['{','']))

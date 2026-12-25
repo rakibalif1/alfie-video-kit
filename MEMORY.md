@@ -420,8 +420,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## TOPIC QUEUE (owner approved Dec 24 2026 evening, make in this order, full creative control, no "go" needed)
 1. TV licence letter (projects/tvlicence, DONE Dec 24).
 2. Parking ticket: council or private, pay or appeal (projects/parkingticket, DONE Dec 24).
-3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents, IN PROGRESS).
-- State Dec 24, 18:35: scripts, facts, drawn screens, photos, YouTube texts and thumbnails are READY for all three. Only voice, timeline, scenes, render, mix, Shorts and pack remain, one video at a time (tvlicence voice is recording).
+3. Bringing your parents to the UK: visitor visa and why it is refused (projects/bringparents, DONE Dec 25). THE QUEUE IS EMPTY: ask the owner for the next topics after a fresh demand scan.
 - Refusal rates come from the Home Office table Vis_D02 (own sums, never from blogs). Before cutting out a new face, check it is not an old kit face under another name (compare with photos/face_*.jpg). In thumbs.json the 4th `cut` number is the HEIGHT: use 740 or more so nobody floats.
 
 ## CAR VIDEOS: NEW THUMBNAILS + TITLES (Dec 24 2026)
@@ -435,3 +434,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## PARKING TICKET VIDEO DONE (Dec 24 2026), queue 2 of 3
 - "Parking Ticket UK 2026: Don't Pay Yet! New Rules Cut £100 to £20", 6:47, studio kit, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/parkingticket/facts.md (new private parking rules only for parking from 21 December 2026: re-check before reusing).
 - LESSONS: never show the punchline picture before the punchline is spoken (the cows). `tools/onset.py V` proves that no first word is cut when the normal speech check misses one. A photo credit must never be "?": open the photo page and read the author.
+
+## PARENTS VISITOR VISA VIDEO DONE (Dec 25 2026), queue 3 of 3
+- "UK Visitor Visa for Parents 2026: 5 Mistakes That Get It Refused", 6:29, studio kit, 4 Shorts, 3 thumbnails, full pack sent. Facts in projects/bringparents/facts.md (Home Office figures to September 2026, fee £135: re-check before reusing).
+- LESSONS: the `# chapters:` line needs exactly ONE name per scene (12 names for 11 scenes gave the last chapter a wrong title). Do not use the photo `face_coin` for normal money (it is a Bitcoin). A `low` card covers a drawn letter: use `top`.

@@ -1,7 +1,7 @@
 # title: UK Visitor Visa for Parents 2026: 5 Mistakes That Get It Refused
 # ticker: UK VISITOR VISA FOR PARENTS  ·  £135, NO REFUND IF REFUSED  ·  INFO AS OF DECEMBER 2026
 # short: Visitor visa for parents
-# chapters: 1 in 5 refused | Who is refused most | The one question | Mistake 1: money | Mistake 2: no reason to go home | Mistake 3: two stories | Mistake 4: grandma the nanny | Mistake 5: fake papers | How to apply | If it is refused | Can they stay for good? | Your 3 step plan
+# chapters: 1 in 5 refused | Who is refused most | The one question | Mistake 1: money | Mistake 2: no reason to go home | Mistake 3: two stories | Mistake 4: grandma the nanny | Mistake 5: fake papers | How to apply | If it is refused | Your 3 step plan
 # floaters: none
 
 ## s1 mood=tense
