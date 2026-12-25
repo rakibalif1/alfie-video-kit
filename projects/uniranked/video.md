@@ -1,10 +1,15 @@
-# title: Best Universities in the UK by REAL Pay: Top 10 (2026)
+# title: UK Universities Ranked by Real Graduate Salary: Top 10 (2026)
 # look: league
 # chapters: Oxford is not number 1 | How the league works | Numbers 10 to 6 | Numbers 5 and 4 | The top 3 | Hidden gems + the course secret | International student pay | 3 checks before you pay
 
 ## s1 mood=tense
 SAM: [serious] Welcome to the Pay League! The best universities in Britain. But tonight, nobody wins for being old, or famous. They win for one thing only. What their graduates really earn.
-  > bg u_bwbooks camb2 u_gradnight
+  > @0 bg camb2
+  > @old bg u_bwbooks
+  > @famous bg u_gradcrowd
+  > @thing bg u_gradnight
+  > @0 big 2.8
+  > @0 cheer
   > @Pay card THE PAY LEAGUE
   > @famous card FAMOUS? NO POINTS
   > @earn stamp REAL PAY
@@ -69,7 +74,7 @@ SAM: [story] Number seven is the one people forget. Bath. £49,000. A small, bea
   > @seven tab 7 | BATH
   > @£49,000 pay £49,000 | THE ONE PEOPLE FORGET
 SAM: [story] Number six. UCL, in London. Just over £50,000. Now we are close to the top.
-  > bg ucl1 u_spiral
+  > bg ucl1 ucl_fair
   > @six tab 6 | UCL, LONDON
   > @£50,000 pay £50,100 | MIDDLE PAY, 5 YEARS ON
 
@@ -123,6 +128,7 @@ SAM: [calm] You had £20 at breakfast. [JOKE]
 ## s6 mood=steady
 SAM: [kind] Those places are very hard to get into. So let me show you the hidden gems. Loughborough. Nearly £44,000. That is more than Edinburgh, and more than Manchester.
   > @0 bg u_chess
+  > @0 table
   > @Loughborough bg lboro2
   > @£44,000 bg lboro1
   > @Edinburgh bg u_stadium
