@@ -1379,7 +1379,7 @@ waveblue | waves-crashing_N53IDRCMRC.jpg | CC0 | stocksnap.io | stocksnap.io
 stormcoast | negative-space-storm-coast-weather.jpg | CC0 | negativespace.co | negativespace.co
 crowdsun | negative-space-crowd-graduation.jpg | CC0 | negativespace.co | negativespace.co
 citybusred | red-bus_IFZYRGBZZS.jpg | CC0 | stocksnap.io | stocksnap.io
-arrivals | negative-space-boston-fall-airport-terminal-a-people.jpg | CC0 | negativespace.co | negativespace.co
+arrivalswalk | negative-space-boston-fall-airport-terminal-a-people.jpg | CC0 | negativespace.co | negativespace.co
 terminal | airport-people_55EAC841F9.jpg | CC0 | stocksnap.io | stocksnap.io
 darkwater | ocean-waves_PPOTMR0VTP.jpg | CC0 | stocksnap.io | stocksnap.io
 babyhand | hand-finger_WM7PX0T9C3.jpg | CC0 | stocksnap.io | stocksnap.io
