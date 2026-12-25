@@ -12,7 +12,7 @@ SAM: [serious] Your mum and dad want to visit you in the UK. They pay for the vi
   > @wait bg clock_wall
   > @Refused bg scr_par_letter
   > @0 sfx riser .4
-  > @gone low r NO REFUND
+  > @gone top r NO REFUND
 SAM: [firm] In one year, the UK refused more than half a million visitor visas. That is one in every five.
   > @0 bg stamp
   > @half bg scr_par_half
@@ -26,6 +26,7 @@ SAM: [warm] Then this one is for her. The Home Office has a book for its visa of
   > @doubt bg face_worry
   > @read/2 bg library2
   > @84 mid n 84 PAGES
+  > @anybody bg laptop
 SAM: [clear] So today, the five mistakes, how to apply, and what to do if the answer is no.
   > @0 bg notebook
   > @five bg scr_par_list0
@@ -61,10 +62,12 @@ SAM: [calm] Remember, the officer never meets your mum. The officer does not kno
   > @kind bg mumfan
   > @garden bg mumscarf
   > @paper bg blankpaper
+  > @know bg folders
 ALFIE: [warm] My mum cannot even leave her kitchen. She thinks that I do not eat.
   > @0 bg spices
+  > @eat bg dirtypan
 SAM: [curious] Do you eat?
-  > bg spices
+  > bg dirtypan
 ALFIE: [proud] Of course. I had some toast on Tuesday.
   > bg face_win
 SAM: [quiet] It is Friday, Alfie. [JOKE]
@@ -74,14 +77,14 @@ SAM: [firm] Mistake number one. The sudden money.
   > @0 bg scr_par_list1
   > @sudden bg coinstack
 SAM: [clear] Many people think that there is a magic number. Put £5,000 in dad's account, and the visa is safe. Wrong. The officer's book says, there is no set level of funds.
-  > @0 bg face_coin
+  > @0 bg calculator
   > @£5,000 bg scr_par_bank1
   > @safe bg scr_par_bank1
   > @Wrong bg face_scared
   > @book bg scr_par_nolevel
 SAM: [careful] And money that arrived last week looks strange. The officer can ask, where did this come from?
   > @0 bg scr_par_bank2
-  > @strange bg face_look
+  > @strange bg coinstack
   > @where bg scr_par_bank2
   > @where top r WHERE DID IT COME FROM?
 SAM: [relieved] The better way is simple. If you are paying, say so on the form. A son or daughter in the UK can pay for the trip. There is no minimum salary for this in the rules. But you must show that you have enough for yourself, your family here, and your visitor.
@@ -89,12 +92,13 @@ SAM: [relieved] The better way is simple. If you are paying, say so on the form.
   > @form bg typing
   > @daughter bg mumhug
   > @salary bg scr_par_help
-  > @enough bg calculator
+  > @enough bg walletcards
   > @visitor bg oldterminal
 SAM: [firm] Now listen carefully. If you help and nobody writes it down, that money may not be counted at all.
   > @0 bg blankpaper
   > @counted bg emptyroom
   > @counted low r HIDDEN HELP DOES NOT COUNT
+  > @nobody bg notebook
 ## s5 mood=calm
 SAM: [firm] Mistake number two. No reason to go home.
   > @0 bg scr_par_list2
@@ -119,6 +123,7 @@ ALFIE: [kind] My mum has a very strong reason to go home. She does not trust my 
   > @cat bg catcarpet
 SAM: [calm] Smart woman. The cat is the only one with a plan. [JOKE]
   > bg catcarpet
+  > @only bg face_laugh
 ## s6 mood=tense
 SAM: [firm] Mistake number three. Two different stories.
   > @0 bg scr_par_list3
@@ -138,8 +143,10 @@ SAM: [clear] So call them. Agree on the dates, the address and who pays for what
 ALFIE: [proud] We did that! I wrote that she is coming to see me. She wrote that she is coming to check my kitchen.
   > @0 bg phone_laptop
   > @kitchen bg sinkold
+  > @she/2 bg phone_clock
 SAM: [calm] Your kitchen should worry you more than the visa. [JOKE]
   > bg sinkold
+  > @visa bg dirtypan
 ## s7 mood=calm
 SAM: [firm] Mistake number four. Grandma, the nanny.
   > @0 bg scr_par_list4
@@ -148,15 +155,18 @@ SAM: [clear] You have a new baby, and grandma wants to help. Is it allowed? Yes,
   > @grandma bg mumfan
   > @allowed bg babyface
   > @job bg scr_par_nanny
+  > @short bg familysofa
 SAM: [firm] So never write, she is coming to look after the baby so that I can work. That sounds like a job. And do not bring her again and again for six months each time.
   > @0 bg scr_par_nannyx
   > @job bg office
   > @again bg arrivals2
+  > @each bg calendar_wall
 SAM: [careful] People say that there is a rule of six months in every twelve. The book says no such limit exists. But if it looks like she really lives here, she can be refused. They even check if she joined a doctor's surgery in the UK.
-  > @0 bg calendar_wall
+  > @0 bg teamtalk
   > @limit bg scr_par_sixtwelve
   > @lives bg bluedoor
   > @doctor's bg doctor1
+  > @refused bg stamp
 ## s8 mood=tense
 SAM: [firm] Mistake number five is the worst one. Fake papers.
   > @0 bg scr_par_list5
@@ -166,6 +176,7 @@ SAM: [serious] An agent says, no problem, I will make you a nice bank statement.
   > @statement bg scr_par_fake
   > @refused bg stamp
   > @ten bg scr_par_ten
+  > @finds bg office
 SAM: [quiet] Ten years. That is your graduation, your wedding, and maybe the first birthday of your child.
   > @0 bg scr_par_ten
   > @graduation bg gradcaps
@@ -174,19 +185,22 @@ SAM: [quiet] Ten years. That is your graduation, your wedding, and maybe the fir
 ## s9 mood=steady
 SAM: [excited] Now, let us apply the right way. The visa is called the Standard Visitor visa. It costs £135 for each person, for up to six months.
   > @0 bg laptop_desk
+  > @called bg typing
   > @Standard bg scr_par_price1
   > @£135 bg scr_par_price2
+  > @person bg oldcouple
 SAM: [clear] There are also longer visas, for two, five or ten years. But each visit is still six months at most. And if they give you a shorter one, you do not get the difference back. So for a first visit, I would keep it simple.
   > @0 bg scr_par_long
   > @visit bg arrivals_t3
   > @shorter bg scr_par_long
-  > @simple bg oldterminal
+  > @first bg oldterminal
 SAM: [clear] Apply up to three months before the trip. Each parent needs a separate form, a separate fee and a separate appointment. The answer usually comes in three weeks.
   > @0 bg calendar_wall
   > @form bg typing2
   > @fee bg walletcards
   > @appointment bg clipboard
   > @three/2 bg scr_par_time
+  > @trip bg takeoff
 SAM: [careful] Do not pay for expensive flights before the answer. And if a paper is not in English, add a full translation.
   > @0 bg planeseats
   > @answer bg hourglass
@@ -198,9 +212,11 @@ SAM: [firm] And buy travel insurance. Accident and emergency is free. But if a v
   > @bill bg scr_par_nhs
 ALFIE: [curious] And what about her suitcase? She is bringing two shirts, and 21 kilos of food.
   > @0 bg oldsuitcases
-  > @food bg feast
+  > @shirts bg case1
+  > @21 bg feast
 SAM: [careful] Check it first. From outside the European Union, meat and milk products are not allowed. Fish is allowed, up to 20 kilos.
-  > @0 bg scr_par_food1
+  > @0 bg airport
+  > @meat bg scr_par_food1
   > @Fish bg scr_par_food2
 ALFIE: [alarmed] Please, never tell my mum about the fish. [JOKE]
   > bg freshfish
@@ -209,6 +225,7 @@ SAM: [serious] What if the answer is still no? For most visitor visas, you canno
   > @0 bg scr_par_letter
   > @appeal bg court
   > @review bg scr_par_noappeal
+  > @visitor bg road_fork
 SAM: [determined] But you can apply again. So read the letter slowly. It tells you the reason. Then fix that reason. If you send the same papers again, you will probably get the same answer again.
   > @0 bg sunset
   > @letter bg scr_par_reason
@@ -216,21 +233,25 @@ SAM: [determined] But you can apply again. So read the letter slowly. It tells y
   > @same bg folders
   > @fix low t FIX THE REASON FIRST
 SAM: [firm] And never hide the old refusal. The Home Office already knows about it.
-  > @0 bg face_head
+  > @0 bg letterslot
   > @Office bg homeoffice
 SAM: [honest] One more thing. Can your parents come and live here for good? For most of us, no. There is a visa for parents who need long term care, but it is very strict. The child must be British or settled here, and the care must be missing or too expensive at home.
   > @0 bg terrace3
   > @no bg road_fork
   > @care bg carer1
   > @British bg scr_par_care
+  > @live bg oldcouple
 ## s11 mood=warm
 SAM: [clear] So, here is your plan. Step one. Call your parents, and agree on one story.
   > @0 bg notebook
-  > @one bg scr_par_plan1
+  > @Call bg oldphone
+  > @agree bg scr_par_plan1
 SAM: [clear] Step two. Show the life at home, and show clean money with a clear history.
-  > @0 bg scr_par_plan2
+  > @0 bg familysofa
+  > @clean bg scr_par_plan2
 SAM: [clear] Step three. Write down everything that you pay for, and never use a fake paper.
-  > @0 bg scr_par_plan3
+  > @0 bg signing
+  > @never bg scr_par_plan3
 SAM: [warm] The officer cannot see how much they love you. So put the rest on paper.
   > @0 bg mumhug
   > @paper bg blankpaper
@@ -246,3 +267,4 @@ SAM: [clear] This is general information, not legal advice. Rules and prices cha
   > @prices bg laptop
   > @misses bg walkway
   > @Rules top n CHECK GOV.UK
+  > @helped bg womanphone
