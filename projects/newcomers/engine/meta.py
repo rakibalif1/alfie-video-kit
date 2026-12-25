@@ -15,7 +15,7 @@ for n in use:
     elif n in C: by,lic,t=C[n]
     else: print('NO CREDIT',n);continue
     lic=lic.replace(' (check)','').replace('OGL v1.0','Open Government Licence');by=re.sub(r'^(user|User):','',by);by=re.sub(r' from .*$','',by) if 'BY' in lic else by;by=re.sub(r'(Unknown author)+','Unknown author',by)
-    by={'stone_sun':'Andrew Dunn','persecuted':'British Library, Cotton Nero D ii'}.get(n,by)
+    by={'stone_sun':'Andrew Dunn','suttonship':'Ziko-C','clifford':'Grenavitar','persecuted':'British Library, Cotton Nero D ii'}.get(n,by)
     if not by or by=='?': print('CHECK AUTHOR',n,lic,t);by='Wikimedia Commons'
     M[n]=(by[:58]+('…' if len(by)>58 else ''))+' · '+lic;F.append(f'{n} | {t} | {lic} | {by}');G.setdefault(lic,set()).add(by)
 open(H+'full/page/meta.js','w').write('window.META='+json.dumps(M,ensure_ascii=False)+';');open(H+'credits_all.txt','w').write('\n'.join(F))
