@@ -54,6 +54,10 @@ def digits(ws):
         a,w=ws[i];v=val(w);v2=val(c(i+1)) if i+1<len(ws) else None
         if v in(18,19) and not e(i) and c(i+1)=='oh': o.append((a,f"{v}0{val(c(i+2))}{e(i+2)}"));i+=3;continue
         if v in(18,19) and not e(i) and v2 is not None and v2>=19: o.append((a,f"{v}{v2}{e(i+1)}"));i+=2;continue
+        nu=lambda q:0 if q=='nil' else val(q) if q else None
+        if v==20 and not e(i) and v2 is not None and v2>=20: o.append((a,f"20{v2}{e(i+1)}"));i+=2;continue
+        if nu(c(i)) is not None and nu(c(i))<20 and not e(i) and nu(c(i+1)) is not None and nu(c(i+1))<10 and e(i+1): o.append((a,f"{nu(c(i))}-{nu(c(i+1))}{e(i+1)}"));i+=2;continue # scores: six two -> 6-2
+        if v is not None and v<10 and e(i) and i and ws[i-1][1][0].isupper() and not e(i-1) and i>1: o.append((a,f"{v}{e(i)}"));i+=1;continue # Ipswich one -> Ipswich 1
         if v is not None and c(i+1)=='thousand': o.append((a,f"{v},000{e(i+1)}"));i+=2;continue
         if c(i)=='one' and c(i+1)=='hundred': o.append((a,'100'+e(i+1)));i+=2;continue
         if v is not None and (v>=10 or c(i-1)=='number'): o.append((a,f"{v}{e(i)}"));i+=1;continue
