@@ -5,7 +5,7 @@ Image.MAX_IMAGE_PIXELS=None
 H='/home/user/newcomers/';P=H+'full/page/ph/';K='/home/user/alfie-video-kit/projects/studio_kit/'
 use=list(dict.fromkeys(re.findall(r"i:'(\w+)'",open(H+'full/page/shots.js').read())))
 CR=json.load(open(H+'ph/crop.json'))
-KIT='oldcases2 waveblue stormcoast crowdsun citybusred arrivalswalk terminal darkwater olddoorhandle babyhand currybowl redspice pierpeople cobbles meadow aerialfields stationcrowd'.split();A={'embank':'w/08580.tif','lbridge':'w/08569.tif','parl':'w/08560.tif','caesar':'w/caesar.jpg','stone1880':'w/stone1880.jpg'}
+KIT='oldcases2 waveblue stormcoast crowdsun citybusred arrivalswalk terminal darkwater olddoorhandle babyhand currybowl redspice pierpeople cobbles meadow aerialfields stationcrowd neistskye walesforest'.split();A={'regina1':'w/regina1_big.jpg','embank':'w/08580.tif','lbridge':'w/08569.tif','parl':'w/08560.tif','caesar':'w/caesar.jpg','stone1880':'w/stone1880.jpg'}
 miss=[]
 for n in use:
     src=K+f'photos/{n}.jpg' if n in KIT else H+'ph/'+A.get(n,f'd/{n}.jpg')
