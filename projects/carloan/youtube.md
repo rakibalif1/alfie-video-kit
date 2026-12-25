@@ -6,7 +6,7 @@ Other titles for a later test:
 - PCP vs Lease UK: What Happens If You Leave Early? (2026)
 
 # DESCRIPTION
-Five Alfies. One £20,000 car. Five ways to pay: cash, bank loan, HP, PCP and lease. Then, in month 18, all five have to leave the UK. One flies home with £11,000. Two get a bill. Which one would you be?
+Five players. One £20,000 car. Five ways to pay: cash, bank loan, HP, PCP and lease. Then, in month 18, all five have to leave the UK. One flies home with £11,000. Two get a bill. Which one would you be?
 
 THE FIVE WAYS
 1. Cash: you own it on day one, no interest
@@ -40,5 +40,5 @@ PHOTOS
 pcp vs hp, hp vs pcp uk, car finance explained uk, pcp vs lease, lease vs buy car uk, pcp vs loan uk, best way to buy a car uk, hire purchase explained, pcp explained, car leasing uk explained, bank loan for car uk, car finance on a visa uk, buying a car in uk, new to uk car, is pcp worth it, voluntary termination, balloon payment
 
 # PINNED COMMENT
-Which Alfie are you: Cash, Loan, HP, PCP, Lease, or number 6? 👇
+Which player are you: Cash, Loan, HP, PCP, Lease, or number 6? 👇
 (Please do not post your agreement number, registration or address.)

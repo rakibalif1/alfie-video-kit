@@ -4,7 +4,7 @@ usage: mix.py VIDEO_DIR OUTNAME   env MUSIC_DB=-24 LAUGH=0.22 SFX=0.3"""
 import json,subprocess,os,sys
 import numpy as np, soundfile as sf
 K=os.path.dirname(os.path.abspath(__file__));V,NAME=sys.argv[1:3];F=V+'/final';os.makedirs(F,exist_ok=True)
-T=json.load(open(V+'/timeline.json'));D=T['total'];SR=48000;N=int(D*SR);r=lambda c:subprocess.run(c,check=True)
+T=json.load(open(V+'/timeline.json'));D=T['total'];SR=48000;N=int(D*SR);r=lambda c,**k:subprocess.run(c,check=True,**k)
 def load(p,flt='anull'):
     b=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',flt,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout
     return np.frombuffer(b,np.float32).reshape(-1,2)
@@ -12,7 +12,7 @@ mix=np.zeros((N,2),np.float32)
 def put(x,t,g):
     i=max(0,int(t*SR));x=x[:N-i];mix[i:i+len(x)]+=x*g
 json.dump([{'t':s['t0'],'mood':s['mood']} for s in T['scenes']],open(F+'/moods.json','w'))
-r([sys.executable,K+'/../../tools/music_bed.py',str(D),F+'/moods.json',F+'/bed.wav'])
+r([sys.executable,K+'/../../tools/music_bed.py',str(D),F+'/moods.json',F+'/bed.wav'],env={'MUSIC_STYLE':T['meta'].get('look',''),**os.environ})
 put(load(V+'/audio/vo115.wav'),0,1)
 m=load(F+'/bed.wav')[:N].copy();fi,fo=int(1.5*SR),4*SR;m[:fi]*=np.linspace(0,1,fi)[:,None];m[-fo:]*=np.linspace(1,0,fo)[:,None];put(m,0,10**(float(os.environ.get('MUSIC_DB','-24'))/20))
 S={f[:-4]:load(f'{K}/sound/{f}') for f in os.listdir(K+'/sound') if f.endswith('.wav') and not f.startswith('voice')}

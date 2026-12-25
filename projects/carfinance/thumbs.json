@@ -14,7 +14,7 @@
   "lift": 1.1,
   "text": [
    [
-    "£3,000",
+    "\u00a33,000",
     35,
     50,
     230,
@@ -30,7 +30,7 @@
     -3
    ]
   ],
-  "photo": "dealer",
+  "photo": "garagegate",
   "blur": 1.5
  },
  {
@@ -64,10 +64,10 @@
     -2
    ]
   ],
-  "photo": "dealer",
+  "photo": "emptylot",
   "blur": 1.5,
   "pill": [
-   "£3,000 MORE",
+   "\u00a33,000 MORE",
    40,
    545,
    "#14213D",
@@ -90,7 +90,7 @@
   "lift": 1.1,
   "text": [
    [
-    "£353",
+    "\u00a3353",
     40,
     30,
     270,
@@ -106,10 +106,10 @@
     -2
    ]
   ],
-  "photo": "dealer2",
+  "photo": "carfront",
   "blur": 3,
   "pill": [
-   "REAL PRICE: £22,709",
+   "REAL PRICE: \u00a322,709",
    40,
    545,
    "#D1201F",
