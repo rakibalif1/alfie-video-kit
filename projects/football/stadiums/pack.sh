@@ -4,11 +4,12 @@ cd /home/user/stadiums; F=full/final; N=10_lost_football_stadiums_printed_paper_
 python3 - <<'P'
 import json,re
 R='/home/user/alfie-video-kit/projects/football/stadiums/';D='/home/user/stadiums/';M=json.load(open(D+'pics/meta_alias.json'));S=open(R+'engine/spec.js').read();U=sorted(set(re.findall(r"'p','(\w+)'",S))|{x for q in re.findall(r"'b','(\w+)','(\w+)'",S) for x in q})
-cc=[];pd=[];full=[]
+g={};full=[]
 for n in U:
     m=M[n];by=re.sub(r'\s*\(.*','',(m['by'] or '')).replace('Unknown authorUnknown author','unknown').strip(' "');t=re.sub(r', Bestanddeelnr.*|\.\w+$','',m['t'])
-    full.append(f"{n} | {m['t']} | {m['lic']} | {by}\n");(cc if m['lic'].startswith('CC') else pd).append(f"{t}, {by}, {m['lic']}" if m['lic'].startswith('CC') else t)
-cr='Free licence photos, cropped (Wikimedia Commons): '+'; '.join(cc)+'.\nPublic domain (Wikimedia Commons): '+'; '.join(pd)+'.'
+    by=re.sub(r'@\S+| ~ .*| at English Wikipedia| from .*|Flickr user: |No machine-readable author provided. |~commonswiki assumed|, Manchester, UK','',by).strip();t=re.sub(r' ?- geograph.*| \(\d{6,}\)','',t).strip()
+    full.append(f"{n} | {m['t']} | {m['lic']} | {by}\n");g.setdefault((by,m['lic']) if m['lic'].startswith(('CC','No')) else ('public domain',''),[]).append(t)
+cr='Photos from Wikimedia Commons, cropped. '+'; '.join(f"{by}, {lic}: {', '.join(t)}" if lic else f"Public domain: {', '.join(t)}" for (by,lic),t in sorted(g.items(),key=lambda x:x[0][1]=='' ))+'.'
 m=open(R+'youtube.md').read().replace('{{CHAPTERS}}',open(D+'full/chapters_yt.txt').read()).replace('{{CREDITS}}',cr)
 d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].split('# PINNED')[0].strip();print('description',len(d),'tags',len(t));assert len(d)<5000 and len(t)<=500 and '<' not in d and '{{' not in m
 open(D+'full/final/youtube.md','w').write(m);open(D+'credits_all.txt','w').writelines(full);print(cr)
