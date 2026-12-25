@@ -2,8 +2,8 @@
 import os
 from PIL import Image
 S='/home/user/xmas-job/pics/d/';O='/home/user/xmas/full/page/pics/';os.makedirs(O,exist_ok=True)
-A={'crowd1901':'crowd'} # file name -> name in spec.js
-B={'preston':(40,212,1245,880),'bartram':(400,0,1420,1290)}
+A={'crowd1901':'crowd','dinner1958':'dinner'} # file name -> name in spec.js
+B={'craven':(6,4,462,260),'bloomfield':(0,0,500,215),'preston':(40,212,1245,880),'bartram':(400,0,1420,1290)}
 for f in sorted(os.listdir(S)):
     n=f[:-4];im=Image.open(S+f).convert('RGB')
     if n in B: im=im.crop(B[n])
