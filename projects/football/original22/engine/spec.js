@@ -1,5 +1,5 @@
 // What the film shows.  [time, shot, ...args]; times like 's3.2:word' = scene 3, line 2, on that word
-const PCAP={highbury:'Highbury, the old home of Arsenal',bridge:'Stamford Bridge, the home of Chelsea',dock:'The stadium in the dock, Liverpool',goodison:'Goodison Park, the old home of Everton',kop:'Anfield, Liverpool',oldtrafford:'Old Trafford, Manchester',spurs:'The old home of Tottenham, 1991',spurs2:'Tottenham, 1991',villa:'Villa Park, Birmingham',maine:'Maine Road, the last City match there, 2003',elland:'Elland Road, Leeds',sixfields:'Sixfields, Northampton',ewood:'Ewood Park, Blackburn',selhurst:'Selhurst Park, the home of Crystal Palace',ayresome:'Ayresome Park, Middlesbrough, 1991',ayresome2:'The gates of Ayresome Park',forest:'The City Ground, Nottingham',forest2:'The City Ground, next to the river',qpr:'Loftus Road, West London',qpr2:'Loftus Road, 2025',saints:'St Mary\'s Stadium, Southampton',saints2:'St Mary\'s Stadium',portman:'Portman Road, Ipswich, 1991',oldham:'Boundary Park, Oldham',oldham2:'Boundary Park',shu:'Bramall Lane, Sheffield',shu2:'Bramall Lane',shw:'The Kop at Hillsborough, Sheffield',shw2:'The clock at Hillsborough',carrow:'Carrow Road, Norwich',carrow2:'Carrow Road, a full house',selhurst2:'Selhurst Park, the shared home',plough:'The new Plough Lane, 2021',fergie:'Old Trafford',wembley:'Wembley Stadium, London',wembley2:'Wembley Stadium, London',wembold:'The old Wembley Stadium, London',ewood2:'Ewood Park, Blackburn',colchester:'The stadium in Colchester',hills91:'Hillsborough, Sheffield, 1991',milton:'The stadium in Milton Keynes',common:'Wimbledon Common, London'};
+const PCAP={highbury:'Highbury, the old home of Arsenal',bridge:'Stamford Bridge, the home of Chelsea',dock:'The stadium in the dock, Liverpool',goodison:'Goodison Park, the old home of Everton',kop:'Anfield, Liverpool',oldtrafford:'Old Trafford, Manchester',spurs:'The old home of Tottenham, 1991',spurs2:'Tottenham, 1991',villa:'Villa Park, Birmingham',maine:'Maine Road, the last City match there, 2003',elland:'Elland Road, Leeds',sixfields:'Sixfields, Northampton, 2023',ewood:'Ewood Park, Blackburn',selhurst:'Selhurst Park, the home of Crystal Palace',ayresome:'Ayresome Park, Middlesbrough, 1991',ayresome2:'The gates of Ayresome Park',forest:'The City Ground, Nottingham',forest2:'The City Ground, next to the river',qpr:'Loftus Road, West London',qpr2:'Loftus Road, 2025',saints:'St Mary\'s Stadium, Southampton',saints2:'St Mary\'s Stadium',portman:'Portman Road, Ipswich, 1991',oldham:'Boundary Park, Oldham',oldham2:'Boundary Park',shu:'Bramall Lane, Sheffield',shu2:'Bramall Lane',shw:'The Kop at Hillsborough, Sheffield',shw2:'The clock at Hillsborough',carrow:'Carrow Road, Norwich, 2007',carrow2:'Carrow Road, a full house',selhurst2:'Selhurst Park, the shared home',plough:'The new Plough Lane, 2021',fergie:'Old Trafford',wembley:'Wembley Stadium, London',wembley2:'Wembley Stadium, London',wembold:'The old Wembley Stadium, London',ewood2b:'Ewood Park, Blackburn',colchester:'The stadium in Colchester',hills91:'Hillsborough, Sheffield, 1991',milton:'The stadium in Milton Keynes',common2:'Wimbledon Common, London',afcw16:'AFC Wimbledon at Wembley, 2016',afcwram:'AFC Wimbledon in their early years'};
 const W0=[...ORD];
 const SPEC={
 s0:{cam:[
@@ -74,7 +74,7 @@ s3:{cam:[
  ['s3.10-.15','run','coventry',2017.7,2026.2,{k:[['s3.10:back-.2',2024],['s3.10:Premier',2026.02]]}],
  ['s3.10:took-.15','st',1,[['coventry',240,{a:'cheer',m:{beard:1,hair:5}}],['coventry',180,{a:'cheer',m:{skin:0,hair:5,beard:1}}],['coventry',300,{a:'cheer',m:{skin:2,hair:5,beard:1}}]],{z:2.7}],
  ['s3.11-.12','Z',''],
- ['s3.12-.15','p','ewood2',{z:[1.04,1.14]}],
+ ['s3.12-.15','p','ewood2b',{z:[1.04,1.14]}],
  ['s3.12:England+.1','st',1,[['blackburn',240,{a:'cheer',m:{crown:1}}],['cup',290,{s:1.3}],['cup',190,{s:1.3}]],{z:2.6}],
  ['s3.12:Relegated-.1','run','blackburn',1996,1999.8,{k:[['s3.12:later',1998.95]]}],
  ['s3.13-.15','run','blackburn',2010,2012.6,{k:[['s3.13:fell',2011.95]]}],
@@ -88,7 +88,7 @@ s4:{cam:[
  ['s4.1-.15','p','selhurst',{z:[1.12,1.02]}],
  ['s4.1:with-.2','run','palace',1992.2,1993.7,{k:[['s4.1:points',1992.95]]}],
  ['s4.1:No-.1','st',2,[['palace',240,{a:'sad'}],['palace',190,{a:'sad',m:{skin:0,hair:1}}],['palace',290,{a:'sad',m:{skin:1,hair:3}}]],{z:2.6}],
- ['s4.2-.15','p','ayresome2',{z:[1.0,1.1]}],
+ ['s4.2-.15','run','boro',2003,2006.9,{k:[['s4.2:fifteen-.3',2006.7]]}],
  ['s4.2:fifteen-.25','st',1,[...[...Array(15)].map((_,i)=>['boro',132+(i%8)*28+(i>7?14:0),{y:i>7?2:-12,m:{skin:[0,1,0,2,0][i%5],hair:i%6}}]),['boro',356,{y:2,a:'up',at:'s4.2:sixteen',tw:'no',m:{skin:3}}]],{z:1.9}],
  ['s4.2:around-.15','p','ayresome',{z:[1.14,1.03]}],
  ['s4.2:It-.1','st',1,[['boro',205,{a:'cheer',m:{skin:0,hair:3}}],['boro',250,{a:'cheer',m:{skin:2,hair:4}}],['boro',295,{a:'cheer',m:{skin:0,hair:2}}]],{z:2.7}],
@@ -101,7 +101,7 @@ s4:{cam:[
  ['s4.6-.12','Z','wow'],
  ['s4.7-.15','p','qpr2',{z:[1.0,1.1]}],
  ['s4.7:they-.2','st',1,[['qpr',240,{y:-50,a:'idle',m:{},act:[['s4.7:best','cheer']]}],['wall',240,{s:1.1}],['arsenal',150,{at:'s4.7:Arsenal-.1',a:'sad'}],['spurs',305,{at:'s4.7:Tottenham-.1',a:'sad',f:1}],['chelsea',345,{at:'s4.7:Chelsea-.1',a:'sad',f:1}]],{z:2.0}],
- ['s4.8-.15','p','saints',{z:[1.02,1.12]}],
+ ['s4.8-.15','p','saints2',{z:[1.02,1.12]}],
  ['s4.8:He-.15','st',1,[['saints',120,{mv:[['s4.8:He-.1',280,1.3]],lin:1,sp:16,act:[['s4.8:seven','kick'],['s4.8:seconds','cheer']]}],['ball',134,{mv:[['s4.8:He-.1',294,1.3],['s4.8:seven+.1',375,.4]],lin:1}],['goal',335,{s:1.3}],['yellow',345,{f:1}]],{z:1.8}],
  ['s4.8:No-.1','st',1,[['saints',240,{a:'cheer',s:1}],['clock',310,{s:1.3}],['rocket',170,{s:.9,my:[['s4.8:faster-.3',-190,1.0,1]]}]],{z:2.2}],
  ['s4.9-.12','st',1,[['green',145],['purple',170],['zara',200,{mv:[['s4.9:find',330,2.2]],talk:['s4.9','s4.9@end']}],['yellow',300,{a:'cheer'}],['grey',335,{a:'cheer'}]],{z:2.2}],
@@ -131,7 +131,7 @@ s6:{cam:[
  ['s6.1:So-.1','st',1,[['grey',240,{a:'up',say:[['s6.1:let','PLAY AGAIN?',2.4,44]],m:{hair:5}}],['arsenal',170,{}],['shu',310,{f:1}]],{z:2.5}],
  ['s6.2-.12','st',1,[['shu',170,{act:[['s6.2:lost','sad']]}],['arsenal',310,{f:1}],['ball',240,{mv:[['s6.2:whole',285,.8],['s6.2:again',200,.8]],rot:9}],['ref',240,{y:-8}]],{z:2.2}],
  ['s6.3-.12','Z','happy'],
- ['s6.4-.15','p','shw',{z:[1.02,1.12]}],
+ ['s6.4-.15','p','hills91',{z:[1.02,1.12]}],
  ['s6.4:lose-.3','st',3,[['shw',240,{a:'sad'}],['shw',190,{a:'sad',m:{skin:0,hair:3}}],['shw',290,{a:'sad',m:{skin:3,hair:4}}]],{z:2.6,night:.2}],
  ['s6.5-.15','st',3,[['goal',325,{s:1.3}],['shw',170,{act:[['s6.5+.1','kick'],['s6.5:five','cheer']]}],...[0,1,2,3,4].map(i=>['ball',184,{at:'s6.5+'+(.15+i*.32).toFixed(2),tw:'no',mv:[['s6.5+'+(.15+i*.32).toFixed(2),330+i*5,.4]],jp:[['s6.5+'+(.15+i*.32).toFixed(2),18+i*8,.4]]}])],{z:2.0}],
  ['s6.5:They/2-.1','st',3,[['goal',305,{s:1.3}],['yellow',305,{act:[['s6.5:penalties','fall']]}],['shw',200,{act:[['s6.5:penalties-.1','kick']]}],['ball',216,{mv:[['s6.5:penalties',290,.35]],jp:[['s6.5:penalties',20,.35]]}]],{z:2.3}],
@@ -160,10 +160,10 @@ s8:{cam:[
  ['s8.1:And/2-.1','over',{}],
  ['s8.2-.15','st','dark',[['afcw',170],['afcw',210,{m:{skin:2,hair:4}}],['afcw',270,{m:{hair:3},f:1}],['afcw',310,{m:{skin:3,hair:4},f:1}]],{z:2.3}],
  ['s8.2:put-.2','over',{coin:'s8.2:put'}],
- ['s8.3-.15','p','common',{z:[1.0,1.1]}],
+ ['s8.3-.15','p','common2',{z:[1.0,1.1]}],
  ['s8.3:They-.15','st',5,[['afcw',160,{a:'run'}],['afcw',200,{a:'run',m:{skin:2,hair:4}}],['afcw',240,{a:'run',m:{hair:3}}],['afcw',280,{a:'run',m:{skin:3,hair:4}}],['afcw',320,{a:'run',m:{skin:1,hair:5}}]],{z:2.1,sc:110}],
  ['s8.3:still-.3','st',4,[['afcw',190,{a:'cheer'}],['cup',240,{s:1.4}],['afcw',290,{a:'cheer',m:{skin:2,hair:4}}]],{z:2.6}],
- ['s8.4-.15','st',3,[['afcw',170,{a:'cheer'}],['afcw',240,{a:'cheer',m:{skin:3,hair:4}}],['afcw',310,{a:'cheer',m:{hair:3}}]],{z:2.4}],
+ ['s8.4-.15','p','afcw16',{z:[1.0,1.12]}],
  ['s8.4:own-.4','p','plough',{z:[1.02,1.14]}],
  ['s8.5-.12','Z',''],
  ['s8.6-.12','A','happy'],['s8.6:press-.25','ttl',0,['afcw'],{w:1,txt:'PRESS START',big:1,a:'run0'}]],
