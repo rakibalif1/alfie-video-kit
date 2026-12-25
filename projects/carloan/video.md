@@ -100,7 +100,7 @@ REX: [clear] Player four, PCP. Only £353 a month. Why so cheap? Because a big b
   > @£8,000 price £8,000 | THE LAST BILL | r
 PETE: [honest] I was hoping nobody would read page nine.
   > bg bosspaper
-  > @nine mid s PAGE 9
+  > @nine top s PAGE 9
 REX: [clear] And player five, lease. About £220 a month. But it is only renting. The car is never hers.
   > bg flatroad
   > @renting bg keylock
@@ -264,7 +264,7 @@ REX: [firm] And our genius, lease? There is no half rule for her. The fee is oft
   > @Some low r OR EVEN £3,960
 LINA: [alarmed] A bill? But I was the genius!
   > bg undercover
-  > @0 word A BILL?!
+  > @0 top r A BILL?!
 PETE: [calm] Can I still have the autograph? On my bill? [JOKE]
   > @bill bg card8
   > bg typew26
@@ -420,7 +420,7 @@ REX: [warm] And now you know more than the adverts tell you. Good night, players
   > @adverts bg taxineon
   > bg happy33
   > @night bg bokehpink
-  > @0 mid t NOW YOU CHOOSE
+  > @0 top t NOW YOU CHOOSE
   > @players word GOOD NIGHT!
 REX: [warm] Subscribe for more UK newcomer guides. This is general information, not financial advice. Our numbers are examples. Always read your own contract, and check GOV.UK.
   > @not bg sky_sg

@@ -67,7 +67,7 @@ OMAR: [excited] Yes! I washed her. I gave her a name. Princess!
   > @gave bg wetcar
   > @washed top n I WASHED HER
   > @Princess gag princess
-  > @Princess low s PRINCESS
+  > @Princess mid s PRINCESS
 NORA: [calm] You washed the bank's car. [JOKE]
   > bg oldbuilding
   > @0 mid n THE BANK SAYS THANK YOU
@@ -115,7 +115,7 @@ OMAR: [excited] Easy. I will push Princess for the last 5,000 miles!
   > bg cardirt
   > @0 top n FEWER MILES?
   > @push gag princess
-  > @push low s JUST PUSH HER
+  > @push mid s JUST PUSH HER
 NORA: [calm] The miles still count. But your legs will be famous. [JOKE]
   > bg runnerwin
   > @0 top r THE MILES STILL COUNT
@@ -168,7 +168,8 @@ NORA: [clear] So get a loan quote before you visit the dealer. Ask for a soft se
   > @loan mid n GET A LOAN QUOTE
   > @soft clear mid
   > @soft word SOFT SEARCH
-  > @not low t DOES NOT HURT YOUR SCORE
+  > @not clear mid
+  > @not mid t DOES NOT HURT YOUR SCORE
 NORA: [firm] Number three. You wanted to sell the car before you finished paying. Do not do it. Without permission from the lender, Citizens Advice says it is a crime.
   > @Citizens bg tubewait
   > bg blueclassic
@@ -297,7 +298,7 @@ NORA: [firm] Now the viral claims. Claim one. Leave the car at the airport and f
   > @fly bg planeland
   > @debt bg debtdict
   > @sell bg redclassic
-  > @0 word VIRAL CLAIMS
+  > @0 top r VIRAL CLAIMS
   > @Leave clear mid
   > @Leave top n LEAVE IT AT THE AIRPORT?
   > @No word NO
@@ -389,7 +390,6 @@ OMAR: [proud] So I check the total, my visa, and my half month. And I keep my £
   > @keep clear mid
   > @£3,000 price £3,000 | STAYS WITH ME | t
 NORA: [warm] Exactly, Omar. And the next car? That one, you may call Princess. [JOKE]
-  > @That bg happyman
   > bg carsunset
   > @0 top t EXACTLY!
   > @Princess gag princess

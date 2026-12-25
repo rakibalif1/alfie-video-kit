@@ -53,3 +53,14 @@ Notes: one HyperFrames render at a time (lock). Wikimedia allows few searches, s
 ## Pictures and Shorts (Dec 25 2026)
 - `python3 tools/photo_repeat.py ../NAME/video.md`: 0 repeats inside a video and at most 15 photos that other videos used. Find new ones with `cc0.py find`, look at the sheet, `cc0.py keep`, then `depth.py`.
 - No Shorts are made now (owner uses YouTube Studio). If the owner asks again: `git checkout 21219f74 -- projects/studio_kit/shorts.sh projects/studio_kit/tools/shortswatch.sh`.
+
+## LOOKS: every show gets its own world, characters, voices and music (Dec 25 2026)
+Put two lines at the top of video.md. The whole kit (cards, photos, jokes, checks, pack) works the same.
+- `# look: road` road trip: two people in a car, photos on the side of a lorry, UK road-sign cards. Scene header takes `world=city|suburb|motorway|country|village sky=dawn|day|sunset|dusk|night`; `@word world police|bus|tree|goose` sends something past. Example: projects/carinsurance2.
+- `# look: case` detective evidence board: photos are exhibits on cork with red string, sticky notes, stamps. Drawn papers: `screens_case.js`. Gags `princess` (car with a crown), `blanket`. Example: projects/carfinance.
+- `# look: show` TV game show: host, five players at podiums, photos on the studio wall. `five CASH=£0@word | LEASE=*£220` writes the podium screens (`*` or `+` = green and happy, `-` = red and shocked); scores stay from scene to scene; `stage=6` adds player six. Example: projects/carloan.
+- `# cast: BEN=A bm_george | MAYA=S af_heart` names the speakers and picks a voice for each (A and S are the two main places; `show` also has C L H P Z). Use new names and voices for a new show.
+- Music changes with the look by itself (MUSIC_STYLE in tools/music_bed.py).
+- New look = one file `engine/looks/NAME.mjs` (exports files, word, page); build people with `person()` from people.mjs.
+- Before the voice exists: `tools/fake_timeline.py VIDEO.md OUT`, then `node engine/scene.mjs OUT` and `./sheets.sh OUT` show every page with guessed timing. `tools/static_words.py OUT` lists the words where a new photo is needed.
+- `tools/photo_repeat.py` also catches the same picture saved under two names.
