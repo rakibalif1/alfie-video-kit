@@ -1355,3 +1355,23 @@ scr_cf_penny | drawn by studio_kit | own work | studio_kit | -
 bath_weir | File:Puente Pulteney, Bath, Inglaterra, 2014-08-12, DD 51.JPG | CC BY-SA 4.0 | Diego Delso, delso.photo | commons.wikimedia.org
 bath_abbey | File:Bath Abbey Exterior, Somerset, UK - Diliff.jpg | CC BY-SA 3.0 | Diliff | commons.wikimedia.org
 warwick_castle | File:Warwick Castle - Engine House, Waterwheel, Weir, and Old Castle Bridge.jpg | CC BY-SA 4.0 | DeFacto | commons.wikimedia.org
+v_type | macbook-laptop_CJSRRVR4JE.jpg | CC0 | stocksnap.io | stocksnap.io
+v_calendar | date-january_UMIOY6CVUM.jpg | CC0 | stocksnap.io | stocksnap.io
+v_phonecal | negative-space-laptop-windows-black-calendar-pen-postit-desk-office-breakingpic-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+v_orangeclock | negative-space-red-brick-wall-clock-kaboompics-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+v_alarm | negative-space-clocks.jpg | CC0 | negativespace.co | negativespace.co
+v_bridge | london-eye.jpg | CC0 | isorepublic.com | isorepublic.com
+v_phonebox | shard-london_3IGCAQFWQC.jpg | CC0 | stocksnap.io | stocksnap.io
+v_taxibus | negative-space-cloudy-street-london-Custom-1.jpg | CC0 | negativespace.co | negativespace.co
+v_city | england-europe_E61C806107.jpg | CC0 | stocksnap.io | stocksnap.io
+v_silh | negative-space-couple-walking-horizontal.jpg | CC0 | negativespace.co | negativespace.co
+v_stress | man-waiting_8YM7T7AERK.jpg | CC0 | stocksnap.io | stocksnap.io
+v_routemaster | negative-space-worldmap-compass.jpg | CC0 | negativespace.co | negativespace.co
+v_business | negative-space-yellow-sweater-meeting.jpg | CC0 | negativespace.co | negativespace.co
+v_cases | baggage-luggage_IFK3M3WSV4.jpg | CC0 | stocksnap.io | stocksnap.io
+v_boardmen | negative-space-people-airport-Custom.jpg | CC0 | negativespace.co | negativespace.co
+v_calc | calculator-math_TD1JOZO7IX.jpg | CC0 | stocksnap.io | stocksnap.io
+v_jetbridge | airplane-tail_SU2QCIBDJN.jpg | CC0 | stocksnap.io | stocksnap.io
+v_callman | man-smiling_6DRHQVHUIH.jpg | CC0 | stocksnap.io | stocksnap.io
+v_feetup | negative-space-blank-note-desk.jpg | CC0 | negativespace.co | negativespace.co
+v_towerb | red-bus_IFZYRGBZZS.jpg | CC0 | stocksnap.io | stocksnap.io
