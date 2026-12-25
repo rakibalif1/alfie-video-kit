@@ -1289,3 +1289,8 @@ u_notes | negative-space-books-coffee-iphone-mobile-notepad-freestock-thumb-1.jp
 u_dict | dictionary-page_ELRF6CYOHI.jpg | CC0 | stocksnap.io | stocksnap.io
 u_over | laptop-typing_YBKJ1G35EX.jpg | CC0 | stocksnap.io | stocksnap.io
 u_gradhug | graduation.jpg | CC0 | isorepublic.com | isorepublic.com
+jetengine | negative-space-airplane-engine-turbine-large-fly-thumb-1.jpg | CC0 | negativespace.co | negativespace.co
+london_shard | shard-skyline.jpg | CC0 | isorepublic.com | isorepublic.com
+face_beard | business-man_7BQNRHB6EX.jpg | CC0 | stocksnap.io | stocksnap.io
+face_stress | hospital-patient_OHIFBU89LZ.jpg | CC0 | stocksnap.io | stocksnap.io
+face_visor | girl-sunglasses_ICTG923GZZ.jpg | CC0 | stocksnap.io | stocksnap.io
