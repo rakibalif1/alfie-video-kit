@@ -1,0 +1,47 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Fr;src:url(f/fredoka.ttf);font-weight:300 700}@font-face{font-family:An;src:url(f/Anton-Regular.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;background:#3a2a20;font-family:Fr}
+#w{position:absolute;left:0;top:0;width:5200px;height:3000px}#w>*{position:absolute}
+.tab{left:-1500px;top:-1200px;width:8200px;height:5400px;background:url(pics/wood.jpg);background-size:2700px}
+.pg{top:120px;width:2300px;height:2760px;background:#f7efdc;box-shadow:0 40px 90px #0009;overflow:hidden}
+.pg .hd{position:absolute;left:0;top:0;width:100%;height:250px;background:#d3202a;color:#fff;font:700 128px Fr;padding:44px 90px;letter-spacing:1px}
+.pg .st{position:absolute;border-radius:50%;border:60px solid #0000000b}
+.slot{border:7px dashed #c9b991;border-radius:34px;color:#cfc09a;font:700 170px Fr;display:flex;align-items:center;justify-content:center;background:#efe5cb}
+.sk{border-radius:34px;background:#fff;padding:26px;box-shadow:0 10px 22px #0005}
+.sk .in{position:relative;width:100%;height:100%;border-radius:18px;overflow:hidden;background-size:cover;background-position:center}
+.sk .lb{position:absolute;left:0;bottom:0;padding:14px 40px 16px 34px;background:#111;color:#fff;font:700 74px Fr;border-top-right-radius:26px}
+.sk .no{position:absolute;right:24px;top:20px;background:#fff;color:#111;font:700 52px Fr;border-radius:50%;width:96px;height:96px;display:flex;align-items:center;justify-content:center}
+.sk .gl{position:absolute;inset:-30%;background:linear-gradient(105deg,#fff0 42%,#fffb 48%,#fff3 52%,#fff0 60%)}
+.foil{position:absolute;inset:0;background:conic-gradient(from 20deg at 50% 50%,#ffe9a8,#e4a93a,#fff6d0,#c98519,#ffe08a,#f8c552,#fff3c4,#d2952a,#ffe9a8)}
+.big{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;font:400 430px/1 An;color:#c1121f;-webkit-text-stroke:10px #fff;paint-order:stroke fill}.big small{font:700 92px Fr;color:#111;-webkit-text-stroke:0;margin-top:14px}
+.hand{font:700 110px Fr}
+</style><div id=w></div><script src=time.js></script><script src=lib.js></script><script>
+const w=document.getElementById('w');el(w,'tab');
+const p1=el(w,'pg',{left:'280px'},'<div class=hd>THE CLUB THAT STARTED AGAIN</div><div class=st style="left:1500px;top:1900px;width:900px;height:900px"></div>'),p2=el(w,'pg',{left:'2590px'},'<div class=hd style="background:#1d3f8f">THE WAY BACK UP</div><div class=st style="left:-300px;top:300px;width:900px;height:900px"></div>');
+el(w,'',{left:'2580px',top:'120px',width:'10px',height:'2760px',background:'#0004',boxShadow:'0 0 90px 50px #0003'});
+const S=[];let n=0;
+function stick(o){const s=o.noslot?0:el(w,'slot',{left:o.x+'px',top:o.y+'px',width:o.w+'px',height:o.h+'px'},o.slot||String(++n));
+ const e=el(w,'sk',{left:o.x-10+'px',top:o.y-10+'px',width:o.w+20+'px',height:o.h+20+'px',zIndex:5+S.length},`<div class=in style="background-image:url(pics/${o.p||'x'}.jpg);background-position:${o.pos||'center'}">${o.big?`<div class=foil></div><div class=big style="${o.bs||''}">${o.big}</div>`:''}${o.lb?`<div class=lb>${o.lb}</div>`:''}<div class=gl></div></div>`);
+ S.push({...o,e,gl:e.querySelector('.gl')})}
+const K=[];
+function build(){
+ const a=at(0,'london'),mv=at(0,'another'),no=at(0,'no'),pk=at(1,'park'),ask=at(1,'asked'),two=at(1,'two'),nc=at(2,'club'),nine=at(2,'nine'),fy=at(2,'fourteen'),wem=at(2,'wembley'),th=at(2,'three'),gu=at(3,'guess'),cb=at(3,'club');
+ const x1=390,x2=1450,y1=440,y2=1240,y3=2040,X=2700,X2=3760;
+ stick({x:x1,y:y1,w:1000,h:700,p:'selhurst2',lb:'London',t:a-.35,r:-1.5});
+ stick({x:x2,y:y1,w:1000,h:700,p:'milton',lb:'90 km away',t:mv-.2,r:2,pos:'60% 50%'});
+ stick({x:x2+120,y:y1+130,w:760,h:430,big:'NO.',t:no-.12,r:-9,slot:' ',noslot:1});
+ stick({x:x1,y:y2,w:1000,h:700,p:'common2',lb:'The park',t:pk-.3,r:1.5});
+ stick({x:x2,y:y2,w:1000,h:700,p:'park',lb:'Who wants to play?',t:ask-.1,r:-2,pos:'50% 70%'});
+ stick({x:x1+500,y:y3+10,w:1120,h:740,big:'230<small>people turned up</small>',t:two-.12,r:-2});
+ stick({x:X,y:y1,w:1000,h:700,p:'afcwram',lb:'The new club',t:nc-.15,r:1.2,pos:'50% 60%'});
+ stick({x:X2,y:y1,w:1000,h:700,big:'9<small>level nine</small>',t:nine-.2,r:-2.5});
+ stick({x:X,y:y2,w:1000,h:700,p:'afcw16',lb:'Wembley, 2016',t:wem-.25,r:-1.2});
+ stick({x:X2,y:y2,w:1000,h:700,big:'3<small>level three</small>',t:th-.15,r:2,bs:'color:#1d3f8f'});
+ stick({x:X+500,y:y3+10,w:1120,h:740,p:'milton',lb:'Oh. You again.',t:cb-.15,r:1.5,slot:'?'});
+ // draw order of slots
+ K.push({t:0,x:1420,y:1000,z:.8},{t:a-.6,d:.9,x:890,y:800,z:1.32,r:-1},{t:mv-.55,d:.7,x:1950,y:800,z:1.32,r:1},{t:no+.9,d:.9,x:1950,y:800,z:1.42,r:.4},{t:pk-.75,d:.8,x:890,y:1600,z:1.32,r:1},{t:ask-.4,d:.7,x:1950,y:1600,z:1.32,r:-1},{t:two-.5,d:.6,x:1450,y:2410,z:1.24,r:0},{t:nc-.75,d:.9,x:3200,y:800,z:1.32,r:1},{t:nine-.5,d:.6,x:4260,y:800,z:1.32,r:-1},{t:fy-.2,d:1,x:3500,y:1300,z:.8,r:0},{t:wem-.6,d:.6,x:3200,y:1600,z:1.36,r:-1},{t:th-.5,d:.6,x:4260,y:1600,z:1.32,r:1},{t:gu-.2,d:.9,x:3760,y:2420,z:1.25,r:0},{t:TL.dur-1.7,d:1.8,x:3740,y:1560,z:.56,r:0});
+}
+build();
+window.seek=t=>{setCam(w,move(t,K),t);for(const s of S){const k=pr(t,s.t-.16,.2),land=t-s.t;if(k<=0){s.e.style.visibility='hidden';continue}const h=1-k*k,sq=land>0&&land<.3?Math.sin(land/.3*Math.PI)*-.018:0;s.e.style.visibility='visible';s.e.style.transform=`translate(${h*260}px,${-h*330}px) rotate(${s.r+h*16}deg) scale(${1+h*.55+sq})`;s.e.style.boxShadow=`${8+h*160}px ${10+h*200}px ${20+h*70}px rgba(0,0,0,${.34-h*.12})`;s.gl.style.transform=`translateX(${mix(-75,75,cl((land+.05)/1.1))}%)`}};
+window.CUES=S.map(s=>[s.big?'slapbig':'slap',s.t]);
+</script>
