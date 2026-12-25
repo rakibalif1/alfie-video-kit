@@ -3,12 +3,13 @@ Football clubs, explained. English football first, then Europe. Viewers: fans ev
 Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK badge, saffron/navy/cream palette.
 
 ## Brand
-- **CHANGING (Dec 25 2026, owner):** the owner does not like the first logo. New colours: RED, BLACK and WHITE. Five choices in `setup/logo_choices/` (made by `kit/logos.mjs`), waiting for the owner's number. Orange, green and the old mark below go away once it is chosen; then redraw profile picture, banner and watermark. Never copy a real club badge: ideas and colours only.
-- Logo: bold C (a book cover with page lines) holding a classic football. Source: `kit/mark.mjs`. Art: `node kit/art.mjs` (run in kit/), then `shot.cjs`.
+- Logo: **the Little Devil** (owner's choice, Dec 25 2026, number 2 of 5): a football with small horns whose tail makes the C, on black. Source: `kit/mark.mjs`. All channel art: `node kit/art.mjs` (run in kit/), then `shot.cjs`. Other choices: `kit/logos.mjs`.
 - Brand idea: an encyclopedia of clubs. Every club is a VOLUME with plain colours and a year on the spine. Never a badge.
-- Colours: Winter Ball Orange #FF5B1F (signature: ball used in snow), Pitch Ink #13231C, Chalk #FBF8F0, Grass #1E7A4C.
+- Colours: Red #D3122A, Black #121113, White #FFFFFF. Nothing else in the branding.
 - Fonts (OFL, in kit/fonts): Alfa Slab One for names and years, Barlow for text, Barlow Condensed for labels.
-- The logo and orange appear in every video for a moment. The rest of each show has its own look.
+- The logo and red, black and white appear in every video for a moment. The rest of each show has its own look.
+
+- The logo is a little cheeky, but the channel supports no club: treat every club the same.
 
 ## Shows (each has its own look, voices and music)
 | Show | Look | Use for |

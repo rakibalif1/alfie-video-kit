@@ -2,6 +2,8 @@
 
 Never send me a password or a code. You type them only on YouTube.
 
+Already made the channel with the old orange art? Do only step 3: upload the three new pictures over the old ones.
+
 ## 1. Create the channel
 1. Sign in to YouTube with the same Google account as your first channel.
 2. Open **youtube.com/channel_switcher**

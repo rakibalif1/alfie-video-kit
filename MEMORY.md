@@ -482,3 +482,5 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - English football history and rankings, under the same Google account, same repo, same quality rules. Start prompt: projects/football/NEW_CHAT_PROMPT.md. All football work lives in projects/football/. That chat may commit and push to kit-v1.
 - The rules "only UK newcomers + student life", "Sam + Alfie" and the GOV.UK badge are for the first channel (@desithinkersuk) only. Football shows get their own looks, narrators and music.
 - No match clips, TV footage, commentary audio, club badges, league logos or press photos of players. No jokes about football disasters.
+- NAME: **Clubopedia** (owner, Dec 25 2026). LOGO: the Little Devil (football with horns, its tail makes the C). Colours red, black, white only. Rules: projects/football/CHANNEL.md, art: projects/football/kit, upload files: projects/football/setup/pack.
+- Logos and names: show the owner 3 to 5 choices on one sheet (big, round, tiny) with a recommendation BEFORE building the whole pack.
