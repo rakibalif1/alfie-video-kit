@@ -38,7 +38,7 @@
    "#D1201F",
    70
   ],
-  "photo": "london_night",
+  "photo": "london_shard",
   "blur": 1
  },
  {
@@ -80,7 +80,7 @@
    "#FFD60A",
    84
   ],
-  "photo": "edinburgh",
+  "photo": "dundee_law",
   "blur": 2
  },
  {
@@ -122,7 +122,7 @@
    "#D1201F",
    88
   ],
-  "photo": "bigben",
+  "photo": "westminster_dawn",
   "blur": 1.5
  }
 ]
