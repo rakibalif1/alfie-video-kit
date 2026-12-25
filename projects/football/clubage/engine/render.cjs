@@ -6,6 +6,6 @@ const p=await br.newPage({viewport:v?{width:1080,height:1920}:{width:1920,height
 await p.goto('file://'+(process.env.VD||'/home/user/clubage/full')+'/page/index.html',{timeout:120000});
 for(let c=0;F0+c*L<F1;c++){const n=`${out}/${String(c).padStart(4,'0')}`;if(fs.existsSync(n+'.mp4'))continue;try{fs.mkdirSync(n+'.lock')}catch(e){continue}
 const s=F0+c*L,e=Math.min(F1,s+L),ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',String(FPS),'-i','-','-c:v','libx264','-threads','1','-crf','17','-preset','medium','-g','48','-pix_fmt','yuv420p','-vf','scale=in_range=pc:out_color_matrix=bt709:out_range=tv,noise=alls=2:allf=t','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-f','mp4',n+'.tmp'],{stdio:['pipe','inherit','inherit']});const done=new Promise(r=>ff.on('close',r));
-for(let f=s;f<e;f++){await p.evaluate(t=>seek(t),f/FPS);const j=await p.screenshot({type:'jpeg',quality:95});if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once('drain',r))}
+let lk,lj;for(let f=s;f<e;f++){const k=await p.evaluate(t=>seek(t),f/FPS);const j=typeof k=='string'&&k===lk?lj:await p.screenshot({type:'jpeg',quality:95});lk=k;lj=j;/* stop-motion films hand back a key: same key, same picture */if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once('drain',r))}
 ff.stdin.end();const code=await done;if(code||bad){console.log('FAIL',c,code,bad);process.exit(1)}fs.renameSync(n+'.tmp',n+'.mp4');fs.rmdirSync(n+'.lock');console.log('piece',c,'done')}
 await br.close()})();

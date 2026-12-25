@@ -9,3 +9,10 @@ const pics=new Set();CAM.forEach((c,i)=>{c.e=CAM[i+1]?CAM[i+1].t:x.TL.dur;const 
 for(const s of ST)for(const q of s.items||[]){const n=typeof q[1]=='string'?q[1]:q[1][0];if(!names.has(n)){bad++;console.log('NO PROP',n)}if(q[5]!=null){const t=T(q[5],s.k);if(t<s.t-.3||t>s.e)console.log('  item outside',s.k,q[0],q[5],t.toFixed(1),s.t.toFixed(1),s.e.toFixed(1))}const o=q[6]||{};if(o.out)T(o.out,s.k);if(o.act)T(o.act[0],s.k);if(o.fly)T(o.fly,s.k);if(o.sink)T(o.sink[0],s.k);(o.mv||[]).forEach(m=>T(m[0],s.k))}
 for(const s of ST){const c=CAM.filter(c=>c.t<=s.t+.05).pop();if(!c||Math.abs(c.t-s.t)>.06&&c.c[1]!='p')console.log('  no new shot at the new place',s.k,s.at,c&&c.c[0])}
 const miss=[...pics].filter(q=>!fs.existsSync(D+'pics/'+q+'.jpg'));const L=CAM.map(c=>c.e-c.t);console.log('bad',bad,'| places',ST.length,'shots',CAM.length,'mean',(L.reduce((a,b)=>a+b)/L.length).toFixed(2),'longest',L.map((l,i)=>[l,CAM[i].t]).sort((a,b)=>b[0]-a[0]).slice(0,8).map(q=>q[0].toFixed(1)+'@'+q[1].toFixed(0)).join(' '));console.log('pictures',pics.size,'missing',miss.join(' '));
+
+// sound cues for sound.py
+const Q={place:ST.map(s=>[s.t,s.set]),item:[],act:[],fly:[],walk:[],mood:ST.map(s=>[s.t,s.e,s.rain?'rain':s.snow?'snow':s.fog?'fog':'']),conf:[],photo:CAM.filter(c=>c.c[1]=='p').map(c=>c.t),card:[],obj:[]};
+for(const s of ST){if(s.conf)Q.conf.push(at_(s.conf));for(const q of s.items||[]){const n=typeof q[1]=='string'?q[1]:q[1][0],o=q[6]||{};if(q[5]!=null)Q.item.push([at_(q[5]),q[2],n,o.tw||'pop']);if(o.act)Q.act.push([at_(o.act[0]),o.act[1],o.act[2]||2,n]);if(o.fly)Q.fly.push(at_(o.fly));(o.mv||[]).forEach(m=>Q.walk.push([at_(m[0]),m[3],n]))}}
+for(const k in x.SPEC){for(const c of x.SPEC[k].cards||[])Q.card.push(at_(c[0]));for(const o of x.SPEC[k].obj||[])Q.obj.push(at_(o[1]))}
+function at_(r){return +x.at(r).toFixed(3)}
+fs.writeFileSync(D+'../cues.json',JSON.stringify(Q));
