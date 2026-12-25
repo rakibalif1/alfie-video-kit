@@ -8,7 +8,7 @@ let PH=null,GD=null;
 const GM={ayresnow:{h:.545,f:.94,k:1.6}};
 const ground=(n,o={})=>{const I=IM[n],g={h:.55,f:.94,k:1.6,c:.5,...(GM[n]||{}),...o},as=I.width/I.height;GD=(x,z,y=0)=>PH(g.c+g.f*x/z,g.h+g.f*as*(g.k-y)/z);return GD};
 const G=(x,z,y=0)=>GD(x,z,y),MM=z=>Math.abs(G(0,z,1)[1]-G(0,z,0)[1]);
-const pic=(n,v,o={},g={})=>{PH=photo(n,v,o);ground(n,g);return PH};
+const pic=(n,v,o={},g={})=>{const I=IM[n],q=H/W*I.width/I.height;let z=Math.max(v[2],1.005,1.005*q),hx=.5/z,hy=.5/z*q;v=[cl(v[0],hx,1-hx),cl(v[1],hy,1-hy),z];PH=photo(n,v,o);ground(n,g);return PH};
 const gl=(a,b,n=8)=>[...Array(n+1).keys()].map(i=>G(mix(a[0],b[0],i/n),mix(a[1],b[1],i/n)));
 // a goal that looks at us, with the box in front of it. zg = how far away
 function box(p,{x=0,zg=13,s=1,w=1}={}){const q=(P,a,b,W=9,k=1)=>line(P,{p:cl((p-a)/(b-a)),w:W*w,s:k}),X=u=>x+u*s,Z=u=>zg-u*s;
@@ -29,6 +29,7 @@ POSE.walk=u=>({l:.04,A:[.42*Math.sin(u),.1+.5*Math.max(0,Math.cos(u))],B:[-.42*M
 POSE.point=u=>({l:.02,A:[.1,.05],B:[-.12,.05],a:[1.35+.05*Math.sin(u*4),.05],b:[-.2,.3],y:0});
 POSE.think=u=>({l:.02,A:[.08,.05],B:[-.1,.05],a:[.5,2.35],b:[.35,1.3],y:0});
 POSE.keep=u=>({l:.12,A:[.35,.5],B:[-.3,.5],a:[1.7,.5],b:[-1.7,-.5],y:-.08+.03*Math.sin(u*6)});
+const digger=(x,y,m,d,u,o)=>{man(x,y,m,d,'dig',u,o);const k=.5+.5*Math.sin(u),a=[x+d*m*mix(.42,.5,k),y-m*mix(.95,.72,k)],b=[x+d*m*mix(.78,.7,k),y-m*mix(.12,-.06,k)];line([a,b],{w:m*.045,c:'#c9995e'});const q=[[-.07,0],[.07,0],[.07,.14],[0,.22],[-.07,.14]].map(([e,f])=>[b[0]+e*m,b[1]+f*m]);fill(q,'#c4cad2');line(q,{w:4,close:1})};
 // chalk stamp: big number in a ring + name
 const num=(t,r,n,name,sub,{x=300,y=330,c=YE,ny=930}={})=>{const a=at(r),p=cl((t-a)/.35),k=t-a;if(p<=0)return;line(circ(x,y,190,185,34,-1.4,5.1),{w:13,p:cl(k/.5)});text(String(n),x,y+105,300,{c,p:p});if(name)text(name,960,ny,170,{p:pr(t,r,.8),rot:-.012});if(sub)text(sub,960,ny+92,70,{p:cl((t-a-.35)/.7),c:YE})};
 const arrow=(P,o={})=>{line(P,{w:12,...o});if((o.p??1)>=1){const[a,b]=[P[P.length-2],P[P.length-1]],q=Math.atan2(b[1]-a[1],b[0]-a[0]),r=o.r||46;line([[b[0]-r*Math.cos(q-.5),b[1]-r*Math.sin(q-.5)],b,[b[0]-r*Math.cos(q+.5),b[1]-r*Math.sin(q+.5)]],{w:o.w||12,c:o.c||WH})}};
