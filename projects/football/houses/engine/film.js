@@ -57,7 +57,7 @@ L(12,2,['I']);
 /* 9 */
 house(13,9,'EVERTON','ON THE WATER',52769,'Everton');
 {const k=secret(13);L(13,1,['They','The/2','And/2'],t=>{k(t);blk(t,'s13.1:dock-.1','A DOCK FOR SHIPS',960,880,190,{end:'s13.1:They-.15'});wht(t,'s13.1:rails-.1','THE OLD RAILS',960,880,190,{end:'s13.1:next-.1'});S(t,'s13.1:eighteen-.1','1883',960,880,230)});sc('s13.1:dock-.1','s13.1:rails-.1','s13.1:eighteen-.1')}
-L(13,2,[],jk(13,2,['Boat in bath:','not included']));
+L(13,2,[],jk(13,2,['Boat in bath:','not included'],{x:480,y:300}));
 /* 8 */
 house(14,8,"ST JAMES' PARK",'NEWCASTLE',52305,'Newcastle','Fifty');
 {const k=secret(14);L(14,1,['They','For'],t=>{k(t);S(t,'s14.1:protected-.1','PROTECTED BY LAW',960,880,190,{end:'s14.1:For-.15'})});sc('s14.1:protected-.1')}
