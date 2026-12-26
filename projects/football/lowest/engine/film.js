@@ -78,7 +78,7 @@ shot('s8.2:eleven-.1','avl4',[.5,.5,1.05],[.5,.45,1.2],A(R_('s8.2:champions-.1',
 Fr('s9.0-.45',{h:'MINUS 15',p:'xlee',d:'August 2007',n:11,fly:'drop',push:'s9.1-.1',mk:mUnder('s9.0:minus-.1',160,1440)});cue('pen','s9.0:minus-.1');
 PR('s9.1:Six-.1','lee3',2,A(HAND('s9.1:Champions-.1','2001: Champions League',960,220,120)));
 shot('s9.1:Now-.1','lee2',[.45,.5,1.05],[.55,.5,1.2],A(R_('s9.1:minus-.1','START: -15',960,250,170,{end:'s9.1:they/3-.1'}),t=>{const a=at('s9.1:win'),n=Math.min(7,Math.floor((t-a)/.18)+1);if(t>a)for(let i=0;i<n;i++)badge('W',270+i*230,840,100,cl((t-a-i*.18)/.2))}));for(let i=0;i<7;i++)cue('tick',at('s9.1:win')+i*.18);
-shot('s9.2-.1','lee4',[.5,.5,1.05],[.5,.5,1.2],A(RES('s9.2:fifth-.3','Leeds United',3,'5th'),HAND('s9.2:second-.1','should be 2nd',1330,300,130)));
+shot('s9.2-.1','xlee2',[.5,.52,1.55],[.56,.52,2.0],A(RES('s9.2:fifth-.3','Leeds United',3,'5th'),HAND('s9.2:second-.1','should be 2nd',1330,300,130)));
 shot('s9.2:play-.3','wembley',[.5,.5,1.05],[.5,.5,1.2],A(S('s9.2:lost-.1','DONCASTER 1, LEEDS 0',960,860,140)));
 // ---------------- 10 Forest
 Fr('s10.0-.45',{h:'A NEW RECORD',p:'nfo1',d:'Nobody wants it',n:10,fly:'left',push:'s10.0:nobody-.1'});
