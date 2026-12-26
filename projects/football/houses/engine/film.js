@@ -8,6 +8,7 @@ L(0,1,[],jk(0,1,['Good neighbours,','a little loud.'],{x:1380,y:640}));
 L(0,2,['Every','We'],t=>{S(t,'s0.2:twenty-.1','20 STADIUMS',960,880,200,{end:'s0.2:Every-.15'});wht(t,'s0.2:secret-.1','20 SECRETS',960,880,200,{end:'s0.2:We-.15'});blk(t,'s0.2:strangest-.1','THE STRANGEST = No. 1',960,880,170)});sc('s0.2:twenty-.1','s0.2:secret-.1','s0.2:strangest-.1');
 L(0,3,[],t=>S(t,'s0.3:Choose-.1','WHICH ONE DO YOU BUY ?',960,880,170));sc('s0.3:Choose-.1');
 /* 20 */
+HW[4]=['This'];HW[5]=['Built'];
 house(1,20,'PORTMAN ROAD','IPSWICH',30014,'Portman','thirty');
 {const k=secret(1);L(1,1,['So','People'],t=>{k(t);wht(t,'s1.1:dogs-.1','DOG RACES',960,880,200)});sc('s1.1:dogs-.1')}
 L(1,2,[],jk(1,2,['Offside rule:','not known']));
@@ -29,7 +30,7 @@ house(5,16,'COVENTRY','OLD GASWORKS',32609,'Coventry');
 L(5,2,[],jk(5,2,['TV in 3D']));
 /* 15 */
 house(6,15,'BRIGHTON','IN THE HILLS',31876,'Brighton');
-{const k=secret(6);L(6,1,['Then'],t=>{k(t);S(t,'s6.1:fifty-.1','50 OLYMPIC POOLS OF CHALK',960,880,140,{end:'s6.1:Then-.15'});blk(t,'s6.1:three-.1','3 FLOORS DEEP',960,880,190)});sc('s6.1:fifty-.1','s6.1:three-.1')}
+{const k=secret(6);L(6,1,['Then','three'],t=>{k(t);S(t,'s6.1:fifty-.1','50 OLYMPIC POOLS OF CHALK',960,880,140,{end:'s6.1:Then-.15'});blk(t,'s6.1:three-.1','3 FLOORS DEEP',960,880,190)});sc('s6.1:fifty-.1','s6.1:three-.1')}
 L(6,2,['When'],t=>wht(t,'s6.2:beer-.1','LOCAL BEER FOR THE GUESTS',960,880,150));sc('s6.2:beer-.1');
 /* 14 */
 house(7,14,'BOURNEMOUTH','THE SMALLEST',12357,'Bournemouth','Twelve');
@@ -42,7 +43,7 @@ L(8,2,['They','And'],t=>S(t,'s8.2:champions-.1','CHAMPIONS 2026',960,880,190));s
 /* 12 */
 house(9,12,'VILLA PARK','BIRMINGHAM',42000,'Villa');
 {const k=secret(9);L(9,1,['A'],t=>{k(t);S(t,'s9.1:road-.1','A ROAD INSIDE',960,880,200)});sc('s9.1:road-.1')}
-L(9,2,['So'],jk(9,2,['Fun: most','Saturdays']));
+L(9,2,['pond','So'],jk(9,2,['Fun: most','Saturdays']));
 /* 11 */
 house(10,11,'STADIUM OF LIGHT','SUNDERLAND',49000,'Stadium');
 {const k=secret(10);L(10,1,['For'],t=>{k(t);blk(t,'s10.1:coal-.1','A COAL MINE',960,880,200)});sc('s10.1:coal-.1')}
@@ -65,7 +66,7 @@ L(14,2,['In'],jk(14,2,['Problem with','neighbours:','solved']));
 house(15,7,'SELHURST PARK','SOUTH LONDON',25486,'Selhurst');
 {const k=secret(15);L(15,1,['The','And'],t=>{k(t);S(t,'s15.1:supermarket-.1','A SUPERMARKET',960,880,200,{end:'s15.1:The-.15'});wht(t,'s15.1:vegetables-.1','VEGETABLES BELOW',960,880,190)});sc('s15.1:supermarket-.1','s15.1:vegetables-.1')}
 L(15,2,['started','The'],t=>{blk(t,'s15.2:April-.1','1 APRIL 1989',960,880,190,{end:'s15.2:started-.15'});S(t,'s15.2:saucer-.1','A FLYING SAUCER ?',960,880,190)});sc('s15.2:April-.1','s15.2:saucer-.1');
-L(15,3,[],jk(15,3,['Parking for','spaceships']));
+L(15,3,['aliens'],jk(15,3,['Parking for','spaceships']));
 /* 6 */
 house(16,6,'ELLAND ROAD','LEEDS',37645,'Elland');
 {const k=secret(16);L(16,1,['And','So'],t=>{k(t);blk(t,'s16.1:curse-.1','A CURSE',960,880,220,{end:'s16.1:So-.15'});S(t,'s16.1:fortune-.1','A FORTUNE TELLER',960,880,190)});sc('s16.1:curse-.1','s16.1:fortune-.1')}

@@ -16,6 +16,8 @@ for l in open('/home/user/alfie-video-kit/projects/studio_kit/photos/CREDITS.txt
     if len(q)>=5: M.setdefault(q[0],[q[1],q[2],q[3],q[4]])
 if os.path.exists(R+'credits_extra.json'): M.update(json.load(open(R+'credits_extra.json')))
 M['s15f1b']=M.get('s15f1') # one emblem blurred
+for v in M.values():
+    if v and v[1] in ('CC BY','CC BY-SA'): v[1]+=' 4.0' # checked at Europeana
 C={}
 for l in open(R+'pics.txt'):
     q=[x.strip() for x in l.split('|')]
