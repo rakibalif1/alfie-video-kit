@@ -1406,3 +1406,6 @@ peas_pod | isorepublic-peas-background-1.jpg | CC0 | isorepublic.com | isorepubl
 veg_beds | vegetable-garden_LGNABNUOFF.jpg | CC0 | stocksnap.io | stocksnap.io
 trolleys | shopping-cart.jpg | CC0 | isorepublic.com | isorepublic.com
 seedling_soil | seedling-plant_EIQTJEJYF6.jpg | CC0 | stocksnap.io | stocksnap.io
+eagle_scream | bald-eagle.jpg | CC0 | isorepublic.com | isorepublic.com
+eagle_look | eagle-bird_LO3BJLFANG.jpg | CC0 | stocksnap.io | stocksnap.io
+hawk_glove | people-man_FK96XGFMK4.jpg | CC0 | stocksnap.io | stocksnap.io

@@ -1,23 +1,25 @@
 # credits.py : every picture in the film -> ../credits.json {raw:[title,licence,author,page]}; prints what has no credit
-import json,re,os,glob
-H='/home/user/houses/';R='/home/user/alfie-video-kit/projects/football/houses/';M={}
-for f in glob.glob(H+'**/meta.json',recursive=True):
-    try:d=json.load(open(f))
-    except Exception:continue
-    for k,v in d.items():
-        if isinstance(v,dict) and 't' in v: M.setdefault(k,[v['t'],v.get('lic',''),v.get('by') or v.get('who') or '',v.get('page') or ''])
-def rows(f): return [[x.strip() for x in l.strip().split(' | ')] for l in open(H+f)] if os.path.exists(H+f) else []
+import json,re,os
+from collections import Counter
+H='/home/user/houses/';R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/';M={}
+def lines(f): return [l.rstrip('\n') for l in open(H+f)] if os.path.exists(H+f) else []
+for f in ('pc/meta.tsv','pd/meta.tsv','pc/pics.tsv','pd/pics.tsv','pa/pics.tsv','pb/pics.tsv'): # KEY [what is seen] title licence author page
+    for l in lines(f):
+        q=l.split('\t') if '\t' in l else [x.strip() for x in l.split(' | ')]
+        if len(q)>=5: M[q[0]]=[q[-4],q[-3],q[-2].strip(' ,'),q[-1]]
 for f in ('pa/want.txt','pb/want.txt','nacredits.txt'):
-    for q in rows(f):
-        if len(q)>=4: M[q[0]]=[q[1],q[2],q[3],next((x for x in q[4:] if x.startswith('http')),'')]
+    for l in lines(f):
+        q=[x.strip() for x in l.split(' | ')]
+        if len(q)>=4: M.setdefault(q[0],[re.sub(r'\.(jpe?g|png)$','',q[1],flags=re.I),q[2],q[3],next((m[0] for x in q[4:] if (m:=re.search(r'https?://\S+',x))),'')])
+for l in open('/home/user/alfie-video-kit/projects/studio_kit/photos/CREDITS.txt'):
+    q=[x.strip() for x in l.split('|')]
+    if len(q)>=5: M.setdefault(q[0],[q[1],q[2],q[3],q[4]])
 if os.path.exists(R+'credits_extra.json'): M.update(json.load(open(R+'credits_extra.json')))
-for k,o in {'boarw':'boar','brebr':'breb'}.items(): M[k]=M[o] # straightened / widened copies
-S=open(R+'engine/film.js').read()+open(R+'engine/run.js').read();C={}
+M['s15f1b']=M.get('s15f1') # one emblem blurred
+C={}
 for l in open(R+'pics.txt'):
     q=[x.strip() for x in l.split('|')]
-    if len(q)<2 or l.startswith('#') or not re.search(r'P\.%s\b'%re.escape(q[0]),S):continue
-    r=q[1]
-    if r in M: C[r]=[re.sub(r'\\"','"',M[r][0])]+M[r][1:]
-    else: print('NO CREDIT',q[0],r)
-json.dump(C,open(R+'credits.json','w'),indent=0,ensure_ascii=False);print(len(C))
-from collections import Counter;print(Counter(v[1] for v in C.values()))
+    if len(q)<2 or l.startswith('#'): continue
+    if M.get(q[1]): C[q[1]]=M[q[1]]
+    else: print('NO CREDIT',q[0],q[1])
+json.dump(C,open(R+'credits.json','w'),indent=0,ensure_ascii=False);print(len(C),Counter(v[1] for v in C.values()))
