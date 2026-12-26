@@ -1,0 +1,7 @@
+# Task 7 cast REPORT
+Files: /home/user/vid3/src/ww/cast_ww.js (new), world3d.js (small edits: shorts/bareFeet/puttee in makeChar legs, wwProps call, holdPose hook in pose()).
+C3 keys: jaswant (Sikh, khaki pagri, beard, rifle slung UP), kamau (cloth wrap, bare feet, headLoad, arm steadies load), kamau_free, samuel (BWIR, slouch hat, puttees), grunshi (fez, chevrons, shorts, bare feet), khudadad (kulla pagri, moustache), nurse1914 (navy dress, bib/apron, veil), civ1914 (bowler, moustache, waistcoat). Prop variants: jaswant_letter, samuel_letter, nurse1914_letter, civ1914_watch (hold: 'letter'|'watch', right hand at chest).
+Options: beard, stache, turban{col,kulla,tail}, fez, slouch, bowler, veil, bib, pockets, chevrons, puttee, shorts, bareFeet, rifleUp, headLoad, hold.
+Captions: window.NAMES set for the new keys (default uppercase cast key also works: JASWANT, KAMAU, SAMUEL). Use episode keymap {"J":"jaswant","M":"kamau","S":"samuel","B":"chidi"} and names {"chidi":"BEN"}; for scenes with Grunshi/Khudadad add letters (e.g. G,Q) to keymap.
+Test: review/cast/row (spec.js) row of 7 + medium; snaps snap_5/11 viewed: all costumes read, faces/knees/elbows fine, no console ERR.
+Weak: nurse veil edited after the last snap (was covering eyes; now shorter, NOT re-viewed); letter/watch props and hold arm pose not visible in a close shot; kulla small; static faces; no sandals; Grunshi shorts show as dark skin.

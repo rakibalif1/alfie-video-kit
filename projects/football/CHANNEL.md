@@ -1,0 +1,36 @@
+# CLUBOPEDIA: channel style rules (Dec 25 2026)
+Football clubs, explained. English football first, then Europe. Viewers: fans everywhere who read simple English. Faceless.
+Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK badge, saffron/navy/cream palette.
+
+## Brand
+- Logo: **the Little Devil** (owner's choice, Dec 25 2026, number 2 of 5): a football with small horns whose tail makes the C, on black. Source: `kit/mark.mjs`. All channel art: `node kit/art.mjs` (run in kit/), then `shot.cjs`. Other choices: `kit/logos.mjs`.
+- Brand idea: an encyclopedia of clubs. Every club is a VOLUME with plain colours and a year on the spine. Never a badge.
+- Colours: Red #D3122A, Black #121113, White #FFFFFF. Nothing else in the branding.
+- Fonts (OFL, in kit/fonts): Alfa Slab One for names and years, Barlow for text, Barlow Condensed for labels.
+- The logo and red, black and white appear in every video for a moment. The rest of each show has its own look.
+
+- The logo is a little cheeky, but the channel supports no club: treat every club the same.
+
+## Shows (each has its own look, voices and music)
+| Show | Look | Use for |
+|---|---|---|
+| The Pop-up Book | A giant paper pop-up encyclopedia: pages turn, stadiums, pubs and churches stand up from the paper, real old photos glued in | How clubs began, clubs by age, names |
+| (free) Tactics board | Moving magnets and chalk | Tactics, later |
+| (free) Sticker album | Packs opened, stickers with drawn people | Rankings of fans, rises and falls |
+| (free) Hand-drawn map of England | A walk across the map | Rivalries, travel, lost grounds |
+
+## Tone
+- Warm, curious, a little cheeky. Short sentences. Explain every hard word. Say "football", explain "relegated" once per video.
+- Hook first: a true surprise in the first seconds. End on a satisfying number 1. Never announce the next video.
+- Respect every club. No jokes about disasters, deaths, crime or fans' home towns. No joke that needs British knowledge.
+
+- LAST WORDS OF EVERY FILM (owner, Dec 25 2026): ask viewers to subscribe, share the film with a friend, and write in the comments what they want to see next. Logo card on screen. Never announce a next video ourselves.
+
+## Facts
+- Two good sources for each date and number (club history, league, national records, museum, serious newspaper). Write them in the video's facts.md.
+- If a date is disputed, say it in the video. Say how the ranking is made in the first minute.
+
+## Rights
+- No match clips, TV pictures, commentary, badges, league logos, official kit designs or modern press photos. Plain shirts in club colours, drawn stadiums, maps, charts, free photos with credit.
+- Thumbnails: 2 to 4 big words, real photo background, no player's face that suggests support.
+- Description always says: independent, not connected to any club, league or association.

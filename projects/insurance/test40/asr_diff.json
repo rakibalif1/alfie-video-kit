@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "who": "N",
+  "text": "Three hundred pounds and six points.",
+  "heard": "300 pounds and six points.",
+  "diff": [
+   [
+    "three hundred",
+    "300"
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "who": "N",
+  "text": "Meet Aisha. She moved from Karachi to the you-kay for her masters.",
+  "heard": "Meet Aisha, she moved from Karachi to the UK for her masters.",
+  "diff": [
+   [
+    "you kay",
+    "uk"
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "who": "N",
+  "text": "She has a clean licence and five years of careful driving.",
+  "heard": "She has a clean license and five years of careful driving.",
+  "diff": [
+   [
+    "licence",
+    "license"
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "who": "N",
+  "text": "She gets her first you-kay quote. And stares.",
+  "heard": "She gets her first UK quote and stares.",
+  "diff": [
+   [
+    "you kay",
+    "uk"
+   ]
+  ]
+ }
+]

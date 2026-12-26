@@ -1,0 +1,3 @@
+[{"name":"A_72000_gone","photo":"scr_ring","dark":0.35,"text":[["£72,000",30,10,270,"#F2A541"],["GONE",36,290,250,"#F4EDE1",-3]],"pill":["ONE PHONE CALL",44,580,"#D1495B","#F4EDE1",70],"figs":[["alif",860,40,1.5,false,"S"]]},
+ {"name":"B_home_office_hang_up","photo":"scr_ring","dark":0.3,"text":[["HOME OFFICE",30,20,150,"#F4EDE1"],["CALLING?",36,185,190,"#F2A541",-3]],"pill":["HANG UP",44,470,"#D1495B","#F4EDE1",130],"figs":[["samf",900,60,1.12,true,"S"]]},
+ {"name":"C_7_scams","photo":"police_cars","dark":0.35,"text":[["7",30,-10,430,"#F2A541"],["STUDENT",300,40,140,"#F4EDE1"],["SCAMS",300,200,190,"#F4EDE1",-3]],"pill":["THEY KNOW YOUR NAME",36,560,"#D1495B","#F4EDE1",68],"figs":[["alif",900,130,1.05,false,"S"]]}]

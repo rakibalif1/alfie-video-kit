@@ -1,0 +1,1 @@
+BLOCKED 21:43Z: part C needs audio/sections.json + words.json; task 00 voice at ~9/49 lines (~1 min/line, ETA ~40 min). Assets ready (assets/MAP_CD.md). Claim kept by 02 worker.

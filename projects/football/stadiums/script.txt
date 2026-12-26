@@ -1,0 +1,72 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). [JOKE] = laugh after it. C = Chalky (an old line-marking machine), M = Molly (a pigeon)
+s0|C|story|Look at this front garden. It is an ordinary garden, in the north of England. But there are marks in the ground. The marks of a football boot, made of metal.
+s0|C|curious|Exactly here, in nineteen sixty-six, somebody scored one of the most surprising goals in the history of the World Cup.
+s0|C|clear|There was a stadium here. You just cannot see it any more. But I can. My name is Chalky. I painted the lines.
+s0|M|calm|And I am Molly. I lived in the roof. [JOKE]
+s0|C|warm|Ten lost stadiums. I will draw the lines again. And you will see what stands inside them now.
+s1|C|clear|Number ten. Highbury, in London. Arsenal played here for ninety-three years.
+s1|C|story|In the last match, in two thousand and six, Thierry Henry scored three goals. Then he went down on his knees, and kissed the grass. || In the last match, in two thousand and six, Tee-erry On-ree scored three goals. Then he went down on his knees, and kissed the grass.
+s1|C|clear|The grass is a garden now. Two of the old stands are still there. But people live inside them.
+s1|M|curious|So they live in the stand. And they still have to sit down? [JOKE]
+s1|C|story|There was an old story, too. When they built Highbury in nineteen thirteen, a horse and a cart fell into the hole. For years, people said it was only a story.
+s1|C|careful|Then the builders came to make the flats. And in the ground, they found two old horseshoes.
+s1|M|quiet|Oh. Now I miss the horse. And I never met the horse.
+s2|C|clear|Number nine. The Dell, in Southampton. It had a very strange stand. It was shaped like a triangle.
+s2|C|clear|At one end, there were only six or seven rows of seats. At the other end, there were about five times as many.
+s2|M|curious|Who built it? A man with half a plan? [JOKE]
+s2|C|story|The last league match was in two thousand and one, against Arsenal. It was two all, and the clock was nearly finished. The ball came to Matt Le Tissier. He turned, and hit it with his left foot. Three two. || The last league match was in two thousand and one, against Arsenal. It was two all, and the clock was nearly finished. The ball came to Matt Luh Tissy-ay. He turned, and hit it with his left foot. Three two.
+s2|C|warm|Today there are flats here. And each house has the name of a club hero. One of them is called, Le Tissier Court. || Today there are flats here. And each house has the name of a club hero. One of them is called, Luh Tissy-ay Court.
+s3|C|clear|Number eight. Roker Park, in Sunderland. When it closed in nineteen ninety-seven, an old captain came with a spade. Charlie Hurley.
+s3|C|story|He dug the centre spot out of the grass. And they planted it again, at the new stadium.
+s3|M|calm|Normal people take a photo. [JOKE]
+s3|C|clear|Now there are houses here. But listen to the names of the streets. Goalmouth Close. Midfield Drive. Turnstile Mews. And, Promotion Close.
+s3|M|curious|Is there a Relegation Close?
+s3|C|calm|Nobody wanted to move down there. [JOKE]
+s4|C|clear|Number seven. Gay Meadow, in Shrewsbury. The stadium stood next to a river. That was very pretty. And it was a big problem.
+s4|C|curious|Because, where does the ball go, when you shoot too high?
+s4|C|story|Into the river. So the club had a man called Fred Davies. Fred built small round boats. He sat in one of them during the match. And when a ball fell into the water, he went and got it.
+s4|M|careful|One day, I flew over the river. He nearly got me, too. [JOKE]
+s4|C|clear|The last season was in two thousand and seven. Today, there are flats by the river. And the river has no more footballs.
+s5|C|careful|Number six. The Goldstone Ground, home of Brighton. This story hurts.
+s5|C|clear|In the nineteen nineties, the owners sold the ground for shops. But they had no new stadium. A club without a home. And the club was at the bottom of the whole Football League.
+s5|C|story|Then, the last day of the season. Brighton had to play at Hereford. If they lost, they were out of the League. Brighton were losing one nil. And then, in the second half, Robbie Reinelt scored. One all. || Then, the last day of the season. Brighton had to play at Hereford. If they lost, they were out of the League. Brighton were losing one nil. And then, in the second half, Robbie Rynelt scored. One all.
+s5|C|clear|Both clubs had the same number of points. Brighton stayed up, because they had scored three more goals in the season.
+s5|C|clear|For the next two years, they played their home matches in another town, about seventy miles away. Today, Brighton play in the Premier League. And on the old pitch, there are shops, and a car park. || For the next two years, they played their home matches in another town, about seventy miles away. Today, Brighton play in the Premier League. And on the old pitch, there are shops, and a car park.
+s5|M|calm|I know this car park. The chips are excellent. [JOKE]
+s6|C|clear|Number five. We fly to Amsterdam. This was De Meer, the home of Ajax. || Number five. We fly to Amsterdam. This was De Mair, the home of Eye-ax.
+s6|M|proud|You fly. I walk. I am on holiday. [JOKE]
+s6|C|clear|Now it is a quiet place with houses. But here, the streets have the names of other stadiums. You can live on Anfield Road. Around the corner is Wembley Lane.
+s6|C|curious|They chose stadiums where Ajax played big matches. Even Madrid, where they lost a final by four goals to one. || They chose stadiums where Eye-ax played big matches. Even Madrid, where they lost a final by four goals to one.
+s6|C|warm|And the small bridges have the names of players from the nineteen seventies. One player came to see his own name go up. How many people can say, meet me on my bridge?
+s7|C|clear|Number four. The Vetch Field, in Swansea, in Wales. It has the name of a plant. Vetch is a wild kind of pea.
+s7|C|story|The last match was in two thousand and five. Then the gates closed. And then an artist and the neighbours had an idea. They wanted to plant something.
+s7|C|clear|Today, there are more than one hundred vegetable beds, where the players used to run. It was only a plan for a short time. But nobody wanted to stop.
+s7|M|curious|So a field with the name of a pea, is full of peas?
+s7|C|warm|After one hundred years, it finally did its job. [JOKE]
+s8|C|clear|Number three. Ayresome Park, in Middlesbrough. And now we are back at our garden. || Number three. Airsum Park, in Middlesbruh. And now we are back at our garden.
+s8|C|story|The World Cup, nineteen sixty-six. Italy play against North Korea. Everybody knows who will win. And then, Pak Doo-ik shoots. One nil. Italy go home. || The World Cup, nineteen sixty-six. Italy play against North Korea. Everybody knows who will win. And then, Pack Dooick shoots. One nil. Italy go home.
+s8|C|clear|Thirty years later, there were houses here. An artist, Neville Gabie, took the old plan of the pitch, and put it over the new streets. And he left small signs, in the right places. || Thirty years later, there were houses here. An artist, Neville Gay-bee, took the old plan of the pitch, and put it over the new streets. And he left small signs, in the right places.
+s8|C|curious|Next to one front door, there is a pair of boots, made of bronze. As if somebody just took them off. That was the centre circle.
+s8|M|curious|And did anybody tell the postman? [JOKE]
+s8|C|clear|At an old corner flag, there is a scarf of bronze. And in a front garden, the marks of a boot. There, Pak Doo-ik hit the ball. || At an old corner flag, there is a scarf of bronze. And in a front garden, the marks of a boot. There, Pack Dooick hit the ball.
+s9|C|careful|Number two. Buenos Aires, in Argentina. The Gasometro. The home of San Lorenzo. || Number two. Buenos Aires, in Argentina. The Gasometro. The home of San Lorenzo.
+s9|C|clear|In nineteen seventy-nine, the club had big debts, and had to sell. The stands came down. And on the pitch, they built a supermarket.
+s9|C|story|The fans did not forget. They walked through the streets. They asked for a law. And in twenty twelve, the city voted. Fifty votes for the club. Votes against? Zero.
+s9|C|clear|But the club still had to pay for the land. So the fans could buy it, piece by piece. One square metre at a time.
+s9|M|curious|I would like one square metre, please. Near the bread. [JOKE]
+s9|C|proud|In twenty nineteen, the supermarket was gone, and the club had its land again. In May twenty twenty-six, the last piece came home, too.
+s9|C|careful|There is no new stadium yet. In December, the club asked the city, may we build it here? Maybe one day, this film will be wrong. I hope so.
+s10|C|clear|Number one. Montevideo, in Uruguay. A small stadium with the name Pocitos. || Number one. Montevideo, in Uruguay. A small stadium with the name Posseetos.
+s10|C|story|The thirteenth of July, nineteen thirty. France against Mexico. After nineteen minutes, Lucien Laurent hits the ball. It is the first goal in the history of the World Cup. || The thirteenth of July, nineteen thirty. France against Mexico. After nineteen minutes, Loo-see-en Loh-ron hits the ball. It is the first goal in the history of the World Cup.
+s10|C|calm|And then, the world lost the place.
+s10|M|curious|You can lose a stadium?
+s10|C|clear|The city grew. They built houses and streets on top of it. And after seventy years, nobody could say exactly where the goal had been.
+s10|C|story|So an architect, Hector Benech, started to search. He looked at old plans. He looked at old photos, taken from the air. It took him four years. || So an architect, Hector Beh-neck, started to search. He looked at old plans. He looked at old photos, taken from the air. It took him four years.
+s10|M|careful|Four years. He could just ask a pigeon. [JOKE]
+s10|C|warm|And then he stood in a street, and he knew it. Here. The first goal was here. Today, a work of art stands at that place. It has a lovely name. Where the spiders sleep.
+s10|C|calm|That is the top corner of the goal. Where no goalkeeper can reach.
+s11|C|story|So, ten stadiums. A garden, a car park, a vegetable bed, a bridge, a street. You can take away the stands. You can take away the grass.
+s11|C|warm|But people still know, exactly, where the goal was.
+s11|C|warm|What stands on the old ground in your town? Tell us in the comments, and tell us what you want to see next. Subscribe to Clubopedia. And share this with a friend who still misses the old place. || What stands on the old ground in your town? Tell us in the comments, and tell us what you want to see next. Subscribe to Club-o-pedia. And share this with a friend who still misses the old place.
+s11|M|curious|Chalky? Your line is not straight.
+s11|C|calm|It was never straight. Nobody told the referee. [JOKE]

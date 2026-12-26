@@ -1,0 +1,2 @@
+window.SPVAR = '';
+buildSceneI("s05_an_empire_s_army_colombo", {"set": "colombo_street", "cast": [], "gags": [], "cam": [{"l": 0, "shot": "establish", "dur": 0.01, "len": 8}, {"l": 0, "shot": "wide", "dur": 1.8, "dt": 4.5}], "beats": [{"l": 0, "dt": 0.6, "t": "card", "x": 840, "y": 170, "w": 720, "h": 90, "html": "Colombo · Easter Sunday, 5 April 1942", "size": 30, "bg": "#f4efe0", "until": 0}], "mocap": true});

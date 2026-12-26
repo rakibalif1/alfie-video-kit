@@ -1,0 +1,378 @@
+[
+ {
+  "name": "creditscore",
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.4) 45%,rgba(10,24,80,.05) 78%)",
+  "cut": [
+   [
+    "face_worry",
+    620,
+    -6,
+    740,
+    1
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "999",
+    45,
+    30,
+    350,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "cross": [
+   35,
+   120,
+   560,
+   230
+  ],
+  "pill": [
+   "YOUR BANK CAN'T SEE IT",
+   45,
+   520,
+   "#fff",
+   "#D1201F",
+   84
+  ],
+  "photo": "bank",
+  "blur": 1.5
+ },
+ {
+  "name": "uktest",
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.4) 45%,rgba(52,16,110,.05) 78%)",
+  "cut": [
+   [
+    "face_hat",
+    655,
+    -6,
+    740,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "COULD",
+    45,
+    40,
+    200,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "YOU PASS?",
+    45,
+    255,
+    160,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "10 QUESTIONS",
+   45,
+   530,
+   "#fff",
+   "#33106b",
+   84
+  ],
+  "photo": "bigben",
+  "blur": 1.5
+ },
+ {
+  "name": "passportcost",
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.4) 45%,rgba(10,24,80,.05) 78%)",
+  "cut": [
+   [
+    "face_desk",
+    830,
+    20,
+    830,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "\u00a323,508",
+    35,
+    50,
+    225,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "FOR ONE PASSPORT",
+   35,
+   540,
+   "#fff",
+   "#D1201F",
+   80
+  ],
+  "photo": "westminster",
+  "blur": 1.5
+ },
+ {
+  "name": "parttime2",
+  "bgc": "linear-gradient(90deg,rgba(6,80,58,0.8) 0%,rgba(6,80,58,0.4) 45%,rgba(6,80,58,.05) 78%)",
+  "cut": [
+   [
+    "face_win",
+    800,
+    -10,
+    850,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a327",
+    45,
+    30,
+    350,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "AN HOUR. STUDENTS!",
+   45,
+   510,
+   "#fff",
+   "#0b4d3a",
+   92
+  ],
+  "photo": "canary",
+  "blur": 1.5
+ },
+ {
+  "name": "scams",
+  "bgc": "linear-gradient(90deg,rgba(150,10,20,0.8) 0%,rgba(150,10,20,0.4) 45%,rgba(150,10,20,.05) 78%)",
+  "cut": [
+   [
+    "face_shout",
+    600,
+    60,
+    690,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a372,000",
+    35,
+    60,
+    215,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "GONE",
+    45,
+    300,
+    240,
+    "#FFFFFF",
+    -3
+   ]
+  ],
+  "photo": "london_night",
+  "blur": 1.5
+ },
+ {
+  "name": "housing",
+  "bgc": "linear-gradient(90deg,rgba(170,56,0,0.8) 0%,rgba(170,56,0,0.4) 45%,rgba(170,56,0,.05) 78%)",
+  "cut": [
+   [
+    "face_phonegirl",
+    800,
+    30,
+    830,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a34,000",
+    35,
+    40,
+    240,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "FROM YOUR LANDLORD?",
+   35,
+   540,
+   "#fff",
+   "#D1201F",
+   78
+  ],
+  "photo": "terrace3",
+  "blur": 1.5
+ },
+ {
+  "name": "uniranked",
+  "bgc": "linear-gradient(90deg,rgba(4,70,80,0.8) 0%,rgba(4,70,80,0.4) 45%,rgba(4,70,80,.05) 78%)",
+  "cut": [
+   [
+    "face_deskman",
+    560,
+    150,
+    570,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "NOT",
+    45,
+    40,
+    210,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "OXFORD",
+    45,
+    255,
+    210,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "NO. 1 FOR PAY",
+   45,
+   540,
+   "#fff",
+   "#064a55",
+   78
+  ],
+  "photo": "oxf1",
+  "blur": 1.5
+ },
+ {
+  "name": "carinsurance2",
+  "bgc": "linear-gradient(90deg,rgba(200,120,0,0.8) 0%,rgba(200,120,0,0.4) 45%,rgba(200,120,0,.05) 78%)",
+  "cut": [
+   [
+    "face_smile",
+    560,
+    40,
+    700,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "\u00a31,234",
+    35,
+    40,
+    220,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "\u00a3595",
+    35,
+    320,
+    250,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "cross": [
+   25,
+   90,
+   560,
+   150
+  ],
+  "photo": "lot1",
+  "blur": 1.5
+ },
+ {
+  "name": "carfinance",
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.4) 45%,rgba(52,16,110,.05) 78%)",
+  "cut": [
+   [
+    "face_head",
+    590,
+    55,
+    700,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a33,000",
+    35,
+    50,
+    230,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "TRAP",
+    45,
+    300,
+    240,
+    "#FFFFFF",
+    -3
+   ]
+  ],
+  "photo": "dealer",
+  "blur": 1.5
+ },
+ {
+  "name": "carloan",
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.4) 45%,rgba(10,24,80,.05) 78%)",
+  "cut": [
+   [
+    "face_suit",
+    880,
+    20,
+    830,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "PCP HP",
+    40,
+    40,
+    190,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "LEASE CASH",
+    40,
+    240,
+    150,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "2 OF THEM TRAP YOU",
+   40,
+   520,
+   "#D1201F",
+   "#fff",
+   86
+  ],
+  "photo": "keyhand",
+  "blur": 1
+ }
+]

@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:"Baloo 2";src:url(fonts/baloo2.ttf);font-weight:400 800}@font-face{font-family:Fredoka;src:url(fonts/fredoka.ttf);font-weight:300 700}@font-face{font-family:Kalam;src:url(fonts/kalam.ttf);font-weight:400 700}
+*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#17343a;position:relative;font-family:Fredoka;color:#fff}canvas#c{position:absolute;inset:0;width:1920px;height:1080px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,transparent 60%,rgba(8,24,30,.26) 100%),linear-gradient(0deg,rgba(6,20,26,.5),transparent 16%)}
+#cap{position:absolute;left:0;right:0;bottom:44px;text-align:center;font:600 52px/1.1 Fredoka;color:#fffdf4;-webkit-text-stroke:12px #14303a;paint-order:stroke fill}#cap.g{color:#8ff0c0}
+#tab{position:absolute;left:0;top:44px;display:flex;align-items:center;background:#e8cd9a;color:#26303a;height:96px;padding-right:54px;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 50%,calc(100% - 34px) 100%,0 100%);transform-origin:0 50%}#rk{background:#d9413a;color:#fff6e2;font:800 60px/104px "Baloo 2";padding:0 26px 0 44px;height:96px}#nm{font:800 44px/104px "Baloo 2";padding:0 22px;white-space:nowrap}#yr{font:600 38px/96px Fredoka;color:#8a4a24;white-space:nowrap}
+.slip{position:absolute;left:50%;background:#fffaf0;color:#26303a;font:800 80px/1 "Baloo 2";text-align:center;padding:26px 48px 14px;border-radius:26px;box-shadow:0 12px 0 #d9b98a,0 26px 40px rgba(6,20,26,.4);white-space:nowrap}.slip small{display:block;font:600 40px/1.15 Fredoka;color:#c4573f;padding-bottom:12px}.slip.top{top:170px}.slip.low{top:690px}.slip.low small{font-size:36px}
+#la,#lb{position:absolute;top:-10px;bottom:-10px;width:50.5%;background:repeating-linear-gradient(90deg,#cda06a 0 14px,#c4965f 14px 28px)}#la{left:0;border-right:10px solid #a97a45;transform:translateX(-101%)}#lb{right:0;border-left:10px solid #e2ba85;transform:translateX(101%)}
+.mk{height:230px;width:230px;vertical-align:middle}.brand{display:flex;align-items:center;gap:30px;text-align:left}.brand small{color:#d3122a!important}
+</style><canvas id=c width=1920 height=1080></canvas><div id=vig></div><div id=la></div><div id=lb></div><div id=tab><div id=rk></div><div id=nm></div><div id=yr></div></div><div id=ov></div><div id=cap></div>
+<script src=three.iife.js></script><script src=time.js></script><script src=logo.js></script><script>
+(async()=>{await Promise.all(['800 40px "Baloo 2"','600 40px Fredoka','700 40px Kalam','400 40px Kalam'].map(f=>document.fonts.load(f)));for(const f of['clay.js','props.js','spec.js','office.js'])await new Promise((r,j)=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=j;document.body.append(s)})})();
+window.seek=async t=>{const me=window.seek;while(window.seek===me)await new Promise(r=>setTimeout(r,30));return window.seek(t)};
+</script>

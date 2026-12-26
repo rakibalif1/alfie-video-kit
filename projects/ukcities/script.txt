@@ -1,0 +1,71 @@
+# lines: scene | emotion | text on screen || spoken spelling (only when different). [JOKE] = laugh after it
+s1|curious|London pays the highest wages in the UK.
+s1|clear|A typical full-time job there pays fifty-three thousand pounds a year.
+s1|serious|Now take away the tax.
+s1|serious|And take away the rent, for a one-bedroom flat.
+s1|careful|You keep less than seventeen hundred pounds a month.
+s1|curious|Now look at Derby.||Now look at Darby.
+s1|clear|The pay is ten thousand pounds lower. But the rent is about a third of London's.
+s1|surprised|So in Derby, you keep more than twenty-two hundred pounds.||So in Darby, you keep more than twenty-two hundred pounds.
+s1|firm|That is five hundred and sixty pounds more than London, every single month.
+s1|curious|And Derby is not even number one.||And Darby is not even number one.
+s1|story|We ranked the UK's cities by the money left in your pocket. Some of the most famous ones are at the bottom.
+s2|clear|Here is how it works. One person. One typical full-time job. One one-bedroom flat.
+s2|clear|We take the pay, minus tax, minus the average rent, from official figures, for fifty-one cities.
+s2|honest|Food, bills and council tax are extra. And new adverts often ask for more than the average rent. So use this to compare cities, not to plan your exact budget.
+s2|quiet|Belfast is missing, because there is no matching rent figure for it.
+s3|story|Let's start at the bottom, with one of the most beautiful. Number fifty-one. Bath.
+s3|serious|One bedroom costs over twelve hundred pounds a month. You keep about fifteen hundred and forty.
+s3|warm|The Romans came here for a hot bath. With this rent, they would take a cold shower. [JOKE]
+s3|serious|Number fifty. Canterbury. Here, the problem is the pay. A typical job pays about thirty-six thousand pounds.
+s3|clear|Number forty-nine. Brighton. You get the sea, the music, and a rent of twelve hundred pounds.
+s3|clear|Number forty-eight, St Albans. And forty-seven, Southend. Both are close to London, and the rent knows it.||Number forty-eight, Saint Albans. And forty-seven, Southend. Both are close to London, and the rent knows it.
+s3|surprised|Forty-six is a surprise. Bristol. The pay is good, over forty-three thousand. But rent eats forty-three percent of your take-home pay.
+s4|curious|And London? Number forty-four, out of fifty-one.
+s4|serious|Rent takes more than half of the money that reaches your bank account.
+s4|clear|But London has one thing nobody can beat. Jobs. More than three million full-time jobs. That is ten times more than any other city on this map.
+s4|honest|So London can still win for you. But only if your pay is far above average, or you share the rent.
+s5|curious|Now, a strange one. Oxford and Cambridge. Two famous universities. Two expensive cities.
+s5|surprised|Oxford is number forty-three. Cambridge is number nine.
+s5|clear|A typical job in Cambridge pays almost four thousand pounds more a year. And the rent is about a hundred pounds lower.
+s5|firm|So in Cambridge you keep about three hundred and twenty pounds more, every month.
+s6|story|Next, the big cities. Many newcomers look here first.
+s6|serious|Manchester is only number thirty. The average one-bedroom rent there is now over a thousand pounds.
+s6|clear|Birmingham is twenty-six. Leeds is twenty-two. Liverpool is sixteen. Sheffield is fourteen.
+s6|hopeful|And the best big city is Glasgow. Number ten.
+s6|clear|You keep almost two thousand pounds a month. And Glasgow has about two hundred and eighty thousand full-time jobs. Only London, Birmingham, Manchester and Leeds have more.
+s6|firm|Big-city jobs, without big-city rent. Remember this name.
+s7|excited|Now, the top ten. Glasgow is ten. Cambridge is nine. And number eight is Hull.
+s7|surprised|The average one-bedroom rent is about five hundred pounds. In London, that money pays for less than nine days.
+s7|clear|Hull makes giant blades for wind turbines at sea.
+s7|clear|Number seven. Worcester. A small city with factories, a hospital, and a cathedral by the river.||Number seven. Wooster. A small city with factories, a hospital, and a cathedral by the river.
+s7|curious|Yes, the famous sauce comes from here. No, nobody knows how to say its name. [JOKE]
+s7|clear|Number six. Preston. The rent is under six hundred pounds, and there are aircraft factories near the city.
+s7|hopeful|Number five. Milton Keynes. Typical pay is about forty-six thousand pounds. On our list, only London and Cambridge pay more.||Number five. Milton Keens. Typical pay is about forty-six thousand pounds. On our list, only London and Cambridge pay more.
+s7|clear|A big bank, the railway company, and a Formula One team are all based here.
+s7|curious|Its most famous residents are concrete cows. They pay no rent at all. [JOKE]
+s7|clear|Number four. Coventry. Jaguar Land Rover has its headquarters here. You keep more than two thousand pounds.
+s7|story|Number three. Dundee, in Scotland. Two universities, a huge teaching hospital, and the birthplace of Grand Theft Auto.
+s7|proud|Number two is Derby. You know this one already. It builds jet engines and trains.||Number two is Darby. You know this one already. It builds jet engines and trains.
+s8|story|And number one, is Aberdeen.
+s8|clear|It is far in the north of Scotland. Typical pay is almost forty-six thousand pounds. The rent is about six hundred.
+s8|proud|You keep almost twenty-four hundred pounds a month. That is seven hundred more than London.
+s8|careful|But be careful. Aberdeen depends on oil and gas, and that industry has lost thousands of jobs there. High pay today is not a promise for tomorrow.
+s9|curious|But wait. What if you do not get a typical salary? Many people start on the minimum wage.
+s9|clear|It is the same everywhere in the UK. Twelve pounds seventy-one an hour. Full time, that is about seventeen hundred and eighty pounds a month, after tax.
+s9|alarmed|In London, the average one-bedroom flat takes almost all of it. You have six pounds left. Six.
+s9|surprised|In Doncaster, you have almost thirteen hundred. In Hull and Stoke, nearly the same.
+s9|firm|On a small salary, cheap rent beats everything else.
+s9|curious|And if you need a Skilled Worker visa? The usual minimum salary is forty-one thousand, seven hundred pounds. The same rule, in every city.
+s9|surprised|On that salary, London leaves you about one thousand pounds a month. Hull leaves you almost twenty-three hundred.
+s9|firm|Same visa. Same salary. A very different life.
+s10|determined|So how do you choose? Four checks, and you can do them today.
+s10|clear|One. Search for your exact job in three cities, and count the adverts. Cheap rent is useless in a city with no job for you.
+s10|clear|Two. Look at real rent adverts, not only averages. Prices change from street to street.
+s10|clear|Three. Do the sum. Pay after tax, minus rent, minus council tax, minus travel.
+s10|careful|Four. If you need a visa, check that the employer is on the official sponsor list, before you move.
+s10|warm|And remember the other half of life. Friends, family, your community, your food. No ranking can measure that.
+s11|story|So, the highest wages are in London. But more money stays in your pocket in places most people never talk about.
+s11|firm|Aberdeen. Derby. Dundee. Coventry. Write them down.||Aberdeen. Darby. Dundee. Coventry. Write them down.
+s11|curious|Which city do you live in, and is the rent worth it? Tell me in the comments. And subscribe for more honest numbers about life in the UK.
+s11|quiet|This is general information, not financial advice.

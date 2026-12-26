@@ -1,0 +1,4 @@
+# Task 05_pack_draft. Write the YouTube pack for Video B, same format as /home/user/studentA/parts/PACK_part1_of_2.md (read it).
+Title of video: Student Visa Work Hours and Part-Time Jobs in the UK (how to find a job that helps your career). Script: $V/script.md.
+Need: 5 title options (curiosity + search terms "uk student visa working hours", "part time jobs international students uk"), description (2 short paragraphs + free-help line + "Info as of December 2026. General information, not legal advice... check GOV.UK and your university" + sources list from the script's SOURCE urls as plain site names), tags (15), pinned comment, 3 thumbnail concepts (text <= 4 words each, which scene), 3 Shorts ideas (which line range, hook text). Leave a CHAPTERS placeholder (manager fills times).
+Output $V/reports/PACK_videoB.md. Reply in 3 lines.

@@ -1,0 +1,120 @@
+[
+ {
+  "name": "A_not_oxford",
+  "photo": "oxf_shel",
+  "blur": 1.5,
+  "bgc": "linear-gradient(90deg,rgba(150,10,20,.85) 0%,rgba(150,10,20,.45) 48%,rgba(150,10,20,.05) 80%)",
+  "lift": 1.12,
+  "cut": [
+   [
+    "face_curly",
+    590,
+    -5,
+    745,
+    0
+   ]
+  ],
+  "text": [
+   [
+    "NOT",
+    40,
+    30,
+    225,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "OXFORD",
+    40,
+    265,
+    215,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "SO WHO IS NO. 1?",
+   40,
+   545,
+   "#fff",
+   "#D1201F",
+   78
+  ]
+ },
+ {
+  "name": "B_59700",
+  "photo": "lse1",
+  "blur": 1.5,
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,.85) 0%,rgba(52,16,110,.45) 48%,rgba(52,16,110,.05) 80%)",
+  "lift": 1.12,
+  "cut": [
+   [
+    "face_wow",
+    575,
+    -5,
+    745,
+    1
+   ]
+  ],
+  "text": [
+   [
+    "£59,700",
+    35,
+    50,
+    215,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "WHICH UNI?",
+   40,
+   500,
+   "#33106b",
+   "#fff",
+   100
+  ]
+ },
+ {
+  "name": "C_beats_manchester",
+  "photo": "aston1",
+  "blur": 1.5,
+  "bgc": "linear-gradient(90deg,rgba(4,70,80,.85) 0%,rgba(4,70,80,.45) 48%,rgba(4,70,80,.05) 80%)",
+  "lift": 1.25,
+  "cut": [
+   [
+    "face_glasses",
+    620,
+    -5,
+    745,
+    0
+   ]
+  ],
+  "text": [
+   [
+    "BEATS",
+    35,
+    40,
+    190,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "MANCHESTER",
+    35,
+    250,
+    150,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "FOR PAY. WHICH UNI?",
+   40,
+   530,
+   "#fff",
+   "#064a55",
+   72
+  ]
+ }
+]

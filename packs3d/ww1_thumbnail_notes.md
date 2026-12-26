@@ -1,0 +1,6 @@
+# WW1 thumbnails (1280x720, made with our three.js engine + PIL lettering)
+1. ww1_thumbnail_1_not_in_europe_threejs_playwright.jpg  "NOT IN EUROPE"  (Grunshi, stylised, red Togoland road, weaver bird gag bg). RECOMMENDED: it is the exact surprise of the title, calm direct face, strong warm orange/blue contrast, text readable at 168x94.
+2. ww1_thumbnail_2_written_home_threejs_playwright.jpg  "WRITTEN HOME"  (Jaswant with the letter, gold/red hall). Warm and emotional, but less tied to the title.
+3. ww1_thumbnail_3_nobody_told_them_threejs_playwright.jpg  "NOBODY TOLD THEM"  (Kamau with a load, teal rain grade). Most original angle, heavier subject, probably lower CTR.
+Weaknesses (honest): faces are small cartoon faces with simple eyes, expressions are mild (no strong emotion pose); figures look blocky at the chest; #2 has a seated patient in the left background and a busy wallpaper; #3 text is long (3 lines); the scenes use the film's own look so none of this is photographic. Not A/B tested, no real CTR data. Suggest testing 1 vs 3 after 48 h.
+Source pages: /home/user/ww1-fix/thumbs/{A,B,C}.js + comp.py (rebuild: python3 /home/user/vid3/envtest.py <dir> <spec>, snap at 2.5 s, then python3 comp.py).

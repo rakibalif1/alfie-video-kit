@@ -1,0 +1,81 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). [JOKE] = laugh after it. A = Arky (an old arcade machine), Z = Zara (the player)
+s0|A|story|August, nineteen ninety-two. Twenty-two clubs press start on a new game. It is called the Premier League.
+s0|A|clear|The rule is simple. Every time you are relegated, you lose one life.
+s0|A|curious|Since that day, they have lost sixty lives. One club fell four floors. One club died seven times, and is still running. And one club is not here any more.
+s0|Z|curious|Can I play?
+s0|A|warm|Of course. Insert a coin.
+s0|Z|careful|Do you take phones?
+s0|A|calm|I have a phone. It is on the wall. [JOKE]
+s1|A|clear|Zero lives lost. Only six clubs have never fallen. Arsenal, Chelsea, Everton, Liverpool, Manchester United and Tottenham.
+s1|Z|calm|So this is the boring level.
+s1|A|curious|Is it? In that first season, Arsenal scored forty goals. That was the fewest of all twenty-two clubs. And they still won two cups.
+s1|A|clear|Chelsea do not own their own pitch. A company of supporters owns it. The fans even hold the rights to the name.
+s1|A|clear|Everton have a new stadium, and it stands inside an old dock. A ship brought sand from the sea to fill it. It made more than one hundred and thirty trips.
+s1|Z|excited|That is a very serious sandcastle. [JOKE]
+s1|A|story|Liverpool, two thousand and nine. A fan throws a beach ball onto the pitch. The other team shoots. The ball hits the beach ball, and goes in. The referee says, that is a goal.
+s1|Z|curious|Did the beach ball sign a contract? [JOKE]
+s1|A|clear|Manchester United have had a player from their own youth team in every squad since nineteen thirty-seven. That is more than four thousand matches in a row.
+s1|A|clear|And Tottenham. In the summer of nineteen ninety-four they were told, you will start with minus twelve points. They fought the decision. By Christmas, they had all twelve back.
+s2|A|clear|One life lost. Aston Villa. They fell in twenty sixteen. Three years later they won ten matches in a row, and broke a club record from nineteen ten. And they were back.
+s2|A|quiet|Two lives lost. Wimbledon.
+s2|Z|curious|Why is their screen black?
+s2|A|careful|Because it says, game over. We will come back to them at the end.
+s3|A|clear|Three lives lost. Four clubs. And the first one may surprise you. Manchester City.
+s3|A|story|The last day of the season, nineteen ninety-six. City think that a draw is enough. So a player takes the ball to the corner, and wastes time.
+s3|A|calm|A draw is not enough.
+s3|Z|curious|So he wasted his own time? [JOKE]
+s3|A|story|Two years later, they fall again, to level three. And in the final of the play-offs, they are losing by two goals, and ninety minutes are nearly over. They score twice. They win on penalties.
+s3|A|clear|Leeds. In twenty nineteen they scored while an opponent was lying on the grass. So their coach gave an order. Let the other team score.
+s3|A|clear|His players stood still. Well, all except one.
+s3|A|warm|Leeds did not go up that year. But they won the fair play prize of the whole world. And one year later, they went up too.
+s3|A|clear|Coventry. In April, twenty seventeen, they won a cup at Wembley. Twelve days later, they fell to level four.
+s3|A|clear|For one season, their home was more than fifty kilometres away from home. Some fans would not go in. They watched from a hill outside.
+s3|A|warm|And in twenty twenty-six, they came back to the Premier League. It took twenty-five years.
+s3|Z|calm|I have seen loading screens like that. [JOKE]
+s3|A|clear|Blackburn. Champions of England in nineteen ninety-five. Relegated four years later. No Premier League champion had ever done that before.
+s3|A|calm|And on the night they fell again, in twenty twelve, somebody protested. With a chicken. It ran onto the pitch, and it was wearing a flag.
+s3|Z|excited|Every good game has a secret chicken. [JOKE]
+s4|A|clear|Four lives lost. Seven clubs. This is the crowded level.
+s4|A|clear|Crystal Palace went down in the very first season, with forty-nine points. No club has ever gone down from the Premier League with more.
+s4|A|clear|Middlesbrough. On the last day of the season in two thousand and six, fifteen of their sixteen players came from the area around the town. It was the youngest starting team the Premier League had ever seen.
+s4|Z|excited|My team is local too. It is my two cousins and a dog. [JOKE]
+s4|A|story|Nottingham Forest. In two thousand and seven, a match with Leicester had to be played again. In the first one, Forest were winning. So now Leicester stood still, and gave them the goal back.
+s4|A|curious|And who walked the ball into the net? The Forest goalkeeper.
+s4|Z|curious|Is standing still a cheat code? [JOKE]
+s4|A|clear|Queens Park Rangers. In that first season, they were the best team in London. Above Arsenal. Above Tottenham. Above Chelsea.
+s4|A|clear|Southampton. In twenty nineteen, Shane Long broke a record. He scored after seven point six nine seconds. No goal in the Premier League had ever been faster. || Southampton. In twenty nineteen, Shane Long broke a record. He scored after seven point six nine seconds. No goal in the Premier League had ever been faster.
+s4|Z|quiet|I need longer than that to find my seat. [JOKE]
+s4|A|clear|And Ipswich. Look at their last four summers. Up. Up. Down. Up. They have changed level every single year.
+s4|Z|calm|That is not a club. That is a lift. [JOKE]
+s5|A|careful|One more club lost four lives. But they fell the furthest. Oldham Athletic.
+s5|A|story|In nineteen ninety-three, they had three matches left, and had to win them all. They did. They stayed in the Premier League on goal difference.
+s5|A|quiet|One year later, they fell. And they kept on falling. Level two. Level three. Level four. In twenty twenty-two, level five. No Premier League club had ever fallen so far.
+s5|A|warm|Then a man called Frank Rothwell bought the club. At seventy, he had rowed a small boat across the Atlantic Ocean. Alone. At seventy-three, as the owner of Oldham, he did it again.
+s5|Z|curious|Most owners just buy a striker. [JOKE]
+s5|A|warm|In twenty twenty-five, Oldham went up again. It was their first promotion since the game began.
+s6|A|clear|Five lives lost. Two clubs, and one city. Sheffield.
+s6|A|story|In nineteen ninety-nine, Sheffield United lost a cup match at Arsenal, two one. The winning goal was a misunderstanding. So the Arsenal manager said, let us play the whole match again.
+s6|A|calm|They played the whole match again. Sheffield United lost, two one.
+s6|Z|excited|That is not a new match. That is a replay. [JOKE]
+s6|A|story|Sheffield Wednesday. Twenty twenty-three, the play-offs. They lose the first match, four nil. In the play-offs, nobody has ever come back from that.
+s6|A|excited|They win the second match, five one. They win on penalties. And then they win the final at Wembley, in minute one hundred and twenty-three.
+s6|A|quiet|This year, they fell again. So if you meet a Wednesday fan today, be kind.
+s7|A|clear|Seven lives lost. No club has more. Norwich City.
+s7|A|story|August, two thousand and nine. Level three, the first day of the season. Norwich play at home against little Colchester. They lose, seven one.
+s7|A|curious|So Norwich do something clever. They go and get the manager of Colchester.
+s7|A|warm|With him, they win the league that season. And the season after that, they are back in the Premier League.
+s7|Z|excited|If you cannot beat them, hire them. [JOKE]
+s7|A|warm|Seven times down. Six times up. No other club here has stood up so often.
+s8|A|quiet|And now, the black screen. Wimbledon.
+s8|A|careful|They had no home of their own, so they shared one. In two thousand and three, the club moved to another town, almost ninety kilometres away. One year later, they lost a second life. And the name Wimbledon was gone from the league.
+s8|A|warm|But many fans had stayed behind. And they put in a new coin.
+s8|A|story|A new club, A F C Wimbledon, started on level nine. They played seventy-eight league matches without losing one. It is still a record for English football. || A new club, A. F. C. Wimbledon, started on level nine. They played seventy-eight league matches without losing one. It is still a record for English football.
+s8|A|warm|In twenty sixteen, they reached level three. In twenty twenty, they got their own stadium. It is about two hundred metres from the place where the old one stood.
+s8|Z|quiet|So game over was not the end.
+s8|A|warm|No. It only means, press start.
+s9|A|clear|So, the high scores. Of those twenty-two clubs, thirteen are in the Premier League today. Six are on level two. One is on level three, and one on level four. And one became a new story.
+s9|A|curious|Sixty times down. Forty-seven times up. So who won the game? The six who never fell? Or the ones who always stood up again?
+s9|Z|calm|The chicken. [JOKE]
+s9|A|warm|Which club surprised you the most? Tell us in the comments, and tell us what you want to see next. Subscribe to Clubopedia. And share this with a friend who supports one of these clubs. || Which club surprised you the most? Tell us in the comments, and tell us what you want to see next. Subscribe to Club-o-pedia. And share this with a friend who supports one of these clubs.
+s9|Z|curious|Can I go again?
+s9|A|warm|Insert a coin.

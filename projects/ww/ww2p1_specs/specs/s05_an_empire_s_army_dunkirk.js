@@ -1,0 +1,2 @@
+window.SPVAR = '';
+buildSceneI("s05_an_empire_s_army_dunkirk", {"set": "dunkirk_beach_far", "cast": [], "gags": [], "cam": [{"l": 0, "shot": "wide", "dur": 0.01}, {"l": 0, "shot": "pan", "dur": 1.0, "dt": 0.5, "len": 7}], "beats": [{"l": 0, "dt": 0.5, "t": "card", "x": 840, "y": 190, "w": 660, "h": 116, "html": "Dunkirk 1940<br><span style=\"font-size:22px\">about 300 Muslim soldiers from British India</span>", "size": 32, "bg": "#f4efe0", "until": 0}], "mocap": true});

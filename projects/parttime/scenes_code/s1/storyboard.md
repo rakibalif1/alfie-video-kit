@@ -1,0 +1,2 @@
+# s1 HOOK v4 (new look). Per-scene photo pool: pounds(coins), bar, campus, studwalk, oxford, barista, bigben, mmu.
+Backdrop photo changes every 2-3 s (campus -> studwalk -> pounds -> bar -> barista -> oxford); overlay <=22%; glass cards; puppets Alfie+Sam in front; floating £; ticker "7 JOBS · £1,100-£1,300 A MONTH · REAL ONS PAY"; red tape "1 IS NOT ALLOWED"; Alfie excited at "which job is not allowed".

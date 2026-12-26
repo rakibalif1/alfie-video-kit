@@ -1,0 +1,126 @@
+[
+ {
+  "name": "A_1234_595",
+  "bgc": "linear-gradient(90deg,rgba(200,120,0,0.8) 0%,rgba(200,120,0,0.4) 45%,rgba(200,120,0,.05) 78%)",
+  "cut": [
+   [
+    "face_smile",
+    560,
+    40,
+    700,
+    0
+   ]
+  ],
+  "lift": 1.35,
+  "text": [
+   [
+    "\u00a31,234",
+    35,
+    40,
+    220,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "\u00a3595",
+    35,
+    320,
+    250,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "cross": [
+   25,
+   90,
+   560,
+   150
+  ],
+  "photo": "carsunset",
+  "blur": 1.5
+ },
+ {
+  "name": "B_paying_double",
+  "bgc": "linear-gradient(90deg,rgba(120,10,60,0.8) 0%,rgba(120,10,60,0.4) 45%,rgba(120,10,60,.05) 78%)",
+  "cut": [
+   [
+    "face_side",
+    700,
+    20,
+    850,
+    1
+   ]
+  ],
+  "lift": 1.3,
+  "text": [
+   [
+    "PAYING",
+    40,
+    40,
+    215,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "DOUBLE?",
+    40,
+    285,
+    215,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "photo": "motorway",
+  "blur": 1.5,
+  "pill": [
+   "FOREIGN LICENCE",
+   40,
+   545,
+   "#D1201F",
+   "#fff",
+   80
+  ]
+ },
+ {
+  "name": "C_7_legal_ways",
+  "bgc": "linear-gradient(90deg,rgba(0,95,70,0.8) 0%,rgba(0,95,70,0.4) 45%,rgba(0,95,70,.05) 78%)",
+  "cut": [
+   [
+    "face_look",
+    525,
+    25,
+    760,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "7 LEGAL",
+    40,
+    40,
+    215,
+    "#FFD60A",
+    -2
+   ],
+   [
+    "WAYS",
+    40,
+    285,
+    215,
+    "#FFFFFF",
+    -2
+   ]
+  ],
+  "photo": "roadd",
+  "blur": 1.5,
+  "pill": [
+   "TO PAY LESS",
+   40,
+   545,
+   "#0B7A4B",
+   "#fff",
+   84
+  ]
+ }
+]

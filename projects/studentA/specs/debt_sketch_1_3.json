@@ -1,0 +1,442 @@
+{
+ "location": "post_box_doorstep",
+ "tod": "golden",
+ "crowd": "none",
+ "gags": [
+  "letterbox_pigeon",
+  "doormat",
+  "cat_window"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "rest": "crossed"
+  },
+  {
+   "key": "debt_collector",
+   "x": 780,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 48,
+     "text": "Morning"
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 49,
+      "text": "Come in"
+     },
+     "x": 560
+    },
+    {
+     "at": {
+      "line": 50,
+      "text": "Cut"
+     },
+     "x": 1150
+    }
+   ]
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 47
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "static"
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Morning"
+   },
+   "shot": "medium",
+   "on": "debt_collector",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Cash today"
+   },
+   "shot": "close",
+   "on": "debt_collector",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Come in"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Where do I sign"
+   },
+   "shot": "close",
+   "on": {
+    "x": 330,
+    "y": 320,
+    "z": 3.4
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Cut"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 51
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Step one"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Talk through"
+   },
+   "shot": "close",
+   "on": {
+    "x": 480,
+    "y": 260,
+    "z": 2.8
+   },
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "Bailiffs"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "6am"
+   },
+   "shot": "close",
+   "on": {
+    "x": 480,
+    "y": 120,
+    "z": 3
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "Step two"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 55
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Step three"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "proof"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 49,
+    "text": "Come in"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Tea"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Cut"
+   },
+   "who": "alif",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Step one"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "Step two"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "Who are you"
+   },
+   "who": "sam",
+   "expr": "neutral",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Step three"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 47,
+    "text": "Take one"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 85,
+   "text": "TAKE 1:",
+   "sub": "DON'T",
+   "subColor": "#c4574f",
+   "w": 300,
+   "until": {
+    "line": 48,
+    "text": "Morning"
+   }
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Cash today"
+   },
+   "type": "tag",
+   "x": 780,
+   "y": 130,
+   "text": "Cash. Lovely.",
+   "until": {
+    "line": 49
+   }
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Where do I sign"
+   },
+   "type": "banner",
+   "x": 480,
+   "y": 60,
+   "text": "WELCOME, DEBT!",
+   "until": {
+    "line": 50
+   }
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Cut"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 190,
+   "text": "NOPE",
+   "color": "#c4574f",
+   "rot": -10,
+   "until": {
+    "line": 51
+   }
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "wrong"
+   },
+   "type": "cross",
+   "x": 90,
+   "y": 190,
+   "size": 56,
+   "until": {
+    "line": 51
+   }
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "Take two"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 85,
+   "text": "TAKE 2:",
+   "sub": "DO",
+   "subColor": "#2f8f55",
+   "w": 300,
+   "until": {
+    "line": 52,
+    "text": "Step one"
+   }
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Step one"
+   },
+   "type": "card",
+   "x": 760,
+   "y": 95,
+   "text": "STEP 1: DOOR STAYS SHUT",
+   "w": 330,
+   "mark": "tick",
+   "markAt": {
+    "line": 52,
+    "text": "do not answer"
+   },
+   "until": {
+    "line": 53,
+    "text": "Bailiffs"
+   }
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "6am"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 85,
+   "text": "Bailiffs: 6am to 9pm only",
+   "w": 330,
+   "until": {
+    "line": 54,
+    "text": "Step two"
+   }
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "6am"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 135,
+   "text": "Check GOV.UK",
+   "color": "#ffd9d4",
+   "until": {
+    "line": 54,
+    "text": "Step two"
+   }
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "Step two"
+   },
+   "type": "card",
+   "x": 760,
+   "y": 95,
+   "text": "STEP 2: WHO ARE YOU?",
+   "w": 330,
+   "mark": "tick",
+   "markAt": {
+    "line": 54,
+    "text": "ID"
+   },
+   "until": {
+    "line": 55
+   }
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Step three"
+   },
+   "type": "card",
+   "x": 760,
+   "y": 95,
+   "text": "STEP 3: PROVE IT, IN WRITING",
+   "w": 340,
+   "mark": "tick",
+   "markAt": {
+    "line": 56,
+    "text": "proof"
+   },
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "check it is really yours"
+   },
+   "type": "tag",
+   "x": 180,
+   "y": 110,
+   "text": "Door 1, Debt collector 0",
+   "until": "end"
+  }
+ ]
+}

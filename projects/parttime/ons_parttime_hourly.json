@@ -1,0 +1,146 @@
+{
+ "'3432": {
+  "name": "Sports coaches, instructors and officials",
+  "jobs_k": 64,
+  "median": 15.74,
+  "p10": 11.53,
+  "p25": 13.8,
+  "p75": 20,
+  "p90": "x"
+ },
+ "'4152": {
+  "name": "Data entry administrators",
+  "jobs_k": 4,
+  "median": 13.77,
+  "p10": "x",
+  "p25": 13.1,
+  "p75": "x",
+  "p90": "x"
+ },
+ "'4216": {
+  "name": "Receptionists",
+  "jobs_k": 112,
+  "median": 13.38,
+  "p10": "x",
+  "p25": 12.78,
+  "p75": 14.55,
+  "p90": 16.79
+ },
+ "'6112": {
+  "name": "Teaching assistants",
+  "jobs_k": 178,
+  "median": 15.23,
+  "p10": 13.23,
+  "p25": 13.83,
+  "p75": 16.83,
+  "p90": 19.99
+ },
+ "'6135": {
+  "name": "Care workers and home carers",
+  "jobs_k": 358,
+  "median": 14.16,
+  "p10": 12.72,
+  "p25": 13.16,
+  "p75": 16.34,
+  "p90": 19.83
+ },
+ "'6211": {
+  "name": "Sports and leisure assistants",
+  "jobs_k": 45,
+  "median": 13.83,
+  "p10": 12.16,
+  "p25": 12.83,
+  "p75": 15.07,
+  "p90": "x"
+ },
+ "'7111": {
+  "name": "Sales and retail assistants",
+  "jobs_k": 659,
+  "median": 13.28,
+  "p10": 12.67,
+  "p25": 12.74,
+  "p75": 14.12,
+  "p90": 15.65
+ },
+ "'7211": {
+  "name": "Call and contact centre occupations",
+  "jobs_k": 12,
+  "median": 14.73,
+  "p10": 12.84,
+  "p25": 13.47,
+  "p75": 17.07,
+  "p90": "x"
+ },
+ "'8214": {
+  "name": "Delivery drivers and couriers",
+  "jobs_k": 59,
+  "median": 13.18,
+  "p10": "x",
+  "p25": "x",
+  "p75": 14.62,
+  "p90": 16.67
+ },
+ "'9223": {
+  "name": "Cleaners and domestics",
+  "jobs_k": 402,
+  "median": 13.37,
+  "p10": "x",
+  "p25": 12.71,
+  "p75": 14.69,
+  "p90": 17.46
+ },
+ "'9231": {
+  "name": "Security guards and related occupations",
+  "jobs_k": 50,
+  "median": 14,
+  "p10": 12.71,
+  "p25": 12.97,
+  "p75": 15.06,
+  "p90": "x"
+ },
+ "'925": {
+  "name": "Elementary Storage Occupations",
+  "jobs_k": 130,
+  "median": 13.68,
+  "p10": "x",
+  "p25": 12.75,
+  "p75": 15.64,
+  "p90": 19.42
+ },
+ "'9259": {
+  "name": "Elementary storage occupations n.e.c.",
+  "jobs_k": "x",
+  "median": "x",
+  "p10": "x",
+  "p25": "x",
+  "p75": "x",
+  "p90": "x"
+ },
+ "'9263": {
+  "name": "Kitchen and catering assistants",
+  "jobs_k": 324,
+  "median": 12.9,
+  "p10": 10.85,
+  "p25": 12.67,
+  "p75": 14.22,
+  "p90": 16.94
+ },
+ "'9264": {
+  "name": "Waiters and waitresses",
+  "jobs_k": 233,
+  "median": 12.75,
+  "p10": 9.76,
+  "p25": 11.38,
+  "p75": 13.93,
+  "p90": 16.01
+ },
+ "'9265": {
+  "name": "Bar staff",
+  "jobs_k": 125,
+  "median": 12.75,
+  "p10": 10.85,
+  "p25": 12.66,
+  "p75": 13.5,
+  "p90": 14.99
+ }
+}

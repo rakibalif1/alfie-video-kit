@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;font-family:"Arial Black",Arial,sans-serif;background:#000}
+.bg{position:absolute;inset:0;background-size:cover;filter:saturate(1.3) contrast(1.1)}
+.t{position:absolute;color:#fff;-webkit-text-stroke:10px #14101c;paint-order:stroke fill;text-shadow:8px 8px 0 #14101c;line-height:.95;font-weight:900}
+.tag{position:absolute;padding:10px 22px;border:7px solid #14101c;border-radius:18px;font-weight:900;box-shadow:8px 8px 0 #14101c}
+</style></head><body><div class="bg" id="bg"></div><div id="c"></div>
+<script>const k=new URLSearchParams(location.search).get('k'),bg=document.getElementById('bg'),c=document.getElementById('c');
+if(k==='1'){bg.style.backgroundImage='url(c1.png)';
+c.innerHTML=`<div class="t" style="left:50%;transform:translateX(-50%);top:14px;font-size:104px;white-space:nowrap">DON'T OPEN <span style="color:#ffe066">THE DOOR</span></div>
+<div class="tag" style="left:36px;bottom:30px;background:#e63946;color:#fff;font-size:46px">UK STUDENTS: READ THIS FIRST</div>`}
+if(k==='2'){bg.style.backgroundImage='url(c2.png)';
+c.innerHTML=`<div class="t" style="left:50%;transform:translateX(-50%);top:14px;font-size:112px;white-space:nowrap;color:#ffe066">FAKE OFFICER?</div>
+<div class="tag" style="left:36px;bottom:30px;background:#e63946;color:#fff;font-size:50px">"£100. CASH. NOW."</div><div class="tag" style="right:36px;bottom:30px;background:#2a9d8f;color:#fff;font-size:40px">HOW TO SPOT IT</div>`}
+if(k==='3'){bg.style.backgroundImage='url(c3.png)';
+c.innerHTML=`<div class="t" style="left:36px;top:36px;font-size:60px">COUNCIL TAX?</div><div class="t" style="left:36px;top:104px;font-size:100px;color:#ffe066">YOU MAY</div><div class="t" style="left:36px;top:200px;font-size:104px;color:#ffe066">OWE £0</div>
+<div class="tag" style="left:36px;bottom:36px;background:#fff;color:#14101c;font-size:42px">FREE CERTIFICATE FOR STUDENTS</div>`}
+if(k==='4'){bg.style.backgroundImage='url(c4.png)';
+c.innerHTML=`<div class="t" style="right:36px;top:40px;font-size:88px;text-align:right">DEBT COLLECTOR</div><div class="t" style="right:36px;top:140px;font-size:104px;color:#ffe066;text-align:right">AT THE DOOR?</div>
+<div class="tag" style="right:36px;bottom:30px;background:#2a9d8f;color:#fff;font-size:44px">PART 2: WHAT TO DO</div>`}
+window.DONE=true;</script></body></html>

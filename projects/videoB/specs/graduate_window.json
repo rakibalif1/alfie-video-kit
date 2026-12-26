@@ -1,0 +1,281 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 640
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 5
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 10
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "sitter",
+   "look": "student_b",
+   "x": 130,
+   "lane": "far"
+  }
+ ],
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 52
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "2 years"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 53
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "You can"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 55,
+    "text": "clock"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Use"
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 52,
+    "text": "Now"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "Now"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.5
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "PhD"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 53,
+    "text": "PhD"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "cannot"
+   },
+   "who": "alif",
+   "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "can"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 55
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Build"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "Build"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "switch"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 52,
+    "text": "Graduate"
+   },
+   "type": "strip",
+   "x": 480,
+   "y": 80,
+   "style": "timeline",
+   "items": [
+    "By 31 Dec 2026: 2 years",
+    "From 1 Jan 2027: 18 months",
+    "PhD: 3 years"
+   ],
+   "until": {
+    "line": 54
+   },
+   "size": 15,
+   "bw": 240
+  },
+  {
+   "at": {
+    "line": 52,
+    "text": "2"
+   },
+   "type": "number",
+   "x": 850,
+   "y": 90,
+   "from": 0,
+   "to": 2,
+   "suffix": " years",
+   "size": 48,
+   "until": {
+    "line": 52,
+    "text": "18"
+   }
+  },
+  {
+   "at": {
+    "line": 54,
+    "text": "But"
+   },
+   "type": "stamp",
+   "x": 600,
+   "y": 120,
+   "text": "CANNOT BE EXTENDED",
+   "color": "#c4574f",
+   "rot": -5,
+   "until": {
+    "line": 55
+   },
+   "size": 30
+  },
+  {
+   "at": {
+    "line": 55
+   },
+   "type": "card",
+   "x": 760,
+   "y": 100,
+   "text": "The clock is ticking",
+   "until": {
+    "line": 56
+   }
+  },
+  {
+   "at": {
+    "line": 56,
+    "text": "switch"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 90,
+   "text": "Graduate to Skilled Worker",
+   "sub": "Switch route",
+   "until": "end"
+  }
+ ]
+}
