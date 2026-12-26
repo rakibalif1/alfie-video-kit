@@ -45,9 +45,9 @@ shot('s4.2:never-.15','joyc',[.5,.3,1.0],[.5,.35,1.12],A(S('s4.2:never-.1','UP S
 // ---------------- 16 Chelsea
 Fr('s5.0-.45',{h:'CLUB FOR SALE: £1',p:'xche',d:'The year 1982',n:16,fly:'drop',push:'s5.0:whole-.2'});
 shot('s5.1-.1','che1',[.5,.28,1.0],[.5,.62,1.0]);
-shot('s5.1:two-.15','bolton',[.5,.5,1.05],[.5,.5,1.25],A(S('s5.1:nil-.1','BOLTON 0, CHELSEA 0',960,880,140,{end:'s5.1:scores-.1'}),HAND('s5.1:minute-.1',"72'",960,430,300,{end:'s5.1:Clive-.1'}),t=>goalFx(t,'s5.1:scores',{y:430,pre:.9}),R_('s5.1:scores-.1','BOLTON 0, CHELSEA 1',960,880,150)));cue('kick','s5.1:scores-.15');cue('cheer','s5.1:scores');
+shot('s5.1:two-.15','xche3',[.5,.5,1.05],[.5,.5,1.25],A(S('s5.1:nil-.1','BOLTON 0, CHELSEA 0',960,880,140,{end:'s5.1:scores-.1'}),HAND('s5.1:minute-.1',"72'",960,430,300,{end:'s5.1:Clive-.1'}),t=>goalFx(t,'s5.1:scores',{y:430,pre:.9}),R_('s5.1:scores-.1','BOLTON 0, CHELSEA 1',960,880,150)));cue('kick','s5.1:scores-.15');cue('cheer','s5.1:scores');
 shot('s5.2-.1','che2',[.5,.5,1.05],[.55,.5,1.2],A(RES('s5.2:eighteenth-.3','Chelsea',2,'18th')));
-shot('s5.2:twenty-.1','che3',[.5,.5,1.05],[.5,.45,1.2],A(R_('s5.2:champions-.1','CHAMPIONS OF EUROPE 2012',960,880,120)));
+shot('s5.2:twenty-.1','xchs',[.5,.5,1.05],[.5,.45,1.2],A(HAND('s5.2:twenty+.3','Chelsea fans, 1947',1330,170,130),R_('s5.2:champions-.1','CHAMPIONS OF EUROPE 2012',960,880,120)));
 // ---------------- 14 Newcastle / Manchester United
 const VS=(t,u,q)=>{desk();paste('xnew2',490,470,840,{rot:-4,r:q[0],t});paste('team',1430,470,840,{rot:4,r:q[1],t});strip(t,q[0],'NEWCASTLE',490,820,120,{rot:-4});strip(t,q[1],'MAN UNITED',1430,820,120,{rot:4})};
 scene('s6.0-.45',(t,u)=>{VS(t,u,[at('s6.0')-.4,at('s6.0')-.2]);redS(t,'s6.0:say-.1','SAY IT NOW',960,970,120,{rot:-2});badge('?',960,300,120,cl((t-at('s6.0:worse')+.2)/.3))},'desk');CLUBAT.push([at('s6.0-.45'),14]);cue('stamp','s6.0-.4');cue('stamp','s6.0:say-.1');
@@ -116,7 +116,7 @@ shot('s14.2:Puskas-.15','pusk',[.45,.5,1.0],[.45,.48,1.08],A(S('s14.2:Puskas-.05
 shot('s14.2:Di-.15','dist',[.5,.42,1.0],[.5,.42,1.08],A(S('s14.2:Di-.05','ALFREDO DI STEFANO',960,920,130,{end:'s14.2:Palace-.1'}),S('s14.2:Palace-.05','PALACE 3, REAL MADRID 4',960,920,120)));
 shot('s14.2:and/3-.1','cry3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s14.2:won-.1','EUROPEAN CUP WINNERS 2026',960,860,110)));
 // ---------------- 5 Fulham
-Fr('s15.0-.45',{h:'91st v 92nd',p:'torq',d:'3 February 1996',n:5,fly:'spin',push:'s15.0:nineteen-.1'});
+Fr('s15.0-.45',{h:'91st v 92nd',p:'xful',d:'3 February 1996',n:5,fly:'spin',push:'s15.0:nineteen-.1'});
 shot('s15.0:team-.2','xtoss',[.5,.4,1.05],[.5,.4,1.25],A(S('s15.0:ninety/2-.1','91st',420,880,190,{rot:-3}),S('s15.0:ninety/3-.1','92nd',1480,880,190,{rot:3})));
 shot('s15.1-.1','ful1',[.5,.5,1.05],[.5,.5,1.2]);
 shot('s15.1:lost-.2','torq2',[.5,.25,1.0],[.6,.3,1.1],A(R_('s15.1:Two-.1','TORQUAY 2, FULHAM 1',960,860,140)));
