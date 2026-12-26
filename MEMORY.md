@@ -560,3 +560,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - NEW PICTURE SOURCES: Wellcome Collection in full size (tools/wel.py), Panoramax 360-degree street photos (pano.py: choose any direction and zoom), KartaView (kvs.py), Rijksmuseum. Straighten leaning street photos before use.
 - LESSONS: put a second picture into the first ten seconds; show the full ranking again under the last question; to change a finished film delete only the 10-second pieces that changed.
 - YOUGOV has a "disliked by" and "liked by" figure for every club (yougov.com/en-gb/topics/sports_team/NAME): honest base for rankings; no date or sample size on the page.
+
+## CLUBOPEDIA: ALL 20 CLUBS ON TRIAL DONE (Dec 26 2026), football court look
+- "Why Everyone Hates Your Club: All 20 Premier League Clubs on Trial", 14:12, ranked by the YouGov "disliked by" figure, every club gets a charge, exhibits and a defence, viewers are the jury. One storyteller, 216 real pictures (old court prints by Daumier and Rowlandson, Dutch National Archive football), laughs after jokes, full pack sent. Code, facts and credits in projects/football/trial. For season 2026/27 only.
+- LESSONS: `tools/st.cjs` needs the number of browsers as second argument, four at most. Pause the next film's voice (kill -STOP) while a film renders, resume it afterwards. Compare every SIGN with the picture under it, second by second (noodles stood on a tractor). A bird called an eagle must be an eagle. Blur club crests with houses/tools/blur.py.
