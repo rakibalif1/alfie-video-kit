@@ -1,4 +1,4 @@
-use(P.punch);
+use(P.punch);use(P.cpold);
 /* s0 hook */
 {const t0=.02;cue('clank',.1);cue('flap','s0.0:Manchester/2-.1',17);cue('flap','s0.1:became',17);cue('bell','s0.1:became+.7');
 shot(0,P.mcr1902,...V.mcr1902,t=>board(t,{n:'1902',t0:-.6,clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'}));
@@ -147,7 +147,7 @@ shot(after(19,2),P.palace1,...V.palace1);
 shot('s19.1:comedy-.3',P.palace2,...V.palace2,t=>{print(P.punch,520,560,600,{r:'s19.1:comedy-.2',t,rot:-4});hand(t,'s19.1:palace-.1','“a palace of crystal”',1310,560,110)},{dim:.2});pc('s19.1:comedy-.2');nc('s19.1:palace-.1');
 shot('s19.2-.1',P.palace3,...V.palace3);
 shot('s19.2:And/2-.1',P.palace4,...V.palace4);
-shot('s19.3-.1',P.fire,...V.fire,t=>blk(t,'s19.3:nineteen-.1','1936',400,94,110));
+shot('s19.3-.1',P.fire,...V.fire,t=>{print(P.cpold,960,560,900,{r:'s19.3-.1',t,rot:-2,v:[.5,.45,1],asp:.66});blk(t,'s19.3:nineteen-.1','1936',400,94,110)});
 shot('s19.4-.1',P.ruins,...V.ruins,t=>{[['s19.4:nickname-.1','A NICKNAME'],['s19.4:building-.1','OF A BUILDING'],['s19.4:not-.3','THAT IS NOT THERE'],['s19.4:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],960,200+j*225,140))},{dim:.25});sc('s19.4:nickname-.1','s19.4:building-.1','s19.4:not-.3','s19.4:place-.1');
 /* 1 Tottenham */
 club(20,1,P.knight,'HENRY PERCY','TOTTENHAM HOTSPUR','s20.0:Henry-.1','A MAN',...V.knight,{y:790});
