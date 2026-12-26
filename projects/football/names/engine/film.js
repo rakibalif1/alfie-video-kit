@@ -130,7 +130,7 @@ shot('s17.1:Today-.1',P.nfo2,...V.nfo2);
 shot('s17.1:And-.1',P.goose,...V.goose);
 shot('s17.2-.1',P.nfo3,...V.nfo3,t=>S(t,'s17.2:City-.1','THE CITY GROUND',960,870,170));sc('s17.2:City-.1');
 shot('s17.2:It-.1',P.nfo4,...V.nfo4,t=>{hand(t,'s17.2:not-.1','not in the city',960,250,160)});nc('s17.2:not-.1');
-shot('s17.3-.1',P.nfo5,...V.nfo5,t=>{wht(t,'s17.3:Forest-.1','THE FOREST = A FIELD',960,330,140);wht(t,'s17.3:City-.1','THE CITY GROUND = NOT IN THE CITY',960,590,120)});sc('s17.3:Forest-.1','s17.3:City-.1');
+shot('s17.3-.1',P.nfo5,...V.nfo5,t=>{wht(t,'s17.3:Forest-.1','THE FOREST = A FIELD',960,150,140);wht(t,'s17.3:City-.1','THE CITY GROUND = NOT IN THE CITY',960,945,120)});sc('s17.3:Forest-.1','s17.3:City-.1');
 /* 3 Arsenal */
 club(18,3,P.dial,'DIAL SQUARE','ARSENAL','s18.0:Dial-.1','FIRST NAME, 1886',...V.dial);
 shot(after(18,3,1.4),P.ars1,...V.ars1);
@@ -148,7 +148,8 @@ shot('s19.1:comedy-.3',P.palace2,...V.palace2,t=>{print(P.punch,520,560,600,{r:'
 shot('s19.2-.1',P.palace3,...V.palace3);
 shot('s19.2:And/2-.1',P.palace4,...V.palace4);
 shot('s19.3-.1',P.fire,...V.fire,t=>{print(P.cpold,960,560,900,{r:'s19.3-.1',t,rot:-2,v:[.5,.45,1],asp:.66});blk(t,'s19.3:nineteen-.1','1936',400,94,110)});
-shot('s19.4-.1',P.ruins,...V.ruins,t=>{[['s19.4:nickname-.1','A NICKNAME'],['s19.4:building-.1','OF A BUILDING'],['s19.4:not-.3','THAT IS NOT THERE'],['s19.4:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],960,200+j*225,140))},{dim:.25});sc('s19.4:nickname-.1','s19.4:building-.1','s19.4:not-.3','s19.4:place-.1');
+shot('s19.4-.1',P.ruins,...V.ruins,t=>{[['s19.4:nickname-.1','A NICKNAME'],['s19.4:building-.1','OF A BUILDING'],['s19.4:not-.3','THAT IS NOT THERE'],['s19.4:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],1330,200+j*225,140))},{dim:.25});
+shot('s19.4:not-.4',P.sphinx,...V.sphinx,t=>{[['s19.4:nickname-.1','A NICKNAME'],['s19.4:building-.1','OF A BUILDING'],['s19.4:not-.3','THAT IS NOT THERE'],['s19.4:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],1330,200+j*225,140))},{dim:.1});sc('s19.4:nickname-.1','s19.4:building-.1','s19.4:not-.3','s19.4:place-.1');
 /* 1 Tottenham */
 club(20,1,P.knight,'HENRY PERCY','TOTTENHAM HOTSPUR','s20.0:Henry-.1','A MAN',...V.knight,{y:790});
 shot(after(20,1),P.percy,...V.percy,t=>S(t,'s20.1:Hotspur/2-.1','HARRY HOTSPUR',960,880,170));sc('s20.1:Hotspur/2-.1');
