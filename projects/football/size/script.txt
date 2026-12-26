@@ -58,7 +58,7 @@ s18|M|clear|Number four. Yes, I know. Now come the letters. Arsenal. Seventy-sev
 s18|M|tell|Thirty-one big trophies, and champions of England right now. No club has been in the top division for so long without a break. So what is missing? The other giants at the top have more followers. And Arsenal have never won the Champions League.
 s18|M|story|And there is one evening they would like to forget. In nineteen sixty-six, only four and a half thousand people came to a league game at Arsenal.
 s18|M|dry|There was a European final on television. Even the elephant stayed on the sofa.[J]
-s19|M|clear|Number three. Seventy-seven point five. Only two tenths more than Arsenal. Manchester City is an orca. Fast, clever, and in the last years, always hungry.
+s19|M|clear|Number three. Seventy-seven point five. Only two tenths more than Arsenal. Manchester City is an orca. Fast, clever, and these days, it is always hungry.
 s19|M|tell|But this orca was once a small fish. In nineteen sixty-five, only eight thousand people came to see City against Swindon. In the second division. Today, the club has a hundred and eighty million followers.
 s19|M|dry|There were eight thousand people that day. And I have already met fifty thousand who say, I was there.[J]
 s20|M|curious|Two are left. And you know exactly which two. But who is bigger?[P0.9]

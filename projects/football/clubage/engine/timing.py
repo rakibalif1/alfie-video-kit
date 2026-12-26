@@ -6,7 +6,7 @@ S=[]
 for r in open(__import__('os').environ.get('SCRIPT','/home/user/alfie-video-kit/projects/football/clubage/script.txt')):
     r=r.strip()
     if not r or r[0]=='#': continue
-    sc,who,emo,tx=r.split('|',3);tx=tx.split('||')[0].strip();pz=re.search(r'\[P([\d.]+)\]',tx);tx=re.sub(r'\[P[\d.]+\]','',tx);S.append(dict(pz=float(pz[1]) if pz else 0,scene=sc,who=who,emo=emo,joke='[JOKE]' in tx,text=tx.replace('[JOKE]','').strip()))
+    sc,who,emo,tx=r.split('|',3);tx=tx.split('||')[0].strip();pz=re.search(r'\[P([\d.]+)\]',tx);tx=re.sub(r'\[P[\d.]+\]','',tx);S.append(dict(pz=float(pz[1]) if pz else 0,scene=sc,who=who,emo=emo,joke=bool(re.search(r'\[J(OKE)?\]',tx)),text=re.sub(r'\[[A-Z][^\]]*\]','',tx).strip()))
 N=len(S);AIR=[]
 for i,l in enumerate(S):
     a=.16;nx=S[i+1] if i+1<N else None
@@ -103,6 +103,7 @@ for i in range(N):
         caps.append([round(float(a),2),round(float(b),2),' '.join(x[1] for x in c),S[i]['who']])
 T=dict(dur=round(D,3),lines=lines,caps=caps,env=env);open('page/time.js','w').write('window.TL='+json.dumps(T,ensure_ascii=False));json.dump(T,open('tl.json','w'))
 f=lambda t:('%02d:%02d:%06.3f'%(t//3600,t%3600//60,t%60)).replace('.',',')
+assert not any('[' in x for _,_,x,_ in caps),'marks in captions'
 open('full.srt','w').write(''.join(f"{i+1}\n{f(a)} --> {f(b)}\n{x}\n\n" for i,(a,b,x,_) in enumerate(caps)))
 print('film',round(D,1),'s =',round(D/60,2),'min, captions',len(caps),'longest',max(len(c[2]) for c in caps))
 if 'show' in sys.argv: print(' | '.join(c[2] for c in caps))
