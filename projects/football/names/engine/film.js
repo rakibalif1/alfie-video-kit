@@ -47,7 +47,7 @@ shot('s5.3:fans-.1',P.fansA,...V.fansA,t=>{blk(t,'s5.3:nineteen-.1','1987',400,9
 club(6,15,P.mud,'THE MUDDY POOL','LIVERPOOL','s6.0:muddy-.2','WHAT IT MEANS',...V.mud);
 shot(after(6,15,1.4),P.liv1,...V.liv1);
 shot('s6.2-.1',P.liv2,...V.liv2,t=>{blk(t,'s6.2:eighteen-.1','1892',400,94,110);no(t,'s6.2:Everton-.1','s6.2:not-.1','EVERTON',960,860,190)});
-shot('s6.2:They/2-.1',P.livexc,...V.livexc,t=>{blk(t,'s6.2:eighteen-.1','1892',400,94,110);no(t,'s6.2:Everton-.1','s6.2:not-.1','EVERTON',960,860,190)});sc('s6.2:Everton-.1');nc('s6.2:not-.1');
+shot('s6.2:Everton-.4',P.livexc,...V.livexc,t=>{blk(t,'s6.2:eighteen-.1','1892',400,94,110);no(t,'s6.2:Everton-.1','s6.2:not-.1','EVERTON',960,860,190)});sc('s6.2:Everton-.1');nc('s6.2:not-.1');
 shot('s6.2:So-.1',P.liv3,...V.liv3,t=>S(t,'s6.2:whole-.2','LIVERPOOL',960,860,190));sc('s6.2:whole-.2');
 /* 14 Brentford */
 club(7,14,P.ford,'RIVER CROSSING','BRENTFORD','s7.0:River-.1','WHAT IT MEANS',...V.ford);
@@ -65,7 +65,7 @@ shot('s8.2-.1',P.sun2,...V.sun2,t=>S(t,'s8.2:land-.1','LAND SET APART',960,860,1
 shot('s8.2:If-.1',P.sun3,...V.sun3,t=>hand(t,'s8.2:cold-.1','a cold Tuesday night',960,220,130));nc('s8.2:cold-.1');
 /* 12 Bournemouth */
 club(9,12,P.bou1,'BOSCOMBE','BOURNEMOUTH','s9.0:Boscombe-.1','FIRST NAME',...V.bou1);
-shot('s9.1:exact-.4',P.bou2,...V.bou2,t=>{S(t,'s9.1:AFC-.1','AFC',500,860,220);hand(t,'s9.1:AFC/2-.1','= ?',900,900,260)});CLUBAT.push([at('s9.1:exact-.4'),12]);sc('s9.1:AFC-.1');
+shot('s9.1:exact-.4',P.bou2,...V.bou2,t=>{S(t,'s9.1:AFC-.1','AFC',500,860,220);hand(t,'s9.1:AFC/2-.1','= ?',1040,900,260)});CLUBAT.push([at('s9.1:exact-.4'),12]);sc('s9.1:AFC-.1');
 shot('s9.2-.1',P.abc,...V.abc,t=>hand(t,'s9.2:nothing-.1','nothing!',960,600,260));nc('s9.2:nothing-.1');
 {const L=[['s9.2:wanted-.1',['ARSENAL','ASTON VILLA','BOURNEMOUTH','BRENTFORD','BRIGHTON']],['s9.2:three-.1',['AFC BOURNEMOUTH','ARSENAL','ASTON VILLA','BRENTFORD','BRIGHTON'],['r']]];cue('flap',L[0][0],40);cue('flap',L[1][0],40);cue('bell','s9.3:top');
 shot('s9.2:first-.6',P.bou3,...V.bou3,t=>{list(t,'s9.2:first-.6',L,{y:130});hand(t,'s9.3:single-.1','wins needed: 0',960,1000,130)},{dim:.35});
@@ -79,8 +79,8 @@ shot('s10.2:A-.1',P.rocca,...V.rocca,t=>hand(t,'s10.2:his-.1','my idea!',960,260
 CLUBAT.push([at('s10.3-.1'),0]);shot('s10.3-.1',P.crowdB,...V.crowdB,t=>{S(t,'s10.3:ten-.1','10 CLUBS',960,330,210);wht(t,'s10.3:points-.2','YOUR POINTS ?',960,680,190)});sc('s10.3:ten-.1','s10.3:points-.2');
 /* 10 Everton */
 club(11,10,P.boar,'WILD BOAR FARM','EVERTON','s11.0:Wild-.1','WHAT IT MEANS',...V.boar);
-shot(after(11,10,1.2),P.eve1,...V.eve1,t=>no(t,'s11.1:not-.1','s11.1:Everton/2+.3','IN EVERTON',960,860,170));sc('s11.1:not-.1');nc('s11.1:Everton/2+.3');
-shot('s11.1:For-.1',P.eve2,...V.eve2,t=>S(t,'s11.1:Walton-.1','WALTON',960,860,180));sc('s11.1:Walton-.1');
+shot(after(11,10,1.0),P.eve1,...V.eve1,t=>no(t,'s11.1:not-.1','s11.1:Everton/2+.3','IN EVERTON',960,860,170));sc('s11.1:not-.1');nc('s11.1:Everton/2+.3');
+shot('s11.1:hundred-.05',P.eve2,...V.eve2,t=>S(t,'s11.1:Walton-.1','WALTON',960,860,180));sc('s11.1:Walton-.1');
 shot('s11.1:Now-.1',P.eve3,...V.eve3,t=>S(t,'s11.1:Vauxhall-.1','VAUXHALL',960,860,180));sc('s11.1:Vauxhall-.1');
 shot('s11.2-.1',P.chile1,...V.chile1,t=>S(t,'s11.2:Chile-.1','EVERTON, CHILE',960,860,180));sc('s11.2:Chile-.1');
 shot('s11.2:In-.1',P.ship,...V.ship,t=>blk(t,'s11.2:nineteen-.1','1909',400,94,110));cue('train','s11.2:In-.1');
