@@ -1,11 +1,11 @@
-"""Blurs club crests in the raw photos (box = left,top,right,bottom as parts of the picture). Keeps the untouched file next to it as KEY_o.jpg."""
-import os
+"""Blurs club crests in raw photos (box = left,top,right,bottom as parts). Keeps KEY_o.jpg untouched."""
+import os,shutil,glob
 from PIL import Image,ImageFilter,ImageDraw
 W='/home/user/size/raw/'
-B={'tot_6':[(.47,.21,.56,.32)],'ful_6':[(.215,.6,.295,.74)],'ful4':[(.41,.11,.485,.29)],'liv_9':[(.34,.51,.395,.585),(.235,.51,.285,.6),(.755,.52,.79,.6)],'avl2':[(.415,.465,.455,.53)],'ars3':[(.54,.44,.67,.76)],'sun_3':[(.29,.3,.45,.53)],'liv_7':[(.27,.48,.325,.58)],'ful3':[(.055,.7,.1,.79)]}
-for k,bs in B.items():
-    o=W+k+'_o.jpg'
-    if not os.path.exists(o): os.rename(W+k+'.jpg',o)
-    im=Image.open(o).convert('RGB');w,h=im.size;m=Image.new('L',im.size,0);d=ImageDraw.Draw(m)
-    for a,b,c,e in bs: d.ellipse((a*w,b*h,c*w,e*h),fill=255)
-    im.paste(im.filter(ImageFilter.GaussianBlur(w/45)),(0,0),m.filter(ImageFilter.GaussianBlur(w/160)));im.save(W+k+'.jpg',quality=95)
+B={'s03a1':[(.64,.30,.74,.44)],'s09a1':[(.77,.65,.82,.79)],'s15a1':[(.515,.45,.57,.56)],'s17a1':[(.525,.17,.64,.525)],'s18b2':[(.35,.53,.48,.66)],'s19a1':[(.60,.615,.645,.685)],'s18c1x':[(.395,.165,.462,.265)]}
+if __name__=='__main__':
+    for k,bs in B.items():
+        o=W+k+'_o.jpg';os.path.exists(o) or shutil.copy(W+k+'.jpg',o);I=Image.open(o).convert('RGB');w,h=I.size
+        for a,b,c,d in bs:
+            q=[int(a*w),int(b*h),int(c*w),int(d*h)];z=(q[2]-q[0],q[3]-q[1]);r=max(8,min(z)/5);G=I.crop(q).filter(ImageFilter.GaussianBlur(r));m=Image.new('L',z,0);e=int(min(z)*.06)+2;ImageDraw.Draw(m).rounded_rectangle((e,e,z[0]-e,z[1]-e),e*3,fill=255);I.paste(G,q[:2],m.filter(ImageFilter.GaussianBlur(e)))
+        I.save(W+k+'.jpg',quality=94)
