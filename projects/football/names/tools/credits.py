@@ -11,6 +11,7 @@ for f in ('pa/want.txt','pb/want.txt','nacredits.txt'):
     for q in rows(f):
         if len(q)>=4: M[q[0]]=[q[1],q[2],q[3],next((x for x in q[4:] if x.startswith('http')),'')]
 if os.path.exists(R+'credits_extra.json'): M.update(json.load(open(R+'credits_extra.json')))
+for k,o in {'boarw':'boar','brebr':'breb'}.items(): M[k]=M[o] # straightened / widened copies
 S=open(R+'engine/film.js').read()+open(R+'engine/run.js').read();C={}
 for l in open(R+'pics.txt'):
     q=[x.strip() for x in l.split('|')]
