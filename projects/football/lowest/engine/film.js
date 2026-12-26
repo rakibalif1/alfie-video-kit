@@ -126,7 +126,7 @@ shot('s16.2:Four-.15','pub',[.5,.5,1.05],[.5,.45,1.2],A(t=>{[[260,240],[1660,240
 // ---------------- 3 Bournemouth
 Fr('s17.0-.45',{h:'MINUS 17',p:'pier',d:'August 2008',n:3,fly:'drop',mk:mUnder('s17.0:minus-.1',150,1450),push:'s17.1-.1'});cue('pen','s17.0:minus-.1');
 shot('s17.1:Minus-.1','bou1',[.5,.5,1.05],[.5,.5,1.2],A(R_('s17.1:Minus-.05','-17 POINTS',960,250,180)));
-shot('s17.1:they-.1','howe',[.5,.4,1.05],[.5,.4,1.15],A(S('s17.1:Eddie-.1','EDDIE HOWE, 31',960,900,150)));
+shot('s17.1:they-.1','howe',[.5,.42,1.3],[.47,.36,1.75],A(S('s17.1:Eddie-.1','EDDIE HOWE, 31',960,900,150)));
 shot('s17.2-.1','bou2',[.5,.5,1.05],[.5,.5,1.3],A(S('s17.2:one-.1','BOURNEMOUTH 1, GRIMSBY 1',960,880,120,{end:'s17.2:scores-.1'}),HAND('s17.2:ten-.1',"80'",960,430,300,{end:'s17.2:ball-.1'}),HAND('s17.2:thirty-.1','36 years old',960,330,150,{end:'s17.2:scores-.8'}),t=>goalFx(t,'s17.2:scores',{y:430,pre:.7,gx:.5}),R_('s17.2:scores-.1','BOURNEMOUTH 2, GRIMSBY 1',960,880,130)));cue('kick','s17.2:scores-.15');cue('cheer','s17.2:scores');
 shot('s17.2:Bournemouth-.1','bou4',[.5,.45,1.05],[.5,.45,1.2],A(HAND('s17.2:safe-.1','SAFE!',960,330,300)));
 shot('s17.3-.1','bou3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s17.3:twenty-.3','Bournemouth',4,'21st',{end:'s17.3:Six-.05'}),R_('s17.3:Premier-.1','PREMIER LEAGUE 2015',960,860,140)));
