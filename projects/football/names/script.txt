@@ -1,0 +1,87 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). [P3] = seconds of silence after the line. C = one storyteller
+s0|C|story|Nineteen oh two. A football club in Manchester needs a new name. One idea on the table is Manchester Celtic.||Nineteen-oh-two. A football club in Manchester needs a new name. One idea on the table is Manchester Celtic.
+s0|C|curious|They said no, and they became Manchester United.
+s0|C|tell|Almost every club in the Premier League has a story like that. One was nearly called London. One got its name from a comedy magazine. And one still carries the name of a man who died in a battle, more than six hundred years ago.
+s0|C|clear|So here are all twenty clubs, ranked by how strange their name is. And you play too.
+s0|C|warm|The board shows you a clue. It is an old name, or what the name really means. You have three seconds. Then the letters turn. One point for every club, so keep count.
+s1|C|curious|Number twenty. A monk wrote this in a book, almost thirteen hundred years ago. Which city is it?[P3]
+s1|C|clear|Leeds United. That is how he wrote Leeds.
+s1|C|tell|But look at the second word. United with who? With nobody. The old club, Leeds City, was thrown out of the league in nineteen nineteen. A new one started, and it was called United. We looked everywhere, and we could not find out why. So if you know, tell us.
+s1|C|dry|And in twenty twenty-four, when Red Bull bought a part of the club, the chairman had to promise that they would not become the Leeds Red Bulls.
+s2|C|curious|Number nineteen. Read this one out loud, slowly, and you will hear it.[P3]
+s2|C|clear|Ipswich Town. And the word Town is simply the truth. Ipswich is not a city. It has asked to become one, more than once, and the answer was always no.
+s2|C|dry|Then it entered a big competition, for the title of UK City of Culture. And the football club helped. So Ipswich Town paid twenty-five thousand pounds, to help Ipswich become a City. Of Culture.||Then it entered a big competition, for the title of you-kay City of Culture. And the football club helped. So Ipswich Town paid twenty-five thousand pounds, to help Ipswich become a City. Of Culture.
+s3|C|curious|Number eighteen. In eighteen eighty-one, this club had a name like somebody's uncle. Stanley.[P3]
+s3|C|clear|Newcastle United. The city is named after a new castle. It was new in the year ten eighty.
+s3|C|tell|That first castle is gone. The one you can visit today was built later. And in the eighteen forties the railway arrived, and they put the trains right through the middle of it.
+s3|C|story|In eighteen ninety-two, the club needed a fresh name. Newcastle City was one idea. Newcastle Rangers was another. They chose United.
+s4|C|curious|Number seventeen. It began as a church team, on the smoky side of a big city. Saint Mark's.[P3]
+s4|C|clear|Manchester City. And this club loved to change its name. Saint Mark's became Gorton. Gorton became Ardwick. Small places, one next to the other.
+s4|C|proud|Then, in eighteen ninety-four, they stopped thinking small, and took the whole city.
+s5|C|curious|Number sixteen. And here comes another saint. Saint Andrew's.[P3]
+s5|C|clear|Fulham. They took the name of their part of London. Easy. But twice, somebody wanted to mix them with a neighbour.
+s5|C|tell|In nineteen ten, one man had power at two clubs, and he wanted to make them one. Fulham Arsenal.
+s5|C|dry|And in nineteen eighty-seven, there was a plan to join Queens Park Rangers. The new name would have been Fulham Park Rangers. The fans protested, and the plan died.
+s6|C|curious|Number fifteen. This is what the name means, and nobody prints it on a scarf. The muddy pool.[P3]
+s6|C|clear|Liverpool. A pool, with thick, dirty water.
+s6|C|tell|And their first idea was even worse, if you are a fan. In eighteen ninety-two, they tried to call themselves Everton. They were not allowed. So they took the name of the whole city.
+s7|C|curious|Number fourteen. This name is really just directions. River crossing.[P3]
+s7|C|clear|Brentford. A ford is a shallow place, where you can walk through a river. The river is called the Brent. So, Brent, ford. Finished.
+s7|C|serious|But they almost lost that name, two years in a row. In nineteen sixty-seven, their own chairman made a deal. Queens Park Rangers would take the stadium, and Brentford would be no more. Yes. Them again.
+s7|C|relieved|One year later, the plan was to move away, and play as Brentford Borough. Both times, somebody found the money. And Brentford are still Brentford.
+s8|C|curious|Number thirteen. The first name of this club told you who was allowed to play. The teachers.[P3]
+s8|C|clear|Sunderland. In the beginning, it was a club for teachers only. In eighteen eighty, they let everybody else in, and cut the teachers out of the name.
+s8|C|dry|And Sunderland means land that is set apart. Away from everything. If you have ever travelled there for a match on a cold Tuesday night, you understand.
+s9|C|curious|Number twelve. For more than twenty years, this club had the name of a small place by the sea. Boscombe.[P3]||Number twelve. For more than twenty years, this club had the name of a small place by the sea. Boss-cum.[P3]
+s9|C|curious|Bournemouth. Or, to be exact, AFC Bournemouth. So, what does AFC stand for?[P1.6]||Bournemouth. Or, to be exact, A F C Bournemouth. So, what does A F C stand for?[P1.6]
+s9|C|surprised|Officially, nothing. In nineteen seventy-one, the club wanted to be first in the alphabet. Before Aston Villa. Before Arsenal. So they put three letters in front.
+s9|C|dry|And it worked. They went straight to the top of the list, and they did not have to win a single match.
+s10|C|warm|Number eleven. A present for everybody who was awake at the start. Newton Heath.[P3]
+s10|C|clear|Manchester United. Newton Heath was a team of railway workers. In nineteen oh two the club was out of money, and new owners wanted a new name.||Manchester United. Newton Heath was a team of railway workers. In nineteen-oh-two the club was out of money, and new owners wanted a new name.
+s10|C|tell|Not Manchester Central. Not Manchester Celtic. United. A man called Louis Rocca always said that it was his idea. Nobody can prove it.||Not Manchester Central. Not Manchester Celtic. United. A man called Louis Rocker always said that it was his idea. Nobody can prove it.
+s10|C|curious|That was ten clubs. How many points do you have? Remember the number. Because now it gets strange.
+s11|C|curious|Number ten. This is probably what the old word means. Wild boar farm.[P3]
+s11|C|clear|Everton. And they do not play in Everton. For more than a hundred and thirty years, their home was in Walton. Now it is down by the river, in Vauxhall.||Everton. And they do not play in Everton. For more than a hundred and thirty years, their home was in Walton. Now it is down by the river, in Vox-hall.
+s11|C|story|But there is another Everton. It is in Chile. In nineteen oh nine, the English team sailed to South America, and some young men with English families started a club there. Most people believe they took the name from the visitors.||But there is another Everton. It is in Chile. In nineteen-oh-nine, the English team sailed to South America, and some young men with English families started a club there. Most people believe they took the name from the visitors.
+s11|C|warm|So it is possible to support Everton, and have good weather.
+s12|C|curious|Number nine. They did not sing. But that was their name. Singers.[P3]
+s12|C|clear|Coventry City. Singer was a bicycle factory, and the players were the workers.
+s12|C|tell|Then, in nineteen eighty-one, the club had a new sponsor. A car company called Talbot. And the club had a big idea. A new name. Coventry Talbot.
+s12|C|dry|The football association said no. So they put a giant letter T on the shirt instead.
+s13|C|curious|Number eight. Two words, translated. East farm. House.[P3]
+s13|C|clear|Aston Villa. Aston means the farm in the east. And a villa is a house.
+s13|C|story|There really was a house called Aston Villa. The area took its name from the house. The chapel took its name from the area. And the football club took its name from the chapel.
+s13|C|excited|So imagine that. You give your house a name, and a hundred years later, it wins the European Cup.
+s14|C|curious|Number seven. This farm belonged to a man with a very difficult name.[P3]
+s14|C|clear|Brighton and Hove Albion. Brighton was his farm. Hove is the place next door. And Albion is a very old name for Britain.
+s14|C|dry|So this club is named after a farm, the neighbours, and an entire island.
+s14|C|tell|And Albion was only plan B. In nineteen oh one, they were Brighton and Hove United. Another club complained, and United was gone, in a matter of weeks.||And Albion was only plan B. In nineteen-oh-one, they were Brighton and Hove United. Another club complained, and United was gone, in a matter of weeks.
+s15|C|curious|Number six. A king took over this place, and it got a new name. King's Town.[P3]
+s15|C|clear|Hull City. The full name of the city is Kingston upon Hull. The king's town, on the river Hull.
+s15|C|surprised|But look at the letters. Try to find a hole that you can colour in, like the hole in an A, or an O. There is none. Out of all ninety-two clubs in the top four leagues, Hull City is the only one.
+s15|C|tell|In twenty thirteen, the owner had enough of it. City, he said, is a lousy identity. He wanted Hull Tigers.
+s15|C|firm|The fans answered, City till we die. And the football association said no. Twice.
+s16|C|curious|Number five. Long ago, boats stopped here with their cargo. Chalk landing.[P3]
+s16|C|clear|Chelsea. And here is the funny thing. They do not play in Chelsea. The stadium is in Fulham. But there was already a club called Fulham. So they looked at the map, and took the name of the neighbours.
+s16|C|tell|Other ideas were Kensington, Stamford Bridge, and simply, London. Think about that one. London FC. The other clubs in the city would still be angry today.||Other ideas were Kensington, Stamford Bridge, and simply, London. Think about that one. London F C. The other clubs in the city would still be angry today.
+s17|C|curious|Number four. The first members did not play football. They played a game with curved sticks. The shinty players.[P3]
+s17|C|clear|Nottingham Forest. So, where is the forest? Well, the Forest is a park. Long ago it was the edge of Sherwood Forest, the home of Robin Hood. Today it is a big, open field. And every autumn, it is full of roller coasters.
+s17|C|dry|And their stadium is called the City Ground. It is not in the city. It is on the other side of the river.
+s17|C|tell|So the Forest is a field, and the City Ground is outside the city. Welcome to Nottingham.
+s18|C|curious|Number three. This club began with the name of a workshop. Dial Square.[P3]
+s18|C|clear|Arsenal. An arsenal is a place where weapons are made. And these men worked in one, in Woolwich, in the south of London.||Arsenal. An arsenal is a place where weapons are made. And these men worked in one, in Woolich, in the south of London.
+s18|C|tell|In nineteen thirteen, the club moved to the other side of the city. The factory stayed where it was. But they kept the name. There has never been an arsenal at Arsenal.
+s18|C|surprised|And then, something happened that is almost impossible. In nineteen thirty-two, London changed the map for them. The underground station next to the stadium got a new name. Arsenal.
+s18|C|quiet|But the old name is still there, on the wall of the platform. Gillespie Road.
+s19|C|curious|Number two. Their old nickname was the Glaziers. People who put glass in windows.[P3]
+s19|C|clear|Crystal Palace. In eighteen fifty, London planned a gigantic hall of iron and glass. A comedy magazine called Punch made fun of it. One of its writers joked about a palace of crystal. And the name stayed.
+s19|C|story|The building moved to the south of London, and became so famous that the whole area took its name. And then a football club did too.
+s19|C|serious|In nineteen thirty-six, the palace burned down.
+s19|C|dry|So this club is named after a nickname, of a building, that is not there, in a place where they do not play.
+s20|C|tense|What can be stranger than that? Number one. The clue is a man. Henry Percy.[P3]
+s20|C|clear|Tottenham Hotspur. Henry Percy was a knight. He was so quick to attack that everybody called him Harry Hotspur. In fourteen oh three, he fought against his own king, and he lost. Shakespeare put him in a play.||Tottenham Hotspur. Henry Percy was a knight. He was so quick to attack that everybody called him Harry Hotspur. In fourteen-oh-three, he fought against his own king, and he lost. Shakespeare put him in a play.
+s20|C|story|Four hundred and seventy-nine years later, a group of schoolboys needed a name for their team. The knight's family had owned land near their homes. So the boys called themselves Hotspur.
+s20|C|curious|But there was another Hotspur in London. And the postman kept bringing the letters to the wrong club. So the boys added one more word. Tottenham.
+s20|C|warm|A knight from the Middle Ages, and a problem at the post office. That is how you get the strangest name in the Premier League.
+s21|C|curious|So, how many did you get? Write your score in the comments. Fifteen or more, and you are allowed to correct us. Under five, and you should send this to a friend, and watch them do worse.
+s21|C|warm|Do you agree with our number one? Tell us which name is the strangest, and tell us what you want to see next. And subscribe to Clubopedia. The name was still free.||Do you agree with our number one? Tell us which name is the strangest, and tell us what you want to see next. And subscribe to Club-o-pedia. The name was still free.
