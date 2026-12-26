@@ -5,7 +5,7 @@ P=set(f[:-4] for f in os.listdir('/home/user/low/full/page/pics'));T0=float(os.e
 sh=json.load(open('/home/user/low/t1/shots.json'));K=sorted(set(re.findall(r"'([a-z]+\d*)'",S)));bad=set();need={}
 want=[l.split(' |')[0] for l in open('/home/user/low/top.txt')]
 W=[k for k in want if k not in P]
-blk=re.split(r"\n(?=(?:CLUBAT.*?)?(?:shot|Fr|scene|table|floors|VS)\()",S)
+blk=re.split(r"\n(?=(?:CLUBAT.*?)?(?:shot|PR|Fr|scene|table|floors|VS)\()",S)
 for a,b,n in sh:
     for q in blk:
         if ("('%s'"%n in q or "(%s,"%n in q):

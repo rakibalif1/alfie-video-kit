@@ -1,5 +1,5 @@
 // the film: every club at its lowest point. pictures: see ../credits.json
-const FRONTP=[];['new1','team','hul5','bha3','ars1','ars2'].forEach(use);const Fr=(r,o)=>{use(o.p);FRONTP.push(o.p);front(r,o)};
+const FRONTP=[];['new1','team','hul5','bha3','ars1','ars2'].forEach(use);const PR=(r,n,rot,f)=>{use(n);scene(r,(t,u)=>{desk();const z=1+.012*(t-at(r));X.save();X.translate(960,500);X.scale(z,z);X.translate(-960,-500);paste(n,960,480,1180,{rot,r,t});X.restore();f(t)},'desk')};const Fr=(r,o)=>{use(o.p);FRONTP.push(o.p);front(r,o)};
 const S=(r,s,x,y,z,o)=>{cue('stamp',r);return t=>strip(t,r,s,x,y,z,o)},R_=(r,s,x,y,z,o)=>{cue('stamp',r);return t=>redS(t,r,s,x,y,z,o)};
 const A=(...f)=>(t,m,u)=>f.forEach(q=>q(t,m,u));
 const RES=(r,name,lv,pos,o)=>{cue('tick',at(r)+.75);return t=>result(t,r,name,lv,pos,o)};
@@ -70,13 +70,13 @@ shot('s7.3-.1','mci2',[.5,.5,1.05],[.5,.5,1.2],A(R_('s7.3:champions-.1','CHAMPIO
 // ---------------- 12 Villa
 Fr('s8.0-.45',{h:'UNITED ARE OUT',p:'avl1',d:'The League Cup',n:12,fly:'up',push:'s8.0:knocked-.1'});
 shot('s8.1-.1','avl2',[.5,.5,1.05],[.5,.5,1.2]);
-shot('s8.1:final-.2','wemb71',[.5,.5,1.05],[.5,.5,1.2],A(RES('s8.1:fourth-.3','Aston Villa',3,'4th')));
+PR('s8.1:final-.2','wemb71',-2.5,A(RES('s8.1:fourth-.3','Aston Villa',3,'4th')));
 shot('s8.2-.1','ticket',[.5,.5,1.05],[.5,.5,1.2]);
 shot('s8.2:next-.1','avl3',[.4,.5,1.05],[.6,.5,1.25],A(S('s8.2:forty-.1','48,000 PEOPLE',960,860,190)));
 shot('s8.2:eleven-.1','avl4',[.5,.5,1.05],[.5,.45,1.2],A(R_('s8.2:champions-.1','CHAMPIONS OF EUROPE 1982',960,880,120)));
 // ---------------- 11 Leeds
-Fr('s9.0-.45',{h:'MINUS 15',p:'lee1',d:'August 2007',n:11,fly:'drop',push:'s9.1-.1',mk:mUnder('s9.0:minus-.1',160,1440)});cue('pen','s9.0:minus-.1');
-shot('s9.1:Six-.1','lee3',[.5,.5,1.05],[.5,.5,1.2],A(HAND('s9.1:Champions-.1','2001: Champions League',960,220,120)));
+Fr('s9.0-.45',{h:'MINUS 15',p:'xlee',d:'August 2007',n:11,fly:'drop',push:'s9.1-.1',mk:mUnder('s9.0:minus-.1',160,1440)});cue('pen','s9.0:minus-.1');
+PR('s9.1:Six-.1','lee3',2,A(HAND('s9.1:Champions-.1','2001: Champions League',960,220,120)));
 shot('s9.1:Now-.1','lee2',[.45,.5,1.05],[.55,.5,1.2],A(R_('s9.1:minus-.1','START: -15',960,250,170,{end:'s9.1:they/3-.1'}),t=>{const a=at('s9.1:win'),n=Math.min(7,Math.floor((t-a)/.18)+1);if(t>a)for(let i=0;i<n;i++)badge('W',270+i*230,840,100,cl((t-a-i*.18)/.2))}));for(let i=0;i<7;i++)cue('tick',at('s9.1:win')+i*.18);
 shot('s9.2-.1','lee4',[.5,.5,1.05],[.5,.5,1.2],A(RES('s9.2:fifth-.3','Leeds United',3,'5th'),HAND('s9.2:second-.1','should be 2nd',1330,300,130)));
 shot('s9.2:play-.3','wembley',[.5,.5,1.05],[.5,.5,1.2],A(S('s9.2:lost-.1','DONCASTER 1, LEEDS 0',960,860,140)));
@@ -104,7 +104,7 @@ floors('s13.0-.2',3,4,{at2:'s13.0:dark-.1'});
 Fr('s13.1-.45',{h:'A GIANT IS COMING',p:'cov1',d:'6 January 2018',n:7,push:'s13.1:January-.1'});
 shot('s13.1:they-.1','xwalk',[.45,.5,1.05],[.55,.5,1.2],A(HAND('s13.1:Stoke-.1','Stoke City',960,900,170)));
 shot('s13.1:Coventry/2-.15','cov2',[.5,.5,1.05],[.5,.5,1.2],A(S('s13.1:two-.1','COVENTRY 2, STOKE 1',960,860,150)));cue('cheer','s13.1:two');
-shot('s13.2-.1','cov3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s13.2:sixth-.3','Coventry City',4,'6th')));
+PR('s13.2-.1','cov3',-2,A(RES('s13.2:sixth-.3','Coventry City',4,'6th')));
 shot('s13.2:first-.3','cov4',[.45,.5,1.05],[.55,.5,1.2],A(HAND('s13.2:fifty-.1','after 51 years',960,300,190),R_('s13.2:back-.1','PREMIER LEAGUE 2026',960,860,140)));
 // ---------------- 6 Palace
 Fr('s14.0-.45',{h:'WON 9-0',p:'cry1',d:'10 October 1959',n:6,fly:'right',rot:1.2,push:'s14.0:worst-.1'});
