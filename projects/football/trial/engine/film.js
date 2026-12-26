@@ -95,7 +95,7 @@ L(20,6,['average'],t=>{df(t,'s20.6');blk(t,'s20.6:third-.1','THIRD DIVISION',960
 club(21,1,'MANCHESTER UNITED',34,'s21a1','s21b1',['BLAMING THE SHIRT.'],'Number','Thirty');
 L(21,2,['half','cannot','come'],t=>{ex(t,'s21.2','A');blk(t,'s21.2:grey-.1','1996: GREY SHIRTS',960,880,180,{end:'s21.2:half-.15'});S(t,'s21.2:three-.1','3 - 0',960,880,250,{end:'s21.2:manager-.1'});wht(t,'s21.2:blue-.1','BLUE AND WHITE',960,880,190)});sc('s21.2:grey-.1','s21.2:three-.1','s21.2:blue-.1');
 L(21,3,[],t=>S(t,'s21.3:shirt-.1','SHIRT: GUILTY ?',960,880,200));sc('s21.3:shirt-.1');
-L(21,4,['noodle','tractor'],t=>{ex(t,'s21.4','B');wht(t,'s21.4:noodle-.1','OFFICIAL NOODLES',960,880,190,{end:'s21.4:And-.1'});S(t,'s21.4:tractor-.1','OFFICIAL TRACTOR',960,880,190)});sc('s21.4:noodle-.1','s21.4:tractor-.1');
+L(21,4,['And'],t=>{ex(t,'s21.4','B');wht(t,'s21.4:noodle-.1','OFFICIAL NOODLES',960,880,190,{end:'s21.4:And-.1'});S(t,'s21.4:tractor-.1','OFFICIAL TRACTOR',960,880,190)});sc('s21.4:noodle-.1','s21.4:tractor-.1');
 L(21,5);
 {const k=[1,2,3].map(n=>'s21g'+n),bar=(t,r,y,s,p,c)=>{const a=at(r),q=out(cl((t-a)/.9));if(t<a)return;X.fillStyle='rgba(8,6,8,.8)';rr(130,y-92,1660,184,14);X.fill();X.fillStyle=c;rr(130,y-92,1660*p/100*q,184,14);X.fill();X.textAlign='left';F('B8',110);X.fillStyle='#fff';X.fillText(s,170,y+38);X.textAlign='right';F('Al',110);X.fillText(Math.round(p*q)+'%',1750,y+38)};
 L(21,6,['Brentford','And','Nobody'],t=>{if(t<at('s21.6:And')-.15){blk(t,'s21.6:number-.1','WHO KNOWS THIS CLUB ?',960,240,150);bar(t,'s21.6:Ninety-.1',560,'MANCHESTER UNITED',94,RED);bar(t,'s21.6:Brentford-.1',800,'BRENTFORD',64,'#77706a')}S(t,'s21.6:Nobody-.1','UNKNOWN = NOT HATED',960,880,170)},{dim:.15});sc('s21.6:number-.1','s21.6:Nobody-.1')}
