@@ -1,5 +1,5 @@
 // the film: every club at its lowest point. pictures: see ../credits.json
-const FRONTP=[];['new1','mun1','hul5','bha3','ars1','ars2'].forEach(use);const Fr=(r,o)=>{use(o.p);FRONTP.push(o.p);front(r,o)};
+const FRONTP=[];['new1','team','hul5','bha3','ars1','ars2'].forEach(use);const Fr=(r,o)=>{use(o.p);FRONTP.push(o.p);front(r,o)};
 const S=(r,s,x,y,z,o)=>{cue('stamp',r);return t=>strip(t,r,s,x,y,z,o)},R_=(r,s,x,y,z,o)=>{cue('stamp',r);return t=>redS(t,r,s,x,y,z,o)};
 const A=(...f)=>(t,m,u)=>f.forEach(q=>q(t,m,u));
 const RES=(r,name,lv,pos,o)=>{cue('tick',at(r)+.75);return t=>result(t,r,name,lv,pos,o)};
@@ -42,12 +42,12 @@ shot('s4.2-.1','hudd',[.5,.5,1.05],[.5,.5,1.2],A(S('s4.2:eight-.1','HUDDERSFIELD
 shot('s4.2:One-.1','eve3',[.45,.5,1.05],[.55,.5,1.2],A(S('s4.2:never-.1','UP SINCE 1954',960,860,180)));
 // ---------------- 16 Chelsea
 Fr('s5.0-.45',{h:'CLUB FOR SALE: £1',p:'pound',d:'The year 1982',n:16,fly:'drop',push:'s5.0:whole-.2'});
-shot('s5.1-.1','che1',[.5,.5,1.05],[.5,.5,1.2]);
+shot('s5.1-.1','che1',[.5,.28,1.0],[.5,.62,1.0]);
 shot('s5.1:two-.15','bolton',[.5,.5,1.05],[.5,.5,1.25],A(S('s5.1:nil-.1','BOLTON 0, CHELSEA 0',960,880,140,{end:'s5.1:scores-.1'}),HAND('s5.1:minute-.1',"72'",960,430,300,{end:'s5.1:Clive-.1'}),t=>goalFx(t,'s5.1:scores',{y:430,pre:.9}),R_('s5.1:scores-.1','BOLTON 0, CHELSEA 1',960,880,150)));cue('kick','s5.1:scores-.15');cue('cheer','s5.1:scores');
 shot('s5.2-.1','che2',[.5,.5,1.05],[.55,.5,1.2],A(RES('s5.2:eighteenth-.3','Chelsea',2,'18th')));
 shot('s5.2:twenty-.1','che3',[.5,.5,1.05],[.5,.45,1.2],A(R_('s5.2:champions-.1','CHAMPIONS OF EUROPE 2012',960,880,120)));
 // ---------------- 14 Newcastle / Manchester United
-const VS=(t,u,q)=>{desk();paste('new1',490,470,840,{rot:-4,r:q[0],t});paste('mun1',1430,470,840,{rot:4,r:q[1],t});strip(t,q[0],'NEWCASTLE',490,820,120,{rot:-4});strip(t,q[1],'MAN UNITED',1430,820,120,{rot:4})};
+const VS=(t,u,q)=>{desk();paste('new1',490,470,840,{rot:-4,r:q[0],t});paste('team',1430,470,840,{rot:4,r:q[1],t});strip(t,q[0],'NEWCASTLE',490,820,120,{rot:-4});strip(t,q[1],'MAN UNITED',1430,820,120,{rot:4})};
 scene('s6.0-.45',(t,u)=>{VS(t,u,[at('s6.0')-.4,at('s6.0')-.2]);redS(t,'s6.0:say-.1','SAY IT NOW',960,970,120,{rot:-2});badge('?',960,300,120,cl((t-at('s6.0:worse')+.2)/.3))},'desk');CLUBAT.push([at('s6.0-.45'),14]);cue('stamp','s6.0-.4');cue('stamp','s6.0:say-.1');
 Fr('s6.1-.3',{h:'KEEGAN IS HERE',p:'keeg',d:'February 1992',fly:'left',push:'s6.1:Keegan+.5'});
 shot('s6.1:last-.3','leic',[.5,.5,1.05],[.5,.5,1.2],A(S('s6.1:late-.1','LEICESTER 1, NEWCASTLE 2',960,880,120),HAND('s6.1:own-.1','own goal!',960,330,200)));cue('kick','s6.1:own-.2');
@@ -57,7 +57,8 @@ shot('s6.2:they-.1','hoops',[.5,.45,1.05],[.5,.45,1.2],A(HAND('s6.2:cherry-.1','
 shot('s6.2:United/3-.15','mun2',[.5,.5,1.05],[.5,.5,1.2],A(R_('s6.2:two-.1','MILLWALL 0, UNITED 2',960,860,150)));cue('cheer','s6.2:two');
 scene('s6.3-.2',(t,u)=>{VS(t,u,[-1,-1]);redS(t,'s6.3:twentieth-.1','20th',490,500,300,{rot:-6});redS(t,'s6.3:twentieth/2-.1','20th',1430,500,300,{rot:5});strip(t,'s6.3:draw-.15','A DRAW',960,985,150,{rot:-2})},'desk');for(const w of['twentieth-.1','twentieth/2-.1','draw-.15'])cue('stamp','s6.3:'+w);
 // ---------------- floor three, 13 Manchester City
-floors('s7.0-.2',2,3,{at2:'s7.0:down-.1'});
+shot('s7.0-.2','fogkeeper',[.5,.4,1.05],[.5,.4,1.2],A(HAND('s7.0:hold-.1','hold on!',960,860,230)));
+floors('s7.0:From-.25',2,3,{at2:'s7.0:down-.1'});
 Fr('s7.1-.45',{h:'LOST AT YORK',p:'york',d:'19 December 1998',n:13,push:'s7.1:York-.1'});
 shot('s7.1:level-.1','york2',[.5,.5,1.05],[.5,.5,1.2],A(S('s7.1:level-.05','IN LEVEL 3',960,860,170)));
 shot('s7.1:other-.2','manc',[.4,.5,1.05],[.6,.5,1.2],A(HAND('s7.1:three-.1','3 trophies',960,420,260)));
@@ -105,7 +106,9 @@ shot('s13.2:first-.3','cov4',[.45,.5,1.05],[.55,.5,1.2],A(HAND('s13.2:fifty-.1',
 Fr('s14.0-.45',{h:'WON 9-0',p:'cry1',d:'10 October 1959',n:6,fly:'right',rot:1.2,push:'s14.0:worst-.1'});
 shot('s14.1-.1','cry2',[.5,.5,1.05],[.5,.5,1.2],A(S('s14.1:Nine-.1','PALACE 9, BARROW 0',960,250,140),RES('s14.1:eighth-.3','Crystal Palace',4,'8th')));
 shot('s14.2-.1','flood',[.5,.4,1.05],[.5,.4,1.25]);
-shot('s14.2:Real-.2','real',[.5,.45,1.05],[.5,.45,1.2],A(S('s14.2:Real-.1','REAL MADRID',960,900,170,{end:'s14.2:Palace-.1'}),S('s14.2:Palace-.05','PALACE 3, REAL MADRID 4',960,900,120)));
+shot('s14.2:Real-.2','real',[.5,.62,1.0],[.5,.62,1.08],A(S('s14.2:Real-.1','REAL MADRID',960,985,130)));
+shot('s14.2:Puskas-.15','pusk',[.45,.5,1.0],[.45,.48,1.08],A(S('s14.2:Puskas-.05','FERENC PUSKAS',960,960,130)));
+shot('s14.2:Di-.15','dist',[.5,.4,1.05],[.5,.4,1.15],A(S('s14.2:Di-.05','ALFREDO DI STEFANO',960,920,130,{end:'s14.2:Palace-.1'}),S('s14.2:Palace-.05','PALACE 3, REAL MADRID 4',960,920,120)));
 shot('s14.2:and/3-.1','cry3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s14.2:won-.1','EUROPEAN CUP WINNERS 2026',960,860,110)));
 // ---------------- 5 Fulham
 Fr('s15.0-.45',{h:'91st v 92nd',p:'torq',d:'3 February 1996',n:5,fly:'spin',push:'s15.0:two-.1'});
@@ -115,7 +118,8 @@ shot('s15.2-.1','ful2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s15.2:seventeenth-.3','Fu
 shot('s15.2:Fourteen-.1','ful3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s15.2:final-.2','EUROPEAN FINAL 2010',960,860,140)));
 // ---------------- 4 Brentford
 Fr('s16.0-.45',{h:'SOLD TO UNITED',p:'bre1',d:'December 1973',n:4,fly:'left',push:'s16.0:worst-.1'});
-shot('s16.1-.1','bre2',[.5,.5,1.05],[.5,.5,1.2],A(S('s16.1:bottom-.1','92nd OF 92',960,860,180)));
+shot('s16.1-.1','bre2',[.5,.5,1.05],[.5,.5,1.2]);
+shot('s16.1:bottom-.4','rainman',[.45,.6,1.05],[.55,.6,1.25],A(S('s16.1:bottom-.1','92nd OF 92',960,900,170)));
 shot('s16.1:they/2-.1','mun3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s16.1:down-.15','UNITED GO DOWN TOO',960,860,140)));
 shot('s16.2-.1','bre3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s16.2:nineteenth-.3','Brentford',4,'19th')));
 shot('s16.2:Four-.15','pub',[.5,.5,1.05],[.5,.45,1.2],A(t=>{[[260,240],[1660,240],[260,840],[1660,840]].forEach((q,i)=>strip(t,at('s16.2:pub')-.1+i*.16,'PUB',q[0],q[1],120,{rot:i%2?4:-4}))},HAND('s16.2:helps-.1','it helps.',960,560,220)));for(let i=0;i<4;i++)cue('stamp',at('s16.2:pub')-.1+i*.16);
@@ -130,9 +134,10 @@ shot('s17.3-.1','bou3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s17.3:twenty-.3','Bournem
 table('s18.0-.3',{title:'LEVEL 4, FINAL TABLE',sub:'May 1998. The last floor of the league',rows:T98('?  ?  ?','?  ?  ?'),z:1.22,y0:400,y1:415,hl:[],on:t=>pen(t,'s18.0:two/2-.05',ring(960,700,850,125),{w:20})});cue('pen','s18.0:two/2-.05');CLUBAT.push([at('s18.0-.3'),0]);
 Fr('s18.1-.45',{h:'HULL: 22nd OF 24',p:'hul1',d:'May 1998',n:2,fly:'up',push:'s18.1:nineteen-.1'});
 shot('s18.1:twenty-.2','hul2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s18.1:twenty-.15','Hull City',4,'22nd')));
-shot('s18.1:owner-.2','court',[.5,.5,1.05],[.5,.5,1.2],A(HAND('s18.1:tennis-.1','a tennis star',960,250,160)));
+shot('s18.1:owner-.2','court',[.45,.42,1.0],[.5,.42,1.1],A(HAND('s18.1:tennis-.1','a tennis star',1330,330,150)));
 shot('s18.2-.15','balls',[.5,.5,1.05],[.5,.5,1.3],A(R_('s18.2:Tennis-.1','TENNIS BALLS!',960,480,240,{rot:-5})));
 shot('s18.2:they-.15','hul3',[.5,.5,1.05],[.5,.5,1.2],t=>{const a=at('s18.2:they')-.1;for(let i=0;i<26;i++){const u=t-a-i*.07;if(u<0||u>3)continue;const x0=(i%2?-60:W+60),x=mix(x0,200+rnd(i)*1520,cl(u/1.1)),g=780+rnd(i+40)*240,y=u<1.1?g-Math.sin(cl(u/1.1)*Math.PI)*(420+rnd(i+9)*300)-(1-cl(u/1.1))*200:g-Math.abs(Math.sin((u-1.1)*6))*60*Math.exp(-(u-1.1)*2.4),r=18+(g-780)*.07;X.save();X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=12;X.beginPath();X.arc(x,y,r,0,7);X.fillStyle='#d7e64a';X.fill();X.shadowColor='transparent';X.clip();X.strokeStyle='#fff';X.lineWidth=r*.16;X.beginPath();X.arc(x-r*1.1,y,r,0,7);X.stroke();X.beginPath();X.arc(x+r*1.1,y,r,0,7);X.stroke();X.restore()}});for(let i=0;i<9;i++)cue('tick',at('s18.2:they')+.9+i*.17);
+shot('s18.2:match-.15','refwait',[.5,.5,1.1],[.5,.5,1.25],A(HAND('s18.2:wait-.1','please wait...',480,220,150)));
 Fr('s18.2:same-.4',{h:'CLUB SOLD',p:'hul4',d:'November 1998',fly:'right',rot:1.2});
 // ---------------- 1 Brighton
 Fr('s19.0-.45',{h:['LAST OF ALL','92 CLUBS'],p:'gull',d:'December 1996',n:1,fly:'spin',push:'s19.0:December-.1'});
@@ -146,5 +151,5 @@ table('s19.3-.2',{title:'LEVEL 4, FINAL TABLE',sub:'May 1998. The last floor of 
 scene('s19.3:Today-.2',(t,u)=>{desk();paste('hul5',490,470,840,{rot:-4,r:'s19.3:Today-.15',t});paste('bha3',1430,470,840,{rot:4,r:'s19.3:Today+.1',t});strip(t,'s19.3:Today-.05','HULL',490,820,130,{rot:-4});strip(t,'s19.3:Today+.2','BRIGHTON',1430,820,130,{rot:4});redS(t,'s19.3:Premier-.1','PREMIER LEAGUE 2026/27',960,965,120,{rot:-1.5})},'desk');cue('stamp','s19.3:Today-.15');cue('stamp','s19.3:Today+.1');cue('stamp','s19.3:Premier-.1');CLUBAT.push([at('s20.0')-.6,0]);
 // ---------------- end
 Fr('s20.0-.4',{h:'KEEP THIS PAPER',p:'reader',d:'For better days',fly:'up',push:'s20.0:keep-.2'});
-shot('s20.1-.1','fans2',[.45,.5,1.05],[.55,.5,1.2],A(HAND('s20.1:worst-.1','your worst match?',960,300,170),S('s20.1:comments-.2','TELL US BELOW',960,850,160)));
+shot('s20.1-.1','joyo',[.45,.45,1.05],[.5,.45,1.2],A(HAND('s20.1:worst-.1','your worst match?',960,300,170),S('s20.1:comments-.2','TELL US BELOW',960,850,160)));
 Fr('s20.1:subscribe-.4',{h:'SUBSCRIBE',p:'crowd',d:'Clubopedia',fly:'spin',mk:(t,P)=>{const a=P.m(800,P.e.y-120);pen(t,'s20.1:subscribe',ring(a[0],a[1],760,170),{w:18});hand(t,'s20.1:share-.1','and share it with a friend',960,800,130)}});cue('pen','s20.1:subscribe');cue('pen','s20.1:share-.1');
