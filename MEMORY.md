@@ -546,3 +546,11 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Engine: `lowest/engine/news.js` (front page, print on the desk, strips, handwriting, floors of the building, table, goal animation), `film.js` (what happens when). Good for any "ranked" film with old photos.
 - Small photos (under 960 px) look sharp as a print lying on the desk (`PR` in film.js). Search the Dutch archive for the English club name first: it has real matches of Leeds, Sunderland, Chelsea, Fulham, Newcastle, Liverpool, Tottenham and Manchester United.
 - LESSONS: check doubles by archive number, not by file name. Blur or replace club badges on buildings and tournament logos on screens. Film everything once more in one clean pass at the end (15 minutes for ten minutes of film). For a film over ten minutes use MAXR=4700k in deliver.sh. The credits in the description are grouped by licence, otherwise it is longer than 5,000 characters.
+
+## OWNER RULES FOR CLUBOPEDIA (Dec 26 2026, afternoon), win over the older Clubopedia rules
+- LAUGHS ARE BACK: every joke gets a short audience laugh right after it, so viewers know what is a joke and what is a fact. Never a laugh on a plain fact. (This replaces the "no laugh track" rule of Dec 25; still no sidekick.) How: list `J` of joke lines in `names/engine/sound.py`.
+- Look at the channel every 4 to 6 hours (scheduled task "Clubopedia channel check", 07:23, 13:23, 19:23 UK time): what grows, what does not, choose the next film from that.
+- Topics from what people search, first for the clubs with the biggest fan bases: Arsenal, Liverpool, Tottenham, Manchester United. Queue: projects/football/NEXT.md.
+- Always full creative control. Replies very short (ponytail skill is on). Ask only when something is truly unclear.
+- First numbers, Dec 26: "ranked by age" 6,900 views in two days, Christmas film 99, lost stadiums 20: all twenty clubs of this season in one ranking wins.
+- MUSIC LEVEL LESSON: measure the music over the whole film (plain average); a measure that skips quiet parts said 25 dB when the music was nearly silent.
