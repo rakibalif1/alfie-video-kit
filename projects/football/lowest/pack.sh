@@ -9,7 +9,12 @@ for n in U:
     T,lic,by=C[n][:3];t=re.sub(r', Bestanddeelnr.*|\.\w+$|File:','',T);by=re.sub(r'\s*\(.*','',by).replace('Unknown authorUnknown author','').strip(' "');t=re.sub(r' ?- geograph.*| \(geograph.*| \(\d{6,}\)','',t).strip()
     full.append(f"{n} | {T} | {lic} | {by} | {C[n][3] if len(C[n])>3 else ''}\n");q=g.setdefault((by,lic) if lic.startswith(('CC BY','GFDL')) else ('public domain',''),[]);t in q or q.append(t)
 K=[(k,t) for k,t in g.items() if k[1]]
-cr='Real photos, cropped and with text on them. '+'; '.join(f"{by}, {lic}: {', '.join(x[:48] for x in t)}" for (by,lic),t in sorted(K,key=lambda x:x[0][1]))+'. Public domain and CC0: Nationaal Archief / Anefo, Rijksmuseum, Wikimedia Commons, StockSnap.'
+L={}
+def cut(x,n=30):
+    x=re.sub(r'\s*\(\d+\)|_',' ',x).strip()
+    return x if len(x)<=n else x[:n].rsplit(' ',1)[0].rstrip(' ,-(')
+for (by,lic),t in K: L.setdefault(lic,[]).append(re.sub(r"No machine-readable author provided\. | from .*| at English Wiki.*|The original uploader was | assumed.*",'',by).strip(' .')+' ('+', '.join(cut(x) for x in t)+')')
+cr='Real photos, cropped and with text on them. '+'. '.join(f"{l}: "+', '.join(sorted(v)) for l,v in sorted(L.items()))+'. Public domain and CC0: Nationaal Archief / Anefo (the old match photos), Rijksmuseum, Wikimedia Commons, StockSnap, ISO Republic, Negative Space.'
 m=open(R+'youtube.md').read().replace('{{CHAPTERS}}',open(D+'full/chapters_yt.txt').read()).replace('{{CREDITS}}',cr)
 d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].split('# PINNED')[0].strip();print('description',len(d),'tags',len(t));assert len(d)<5000 and len(t)<=500 and '<' not in d and '{{' not in m
 open(D+'full/final/youtube.md','w').write(m);open(D+'credits_all.txt','w').writelines(full);print(cr)
