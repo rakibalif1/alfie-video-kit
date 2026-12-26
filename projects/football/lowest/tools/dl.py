@@ -18,7 +18,7 @@ while not os.path.exists(H+'DLSTOP'):
     if not T: time.sleep(10);continue
     T.sort(key=lambda w:(bool(re.search(r'\b([1-9]\d{2}) ?x',w[2]) and int(re.search(r'\b(\d{3}) ?x',w[2])[1])<=960),no.get(w[0],0)));
     k,n,sz=T[0];n=n[0].upper()+n[1:];h=hashlib.md5(n.encode()).hexdigest();m=re.search(r'(\d{3,5}) ?x ?\d{3,5}',sz);ow=int(m[1]) if m else 0
-    b=f'https://upload.wikimedia.org/wikipedia/commons';q=U.quote(n);ws=[w for w in(1920,1280,960) if not ow or ow>w]
+    b=f'https://upload.wikimedia.org/wikipedia/commons';q=U.quote(n);ws=[w for w in((3840,) if k=='bou2' else (1920,1280,960)) if not ow or ow>w]
     u=f'{b}/thumb/{h[0]}/{h[:2]}/{q}/{ws[min(len(ws)-1,no.get(k,0)%3)]}px-{q}' if ws and fail.get((k,n),0)<2 else f'{b}/{h[0]}/{h[:2]}/{q}'
     r=subprocess.run(['curl','-s','-L','-m','60','-A',UA,'-D',H+'dl.h','-o',H+'dl.tmp','-w','%{http_code}',u],capture_output=True,text=True).stdout
     ra=re.findall(r'(?i)retry-after: *(\d+)',open(H+'dl.h').read()) if os.path.exists(H+'dl.h') else []
