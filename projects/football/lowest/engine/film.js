@@ -27,11 +27,11 @@ Fr('s2.0-.45',{h:'NINE ON ICE',p:'ice',d:'11 December 1954',n:19,fly:'up',rot:1.
 shot('s2.1-.1','stand',[.5,.5,1.05],[.5,.5,1.2],A(HAND('s2.1:Birmingham','Birmingham City',960,250,120)));
 shot('s2.1:pitch-.1','frost',[.5,.6,1.1],[.5,.5,1.3],A(R_('s2.1:nine-.1','9-1',960,480,420,{rot:-5})));
 shot('s2.1:they-.1','kop',[.5,.45,1.05],[.5,.5,1.18],A(RES('s2.1:eleventh-.3','Liverpool',2,'11th')));
-shot('s2.2-.1','goodi',[.5,.5,1.05],[.55,.45,1.2],A(HAND('s2.2:Everton-.1','at Everton',960,220,130),S('s2.2:four-.1','EVERTON 0, LIVERPOOL 4',960,880,120)));
+shot('s2.2-.1','goodi',[.5,.3,1.0],[.45,.28,1.12],A(HAND('s2.2:Everton-.1','at Everton',960,220,130),S('s2.2:four-.1','EVERTON 0, LIVERPOOL 4',960,880,120)));
 shot('s2.2:Nine-.1','shank',[.5,.4,1.05],[.5,.4,1.15],A(R_('s2.2:champions-.1','CHAMPIONS 1964',960,890,170)));
 // ---------------- 18 Tottenham
-Fr('s3.0-.45',{h:'NEVER AGAIN',p:'cup01',d:'The year 1901',n:18,fly:'spin',push:'s3.0:done-.1'});
-shot('s3.1-.1','cup02',[.4,.5,1.1],[.6,.5,1.25],A(S('s3.1:won-.1','FA CUP WINNERS 1901',960,880,140),HAND('s3.1:before-.1','not even in the league!',960,200,120)));
+Fr('s3.0-.45',{h:'NEVER AGAIN',p:'cup02',d:'The year 1901',n:18,fly:'spin',push:'s3.0:done-.1'});
+shot('s3.1-.1','cup01',[.4,.5,1.1],[.6,.5,1.25],A(S('s3.1:won-.1','FA CUP WINNERS 1901',960,880,140),HAND('s3.1:before-.1','not even in the league!',960,200,120)));
 shot('s3.1:no-.1','spurs',[.5,.5,1.05],[.45,.5,1.2]);
 shot('s3.2-.1','spurs2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s3.2:twelfth-.3','Tottenham',2,'12th')));
 Fr('s3.2:manager-.4',{h:'BOSS QUITS',p:'office',d:'November 1929',fly:'left',rot:-1.4,push:'s3.2:then-.1',on:(t,z)=>z>.9&&(strip(t,'s3.2:stayed-.1','AND STAYS.',960,860,170))});cue('stamp','s3.2:stayed-.1');
@@ -86,7 +86,7 @@ shot('s10.1:One-.1','yeov',[.5,.5,1.05],[.5,.5,1.2],A(S('s10.1:three-.1','YEOVIL
 shot('s10.2-.1','nfo3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s10.2:seventh-.3','Nottm Forest',3,'7th',{end:'s10.2:but-.05'}),R_('s10.2:semi-.2','EUROPEAN SEMI-FINAL 2026',960,860,120)));
 // ---------------- 9 Sunderland
 Fr('s11.0-.45',{h:'FOOTBALL STOPS',p:'sun1',d:'Spring 2020',n:9,fly:'spin',push:'s11.0:nobody-.1'});
-shot('s11.1-.1','sun2',[.5,.5,1.05],[.5,.5,1.2]);
+shot('s11.1-.1','sun2',[.5,.45,1.0],[.45,.42,1.15],A(HAND('s11.1:football-.1','closed.',1500,250,190)));
 shot('s11.1:final-.2','calc',[.5,.5,1.05],[.5,.5,1.2],A(S('s11.1:Points-.1','59 POINTS : 36 MATCHES',960,250,120),RES('s11.1:eighth-.3','Sunderland',3,'8th')));
 shot('s11.2-.1','sun3',[.4,.5,1.05],[.6,.5,1.25],A(S('s11.2:forty-.1','46,039 PEOPLE. IN LEVEL 3',960,860,120)));
 shot('s11.2:And-.1','sun4',[.5,.5,1.05],[.5,.5,1.2],A(R_('s11.2:seventh-.1','7th IN 2026',960,840,190)));
@@ -104,7 +104,7 @@ shot('s13.2-.1','cov3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s13.2:sixth-.3','Coventry
 shot('s13.2:first-.3','cov4',[.45,.5,1.05],[.55,.5,1.2],A(HAND('s13.2:fifty-.1','after 51 years',960,300,190),R_('s13.2:back-.1','PREMIER LEAGUE 2026',960,860,140)));
 // ---------------- 6 Palace
 Fr('s14.0-.45',{h:'WON 9-0',p:'cry1',d:'10 October 1959',n:6,fly:'right',rot:1.2,push:'s14.0:worst-.1'});
-shot('s14.1-.1','cry2',[.5,.5,1.05],[.5,.5,1.2],A(S('s14.1:Nine-.1','PALACE 9, BARROW 0',960,250,140),RES('s14.1:eighth-.3','Crystal Palace',4,'8th')));
+shot('s14.1-.1','cry2',[.4,.42,1.0],[.45,.42,1.08],A(S('s14.1:Nine-.1','PALACE 9, BARROW 0',1180,930,110),RES('s14.1:eighth-.3','Crystal Palace',4,'8th')));
 shot('s14.2-.1','flood',[.5,.7,1.05],[.5,.8,1.25]);
 shot('s14.2:Real-.2','real',[.5,.62,1.0],[.5,.62,1.08],A(S('s14.2:Real-.1','REAL MADRID',960,985,130)));
 shot('s14.2:Puskas-.15','pusk',[.45,.5,1.0],[.45,.48,1.08],A(S('s14.2:Puskas-.05','FERENC PUSKAS',960,960,130)));
@@ -113,7 +113,7 @@ shot('s14.2:and/3-.1','cry3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s14.2:won-.1','EUROP
 // ---------------- 5 Fulham
 Fr('s15.0-.45',{h:'91st v 92nd',p:'torq',d:'3 February 1996',n:5,fly:'spin',push:'s15.0:two-.1'});
 shot('s15.1-.1','ful1',[.5,.5,1.05],[.5,.5,1.2]);
-shot('s15.1:lost-.2','torq2',[.5,.5,1.05],[.5,.5,1.2],A(R_('s15.1:Two-.1','TORQUAY 2, FULHAM 1',960,860,140)));
+shot('s15.1:lost-.2','torq2',[.5,.25,1.0],[.6,.3,1.1],A(R_('s15.1:Two-.1','TORQUAY 2, FULHAM 1',960,860,140)));
 shot('s15.2-.1','ful2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s15.2:seventeenth-.3','Fulham',4,'17th')));
 shot('s15.2:Fourteen-.1','ful3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s15.2:final-.2','EUROPEAN FINAL 2010',960,860,140)));
 // ---------------- 4 Brentford
@@ -126,9 +126,9 @@ shot('s16.2:Four-.15','pub',[.5,.5,1.05],[.5,.45,1.2],A(t=>{[[260,240],[1660,240
 // ---------------- 3 Bournemouth
 Fr('s17.0-.45',{h:'MINUS 17',p:'pier',d:'August 2008',n:3,fly:'drop',mk:mUnder('s17.0:minus-.1',150,1450),push:'s17.1-.1'});cue('pen','s17.0:minus-.1');
 shot('s17.1:Minus-.1','bou1',[.5,.5,1.05],[.5,.5,1.2],A(R_('s17.1:Minus-.05','-17 POINTS',960,250,180)));
-shot('s17.1:they-.1','howe',[.5,.42,1.3],[.47,.36,1.75],A(S('s17.1:Eddie-.1','EDDIE HOWE, 31',960,900,150)));
+shot('s17.1:they-.1','howe',[.5,.42,1.3],[.47,.36,1.75],A(S('s17.1:Eddie-.1','EDDIE HOWE (31 THEN)',960,930,120)));
 shot('s17.2-.1','bou2',[.5,.5,1.05],[.5,.5,1.3],A(S('s17.2:one-.1','BOURNEMOUTH 1, GRIMSBY 1',960,880,120,{end:'s17.2:scores-.1'}),HAND('s17.2:ten-.1',"80'",960,430,300,{end:'s17.2:ball-.1'}),HAND('s17.2:thirty-.1','36 years old',960,330,150,{end:'s17.2:scores-.8'}),t=>goalFx(t,'s17.2:scores',{y:430,pre:.7,gx:.5}),R_('s17.2:scores-.1','BOURNEMOUTH 2, GRIMSBY 1',960,880,130)));cue('kick','s17.2:scores-.15');cue('cheer','s17.2:scores');
-shot('s17.2:Bournemouth-.1','bou4',[.5,.45,1.05],[.5,.45,1.2],A(HAND('s17.2:safe-.1','SAFE!',960,330,300)));
+shot('s17.2:Bournemouth-.1','bou4',[.5,.35,1.0],[.5,.35,1.12],A(HAND('s17.2:safe-.1','SAFE!',960,330,300)));
 shot('s17.3-.1','bou3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s17.3:twenty-.3','Bournemouth',4,'21st',{end:'s17.3:Six-.05'}),R_('s17.3:Premier-.1','PREMIER LEAGUE 2015',960,860,140)));
 // ---------------- 2 Hull
 table('s18.0-.3',{title:'LEVEL 4, FINAL TABLE',sub:'May 1998. The last floor of the league',rows:T98('?  ?  ?','?  ?  ?'),z:1.22,y0:400,y1:415,hl:[],on:t=>pen(t,'s18.0:two/2-.05',ring(960,700,850,125),{w:20})});cue('pen','s18.0:two/2-.05');CLUBAT.push([at('s18.0-.3'),0]);
