@@ -1,0 +1,5 @@
+# Clubopedia: what comes next (owner asked for two more films, Dec 26 2026; full creative control)
+Evidence (demand_scan, Dec 26): people type "why is spurs / arsenal / manchester united so hated" (top suggestions); "most hated premier league teams ever" 327k, "most hated club from every country" 537k, "how londoners pick their club" 1.0M; small channel Field Of Football 8.5k. Stadium rankings: 1.5M, 767k, 387k, 209k; small channels 7k to 22k.
+1. **trial** = "Why Everyone Hates Your Club: All 20 on Trial, Ranked". A football court: the charge, the evidence (true facts), a short defence, the verdict stamp. The viewer is the jury. Laughs from the public seats.
+2. **houses** = "Every Premier League Stadium Has a Secret". The twenty grounds sold like houses by an honest estate agent. Laughs after the jokes.
+Rules: true facts only, two sources each; nothing on disasters, deaths, violence, religion, race; every club gets one kind word; real photos; one storyteller; a laugh after every joke; no badges, kits, match clips.

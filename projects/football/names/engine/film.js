@@ -168,6 +168,6 @@ CLUBAT.push([at('s21.0-.1'),0]);cue('clank','s21.0+.2');cue('flap','s21.0+.1',60
 shot('s21.0-.1',P.station2,...V.station2,t=>wall(t,'s21.0-.1','s21.0+.1'),{dim:.35});
 shot('s21.0:Fifteen-.1',P.class2,...V.class2,t=>S(t,'s21.0:Fifteen-.1','15 OR MORE',960,860,190));sc('s21.0:Fifteen-.1');
 shot('s21.0:Under-.1',P.sad,...V.sad,t=>wht(t,'s21.0:Under-.1','UNDER 5',960,900,170));sc('s21.0:Under-.1');
-shot('s21.1-.1',P.crowdC,...V.crowdC,t=>S(t,'s21.1:strangest-.2','WHICH IS THE STRANGEST ?',960,870,140));sc('s21.1:strangest-.2');
+shot('s21.1-.1',P.crowdC,...V.crowdC,t=>{wall(t,'s20.3','s20.3:So');S(t,'s21.1:strangest-.2','WHICH IS THE STRANGEST ?',960,1018,70)},{dim:.35});sc('s21.1:strangest-.2');
 {const r='s21.1:subscribe-.1',q='s21.1:Club-.15';cue('clank',r);cue('flap',r,17);cue('flap',q,17);cue('bell',at(q)+.8);
 shot('s21.1:subscribe-.4',P.crowdD,...V.crowdD,t=>{board(t,{n:'1',t0:'s21.1:subscribe-.4',clue:'SUBSCRIBE',ca:r,name:'CLUBOPEDIA',rev:q,ask:99999,lab:'NEXT STOP',lab2:'SHARE IT WITH A FRIEND',y:360})});}
