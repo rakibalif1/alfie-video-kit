@@ -6,7 +6,7 @@ S=[]
 for r in open(__import__('os').environ.get('SCRIPT','/home/user/alfie-video-kit/projects/football/clubage/script.txt')):
     r=r.strip()
     if not r or r[0]=='#': continue
-    sc,who,emo,tx=r.split('|',3);tx=tx.split('||')[0].strip();S.append(dict(scene=sc,who=who,emo=emo,joke='[JOKE]' in tx,text=tx.replace('[JOKE]','').strip()))
+    sc,who,emo,tx=r.split('|',3);tx=tx.split('||')[0].strip();pz=re.search(r'\[P([\d.]+)\]',tx);tx=re.sub(r'\[P[\d.]+\]','',tx);S.append(dict(pz=float(pz[1]) if pz else 0,scene=sc,who=who,emo=emo,joke='[JOKE]' in tx,text=tx.replace('[JOKE]','').strip()))
 N=len(S);AIR=[]
 for i,l in enumerate(S):
     a=.16;nx=S[i+1] if i+1<N else None
@@ -14,6 +14,7 @@ for i,l in enumerate(S):
     elif nx and nx['who']!=l['who']: a=.28
     if l['joke']: a=max(a,1.75 if nx and nx['scene']!=l['scene'] else 1.5)
     if l['emo'] in('quiet','serious'): a+=.22
+    if l['pz']: a=l['pz']+.12  # [P3] in the script = three seconds to guess
     AIR.append(a)
 AIR[-1]=4.2
 for i,a in json.loads(__import__('os').environ.get('AIRX','{}')).items(): AIR[int(i)]=a  # own pauses: AIRX='{"2":2.6}'
