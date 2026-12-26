@@ -3,10 +3,10 @@ import json,re,os
 from collections import Counter
 H='/home/user/houses/';R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/';M={}
 def lines(f): return [l.rstrip('\n') for l in open(H+f)] if os.path.exists(H+f) else []
-for f in ('pc/meta.tsv','pd/meta.tsv','pc/pics.tsv','pd/pics.tsv','pa/pics.tsv','pb/pics.tsv'): # KEY [what is seen] title licence author page
+for f in ('pc/meta.tsv','pd/meta.tsv','pc/pics.tsv','pd/pics.tsv','pa/pics.tsv','pb/pics.tsv','pe/pics.tsv'): # KEY [what is seen] title licence author page
     for l in lines(f):
         q=l.split('\t') if '\t' in l else [x.strip() for x in l.split(' | ')]
-        if len(q)>=5: M[q[0]]=[q[-4],q[-3],q[-2].strip(' ,'),q[-1]]
+        if len(q)>=5: M[('h_' if f[:2]=='pe' else '')+q[0]]=[q[-4],q[-3],q[-2].strip(' ,'),q[-1]]
 for f in ('pa/want.txt','pb/want.txt','nacredits.txt'):
     for l in lines(f):
         q=[x.strip() for x in l.split(' | ')]
