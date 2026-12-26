@@ -91,7 +91,7 @@ Fr('s11.0-.45',{h:'FOOTBALL STOPS',p:'xoff',d:'Spring 2020',n:9,fly:'spin',push:
 shot('s11.1-.1','xmap',[.4,.45,1.0],[.62,.5,1.3],A(HAND('s11.1:Sunderland','Sunderland',1300,250,170)));
 shot('s11.1:spring-.15','sun2',[.5,.45,1.0],[.45,.42,1.15],A(HAND('s11.1:football-.1','closed.',1500,250,190)));
 shot('s11.1:final-.2','calc',[.5,.5,1.05],[.5,.5,1.2],A(S('s11.1:Points-.1','59 POINTS : 36 MATCHES',960,250,120),RES('s11.1:eighth-.3','Sunderland',3,'8th')));
-shot('s11.2-.1','sun3',[.4,.5,1.05],[.6,.5,1.25],A(S('s11.2:forty-.1','46,039 PEOPLE. IN LEVEL 3',960,860,120)));
+shot('s11.2-.1','xcrowd',[.5,.5,1.0],[.5,.62,1.35],A(S('s11.2:forty-.1','46,039 PEOPLE. IN LEVEL 3',960,860,120)));
 shot('s11.2:And-.1','sun4',[.5,.5,1.05],[.5,.5,1.2],A(R_('s11.2:seventh-.1','7th IN 2026',960,840,190)));
 // ---------------- 8 Ipswich
 Fr('s12.0-.45',{h:'LIKE A FILM',p:'ips1',d:'The year 1952',n:8,fly:'up',rot:1.2,push:'s12.0:nobody-.1'});
@@ -118,7 +118,7 @@ shot('s14.2:and/3-.1','cry3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s14.2:won-.1','EUROP
 // ---------------- 5 Fulham
 Fr('s15.0-.45',{h:'91st v 92nd',p:'xful',d:'3 February 1996',n:5,fly:'spin',push:'s15.0:nineteen-.1'});
 shot('s15.0:team-.2','xtoss',[.5,.4,1.05],[.5,.4,1.25],A(S('s15.0:ninety/2-.1','91st',420,880,190,{rot:-3}),S('s15.0:ninety/3-.1','92nd',1480,880,190,{rot:3})));
-shot('s15.1-.1','ful1',[.5,.5,1.05],[.5,.5,1.2]);
+shot('s15.1-.1','xful2',[.4,.4,1.15],[.5,.42,1.5]);
 shot('s15.1:lost-.2','torq2',[.5,.25,1.0],[.6,.3,1.1],A(R_('s15.1:Two-.1','TORQUAY 2, FULHAM 1',960,860,140)));
 shot('s15.2-.1','ful2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s15.2:seventeenth-.3','Fulham',4,'17th')));
 shot('s15.2:Fourteen-.1','ful3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s15.2:final-.2','EUROPEAN FINAL 2010',960,860,140)));
@@ -133,14 +133,14 @@ shot('s16.2:Four-.15','pub',[.5,.5,1.05],[.5,.45,1.2],A(t=>{[[260,240],[1660,240
 Fr('s17.0-.45',{h:'MINUS 17',p:'pier',d:'August 2008',n:3,fly:'drop',mk:mUnder('s17.0:minus-.1',150,1450),push:'s17.1-.1'});cue('pen','s17.0:minus-.1');
 shot('s17.1:Minus-.1','bou1',[.5,.5,1.05],[.5,.5,1.2],A(R_('s17.1:Minus-.05','-17 POINTS',960,250,180)));
 shot('s17.1:they-.1','howe',[.5,.42,1.3],[.47,.36,1.75],A(S('s17.1:Eddie-.1','EDDIE HOWE (31 THEN)',960,930,120)));
-shot('s17.2-.1','bou2',[.5,.5,1.05],[.5,.5,1.3],A(S('s17.2:one-.1','BOURNEMOUTH 1, GRIMSBY 1',960,880,120),HAND('s17.2:ten-.1',"80'",960,430,300)));
+shot('s17.2-.1','xnew',[.5,.42,1.05],[.55,.45,1.35],A(S('s17.2:one-.1','BOURNEMOUTH 1, GRIMSBY 1',960,880,120),HAND('s17.2:ten-.1',"80'",960,430,300)));
 shot('s17.2:ball-.15','xnet',[.62,.45,1.0],[.42,.4,1.25],A(HAND('s17.2:thirty-.1','36 years old',1350,930,130,{end:'s17.2:scores-.8'}),R_('s17.2:scores-.1','BOURNEMOUTH 2, GRIMSBY 1',960,880,130)));cue('kick','s17.2:scores-.15');cue('cheer','s17.2:scores');
 shot('s17.2:Bournemouth-.1','bou4',[.5,.35,1.0],[.5,.35,1.12],A(HAND('s17.2:safe-.1','SAFE!',960,330,300)));
-shot('s17.3-.1','bou3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s17.3:twenty-.3','Bournemouth',4,'21st',{end:'s17.3:Six-.05'}),R_('s17.3:Premier-.1','PREMIER LEAGUE 2015',960,860,140)));
+shot('s17.3-.1','xjoy',[.5,.6,1.0],[.5,.72,1.3],A(RES('s17.3:twenty-.3','Bournemouth',4,'21st',{end:'s17.3:Six-.05'}),R_('s17.3:Premier-.1','PREMIER LEAGUE 2015',960,860,140)));
 // ---------------- 2 Hull
 table('s18.0-.3',{title:'LEVEL 4, FINAL TABLE',sub:'May 1998. The last floor of the league',rows:T98('?  ?  ?','?  ?  ?'),z:1.22,y0:400,y1:415,hl:[],on:t=>pen(t,'s18.0:two/2-.05',ring(960,700,850,125),{w:20})});cue('pen','s18.0:two/2-.05');CLUBAT.push([at('s18.0-.3'),0]);
 Fr('s18.1-.45',{h:'HULL: 22nd OF 24',p:'hul1',d:'May 1998',n:2,fly:'up',push:'s18.1:nineteen-.1'});
-shot('s18.1:twenty-.2','hul2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s18.1:twenty-.15','Hull City',4,'22nd')));
+shot('s18.1:twenty-.2','hul2',[.5,.5,1.05],[.5,.5,1.2],A(HAND('s18.1:twenty+.2','their old ground, now gone',1100,200,120),RES('s18.1:twenty-.15','Hull City',4,'22nd')));
 shot('s18.1:owner-.2','court',[.45,.42,1.0],[.5,.42,1.1],A(HAND('s18.1:tennis-.1','a tennis star',1330,330,150)));
 shot('s18.2-.15','balls',[.5,.35,1.0],[.5,.35,1.15],A(R_('s18.2:Tennis-.1','TENNIS BALLS!',960,250,200,{rot:-3})));
 shot('s18.2:they-.15','xpitch',[.5,.5,1.05],[.5,.5,1.2],t=>{const a=at('s18.2:they')-.1;for(let i=0;i<26;i++){const u=t-a-i*.07;if(u<0||u>3)continue;const x0=(i%2?-60:W+60),x=mix(x0,200+rnd(i)*1520,cl(u/1.1)),g=780+rnd(i+40)*240,y=u<1.1?g-Math.sin(cl(u/1.1)*Math.PI)*(420+rnd(i+9)*300)-(1-cl(u/1.1))*200:g-Math.abs(Math.sin((u-1.1)*6))*60*Math.exp(-(u-1.1)*2.4),r=18+(g-780)*.07;X.save();X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=12;X.beginPath();X.arc(x,y,r,0,7);X.fillStyle='#d7e64a';X.fill();X.shadowColor='transparent';X.clip();X.strokeStyle='#fff';X.lineWidth=r*.16;X.beginPath();X.arc(x-r*1.1,y,r,0,7);X.stroke();X.beginPath();X.arc(x+r*1.1,y,r,0,7);X.stroke();X.restore()}});for(let i=0;i<9;i++)cue('tick',at('s18.2:they')+.9+i*.17);
