@@ -1,10 +1,10 @@
 # scene|who|emotion|text || spoken spelling. [J] = joke line (a laugh follows). E = the estate agent
-s0|E|warm|Welcome. I have twenty houses for sale today. One of them has a real cottage in the garden. One has a supermarket under the roof. And one has its own railway station, with no trains.
+s0|E|warm|Welcome. I have twenty houses for sale today. One of them has a real cottage in the garden. One has a supermarket under the seats. And one has its own railway station, with no trains.
 s0|E|dry|They are all a little expensive. And in every one of them, there are thousands of people shouting.[J]
 s0|E|clear|These are the twenty stadiums of the Premier League. Every single one has a secret. We begin with the normal ones, and we finish with the strangest house in England.
-s0|E|curious|Your job is easy. Choose the one you want to buy. Shall we go in?
+s0|E|curious|Your job is easy. Choose the one you want to buy. Shall we go in?[P0.9]
 s1|E|clear|House number twenty. Portman Road, in Ipswich. Room for thirty thousand people.
-s1|E|tell|The secret is, the first owners needed money. So they let small, thin dogs race around the pitch. People paid to watch whippets.
+s1|E|tell|The secret is, in the nineteen twenties, there was not enough money. So they let small, thin dogs race around the pitch. People paid to watch whippets.
 s1|E|dry|Very fast, very hungry, and no idea about the offside rule. So, exactly like some players.[J]
 s2|E|clear|House number nineteen. The Etihad, in Manchester. It started its life with a running track.
 s2|E|tell|It was built for an athletics festival, in two thousand and two. Then football wanted to move in. But the seats were too far away. So they did something strange. They took away the track, and dug the floor down, six metres.
@@ -16,59 +16,59 @@ s4|E|clear|House number seventeen. Hull. A very green one. This stadium stands i
 s4|E|tell|And do you know who helped to pay for it? The telephone. The city of Hull had its own telephone company. The city sold its shares, and a part of the money became a stadium.
 s4|E|dry|I also have a telephone. I got a headache.[J]
 s5|E|clear|House number sixteen. Coventry. Built where a gasworks used to be.
-s5|E|tell|It has a hotel inside the stadium. And in many of the rooms, when you open the curtains, you do not see the city. You see the pitch.
+s5|E|tell|It has a hotel inside the stadium. And in some of the rooms, when you open the curtains, you do not see the city. You see the pitch.
 s5|E|dry|Finally, a hotel where you can shout at the television, and the people can hear you.[J]
 s6|E|clear|House number fifteen. Brighton. A big white hole in the hills.
-s6|E|tell|They dug out so much chalk that you could fill fifty swimming pools. Then they put the stadium inside the hole, three floors deep, so that it does not disturb the view.
-s6|E|warm|And there is a local beer for the guests, too. When it opened, it was one of very few stadiums where the fans of both teams got the good beer.
+s6|E|tell|They dug out so much chalk that you could fill fifty Olympic swimming pools. Then they put the stadium inside the hole, three floors deep, so that it does not disturb the view.
+s6|E|warm|And there is a local beer for the guests, too. When it opened, it was one of very few stadiums where the fans of both teams got real ale.[P0.9]
 s7|E|clear|House number fourteen. Bournemouth. The smallest house in the street. Twelve thousand seats.
 s7|E|tell|In two thousand and one, the owners were not happy with the garden. So they turned the whole pitch. Ninety degrees.
 s7|E|dry|Somewhere, there is still an old man in the corner, who thinks he is behind the goal.[J]
 s8|E|clear|House number thirteen. The Emirates, in London. Arsenal live here. Sixty thousand seats, and very elegant.
 s8|E|dry|And before that, it was the place where the whole neighbourhood brought its rubbish.[J]
-s8|E|tell|It is true. Here stood the rubbish tip of the council. They had to build a new one first, before they could build the stadium. And today, the rubbish is gone, and the champions of England live here.
+s8|E|tell|It is true. Here stood the rubbish tip of the council. They had to build a new one first, before they could build the stadium. And today, the rubbish is gone, and the champions of England live here.[P0.9]
 s9|E|clear|House number twelve. Villa Park, in Birmingham.
 s9|E|tell|Please be careful in the living room. There is a road in it. A real street goes under this stand, through a tunnel, with real cars.
 s9|E|story|And long before football, this was an amusement park, with gardens, and a big pond. So it was always a place for fun. Well. Not every Saturday.[J]
 s10|E|clear|House number eleven. The Stadium of Light, in Sunderland. And here, please look down.
 s10|E|serious|Under this house, there was a coal mine. For more than a hundred and fifty years, men went down into the dark, right here.
-s10|E|warm|That is why it has this name. And in front of the stadium stands a giant miner's lamp. The light inside is never switched off.
-s11|E|curious|Ten houses are gone. Do you have a favourite? Now we go to the expensive street. Liverpool, Tottenham, Chelsea, and Manchester United are still for sale. And from here, it gets really strange.
+s10|E|warm|That is why it has this name. And in front of the stadium stands a giant miner's lamp. The light inside is never switched off.[P0.9]
+s11|E|curious|Ten houses are gone. Do you have a favourite? Now we go to the expensive street. Liverpool, Tottenham, Chelsea, and Manchester United are still for sale. And from here, it gets really strange.[P0.9]
 s12|E|clear|House number ten. Nottingham. The City Ground, on the river.
 s12|E|tell|Look at the roof. It goes down in the middle, like a broken hat. That is not a mistake. Behind it, there are normal houses. And the council said, these people must keep their sunshine.
-s12|E|warm|So thirty thousand people sit under a strange roof, because of a few gardens. I think that is the nicest secret on this list.
+s12|E|warm|So a whole stand has a strange roof, because of a few gardens. I think that is the nicest secret on this list.[P0.9]
 s13|E|clear|House number nine. Everton. Brand new, and directly on the water. Or, to be honest, in the water.
 s13|E|tell|This was a dock, for big ships. They filled it with sand, and put a stadium on top. The old rails for the dock trains are still in the ground. And next to it stands a brick tower from the year eighteen eighty-three.
 s13|E|dry|If you find a boat in the bathroom, please do not call me.[J]
-s14|E|clear|House number eight. Newcastle. Fifty-two thousand seats, in the middle of the city. But look. One side is high, and the other side is low.
-s14|E|tell|Behind the low side, there is a famous old street of houses. They are protected. Nobody may touch them. For many years, the stadium wanted to grow, and could not.
-s14|E|dry|You know the feeling, when you do not like your neighbours. In twenty twenty-six, Newcastle found a solution. They bought the neighbours.[J]
+s14|E|clear|House number eight. Newcastle. Fifty-two thousand seats, in the middle of the city. But look. Two sides are very high, and two sides are low.
+s14|E|tell|Behind one low side, there is a famous row of old houses. They are protected by law. For many years, the stadium wanted to grow, and could not.
+s14|E|dry|You know the feeling, when you do not like your neighbours. In twenty twenty-six, Newcastle bought most of the building. So, they bought the neighbours.[J]
 s15|E|clear|House number seven. Selhurst Park, in the south of London. Crystal Palace. Very practical.
 s15|E|tell|Because one of the stands hangs over a supermarket. The club needed money, so it sold the land behind the goal. And today, some fans are sitting above the vegetables.
 s15|E|story|And on the first of April, nineteen eighty-nine, a businessman called Richard Branson started from this pitch in a balloon. The balloon looked like a flying saucer. People called the police.
 s15|E|dry|The police came. The aliens were not from here either. But they knew a good supermarket.[J]
 s16|E|clear|House number six. Elland Road, in Leeds. A beautiful old house. But some people say, there is a problem.
-s16|E|tell|In the nineteen seventies, the manager believed that there was a curse on this ground. And he was completely serious. So the story goes, that he invited a fortune teller from Blackpool, to take the curse away.||In the nineteen seventies, the manager believed that there was a curse on this ground. And he was completely serious. So the story goes, that he invited a fortune teller from Black-pool, to take the curse away.
+s16|E|tell|Many years ago, the manager believed that there was a curse on this ground. And he was completely serious. So the story goes, that he invited a fortune teller from Blackpool, to take the curse away.||Many years ago, the manager believed that there was a curse on this ground. And he was completely serious. So the story goes, that he invited a fortune teller from Black-pool, to take the curse away.
 s16|E|dry|We always say, repairs before the sale. This one, I had never seen before.[J]
 s17|E|clear|We are in the top five. Number five. Old Trafford. Manchester United. The biggest house on the list, with seventy-four thousand seats.
-s17|E|tell|It has its own railway station, directly at the stadium. The platform is there. The sign is there. But no train has stopped here since two thousand and eighteen.
-s17|E|tell|And about the roof, I have to be honest. In May twenty twenty-four, water came down like a waterfall. The club promised repairs. In August twenty twenty-six, it came through again.
+s17|E|tell|It has its own railway station, directly at the stadium. The platform is still there. But no train has stopped here for about nine years.
+s17|E|tell|And about the roof, I have to be honest. In May twenty twenty-four, water came down like a waterfall. The club said, the drains were too full. In August twenty twenty-six, it came through again.
 s17|E|dry|So I write, swimming pool. Sometimes.[J]
 s18|E|clear|Number four. Anfield. The home of Liverpool. But who lived here first?
 s18|E|tell|Everton. Their biggest rival. They had a fight about the rent, and moved out. And in the tunnel, there is a sign. This is Anfield. The manager put it there, to make the other team nervous.
-s18|E|surprised|But here is the secret. The first sign is not there any more. In twenty twenty-six it was sold, for a hundred and fifteen thousand pounds. And now it hangs in a hotel, on the same street.
+s18|E|surprised|But here is the secret. The first sign left the tunnel long ago. In twenty twenty-six it was sold, for a hundred and fifteen thousand pounds. And now it hangs in a hotel, on the same street.
 s18|E|dry|So the most frightening sign in football is now frightening people at breakfast.[J]
 s19|E|clear|Number three. Tottenham. The most modern house in the street. And it has a secret in the floor.
 s19|E|tell|The pitch can disappear. The grass is cut into three giant pieces, and they roll away, under the seats. It takes about twenty-five minutes. And below it, there is another pitch, for American football.
 s19|E|dry|When I want to hide my grass, I just do not cut it.[J]
-s19|E|tell|And maybe you have heard about the cheese room. People said, there is a room only for cheese. It is a wonderful story. And it was never built.
+s19|E|tell|And maybe you have heard about the cheese room. People said, there is a room only for cheese. It is a wonderful story. And it was never built.[P0.9]
 s20|E|clear|Number two. Stamford Bridge. Chelsea. One of the most expensive houses in London. But please read the small letters in the contract.
 s20|E|tell|Because the club does not own the pitch. The fans do. In the nineties, supporters bought shares, one by one. And so the ground belongs to them. And not only the ground. Also the name.
-s20|E|surprised|If the owners ever move the team to another place, they may not even be called Chelsea. Only if three quarters of these fans say yes.
-s20|E|dry|So here you can buy a house for billions. But for the garden, you have to ask Dave.[J]
+s20|E|surprised|If the owners ever move the team to another place, they may not even be called Chelsea. Only if three quarters of the votes say yes.
+s20|E|dry|So here you can buy a house for billions. But for the garden, you have to ask a man called Dave.[J]
 s21|E|tense|And now, number one. The strangest house in England. It has twenty-eight thousand seats, a river, and a cottage.
 s21|E|tell|Craven Cottage. The home of Fulham. There is a little house, in the corner of the stadium. A real one, with a balcony, with windows, with a roof. More than a hundred years old, and protected by law.
-s21|E|story|The families of the players watch the match from the balcony. And at the front, along the street, there is an old wall of red bricks. Nobody is allowed to change it.
-s21|E|warm|Every other club built a stadium, and called it home. Only Fulham built the stadium around the house.
+s21|E|story|Families of the players have watched the match from that balcony. And at the front, along the street, there is an old wall of red bricks. It is protected by law, too.
+s21|E|warm|Other clubs have an office. Fulham has a cottage. And that is why it is my number one.[P0.9]
 s22|E|curious|So. Which one do you take? The cottage? The supermarket? The one with the swimming pool? Write the number in the comments. And tell us what you want to see next.
 s22|E|warm|Send this to a friend whose house is on the list. And subscribe to Clubopedia. The coffee is free. The houses are not.||Send this to a friend whose house is on the list. And subscribe to Club-o-pedia. The coffee is free. The houses are not.
