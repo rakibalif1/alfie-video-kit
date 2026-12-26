@@ -1411,3 +1411,11 @@ eagle_look | eagle-bird_LO3BJLFANG.jpg | CC0 | stocksnap.io | stocksnap.io
 hawk_glove | people-man_FK96XGFMK4.jpg | CC0 | stocksnap.io | stocksnap.io
 guitar_hand | playing-guitar_YIKOABFGJF.jpg | CC0 | stocksnap.io | stocksnap.io
 pond_swans | negative-space-swan-family-lake.jpg | CC0 | negativespace.co | negativespace.co
+sz_gull | seagull-bird_XHQN6XPWLP.jpg | CC0 | stocksnap.io | stocksnap.io
+sz_seats | seats-chairs_SLHBEK4LG6.jpg | CC0 | stocksnap.io | stocksnap.io
+sz_lift | elevator-building_IDSVKJAGKG.jpg | CC0 | stocksnap.io | stocksnap.io
+sz_door | door-architecture_DYWA8HZ6AZ.jpg | CC0 | stocksnap.io | stocksnap.io
+sz_gold | gold-coins.jpg | CC0 | isorepublic.com | isorepublic.com
+sz_bench | negative-space-empty-benches-in-park-Custom-1.jpg | CC0 | negativespace.co | negativespace.co
+sz_mugs | kitchen-cabinet_CTKGR7O9UB.jpg | CC0 | stocksnap.io | stocksnap.io
+sz_notes | pounds.jpg | CC0 | isorepublic.com | isorepublic.com
