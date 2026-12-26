@@ -66,3 +66,6 @@ xche3 | Voetbal. Voorlopig Nederlands Elftal tegen Chelsea 2-2. Van Roessel in l
 xbre3 | Voetbalwedstrijd tussen België en Nederland op Griffin Park te Brentford. Het Belgische team in de doelmond | CC0 | Sport & General, Nationaal Archief / Anefo | 1942-12-12 | http://hdl.handle.net/10648/ad816144-d0b4-102d-bcf8-003048976d84
 xlee2 | Voetbal. Zwaluwen-elftal tegen Leeds United. Van Wood en Van Wissen | CC0 | Rossem, Wim van, Nationaal Archief / Anefo | 1957-05-10 | http://hdl.handle.net/10648/a95f847e-d0b4-102d-bcf8-003048976d84
 xlee3 | Voetbal. Nederlands Elftal tegen Leeds United 1-0. Overzicht toestromende bezoekers en kaartverkoop | CC0 | Oorschot, […] van, Nationaal Archief / Anefo | 1950-05-11 | http://hdl.handle.net/10648/a8d837f8-d0b4-102d-bcf8-003048976d84
+xche11 | Voetbal. Chelsea tegen Antwerps elftal. Elftal Chelsea | CC0 | Sagers, Harry, Nationaal Archief / Anefo | 1947-11-11 | http://hdl.handle.net/10648/a8af4d3e-d0b4-102d-bcf8-003048976d84
+xjoy | DWS in de Eredivisie door overwinning op RBC van 5-0. Huldiging DWS-spelers | CC0 | Nijs, Jac. de, Nationaal Archief / Anefo | 1963-06-03 | http://hdl.handle.net/10648/aa39096a-d0b4-102d-bcf8-003048976d84
+xjoy2 | Helmondia tegen Volendam 0-7. Vreugde na overwinning | CC0 | Bilsen, Joop van, Nationaal Archief / Anefo | 1961-06-10 | http://hdl.handle.net/10648/a9d83658-d0b4-102d-bcf8-003048976d84
