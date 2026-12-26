@@ -39,3 +39,4 @@ cry2 | Voetbal. Ajax tegen DOS 2-1. Doelpunt | CC0 | Merk, Ben, Nationaal Archie
 eve2 | Voetbal. PSV tegen Sparta doelpunt | CC0 | Pot, Harry, Nationaal Archief / Anefo | 1952-04-27 | http://hdl.handle.net/10648/a8f8b5f0-d0b4-102d-bcf8-003048976d84
 cov2 | Voetbal. DWS-Ajax 5-2. Spelers van DWS gaan op de schouders van supporters | CC0 | Noske, J.D., Nationaal Archief / Anefo | 1954-05-27 | http://hdl.handle.net/10648/a922adf6-d0b4-102d-bcf8-003048976d84
 stand | Voetbal. Blauw-Wit tegen Sneek 2-1. Twee ballenjongens in de sneeuw | CC0 | Noske, J.D., Nationaal Archief / Anefo | 1954-01-03 | http://hdl.handle.net/10648/a91a8c70-d0b4-102d-bcf8-003048976d84
+dist | Benfica tegen Real Madrid 5-3. Drie spelers van Real Madrid. In het middden Alfredo di Stefano | CC0 | Nijs, Jac. de, Nationaal Archief / Anefo | 1962-05-02 | http://hdl.handle.net/10648/aa05a55c-d0b4-102d-bcf8-003048976d84

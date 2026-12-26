@@ -1,6 +1,8 @@
 # one polite download queue: reads p?/want.txt again and again. KEY | file | licence | author | ... -> raw/KEY.jpg
 import glob,subprocess,time,hashlib,urllib.parse as U,os,re
 import time as _t
+_e=__import__('os').environ.get('START')
+while _e and _t.time()<int(_e): _t.sleep(5)
 H='/home/user/low/';UA='explainer-video-photo-fetch/1.0 (curl)';fail={};log=open(H+'dl.log','a',buffering=1)
 def want():
     R=[]
@@ -14,7 +16,7 @@ no={}
 while not os.path.exists(H+'DLSTOP'):
     T=[w for w in want() if not os.path.exists(H+f'raw/{w[0]}.jpg') and fail.get(w[:2],0)<3]
     if not T: time.sleep(10);continue
-    T.sort(key=lambda w:no.get(w[0],0));
+    T.sort(key=lambda w:(bool(re.search(r'\b([1-9]\d{2}) ?x',w[2]) and int(re.search(r'\b(\d{3}) ?x',w[2])[1])<=960),no.get(w[0],0)));
     k,n,sz=T[0];n=n[0].upper()+n[1:];h=hashlib.md5(n.encode()).hexdigest();m=re.search(r'(\d{3,5}) ?x ?\d{3,5}',sz);ow=int(m[1]) if m else 0
     b=f'https://upload.wikimedia.org/wikipedia/commons';q=U.quote(n);ws=[w for w in(1920,1280,960) if not ow or ow>w]
     u=f'{b}/thumb/{h[0]}/{h[:2]}/{q}/{ws[min(len(ws)-1,no.get(k,0)%3)]}px-{q}' if ws and fail.get((k,n),0)<2 else f'{b}/{h[0]}/{h[:2]}/{q}'

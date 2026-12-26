@@ -6,7 +6,7 @@ os.makedirs('na',exist_ok=True)
 def g(u,t=25): return subprocess.run(['curl','-s','-L','-m',str(t),'-A','explainer-video-photo-fetch/1.0',u],capture_output=True).stdout
 def one(a):
     k,w=a.split('=',1)
-    try: d=json.loads(g('https://api.europeana.eu/record/v2/search.json?wskey=api2demo&reusability=open&media=true&qf=TYPE:IMAGE&rows=40&profile=rich&query='+U.quote(w)))
+    try: d=json.loads(g('https://api.europeana.eu/record/v2/search.json?wskey=api2demo&reusability=open&media=true&qf=TYPE:IMAGE&rows=100&profile=rich&query='+U.quote(w)))
     except Exception as e: return k,str(e)[:50]
     R=[dict(t=i['title'][0],by=(i.get('dcCreator') or [''])[0],who=(i.get('dataProvider') or [''])[0],y=(i.get('year') or [''])[0],lic=i['rights'][0],th=(i.get('edmPreview') or [''])[0],url=(i.get('edmIsShownBy') or [''])[0],page=i['guid'].split('?')[0],at=(i.get('edmIsShownAt') or [''])[0]) for i in d.get('items',[])]
     json.dump(R,open(f'na/{k}.json','w'),indent=0,ensure_ascii=False)

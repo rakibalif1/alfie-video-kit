@@ -28,7 +28,7 @@ shot('s2.1-.1','stand',[.5,.5,1.05],[.5,.5,1.2],A(HAND('s2.1:Birmingham','Birmin
 shot('s2.1:pitch-.1','frost',[.5,.6,1.1],[.5,.5,1.3],A(R_('s2.1:nine-.1','9-1',960,480,420,{rot:-5})));
 shot('s2.1:they-.1','kop',[.5,.45,1.05],[.5,.5,1.18],A(RES('s2.1:eleventh-.3','Liverpool',2,'11th')));
 shot('s2.2-.1','goodi',[.5,.3,1.0],[.45,.28,1.12],A(HAND('s2.2:Everton-.1','at Everton',960,220,130),S('s2.2:four-.1','EVERTON 0, LIVERPOOL 4',960,880,120)));
-shot('s2.2:Nine-.1','shank',[.5,.4,1.05],[.5,.4,1.15],A(R_('s2.2:champions-.1','CHAMPIONS 1964',960,890,170)));
+shot('s2.2:Nine-.1','lfans',[.5,.75,1.0],[.5,.7,1.15],A(R_('s2.2:champions-.1','CHAMPIONS 1964',960,890,170)));
 // ---------------- 18 Tottenham
 Fr('s3.0-.45',{h:'NEVER AGAIN',p:'cup02',d:'The year 1901',n:18,fly:'spin',push:'s3.0:done-.1'});
 shot('s3.1-.1','cup01',[.4,.5,1.1],[.6,.5,1.25],A(S('s3.1:won-.1','FA CUP WINNERS 1901',960,880,140),HAND('s3.1:before-.1','not even in the league!',960,200,120)));
@@ -108,7 +108,7 @@ shot('s14.1-.1','cry2',[.4,.42,1.0],[.45,.42,1.08],A(S('s14.1:Nine-.1','PALACE 9
 shot('s14.2-.1','flood',[.5,.7,1.05],[.5,.8,1.25]);
 shot('s14.2:Real-.2','real',[.5,.62,1.0],[.5,.62,1.08],A(S('s14.2:Real-.1','REAL MADRID',960,985,130)));
 shot('s14.2:Puskas-.15','pusk',[.45,.5,1.0],[.45,.48,1.08],A(S('s14.2:Puskas-.05','FERENC PUSKAS',960,960,130)));
-shot('s14.2:Di-.15','dist',[.5,.4,1.05],[.5,.4,1.15],A(S('s14.2:Di-.05','ALFREDO DI STEFANO',960,920,130,{end:'s14.2:Palace-.1'}),S('s14.2:Palace-.05','PALACE 3, REAL MADRID 4',960,920,120)));
+shot('s14.2:Di-.15','dist',[.5,.3,1.0],[.5,.3,1.1],A(S('s14.2:Di-.05','ALFREDO DI STEFANO',960,920,130,{end:'s14.2:Palace-.1'}),S('s14.2:Palace-.05','PALACE 3, REAL MADRID 4',960,920,120)));
 shot('s14.2:and/3-.1','cry3',[.5,.5,1.05],[.5,.5,1.2],A(R_('s14.2:won-.1','EUROPEAN CUP WINNERS 2026',960,860,110)));
 // ---------------- 5 Fulham
 Fr('s15.0-.45',{h:'91st v 92nd',p:'torq',d:'3 February 1996',n:5,fly:'spin',push:'s15.0:two-.1'});
