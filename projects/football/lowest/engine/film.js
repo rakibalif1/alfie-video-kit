@@ -49,7 +49,7 @@ shot('s5.2:twenty-.1','che3',[.5,.5,1.05],[.5,.45,1.2],A(R_('s5.2:champions-.1',
 // ---------------- 14 Newcastle / Manchester United
 const VS=(t,u,q)=>{desk();paste('new1',490,470,840,{rot:-4,r:q[0],t});paste('team',1430,470,840,{rot:4,r:q[1],t});strip(t,q[0],'NEWCASTLE',490,820,120,{rot:-4});strip(t,q[1],'MAN UNITED',1430,820,120,{rot:4})};
 scene('s6.0-.45',(t,u)=>{VS(t,u,[at('s6.0')-.4,at('s6.0')-.2]);redS(t,'s6.0:say-.1','SAY IT NOW',960,970,120,{rot:-2});badge('?',960,300,120,cl((t-at('s6.0:worse')+.2)/.3))},'desk');CLUBAT.push([at('s6.0-.45'),14]);cue('stamp','s6.0-.4');cue('stamp','s6.0:say-.1');
-Fr('s6.1-.3',{h:'KEEGAN IS HERE',p:'keeg',d:'February 1992',fly:'left',push:'s6.1:Keegan+.5'});
+Fr('s6.1-.3',{h:'KEEGAN IS HERE',p:'keeg',d:'February 1992',fly:'left',push:'s6.1:Keegan+.2',on:(t,z)=>z>.9&&strip(t,'s6.1:help-.1','KEVIN KEEGAN, 1951-2026',960,965,110)});
 shot('s6.1:last-.3','leic',[.5,.5,1.05],[.5,.5,1.2],A(S('s6.1:late-.1','LEICESTER 1, NEWCASTLE 2',960,880,120),HAND('s6.1:own-.1','own goal!',960,330,200)));cue('kick','s6.1:own-.2');
 shot('s6.1:next-.1','new2',[.45,.5,1.05],[.55,.5,1.2],A(R_('s6.1:eleven-.1','11 WINS IN A ROW',960,860,170)));
 Fr('s6.2-.3',{h:['WIN OR','GO DOWN'],p:'mill',d:'5 May 1934',fly:'right',rot:1.3,push:'s6.2:Millwall+.4'});
@@ -105,7 +105,7 @@ shot('s13.2:first-.3','cov4',[.45,.5,1.05],[.55,.5,1.2],A(HAND('s13.2:fifty-.1',
 // ---------------- 6 Palace
 Fr('s14.0-.45',{h:'WON 9-0',p:'cry1',d:'10 October 1959',n:6,fly:'right',rot:1.2,push:'s14.0:worst-.1'});
 shot('s14.1-.1','cry2',[.5,.5,1.05],[.5,.5,1.2],A(S('s14.1:Nine-.1','PALACE 9, BARROW 0',960,250,140),RES('s14.1:eighth-.3','Crystal Palace',4,'8th')));
-shot('s14.2-.1','flood',[.5,.4,1.05],[.5,.4,1.25]);
+shot('s14.2-.1','flood',[.5,.7,1.05],[.5,.8,1.25]);
 shot('s14.2:Real-.2','real',[.5,.62,1.0],[.5,.62,1.08],A(S('s14.2:Real-.1','REAL MADRID',960,985,130)));
 shot('s14.2:Puskas-.15','pusk',[.45,.5,1.0],[.45,.48,1.08],A(S('s14.2:Puskas-.05','FERENC PUSKAS',960,960,130)));
 shot('s14.2:Di-.15','dist',[.5,.4,1.05],[.5,.4,1.15],A(S('s14.2:Di-.05','ALFREDO DI STEFANO',960,920,130,{end:'s14.2:Palace-.1'}),S('s14.2:Palace-.05','PALACE 3, REAL MADRID 4',960,920,120)));
@@ -135,7 +135,7 @@ table('s18.0-.3',{title:'LEVEL 4, FINAL TABLE',sub:'May 1998. The last floor of 
 Fr('s18.1-.45',{h:'HULL: 22nd OF 24',p:'hul1',d:'May 1998',n:2,fly:'up',push:'s18.1:nineteen-.1'});
 shot('s18.1:twenty-.2','hul2',[.5,.5,1.05],[.5,.5,1.2],A(RES('s18.1:twenty-.15','Hull City',4,'22nd')));
 shot('s18.1:owner-.2','court',[.45,.42,1.0],[.5,.42,1.1],A(HAND('s18.1:tennis-.1','a tennis star',1330,330,150)));
-shot('s18.2-.15','balls',[.5,.5,1.05],[.5,.5,1.3],A(R_('s18.2:Tennis-.1','TENNIS BALLS!',960,480,240,{rot:-5})));
+shot('s18.2-.15','balls',[.5,.35,1.0],[.5,.35,1.15],A(R_('s18.2:Tennis-.1','TENNIS BALLS!',960,250,200,{rot:-3})));
 shot('s18.2:they-.15','hul3',[.5,.5,1.05],[.5,.5,1.2],t=>{const a=at('s18.2:they')-.1;for(let i=0;i<26;i++){const u=t-a-i*.07;if(u<0||u>3)continue;const x0=(i%2?-60:W+60),x=mix(x0,200+rnd(i)*1520,cl(u/1.1)),g=780+rnd(i+40)*240,y=u<1.1?g-Math.sin(cl(u/1.1)*Math.PI)*(420+rnd(i+9)*300)-(1-cl(u/1.1))*200:g-Math.abs(Math.sin((u-1.1)*6))*60*Math.exp(-(u-1.1)*2.4),r=18+(g-780)*.07;X.save();X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=12;X.beginPath();X.arc(x,y,r,0,7);X.fillStyle='#d7e64a';X.fill();X.shadowColor='transparent';X.clip();X.strokeStyle='#fff';X.lineWidth=r*.16;X.beginPath();X.arc(x-r*1.1,y,r,0,7);X.stroke();X.beginPath();X.arc(x+r*1.1,y,r,0,7);X.stroke();X.restore()}});for(let i=0;i<9;i++)cue('tick',at('s18.2:they')+.9+i*.17);
 shot('s18.2:match-.15','refwait',[.5,.5,1.1],[.5,.5,1.25],A(HAND('s18.2:wait-.1','please wait...',480,220,150)));
 Fr('s18.2:same-.4',{h:'CLUB SOLD',p:'hul4',d:'November 1998',fly:'right',rot:1.2});
