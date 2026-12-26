@@ -31,7 +31,7 @@ function print(n,x,y,w,{rot=-2,r,t,v=[.5,.5,1],asp}={}){const I=IM[use(n)],k=r==
 function tag(n,k=1){X.save();X.translate(96,92);X.scale(back(k,2),back(k,2));X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=18;X.fillStyle=RED;rr(-62,-46,124,92,12);X.fill();X.shadowColor='transparent';X.strokeStyle='#fff';X.lineWidth=4;rr(-55,-39,110,78,8);X.stroke();X.fillStyle='#fff';F('Al',56);X.textAlign='center';X.fillText(n,0,20);X.restore()}
 const CLUBAT=[];let LASTN=0;
 /* shot('ref','picture',from,to,draw): photo slowly moving, a short cross-fade in */
-function shot(r,n,a=[.5,.5,1],b=[a[0],a[1],a[2]*1.07],f,o={}){use(n);const i=SC.length;scene(r,(t,u)=>{const t0=at(r),t1=SC[i+1]?SC[i+1][0]:TL.dur,p=SC[i-1];if(u<.18&&p&&!o.cut){p[1](t,t-p[0],1);X.globalAlpha=cl(u/.18)}go(n,a,b,t,t0,t1+.2,{dim:o.dim||0});X.globalAlpha=1;X.globalAlpha=.75;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;if(f)f(t,u)},'photo')}
+function shot(r,n,a=[.5,.5,1],b=[a[0],a[1],a[2]*1.07],f,o={}){use(n);const i=SC.length;scene(r,(t,u)=>{const t0=at(r),t1=SC[i+1]?SC[i+1][0]:TL.dur,p=SC[i-1];if(u<.18&&p&&!o.cut){p[1](t,t-p[0],1);X.globalAlpha=cl(u/.18)}go(n,a,b,t,t0,t1+.2,{dim:o.dim||0});X.globalAlpha=1;X.globalAlpha=.75;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;if(f&&!JUR.some(q=>t>=q[0]&&t<q[1]))f(t,u)},'photo')}
 /* ---------- helpers for this film ---------- */
 const S=(t,r,s,x,y,z,o)=>sign(t,r,s,x,y,z,o),sc=(...R)=>R.forEach(r=>cue('sign',r)),pc=(...R)=>R.forEach(r=>cue('print',r)),nc=(...R)=>R.forEach(r=>cue('pen',r));
 function no(t,r,rx,s,x,y,z,o={}){wht(t,r,s,x,y,z,o);const w=(TW(s,o.f||'B8',z)+z*1.1)/2;cross(t,rx,x,y,w*.86,z*.55,Math.max(16,z*.17),o.end!=null?{end:o.end}:{})}
@@ -46,7 +46,7 @@ function card(t,rn,name,rp,n){const a=at(rn),b=at(rp),k=back(cl((t-a)/.35),1.3),
  const e=cl((t-a-.1)/.3);if(e<=0)return;X.save();X.translate(0,(1-out(e))*160);X.fillStyle=PAPER;X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=24;X.fillRect(96,902,1728,132);X.shadowColor='transparent';
  for(let i=0;i<100;i++){const r=i%50,c=i<50?0:1,on=i<n*out(q);pers(131+r*33.8,928+c*58-(on?4*Math.sin(cl((q*100-i)/14)*Math.PI):0),31,on?RED:'#b9b2a3')}X.restore()}
 /* the charge sheet: paper slides in, text is typed */
-function sheet(t,r,n,L,{x=960,y=560,rot=-1.6}={}){const a=at(r),k=out(cl((t-a+.05)/.4));if(k<=0)return;const z=L.some(l=>l.length>21)?92:112,h=330+L.length*z*1.22,w=1420;X.save();X.translate(x,y+(1-k)*900);X.rotate((rot+(1-k)*6)*Math.PI/180);X.shadowColor='rgba(0,0,0,.65)';X.shadowBlur=60;X.shadowOffsetY=20;X.fillStyle=PAPER;X.fillRect(-w/2,-h/2,w,h);X.shadowColor='transparent';
+function sheet(t,r,n,L,{x=960,y=745,rot=-1.6,sc=.86}={}){const a=at(r),k=out(cl((t-a+.05)/.4));if(k<=0)return;const z=L.some(l=>l.length>21)?92:112,h=330+L.length*z*1.22,w=1420;X.save();X.translate(x,y+(1-k)*900);X.rotate((rot+(1-k)*6)*Math.PI/180);X.scale(sc,sc);X.shadowColor='rgba(0,0,0,.65)';X.shadowBlur=60;X.shadowOffsetY=20;X.fillStyle=PAPER;X.fillRect(-w/2,-h/2,w,h);X.shadowColor='transparent';
  X.strokeStyle='rgba(28,26,26,.55)';X.lineWidth=3;X.strokeRect(-w/2+26,-h/2+26,w-52,h-52);X.fillStyle=INK;X.textAlign='left';F('SE',46);X.fillText('THE FOOTBALL COURT',-w/2+70,-h/2+100);X.textAlign='right';X.fillText('CASE No. '+n,w/2-70,-h/2+100);X.fillRect(-w/2+70,-h/2+124,w-140,3);
  X.textAlign='left';F('SE',50);X.fillStyle=RED;X.fillText('THE CHARGE:',-w/2+70,-h/2+206);let c=Math.floor((t-a-.55)/.042);X.fillStyle=INK;F('SE',z);L.forEach((l,i)=>{const m=l.slice(0,Math.max(0,c));c-=l.length;X.fillText(m,-w/2+70,-h/2+206+(i+1)*z*1.2)});X.restore()}
 // evidence tag on a string, top right. "EXHIBIT A" (paper) or "THE DEFENCE" (black)
@@ -61,9 +61,9 @@ function docket(t,r,{from=0,step=.05}={}){const a=at(r),k=out(cl((t-a)/.45)),w=1
 const JUR=[],spell=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
 function club(i,n,name,p,pic,crt,L,wn,wp,o={}){const s='s'+i,t0=at(s+'.0')-.25;CLUBAT.push([at(wn?s+'.0:'+wn:s+'.0')-.1,n]);cue('thud',t0+.1);cue('crowd',s+'.0:'+wp+'-.2',p);
  shot(t0,pic,...(V[pic]||[]),t=>card(t,s+'.0:'+(o.w||name.split(' ')[0])+'-.12',name,s+'.0:'+wp+'-.25',p));
- shot(s+'.1-.15',crt,...(V[crt]||[]),t=>sheet(t,s+'.1',n,L),{dim:.5});cue('print',s+'.1');cue('type',at(s+'.1')+.55,L.join('').length);
+ shot(s+'.1-.15',crt,...(V[crt]||[]),t=>sheet(t,s+'.1',n,L),{dim:.12});cue('print',s+'.1');cue('type',at(s+'.1')+.55,L.join('').length);
  const e=LN.filter(q=>q.scene==s).pop().end,nx=LN.find(q=>q.scene=='s'+(i+1)).start;JUR.push([e+.12,nx-.27]);cue('stamp',e+.17);cue('stamp',e+.5);cue('gavel',e+.95)}
 const ex=(t,r,s)=>label(t,r,'EXHIBIT '+s),df=(t,r)=>label(t,r,'THE DEFENCE',1);
 // all pictures of one script line. L(scene,line,[words where pictures 2,3.. start],draw). Keys s07c1, s07c2 .. ; missing ones are skipped
-function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0')+'abcdefghijkl'[j],K=[1,2,3,4].map(n=>kk+n).filter(k=>k in P),R=[q+'-.15',...W2.map(w=>typeof w=='string'?q+':'+w+'-.15':w)];if(!K.length){console.log('NO LINE PICTURE '+kk);K.push('crt1')}
+function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0')+'abcdefghijkl'[j],K=[1,2,3,4,5,6].map(n=>kk+n).filter(k=>k in P),R=[q+'-.15',...W2.map(w=>typeof w=='string'?q+':'+w+'-.15':w)];if(!K.length){console.log('NO LINE PICTURE '+kk);K.push('crt1')}
  K.slice(0,R.length).forEach((k,n)=>shot(R[n],k,...(V[k]||[]),f,o))}

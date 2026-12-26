@@ -52,5 +52,5 @@ const DOORS=[];function doors(t,a){const c=cl((t-a)/.26),k=io(cl((t-a-.42)/.5));
 function house(i,n,name,city,seats,wn,ws){const s='s'+i,t0=at(s+'.0')-.62;DOORS.push(t0);CLUBAT.push([at(s+'.0')-.1,0]);cue('door',t0);cue('keys',t0+.1);cue('board',s+'.0+.35');cue('sign',s+'.0:'+wn+'-.1');
  L(i,0,HW[i]||[],t=>{plate(t,s+'.0:'+wn+'-.12',name,city,ws?s+'.0:'+ws+'-.1':s+'.0:'+wn+'+.5',seats);board(t,at(s+'.0')+.3,n)})}
 // all pictures of one script line. L(scene,line,[words where pictures 2,3.. start],draw). Keys s07c1, s07c2 .. ; missing ones are skipped
-function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0')+'abcdefghijkl'[j],K=[1,2,3,4].map(n=>kk+n).filter(k=>k in P),R=[q+'-.15',...W2.map(w=>typeof w=='string'?q+':'+w+'-.15':w)];if(!K.length){console.log('NO LINE PICTURE '+kk);K.push('crt1')}
+function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0')+'abcdefghijkl'[j],K=[1,2,3,4,5,6].map(n=>kk+n).filter(k=>k in P),R=[q+'-.15',...W2.map(w=>typeof w=='string'?q+':'+w+'-.15':w)];if(!K.length){console.log('NO LINE PICTURE '+kk);K.push('crt1')}
  K.slice(0,R.length).forEach((k,n)=>shot(R[n],k,...(V[k]||[]),f,o))}
