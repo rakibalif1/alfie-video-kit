@@ -94,9 +94,9 @@ s18|C|tell|And in twenty twenty-four, a sports website reported this. Their mana
 s18|C|dry|It is the only club that pays to be robbed. Normally, that is the job of the fans.[J]
 s18|C|proud|In their defence, they once played a whole league season without losing a match. And today, they are the champions again.[P1.9]
 s19|C|clear|Number three. Tottenham Hotspur. Twenty-six percent.
-s19|C|firm|The charge goes to a plate of lasagne.
+s19|C|firm|The charge goes to a plate of lasagne.||The charge goes to a plate of luzzanya.
 s19|C|story|Two thousand and six. It is the last day of the season, and Tottenham are fourth, in front of Arsenal. The night before, the team eats at a hotel. In the morning, about ten players are sick. They lose, and Arsenal take their place.
-s19|C|tell|Everybody blamed the lasagne. Then came the test results. It was a virus. The lasagne was innocent.
+s19|C|tell|Everybody blamed the lasagne. Then came the test results. It was a virus. The lasagne was innocent.||Everybody blamed the luzzanya. Then came the test results. It was a virus. The luzzanya was innocent.
 s19|C|dry|It has never received an apology.[J]
 s19|C|tell|And in twenty twenty-four, Tottenham played against Manchester City. A defeat would hurt Arsenal. City scored, and some Tottenham fans cheered.
 s19|C|warm|In their defence, in nineteen sixty-three they were the first British club to win a big European trophy.[P1.9]
