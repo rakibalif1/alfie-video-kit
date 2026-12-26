@@ -87,8 +87,9 @@ shot('s10.1:first-.1','nfo2',[.5,.5,1.05],[.5,.5,1.2],A(HAND('s10.1:third-.1','l
 shot('s10.1:One-.1','yeov',[.5,.5,1.05],[.5,.5,1.2],A(S('s10.1:three-.1','YEOVIL 3, FOREST 0',960,860,150)));
 shot('s10.2-.1','nfo3',[.5,.5,1.05],[.5,.5,1.2],A(RES('s10.2:seventh-.3','Nottm Forest',3,'7th',{end:'s10.2:but-.05'}),R_('s10.2:semi-.2','EUROPEAN SEMI-FINAL 2026',960,860,120)));
 // ---------------- 9 Sunderland
-Fr('s11.0-.45',{h:'FOOTBALL STOPS',p:'sun1',d:'Spring 2020',n:9,fly:'spin',push:'s11.0:nobody-.1'});
-shot('s11.1-.1','sun2',[.5,.45,1.0],[.45,.42,1.15],A(HAND('s11.1:football-.1','closed.',1500,250,190)));
+Fr('s11.0-.45',{h:'FOOTBALL STOPS',p:'xoff',d:'Spring 2020',n:9,fly:'spin',push:'s11.0:nobody-.1'});
+shot('s11.1-.1','xmap',[.4,.45,1.0],[.62,.5,1.3],A(HAND('s11.1:Sunderland','Sunderland',1300,250,170)));
+shot('s11.1:spring-.15','sun2',[.5,.45,1.0],[.45,.42,1.15],A(HAND('s11.1:football-.1','closed.',1500,250,190)));
 shot('s11.1:final-.2','calc',[.5,.5,1.05],[.5,.5,1.2],A(S('s11.1:Points-.1','59 POINTS : 36 MATCHES',960,250,120),RES('s11.1:eighth-.3','Sunderland',3,'8th')));
 shot('s11.2-.1','sun3',[.4,.5,1.05],[.6,.5,1.25],A(S('s11.2:forty-.1','46,039 PEOPLE. IN LEVEL 3',960,860,120)));
 shot('s11.2:And-.1','sun4',[.5,.5,1.05],[.5,.5,1.2],A(R_('s11.2:seventh-.1','7th IN 2026',960,840,190)));
@@ -158,4 +159,5 @@ scene('s19.3:Today-.2',(t,u)=>{desk();paste('hul5',490,470,840,{rot:-4,r:'s19.3:
 // ---------------- end
 Fr('s20.0-.4',{h:'KEEP THIS PAPER',p:'reader',d:'For better days',fly:'up',push:'s20.0:keep-.2'});
 shot('s20.1-.1','joyo',[.45,.45,1.05],[.5,.45,1.2],A(HAND('s20.1:worst-.1','your worst match?',960,300,170),S('s20.1:comments-.2','TELL US BELOW',960,850,160)));
-Fr('s20.1:subscribe-.4',{h:'SUBSCRIBE',p:'crowd',d:'Clubopedia',fly:'spin',mk:(t,P)=>{const a=P.m(800,P.e.y-120);pen(t,'s20.1:subscribe',ring(a[0],a[1],760,170),{w:18});hand(t,'s20.1:share-.1','and share it with a friend',960,800,130)}});cue('pen','s20.1:subscribe');cue('pen','s20.1:share-.1');
+Fr('s20.1:subscribe-.4',{h:'SUBSCRIBE',p:'crowd',d:'Clubopedia',fly:'spin',mk:(t,P)=>{const a=P.m(800,P.e.y-120);pen(t,'s20.1:subscribe',ring(a[0],a[1],760,170),{w:18})}});
+shot('s20.1:share-.25','fans2',[.35,.45,1.1],[.6,.5,1.2],A(HAND('s20.1:share-.1','share it with a friend',960,170,150),R_('s20.1:whose-.1','SUBSCRIBE TO CLUBOPEDIA',960,950,130)));cue('pen','s20.1:subscribe');cue('whoosh','s20.1:share-.2');cue('stamp','s20.1:whose-.1');

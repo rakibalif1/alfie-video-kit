@@ -532,3 +532,11 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Engine: `engine/core.js` (pic, text, man, who, sign, house rows, print = a framed photo), scenes in a.js, b.js, d.js, each scene starts at a spoken word (`s8.1:Italy-.2`, second time the word is said = `word/2`). Good for any "then and now" film. MAXR=6200k for clubage/engine/deliver.sh keeps grainy films under 400 MB.
 - LESSONS: look at the FULL photo before saying what it shows (the column in Montevideo marks the centre spot, not the goal; the words "cero a cero" are written on the ground). "Nineteen minutes" sounded like "ninety minutes": say "in the nineteenth minute". While the render runs, look at sheets of the finished pieces, fix, delete the weak pieces: render.sh films them again at the end. Nobody may stand still for more than three seconds: let them walk in.
 - WIKIMEDIA: after a "wait 600" it opened again and gave nine photos in 1920 px within four minutes. Try again once after the wait, big photos first.
+
+## CLUBOPEDIA: WHAT WORKS NOW (Dec 26 2026)
+- First numbers: "Every Premier League Club Ranked by Age" 4,066 views in 14 hours, the Christmas film 62. So: rank ALL twenty clubs of this season, every fan looks for their own club.
+- Owner chose the NEWSPAPER look (sample 1) and wants it easy to understand, with a new hook every 15 to 30 seconds. Film in this look: projects/football/lowest ("Every Premier League Club at Its Lowest Point").
+- BEST PICTURE SOURCE for football faces: the Dutch National Archive (Anefo) through Europeana, CC0, 1920 px, fast. `lowest/tools/na.py KEY="voetbal AND keeper"` makes a sheet to look at, `nakeep.py KEY#3=NAME` downloads with credit. Search in Dutch (supporters, keeper, doelpunt, afgelast, regen).
+- WIKIMEDIA: one queue only (`lowest/tools/dl.py`). About one try in five works, so 40 photos an hour. Files narrower than 960 px cause ten-minute waits: choose bigger ones. `cat.py "x=Category:Boothferry Park"` lists every big free photo of a place in one request, `lic2.py` gets all licences and authors in one request.
+- `lowest/tools/auto.sh` films each 10-second part as soon as its pictures are there, so the processor never waits for the whole list.
+- LESSON: look at the full photo before using it: seats can form a club badge, and the same man was used twice under two names.
