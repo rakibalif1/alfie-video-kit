@@ -554,3 +554,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Always full creative control. Replies very short (ponytail skill is on). Ask only when something is truly unclear.
 - First numbers, Dec 26: "ranked by age" 6,900 views in two days, Christmas film 99, lost stadiums 20: all twenty clubs of this season in one ranking wins.
 - MUSIC LEVEL LESSON: measure the music over the whole film (plain average); a measure that skips quiet parts said 25 dB when the music was nearly silent.
+
+## CLUBOPEDIA: EVERY CLUB NAME EXPLAINED DONE (Dec 26 2026), station board look
+- "Every Premier League Club Name Explained, Ranked by How Strange It Is", 11:40, split-flap station board with a guessing game (three seconds per club), one storyteller (bm_daniel), 147 real pictures, laughs after ten jokes, full pack sent. Code, facts and credits in projects/football/names. For season 2026/27 only.
+- NEW PICTURE SOURCES: Wellcome Collection in full size (tools/wel.py), Panoramax 360-degree street photos (pano.py: choose any direction and zoom), KartaView (kvs.py), Rijksmuseum. Straighten leaning street photos before use.
+- LESSONS: put a second picture into the first ten seconds; show the full ranking again under the last question; to change a finished film delete only the 10-second pieces that changed.
+- YOUGOV has a "disliked by" and "liked by" figure for every club (yougov.com/en-gb/topics/sports_team/NAME): honest base for rankings; no date or sample size on the page.

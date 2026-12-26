@@ -1,0 +1,118 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line: an audience laugh follows (and a pause for it). [P1] = seconds of silence. C = one storyteller
+s0|C|story|One of these clubs hired thieves to rob its own players. One tried to own the name of its city. And one lost a match, and blamed the colour of its shirts.
+s0|C|firm|Today, all twenty Premier League clubs are in court. The charge is simple. Everybody hates you.
+s0|C|clear|The order is real. YouGov asks people in Britain which clubs they dislike. We start with the least disliked club, and we finish with number one.||The order is real. You-Guv asks people in Britain which clubs they dislike. We start with the least disliked club, and we finish with number one.
+s0|C|dry|You are the jury. We show the evidence, and you say guilty, or not guilty. And when your own club walks in, please stay calm.[J]
+s1|C|clear|Number twenty. Brighton. Eight percent dislike them. That is almost love.
+s1|C|firm|The charge. This is not a football club. It is a shop.
+s1|C|tell|In twenty twenty-three, they sold one player to Chelsea. The price was a hundred million pounds, and it could go up to a hundred and fifteen. That was a British record.
+s1|C|dry|In their defence, nobody can really hate a seagull. Unless you have ever tried to eat chips at the beach.[J]
+s2|C|clear|Number nineteen. Brentford. Nine percent.
+s2|C|firm|The charge. Playing football with a calculator.
+s2|C|tell|Their owner made his money in football betting. His company sells numbers to professional gamblers. So this club knows everything about chances. And nine times they tried to go up through the play-offs, and nine times they failed.
+s2|C|dry|To be fair, the numbers were very clear.[J]
+s2|C|warm|In their defence, they tried again. The tenth time, in twenty twenty-one, they went up. And they are still here.
+s3|C|clear|Number eighteen. Hull City. Ten percent.
+s3|C|firm|The charge. Coming in through the back door.
+s3|C|tell|Last season they finished sixth, in the division below. Then another club, Southampton, was thrown out of the play-offs, for spying. And in all that noise, Hull won the final, and walked into the Premier League.
+s3|C|warm|In their defence, they did nothing wrong. They were simply the only ones who stayed quiet.[J]
+s4|C|clear|Number seventeen. Bournemouth. Also ten percent.
+s4|C|firm|The charge. Pretending to be somebody else.
+s4|C|tell|Look at the red and black stripes. They copied them from AC Milan. The stadium, they did not copy. Milan can welcome seventy-five thousand people. Bournemouth has room for twelve thousand, three hundred and fifty-seven.||Look at the red and black stripes. They copied them from A C Milan. The stadium, they did not copy. Milan can welcome seventy-five thousand people. Bournemouth has room for twelve thousand, three hundred and fifty-seven.
+s4|C|dry|If you sneeze there, the whole stadium says, bless you.[J]
+s4|C|proud|In their defence, in two thousand and eight, they started a season in the lowest league with minus seventeen points, and they survived. Now they play in Europe.
+s5|C|clear|Number sixteen. Newcastle United. Twelve percent.
+s5|C|firm|The charge. Celebrating too early.
+s5|C|tell|In nineteen ninety-six, they were twelve points in front. Their manager went on live television, very angry, and told everybody how much he would love to beat Manchester United.
+s5|C|dry|They finished second. Behind Manchester United.[J]
+s5|C|warm|In their defence, they waited seventy years for a big English trophy, and they never stopped singing. In twenty twenty-five, they finally won one.
+s6|C|clear|Number fifteen. Nottingham Forest. Twelve percent.
+s6|C|firm|The charge. Shopping.
+s6|C|tell|In the summer of twenty twenty-two, they bought and borrowed twenty-one new players. In one summer.
+s6|C|dry|That is two complete football teams. And one of them has no goalkeeper.[J]
+s6|C|tell|And this July, they gave the job to their fifth manager in twelve months. In their defence, they won the European Cup twice in a row. There are very big clubs in this court, who have never won it once.
+s7|C|clear|Number fourteen. Ipswich Town. Twelve percent.
+s7|C|firm|The charge. A pop star has the number seventeen.
+s7|C|tell|Ed Sheeran, the singer, owns a small part of the club, and he got a real squad number.
+s7|C|dry|And he has never missed a penalty for them.[J]
+s7|C|tell|They came up in twenty twenty-four, went down in twenty twenty-five, and came up again in twenty twenty-six. In their defence, in nineteen sixty-two they won the whole league, in their very first season in the top division.
+s8|C|clear|Number thirteen. Coventry City. Thirteen percent.
+s8|C|firm|The charge. Reading the answers during the exam.
+s8|C|story|It is the last day of the season, in nineteen seventy-seven. Coventry start late, because of the crowd outside. So another match finishes first. Sunderland have lost. And the boss of Coventry puts that result on the big scoreboard.
+s8|C|tell|Now both teams on the pitch know something wonderful. If nobody scores again, both of them are safe.
+s8|C|dry|And nobody scored again. Incredible.[J]
+s8|C|warm|Sunderland went down. In their defence, there was an investigation, and it found nothing wrong. And Coventry are back in the Premier League, after twenty-five years.
+s9|C|clear|Number twelve. Fulham. Fourteen percent.
+s9|C|firm|The charge. Being too polite for football.
+s9|C|tell|A betting website read more than one million comments from football fans. The fans who used the fewest bad words, of all twenty clubs, were from Fulham.
+s9|C|dry|When the referee makes a mistake, they write him a letter.[J]
+s9|C|warm|In their defence, in twenty ten they were losing four one against Juventus over two matches, and they still went through. All the way to a European final.
+s10|C|clear|Number eleven. Sunderland. Fourteen percent.
+s10|C|firm|The charge. Winning with a beach ball.
+s10|C|story|In two thousand and nine, they play Liverpool. A fan throws a red beach ball on the pitch. Sunderland shoot. The ball hits the beach ball, and flies into the goal. And the goal counts.
+s10|C|dry|The best pass of the season was made by a beach ball. And a Liverpool fan had paid for it.[J]
+s10|C|warm|In their defence, they came back up, and in their first season they finished seventh. Now they play in Europe, for the first time in more than fifty years.
+s11|C|curious|Ten clubs are done. And look who is still sitting outside. Arsenal. Liverpool. Chelsea. Tottenham. Both clubs from Manchester. One of them is disliked by every third person in the country. Say your number one now.
+s12|C|clear|Number ten. Crystal Palace. Seventeen percent.
+s12|C|firm|The charge. Taking a nickname much too seriously.
+s12|C|tell|They wanted a stronger name, so in nineteen seventy-three they became the Eagles. Other clubs would buy a costume. Palace got a real eagle. For years, it flew through the stadium before the match.
+s12|C|dry|Nobody has asked the pigeons how they felt about it.[J]
+s12|C|proud|In their defence, in twenty twenty-five they won the FA Cup against Manchester City. The first big trophy in their history.||In their defence, in twenty twenty-five they won the F A Cup against Manchester City. The first big trophy in their history.
+s13|C|clear|Number nine. Everton. Seventeen percent.
+s13|C|firm|The charge. They made Liverpool.
+s13|C|story|In eighteen ninety-two, Everton played at a ground called Anfield. They had a big fight with their landlord, and they moved out. Now the landlord had a football stadium, and no football team. So he started a new one. Liverpool.
+s13|C|dry|Every other club has a rival. Everton built one.[J]
+s13|C|warm|In their defence, no English club has played more seasons in the top division.
+s14|C|clear|Number eight. Leeds United. Eighteen percent.
+s14|C|firm|The charge. Being champions of Europe. When they are not.
+s14|C|tell|In nineteen seventy-five, Leeds lost the European final against Bayern Munich. Their fans believe they were robbed by the referee. And to this day, they sing that they are the champions of Europe.
+s14|C|dry|It is now more than fifty years. At this point, nobody wants to be the one who tells them.[J]
+s14|C|tell|And in twenty nineteen, they were fined two hundred thousand pounds, because a man from Leeds was sent to watch another team train. In their defence, a few months later they let the other side score, just to be fair. And they got a prize for it, from FIFA.||And in twenty nineteen, they were fined two hundred thousand pounds, because a man from Leeds was sent to watch another team train. In their defence, a few months later they let the other side score, just to be fair. And they got a prize for it, from Feefa.
+s15|C|clear|Number seven. Liverpool. Twenty percent.
+s15|C|firm|The charge. Trying to own a city.
+s15|C|tell|In twenty nineteen, the club wanted to make the word Liverpool its own trademark, for football products. The office said no. Liverpool is a city. People live there.
+s15|C|tell|And in nineteen ninety-six, before a cup final against Manchester United, the players walked out in cream white designer suits. They lost.
+s15|C|dry|But they were already dressed for a wedding, so the evening was not wasted.[J]
+s15|C|surprised|In their defence, here is a surprise. In the same survey, Liverpool are also the most liked club of all twenty.
+s16|C|clear|Number six. Aston Villa. Twenty-two percent.
+s16|C|firm|The charge. Forgetting things.
+s16|C|tell|For years, there was one word on their badge. Prepared. In twenty sixteen, they took the word off. And in the same season, they were relegated.
+s16|C|dry|So at least the badge was honest.[J]
+s16|C|tell|One year before, the prime minister, a Villa fan, told a crowd that he wanted them to support West Ham. He said his brain had stopped for a moment. In their defence, a man from Aston Villa had the idea for the whole football league. And in twenty twenty-six, they won the Europa League.
+s17|C|clear|We are in the top five. Chelsea. Twenty-five percent.
+s17|C|firm|The charge. Dangerous vegetables.
+s17|C|tell|For years, Chelsea fans threw celery at football matches. In two thousand and seven, the club had enough. Anybody who brings celery can be banned.
+s17|C|dry|It is the only stadium in the world where you can lose your ticket because of a salad.[J]
+s17|C|tell|And then, the business. Chelsea sold two hotels, and later their women's team. The buyer was a company with the same owners. A big loss became a profit of a hundred and twenty-eight million pounds. The rules of the league allowed it.
+s17|C|dry|Try that at home. Sell your sofa to your wife, and call the bank.[J]
+s17|C|warm|In their defence, they were the first club to win every big European cup for men.
+s18|C|clear|Number four, with the same twenty-five percent. Arsenal.
+s18|C|firm|The charge. Two strange stories.
+s18|C|story|In nineteen nineteen, Arsenal were in the second division. They had not finished high enough to go up. So there was a vote. Eighteen votes for Arsenal. Eight for Tottenham. Arsenal went up, and they have never gone down again.
+s18|C|tell|And in twenty twenty-four, a newspaper reported this. Their manager wanted the players to stay awake at all times. So he hired professional thieves, and at dinner, they secretly stole from his own team.||And in twenty twenty-four, a newspaper reported this. Their manager wanted the players to stay awake at all times. So he hired professional thieves, and at dinner, they secretly stole from his own team.
+s18|C|dry|It is the only club that pays to be robbed. Normally, that is the job of the fans.[J]
+s18|C|proud|In their defence, they once played a whole league season without losing a match. And today, they are the champions again.
+s19|C|clear|Number three. Tottenham Hotspur. Twenty-six percent.
+s19|C|firm|The charge goes to a plate of lasagne.
+s19|C|story|Two thousand and six. It is the last day of the season, and Tottenham are fourth, in front of Arsenal. The night before, the team eats at a hotel. In the morning, about ten players are sick. They lose, and Arsenal take their place.
+s19|C|tell|Everybody blamed the lasagne. Then came the test results. It was a virus. The lasagne was innocent.
+s19|C|dry|It has never received an apology.[J]
+s19|C|tell|And in twenty twenty-four, Tottenham played against Manchester City. A defeat would hurt Arsenal. City scored, and some Tottenham fans cheered.
+s19|C|warm|In their defence, in nineteen sixty-three they were the first British club to win a big European trophy.
+s20|C|clear|Number two. Manchester City. Twenty-eight percent.
+s20|C|firm|The charge. A shortage of friends.
+s20|C|tell|In twenty twenty-one, City won a big European night, six three. But the stadium was not full, and the manager asked for more people at the next match. A man from the supporters' club answered. He should stick to coaching.
+s20|C|tell|And there is their famous dance, with the back to the pitch. They took it from the fans of a Polish club, Lech Poznan.||And there is their famous dance, with the back to the pitch. They took it from the fans of a Polish club, Leck Poz-nan.
+s20|C|dry|At Manchester City, even the dance is a transfer.[J]
+s20|C|serious|There is also a big case about money. That one is in a real court of football, and it is not finished. So here, we say nothing.
+s20|C|warm|In their defence, they once fell down to the third division. And about twenty-eight thousand people still came, every time.
+s21|C|tense|One club left. Thirty-four percent. Every third person in the country. Number one. Manchester United.
+s21|C|firm|The charge. Blaming the shirt.
+s21|C|story|In nineteen ninety-six, they play at Southampton, in new grey shirts. At half time, it is three nil for Southampton. The manager says, the players cannot see each other. So they go inside, and they come back in blue and white.
+s21|C|dry|They won the second half, one nil. So maybe the shirt really was guilty.[J]
+s21|C|tell|Then, the evidence from the office. This club has had an official noodle partner. And an official tractor partner.
+s21|C|dry|Because you never know, when eleven players need a tractor.[J]
+s21|C|curious|But now look at one more number. Ninety-four percent of the people know this club. Brentford, only sixty-four. And that is the real secret of this list. Nobody hates a club they have never heard of.
+s21|C|warm|So if everybody hates your club, congratulations. It means your club matters.
+s22|C|curious|And now, the jury. Which club is guilty, and which one is innocent? Write your verdict in the comments. And tell us what you want to see next.
+s22|C|warm|Send this to a friend who supports number one. And subscribe to Clubopedia. The court is closed.||Send this to a friend who supports number one. And subscribe to Club-o-pedia. The court is closed.
