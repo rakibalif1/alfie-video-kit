@@ -66,7 +66,7 @@ shot('s7.1:level-.1','york2',[.5,.5,1.05],[.5,.5,1.2],A(S('s7.1:level-.05','IN L
 shot('s7.1:other-.2','manc',[.4,.5,1.05],[.6,.5,1.2],A(HAND('s7.1:three-.1','3 trophies',960,420,260)));
 shot('s7.2-.1','maine',[.5,.5,1.05],[.5,.5,1.2],A(RES('s7.2:third-.3','Manchester City',3,'3rd')));
 shot('s7.2:play-.1','wembold',[.5,.5,1.05],[.5,.45,1.25],A(t=>{const n=['s7.2:score','s7.2:again'].filter(r=>t>=at(r)-.05).length;if(t>at('s7.2:two-.1'))strip(t,at(n==2?'s7.2:again':n==1?'s7.2:score':'s7.2:two')-.05,`GILLINGHAM 2, CITY ${n}`,960,880,140,{from:1.25})},HAND('s7.2:Ninety-.1',"90'",960,440,300,{end:'s7.2:two+.3'}),t=>goalFx(t,'s7.2:score',{y:430,pre:.7,keep:1.0,gx:-.5,from:1}),t=>goalFx(t,'s7.2:again',{y:430,pre:.7,keep:1.1,gx:.5,gy:.3}),R_('s7.2:City/2-.05','CITY WIN',960,440,300,{rot:-5})));cue('kick','s7.2:score');cue('kick','s7.2:again');cue('cheer','s7.2:again');
-shot('s7.3-.1','mci2',[.5,.5,1.05],[.5,.5,1.2],A(R_('s7.3:champions-.1','CHAMPIONS 2012',960,860,170),HAND('s7.3:added-.1','of course.',1450,640,130)));
+shot('s7.3-.1','safe',[.5,.44,1.0],[.5,.4,1.25],A(R_('s7.3:champions-.1','CHAMPIONS 2012',960,860,170),HAND('s7.3:added-.1','of course.',1540,170,140)));
 // ---------------- 12 Villa
 Fr('s8.0-.45',{h:'UNITED ARE OUT',p:'avl1',d:'The League Cup',n:12,fly:'up',push:'s8.0:knocked-.1'});
 shot('s8.1-.1','avl2',[.5,.5,1.05],[.5,.5,1.2]);
@@ -76,8 +76,8 @@ shot('s8.2:next-.1','avl3',[.4,.5,1.05],[.6,.5,1.25],A(S('s8.2:forty-.1','48,000
 shot('s8.2:eleven-.1','avl4',[.5,.5,1.05],[.5,.45,1.2],A(R_('s8.2:champions-.1','CHAMPIONS OF EUROPE 1982',960,880,120)));
 // ---------------- 11 Leeds
 Fr('s9.0-.45',{h:'MINUS 15',p:'xlee',d:'August 2007',n:11,fly:'drop',push:'s9.1-.1',mk:mUnder('s9.0:minus-.1',160,1440)});cue('pen','s9.0:minus-.1');
-PR('s9.1:Six-.1','lee3',2,A(HAND('s9.1:Champions-.1','2001: Champions League',960,220,120)));
-shot('s9.1:Now-.1','lee2',[.45,.5,1.05],[.55,.5,1.2],A(R_('s9.1:minus-.1','START: -15',960,250,170,{end:'s9.1:they/3-.1'}),t=>{const a=at('s9.1:win'),n=Math.min(7,Math.floor((t-a)/.18)+1);if(t>a)for(let i=0;i<n;i++)badge('W',270+i*230,840,100,cl((t-a-i*.18)/.2))}));for(let i=0;i<7;i++)cue('tick',at('s9.1:win')+i*.18);
+shot('s9.1:Six-.1','xhigh',[.4,.45,1.05],[.6,.45,1.25],A(HAND('s9.1:Champions-.1','2001: Champions League',960,220,120)));
+shot('s9.1:Now-.1','xlee3',[.4,.5,1.05],[.55,.55,1.3],A(R_('s9.1:minus-.1','START: -15',960,250,170,{end:'s9.1:they/3-.1'}),t=>{const a=at('s9.1:win'),n=Math.min(7,Math.floor((t-a)/.18)+1);if(t>a)for(let i=0;i<n;i++)badge('W',270+i*230,840,100,cl((t-a-i*.18)/.2))}));for(let i=0;i<7;i++)cue('tick',at('s9.1:win')+i*.18);
 shot('s9.2-.1','xlee2',[.5,.52,1.55],[.56,.52,2.0],A(RES('s9.2:fifth-.3','Leeds United',3,'5th'),HAND('s9.2:second-.1','should be 2nd',1330,300,130)));
 shot('s9.2:play-.3','wembley',[.5,.5,1.05],[.5,.5,1.2],A(S('s9.2:lost-.1','DONCASTER 1, LEEDS 0',960,860,140)));
 // ---------------- 10 Forest
