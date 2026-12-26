@@ -158,7 +158,7 @@ s23c1=s23c2 .02,.06,.98,.97 .4
 s23c2=s23c1 .02,.06,.98,.97 .4
 '''
 import os
-AV=dict(an_giraffe='.5,.75,1 | .5,.22,1',an_stag='.5,.75,1 | .5,.3,1',an_eleph='.5,.7,1 | .5,.25,1',an_wolf='.5,.7,1 | .5,.3,1',an_horse='.5,.75,1 | .5,.25,1',an_hippo='.5,.25,1 | .5,.75,1')
+AV=dict(an_giraffe='.5,.22,1 | .5,0.30,1.05',an_stag='.5,.3,1 | .5,0.38,1.05',an_eleph='.5,.25,1 | .5,0.33,1.05',an_wolf='.5,.3,1 | .5,0.38,1.05',an_horse='.5,.25,1 | .5,0.33,1.05',an_hippo='.5,.25,1 | .5,.75,1')
 o=[];W='/home/user/size/raw/'
 for l in T.split('\n'):
     if not l.strip(): continue

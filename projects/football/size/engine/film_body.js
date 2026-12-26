@@ -34,7 +34,7 @@ club(6,0,null,'Ipswich');
 L(6,2,[],t=>S(t,'s6.2:strange-.1','A STRANGE PRICE ?',960,880,180));sc('s6.2:strange-.1');
 /* 14 */
 club(7,0,null,'Crystal');
-{const k=tiles(7,1,3.4,0);L(7,1,['And','and/2'],t=>{k(t);S(t,'s7.1:two-.1','2 IN 2 YEARS',960,880,210)});sc('s7.1:two-.1')}
+{const k=tiles(7,1,2.7,0);L(7,1,['And','and/2'],t=>{k(t);S(t,'s7.1:two-.1','2 IN 2 YEARS',960,880,210)});sc('s7.1:two-.1')}
 L(7,2,['But','swan'],t=>{blk(t,'s7.2:five-.1','EAGLE: 5 KILOS',960,880,170,{end:'s7.2:swan-.15'});S(t,'s7.2:ten-.1','SWAN: 10 KILOS',960,880,170)});sc('s7.2:five-.1','s7.2:ten-.1');
 /* 13 */
 club(8,0,'Nineteen','Fulham');
