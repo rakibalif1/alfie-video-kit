@@ -40,3 +40,8 @@ eve2 | Voetbal. PSV tegen Sparta doelpunt | CC0 | Pot, Harry, Nationaal Archief 
 cov2 | Voetbal. DWS-Ajax 5-2. Spelers van DWS gaan op de schouders van supporters | CC0 | Noske, J.D., Nationaal Archief / Anefo | 1954-05-27 | http://hdl.handle.net/10648/a922adf6-d0b4-102d-bcf8-003048976d84
 stand | Voetbal. Blauw-Wit tegen Sneek 2-1. Twee ballenjongens in de sneeuw | CC0 | Noske, J.D., Nationaal Archief / Anefo | 1954-01-03 | http://hdl.handle.net/10648/a91a8c70-d0b4-102d-bcf8-003048976d84
 dist | Benfica tegen Real Madrid 5-3. Drie spelers van Real Madrid. In het middden Alfredo di Stefano | CC0 | Nijs, Jac. de, Nationaal Archief / Anefo | 1962-05-02 | http://hdl.handle.net/10648/aa05a55c-d0b4-102d-bcf8-003048976d84
+xpal | Voetbal. DWS tegen Heerenveen 0-0. Keeper Nijenhuis redt | CC0 | Bilsen, Joop van, Nationaal Archief / Anefo | 1952-04-20 | http://hdl.handle.net/10648/a8f87612-d0b4-102d-bcf8-003048976d84
+xnet | Voetbal. NOAD tegen Amsterdam. Doelpunt buitenspel | CC0 | Rossem, Wim van, Nationaal Archief / Anefo | 1956-09-02 | http://hdl.handle.net/10648/a94e1bd0-d0b4-102d-bcf8-003048976d84
+xtoss | De loting, de aanvoerders | CC0 | Nijs, Jac. de, Nationaal Archief / Anefo | 1962-09-05 | http://hdl.handle.net/10648/aa165a00-d0b4-102d-bcf8-003048976d84
+xwalk | Voorlopig Nederlands elftal tegen Sunderland 1-2. De elftallen gaan het veld af | CC0 | Pot, Harry, Nationaal Archief / Anefo | 1951-04-04 | http://hdl.handle.net/10648/a8e82fb4-d0b4-102d-bcf8-003048976d84
+xone | Voetbal. DOS tegen Ajax 2-2. Keeper Boudewijn | CC0 | Bilsen, Joop van, Nationaal Archief / Anefo | 1952-12-21 | http://hdl.handle.net/10648/a9042a7a-d0b4-102d-bcf8-003048976d84

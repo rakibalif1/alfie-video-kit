@@ -33,7 +33,7 @@ s9|B|tense|Number eleven started the season with less than nothing. Minus fiftee
 s9|B|story|Leeds, two thousand and seven. Six years earlier, they had played in a Champions League semi-final. Now they have money problems, and they start level three at minus fifteen. So what do they do? They win their first seven matches.
 s9|B|tell|They came fifth. Without the punishment, it was second place, and straight up. With it, they had to go to the play-off final. And they lost, one nil.
 s10|B|curious|Number ten has a record that nobody wants.
-s10|B|story|Nottingham Forest. Champions of Europe, twice. And in two thousand and five, the first European champions who ever fell to the third level of their country. One Saturday they went to little Yeovil. And lost, three nil.
+s10|B|story|Nottingham Forest. Champions of Europe, twice. And in two thousand and five, the first European champions who ever fell to the third level of their country. One Saturday they went to little Yeovil. And lost, three nil.||Nottingham Forest. Champions of Europe, twice. And in two thousand and five, the first European champions who ever fell to the third level of their country. One Saturday they went to little Yo-vill. And lost, three nil.
 s10|B|warm|They came seventh. But in twenty twenty-six, Forest were back in a European semi-final.
 s11|B|curious|Number nine did not even finish its worst season. Nobody did.
 s11|B|story|Sunderland, twenty twenty. In spring, football stops. So the final table is made with a calculator. Points per match. Sunderland are eighth, in level three.
