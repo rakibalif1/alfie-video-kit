@@ -12,6 +12,6 @@ for a,b,n in sh:
             m=[k for k in W if "'%s'"%k in q]
             if m:
                 for c in range(int((a-T0-.8)//10),int((b-T0+.8)//10)+1): bad.add(c);need.setdefault(c,set()).update(m)
-if 'new1' in W: bad.add(21);need.setdefault(21,set()).add('new1')
+if 'xnew2' in W: bad.add(21);need.setdefault(21,set()).add('xnew2')
 print(' '.join(map(str,sorted(b for b in bad if b>=0))))
 if len(sys.argv)>1: print(need)

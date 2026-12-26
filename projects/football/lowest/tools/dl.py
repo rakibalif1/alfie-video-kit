@@ -24,5 +24,5 @@ while not os.path.exists(H+'DLSTOP'):
     ra=re.findall(r'(?i)retry-after: *(\d+)',open(H+'dl.h').read()) if os.path.exists(H+'dl.h') else []
     print(time.strftime('%H:%M:%S'),k,r,ra,u[-90:],file=log)
     if r=='200' and open(H+'dl.tmp','rb').read(3)==b'\xff\xd8\xff': os.replace(H+'dl.tmp',H+f'raw/{k}.jpg');time.sleep(9)
-    elif r=='429': no[k]=no.get(k,0)+1;time.sleep(min(620,int(ra[-1])+5 if ra else 60) if int((ra or [60])[-1])>30 else int((ra or [60])[-1])+8)
+    elif r=='429': no[k]=no.get(k,0)+1;time.sleep(min(620,int(ra[-1])+5 if ra else 60) if int((ra or [60])[-1])>30 else int((ra or [60])[-1])+2)
     else: fail[(k,n)]=fail.get((k,n),0)+1;time.sleep(9)
