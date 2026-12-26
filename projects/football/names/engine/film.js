@@ -1,8 +1,9 @@
 use(P.punch);use(P.cpold);
 /* s0 hook */
 {const t0=.02;cue('clank',.1);cue('flap','s0.0:Manchester/2-.1',17);cue('flap','s0.1:became',17);cue('bell','s0.1:became+.7');
-shot(0,P.mcr1902,...V.mcr1902,t=>board(t,{n:'1902',t0:-.6,clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'}));
-shot('s0.1-.1',P.mcath,...V.mcath,t=>board(t,{n:'1902',t0:-.6,clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'}));}
+shot(0,P.mcr1902,...V.mcr1902,t=>{board(t,{n:'1902',t0:-.6,ph:'MANCHESTER ?',clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'});S(t,'s0.0:needs-.1','NEEDS A NEW NAME',960,870,190)});sc('s0.0:needs-.1');
+shot('s0.0:One-.3',P.mpeter,...V.mpeter,t=>board(t,{n:'1902',t0:-.6,ph:'MANCHESTER ?',clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'}));
+shot('s0.1-.1',P.mcath,...V.mcath,t=>board(t,{n:'1902',t0:-.6,ph:'MANCHESTER ?',clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'}));}
 shot('s0.2-.1',P.crowdA,...V.crowdA);
 shot('s0.2:One-.1',P.chelsea2,...V.chelsea2,t=>S(t,'s0.2:London-.1','LONDON FC ?',960,860,190));sc('s0.2:London-.1');
 shot('s0.2:One/2-.1',P.palaceA,...V.palaceA,t=>print(P.punch,960,520,560,{r:'s0.2:comedy-.4',t,rot:-4}));pc('s0.2:comedy-.4');

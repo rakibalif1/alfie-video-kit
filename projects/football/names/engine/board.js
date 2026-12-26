@@ -42,7 +42,7 @@ const NC=17;function board(t,o){const t0=at(o.t0),k=back(cl((t-t0)/.55),1.1),x0=
  const rv=at(o.rev),tq=at(o.ask??o.rev)-3;X.textAlign='left';F('B7',44);X.fillStyle='#cfcad4';X.fillText(t<rv?(o.lab||'FIRST NAME'):(o.lab2||'TODAY'),x+210,y+73);
  // three lamps count down
  if(t<rv)for(let i=0;i<3;i++){const a=rv-3+i,on=t>=a;X.beginPath();X.arc(x+w-60-(2-i)*52,y+57,17,0,7);X.fillStyle=on?YEL:'#35323a';X.fill();if(on){X.save();X.globalAlpha=.4*Math.exp(-(t-a)*3)+.18;X.shadowColor=YEL;X.shadowBlur=40;X.fill();X.restore()}}
- row(t,[[t0+.25,'? ? ?','y'],[o.ca??t0+.3,o.clue,'k'],[rv,o.name,'r']],x+38,y+102,NC,cw,ch,{seed:o.seed||+o.n||1});X.restore()}
+ row(t,[[t0+.25,o.ph||'? ? ?','y'],[o.ca??t0+.3,o.clue,'k'],[rv,o.name,'r']],x+38,y+102,NC,cw,ch,{seed:o.seed||+o.n||1});X.restore()}
 /* enamel station sign: for places and words */
 function sign(t,r,s,x,y,z,{bg=RED,c='#fff',end,rot=0,f='B8',px=.55,from='up'}={}){const a=at(r),k=back(cl((t-a)/.32),1.5);if(t<a||end!=null&&t>at(end))return;const w=TW(s,f,z)+z*px*2,h=z*1.42;X.save();X.translate(x,y+(from=='up'?(1-k)*60:0));X.rotate(rot*Math.PI/180);X.globalAlpha=cl((t-a)/.12);X.scale(mix(.7,1,k),mix(.7,1,k));X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=30;X.shadowOffsetY=10;X.fillStyle=bg;rr(-w/2,-h/2,w,h,z*.16);X.fill();X.shadowColor='transparent';X.strokeStyle=c;X.lineWidth=Math.max(3,z*.045);rr(-w/2+z*.11,-h/2+z*.11,w-z*.22,h-z*.22,z*.1);X.stroke();
  const g=X.createLinearGradient(0,-h/2,0,h/2);g.addColorStop(0,'rgba(255,255,255,.22)');g.addColorStop(.35,'rgba(255,255,255,.03)');g.addColorStop(1,'rgba(0,0,0,.16)');X.fillStyle=g;rr(-w/2,-h/2,w,h,z*.16);X.fill();X.fillStyle=c;F(f,z);X.textAlign='center';X.fillText(s,0,z*.35);X.restore()}
