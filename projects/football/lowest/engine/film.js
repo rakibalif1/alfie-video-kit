@@ -17,7 +17,7 @@ floors('s0.3',1,1,{});floors('s0.3:level/2-.25',1,4,{at2:'s0.3:level/2+.25'});
 scene('s0.3:fall-.1',(t,u)=>{SC.find(q=>q[2]=='s0.3:level/2-.25')[1](t,9);X.fillStyle='rgba(10,8,7,.72)';X.fillRect(0,0,W,H);ball(960+u*60,-80+u*u*620+u*200,90,u*7);redS(t,'s0.3:out-.15','OUT',960,520,420,{rot:-6})},'floors');cue('whoosh','s0.3:fall');cue('stamp','s0.3:out-.15');
 // ---------------- 20 Arsenal
 CLUBAT.push([at('s1.0')-.45,20]);shot('s1.0-.45','xone',[.55,.2,1.35],[.42,.85,1.1],A(S('s1.0:less-.1','THE SMALLEST FALL',1240,900,110)));cue('whoosh','s1.0-.4');
-Fr('s1.0:But-.35',{h:'LOST 8-0',p:'ars1',d:'12 December 1896',push:'s1.1-.1',mk:(t,P)=>{const a=P.m(1075,P.e.y-110);pen(t,'s1.0:eight-.1',ring(a[0],a[1],300,130),{w:16})}});cue('pen','s1.0:eight-.1');
+Fr('s1.0:But-.35',{h:'LOST 8-0',p:'ars1',d:'12 December 1896',push:'s1.1-.1',on:(t,z)=>z>.9&&strip(t,'s1.1:eighteen-.1','STARTED BY GUN FACTORY WORKERS',960,950,84),mk:(t,P)=>{const a=P.m(1075,P.e.y-110);pen(t,'s1.0:eight-.1',ring(a[0],a[1],300,130),{w:16})}});cue('pen','s1.0:eight-.1');
 shot('s1.1:they-.1','lough',[.5,.5,1.05],[.5,.45,1.2],A(S('s1.1:Loughborough-.1','LOUGHBOROUGH 8, ARSENAL 0',960,900,110)));
 shot('s1.1:now-.1','ars2',[.4,.5,1.1],[.6,.5,1.25],A(HAND('s1.1:same-.1','the same day',960,300,170),R_('s1.1:Five-.1','ARSENAL 5-0',960,800,220,{rot:-3})));
 scene('s1.1:two-.25',(t,u)=>{desk();paste('ars1',500,480,800,{rot:-4,r:'s1.1:two-.2',t});paste('ars2',1420,480,800,{rot:4,r:'s1.1:two+.1',t});redS(t,'s1.1:teams-.1','LOST 0-8',500,860,130,{rot:-4});strip(t,'s1.1:teams+.15','WON 5-0',1420,860,130,{rot:3})});cue('stamp','s1.1:two-.2');cue('stamp','s1.1:teams-.1');

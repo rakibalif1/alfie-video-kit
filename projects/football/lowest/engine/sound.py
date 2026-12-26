@@ -57,5 +57,5 @@ for q,t,*_x in Q:
     elif q=='kick':put(fx,kick(),t,.8)
     elif q=='cheer':put(fx,crowd(3.8,.25,2.8),t+.1,.17)
     elif q=='burn':d=2.6;y=F(nz(d),200,2200)*env(int(d*SR),.5,1.2);c=np.zeros(len(y));[c.__setitem__(slice(j,j+200),rg.normal(size=len(c[j:j+200]))*rg.uniform(.3,1)) for j in rg.integers(0,len(c)-300,70)];put(fx,y,t,.06);put(fx,F(c,1500,9000),t,.3)
-rms=lambda y:np.sqrt(np.mean(y[np.abs(y)>.004]**2));V=rms(v);mus*=V*10**(-22/20)/rms(mus);kk=int(.12*SR);e=np.convolve(np.abs(v),np.ones(kk)/kk,'same');mus*=(1-.35*np.clip(e/(V*.6),0,1))[:,None];fx*=V/.12*.5
+rms=lambda y:np.sqrt(np.mean(y[np.abs(y)>.004]**2));V=rms(v);mus*=V*10**(-25/20)/rms(mus);kk=int(.12*SR);e=np.convolve(np.abs(v),np.ones(kk)/kk,'same');mus*=(1-.35*np.clip(e/(V*.6),0,1))[:,None];fx*=V/.12*.5
 mx=np.stack([v,v],1)+mus+fx;mx*=min(1,.9/np.abs(mx).max());mx[-int(.6*SR):]*=np.linspace(1,0,int(.6*SR))[:,None];sf.write('mix.wav',mx,SR);print('dur',round(D,2),'voice',round(20*np.log10(V),1),'music vs voice',round(20*np.log10(rms(mus)/V),1),'fx peak vs voice peak',round(np.abs(fx).max()/np.abs(v).max(),2))
