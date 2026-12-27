@@ -64,7 +64,10 @@ function shot(r,n,a=[.5,.5,1],b=[a[0],a[1],a[2]*1.07],f,o={}){use(n);const i=SC.
 // club(scene number, place, picture, clue, name, word where the clue appears, label, crops)
 function club(i,n,pic,clue,name,cw,lab,a=[.5,.5,1],b,o={}){const s='s'+i,rv=at(s+'.1')-.12,t0=at(s+'.0')-.3;CLUBAT.push([t0-.02,0]);cue('clank',t0+.3);cue('flap',t0+.3,8);cue('flap',cw,clue.length+4);for(const d of[3,2,1])cue('lamp',rv-d);cue('flap',rv,17);cue('bell',rv+.75);
  shot(t0,pic,a,b,t=>board(t,{n:String(n),t0,name,rev:rv,lab,lab2:o.lab2,clue,ca:cw,y:o.y}),o)}
-const after=(i,n,d=1.7)=>{const r=at('s'+i+'.1')+d;CLUBAT.push([r,n]);return r};
+// today's player of the club, full screen, with name, between the answer on the board and the story
+const NOW={1:['mo_lee1','DANIEL JAMES'],2:['mo_ips1','LEIF DAVIS'],3:['mo_new1','DAN BURN'],4:['mo_mci1',"NICO O'REILLY"],5:['mo_ful1','ANTONEE ROBINSON'],6:['mo_liv1','VIRGIL VAN DIJK'],7:['mo_bre1','IGOR THIAGO'],8:['mo_sun1','GRANIT XHAKA'],9:['mo_bou1','JUSTIN KLUIVERT'],10:['mo_mun1','MATHEUS CUNHA'],11:['mo_eve1','JORDAN PICKFORD'],12:['mo_cov1','HAJI WRIGHT'],13:['mo_vil1','JOHN McGINN'],14:['mo_bri1','KAORU MITOMA'],15:['mo_hul1','OLI McBURNIE'],16:['mo_che1','LEVI COLWILL'],17:['mo_for1','MORGAN GIBBS-WHITE'],18:['mo_ars1','BUKAYO SAKA'],19:['mo_pal1','DEAN HENDERSON'],20:['mo_tot1','MICKY VAN DE VEN']};
+const who=(t,s,r=-9)=>wht(t,r,s,960,975,120),NL=1.55;
+const after=(i,n,d=1.7)=>{const r=at('s'+i+'.1')+d;CLUBAT.push([r,n]);const q=NOW[i];if(!(q&&q[0]in P))return r;shot(r,P[q[0]],...(V[q[0]]||[]),t=>who(t,q[1],r+.1));return r+NL};
 const S=(t,r,s,x,y,z,o)=>sign(t,r,s,x,y,z,o),sc=(...R)=>R.forEach(r=>cue('sign',r)),pc=(...R)=>R.forEach(r=>cue('print',r)),nc=(...R)=>R.forEach(r=>cue('pen',r));
 // crossed-out name: sign and then a red pen cross on it
 function no(t,r,rx,s,x,y,z,o={}){wht(t,r,s,x,y,z,o);const w=(TW(s,o.f||'B8',z)+z*1.1)/2;cross(t,rx,x,y,w*.86,z*.55,Math.max(16,z*.17),o.end!=null?{end:o.end}:{})}
