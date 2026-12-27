@@ -2,7 +2,7 @@
 use('s00a1');scene(-1,(t,u)=>{photo('s00a1',[.5,.45,1.02+t*.012]);X.globalAlpha=.55;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;S(t,-.5,'AUGUST 1992',960,890,210,{end:'s0.0:The-.2'});S(t,'s0.0:first-.1','FIRST DAY AT SCHOOL',960,890,180)},'photo');sc('s0.0:first-.1');
 {const kk=['s00a2','s00a3'];shot('s0.0:school/2-.15',kk[0],...(V[kk[0]]||[]),t=>{S(t,'s0.0:Premier-.1','THE PREMIER LEAGUE',960,890,180)});shot('s0.0:twentytwo-.15',kk[1],...(V[kk[1]]||[]),t=>S(t,'s0.0:twentytwo-.1','22 CLUBS',960,890,220));sc('s0.0:Premier-.1','s0.0:twentytwo-.1')}
 L(0,1,['One','One/2','And'],t=>{stamp(t,'s0.1:nine-.1','9 ABSENT',960,800,190,{end:'s0.1:One-.15'});S(t,'s0.1:four-.1','4 FLOORS DOWN',960,890,190,{end:'s0.1:One/2-.15'});S(t,'s0.1:seven-.1','SENT HOME: 7 TIMES',960,890,180,{end:'s0.1:And-.15'});wh(t,'s0.1:lost-.1','NAME: LOST',960,890,200)});cue('stamp','s0.1:nine-.1');sc('s0.1:four-.1','s0.1:seven-.1','s0.1:lost-.1');
-{const a=at('s0.2:Thirtyfive-.1');cue('reg',a+.2,35);L(0,2,['Thirtyfive'],t=>{const u=t-a;if(u<0)return;shade(300,.9);boxes('1'.repeat(35),84,640,43,7.2,cl(u/1.6),0);S(t,'s0.2:How-.1','HOW MANY WAS YOUR CLUB HERE ?',960,860,140)});sc('s0.2:How-.1')}
+{const a=at('s0.2:Thirtyfive-.1');cue('reg',a+.2,35);L(0,2,['Thirtyfive'],t=>{const u=t-a;if(u<0)return;shade(300,.9);boxes('1'.repeat(35),84,640,43,7.2,cl(u/1.6),0);S(t,'s0.2:How-.1','HOW MANY FOR YOUR CLUB ?',960,860,140)});sc('s0.2:How-.1')}
 L(0,3,['After','And'],t=>{S(t,'s0.3:last-.1','LAST: 22 OF 22',960,890,210,{end:'s0.3:And-.15'});S(t,'s0.3:one/2-.1','= NUMBER 1 ON THIS LIST',960,890,170)});sc('s0.3:last-.1','s0.3:one/2-.1');
 L(0,4,['Yes'],jk(0,4,['Sofa: feet down,','please'],{x:1400,y:800}));
 /* 22 Oldham */
@@ -84,7 +84,7 @@ club(19,['Everton'],{pts:1});
 L(19,1,['After','Then','And/2','Everton/2'],t=>{S(t,'s19.1:nineteen-.1','MAY 1994',960,890,200,{end:'s19.1:After-.15'});S(t,'s19.1:two-.1','0 : 2',560,890,240,{end:'s19.1:Then-.15'});S(t,'s19.1:Then-.1','1 : 2',560,890,240,{end:'s19.1:Two/3-.1'});S(t,'s19.1:Two/3-.1','2 : 2',560,890,240,{end:'s19.1:And/2-.15'});S(t,'s19.1:Three-.1','3 : 2',960,890,260,{end:'s19.1:Everton/2-.15'});stamp(t,'s19.1:stay-.1','STILL HERE',960,800,200,{c:OKG})});sc('s19.1:nineteen-.1','s19.1:two-.1','s19.1:Then-.1','s19.1:Two/3-.1','s19.1:Three-.1');cue('stamp','s19.1:stay-.1');
 L(19,2,['The'],jk(19,2,['Finished: 08:59'],{z:104}));
 /* 5 Tottenham */
-club(20,[],{});
+club(20,[],{fill:.7});
 L(20,1,['One','That','I'],t=>{S(t,'s20.1:how-.1','HOW MANY POINTS ?',960,890,190,{end:'s20.1:One-.15'});S(t,'s20.1:One-.1','1,992 POINTS',960,890,230,{end:'s20.1:That-.15'});S(t,'s20.1:That-.1','1992',960,890,300)});sc('s20.1:how-.1','s20.1:One-.1','s20.1:That-.1');
 L(20,2,['They/2','before'],t=>{stamp(t,'s20.2:minus-.1','- 12 POINTS',960,800,210,{end:'s20.2:They/2-.15'});stamp(t,'s20.2:all-.1','+ 12 POINTS',960,800,210,{c:OKG})});cue('stamp','s20.2:minus-.1');cue('stamp','s20.2:all-.1');
 L(20,3,['And'],jk(20,3,['Date: 1992. Good.'],{z:96}));

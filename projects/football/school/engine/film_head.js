@@ -30,4 +30,4 @@ function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0'
 const ln=(s,i)=>LN.filter(q=>q.scene==s)[i],late=(s,i,d=.75)=>ln(s,i).end-d;
 const jk=(i,j,Lz,o={},d)=>{const r=late('s'+i,j,d);cue('note',r);return t=>note(t,r,Lz,o)};
 /* club(scene): chalkboard with the number, then the first photo with the register over it for the whole first line */
-function club(i,W2=[],o={}){const q='s'+i+'.0',t0=at(q)-.72,e=ln('s'+i,0).end+.1;WALLS.push([t0,PLACE(i)]);CLUBAT.push([at(q)+.2,PLACE(i)]);cue('wall',t0);const a=at(q)+.2;cue('reg',a+.35,YRS(i));cue('circle',a+1.95);L(i,0,W2,t=>{reg(t,a,i,{end:o.end?at(o.end):undefined,pts:o.pts});o.f&&o.f(t)})}
+function club(i,W2=[],o={}){const q='s'+i+'.0',t0=at(q)-.72,e=ln('s'+i,0).end+.1;WALLS.push([t0,PLACE(i)]);CLUBAT.push([at(q)+.2,PLACE(i)]);cue('wall',t0);const a=at(q)+.2;cue('reg',a+.35,YRS(i));cue('circle',a+1.95);L(i,0,W2,t=>{reg(t,a,i,{end:o.end?at(o.end):undefined,pts:o.pts,fill:o.fill});o.f&&o.f(t)})}
