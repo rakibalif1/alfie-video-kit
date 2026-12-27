@@ -31,7 +31,7 @@ ME=dict(a=[76,_,_,74,72,_,_,_,_,_,77,_,76,_,74,_,_,_,71,_,74,_,77,_,76,_,_,_,72,
  d=[76,_,_,_,_,_,72,_,77,_,_,_,_,_,_,_,74,_,_,_,77,_,_,_,76,_,_,_,74,_,_,_],e=[79,_,76,_,72,_,_,_,76,_,_,_,72,_,_,_,69,_,72,_,76,_,_,_,74,_,77,_,_,_,71,_])
 KY='eabcadbceabcadbcabdcde';TR=[0,0,2,-2,3,0,-3,2,0,-2,3,0,2,-3,0,2,-2,0,3,-3,-2,0]
 PL=[(f's{i}',KY[i],96 if KY[i]!='d' else 84,TR[i]) for i in range(22)]
-QUIET=[(at(f's{i}.0'),at(f's{i}.1')+.5) for i in range(1,21)]+[(at('s19.3'),end('s19',3)+.6),(at('s20.1:he'),end('s20',1)+.2),(at('s15.2:There'),at('s15.2:There')+1.6)]
+QUIET=[(at(f's{i}.0'),at(f's{i}.1')+.5) for i in range(1,21)]+[(at('s19.4'),end('s19',4)+.6),(at('s20.1:he'),end('s20',1)+.2),(at('s15.2:There'),at('s15.2:There')+1.6)]
 for i,(s,k,bpm,tr) in enumerate(PL):
     a=.1 if i==0 else S0(s)-.45;b=(S0(PL[i+1][0])-.75) if i+1<len(PL) else D-3.0;B=60/bpm/2;n=0;slow=k in 'de'
     while a+n*B<b:
@@ -62,7 +62,7 @@ for q,t,*_x in Q:
     elif q=='print':put(fx,F(nz(.3),700,6500)*env(int(.3*SR),.1,.15),t-.05,.13,p)
     elif q=='pen':put(fx,F(nz(.38),1800,6500)*env(int(.38*SR),.04,.1)*(.6+.4*np.sin(tt(.38)*70)),t,.10,.2)
     elif q=='train':d=4.2;y=F(nz(d),90,700)*env(int(d*SR),1.2,1.6);put(fx,y,t,.13);[put(fx,F(nz(.08),200,1800)*np.exp(-tt(.08)*50),t+.6+j*.62+k,.20) for j in range(5) for k in(0,.13)]
-J=[13,34,38,46,50,57,66,70,80,86] # joke lines, numbered as in script.txt
+J=[13,35,39,48,52,59,68,72,83,89] # joke lines, numbered as in script.txt
 lf=np.zeros(N)
 for k,n in enumerate(J):
     q=T['lines'][n-2];y,sr=sf.read(f'/home/user/alfie-video-kit/projects/studio_kit/sound/laugh_{k%4+1}.wav');y=resample_poly(y if y.ndim==1 else y.mean(1),SR,sr);a=int((q['end']+.05)*SR);nx=T['lines'][n-1]['start']

@@ -17,11 +17,11 @@ HOW WE MADE THE RANKING
 There is no official list of strange names, so this order is our opinion. A plain place name is at the bottom. The more surprises there are in a name, the higher it goes. The stories are facts: we looked for two sources for each one.
 
 NOT CERTAIN, SO WE SAY IT CAREFULLY
-Very old place names are read by experts from old spellings: the wild boar farm (Everton) and Beorhthelm's farm (Brighton) are the usual readings. Nobody can prove who first said "Manchester United". Nobody we found explains why Leeds chose "United". People still argue about how Everton in Chile got its name.
+Very old place names are read by experts from old spellings: the wild boar farm (Everton) and Beorhthelm's farm (Brighton) are the usual readings. Nobody can prove who first said "Manchester United". Nobody we found explains why Leeds chose "United". People still argue about how Everton in Chile got its name. Three birthdays are debated too: Manchester City (1880, or a new club in 1894), Manchester United (1878, or 1880 for the first known match) and Crystal Palace (1861 or 1905). Thank you to the viewers who wrote to us about this.
 
 SOURCES
 Place names: https://epns.nottingham.ac.uk and https://www.etymonline.com
-Club histories: https://www.arsenal.com , https://www.chelseafc.com , https://www.brentfordfc.com , https://www.fulhamfc.com , https://www.liverpoolfc.com , https://www.mancity.com , https://www.newcastleunited.com , https://www.tottenhamhotspur.com , https://safc.com
+Club histories: https://www.arsenal.com , https://www.chelseafc.com , https://www.brentfordfc.com , https://www.fulhamfc.com , https://www.liverpoolfc.com , https://www.mancity.com , https://gjfootballarchive.com , https://www.newcastleunited.com , https://www.tottenhamhotspur.com , https://safc.com
 Hull Tigers: https://www.thefa.com and https://www.espn.com
 Coventry Talbot: https://museumofjerseys.com
 Aston Villa, the house and the chapel: https://www.birmingham.gov.uk

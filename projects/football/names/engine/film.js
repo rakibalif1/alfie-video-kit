@@ -1,4 +1,4 @@
-use(P.punch);use(P.cpold);
+use(P.punch);use(P.cpold);use(P.plate80);
 /* s0 hook */
 {const t0=.02;cue('clank',.1);cue('flap','s0.0:Manchester/2-.1',17);cue('flap','s0.1:became',17);cue('bell','s0.1:became+.7');
 shot(0,P.mcr1902,...V.mcr1902,t=>{board(t,{n:'1902',t0:-.6,ph:'MANCHESTER ?',clue:'MANCHESTER CELTIC',ca:'s0.0:Manchester/2-.15',name:'MANCHESTER UNITED',rev:'s0.1:became-.1',ask:99,lab:'NEW NAME ?',lab2:'NEW NAME'});S(t,'s0.0:needs-.1','NEEDS A NEW NAME',960,870,190)});sc('s0.0:needs-.1');
@@ -36,6 +36,7 @@ club(4,17,P.gorton1,"ST MARK'S",'MANCHESTER CITY','s4.0:Saint-.1','FIRST NAME',.
 shot(after(4,17),P.gorton2,...V.gorton2,t=>{blk(t,'s4.1:Mark-.3',"ST MARK'S",960,230,130);blk(t,'s4.1:Gorton-.1','GORTON',960,440,140);blk(t,'s4.1:Ardwick-.1','ARDWICK',960,660,150);hand(t,'s4.1:Small','small places',960,930,120)});sc('s4.1:Mark-.3','s4.1:Gorton-.1','s4.1:Ardwick-.1');
 shot('s4.2-.1',P.mcity1,...V.mcity1);
 shot('s4.2:took-.4',P.mcity2,...V.mcity2,t=>S(t,'s4.2:whole-.2','THE WHOLE CITY',960,860,190));sc('s4.2:whole-.2');
+shot('s4.3-.1',P.nich,...V.nich,t=>{blk(t,'s4.3:brand-.2','A NEW CLUB ?',470,900,130);wht(t,'s4.3:name-.4','A NEW NAME ?',1450,900,130)});sc('s4.3:brand-.2','s4.3:name-.4');
 /* 16 Fulham */
 club(5,16,P.church,"ST ANDREW'S",'FULHAM','s5.0:Saint-.1','FIRST NAME',...V.church);
 shot(after(5,16,1.5),P.ful1,...V.ful1);
@@ -77,7 +78,10 @@ shot(after(10,11),P.nh1,...V.nh1);
 shot('s10.1:nineteen-.2',P.nh2,...V.nh2,t=>blk(t,'s10.1:nineteen-.1','1902',400,94,110,{end:99999}));
 shot('s10.2-.1',P.central,...V.central,t=>{no(t,'s10.2:Central-.2','s10.2:Central+.35','CENTRAL',960,250,170);no(t,'s10.2:Celtic-.2','s10.2:Celtic+.35','CELTIC',960,540,170);S(t,'s10.2:United-.1','UNITED',960,850,200)});sc('s10.2:Central-.2','s10.2:Celtic-.2','s10.2:United-.1');nc('s10.2:Central+.35','s10.2:Celtic+.35');
 shot('s10.2:A-.1',P.rocca,...V.rocca,t=>hand(t,'s10.2:his-.1','my idea!',960,260,170));nc('s10.2:his-.1');
-CLUBAT.push([at('s10.3-.1'),0]);shot('s10.3-.1',P.crowdB,...V.crowdB,t=>{S(t,'s10.3:ten-.1','10 CLUBS',960,330,210);wht(t,'s10.3:points-.2','YOUR POINTS ?',960,680,190)});sc('s10.3:ten-.1','s10.3:points-.2');
+shot('s10.3-.1',P.engine80,...V.engine80,t=>{wht(t,'s10.3:club-.1','THE CLUB SAYS',960,240,120);S(t,'s10.3:seventy-.5','1878',960,480,230)});sc('s10.3:club-.1','s10.3:seventy-.5');
+shot('s10.3:But-.1',P.oldgame,...V.oldgame,t=>{blk(t,'s10.3:first-.1','FIRST KNOWN MATCH',960,120,110);S(t,'s10.3:November-.1','NOVEMBER 1880',1530,970,104)});sc('s10.3:first-.1','s10.3:November-.1');
+shot('s10.3:One-.1',P.map81,...V.map81,t=>{print(P.plate80,960,440,1000,{r:'s10.3:One',t,rot:-3,asp:.6});wht(t,'s10.3:Saint-.2',"ST MARK'S: ONE WEEK EARLIER",960,910,120)},{dim:.35});pc('s10.3:One');sc('s10.3:Saint-.2');
+CLUBAT.push([at('s10.4-.1'),0]);shot('s10.4-.1',P.crowdB,...V.crowdB,t=>{S(t,'s10.4:ten-.1','10 CLUBS',960,330,210);wht(t,'s10.4:points-.2','YOUR POINTS ?',960,680,190)});sc('s10.4:ten-.1','s10.4:points-.2');
 /* 10 Everton */
 club(11,10,P.boar,'WILD BOAR FARM','EVERTON','s11.0:Wild-.1','WHAT IT MEANS',...V.boar);
 shot(after(11,10,1.0),P.eve1,...V.eve1,t=>no(t,'s11.1:not-.1','s11.1:Everton/2+.3','IN EVERTON',960,860,170));sc('s11.1:not-.1');nc('s11.1:Everton/2+.3');
@@ -148,9 +152,10 @@ shot(after(19,2),P.palace1,...V.palace1);
 shot('s19.1:comedy-.3',P.palace2,...V.palace2,t=>{print(P.punch,520,560,600,{r:'s19.1:comedy-.2',t,rot:-4});hand(t,'s19.1:palace-.1','“a palace of crystal”',1310,560,110)},{dim:.2});pc('s19.1:comedy-.2');nc('s19.1:palace-.1');
 shot('s19.2-.1',P.palace3,...V.palace3);
 shot('s19.2:And/2-.1',P.palace4,...V.palace4);
-shot('s19.3-.1',P.fire,...V.fire,t=>{print(P.cpold,960,560,900,{r:'s19.3-.1',t,rot:-2,v:[.5,.45,1],asp:.66});blk(t,'s19.3:nineteen-.1','1936',400,94,110)});
-shot('s19.4-.1',P.ruins,...V.ruins,t=>{[['s19.4:nickname-.1','A NICKNAME'],['s19.4:building-.1','OF A BUILDING'],['s19.4:not-.3','THAT IS NOT THERE'],['s19.4:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],1330,200+j*225,140))},{dim:.25});
-shot('s19.4:not-.4',P.sphinx,...V.sphinx,t=>{[['s19.4:nickname-.1','A NICKNAME'],['s19.4:building-.1','OF A BUILDING'],['s19.4:not-.3','THAT IS NOT THERE'],['s19.4:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],1330,200+j*225,140))},{dim:.1});sc('s19.4:nickname-.1','s19.4:building-.1','s19.4:not-.3','s19.4:place-.1');
+shot('s19.3-.1',P.handel,...V.handel,t=>{wht(t,'s19.3:eighteen-.1','THE CLUB: 1861',480,900,118);blk(t,'s19.3:historians-.1','HISTORIANS: 1905 ?',1400,900,118)});sc('s19.3:eighteen-.1','s19.3:historians-.1');
+shot('s19.4-.1',P.fire,...V.fire,t=>{print(P.cpold,960,560,900,{r:'s19.4-.1',t,rot:-2,v:[.5,.45,1],asp:.66});blk(t,'s19.4:nineteen-.1','1936',400,94,110)});
+shot('s19.5-.1',P.ruins,...V.ruins,t=>{[['s19.5:nickname-.1','A NICKNAME'],['s19.5:building-.1','OF A BUILDING'],['s19.5:not-.3','THAT IS NOT THERE'],['s19.5:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],1330,200+j*225,140))},{dim:.25});
+shot('s19.5:not-.4',P.sphinx,...V.sphinx,t=>{[['s19.5:nickname-.1','A NICKNAME'],['s19.5:building-.1','OF A BUILDING'],['s19.5:not-.3','THAT IS NOT THERE'],['s19.5:place-.1','IN ANOTHER PLACE']].forEach((q,j)=>(j==3?sign:wht)(t,q[0],q[1],1330,200+j*225,140))},{dim:.1});sc('s19.5:nickname-.1','s19.5:building-.1','s19.5:not-.3','s19.5:place-.1');
 /* 1 Tottenham */
 club(20,1,P.knight,'HENRY PERCY','TOTTENHAM HOTSPUR','s20.0:Henry-.1','A MAN',...V.knight,{y:790});
 shot(after(20,1),P.percy,...V.percy,t=>S(t,'s20.1:Hotspur/2-.1','HARRY HOTSPUR',960,880,170));sc('s20.1:Hotspur/2-.1');

@@ -18,6 +18,7 @@ s3|C|story|In eighteen ninety-two, the club needed a fresh name. Newcastle City 
 s4|C|curious|Number seventeen. It began as a church team, on the smoky side of a big city. Saint Mark's.[P3]
 s4|C|clear|Manchester City. And this club loved to change its name. Saint Mark's became Gorton. Gorton became Ardwick. Small places, one next to the other.
 s4|C|proud|Then, in eighteen ninety-four, they stopped thinking small, and took the whole city.
+s4|C|curious|Some people say this was really a brand new club, and not just a new name. What do you think?
 s5|C|curious|Number sixteen. And here comes another saint. Saint Andrew's.[P3]
 s5|C|clear|Fulham. They took the name of their part of London. Easy. But twice, somebody wanted to mix them with a neighbour.
 s5|C|tell|In nineteen ten, one man had power at two clubs, and he wanted to make them one. Fulham Arsenal.
@@ -39,6 +40,7 @@ s9|C|dry|And it worked. They went straight to the top of the list, and they did 
 s10|C|warm|Number eleven. A present for everybody who was awake at the start. Newton Heath.[P3]
 s10|C|clear|Manchester United. Newton Heath was a team of railway workers. In nineteen oh two the club was out of money, and new owners wanted a new name.||Manchester United. Newton Heath was a team of railway workers. In nineteen-oh-two the club was out of money, and new owners wanted a new name.
 s10|C|tell|Not Manchester Central. Not Manchester Celtic. United. A man called Louis Rocca always said that it was his idea. Nobody can prove it.||Not Manchester Central. Not Manchester Celtic. United. A man called Louis Rocker always said that it was his idea. Nobody can prove it.
+s10|C|tell|Their birthday is a puzzle too. The club says eighteen seventy-eight. But the first match we know about came in November eighteen eighty. One week after the first known match of Saint Mark's.
 s10|C|curious|That was ten clubs. How many points do you have? Remember the number. Because now it gets strange.
 s11|C|curious|Number ten. This is probably what the old word means. Wild boar farm.[P3]
 s11|C|clear|Everton. And they do not play in Everton. For more than a hundred and thirty years, their home was in Walton. Now it is down by the river, in Vauxhall.||Everton. And they do not play in Everton. For more than a hundred and thirty years, their home was in Walton. Now it is down by the river, in Vox-hall.
@@ -76,6 +78,7 @@ s18|C|quiet|But the old name is still there, on the wall of the platform. Gilles
 s19|C|curious|Number two. Their old nickname was the Glaziers. People who put glass in windows.[P3]
 s19|C|clear|Crystal Palace. In eighteen fifty, London planned a gigantic hall of iron and glass. A comedy magazine called Punch made fun of it. One of its writers joked about a palace of crystal. And the name stayed.
 s19|C|story|The building moved to the south of London, and became so famous that the whole area took its name. And then a football club did too.
+s19|C|tell|The club says its own story begins in eighteen sixty-one. Some historians say nineteen oh five.||The club says its own story begins in eighteen sixty-one. Some historians say nineteen-oh-five.
 s19|C|serious|In nineteen thirty-six, the palace burned down.
 s19|C|dry|So this club is named after a nickname, of a building, that is not there, in a place where they do not play.
 s20|C|tense|What can be stranger than that? Number one. The clue is a man. Henry Percy.[P3]

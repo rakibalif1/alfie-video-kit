@@ -192,3 +192,10 @@ Links: [Wiki club](https://en.wikipedia.org/wiki/Sunderland_A.F.C.) · [SAFC](ht
 - CLUE: HENRY PERCY
 - Myth: "Spurs" nickname came only after 1884 (press used it in 1883, 1 source).
 Links: [Club](https://www.tottenhamhotspur.com/news-archive-1/shield-and-badge) · [Wiki history](https://en.wikipedia.org/wiki/History_of_Tottenham_Hotspur_F.C.) · [TBR](https://tbrfootball.com/the-reason-why-tottenham-decided-to-change-their-name-to-tottenham-hotspur-in-1884/)
+
+## Added Dec 27 after viewers' comments (three lines)
+- City 1894: some say a new club, not a new name (viewer's comment; Ardwick and City side by side NOT checked by us). Dr Gary James' site also counts the years from St Mark's (gjfootballarchive.com). Said as a question.
+- United: club says 1878; earliest known game 20 Nov 1880 (gjfootballarchive.com, Wikipedia); St Mark's first known game 13 Nov 1880.
+- Palace: club says 1861; historians 1905 (see clubage/facts.md).
+- The viewer's story of a fan's book and a rugby club from 1878: NOT checked, not in the film.
+- Adding lines to a finished film: tools/patch1.py (voice, words) + tools/splice.py (film only the new parts, move the rest in time).
