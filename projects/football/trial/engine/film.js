@@ -63,7 +63,7 @@ L(14,3);L(14,4,['because','sent','In/2','prize'],t=>{t<at('s14.4:In')-.1&&ex(t,'
 /* 7 */
 club(15,7,'LIVERPOOL',20,'s15a1','s15b1',['TRYING TO OWN','A CITY.'],'','Twenty');
 L(15,2,['office','People'],t=>{ex(t,'s15.2','A');no(t,'s15.2:word-.1','s15.2:no-.1','LIVERPOOL ™',960,880,200)});sc('s15.2:word-.1');nc('s15.2:no-.1');
-L(15,3,['Robbie','white','They'],t=>{ex(t,'s15.3','B');blk(t,'s15.3:cup-.1','CUP FINAL 1996',960,880,190,{end:'s15.3:Robbie-.15'});wht(t,'s15.3:Robbie-.05','ROBBIE FOWLER',960,900,170,{end:'s15.3:cream-.15'});wht(t,'s15.3:cream-.1','CREAM WHITE SUITS',960,880,180,{end:'s15.3:They-.15'});S(t,'s15.3:They','0 - 1',960,880,260)});sc('s15.3:cup-.1','s15.3:cream-.1','s15.3:They');
+L(15,3,['Robbie','white'],t=>{ex(t,'s15.3','B');blk(t,'s15.3:cup-.1','CUP FINAL 1996',960,880,190,{end:'s15.3:Robbie-.15'});wht(t,'s15.3:Robbie-.05','ROBBIE FOWLER',960,900,170,{end:'s15.3:cream-.15'});wht(t,'s15.3:cream-.1','CREAM WHITE SUITS',960,880,180,{end:'s15.3:They-.15'});S(t,'s15.3:They','0 - 1',960,880,260)});sc('s15.3:cup-.1','s15.3:cream-.1','s15.3:They');
 L(15,4);L(15,5,['most','all'],t=>{df(t,'s15.5');S(t,'s15.5:most-.1','MOST LIKED: 35%',960,880,200)});sc('s15.5:most-.1');
 /* 6 */
 club(16,6,'ASTON VILLA',22,'s16a1','s16b1',['FORGETTING THINGS.'],'','Twenty');

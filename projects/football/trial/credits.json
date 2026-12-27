@@ -71,11 +71,11 @@
 "Thomas Rowlandson",
 "https://www.metmuseum.org/art/collection/search/787698"
 ],
-"s01c1": [
-"Auction of Relics at Avignon, from \"Journal of Sentimental Travels in the Southern Provinces of France, Shortly Before the Revolution\"",
-"CC0",
-"Thomas Rowlandson",
-"https://www.metmuseum.org/art/collection/search/789131"
+"trcai1": [
+"Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped)",
+"CC BY-SA 4.0",
+"Bryan Berlin",
+"https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_(cropped).jpg"
 ],
 "s01c2": [
 "Christie's Auction Room, Pall Mall",
@@ -143,17 +143,17 @@
 "Wellcome Collection",
 "https://wellcomecollection.org/works/f7vtzz3p"
 ],
-"s02e1": [
-"FC Rapid București pe teren înaintea începerii meciului",
-"CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_9492dc19_06f4_419f_b215_0b341a4aaf43"
-],
-"s02e2": [
-"Gentlemen.... here goes a 43rd toast.... to the Temperance Society",
+"trn_bre1": [
+"Brentford Players Celebrating 05092026 (1)",
 "CC0",
-"Honoré Daumier (French, 1808–1879)",
-"https://clevelandart.org/art/1925.14"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Brentford_Players_Celebrating_05092026_(1).jpg"
+],
+"trn_bre2": [
+"Brentford Supporters 05092026 (1)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Brentford_Supporters_05092026_(1).jpg"
 ],
 "s03a2": [
 "The Waterfront, Kingston upon Hull",
@@ -167,11 +167,11 @@
 "isorepublic.com",
 "https://isorepublic.com/wp-content/uploads/2022/09/iso-republic-barn-door.jpg"
 ],
-"s03c1": [
-"Voetbal. DWS tegen EDO 1-3. Spelmoment",
+"trn_hul1": [
+"Hull City Players 17102026 (1)",
 "CC0",
-"Sagers, Harry, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8ae837c-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Hull_City_Players_17102026_(1).jpg"
 ],
 "s03c2x": [
 "The True Method of Sitting a Horse, Mathematically Delineated",
@@ -179,11 +179,11 @@
 "Thomas Rowlandson",
 "https://www.metmuseum.org/art/collection/search/786771"
 ],
-"s03c3": [
-"Voetbal. DWS/A tegen PSV 2-2. Spelmoment",
+"trn_hul3": [
+"Fulham v Hull City Corner 17102026 (4)",
 "CC0",
-"Rossem, Wim van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9896d52-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_v_Hull_City_Corner_17102026_(4).jpg"
 ],
 "s03d1": [
 "Zakkenroller steelt van een man die voor de etalage van een prenthandel staat",
@@ -197,11 +197,11 @@
 "negativespace.co",
 "https://negativespace.co/wp-content/uploads/2017/05/negative-space-retro-television-set-sven-scheuermeier-thumb-1.jpg"
 ],
-"s03e3": [
-"Voetbal. Hull. Brits amateurelftal tegen Nederlands elftal 2-2. Spelmoment",
+"trn_hul2": [
+"Hull City Players 17102026 (3)",
 "CC0",
-"Sport & General, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a902bf1e-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Hull_City_Players_17102026_(3).jpg"
 ],
 "s04a1": [
 "Strand en pier bij Bournemouth",
@@ -215,23 +215,23 @@
 "Rijksmuseum",
 "https://www.europeana.eu/item/90402/RP_P_1950_460"
 ],
-"s04c1": [
-"Combinata C.F.R.-Unirea Tricolor-Juventus alături de Olympique, înaintea începerii meciului de la Marseille",
+"trn_bou4": [
+"Bournemouth v West Ham 2023 line up",
 "CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_fff8d2a3_8630_4355_9c32_6ebb6e3b9ab8"
+"Egghead06",
+"https://commons.wikimedia.org/wiki/File:Bournemouth_v_West_Ham_2023_line_up.jpeg"
 ],
-"s04c3": [
-"Voetbal. DWS tegen Wageningen 2-2. Spelmoment",
-"CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9149f68-d0b4-102d-bcf8-003048976d84"
+"trn_san1": [
+"San Siro 2011",
+"CC BY 2.0",
+"robin bos",
+"https://commons.wikimedia.org/wiki/File:San_Siro_2011.jpg"
 ],
-"s09e1": [
-"Fază dintr-un meci de fotbal pe Stadionul O.N.E.F.",
+"trn_bou5": [
+"Bournemouth v West Ham 2023",
 "CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_fcb8a82f_cae3_467d_9895_83a861d236a5"
+"Egghead06",
+"https://commons.wikimedia.org/wiki/File:Bournemouth_v_West_Ham_2023.jpeg"
 ],
 "s04d1": [
 "A police \"Wanted\" notice for a man sneezing without a handkerchief. Colour lithograph after Keith Monk.",
@@ -239,17 +239,17 @@
 "Wellcome Collection",
 "https://wellcomecollection.org/works/qx4zksed"
 ],
-"s04e1": [
-"Voetbal. Ajax tegen DWS (1-0). Spelmoment",
+"trn_bou1": [
+"AFC Bournemouth Players 27122025 (1)",
 "CC0",
-"Noske, J.D., Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8a77014-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:AFC_Bournemouth_Players_27122025_(1).jpg"
 ],
-"s04e2": [
-"Echipa de fotbal ungară Ferencvaros înaintea începerii meciului pe Stadionul Venus",
-"CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_9f4a45e4_f821_40e5_a5b5_7ad8cb3810e1"
+"trn_cel1": [
+"Celta - Bournemouth, Europa League 2",
+"CC BY-SA 3.0",
+"Estevoaei",
+"https://commons.wikimedia.org/wiki/File:Celta_-_Bournemouth,_Europa_League_2.jpg"
 ],
 "s05a2": [
 "Newcastle on Tyne",
@@ -275,6 +275,12 @@
 "Nijs, Jac. de, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aad1da64-d0b4-102d-bcf8-003048976d84"
 ],
+"trkee1": [
+"Kevin Keegan 2",
+"CC BY 2.0",
+"scartinho",
+"https://commons.wikimedia.org/wiki/File:Kevin_Keegan_2.jpg"
+],
 "s05d1": [
 "Caricature of a Standing Man",
 "CC0",
@@ -293,17 +299,17 @@
 "National Archives of Romania",
 "https://www.europeana.eu/item/1656/Plate_5d5749ea_61af_4ae1_84b2_dec2eabcbd0a"
 ],
-"s08e1": [
-"Voetbal. DWS-Ajax 1-1. Spelmoment",
-"CC0",
-"Wisman, Bram, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8a2ccda-d0b4-102d-bcf8-003048976d84"
+"trn_new3": [
+"Newcastle United vs AFC Bournemouth, 5 September 2026 (05)",
+"CC BY-SA 4.0",
+"Ardfern",
+"https://commons.wikimedia.org/wiki/File:Newcastle_United_vs_AFC_Bournemouth,_5_September_2026_(05).jpg"
 ],
-"s05e2": [
-"Voetbal. Nederland tegen Oostenrijk 1-1. Publiek juicht bij gelijkmaker van Lenstra",
-"CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a96ad068-d0b4-102d-bcf8-003048976d84"
+"trn_new4": [
+"Wembley announces the winners of the League Cup (geograph 8003241)",
+"CC BY-SA 2.0",
+"Anthony Foster",
+"https://commons.wikimedia.org/wiki/File:Wembley_announces_the_winners_of_the_League_Cup_(geograph_8003241).jpg"
 ],
 "s06a1": [
 "Wollaton Hall in the County of Nottingham, plate 68 from Britannia Illustrata",
@@ -335,17 +341,17 @@
 "negativespace.co",
 "https://negativespace.co/wp-content/uploads/2017/04/negative-space-shopping-cart-snow-Custom-1.jpg"
 ],
-"s06d1": [
-"Persfoto Olympische Zomerspelen 1928 Amsterdam, 634 het Egyptische voetbalelftal voor de wedstrijd om de bronzen medaille, Algemeen Fotobureau (Ltd.) Amsterdam 1928",
-"Public domain",
-"Algemeen Fotobureau (Ltd) Amsterdam, The Dutch Olympic Committee, Dutch Sports Federation",
-"https://www.europeana.eu/item/2021648/resource_document_collectiegelderland_C4WVFHJSUR52BYN6LVAC27DAL6TYRPJ5XQZHMMCEAPOEFCKX2EWA"
+"trn_for1": [
+"Nottingham Forest Players 22122025 (1)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Nottingham_Forest_Players_22122025_(1).jpg"
 ],
-"s06d2": [
-"Echipa de fotbal Ripensia Timișoara înaintea unui meci pe Stadion Venus",
-"CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_39187f2a_9daa_458e_b2af_ca6cc068ac6a"
+"trn_for3": [
+"Callum Hudson-Odoi, Omari Hutchinson and Nikola Milenković 22122025 (1)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Callum_Hudson-Odoi,_Omari_Hutchinson_and_Nikola_Milenković_22122025_(1).jpg"
 ],
 "s06e2": [
 "Black Monday or the Departure for School",
@@ -371,11 +377,11 @@
 "Thomas Couture (French, 1815–1879)",
 "https://clevelandart.org/art/1980.250"
 ],
-"guitar_hand": [
-"playing-guitar_YIKOABFGJF.jpg",
-"CC0",
-"stocksnap.io",
-"stocksnap.io"
+"trn_eds2": [
+"Ed Sheeran in Philadelphia 04",
+"CC BY-SA 4.0",
+"Patrick Cristiano",
+"https://commons.wikimedia.org/wiki/File:Ed_Sheeran_in_Philadelphia_04.jpg"
 ],
 "s07d1": [
 "Voetbal. Ajax tegen DWS 2-0. Spelmoment",
@@ -383,11 +389,11 @@
 "Rossem, Wim van, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a9214d30-d0b4-102d-bcf8-003048976d84"
 ],
-"s07e1": [
-"Man wijst op een ladder die tot in de hemel reikt",
-"Public domain",
-"Rijksmuseum",
-"https://www.europeana.eu/item/90402/RP_P_1896_A_19368_2516"
+"trn_ips4": [
+"Town v Exeter, Apr 2023 (28)",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Town_v_Exeter,_Apr_2023_(28).jpg"
 ],
 "s07e2": [
 "Voetbal. Elinkwijk tegen PSV 0-2. Spelmoment, kopduel Gademans (Elinkwijk) en Van de Heuvel",
@@ -395,11 +401,11 @@
 "Behrens, Herbert, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a9a41d28-d0b4-102d-bcf8-003048976d84"
 ],
-"s07e3": [
-"Combinata C.F.R.-Unirea Tricolor-Juventus alături de Olympique, înaintea începerii meciului de la Marseille",
-"CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_863768ac_8013_4e03_a522_d162626c940d"
+"trn_ips2": [
+"Enciso 220826",
+"CC BY 4.0",
+"COYB123",
+"https://commons.wikimedia.org/wiki/File:Enciso_220826.jpg"
 ],
 "s08a1": [
 "A Perspective View of the City of Coventry: [engraved for the Modern universal British traveller]",
@@ -430,6 +436,12 @@
 "CC0",
 "Sagers, Harry, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a8a7ab9c-d0b4-102d-bcf8-003048976d84"
+],
+"trhill1": [
+"JimmyHillStatue",
+"CC BY-SA 3.0",
+"User:ChrisTheDude",
+"https://commons.wikimedia.org/wiki/File:JimmyHillStatue.jpg"
 ],
 "s08d3": [
 "Voetbal. DWS tegen Leeuwarden. Spelmoment",
@@ -479,11 +491,11 @@
 "Honoré Daumier (French, 1808–1879)",
 "https://clevelandart.org/art/1927.208"
 ],
-"s22a3": [
-"Army 635 Writing a letter to his sweetheart. Het Nederlandse Legerkamp in Wolverhampton. Het dagelijks leven in het Kamp. Soldaat schrijft een brief naar zijn geliefde.",
+"trn_ful3": [
+"Emile Smith Rowe 22122025 (1)",
 "CC0",
-"Onbekend, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/ad84566a-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_22122025_(1).jpg"
 ],
 "s09d1": [
 "A man writing; representing the faculty of memory. Engraving, 16--.",
@@ -497,11 +509,11 @@
 "National Archives of Romania",
 "https://www.europeana.eu/item/1656/Plate_786cd474_9d5c_4d7d_b4f2_2c26c3f074c7"
 ],
-"s09e2": [
-"Fotbaliști cu buchete de flori pe teren",
-"CC BY-SA 4.0",
-"National Archives of Romania",
-"https://www.europeana.eu/item/1656/Plate_e97a4ea8_108b_4386_9e8b_714608f47369"
+"trn_ful2": [
+"Fulham Players Celebrating 10052025 (3)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_Players_Celebrating_10052025_(3).jpg"
 ],
 "s10a1": [
 "D/S Themis (b.1911, Wm. Doxford, Sunderland)",
@@ -527,11 +539,11 @@
 "National Archives of Romania",
 "https://www.europeana.eu/item/1656/Plate_3ace467e_022c_48cc_91a5_bfd5234bf3bd"
 ],
-"s10c4": [
-"Voetbal. DWS tegen Ajax 3-0. Spelmoment",
-"CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8e8fcbe-d0b4-102d-bcf8-003048976d84"
+"trbent1": [
+"Darren Bent 28-07-2008 1",
+"CC BY-SA 2.0",
+"https://www.flickr.com/photos/mattyp2002uk/",
+"https://commons.wikimedia.org/wiki/File:Darren_Bent_28-07-2008_1.jpg"
 ],
 "s10c5": [
 "Voetbal. Elinkwijk tegen ';t Gooi 2-0. Spelmoment",
@@ -545,17 +557,17 @@
 "negativespace.co",
 "https://negativespace.co/wp-content/uploads/2023/03/negative-space-scenic-coastal-clouds.jpg"
 ],
-"s10e1": [
-"Laatste training Nederlands elftal",
+"trn_sun1": [
+"Sunderland Players 05092026 (1)",
 "CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9d2d474-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Sunderland_Players_05092026_(1).jpg"
 ],
-"s10e2": [
-"Ajax-supporters voor Ajax tegen Benfica vertrekken per trein vanaf Centraal Station, Amsterdam naar Parijs",
+"trn_sun2": [
+"Granit Xhaka 05092026 (2)",
 "CC0",
-"Mieremet, Rob, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/ab60ceea-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Granit_Xhaka_05092026_(2).jpg"
 ],
 "s11a3": [
 "A Chelsea Pensioner standing in the hall at the Royal Hospital, leaning on his stick. Watercolour painting.",
@@ -617,17 +629,17 @@
 "Bilsen, Joop van, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aabbe588-d0b4-102d-bcf8-003048976d84"
 ],
-"s12e1": [
-"Britse Koning overhandigt in Wembley de FA-cup aan de aanvoerder van Derby County, Jack Nicholas",
-"CC0",
-"Agence France Presse (AFP), Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a89d24ec-d0b4-102d-bcf8-003048976d84"
+"trn_cry1": [
+"Crystal Palace FA Cup winners",
+"CC BY 4.0",
+"Spike 'em",
+"https://commons.wikimedia.org/wiki/File:Crystal_Palace_FA_Cup_winners.jpg"
 ],
-"s12e2": [
-"Vertrek van Sparta-supporters van Rotterdam naar Londen",
-"CC0",
-"Behrens, Herbert, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9ab645c-d0b4-102d-bcf8-003048976d84"
+"trn_cry3": [
+"Crystal Palace FC - Victory Parade (geograph 8060015)",
+"CC BY-SA 2.0",
+"Peter Trimming",
+"https://commons.wikimedia.org/wiki/File:Crystal_Palace_FC_-_Victory_Parade_(geograph_8060015).jpg"
 ],
 "s13a1": [
 "Doctor Syntax at Liverpool, from The Tour of Doctor Syntax",
@@ -659,11 +671,11 @@
 "Goelst, K.L.F., Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/ae78031e-d0b4-102d-bcf8-003048976d84"
 ],
-"s15f1b": [
-"Ajax kampioen van Nederland. Huldiging van spelers door supporters",
+"trn_liv4": [
+"Liverpool Players 04012026 (5)",
 "CC0",
-"Noske, J.D., Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8aa5432-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Liverpool_Players_04012026_(5).jpg"
 ],
 "s13d1": [
 "Dragline bezig met grondwerkzaamheden in het Duivense Broek",
@@ -671,11 +683,11 @@
 "Fotograaf Onbekend, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/ae40ec26-d0b4-102d-bcf8-003048976d84"
 ],
-"s13e1": [
-"Voetbal. Feijenoord tegen Ajax 3-0, supporters met borden en vlaggen van Feijenoord",
-"CC0",
-"Behrens, Herbert, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9afb408-d0b4-102d-bcf8-003048976d84"
+"trn_eve2": [
+"Interior of Hill Dickinson Stadium",
+"CC BY 4.0",
+"Austiñobobbiño",
+"https://commons.wikimedia.org/wiki/File:Interior_of_Hill_Dickinson_Stadium.jpg"
 ],
 "s14a1": [
 "The Corn Exchange, Leeds",
@@ -719,11 +731,11 @@
 "Fotograaf Onbekend, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/ac1b2ede-d0b4-102d-bcf8-003048976d84"
 ],
-"s14e1": [
-"Kunstmaan cirkelt om de aarde (jongetje met verrekijker)",
-"CC0",
-"Noske, J.D., Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a96bc2d4-d0b4-102d-bcf8-003048976d84"
+"trbie1": [
+"Marcelo Bielsa 2018 (cropped)",
+"CC BY 3.0",
+"Newell's Old Boys",
+"https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_2018_(cropped).jpg"
 ],
 "s14e2": [
 "Training Nederlands Elftal te Zeist; training",
@@ -737,11 +749,11 @@
 "Koch, Eric, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aa6a51c8-d0b4-102d-bcf8-003048976d84"
 ],
-"s14e5": [
-"Bekerfinale Sparta tegen ADO 1-0, Hans Eykenbroek aanvoerder, ontvangt beker",
+"trn_lee3": [
+"Leeds United Players Training 13092025 (2)",
 "CC0",
-"Voets, Jan, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aaec5e34-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Leeds_United_Players_Training_13092025_(2).jpg"
 ],
 "s11a1x": [
 "CAMPANIA at landing stage, Liverpool",
@@ -755,11 +767,11 @@
 "Honoré Daumier",
 "https://www.metmuseum.org/art/collection/search/757886"
 ],
-"s15c2": [
-"Unloading cotton from a ship at the docks",
+"trn_liv3": [
+"Arne Slot 04012026 (1)",
 "CC0",
-"Associated Illustration Agencies, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/afa095d0-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Arne_Slot_04012026_(1).jpg"
 ],
 "s15c3": [
 "Churchstreet in Liverpool",
@@ -773,11 +785,11 @@
 "Nijs, Jac. de, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/af613f5c-d0b4-102d-bcf8-003048976d84"
 ],
-"s15d3": [
-"Herenmodeshow in RAI, links kostuum \\\"New American Look\\\" rechts kostuum Double Breasted",
-"CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aa7755b2-d0b4-102d-bcf8-003048976d84"
+"trfow1": [
+"Robbie Fowler 2013",
+"CC BY 2.0",
+"Steve Boulton",
+"https://commons.wikimedia.org/wiki/File:Robbie_Fowler_2013.jpg"
 ],
 "s15d1": [
 "Kapitein in wit uniform met verrekijker in de stuurhut staande bij de scheepstelegraaf",
@@ -785,17 +797,23 @@
 "Poll, Willem van de, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aee0dd08-d0b4-102d-bcf8-003048976d84"
 ],
+"s21d1": [
+"Voetbal Amsterdam tegen Manchester United spelmoment",
+"CC0",
+"Nijs, Jac. de, Nationaal Archief / Anefo",
+"http://hdl.handle.net/10648/aa097ce0-d0b4-102d-bcf8-003048976d84"
+],
 "s15e1": [
 "Huwelijk van Mieke Sprengers en John Varick Tunney te Nijmegen, links van het bruidspaar vader van de bruidegom Gene Tunney en moeder Polly Lauder Tunney",
 "CC0",
 "Bilsen, Joop van, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a98d4e68-d0b4-102d-bcf8-003048976d84"
 ],
-"s15f2": [
-"Europacup I. Ajax tegen Liverpool 5-1, supporters met spandoek en vlaggen",
+"trn_liv2": [
+"Liverpool Players 04012026 (6)",
 "CC0",
-"Nijs, Jac. de, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/ab07ab6c-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Liverpool_Players_04012026_(6).jpg"
 ],
 "s16a1": [
 "Aston Hall Front View",
@@ -815,11 +833,11 @@
 "Wisman, Bram, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a89c524c-d0b4-102d-bcf8-003048976d84"
 ],
-"s16c2": [
-"Voetbal. Sparta tegen Blauw-Wit 0-1. Doelpunt Blauw-Wit. Sparta-keeper Van Raalte gepasseerd",
-"CC0",
-"Noske, J.D., Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8d1b78e-d0b4-102d-bcf8-003048976d84"
+"trn_vil2": [
+"TheHolteEnd",
+"CC BY-SA 4.0",
+"Wademanuk",
+"https://commons.wikimedia.org/wiki/File:TheHolteEnd.jpg"
 ],
 "s16d1": [
 "Diogenes searching for a honest man",
@@ -827,11 +845,11 @@
 "Giovanni Benedetto Castiglione (Il Grechetto)",
 "https://www.metmuseum.org/art/collection/search/393218"
 ],
-"s16e1": [
-"[Straatnaambord Downing Street]",
-"CC0",
-"Poll, Willem van de, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aec8b0b6-d0b4-102d-bcf8-003048976d84"
+"trcam2": [
+"David Cameronspeaking2",
+"CC BY-SA 2.0",
+"Harry Metcalfe",
+"https://commons.wikimedia.org/wiki/File:David_Cameronspeaking2.jpg"
 ],
 "s16e2": [
 "Nadar Elevating Photography to the Heights of Art, plate 367 from Souvenirs d’artistes",
@@ -839,17 +857,23 @@
 "Honoré-Victorin Daumier",
 "https://www.artic.edu/artworks/13617"
 ],
-"s16e3": [
-"Voetballers voeren een demonstratieuit voor [Engelse?] schooljongens op een tentoonstelling",
-"CC0",
-"Sport & General, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8b15a48-d0b4-102d-bcf8-003048976d84"
+"trn_vil3": [
+"2023 08 02 arne mueseler 00203-Verbessert-RR (53106700463)",
+"CC BY-SA 2.0",
+"Arne Müseler from Salzburg, AT",
+"https://commons.wikimedia.org/wiki/File:2023_08_02_arne_mueseler_00203-Verbessert-RR_(53106700463).jpg"
 ],
-"s16e4": [
-"Finale KNVB beker: ADO tegen VVV 1-4. Gijs Nass, aanvoerder VVV, met de beker op de schouders van supporters en medespelers. Rechts met witte handdoek om de nek Jan Klaassens",
-"CC0",
-"Pot, Harry, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a996a4ea-d0b4-102d-bcf8-003048976d84"
+"trmcg2": [
+"Statue of William McGregor outside Villa Park2",
+"CC BY 2.0",
+"Elliott Brown",
+"https://commons.wikimedia.org/wiki/File:Statue_of_William_McGregor_outside_Villa_Park2.jpg"
+],
+"trn_vil1": [
+"St. Louis City vs Aston Villa (Jul 2025) 04",
+"CC BY 4.0",
+"u/reepers_hellcat",
+"https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_04.jpg"
 ],
 "s17a1": [
 "Brug over de Theems in Londen",
@@ -893,11 +917,11 @@
 "Koch, Eric, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aa389840-d0b4-102d-bcf8-003048976d84"
 ],
-"s17e2": [
-"Damesvoetbal. Wedstrijd tussen twee elftallen (in rood en groen) van de kortgeleden opgerichte vereniging Zeemeeuwen. Rood won met 4-1",
-"CC0",
-"Pot, Harry, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9303b74-d0b4-102d-bcf8-003048976d84"
+"trn_che2": [
+"Chelsea FC Women v Arsenal WFC, 29 February 2020 (08)",
+"CC BY-SA 4.0",
+"Katie Chan",
+"https://commons.wikimedia.org/wiki/File:Chelsea_FC_Women_v_Arsenal_WFC,_29_February_2020_(08).jpg"
 ],
 "s17e3": [
 "Rekenmachine",
@@ -917,11 +941,11 @@
 "Rossem, Wim van, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a9c05e02-d0b4-102d-bcf8-003048976d84"
 ],
-"s17g1": [
-"Charlton Athletic wint de Engelse voetbalbeker [FA-cup] op Wembley",
-"CC0",
-"Sport & General, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8a7778a-d0b4-102d-bcf8-003048976d84"
+"trn_che3": [
+"Chelsea Champions League victory parade 2012",
+"CC BY 2.0",
+"Julian Mason from London, UK",
+"https://commons.wikimedia.org/wiki/File:Chelsea_Champions_League_victory_parade_2012.jpg"
 ],
 "s18a1": [
 "Waterloo Bridge en Somerset House in Londen, gezien over de Theems",
@@ -953,11 +977,11 @@
 "Kantoor voor Voorlichting en Radio Omroep Nieuw-Guinea, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/ae3d0444-d0b4-102d-bcf8-003048976d84"
 ],
-"s18f1": [
-"Oefenwedstrijd Nederlands A-elftal tegen B-elftal (1-2). Nederlands A-elftal",
-"CC0",
-"Oorschot, […] van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8b34bf0-d0b4-102d-bcf8-003048976d84"
+"trn_ars4": [
+"Emirates Stadium pitch 2024-04-26",
+"CC BY 2.0",
+"Matt Brown",
+"https://commons.wikimedia.org/wiki/File:Emirates_Stadium_pitch_2024-04-26.jpg"
 ],
 "s18d4": [
 "Plaatjes uit Barcelona [Oude man met baard leest krant voor een etalage met koffers]",
@@ -965,11 +989,11 @@
 "Pot, Harry, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a9569e04-d0b4-102d-bcf8-003048976d84"
 ],
-"s18d1": [
-"Training Nederlands Elftal te Zeist; training",
-"CC0",
-"Kroon, Ron, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/ad8f1d0c-d0b4-102d-bcf8-003048976d84"
+"trart1": [
+"Arsenal v Everton - 52223142689 (cropped)",
+"CC BY 2.0",
+"Maryland GovPics",
+"https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg"
 ],
 "s18d2": [
 "Policemen apprehend a pickpocket taking a license from a publican; representing the value to the government of publicans' licenses. Chromolithograph by T. Merry, 1890, after himself.",
@@ -977,23 +1001,29 @@
 "Wellcome Collection",
 "https://wellcomecollection.org/works/j39t3m7h"
 ],
+"s18d3": [
+"Congres zee-assuradeuren Den Haag, Banket",
+"CC0",
+"Bilsen, Joop van, Nationaal Archief / Anefo",
+"http://hdl.handle.net/10648/a9295570-d0b4-102d-bcf8-003048976d84"
+],
 "s18e1": [
 "Geldzuivering. Een man telt bankbiljetten",
 "CC0",
 "Fotograaf Onbekend, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/ac1afafe-d0b4-102d-bcf8-003048976d84"
 ],
-"s18f3": [
-"Haarlem Nicols kampioen, hier maken zij rondrit door de stad",
-"CC0",
-"Kroon, Ron, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aac13f1a-d0b4-102d-bcf8-003048976d84"
+"trwen1": [
+"Arsène Wenger (20064534156)",
+"CC BY-SA 2.0",
+"Jason Clogg",
+"https://commons.wikimedia.org/wiki/File:Arsène_Wenger_(20064534156).jpg"
 ],
-"s18f2": [
-"Willem II Bekerwinnaar door ADO met 3-0 te slaan. KNVB voorzitter Schoeder overhandigt aanvoerder Brooymans de beker",
-"CC0",
-"Nijs, Jac. de, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aa3bff30-d0b4-102d-bcf8-003048976d84"
+"trn_ars1": [
+"1 arsenal crystal palace epl champions 2026",
+"CC BY-SA 4.0",
+"Chensiyuan",
+"https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg"
 ],
 "s19a1": [
 "London. North Tottenham. Tower Gardens Estate. Entrance",
@@ -1055,11 +1085,11 @@
 "Behrens, Herbert, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a9d5290e-d0b4-102d-bcf8-003048976d84"
 ],
-"s19f1": [
-"Voetbal. Heerenveen tegen Be Quick 3-2 . Heerenveen enthousiaste supporters",
-"CC0",
-"Snikkers, Anton, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8b36ab8-d0b4-102d-bcf8-003048976d84"
+"trn_mci3": [
+"ManCity20240722-031",
+"CC BY-SA 4.0",
+"Hameltion",
+"https://commons.wikimedia.org/wiki/File:ManCity20240722-031.jpg"
 ],
 "s19g2": [
 "Huldiging van het Nederlands Elftal op het Leidseplein in Amsterdam na het WK van 1974. Op het balkon van de Stadsschouwburg, supervisor Rinus Michels en bondscoach Fadrhonc (rechts) op de schouders",
@@ -1079,17 +1109,23 @@
 "Thomas Rowlandson",
 "https://www.metmuseum.org/art/collection/search/744280"
 ],
-"s20c1": [
-"Europacup DWS tegen Fenerbahçe 3-1. Geurtsen scoort tweede doelpunt. In het midden Mosje Temming , rechts de Turk Ozcan",
+"trn_mci5": [
+"Fulham vs Manchester City, 11 May 2024 (4)",
 "CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aa797b08-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_vs_Manchester_City,_11_May_2024_(4).jpg"
 ],
 "s20c4": [
 "sports-stadium-seats.jpg",
 "CC0",
 "isorepublic.com",
 "https://isorepublic.com/wp-content/uploads/2018/11/sports-stadium-seats.jpg"
+],
+"trpep1": [
+"Pep Guardiola 2021",
+"CC BY-SA 4.0",
+"Steffen Prößdorf , crop by ArsenalGhanaPartey",
+"https://commons.wikimedia.org/wiki/File:Pep_Guardiola_2021.jpg"
 ],
 "s20c3": [
 "Opdracht GP (Peet)",
@@ -1163,6 +1199,12 @@
 "Poll, Willem van de, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aea20b64-d0b4-102d-bcf8-003048976d84"
 ],
+"ferg1": [
+"Alex Ferguson.jpg",
+"CC BY 2.0",
+"Austin Osuide",
+"https://commons.wikimedia.org/wiki/File:Alex_Ferguson.jpg"
+],
 "s21c3": [
 "Voetbal Amsterdam tegen Manchester United spelmoment",
 "CC0",
@@ -1223,11 +1265,11 @@
 "Pot, Harry, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a8e16af8-d0b4-102d-bcf8-003048976d84"
 ],
-"s20c5": [
-"Opening tentoonstelling herenmodebeurs te Amsterdam [Twee mannen en een jongetje met hoofddeksels]",
-"CC0",
-"Noske, J.D., Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a92892a2-d0b4-102d-bcf8-003048976d84"
+"trn_cry2": [
+"Crystal Palace FC - Victory Parade (geograph 8059688)",
+"CC BY-SA 2.0",
+"Peter Trimming",
+"https://commons.wikimedia.org/wiki/File:Crystal_Palace_FC_-_Victory_Parade_(geograph_8059688).jpg"
 ],
 "s22a1": [
 "A juror protesting that the subject of a coroner's inquest is alive; showing the danger of blind faith in doctors. Coloured aquatint by F, 1826.",
@@ -1253,29 +1295,17 @@
 "Behrens, Herbert, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a943a8b2-d0b4-102d-bcf8-003048976d84"
 ],
-"s21d1": [
-"Voetbal Amsterdam tegen Manchester United spelmoment",
-"CC0",
-"Nijs, Jac. de, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/aa097ce0-d0b4-102d-bcf8-003048976d84"
-],
-"s18d3": [
-"Congres zee-assuradeuren Den Haag, Banket",
-"CC0",
-"Bilsen, Joop van, Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a9295570-d0b4-102d-bcf8-003048976d84"
-],
 "s05e2x": [
 "Voetbal. Feijenoord tegen Sparta 3-2. Piet van de Pol op de tribune",
 "CC0",
 "Noske, J.D., Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a8ae04d8-d0b4-102d-bcf8-003048976d84"
 ],
-"s10c3": [
-"Voetbal. DWS tegen Elinkwijk 0-0. Spelmoment",
+"trn_for2": [
+"Morgan Gibbs-White 22122025 (1)",
 "CC0",
-"Noske, J.D., Nationaal Archief / Anefo",
-"http://hdl.handle.net/10648/a8f0d92a-d0b4-102d-bcf8-003048976d84"
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(1).jpg"
 ],
 "s10d2": [
 "Voetbal. Hull. Brits amateurelftal tegen Nederlands elftal 2-2. Spelmoment. Keeper Landman heeft een bal klemvast",
@@ -1294,5 +1324,11 @@
 "CC0",
 "Poll, Willem van de, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/aec19e3e-d0b4-102d-bcf8-003048976d84"
+],
+"trn_eds1": [
+"Ed Sheeran Helsinki 2022 03",
+"CC BY-SA 4.0",
+"SilverBullitt",
+"https://commons.wikimedia.org/wiki/File:Ed_Sheeran_Helsinki_2022_03.jpg"
 ]
 }
