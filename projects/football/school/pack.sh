@@ -4,7 +4,7 @@ cd /home/user/school; F=full/final; N=22_original_premier_league_clubs_school_re
 python3 - <<'P'
 import json,re
 R='/home/user/alfie-video-kit/projects/football/school/';D='/home/user/school/';C=json.load(open(R+'credits.json'));L={};full=[]
-cut=lambda x,n=34:(lambda y:y if len(y)<=n else y[:n].rsplit(' ',1)[0].rstrip(' ,-('))(re.sub(r'\s*\(\d+\)|_',' ',x).strip())
+cut=lambda x,n=26:(lambda y:y if len(y)<=n else y[:n].rsplit(' ',1)[0].rstrip(' ,-('))(re.sub(r'\s*\(\d+\)|_',' ',x).strip())
 for k,v in sorted(C.items()):
     T,lic,by,pg=(v+['','',''])[:4];lic=re.sub('Public domain mark','Public domain',lic);full.append(f"{k} | {T} | {lic} | {by} | {pg}\n")
     if not lic.startswith(('CC BY','GFDL')): continue
