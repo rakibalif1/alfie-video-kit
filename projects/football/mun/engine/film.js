@@ -20,7 +20,7 @@ const note=(x,y,w,h,t,r,f,rot=0)=>{const k=cl((t-at(r))/.25);if(k<=0)return;X.sa
 const T_=(s,x,y,z,c=INK,al='center',f='Ab')=>{F(f,z);X.fillStyle=c;X.textAlign=al;X.textBaseline='middle';X.fillText(s,x,y);X.textBaseline='alphabetic'};
 const cnt=(n,t,r,d=1.1)=>Math.round(n*out(cl((t-at(r))/d)));
 // ---------------- s1 opening
-shot(-.5,'otal',[.5,.55,1.02],[.45,.6,1.2],A(R_('s1.0:shots-.4','MOST SHOTS',960,880,220)));
+shot(-.5,'otal',[.5,.55,1.02],[.45,.6,1.2],A(S('s1.0-2','AFTER 16 MATCHES',960,240,165,{end:'s1.0:shots-.45'}),HAND('s1.0:one-.1','one team...',960,560,230,{end:'s1.0:shots-.45'}),R_('s1.0:shots-.4','MOST SHOTS',960,880,220)));
 shot('s1.0:target-1','cboots',[.6,.35,1.05],[.65,.35,1.35],A(R_('s1.0:target-.3','MOST ON TARGET',960,900,200)));
 shot('s1.0:chances-.9','cnet',[.5,.4,1.05],[.5,.4,1.25],A(R_('s1.0:chances-.3','MOST CHANCES',960,900,200)));
 shot('s1.1-.1','ot1',[.5,.5,1.02],[.5,.5,1.16],A(S('s1.1:Manchester-.1','MANCHESTER UNITED',960,900,170)));
@@ -40,8 +40,8 @@ shot('s2.1-.1','bern1',[.5,.5,1.02],[.5,.5,1.12],A(S('s2.1:Real-.1','1. REAL MAD
 shot('s2.1:Barcelona-.15','camp1',[.5,.5,1.02],[.5,.5,1.12],A(S('s2.1:Barcelona-.05','2. BARCELONA',960,900,150)));
 shot('s2.1:The-.1','cphone',[.5,.6,1.05],[.5,.5,1.35],A(R_('s2.1:billion-.2','1 BILLION',960,850,260)));
 shot('s2.2-.1','csad',[.5,.5,1.05],[.6,.6,1.3],A(HAND('s2.2:Monday-.1','Monday...',1430,260,210)));
-POR('s2.3-.1','ferg1','l',A(S('s2.3:Sir-.1','SIR ALEX',1390,200,140),S('s2.3:Ferguson-.1','FERGUSON',1390,370,140)));
-shot('s2.3:Twenty-.1','fstand',[.5,.5,1.02],[.5,.5,1.15],A(R_('s2.3:Twenty-.05','26 YEARS',960,240,150),R_('s2.3:trophies-.6','38 TROPHIES',960,450,150),R_('s2.3:league-.4','13 TITLES',960,660,150)));
+POR('s2.3-.1','ferg1','l',A(S('s2.3:one-.1','SIR ALEX',1390,200,140),S('s2.3:man-.1','FERGUSON',1390,370,140)));
+shot('s2.3:years-.25','fstand',[.5,.5,1.02],[.5,.5,1.15],A(R_('s2.3:years-.2','26 YEARS',960,240,150),R_('s2.3:trophies-.6','38 TROPHIES',960,450,150),R_('s2.3:league-.4','13 TITLES',960,660,150)));
 shot('s2.4-.1','dugout',[.5,.5,1.02],[.45,.45,1.2],A(R_('s2.4:2013-.1','2013',1500,900,220)));
 shot('s2.4:And-.1','ot10',[.5,.5,1.02],[.5,.5,1.15],A(S('s2.4:never-.2','LEAGUE TITLES SINCE THEN',960,760,120),R_('s2.4:league-.1','0',960,940,200)));
 POR('s2.5-.1','mour1','r',A(S('s2.5:Mourinho-.4','JOSÉ',530,230,150),S('s2.5:Mourinho-.1','MOURINHO',530,400,150)));
