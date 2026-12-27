@@ -24,7 +24,7 @@ shot(-.5,'otal',[.5,.55,1.02],[.45,.6,1.2],A(R_('s1.0:shots-.4','MOST SHOTS',960
 shot('s1.0:target-1','cboots',[.6,.35,1.05],[.65,.35,1.35],A(R_('s1.0:target-.3','MOST ON TARGET',960,900,200)));
 shot('s1.0:chances-.9','cnet',[.5,.4,1.05],[.5,.4,1.25],A(R_('s1.0:chances-.3','MOST CHANCES',960,900,200)));
 shot('s1.1-.1','ot1',[.5,.5,1.02],[.5,.5,1.16],A(S('s1.1:Manchester-.1','MANCHESTER UNITED',960,900,170)));
-scene('s1.1:Christmas-.3',(t,u)=>{desk();const k=io(pr(t,'s1.2:upside-.1',.7));X.save();X.translate(960,540);X.rotate(Math.PI*k+(rnd(Math.floor(t*6))-.5)*.004);const z=.98+.008*u;X.scale(z,z);X.translate(-960,-540);drawTable(t,TB,['Manchester United','s1.1:last-.2']);X.restore();if(t<at('s1.2-.05'))redS(t,'s1.1:last-.1','LAST',1530,150,150,{rot:5});if(t>at('s1.2:top-.1')){hand(t,'s1.2:top-.1','top!',1720,150,150,{rot:-6});arrow(t,'s1.2:top+.2',[1640,190],[1500,250],{h:20})}},'table');cue('paper','s1.1:Christmas-.3');cue('stamp','s1.1:last-.1');cue('whoosh','s1.2:upside-.1');cue('pen','s1.2:top-.1');
+scene('s1.1:Christmas-.3',(t,u)=>{desk();const k=io(pr(t,'s1.2:upside-.1',.7));X.save();X.translate(960,540);X.rotate(Math.PI*k+(rnd(Math.floor(t*6))-.5)*.004);const z=.98+.008*u;X.scale(z,z);X.translate(-960,-540);drawTable(t,TB,['Manchester United','s1.1:last-.2']);X.restore();if(t<at('s1.2-.05'))redS(t,'s1.1:last-.1','LAST',1530,150,150,{rot:5});if(t>at('s1.2:top-.1')){hand(t,'s1.2:top-.1','top!',1800,110,130,{rot:-6});arrow(t,'s1.2:top+.2',[1640,190],[1500,250],{h:20})}},'table');cue('paper','s1.1:Christmas-.3');cue('stamp','s1.1:last-.1');cue('whoosh','s1.2:upside-.1');cue('pen','s1.2:top-.1');
 PR('s1.3-.1','snow1',-2,A(R_('s1.3:1936-.1','1936',960,900,230,{rot:-3})));
 shot('s1.3:Ninety-.1','xmtree',[.5,.55,1.05],[.55,.5,1.2],A(HAND('s1.3:Ninety-.05','90 years ago',700,300,170)));
 POR('s1.4-.1','rash2','l',A(S('s1.4:tonight-.1','TONIGHT',1390,330,190),R_('s1.4:two-.1','2-0',1390,640,330)));cue('cheer','s1.4:two');
@@ -40,10 +40,12 @@ shot('s2.1-.1','bern1',[.5,.5,1.02],[.5,.5,1.12],A(S('s2.1:Real-.1','1. REAL MAD
 shot('s2.1:Barcelona-.15','camp1',[.5,.5,1.02],[.5,.5,1.12],A(S('s2.1:Barcelona-.05','2. BARCELONA',960,900,150)));
 shot('s2.1:The-.1','cphone',[.5,.6,1.05],[.5,.5,1.35],A(R_('s2.1:billion-.2','1 BILLION',960,850,260)));
 shot('s2.2-.1','csad',[.5,.5,1.05],[.6,.6,1.3],A(HAND('s2.2:Monday-.1','Monday...',1430,260,210)));
-POR('s2.3-.1','ferg1','l',A(S('s2.3:Sir-.1','SIR ALEX',1390,200,140),S('s2.3:Ferguson-.1','FERGUSON',1390,370,140),R_('s2.3:years-.4','26 YEARS',1390,580,120),R_('s2.3:trophies-.6','38 TROPHIES',1390,750,120),R_('s2.3:league-.4','13 TITLES',1390,920,120)));
+POR('s2.3-.1','ferg1','l',A(S('s2.3:Sir-.1','SIR ALEX',1390,200,140),S('s2.3:Ferguson-.1','FERGUSON',1390,370,140)));
+shot('s2.3:Twenty-.1','fstand',[.5,.5,1.02],[.5,.5,1.15],A(R_('s2.3:Twenty-.05','26 YEARS',960,240,150),R_('s2.3:trophies-.6','38 TROPHIES',960,450,150),R_('s2.3:league-.4','13 TITLES',960,660,150)));
 shot('s2.4-.1','dugout',[.5,.5,1.02],[.45,.45,1.2],A(R_('s2.4:2013-.1','2013',1500,900,220)));
 shot('s2.4:And-.1','ot10',[.5,.5,1.02],[.5,.5,1.15],A(S('s2.4:never-.2','LEAGUE TITLES SINCE THEN',960,760,120),R_('s2.4:league-.1','0',960,940,200)));
-POR('s2.5-.1','mour1','r',A(S('s2.5:Mourinho-.4','JOSÉ',530,230,150),S('s2.5:Mourinho-.1','MOURINHO',530,400,150),HAND('s2.5:Cup-.3','League Cup',530,600,130),HAND('s2.5:Europa-.1','Europa League',530,760,130),HAND('s2.5:second-.1','2nd place',530,920,130)));
+POR('s2.5-.1','mour1','r',A(S('s2.5:Mourinho-.4','JOSÉ',530,230,150),S('s2.5:Mourinho-.1','MOURINHO',530,400,150)));
+shot('s2.5:The-.1','muh1',[.5,.5,1.02],[.5,.5,1.15],A(S('s2.5:Cup-.3','LEAGUE CUP',960,260,140),S('s2.5:Europa-.1','EUROPA LEAGUE',960,460,140),R_('s2.5:second-.1','2nd PLACE',960,880,170)));
 POR('s2.6-.1','poch6','l',A(HAND('s2.6:deep-.1','trouble...',1390,400,170),R_('s2.6:ten-.1','10 MATCHES',1390,690,160)));
 // ---------------- s3 how did it happen
 shot('s3.0-.1','ottrin',[.5,.3,1.02],[.5,.25,1.15],A(HAND('s3.0:how-.1','how??',960,880,260,{end:'s3.0:May-.1'}),S('s3.0:May-.1','MAY 2026',960,880,170)));
@@ -86,8 +88,8 @@ POR('s4.8-.1','sesk1','r',A(S('s4.8:Benjamin-.05','BENJAMIN',530,360,140),S('s4.
 POR('s4.8:Bryan-.15','mbeu2','l',A(S('s4.8:Bryan-.05','BRYAN',1390,360,150),S('s4.8:Mbeumo-.1','MBEUMO',1390,540,150),R_('s4.8:Eleven-.05','11 GOALS',1390,800,170)));
 shot('s4.8:This-.1','cold',[.5,.5,1.02],[.5,.45,1.2],A(HAND('s4.8:few-.1','only a few...',960,300,200)));
 shot('s4.8:But-.1','cgrass',[.5,.5,1.02],[.5,.5,1.25],A(HAND('s4.8:forget-.1','you never forget',960,930,170)));
-POR('s4.9-.1','cunb','l',A(S('s4.9:Matheus-.05','MATHEUS',1390,360,150),S('s4.9:Cunha-.1','CUNHA',1390,540,150),R_('s4.9:Roma-.1','v ROMA',1390,790,170)));
-shot('s4.9:twice-.4','cfan',[.5,.45,1.02],[.5,.45,1.2],A(R_('s4.9:three-.1','2 GOALS, 3 MINUTES',960,880,150),HAND('s4.9:won-.1','3-2!',960,300,240)));cue('cheer','s4.9:won');
+POR('s4.9-.1','cunb','l',A(S('s4.9:Matheus-.05','MATHEUS',1390,360,150),S('s4.9:Cunha-.1','CUNHA',1390,540,150),HAND('s4.9:November-.1','November',1390,790,170)));
+shot('s4.9:twice-.4','cfan',[.5,.45,1.02],[.5,.45,1.2],A(R_('s4.9:three-.1','2 GOALS, 3 MINUTES',960,880,150),S('s4.9:Roma-.1','v ROMA',960,690,130),HAND('s4.9:won-.1','3-2!',960,300,240)));cue('cheer','s4.9:won');
 POR('s4.10-.1','rash3','r',A(S('s4.10:Marcus-.05','MARCUS',530,360,150),S('s4.10:Rashford-.1','RASHFORD',530,540,140),R_('s4.10:Barcelona-.1','25 GOALS + ASSISTS',530,800,100)));
 shot('s4.10:Now-.1','chome',[.5,.5,1.02],[.5,.5,1.2],A(HAND('s4.10:home-.1','home again',960,300,210)));
 POR('s4.11-.1','sant1','l',A(S('s4.11:Andrey-.1','ANDREY',1390,430,150),S('s4.11:Santos-.1','SANTOS',1390,620,150)));
@@ -120,7 +122,7 @@ shot('s6.4-.1','pochs',[.5,.5,1.02],[.5,.45,1.2],A(S('s6.4:Southampton-.1','SOUT
 shot('s6.4:hot-.3','fire1',[.5,.5,1.02],[.5,.55,1.25],A(R_('s6.4:hot-.1','HOT COALS',960,230,190)));
 shot('s6.5-.1','umbgirls',[.5,.5,1.02],[.5,.55,1.3],A(HAND('s6.5:holiday-.1','holiday!',420,250,210)));
 shot('s6.6-.1','clem1',[.4,.75,1.0],[.4,.72,1.3],A(S('s6.6:lemons-.1','LEMONS',1450,880,190)));
-shot('s6.6:He-.1','clem2',[.5,.5,1.05],[.65,.6,1.3],A(HAND('s6.6:energy-.2','bad energy, go!',960,200,150)));
+shot('s6.6:He/2-.1','clem2',[.5,.5,1.05],[.65,.6,1.3],A(HAND('s6.6:energy-.2','bad energy, go!',960,200,150)));
 shot('s6.7-.1','truck1',[.5,.5,1.02],[.55,.55,1.2],A(HAND('s6.7:truck-.1','lemons for United',960,200,150)));
 shot('s6.8-.1','clift',[.5,.55,1.02],[.5,.5,1.2],A(R_('s6.8:Two-.1','2 SESSIONS A DAY',960,900,160)));
 shot('s6.8:everybody-.1','cgym',[.4,.5,1.05],[.35,.5,1.2],A(S('s6.8:gym-.1','ALL TOGETHER',960,900,160)));
@@ -145,7 +147,8 @@ scene('s8.1-.1',(t,u)=>{desk();note(960,540,1500,940,t,'s8.1-.05',()=>{T_('SHOTS
 shot('s8.2-.1','cball',[.4,.6,1.0],[.35,.7,1.12],A(HAND('s8.2:forget-.1','oops',420,300,240)));
 scene('s8.3-.1',(t,u)=>{desk();note(960,540,1560,900,t,'s8.3-.05',()=>{T_('ARSENAL v UNITED, 20 DECEMBER',0,-360,84);T_('the chances were worth',0,-240,54,INK,'center','Os');T_('ARSENAL',-380,-150,84);T_('UNITED',380,-150,84,RED);if(t>at('s8.3:two-.1'))T_('2.5',380,10,190,RED,'center','An');if(t>at('s8.3:one-.1'))T_('1.1',-380,10,190,INK,'center','An');if(t>at('s8.3:scored-.2')){T_('the goals',0,180,54,INK,'center','Os');T_('3',-380,330,190,INK,'center','An');T_('2',380,330,190,RED,'center','An')}},-1);hand(t,'s8.3:three-.1','how??',960,560,190)},'desk');for(const w of['two','one','scored'])cue('stamp','s8.3:'+w+'-.1');cue('pen','s8.3:three-.1');
 shot('s8.4-.1','muae',[.6,.4,1.05],[.7,.4,1.3],A(HAND('s8.4:open-.1','wide open',560,900,180,{end:'s8.4:Thirty-.1'}),R_('s8.4:Thirty-.1','35 GOALS AGAINST',960,900,170)));
-shot('s8.5-.1','comp1',[.5,.5,1.05],[.5,.5,1.3],A(S('s8.5:Opta-.1','OPTA SAYS',960,230,150),R_('s8.5:fifth-.1','ONLY 5th FAVOURITE TO GO DOWN',960,900,110)));
+shot('s8.5-.1','comp1',[.5,.5,1.05],[.5,.5,1.3],A(S('s8.5:Opta-.1','OPTA SAYS',960,230,150)));
+shot('s8.5:Before-.1','muh3',[.5,.4,1.02],[.5,.4,1.18],R_('s8.5:fifth-.1','ONLY 5th FAVOURITE TO GO DOWN',960,900,110));
 shot('s8.6-.1','sale2',[.5,.5,1.05],[.5,.5,1.2],A(S('s8.6:defender-.1','1 DEFENDER',560,880,140),S('s8.6:striker-.1','1 STRIKER',1400,880,140)));
 shot('s8.6:shop-.3','window',[.5,.5,1.02],[.5,.5,1.25],A(HAND('s8.6:open-.1','opening soon',960,230,180)));
 // ---------------- s9 january
@@ -185,13 +188,15 @@ shot('s12.0-.1','muaa',[.5,.5,1.05],[.5,.5,1.3],A(R_('s12.0:tonight-.1','TONIGHT
 shot('s12.1-.1','mubb',[.5,.12,1.0],[.5,.2,1.1],A(S('s12.1:nil-.1','HALF TIME: 0-0',960,930,150)));
 shot('s12.1:thinking-.3','xmcrowd',[.5,.5,1.02],[.5,.5,1.25],A(HAND('s12.1:1936-.15','1936...',960,300,230)));
 POR('s12.2-.1','tiel1','r',A(S('s12.2:Youri-.1','YOURI',530,380,150),S('s12.2:Tielemans-.1','TIELEMANS',530,560,140),R_('s12.2:One-.1','1-0',530,800,230)));cue('cheer','s12.2:scores');cue('kick','s12.2:scores-.1');
-POR('s12.3-.1','rash1','l',A(S('s12.3:Marcus-.1','MARCUS RASHFORD',1390,300,95),R_('s12.3:Two-.1','2-0',1390,530,230),HAND('s12.3:seven-.1','first goal in 756 days',1390,800,95)));cue('cheer','s12.3:Two-.3');cue('kick','s12.3:Two-.4');
+POR('s12.3-.1','rash1','l',A(S('s12.3:Marcus-.1','MARCUS RASHFORD',1390,300,95),R_('s12.3:Two-.1','2-0',1390,530,230)));cue('cheer','s12.3:Two-.3');cue('kick','s12.3:Two-.4');
+shot('s12.3:His-.1','muh2',[.5,.35,1.02],[.5,.35,1.15],HAND('s12.3:seven-.1','first goal in 756 days',960,930,150));
 Fr('s12.4-.1',{h:'UNITED WIN!',p:'muba',d:'27 December 2026',fly:'spin',push:'s12.4:Nottingham-.1',on:(t,z)=>z>.9&&redS(t,'s12.4:Nottingham','UNITED 2, FOREST 0',960,900,150)});cue('stamp','s12.4:Nottingham');cue('cheer','s12.4');
 shot('s12.5-.1','cbow2',[.5,.5,1.02],[.5,.45,1.2],A(R_('s12.5:Fourteen-.1','14 POINTS',960,880,190),S('s12.5:seventeen-.1','20th TO 17th',960,230,170)));
 POR('s12.6-.1','poch4','l',A(S('s12.6:we-.1','"WE WILL NOT BE',1390,330,100),S('s12.6:relegation-.2','IN THE RELEGATION',1390,490,100),S('s12.6:end-.1','ZONE AT THE END"',1390,650,100),HAND('s12.6:Not-.1','really?',1390,870,150)));
-shot('s12.7-.1','cmake',[.4,.5,1.02],[.5,.42,1.2],A(S('s12.7:bad-.1','THE BAD HALF IS OVER',960,900,130,{end:'s12.7:good-.3'}),R_('s12.7:good-.1','THE GOOD HALF STARTS',960,900,130)));
+shot('s12.7-.1','cmake',[.4,.5,1.02],[.5,.42,1.2],A(S('s12.7:bad-.1','THE BAD HALF IS OVER',960,130,120,{end:'s12.7:good-.3'}),R_('s12.7:good-.1','THE GOOD HALF STARTS',960,130,120)));
 Fr('s12.7:And-.15',{h:['TOP HALF','BY MAY!'],p:'mubf',d:'What we believe',fly:'spin',push:'s12.7:top-.2',on:(t,z)=>z>.9&&redS(t,'s12.7:half/3-.2','TOP HALF',960,900,190)});cue('stamp','s12.7:half/3-.2');
-shot('s12.8-.1','clem4',[.5,.5,1.02],[.5,.5,1.25],A(S('s12.8:seventeenth-.1','COMPUTER: 17th',960,230,150),HAND('s12.8:lemon-.1','lemon?',960,900,220)));
+shot('s12.8-.1','comp2',[.5,.45,1.02],[.5,.45,1.2],S('s12.8:seventeenth-.1','COMPUTER: 17th',960,900,150));
+shot('s12.8:So-.1','clem4',[.5,.5,1.02],[.5,.5,1.2],A(HAND('s12.8:lemon-.1','lemon?',960,900,220)));
 Fr('s12.9-.1',{h:'YES OR NO?',p:'mubg',d:'Your vote',fly:'up',push:'s12.9:Write-.2',on:(t,z)=>{if(z>.9){strip(t,'s12.9:yes-.1','YES',560,480,250,{rot:-5});redS(t,'s12.9:no-.1','NO',1360,480,260,{rot:5});strip(t,'s12.9:comments-.1','IN THE COMMENTS',960,900,120)}}});cue('stamp','s12.9:yes-.1');cue('stamp','s12.9:no-.1');cue('stamp','s12.9:comments-.1');
 shot('s12.10-.1','mcst',[.4,.5,1.02],[.55,.5,1.2],A(S('s12.10:City-.1','CITY FANS TOO',960,880,140),HAND('s12.10:1938-.1','1938!',960,320,240)));
 PR('s12.11-.1','three',-2,A(HAND('s12.11:share-.1','share it with a friend',960,960,150)),{w:900,h:760,y:450});

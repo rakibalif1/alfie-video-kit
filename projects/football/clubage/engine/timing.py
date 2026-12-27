@@ -1,7 +1,7 @@
 """voice + script -> voice.wav (with air), page/time.js (window.TL: lines, words, captions, mouth envelope), full.srt.  python3 timing.py [mock] [show]   run in the video folder"""
 import json,re,sys,difflib,math
 import numpy as np
-MOCK='mock' in sys.argv;SP=1.08
+MOCK='mock' in sys.argv;SP=float(__import__('os').environ.get('TEMPO',1.08))
 S=[]
 for r in open(__import__('os').environ.get('SCRIPT','/home/user/alfie-video-kit/projects/football/clubage/script.txt')):
     r=r.strip()

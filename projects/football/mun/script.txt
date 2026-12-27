@@ -33,7 +33,7 @@ s4|B|dry|I would love to tell you that United planned it.[P1.6]
 s4|B|excited|But that was ninety years ago. Look at the players of today, because this squad is far too good for last place.
 s4|B|proud|Bruno Fernandes. Last season he gave twenty-one assists. Nobody ever gave more in one Premier League season. And this season he already has eleven goals.
 s4|B|hopeful|Benjamin Šeško and Bryan Mbeumo. Eleven league goals each last season. This season, only a few. But good strikers do not forget how to score.||Benjamin Shesh-ko and Bryan Mbeumo. Eleven league goals each last season. This season, only a few. But good strikers do not forget how to score.
-s4|B|excited|Matheus Cunha. In November, against Roma, he scored twice in three minutes, and United won three two.
+s4|B|excited|Matheus Cunha. In November he scored twice in three minutes against Roma, and United won three two.
 s4|B|tell|Marcus Rashford. Last season, at Barcelona, he had a hand in twenty-five goals. Now he is home again.
 s4|B|tell|And a new midfield. Andrey Santos, Youri Tielemans and Carlos Baleba. The newspapers say the three cost about a hundred and fifty million pounds.
 s4|B|hopeful|And here is the good news. Šeško and Baleba are injured, but both should be back in January. That is like two new players, and nobody has to pay.||And here is the good news. Shesh-ko and Baleba are injured, but both should be back in January. That is like two new players, and nobody has to pay.
