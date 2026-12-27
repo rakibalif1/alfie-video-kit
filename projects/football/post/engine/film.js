@@ -44,7 +44,7 @@ const T=(i,j,A)=>{const q='s'+i+'.'+j+':',f=A.map((b,n)=>{const[w,s,z,kd='S',o={
 function club(i,W2=[],o={}){const q='s'+i+'.0',t0=at(q)-.72,e=ln('s'+i,0).end+.1;WALLS.push([t0,PLACE(i)]);CLUBAT.push([at(q)+.2,PLACE(i)]);cue('wall',t0);const a=at(q)+.2;cue('reg',a+.35,NL(i));cue('circle',a+1.9);L(i,0,W2,t=>{reg(t,a,i,{end:o.end?at(o.end):undefined,fill:o.fill});o.f&&o.f(t)})}
 // letters of the postman: scenes 0-17
 /* opening */
-use('s00a1');{const a=-1,q='s0.0';scene(a,(t,u)=>{photo('s00a1',[.5,.35,1.04+t*.012]);X.globalAlpha=.6;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;S(t,-.5,'WHO HATES WHO ?',960,890,230,{end:q+':hates-.15'})},'photo')}
+use('s00a1');use('s05p1');{const a=-1,q='s0.0';scene(a,(t,u)=>{photo('s00a1',[.5,.35,1.04+t*.012]);X.globalAlpha=.6;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;S(t,-.5,'WHO HATES WHO ?',960,890,230,{end:q+':hates-.15'})},'photo')}
 {const D=T(0,0,[['hates','EVERY CLUB HATES ANOTHER CLUB',150],['neighbour','AND IT LIVES NEXT DOOR',180]]);['s00a2','s00a3'].forEach((k,n)=>shot('s0.0:'+['hates','And'][n]+'-.15',k,...(V[k]||[]),D))}
 L(0,1,['One/2','And','suddenly'],T(0,1,[['coffee','A CUP OF COFFEE',200],['rent','A RENT BILL',220],['big','BIG SHIPS',240],['straight','STRAIGHT PAST',220]]));
 {const a=at('s0.2:So-.1');cue('reg',a,80);L(0,2,['And','one/2','So','All','heaviest'],T(0,2,[['postman','YOUR POSTMAN',210,'wh'],['one','1 MATCH = 1 LETTER',210],['counted','I COUNTED THEM ALL',180],['Fifteen','15 QUARRELS',230],['All','ALL 20 CLUBS',230],['thinnest','FROM 36 LETTERS ...',190],['heaviest','... TO THIS',240,'S',{keep:1}]]))}
