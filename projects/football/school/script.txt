@@ -1,0 +1,88 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line (a laugh follows). T = the old teacher with the school register
+s0|T|story|August, nineteen ninety-two. The first day at a brand new school. The school is called, the Premier League. And twenty-two clubs walk through the door.
+s0|T|curious|Today, nine of them are not in the classroom. One fell through four floors. One was sent home seven times. And one has lost its own name.
+s0|T|tell|So I opened the old school register, and I counted. Thirty-five school years. How many of them was each club really here?
+s0|T|curious|But first, remember this. After the first week, one club was last. Number twenty-two of twenty-two. And that club is number one on this list.
+s0|T|dry|So please be quiet, put your phone away, and sit up straight. Yes, you, on the sofa.[J]
+s1|T|clear|Number twenty-two. Here for two years out of thirty-five. Oldham Athletic.
+s1|T|story|In nineteen ninety-three, Oldham had three games left, and they had to win all three. They did it. One year later, they were out anyway. And then they fell, and fell, down to level five.
+s1|T|warm|But in twenty twenty-two, a man called Frank Rothwell bought the club. At seventy, he had rowed a small boat across the Atlantic Ocean. Alone. Then, as the owner of Oldham, he did it again.
+s1|T|dry|After three thousand miles alone on the sea, even a nil nil in the rain is good company.[J]
+s2|T|clear|Number twenty-one. Six years. Sheffield United.
+s2|T|story|But nobody can take this away from them. Five minutes after the school opened, one hand went up, before all the others. Brian Deane. The first goal in the history of the Premier League.
+s2|T|tell|And they had a problem. Every autumn, they played badly. After Christmas, they played well. So the manager had an idea. He held the Christmas party in August. With turkey. And he put on the red coat himself.
+s2|T|dry|It was a very nice party. But the points did not understand the plan. They came in spring, as always.[J]
+s3|T|clear|Number twenty. Seven years. Ipswich Town.
+s3|T|tell|Look at their last four summers. Up. Up. Down. Up. They have changed their classroom every single year.
+s3|T|story|And in two thousand and one, they came back to this school, and finished fifth. Better than Chelsea. One year later, they were out again.
+s3|T|dry|Other clubs have a season ticket. Ipswich needs a removal van.[J]
+s4|T|clear|Number nineteen. Also seven years, but more points. Queens Park Rangers.
+s4|T|tell|In the very first year, they were the best club in London. Above Arsenal. Above Tottenham. Above Chelsea.
+s4|T|dry|If you ever meet a Q P R fan, please do not mention that year. Unless you have the whole evening free.[J]||If you ever meet a Q. P. R. fan, please do not mention that year. Unless you have the whole evening free.[J]
+s5|T|clear|Number eighteen. Eight years. And a chair that is empty. Wimbledon.
+s5|T|quiet|So where is this club today? That is the strangest story in the whole register. I will keep it for the end.
+s5|T|dry|In every class, there is one who puts glue on the teacher's chair. The newspapers called Wimbledon, the Crazy Gang.[J]
+s6|T|clear|Number seventeen. Also eight years. And one single point more than Wimbledon. Sheffield Wednesday.
+s6|T|story|In that first year, they went on a school trip to Wembley. Then they went again. And again. And again. Four games in one spring, and two of them were cup finals against Arsenal. They lost both cups.
+s6|T|dry|Four trips to Wembley. And they never brought anything home from the gift shop.[J]
+s7|T|clear|Number sixteen. Ten years. Norwich City.
+s7|T|curious|Here is a puzzle from the first year. Norwich let in more goals than they scored. Minus four. And they finished third in the whole league. No, that is not a mistake.
+s7|T|tell|The next autumn, they went to Munich, and won against Bayern. No other English club ever did that in the Olympic Stadium. And since then, they have been sent home seven times. No club here was sent home more often. And six times, they came back.
+s7|T|dry|Out, in, out, in, out, in. That is not a football club. That is a cat at the kitchen door.[J]
+s8|T|clear|Number fifteen. Ten years. Coventry City. And they have the longest break of all.
+s8|T|story|The last day of the season, nineteen ninety-seven. Coventry must win at Tottenham, and there is a huge traffic jam. So the game starts fifteen minutes late. They win, and they stay. But in two thousand and one, they had to leave. And they only came back in twenty twenty-six.
+s8|T|dry|Twenty-five years. I still have your homework from two thousand and one. It is not good.[J]
+s9|T|clear|Number fourteen. Ten years. Nottingham Forest.
+s9|T|story|In two thousand and seven, a cup game against Leicester had to be played again. In the first one, Forest had been winning. So Leicester said, that is not fair. And after the kick-off, they stood still, and gave Forest their goal back.
+s9|T|curious|And who walked the ball into the net? The Forest goalkeeper.
+s9|T|dry|Somewhere behind him was a striker, who had waited for a chance like that all his life.[J]
+s10|T|clear|Number thirteen. Fifteen years. Middlesbrough. And this one really happened, in December nineteen ninety-six.
+s10|T|story|Middlesbrough pick up the telephone. Twenty-three players are ill, injured, or suspended. So they do not go to their game at Blackburn. The league says, then you lose three points. And in May, Middlesbrough go down. By two points. And who stayed up instead? Coventry. The ones who started fifteen minutes late.
+s10|T|dry|So, children. You may come late. But you must come.[J]
+s11|T|curious|Twelve clubs are left. And six of them have never missed one single day. Thirty-five years of thirty-five. Which six? You have five seconds.[P3.2]
+s12|T|clear|Number twelve. Seventeen years. Leeds United.
+s12|T|story|On the first day, they were the best pupil in the room. They were the champions of England. And then came twenty-one away games. And they did not win one. Not a single one.
+s12|T|dry|Some children are only good, when their mother is watching.[J]
+s13|T|clear|Number eleven. Eighteen years. Crystal Palace.
+s13|T|tell|In the first year, they collected forty-nine points. And they still had to leave. No club has ever gone down from the Premier League with more. Do you remember Oldham, and the three games? Oldham also had forty-nine. And two goals more.
+s13|T|dry|Two goals. I have seen people lose two goals between the sofa and the fridge.[J]
+s14|T|clear|Number ten. Also eighteen years. Blackburn Rovers. And they have won something in this school, that Tottenham and Everton never did.
+s14|T|story|The big prize. In nineteen ninety-five, Blackburn were the champions. Four years later, they were relegated. That had never happened to a Premier League champion before. And on the night when they went down again, in twenty twelve, a chicken ran onto the pitch. It was wearing a flag.
+s14|T|dry|It was the only one that night, who kept running until the end.[J]
+s15|T|clear|Number nine. Twenty-five years. Southampton. And the best telephone call in the history of this school.
+s15|T|story|November, nineteen ninety-six. The manager's telephone rings. The voice says, I am George Weah, the best footballer in the world. Please give my cousin a chance. So the cousin gets a contract, and a shirt, and he really plays in the Premier League. For fifty-three minutes. He was not the cousin. And that was not George Weah.
+s15|T|dry|It is the oldest trick in school. Hello, teacher. This is my mother speaking.[J]
+s16|T|clear|Number eight. Thirty years. And yes, they were absent too. Manchester City.
+s16|T|story|The last day of the season, in nineteen ninety-six. City believe that a draw is enough. So a player takes the ball into the corner, and wastes time. But a draw is not enough. They go down. And two years later, they go down again, to level three.
+s16|T|dry|He wanted to waste two minutes. In the end, it was four years.[J]
+s17|T|clear|Number seven. Thirty-two years. Aston Villa. Second in the very first season. And then, in twenty sixteen, suddenly gone.
+s17|T|tell|Three years in the second division. Then they won ten league games in a row. That broke a club record from nineteen ten. And they were back.
+s17|T|dry|I would not say relegated. I would say, a gap year. A long one.[J]
+s18|T|clear|And now, the six who never missed a day. Everton. Tottenham. Chelsea. Liverpool. Arsenal. And Manchester United. The register cannot separate them. So now, we count every point since nineteen ninety-two.
+s18|T|curious|Who is your number one? Say it now. And remember, that club was last after the first week.[P0.9]
+s19|T|clear|Number six. One thousand, seven hundred and forty-seven points. Everton.
+s19|T|story|And they almost missed everything. The last day of the season, nineteen ninety-four. Everton must win. After twenty minutes, they are two nil down, against Wimbledon. Then two one. Two two. And nine minutes before the end, a soft little shot rolls into the corner. Three two. Everton stay.
+s19|T|dry|I know this pupil. The homework is always finished on the school bus.[J]
+s20|T|clear|Number five. Tottenham.
+s20|T|curious|And how many points did Tottenham collect, from the first day until last summer? One thousand, nine hundred and ninety-two. Nineteen ninety-two. That is the year when the school opened. I did not make this up.
+s20|T|tell|In nineteen ninety-four, they were told, you will start the season with minus twelve points. They fought, and before Christmas, they had all twelve back.
+s20|T|dry|Thirty-four years of work. And in the end, they have written the date.[J]
+s21|T|clear|Number four. Two thousand, three hundred and sixty-six points. Chelsea.
+s21|T|story|Five times champions in this school. But a few months before the first day, a Chelsea player called Vinnie Jones was in a great hurry. In a cup game, he got a yellow card. After three seconds.
+s21|T|dry|Other children are sent to the headmaster after the lesson. He was already there, before the bell.[J]
+s22|T|clear|Number three. Two thousand, four hundred and two points. Liverpool.
+s22|T|story|They arrived with eighteen league titles in the bag. And then they waited for the next one. And waited. It took until twenty twenty. In nineteen ninety-seven, their goalkeeper David James said, he had played too many computer games before a match.
+s22|T|dry|Somewhere, a mother stood up, and said, I told you.[J]
+s23|T|clear|Number two. Two thousand, four hundred and seventy-three points. Arsenal.
+s23|T|tell|In the first year, they scored forty goals in forty-two games. That was the fewest of all twenty-two clubs. And they still won two cups. Later, they went through a whole season without losing. And today, they are the champions.
+s23|T|dry|Forty goals in forty-two games. In those days, you took a book to Arsenal.[J]
+s24|T|clear|Number one. Two thousand, six hundred and fourteen points. Manchester United.
+s24|T|story|Now back to the first week. Game one, they lose at Sheffield United. Game two, they lose three nil at home, against Everton. And there they are. Number twenty-two of twenty-two. Last in the whole school.
+s24|T|proud|Nine months later, they were the champions of England, by ten points. And after that, they did it twelve more times.
+s24|T|warm|So if your child comes home after the first week with bad marks. Wait until May.
+s25|T|quiet|One chair is still empty. Wimbledon. They had no ground of their own. In two thousand and three, the club moved to another town, almost ninety kilometres away. One year later, it even got a new name. Milton Keynes Dons.
+s25|T|warm|But many fans did not move. They started a new club, from almost nothing, on level nine. They looked for players on the grass of the park. Anybody could come.
+s25|T|proud|They played seventy-eight league games without losing one. And in twenty twenty, they came home, to a new stadium. It stands about two hundred metres from the place of the old one.
+s26|T|curious|So who was the best pupil? The six who never missed a day? Norwich, who came back six times? Or the fans who built their own chair?[P0.7]
+s26|T|warm|Tell me in the comments, and tell me what you want to see next. Send this to a friend who is always late. And subscribe to Clubopedia.||Tell me in the comments, and tell me what you want to see next. Send this to a friend who is always late. And subscribe to Club-o-pedia.
+s26|T|dry|School is over. And could somebody please tell Ipswich, which room they are in tomorrow?[J][P1.6]

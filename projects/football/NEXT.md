@@ -6,3 +6,7 @@ Rules: true facts only, two sources each; nothing on disasters, deaths, violence
 
 ## Next film (chosen Dec 26 evening after the channel check: age ranking 7,654 and still about 85 views an hour, the rest under 150)
 3. **size** (DONE, pack sent Dec 26) = "How Big Is Your Club REALLY? All 20 Premier League Clubs Ranked by Size (2026/27)". Evidence: YouTube suggests "ranking premier league clubs by size"; Pitch Side 540k, Rory Jennings 241k and 114k, Hashtag House 20k: almost all are opinion debates of 35 minutes or more. Ours: numbers only, 11 minutes. Five scales: trophies, seasons in the top division, average crowd, yearly income, followers. Look: old natural history museum, every club is weighed and gets an animal of its size (real old prints), from the smallest to the whale.
+
+## Channel check Dec 27 2026, 07:25 UTC
+Ranked by age 8,913 (about 1,000 more overnight), lowest point 119 to 107 (14 hours old), lost stadiums 172, Christmas 164, 10 subscribers. Four finished films wait for upload: trial, size, houses, names.
+4. **school** (IN PRODUCTION) = "All 22 Original Premier League Clubs, Ranked: Who Never Left?". Evidence: "The 22 Original Premier League Clubs, Ranked by How Far They Fell" 296k views in two weeks from a channel with 625 subscribers. Ours: an old teacher reads the school register, ranked by seasons in the Premier League (then by points), 35 boxes per club, riddle "last after the first week = number one". Replaces the pixel film (original22), which stays unsent; its facts and photos are used here.
