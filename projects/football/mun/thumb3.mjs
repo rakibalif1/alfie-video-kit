@@ -1,0 +1,12 @@
+// node thumb3.mjs OUT CUTDIR : owner's idea, Pochettino + Bruno + Rashford as a triangle of cut-outs (studio_kit/cutout.py makes the cut-outs)
+import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');
+const[,,O,C]=process.argv,K='/home/user/alfie-video-kit/projects/football/kit/fonts/',b=f=>fs.readFileSync(f).toString('base64');
+const css=`<style>@font-face{font-family:A;src:url(data:font/woff2;base64,${b(K+'alfa.woff2')})}@font-face{font-family:B;src:url(data:font/woff2;base64,${b(K+'bc800.woff2')})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#111;font-family:A;color:#fff}.f{position:absolute;inset:0}.t{position:absolute;line-height:.98;white-space:nowrap;-webkit-text-stroke:18px #121113;paint-order:stroke fill;filter:drop-shadow(0 7px 0 rgba(0,0,0,.55))}.y{position:absolute;background:#fff;color:#121113;font-family:B;line-height:1;padding:8px 18px 10px;box-shadow:0 8px 0 rgba(0,0,0,.45);white-space:nowrap;transform:rotate(-2deg)}img{position:absolute}</style>`;
+const st=w=>`filter:${[[w,0],[-w,0],[0,w],[0,-w]].map(([x,y])=>`drop-shadow(${x}px ${y}px 0 #fff)`).join(' ')} drop-shadow(0 6px 18px rgba(0,0,0,.6))`;
+const im=(n,x,y,h,e='')=>`<img src="data:image/png;base64,${b(`${C}/${n}.png`)}" style="left:${x}px;top:${y}px;height:${h}px;${st(4)} ${e}">`,t=(x,y,z,s,c='')=>`<div class=t style="left:${x}px;top:${y}px;font-size:${z}px;${c}">${s}</div>`,Y='color:#FFE14D';
+const bg=`<div class=f style="background:url(data:image/jpeg;base64,${b('/home/user/mun/raw/cstad.jpg')}) center 60%/1400px;filter:grayscale(1) contrast(1.15) brightness(.6)"></div><div class=f style="background:radial-gradient(circle at 73% 40%,rgba(214,16,38,.75),rgba(120,6,18,.82) 45%,rgba(15,10,10,.95) 100%)"></div>`;
+const tx=(s)=>t(36,60,122,'HE DID')+t(36,184,122,'IT')+t(34,314,s,'BEFORE',Y)+`<div class=y style="left:42px;top:560px;font-size:86px">LAST TO SAFE</div>`;
+const T={
+D_trio_he_did_it_before:bg+im('bruno',395,120,860)+im('rashu',988,128,900)+im('poch',545,14,1060)+tx(124),
+E_trio_triangle:bg+im('poch',634,8,840)+im('bruno',470,255,800)+im('rashu',955,275,800)+tx(124)};
+const br=await chromium.launch(),p=await br.newPage({viewport:{width:1280,height:720}});for(const k in T){await p.setContent(css+T[k]);await p.evaluate(()=>document.fonts.ready.then(()=>1));await p.waitForTimeout(200);await p.screenshot({path:`${O}/${k}.jpg`,type:'jpeg',quality:92})}await br.close();
