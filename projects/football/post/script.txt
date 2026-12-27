@@ -1,0 +1,85 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line (a laugh follows). P = the old postman. One match = one angry letter
+s0|P|story|Every club in the Premier League hates another club. And almost every time, it is a neighbour.
+s0|P|curious|One of these quarrels has to do with a cup of coffee. One, with a rent bill. And one, with big ships, that suddenly drove straight past the other city.
+s0|P|tell|I am the postman. And in my bag, one match between two rivals, is one angry letter. So I counted the letters. Fifteen quarrels. All twenty clubs. From the thinnest bag, to the heaviest.
+s0|P|curious|And please look out for one man. He has a very big moustache. He started two of these quarrels. And both times, he thought it was a good idea.
+s0|P|dry|I only bring the letters. I do not write them. Please tell your dog.[J]
+s1|P|clear|Number fifteen. Thirty-six letters. Bournemouth, against Southampton.
+s1|P|tell|And here we have a small problem. Bournemouth writes to Southampton. But Southampton does not write back. Southampton writes to Portsmouth.
+s1|P|story|Between nineteen sixty and two thousand and eleven, these two clubs played each other five times. Five times, in more than fifty years.
+s1|P|dry|One letter every ten years. That is not a quarrel. That is a dentist appointment.[J]
+s2|P|clear|Number fourteen. Fifty-four letters. Hull City, against Grimsby Town.
+s2|P|story|Between them is a river, more than a mile wide. If you wanted to shout at your neighbour, you had to wait for the ferry. And then, in nineteen eighty-one, came the bridge. The longest of its kind in the whole world.
+s2|P|curious|So now they could finally visit each other. And in the last twenty-eight years, how many times did they play? Once.
+s2|P|dry|The longest bridge in the world. And at the other end, nobody opened the door.[J]
+s3|P|clear|Number thirteen. Eighty-two letters. Brentford, against Queens Park Rangers.
+s3|P|story|Some neighbours ask for sugar. In nineteen sixty-seven, Q P R asked for the stadium. They wanted to move in. And Brentford should simply stop.||Some neighbours ask for sugar. In nineteen sixty-seven, Queens Park Rangers asked for the stadium. They wanted to move in. And Brentford should simply stop.
+s3|P|warm|The fans said no, and Brentford lived. And today, they have a new stadium. The first time Q P R came to visit, Brentford won. Fifty-three years later.||The fans said no, and Brentford lived. And today, they have a new stadium. The first time the Rangers came to visit, Brentford won. Fifty-three years later.
+s3|P|dry|And this time, they checked that everybody went home again.[J]
+s4|P|clear|Number twelve. Ninety letters. Coventry City, against Leicester City.
+s4|P|tell|This quarrel is named after a motorway. The M sixty-nine. It is only twenty-four miles from one stadium to the other.||This quarrel is named after a motorway. The em sixty-nine. It is only twenty-four miles from one stadium to the other.
+s4|P|story|And then came the twenty-first of April, twenty twenty-six. One evening, two stadiums. Here, Coventry win five one, and are champions of the second division. And there, on the same evening, Leicester go down to the third.
+s4|P|dry|Twenty-four miles. That was the longest motorway in England that night.[J]
+s5|P|clear|Number eleven. Ninety-three letters. Chelsea, against Fulham. And here is the man with the moustache.
+s5|P|story|Around nineteen hundred and four, a man had a big stadium, and nobody to play in it. So he offered it to Fulham. And the chairman of Fulham, Henry Norris, looked at the rent. Fifteen hundred pounds a year. And he said, no, thank you.
+s5|P|curious|So the man with the stadium made his own club. Right there, in Fulham. And he called it Chelsea.
+s5|P|dry|Mister Norris saved fifteen hundred pounds a year. And he got Chelsea as a neighbour. For ever.[J]
+s5|P|tell|Remember that moustache. It is coming back.
+s6|P|clear|Number ten. A hundred and nine letters. Nottingham Forest, against Derby County.
+s6|P|story|Two cities, and one man between them. Brian Clough took Derby from the second division, and made them champions of England. Then he went to the neighbours. And he did exactly the same with Forest.
+s6|P|tell|Today, the winner of this game gets the Brian Clough Trophy. And the road from one city to the other, is called, Brian Clough Way.
+s6|P|dry|Imagine that. Your ex marries the neighbour. And then the council names your street after him.[J]
+s7|P|clear|Number nine. A hundred and sixteen letters. Leeds United, against Manchester United. And the most expensive phone call in Yorkshire.
+s7|P|story|November, nineteen ninety-two. Leeds are the champions of England. And their boss calls Manchester. Can we buy your defender, Denis Irwin? No, says Manchester. But while you are on the phone. What about Eric Cantona?
+s7|P|tell|A few days later, Cantona was gone. For about a million pounds. And six months later, Manchester United were champions, for the first time in twenty-six years.
+s7|P|dry|You call to buy a defender. And you sell the king. That is why I prefer letters.[J]
+s8|P|clear|Number eight. A hundred and twenty-two letters. Ipswich Town, against Norwich City.
+s8|P|tell|Two counties, and forty miles of fields. So people call it the Old Farm derby. And it goes all the way into the kitchen. The most famous mustard in England comes from Norwich. It was even the name on the shirts. And people say, there are Ipswich fans who will not eat it.
+s8|P|story|And then Ipswich waited for a win. One year. Five years. Ten years. Sixteen years. Until October, twenty twenty-five. Three one.
+s8|P|dry|Sixteen years without a win. And without mustard. Those were very dry sausages.[J]
+s9|P|clear|Number seven. A hundred and twenty-six letters. Aston Villa, against Birmingham City.
+s9|P|story|September, two thousand and two. A Villa player takes a throw-in, back to his own goalkeeper. It is the safest ball in football. The goalkeeper wants to stop it with his foot. And it rolls under his foot, into the goal.
+s9|P|curious|Now, a throw-in alone is never a goal. Unless somebody touches it. The referee said, he did. And everybody in Birmingham agreed.
+s9|P|dry|Three nil. I have lost many letters in my life. But never into my own postbox.[J]
+s9|P|tell|And since March, twenty nineteen, not one letter. They have not played each other for more than seven years.
+s10|P|curious|Six bags are left. And in one of them, something is very strange. After all those matches, both clubs have won exactly the same number. Which quarrel is it? You have five seconds.[P3.2]
+s11|P|clear|Number six. A hundred and forty-six letters. Crystal Palace, against Brighton. Fifty-two wins here. And fifty-two wins there.
+s11|P|story|And they are not even neighbours. There are forty miles between them. So here comes the coffee. December, nineteen seventy-six. A cup game, already played for the third time. Brighton get a penalty, and score. The referee says, again. They shoot again. Saved. And Palace win, one nil.
+s11|P|tell|Then the Brighton manager walks to the tunnel, and somebody throws coffee over him. And so the story goes, he takes some money out of his pocket, throws it on the floor, and tells the Palace fans, your club is not even worth that.
+s11|P|warm|In that same year, Palace fans were singing, Eagles. So Brighton needed a bird too. Before that, they were called the Dolphins. Now they sang, Seagulls.
+s11|P|dry|Which was clever. Have you ever tried to be angry, and sing the word, dolphin?[J]
+s12|P|clear|Number five. A hundred and sixty letters. Newcastle United, against Sunderland.
+s12|P|story|The oldest quarrel in my bag. Long before football, these two towns stood on different sides of a civil war. And then came December, nineteen hundred and eight. Half time in Newcastle. One one. And after that, Sunderland scored eight more. Nine one.
+s12|P|curious|Now guess who was champion at the end of that season. Newcastle. With nine points more than Sunderland.
+s12|P|dry|That is the best answer to an angry letter that I have ever seen. No words. Just the trophy.[J]
+s12|P|tell|And it is not only the mustard. In the nineties, the Newcastle manager was on television, for a breakfast cereal. In Sunderland, fans stopped buying it.
+s13|P|clear|Four bags are left. And number four has a hundred and ninety-nine letters. Manchester City, against Manchester United.
+s13|P|story|In the beginning, they were almost friends. In nineteen hundred and six, City were in big trouble. Seventeen players were banned, and had to be sold. And who came to the sale, with a shopping bag? United. Two years later, United were champions, for the first time ever.
+s13|P|tell|And City waited a hundred and three years for the perfect answer. In two thousand and nine, they signed a striker, who had just played for United. And they put up a huge blue poster in the middle of town. It said, Welcome to Manchester.
+s13|P|dry|And as a postman, I have to say this. Old Trafford is not in the city of Manchester. It is just over the border, in Trafford. Please write the correct address.[J]
+s13|P|curious|The next match is planned for March. It will be letter number two hundred.
+s14|P|clear|Number three. One letter more. Two hundred. Arsenal, against Tottenham. And look who is here. The moustache.
+s14|P|story|Henry Norris had a new club now. Woolwich Arsenal, down in the south-east. But not enough people came. So in nineteen thirteen, he packed the whole club, and moved it across the river. To a street, four miles from Tottenham.
+s14|P|curious|But that was only the first letter. In nineteen nineteen, Tottenham were last in the first division. And one place was free. The clubs could vote. Tottenham got eight votes. Arsenal were only in the second division. And Arsenal got eighteen.
+s14|P|tell|How did he do that? Nobody ever proved anything. But Arsenal went up. And they have never been down again.
+s14|P|story|And Tottenham had a parrot. A real one, from a trip to South America. And people say, that it died on the day of that vote. It is only a legend.
+s14|P|dry|The doctor wrote, natural causes. The other parrots wrote, Henry Norris.[J]
+s14|P|tell|And who has scored the most goals in this quarrel? Harry Kane, for Tottenham. As a little boy, he played for Arsenal. They sent him home.
+s14|P|warm|But I also carry other letters. In the war, Arsenal could not use their stadium. And who opened the door for them? Tottenham.
+s15|P|clear|Number two. Two hundred and nineteen letters. Liverpool, against Manchester United. And this quarrel is older than both clubs.
+s15|P|story|Manchester made the cotton. Liverpool had the harbour. And everything had to go through Liverpool, and everybody had to pay. Until Manchester had an idea. If we cannot go to the sea, then the sea must come to us.
+s15|P|tell|They dug for six years. Thirty-six miles. And in January, eighteen ninety-four, the big ships drove straight past Liverpool, to Manchester.
+s15|P|curious|And four months later, the two clubs met for the first time. Liverpool won, two nil. And they sent the club from Manchester down to the second division.
+s15|P|dry|Other people put up a fence. Manchester moved the sea.[J]
+s15|P|tell|And today, after more than a hundred and thirty years? Twenty league titles here. And twenty league titles there.
+s16|P|clear|So whose bag is the heaviest? Number one. Two hundred and forty-nine letters. Liverpool, against Everton.
+s16|P|story|And they do not only live in the same street. They lived in the same house. Everton played at Anfield first. And they were champions of England there, when Liverpool did not even exist.
+s16|P|tell|Then came the quarrel about the rent. Everton moved out, across the park. And the landlord had a stadium, and no team. He even wanted to keep the name, Everton. But that was not allowed. So he had to think of a new one.
+s16|P|warm|People call it the friendly derby. Because in this city, one brother is red, and one sister is blue. In nineteen eighty-four, they stood together at Wembley, and both sides sang the same word. Merseyside.
+s16|P|curious|And now look at the red cards. No other match in the Premier League has ever had more.
+s16|P|dry|Of course. You are never as angry as you are with your own family.[J]
+s17|P|warm|My bag is empty now. And I will tell you what I have learned. Nobody writes two hundred and forty-nine letters, to somebody he does not need.
+s17|P|quiet|Because imagine it. One morning, the house next door is empty. No lights. No songs. Nobody to beat.
+s17|P|curious|So now you write one. Who is your club's real rival? And did I put them in the wrong place? Tell me in the comments. And tell me what you want to see next.
+s17|P|warm|Send this to a friend from the other side of the street. And subscribe to Clubopedia.||Send this to a friend from the other side of the street. And subscribe to Club-o-pedia.
+s17|P|dry|And if your dog is reading this. I am not angry. I would just like my trousers back.[J]
