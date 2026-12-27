@@ -11,8 +11,12 @@ for f in ('pa/want.txt','pb/want.txt','nacredits.txt'):
     for q in rows(f):
         if len(q)>=4: M[q[0]]=[q[1],q[2],q[3],next((x for x in q[4:] if x.startswith('http')),'')]
 if os.path.exists(R+'credits_extra.json'): M.update(json.load(open(R+'credits_extra.json')))
-for k,o in {'boarw':'boar','brebr':'breb'}.items(): M[k]=M[o] # straightened / widened copies
-S=open(R+'engine/film.js').read()+open(R+'engine/run.js').read();C={}
+L=json.load(open(H+'lic.json'))
+for f in ('want.txt',):
+    for q in rows(f):
+        if len(q)>1 and q[1] in L and q[0].startswith('mo_'): v=L[q[1]];M[q[0]]=[q[1],v['lic'],v['by'],v['page']]
+for k,o in {'mo_mun3b':'mo_mun3','boarw':'boar','brebr':'breb'}.items(): M[k]=M[o] # straightened / widened copies
+S=re.sub(r"\['(mo_\w+)'",r'P.\1 ',open(R+'engine/board.js').read())+open(R+'engine/film.js').read()+open(R+'engine/run.js').read();C={}
 for l in open(R+'pics.txt'):
     q=[x.strip() for x in l.split('|')]
     if len(q)<2 or l.startswith('#') or not re.search(r'P\.%s\b'%re.escape(q[0]),S):continue
