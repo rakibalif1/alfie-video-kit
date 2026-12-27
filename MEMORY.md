@@ -593,3 +593,9 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE (Dec 27 2026): ALWAYS NAMES AND REAL FACES (Clubopedia)
 - Always say player and manager names, always show their photo, only photos that are free to use (licence checked, photographer credited). This wins over the older lines "no modern photos of players" and "blur badges": badges inside a free photo may stay. Agency photos and TV pictures stay forbidden.
 - TIMELY FILMS: when big news breaks for a big club (Manchester United bottom at Christmas 2026), make a short film the same day; the comments show many Manchester fans. Check the table and the result on two sources just before the voice is recorded.
+
+## PHOTO BREAKTHROUGH (Dec 27 2026): how to get Wikimedia photos fast
+- Ask `https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/FILE/1280px-FILE` (sizes 330, 500, 960, 1280 only), NOT upload.wikimedia.org: forty photos came in ten minutes instead of four hours. Never ask for the original file: that causes the ten-minute wait. Tool: projects/football/mun/tools/dl.py (KEY | file name in want.txt, run lic.py first), one photo every four seconds.
+- Category pages (`commons.wikimedia.org/wiki/Category:NAME`) list the file names when the search is busy. Sets of real matches with today's players: "Manchester United v Arsenal, 2 December 2021", "Manchester United v Brentford, 2 May 2022", "Brentford vs Sunderland, 5 September 2026", World Cup 2026 player photos by Bryan Berlin.
+- Modern colour stock (CC0): `cc0.py find` with soccer, stadium, gym, running, lemons, newspaper, phone. Bernabeu and the Bayern stadium are in there.
+- OWNER RULE: films about today's clubs use TODAY'S players and modern colour photos; old black-and-white photos only for a real old story or one joke.
