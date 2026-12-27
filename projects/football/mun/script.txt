@@ -1,0 +1,71 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). B = one storyteller. [P1] = silence after the line. Lines marked in sound.py J get a laugh.
+s1|B|surprised|Turn the Premier League table upside down, and Manchester United are top.[P1.6]
+s1|B|story|The right way up, it is Christmas 2026, and they are last. Number twenty out of twenty.||The right way up, it is Christmas twenty twenty-six, and they are last. Number twenty out of twenty.
+s1|B|tense|The last time they were bottom of the top division at Christmas was 1936. Ninety years ago.||The last time they were bottom of the top division at Christmas was nineteen thirty-six. Ninety years ago.
+s1|B|tell|That season ended badly. And then came one of the strangest twists in English football.
+s1|B|curious|Only four clubs have ever been last at Christmas in the Premier League and stayed up. One of them was saved by a Manchester United legend.
+s1|B|excited|And tonight, against Nottingham Forest, something finally changed.[P0.5]
+s2|B|story|First, how did this happen? Go back to May. Manchester United finish third, and everybody is smiling.
+s2|B|warm|Michael Carrick, who won the league here five times as a player, gets a two-year contract.
+s2|B|hopeful|The Champions League is coming back to Old Trafford. What could go wrong?
+s2|B|dry|First match of the season. Hull City two, Manchester United nil.
+s2|B|excited|Second match. Five goals against Ipswich, and three of them from the captain, Bruno Fernandes. Panic over.[P0.8]||Second match. Five goals against Ipswich, and three of them from the captain, Bruno Fernandez. Panic over.
+s2|B|dry|Panic not over. After that came eleven league matches without a single win.[P0.4]
+s2|B|tell|They drew four all with Aston Villa. They lost four nil at Liverpool. They lost four nil at home to Brentford.
+s2|B|dry|If four is your lucky number, it was a wonderful autumn.[P1.6]
+s2|B|serious|On the twelfth of November, Carrick lost his job. Six days later came Mauricio Pochettino.||On the twelfth of November, Carrick lost his job. Six days later came Mauricio Pochetteeno.
+s2|B|tell|He is the first United manager from outside Europe. He is also the first who lost five of his first six matches.
+s2|B|tense|Five days before Christmas, away at Arsenal. Fernandes scores twice. United still lose, three two.||Five days before Christmas, away at Arsenal. Fernandez scores twice. United still lose, three two.
+s2|B|serious|Sixteen matches. Two wins. Eleven points. Last.
+s2|B|tell|After that match, people asked Fernandes about going down. It won't happen to Manchester United, he said.||After that match, people asked Fernandez about going down. It won't happen to Manchester United, he said.
+s2|B|quiet|There is one small problem. It already did.[P0.8]
+s3|B|story|December 1936. Britain has just lost its king. Edward the Eighth gave up the throne for the woman he loved.||December nineteen thirty-six. Britain has just lost its king. Edward the Eighth gave up the throne for the woman he loved.
+s3|B|dry|Manchester United are giving things up too. Mostly goals.[P1.6]
+s3|B|tell|They had only just come up from the second division. After nineteen matches, they had won three.
+s3|B|surprised|One of those three was against Manchester City. Nearly sixty-nine thousand people came to watch.
+s3|B|story|The manager was Scott Duncan. This is him as a young player, many years before United gave him grey hair.[P1.5]
+s3|B|curious|So they were last at Christmas. What did they do next? Listen carefully, because it may sound familiar.
+s3|B|excited|On Christmas Day, yes, they played on Christmas Day, United beat Bolton, one nil.
+s3|B|excited|Three days later they beat Bolton again, four nil. On New Year's Day they beat Sunderland, the champions of England.
+s3|B|hopeful|Three wins in eight days. It looked like a rescue.[P0.5]
+s3|B|quiet|It was not. In the next four months they won only four more matches. They finished twenty-first out of twenty-two, and they went down.
+s3|B|curious|And who became the champions of England that same season?[P0.8]
+s3|B|dry|Manchester City. For the first time in their history.[P0.9]
+s4|B|story|Imagine that summer. Your club goes down, and your neighbour has the trophy in his window.
+s4|B|tense|But now comes the twist. Look what happens only one year later.
+s4|B|excited|United finish second, and come straight back up.
+s4|B|tell|City score eighty goals. Nobody in the whole division scores more. And City go down.[P0.5]
+s4|B|surprised|The champions of England, relegated the very next season. It never happened before, and it has never happened again.
+s4|B|dry|I would love to tell you that United planned it.[P1.6]
+s4|B|warm|And in the team that came back up were three young men. Johnny Carey, Jack Rowley and Stan Pearson.
+s4|B|proud|Ten years later, a new manager called Matt Busby won the F A Cup with them. Rowley scored two, Pearson scored one, and Carey was the captain.
+s4|B|kind|So the first great United team began to grow in the worst years. Remember that, if you are a fan.
+s5|B|curious|But that was ninety years ago. What do the numbers say today?
+s5|B|serious|Thirty-four Premier League seasons are finished. Thirty of the teams that were last at Christmas went down.
+s5|B|dry|If that was the weather forecast, you would build a boat.[P1.6]
+s5|B|hopeful|But four teams got away. And two of those stories have Manchester United hidden inside.
+s5|B|story|Number one. West Bromwich Albion, 2005. At Christmas they were eight points from safety.||Number one. West Bromwich Albion, two thousand and five. At Christmas they were eight points from safety.
+s5|B|surprised|Their manager was Bryan Robson. Yes, that Bryan Robson. No player was captain of Manchester United for longer.
+s5|B|tense|On the last day they were still last. They had to win, and they needed help from other matches.
+s5|B|excited|They did win. And part of the help came from Southampton, where Manchester United won, two one.
+s5|B|warm|This is that afternoon. Nobody had ever escaped from there before.
+s5|B|story|Number two. Sunderland, 2014, with Gus Poyet. On the way out of trouble, they even won at Old Trafford.||Number two. Sunderland, twenty fourteen, with Gus Poyet. On the way out of trouble, they even won at Old Trafford.
+s5|B|tell|Number three. Leicester City, 2015. Nigel Pearson's team won seven of their last nine matches.||Number three. Leicester City, twenty fifteen. Nigel Pearson's team won seven of their last nine matches.
+s5|B|surprised|And only one year later, with Jamie Vardy in attack, Leicester were champions of England.
+s5|B|dry|United fans, please stay calm. I can see you looking for the open bus.[P1.6]
+s5|B|story|Number four. Wolves, 2023. On Christmas Day they announced a new striker. His name was Matheus Cunha.||Number four. Wolves, twenty twenty-three. On Christmas Day they announced a new striker. His name was Mattay-us Coon-ya.
+s5|B|excited|Wolves climbed from last to thirteenth. And where does Cunha play today? Manchester United.||Wolves climbed from last to thirteenth. And where does Coon-ya play today? Manchester United.
+s5|B|hopeful|So one man in that dressing room has already done it.[P0.5]
+s6|B|excited|So, tonight. Two days after Christmas, Old Trafford, and Nottingham Forest come to visit.
+s6|B|tense|Half time, nil nil. You could almost hear the whole stadium thinking about 1936.[P1.5]||Half time, nil nil. You could almost hear the whole stadium thinking about nineteen thirty-six.
+s6|B|excited|Two minutes after the break, Youri Tielemans scores. Four minutes later, Marcus Rashford. Two nil.||Two minutes after the break, Yoori Teelemans scores. Four minutes later, Marcus Rashford. Two nil.
+s6|B|proud|And that is how it ends. Manchester United two, Nottingham Forest nil.
+s6|B|relieved|Fourteen points. Manchester United are not last any more.
+s7|B|honest|So are they safe now? No. And I have to be honest with you.
+s7|B|serious|In 1936, they also won their next match. And they still went down.||In nineteen thirty-six, they also won their next match. And they still went down.
+s7|B|hopeful|But every great escape begins with one win. And this can be the one.
+s7|B|tell|Twenty-one matches are left. Sunderland are next, on the thirtieth of December.
+s7|B|curious|Now it is your turn. Will Manchester United stay up? Write yes or no in the comments.
+s7|B|dry|Manchester City fans may vote too. But be kind. You remember 1938.[P1.6]||Manchester City fans may vote too. But be kind. You remember nineteen thirty-eight.
+s7|B|warm|If you know a United fan, share this film. They need a friend this year.
+s7|B|kind|Subscribe to Clubopedia, and tell me what you want to see next.||Subscribe to Club-o-pedia, and tell me what you want to see next.
