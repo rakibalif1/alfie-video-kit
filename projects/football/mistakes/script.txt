@@ -1,0 +1,75 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line, a laugh follows. S = the shop assistant at the returns desk
+s0|S|story|This club let a player go, for almost nothing. Then it paid eighty-nine million pounds, to get the same player back. And then he left for nothing. Again.
+s0|S|tell|And another club paid more than fifteen million pounds, for forty-eight minutes of football.
+s0|S|warm|Welcome to the returns desk. Twenty Premier League clubs are standing in the queue. They all bought something very expensive. And they all want their money back.
+s0|S|tell|The rule is simple. What the club paid, minus what it got back. Wages are not even counted. We start with the smallest receipt, and we finish with the biggest.
+s0|S|warm|And one thing is important. A good player can be a bad buy. Shoes can be beautiful, and still be the wrong size.
+s0|S|dry|Next, please. Do you have your receipt? No. Nobody ever has.[J]
+s1|S|clear|Number twenty. Brentford. They lost about two million pounds.
+s1|S|tell|In twenty twenty, they bought a young striker, Halil Dervisoglu, for a reported three million euros. He scored one goal. Later, Galatasaray took him for about half a million.||In twenty twenty, they bought a young striker, Halil Dervishoglu, for a reported three million euros. He scored one goal. Later, Galatasaray took him for about half a million.
+s1|S|dry|Two million. For the other clubs in this queue, that is a tip.[J]
+s1|S|tell|But listen to what really hurts. Their owner, Matthew Benham, says Brentford could have signed Eberechi Eze, for about four million. In twenty twenty-five, Arsenal paid sixty.||But listen to what really hurts. Their owner, Matthew Benham, says Brentford could have signed Eberechi Ezay, for about four million. In twenty twenty-five, Arsenal paid sixty.
+s2|S|clear|Number nineteen. Ipswich Town. Three point one million.
+s2|S|tell|In two thousand and one, Ipswich had just finished fifth. So they went shopping. They bought Finidi George, who had won the Champions League with Ajax. One year later, Ipswich were relegated. And in two thousand and three, they paid him, to end the contract.||In two thousand and one, Ipswich had just finished fifth. So they went shopping. They bought Finiddy George, who had won the Champions League with Ajax. One year later, Ipswich were relegated. And in two thousand and three, they paid him, to end the contract.
+s2|S|dry|In a normal shop, you bring something back, and you get money. Ipswich brought it back, and paid again.[J]
+s3|S|clear|Number eighteen. Newcastle United. About seven and a half million.
+s3|S|tell|In two thousand and five, their manager, Graeme Souness, bought Albert Luque from Spain, for about nine million. Two years later, he was gone. He scored one league goal. Only one. But he scored it in the derby, at Sunderland.||In two thousand and five, their manager, Graeme Souness, bought Albert Lukeh from Spain, for about nine million. Two years later, he was gone. He scored one league goal. Only one. But he scored it in the derby, at Sunderland.
+s3|S|dry|So if you ask in Newcastle, that is a completely normal price.[J]
+s4|S|clear|Number seventeen. Hull City. About ten million.
+s4|S|tell|On the last day of the window in twenty fourteen, Hull broke their record for Abel Hernandez. Four years later, his contract was over, and Hull got nothing. And in between, they sold a left back to Liverpool, for about eight million. His name was Andrew Robertson. He won the Champions League. And the league.
+s4|S|dry|So Hull kept the receipt for the wrong man.[J]
+s5|S|clear|Number sixteen. Sunderland. Also about ten million.
+s5|S|tell|They bought Jack Rodwell from Manchester City, on a five year contract. His wages were reported at seventy thousand pounds a week. Then Sunderland went down. And then they went down again. But the big contract stayed up.
+s5|S|dry|Dear customers. Please read the small letters, before you sign. Not after.[J]
+s6|S|clear|Number fifteen. Brighton. About twelve million. And Brighton are the cleverest shoppers in England.
+s6|S|tell|They buy cheap, and they sell for a fortune. But in twenty eighteen, they paid a reported seventeen million for Alireza Jahanbakhsh, the top scorer of the Dutch league. He scored two league goals. One of them was an overhead kick against Chelsea. It was the goal of the month.||They buy cheap, and they sell for a fortune. But in twenty eighteen, they paid a reported seventeen million for Alireza Jahanbaksh, the top scorer of the Dutch league. He scored two league goals. One of them was an overhead kick against Chelsea. It was the goal of the month.
+s6|S|dry|One goal like that costs about six million. But they will never forget it.[J]
+s7|S|clear|Number fourteen. Bournemouth. Fifteen million.
+s7|S|tell|In twenty sixteen, the manager, Eddie Howe, broke the club record. Bournemouth paid Liverpool fifteen million for Jordon Ibe. After four years, the contract was over, and he left for nothing.
+s7|S|dry|Their stadium had about eleven thousand seats. For that money, they could have given every single fan more than a thousand pounds. And a pie.[J]
+s8|S|clear|Number thirteen. Leeds United. Fifteen and a half million. For forty-eight minutes.
+s8|S|tell|In January twenty twenty, Leeds and their manager, Marcelo Bielsa, borrowed Jean-Kévin Augustin from Leipzig. The contract said, if Leeds go up, they must buy him. He played forty-eight minutes. Leeds went up. But Leeds said, sorry, too late, the date is over. Leipzig went to court. And in the end, Leeds had to pay a reported fifteen and a half million.||In January twenty twenty, Leeds and their manager, Marcelo Bielsa, borrowed Jean-Kévin Ogustan from Leipzig. The contract said, if Leeds go up, they must buy him. He played forty-eight minutes. Leeds went up. But Leeds said, sorry, too late, the date is over. Leipzig went to court. And in the end, Leeds had to pay a reported fifteen and a half million.
+s8|S|dry|That is more than three hundred thousand pounds a minute. I know taxi drivers who are still crying with joy.[J]
+s9|S|clear|Number twelve. Aston Villa. Eighteen million.
+s9|S|tell|In twenty eleven, Darren Bent was the most expensive player in the history of the club. In his first game, he scored the winning goal against Manchester City. Wonderful. Then Villa lent him to Fulham. And to Brighton. And to Derby. And in twenty fifteen, they let him go for nothing.
+s9|S|dry|Everybody has one thing in the garage, that all the neighbours have borrowed.[J]
+s10|S|clear|Number eleven. Nottingham Forest. Twenty million, says Sky Sports. Other reports say less.
+s10|S|tell|In twenty twenty-two, Forest came back to the Premier League, after twenty-three years. And the manager, Steve Cooper, got a whole new team. Emmanuel Dennis was new player number fourteen. And the summer was not over. Later, he was lent to three different clubs. In twenty twenty-five, Forest ended his contract.
+s10|S|dry|You should never go to the supermarket, when you are hungry.[J]
+s11|S|clear|A short break. In the British Museum, there is a clay tablet, almost four thousand years old. A man writes to a shop. He paid for good copper, and he got bad copper. It is the oldest customer complaint in the world.
+s11|S|dry|So people have always bought the wrong thing. But nobody in that shop ever paid eighty-nine million, for a midfielder.[J]
+s11|S|tell|Ten clubs have gone home. Together, they lost about one hundred and thirteen million pounds. But the first two clubs on this list lost more than that. Alone. Which two? You have five seconds.[P3.2]
+s12|S|clear|Number ten. Liverpool. Twenty million.
+s12|S|tell|The thirty-first of January, twenty eleven. It is the last evening of the window. Chelsea pay fifty million for Fernando Torres. So Liverpool, and Kenny Dalglish, have a full wallet, and only a few hours. They buy Andy Carroll for thirty-five million. The papers are ready just before eleven at night. Two years later, West Ham pay fifteen.
+s12|S|dry|Never go shopping five minutes before the shop closes. The staff will sell you anything.[J]
+s13|S|clear|Number nine. Crystal Palace. About twenty-two million.
+s13|S|tell|In twenty sixteen, they paid twenty-seven million for Christian Benteke. And it worked. Seventeen goals in the first season. Then three. Then one. Then two. Later, he scored ten again. But in twenty twenty-two, he went to Washington, to a team with a new manager. Wayne Rooney.
+s13|S|dry|It worked perfectly, for exactly one year. I am sorry, sir. That is how long the guarantee is.[J]
+s14|S|clear|Number eight. Fulham. Twenty-five million.
+s14|S|tell|In twenty eighteen, Fulham bought Jean Michaël Seri. One summer before, he was almost a Barcelona player. Everybody was amazed that little Fulham could get him. Then Fulham went down. They lent him to Istanbul, and to Bordeaux. And in twenty twenty-two, he left for nothing.||In twenty eighteen, Fulham bought Jean Michaël Serry. One summer before, he was almost a Barcelona player. Everybody was amazed that little Fulham could get him. Then Fulham went down. They lent him to Istanbul, and to Bordeaux. And in twenty twenty-two, he left for nothing.
+s14|S|dry|If Barcelona puts something back on the shelf, look at it twice.[J]
+s15|S|clear|Number seven. Everton. Twenty-seven million.
+s15|S|tell|In twenty eighteen, under Sam Allardyce, Everton bought Cenk Tosun from Besiktas, for a reported twenty-seven million. Three years later, they lent him back to Besiktas. And one year after that, Besiktas got him back for nothing.||In twenty eighteen, under Sam Allardyce, Everton bought Cenk Tossoon from Beshiktash, for a reported twenty-seven million. Three years later, they lent him back to Beshiktash. And one year after that, Beshiktash got him back for nothing.
+s15|S|dry|So Besiktas did not really sell him. They rented him out. For twenty-seven million.[J]||So Beshiktash did not really sell him. They rented him out. For twenty-seven million.
+s16|S|clear|Number six. Manchester City. Thirty-two million.
+s16|S|tell|In twenty fourteen, that was a record for a defender in England. Eliaquim Mangala, from Porto. Two years later, they lent him to Valencia. Then to Everton. And in twenty nineteen, Valencia took him for good. For nothing.
+s16|S|dry|Try it at home for a year. If you like it, keep it. That is not a football club. That is a mattress shop.[J]
+s17|S|clear|Number five. Coventry City. Thirty-three million. And they did not lose it on a player. They lost it on their own home.
+s17|S|tell|In November twenty twenty-two, the stadium in Coventry was for sale. Mike Ashley got it for seventeen million. Coventry's new owner, Doug King, offered twenty-five. But he came too late. So Coventry were guests in their own stadium. In twenty twenty-five, King bought it from Ashley. For a reported fifty million.
+s17|S|dry|Same stadium. Same seats. Thirty-three million more. That is the most expensive traffic jam in history.[J]
+s18|S|clear|Number four. Tottenham Hotspur. Fifty-five million.
+s18|S|tell|In twenty nineteen, Mauricio Pochettino got a new midfielder, Tanguy Ndombele. The most expensive player in the history of the club. Fifty-five million, to Lyon. Then Spurs lent him out. To whom? To Lyon. Then to Naples, where he became the champion of Italy. Then to Istanbul, where he became the champion of Turkey. And then Spurs ended the contract.||In twenty nineteen, Mauricio Pochettino got a new midfielder, Tanguy Endombelleh. The most expensive player in the history of the club. Fifty-five million, to Lyon. Then Spurs lent him out. To whom? To Lyon. Then to Naples, where he became the champion of Italy. Then to Istanbul, where he became the champion of Turkey. And then Spurs ended the contract.
+s18|S|dry|He won the league two times, while he was a Tottenham player. Only not with Tottenham.[J]
+s19|S|clear|Number three. Arsenal. Seventy-two million.
+s19|S|tell|In twenty nineteen, Arsenal bought Nicolas Pépé from Lille. It was reported that they paid for him slowly, over five years. The manager, Unai Emery, said later that he had wanted a different player, Wilfried Zaha. After four years, Pépé left for nothing.||In twenty nineteen, Arsenal bought Nicolas Peppay from Lille. It was reported that they paid for him slowly, over five years. The manager, Unai Emery, said later that he had wanted a different player, Wilfried Zaha. After four years, Peppay left for nothing.
+s19|S|dry|Do you know that feeling? The telephone is gone. But you are still paying for the telephone.[J]
+s20|S|clear|Number two. Chelsea. Seventy-two and a half million. And they did it with a player, who had already been theirs.
+s20|S|tell|In twenty fourteen, Chelsea sold Romelu Lukaku to Everton, for twenty-eight million. In twenty twenty-one, they bought him back, for the manager, Thomas Tuchel. Ninety-seven and a half million. One season later, they sent him away again. And in twenty twenty-four, he went to Naples, for about twenty-five.
+s20|S|dry|Sold low. Bought high. Sold low. If Chelsea give you tips about money, please hold your wallet.[J]
+s21|S|clear|One customer is left. The biggest receipt in the shop. Number one. Manchester United. Eighty-nine million pounds. Paul Pogba.
+s21|S|tell|In twenty twelve, he is nineteen years old. His contract ends. The manager, Alex Ferguson, cannot keep him, and he goes to Juventus, for almost nothing. Four years later, José Mourinho wants him. The price is now eighty-nine million. At that time, no player in the world had ever cost more.
+s21|S|tell|In twenty twenty-two, his contract ends again. And he leaves again. For nothing. And where does he go? To Juventus.
+s21|S|dry|So Juventus got him for almost nothing, sold him for eighty-nine million, and got him back for nothing. If they ever ring at your door again, please, stay very quiet.[J]
+s22|S|clear|Twenty clubs. Twenty receipts. Together, about five hundred and sixty million pounds. And in January, the shop opens again.
+s22|S|warm|So which one was the biggest mistake? And which mistake of your own club did I forget? Write it in the comments, and tell me what you want to see next. Send this to a friend who always buys the wrong thing. And subscribe to Clubopedia.
+s22|S|dry|And no. I am sorry. You cannot return this video.[J][P1.6]

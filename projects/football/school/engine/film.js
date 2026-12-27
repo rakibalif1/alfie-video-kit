@@ -27,6 +27,7 @@ function note(t,r,L,{x=1430,y=690,rot=3,z=92,end}={}){const a=at(r),u=t-a,k=back
 tag=function(n,k=1){X.save();X.translate(108,100);X.scale(back(k,2),back(k,2));X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=18;X.fillStyle=PAPER;X.beginPath();X.arc(0,0,66,0,7);X.fill();X.shadowColor='transparent';X.strokeStyle=RINK;X.lineWidth=7;X.beginPath();X.arc(0,0,54,.3,6.9);X.stroke();X.fillStyle=RINK;F('Al',58);X.textAlign='center';X.fillText(n,0,21);X.restore()};
 // all pictures of one script line. L(scene,line,[words where pictures 2,3.. start],draw). Keys s07c1, s07c2 ..
 function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0')+'abcdefghijkl'[j],K=[1,2,3,4,5,6,7,8].map(n=>kk+n).filter(k=>k in P),R=[o.from||q+"-.15",...W2.map(w=>typeof w=='string'?(/^s\d+\./.test(w)?w:q+':'+w+'-.15'):w)];if(!K.length){console.log('NO LINE PICTURE '+kk);K.push(kk+1)}if(K.length<R.length)console.log('FEWER PICTURES '+kk+' '+K.length+' of '+R.length);K.slice(0,R.length).forEach((k,n)=>shot(R[n],k,...(V[k]||[]),f,o))}
+const NAMES=[];/* [word, name, until (word or seconds)]: a white name strip at the top */
 const ln=(s,i)=>LN.filter(q=>q.scene==s)[i],late=(s,i,d=.75)=>ln(s,i).end-d;
 const jk=(i,j,Lz,o={},d)=>{const r=late('s'+i,j,d);cue('note',r);return t=>note(t,r,Lz,o)};
 /* club(scene): chalkboard with the number, then the first photo with the register over it for the whole first line */
@@ -51,7 +52,7 @@ L(2,3,['They'],jk(2,3,['Dear Santa,','please send 3 points'],{z:84,x:1370}));
 /* 20 Ipswich */
 club(3,['Ipswich']);
 L(3,1,['They'],t=>{const e='s3.1:They-.15';[['Up','2023: UP',OKG],['Up/2','2024: UP',OKG],['Down','2025: DOWN',RINK],['Up/3','2026: UP',OKG]].forEach(([w,s,c],i)=>wh(t,'s3.1:'+w+'-.1',s,300+i*440,[780,680,860,700][i],96,{c,end:e}));S(t,'s3.1:every-.1','EVERY SINGLE YEAR',960,890,190)});sc(...['Up','Up/2','Down','Up/3','every'].map(w=>'s3.1:'+w+'-.1'));
-L(3,2,['Better','One/2'],t=>{S(t,'s3.2:fifth-.1','2001: PLACE 5',960,890,210,{end:'s3.2:One/2-.15'});stamp(t,'s3.2:out-.1','OUT AGAIN',960,800,190)});sc('s3.2:fifth-.1');cue('stamp','s3.2:out-.1');
+L(3,2,['George','Better','One/2'],t=>{S(t,'s3.2:fifth-.1','2001: PLACE 5',960,890,210,{end:'s3.2:One/2-.15'});stamp(t,'s3.2:out-.1','OUT AGAIN',960,800,190)});sc('s3.2:fifth-.1');cue('stamp','s3.2:out-.1');
 L(3,3,['Ipswich'],jk(3,3,['Mind the sofa!'],{z:110}));
 /* 19 QPR */
 club(4,['Queens']);
@@ -87,7 +88,7 @@ L(10,2,['But'],jk(10,2,['Late: OK','Absent: NOT OK'],{z:100}));
 CLUBAT.push([at('s11.0-.2'),0]);{const q=ln('s11',0),a=at('s11.0:You-.1'),b=q.end+.15;cue('tick5',b);L(11,0,['And','Which'],t=>{S(t,'s11.0:Twelve-.1','12 CLUBS LEFT',960,890,210,{end:'s11.0:And-.15'});if(t>at('s11.0:And-.1')&&t<at('s11.0:Which-.15')){shade(500,.8);boxes('1'.repeat(35),84,800,43,7.2,cl((t-at('s11.0:And-.1'))/1.6),0)}S(t,'s11.0:Which-.1','WHICH 6 NEVER MISSED A DAY ?',960,890,145);if(t>b-.4&&t<b+3.2){const n=Math.max(1,5-Math.floor((t-b)/.62)),k=back(cl((t-b-(5-n)*.62)/.2),1.5);X.save();X.translate(960,440);X.scale(k,k);X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;X.fillStyle=PAPER;X.beginPath();X.arc(0,0,210,0,7);X.fill();X.shadowColor='transparent';X.strokeStyle=RINK;X.lineWidth=16;X.stroke();X.fillStyle=RINK;F('Al',270);X.textAlign='center';X.fillText(n,0,96);X.restore()}});sc('s11.0:Twelve-.1','s11.0:Which-.1')}
 /* 12 Leeds */
 club(12,['Leeds']);
-L(12,1,['They/2','And','And/2'],t=>{S(t,'s12.1:champions-.1','CHAMPIONS OF ENGLAND',960,890,180,{end:'s12.1:And-.15'});S(t,'s12.1:twentyone-.1','21 AWAY GAMES',960,890,210,{end:'s12.1:And/2-.15'});stamp(t,'s12.1:not-.1','WINS: 0',960,790,240)});sc('s12.1:champions-.1','s12.1:twentyone-.1');cue('stamp','s12.1:not-.1');
+L(12,1,['They/2','Eric','And','And/2'],t=>{S(t,'s12.1:champions-.1','CHAMPIONS OF ENGLAND',960,890,180,{end:'s12.1:And-.15'});S(t,'s12.1:twentyone-.1','21 AWAY GAMES',960,890,210,{end:'s12.1:And/2-.15'});stamp(t,'s12.1:not-.1','WINS: 0',960,790,240)});sc('s12.1:champions-.1','s12.1:twentyone-.1');cue('stamp','s12.1:not-.1');
 L(12,2,['when'],jk(12,2,['Hello mum!'],{z:130}));
 /* 11 Palace */
 club(13,['Crystal']);
@@ -95,7 +96,7 @@ L(13,1,['No','Do/2','Oldham/2'],t=>{S(t,'s13.1:fortynine-.1','49 POINTS, AND OUT
 L(13,2,['between'],jk(13,2,['Do not go now!'],{z:112}));
 /* 10 Blackburn */
 club(14,['And'],{end:'s14.0:And+.2'});
-L(14,1,['Four','That','And','It'],t=>{S(t,'s14.1:Blackburn-.1','1995: CHAMPIONS',960,890,200,{end:'s14.1:Four-.15'});stamp(t,'s14.1:relegated-.1','1999: OUT',960,800,210,{end:'s14.1:And-.15'});S(t,'s14.1:chicken-.1','A CHICKEN',960,890,230)});sc('s14.1:Blackburn-.1','s14.1:chicken-.1');cue('stamp','s14.1:relegated-.1');
+L(14,1,['thirtyfour','Four','That','And','It'],t=>{S(t,'s14.1:Blackburn-.1','1995: CHAMPIONS',960,890,200,{end:'s14.1:thirtyfour-.15'});stamp(t,'s14.1:relegated-.1','1999: OUT',960,800,210,{end:'s14.1:And-.15'});S(t,'s14.1:chicken-.1','A CHICKEN',960,890,230)});sc('s14.1:Blackburn-.1','s14.1:chicken-.1');cue('stamp','s14.1:relegated-.1');
 L(14,2,[],jk(14,2,['Player of the match'],{z:92,x:1380}));
 /* 9 Southampton */
 club(15,['And']);
@@ -119,7 +120,7 @@ L(19,2,['The'],jk(19,2,['Finished: 08:59'],{z:104}));
 /* 5 Tottenham */
 club(20,[],{fill:.7});
 L(20,1,['One','That','I'],t=>{S(t,'s20.1:how-.1','HOW MANY POINTS ?',960,890,190,{end:'s20.1:One-.15'});S(t,'s20.1:One-.1','1,992 POINTS',960,890,230,{end:'s20.1:That-.15'});S(t,'s20.1:That-.1','1992',960,890,300)});sc('s20.1:how-.1','s20.1:One-.1','s20.1:That-.1');
-L(20,2,['They/2','before'],t=>{stamp(t,'s20.2:minus-.1','- 12 POINTS',960,800,210,{end:'s20.2:They/2-.15'});stamp(t,'s20.2:all-.1','+ 12 POINTS',960,800,210,{c:OKG})});cue('stamp','s20.2:minus-.1');cue('stamp','s20.2:all-.1');
+L(20,2,['Then','They/3','before'],t=>{stamp(t,'s20.2:minus-.1','- 12 POINTS',960,800,210,{end:'s20.2:Then-.15'});stamp(t,'s20.2:all-.1','+ 12 POINTS',960,800,210,{c:OKG})});cue('stamp','s20.2:minus-.1');cue('stamp','s20.2:all-.1');
 L(20,3,['And'],jk(20,3,['Date: 1992. Good.'],{z:96}));
 /* 4 Chelsea */
 club(21,['Chelsea'],{pts:1});
@@ -127,7 +128,7 @@ L(21,1,['But','In/3','After'],t=>{S(t,'s21.1:Five-.1','5 x CHAMPIONS',960,890,21
 L(21,2,['He'],jk(21,2,['Seat reserved'],{z:112}));
 /* 3 Liverpool */
 club(22,['Liverpool'],{pts:1});
-L(22,1,['And','It','In/2'],t=>{S(t,'s22.1:eighteen-.1','18 TITLES',960,890,230,{end:'s22.1:And-.15'});S(t,'s22.1:twenty-.1','2020 !',960,890,260,{end:'s22.1:In/2-.15'});S(t,'s22.1:computer-.1','TOO MANY COMPUTER GAMES',960,890,155)});sc('s22.1:eighteen-.1','s22.1:twenty-.1','s22.1:computer-.1');
+L(22,1,['And','It','Klopp','In/2'],t=>{S(t,'s22.1:eighteen-.1','18 TITLES',960,890,230,{end:'s22.1:And-.15'});S(t,'s22.1:twenty-.1','2020 !',960,890,260,{end:'s22.1:In/2-.15'});S(t,'s22.1:computer-.1','TOO MANY COMPUTER GAMES',960,890,155)});sc('s22.1:eighteen-.1','s22.1:twenty-.1','s22.1:computer-.1');
 L(22,2,['and'],jk(22,2,['Signed: every mum'],{z:94}));
 /* 2 Arsenal */
 club(23,['Arsenal'],{pts:1});
@@ -136,7 +137,7 @@ L(23,2,['you'],jk(23,2,['Chapter 12,','still 0 : 0'],{z:112}));
 /* 1 Manchester United */
 club(24,['Manchester'],{pts:1});
 L(24,1,['Game','Game/2','And'],t=>{S(t,'s24.1:lose-.1','GAME 1: LOST',960,890,200,{end:'s24.1:Game/2-.15'});S(t,'s24.1:lose/2-.1','GAME 2: LOST 0 : 3',960,890,190,{end:'s24.1:And-.15'});stamp(t,'s24.1:Number-.1','22 OF 22',960,790,250)});sc('s24.1:lose-.1','s24.1:lose/2-.1');cue('stamp','s24.1:Number-.1');
-L(24,2,['by','And'],t=>{stamp(t,'s24.2:champions-.1','CHAMPIONS',960,800,210,{c:OKG,end:'s24.2:by-.15'});S(t,'s24.2:ten-.1','BY 10 POINTS',960,890,210,{end:'s24.2:And-.15'});S(t,'s24.2:twelve-.1','... AND 12 MORE',960,890,220)});sc('s24.2:ten-.1','s24.2:twelve-.1');cue('stamp','s24.2:champions-.1');
+L(24,2,['And','by','After'],t=>{stamp(t,'s24.2:champions-.1','CHAMPIONS',960,800,210,{c:OKG,end:'s24.2:by-.15'});S(t,'s24.2:ten-.1','BY 10 POINTS',960,890,210,{end:'s24.2:After-.15'});S(t,'s24.2:twelve-.1','... AND 12 MORE',960,890,220)});sc('s24.2:ten-.1','s24.2:twelve-.1');cue('stamp','s24.2:champions-.1');
 L(24,3,['Wait'],t=>S(t,'s24.3:Wait-.1','WAIT UNTIL MAY',960,890,220));sc('s24.3:Wait-.1');
 /* the empty chair */
 CLUBAT.push([at('s25.0-.2'),0]);L(25,0,['They','In','One/2'],t=>{S(t,'s25.0:ninety-.1','90 KILOMETRES AWAY',960,890,190,{end:'s25.0:One/2-.15'});wh(t,'s25.0:Milton-.1','NEW NAME: MILTON KEYNES DONS',960,890,135)});sc('s25.0:ninety-.1','s25.0:Milton-.1');
@@ -146,3 +147,5 @@ L(25,2,['And','It'],t=>{S(t,'s25.2:seventyeight-.1','78 GAMES, 0 DEFEATS',960,89
 {const O=[24,23,22,21,20,19,17,16,15,14,13,12,10,9,8,7,6,5,4,3,2,1],A=at('s26.0-.15'),E2=at('s26.0:Or-.15');cue('reg',A+.4,60);scene(A,(t,u)=>{X.fillStyle=PAPER;X.fillRect(0,0,W,H);X.strokeStyle='rgba(60,110,190,.25)';X.lineWidth=2;for(let y=20;y<H;y+=46){X.beginPath();X.moveTo(0,y);X.lineTo(W,y);X.stroke()}X.strokeStyle='rgba(200,20,43,.45)';X.beginPath();X.moveTo(560,0);X.lineTo(560,H);X.stroke();const hi=t<at('s26.0:Norwich-.15')?i=>i>18:i=>i==7;O.forEach((i,n)=>{const y=16+n*46,on=t<at('s26.0:The/2-.1')||hi(i);X.globalAlpha=on?1:.28;X.textAlign='right';X.fillStyle=RINK;F('B8',36);X.fillText(n+1,62,y+34);X.textAlign='left';X.fillStyle=PEN;let z=40;while(TW(C[i][0],'Ka',z)>470)z--;X.fillText(C[i][0],80,y+35);boxes(C[i][1],580,y+3,34,3.2,cl((u-n*.045)/1.3),1);X.globalAlpha=1})},'table');shot('s26.0:Or-.15','s26a1',...(V.s26a1||[]),t=>S(t,'s26.0:own-.1','THEIR OWN CHAIR',960,890,210));sc('s26.0:own-.1')}
 L(26,1,['Send','And/2'],t=>{S(t,'s26.1:Tell-.1','WHO IS YOUR BEST PUPIL ?',960,890,165,{end:'s26.1:Send-.15'});wh(t,'s26.1:Send-.1','SEND IT TO A LATE FRIEND',960,890,165,{end:'s26.1:subscribe-.15'});S(t,'s26.1:subscribe-.1','SUBSCRIBE',960,890,240)});sc('s26.1:Tell-.1','s26.1:Send-.1','s26.1:subscribe-.1');
 L(26,2,['which'],jk(26,2,['Ipswich: room 1 ? 2 ?'],{z:88,x:1370}));
+/* names (owner rule, Dec 27 2026: always say and show who it is) */
+NAMES.push(['s2.2:Dave-.05','DAVE BASSETT','s2.2:He-.15'],['s3.2:George-.05','GEORGE BURLEY','s3.2:Better-.15'],['s4.1:Les-.05','LES FERDINAND','s4.1:Above-.15'],['s7.2:Jeremy-.05','JEREMY GOSS','s7.2:won-.15'],['s8.1:Gordon-.05','GORDON STRACHAN','s8.1:So-.15'],['s8.1:Frank-.05','FRANK LAMPARD',2.6],['s9.2:Paul-.05','PAUL SMITH',1.8],['s10.0:Bryan-.05','BRYAN ROBSON','s10.0:And-.15'],['s12.1:Eric-.05','ERIC CANTONA','s12.1:And-.15'],['s14.1:Alan-.05','ALAN SHEARER: 34 GOALS','s14.1:Four-.15'],['s15.1:Graeme-.05','GRAEME SOUNESS','s15.1:I-.15'],['s15.1:Ali-.05','ALI DIA','s15.1:For-.15'],['s16.1:Steve-.05','STEVE LOMAS','s16.1:But-.15'],['s17.1:Jack-.05','JACK GREALISH','s17.1:And-.15'],['s19.1:Graham-.05','GRAHAM STUART','s19.1:Everton/2-.15'],['s20.2:J-.05','JÜRGEN KLINSMANN','s20.2:They/3-.15'],['s22.1:Klopp-.05','JÜRGEN KLOPP','s22.1:In/2-.15'],['s23.1:Thierry-.05','THIERRY HENRY','s23.1:And/2-.15'],['s24.2:Eric-.05','ERIC CANTONA','s24.2:And-.15']);

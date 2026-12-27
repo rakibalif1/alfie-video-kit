@@ -3,7 +3,7 @@
 L(0,0,['steal','One/2','And'],t=>{S(t,'s0.0:pickpockets-.1','STEAL FROM THEM',1400,930,124,{end:'s0.0:One/2-.15'});S(t,'s0.0:own/2-.1','OWN THE CITY',960,900,190,{end:'s0.0:And-.15'});S(t,'s0.0:blamed-.1','BLAME THE SHIRT',960,900,190)});sc('s0.0:pickpockets-.1','s0.0:own/2-.1','s0.0:blamed-.1');cue('gavel',.12);cue('crowd',.2,20);
 L(0,1,['The'],t=>{S(t,'s0.1:twenty-.1','ALL 20 IN COURT',960,250,170,{end:'s0.1:The-.15'});sheet(t,'s0.1:charge-.1','1 - 20',['EVERYBODY HATES YOU.'])});sc('s0.1:twenty-.1');cue('print','s0.1:charge');cue('type',at('s0.1:charge')+.5,20);cue('gavel','s0.1:hates+.7');
 L(0,2,['which','We'],t=>{blk(t,'s0.2:asks-.1','YOUGOV ASKED BRITAIN',960,900,150,{end:'s0.2:We-.15'});wht(t,'s0.2:least-.1','20 = LEAST HATED',960,700,150);S(t,'s0.2:number-.1','1 = MOST HATED',960,930,170)});sc('s0.2:asks-.1','s0.2:least-.1','s0.2:number-.1');
-L(0,3,['And','stay'],t=>S(t,'s0.3:jury-.1','YOU ARE THE JURY',960,240,170,{end:'s0.3:And-.15'}));sc('s0.3:jury-.1');JUR.push([at('s0.3:guilty')-.1,at('s0.3:And')-.1]);cue('stamp','s0.3:guilty');cue('stamp','s0.3:guilty+.35');
+L(0,3,['And','stay'],t=>S(t,'s0.3:jury-.1','YOU ARE THE JURY',960,240,170,{end:'s0.3:And-.15'}));sc('s0.3:jury-.1');JUR.push([at('s0.3:guilty')-.1,at('s0.3:And/2')-.1]);cue('stamp','s0.3:guilty');cue('stamp','s0.3:guilty+.35');
 /* 20 */
 club(1,20,'BRIGHTON',8,'s01a1','s01b1',['NOT A FOOTBALL CLUB.','A SHOP.'],'','eight');
 L(1,2,['price','hundred/2'],t=>{ex(t,'s1.2','A');wht(t,'s1.2:sold-.1','MOISÉS CAICEDO',960,900,170,{end:'s1.2:price-.15'});S(t,'s1.2:price','£100 MILLION',960,880,220,{end:'s1.2:hundred/2-.1'});S(t,'s1.2:hundred/2-.1','UP TO £115 MILLION',960,880,190)});sc('s1.2:sold-.1','s1.2:price','s1.2:hundred/2-.1');

@@ -17,7 +17,7 @@ HOW THE RANKING WORKS
 The order is not our opinion. It is the "disliked by" figure on the YouGov page of every club (people in Britain), read in December 2026. The pages show no date and no sample size, and YouGov updates them, so the numbers can change. Clubs with the same percentage are close together: their order between each other means little. The "charges" are jokes. The stories behind them are facts.
 
 GOOD TO KNOW
-The pickpockets at Arsenal were reported by The Athletic in 2024. The case about Manchester City and the league's money rules is not finished, so this film says nothing about it. The people in old pictures have nothing to do with the clubs: they are there to show what a word means.
+The pickpockets at Arsenal were reported by The Athletic in 2024. The case about Manchester City and the league's money rules is not finished, so this film says nothing about it. The charges are jokes about clubs, never about a person in a picture. The people in the old pictures have nothing to do with the clubs: they are there to show what a word means.
 
 SOURCES
 YouGov: https://yougov.com (search for the name of the club)
