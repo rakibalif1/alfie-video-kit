@@ -1,6 +1,6 @@
 #!/bin/bash
 # everything for YouTube in one folder (after finish.sh and deliver.sh).  pack.sh [text]
-cd /home/user/mun; F=full/final; N=manchester_united_bottom_at_christmas_newspaper_canvas_chatterbox; K=/home/user/alfie-video-kit; R=$K/projects/football/mun
+cd /home/user/mun; F=full/final; N=why_manchester_united_will_bounce_back_newspaper_canvas_chatterbox; K=/home/user/alfie-video-kit; R=$K/projects/football/mun
 python3 - <<'P'
 import json,re
 R='/home/user/alfie-video-kit/projects/football/mun/';D='/home/user/mun/';C=json.load(open(R+'credits.json'));L={};full=[]
@@ -21,7 +21,7 @@ python3 $K/tools/make_upload_pack.py --out pack --video $F/${N}_MASTER.mp4 --tit
 for t in pack/03_THUMBNAIL_?_?_*; do mv $t $(echo $t | sed "s/_\([ABC]\)_\1_/_\1_/"); done
 cp credits_all.txt pack/CREDITS_all.txt
 cat > pack/00_START_HERE.md <<'G'
-# Upload guide: Manchester United bottom at Christmas
+# Upload guide: Why Manchester United Will Bounce Back
 Uploading takes about 10 minutes. First look at the top right: the channel must be **Clubopedia**.
 
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
