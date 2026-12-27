@@ -31,8 +31,10 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - If a date is disputed, say it in the video. Say how the ranking is made in the first minute.
 
 ## Rights
-- No match clips, TV pictures, commentary, badges, league logos, official kit designs or modern press photos. Plain shirts in club colours, drawn stadiums, maps, charts, free photos with credit.
-- Thumbnails: 2 to 4 big words, real photo background, no player's face that suggests support.
+- **NAMES AND FACES (owner rule, Dec 27 2026, wins over older rules): ALWAYS say the names of players and managers, new and old, and show their real photo**, in their shirt if the photo has it. Only photos with a free licence (Wikimedia Commons CC BY / CC BY-SA / CC0, national archives) with the photographer credited. Small badges or sponsors inside a free photo may stay; never use a badge as our own graphic.
+- Still never: match clips, TV pictures, commentary, agency or press photos, photos from Google or club websites, league logos, anything that looks official or as if a player supports us.
+- Name people only with facts two good sources agree on. No insults, no private life, no injuries as a joke.
+- Thumbnails: 2 to 4 big words, real photo background, a player's free photo is fine, never as if he supports us.
 - Description always says: independent, not connected to any club, league or association.
 
 ## HOW WE REPLY TO COMMENTS (owner rule, Dec 27 2026)

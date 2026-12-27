@@ -589,3 +589,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## OWNER RULE (Dec 27 2026): COMMENTS ON CLUBOPEDIA
 - At every channel check read the comments too (projects/football/tools/comments.py). For each one not answered: write a humble, welcoming reply to copy and paste, and remind the owner in every message until it is on YouTube. Full rule: projects/football/CHANNEL.md, "HOW WE REPLY TO COMMENTS".
 - Before an upload, look if viewers' corrections are handled in that film. The names film got three new lines this way (names/tools/patch1.py + splice.py: change a finished film in 15 minutes instead of an hour).
+
+## OWNER RULE (Dec 27 2026): ALWAYS NAMES AND REAL FACES (Clubopedia)
+- Always say player and manager names, always show their photo, only photos that are free to use (licence checked, photographer credited). This wins over the older lines "no modern photos of players" and "blur badges": badges inside a free photo may stay. Agency photos and TV pictures stay forbidden.
+- TIMELY FILMS: when big news breaks for a big club (Manchester United bottom at Christmas 2026), make a short film the same day; the comments show many Manchester fans. Check the table and the result on two sources just before the voice is recorded.
