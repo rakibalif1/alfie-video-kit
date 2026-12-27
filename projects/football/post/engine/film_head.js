@@ -39,6 +39,9 @@ function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0'
 const ln=(s,i)=>LN.filter(q=>q.scene==s)[i],late=(s,i,d=.75)=>ln(s,i).end-d;
 const jk=(i,j,Lz,o={},d)=>{const r=late('s'+i,j,d);cue('note',r);return t=>note(t,r,Lz,o)};
 /* labels: T(scene,line,[[word,text,size,kind,{x,y,c,until}],...]) every label ends when the next one starts */
-const T=(i,j,A)=>{const q='s'+i+'.'+j+':',f=A.map((b,n)=>{const[w,s,z,kd='S',o={}]=b,e=o.until?q+o.until+'-.15':o.keep?undefined:A[n+1]?q+A[n+1][0]+'-.12':undefined,r=q+w+'-.1';cue(kd=='st'?'stamp':'sign',r);const y=o.y||(kd=='st'?800:890),x=o.x||960,p={...o,end:e};delete p.y;return kd=='st'?t=>stamp(t,r,s,x,y,z,p):kd=='wh'?t=>wh(t,r,s,x,y,z,p):t=>S(t,r,s,x,y,z,p)});return t=>f.forEach(g=>g(t))};
+// a label belongs to ONE picture: it starts early enough to be read there and ends with it
+const LAB=[],lab0=(r,min)=>{const t=at(r),n=SHOTS.findIndex(q=>q[0]>t+.35),z=n<0?TL.dur:SHOTS[n][0],b=SHOTS[(n<0?SHOTS.length:n)-1][0];return[Math.max(b+.08,Math.min(Math.max(t,b),z-1.5),min),z]};
+const T=(i,j,A)=>{const q='s'+i+'.'+j+':';let W=null;const refs=A.map(b=>q+b[0]+'-.1'),calc=()=>{let last=-9;W=refs.map((r,n)=>{const[s,z]=lab0(r,last+1);last=s;return[s,z]})};A.forEach((b,n)=>{const c={kd:b[3]=='st'?'stamp':'sign',f:()=>{W||calc();return W[n][0]}};LAB.push(c)});
+const f=A.map((b,n)=>{const[w,s,z,kd='S',o={}]=b,y=o.y||(kd=='st'?800:890),x=o.x||960,p={...o};delete p.y;const g=kd=='st'?stamp:kd=='wh'?wh:S;return t=>{W||calc();const a=W[n][0],nx=W[n+1]?W[n+1][0]-.02:1e9;p.end=o.keep?undefined:Math.min(nx,o.until?at(q+o.until+'-.15'):Math.max(W[n][1]+.05,a+.9));g(t,a,s,x,y,z,p)}});return t=>f.forEach(g=>g(t))};
 /* club(scene): number card, then the first photo with the letter over it for the whole first line */
 function club(i,W2=[],o={}){const q='s'+i+'.0',t0=at(q)-.72,e=ln('s'+i,0).end+.1;WALLS.push([t0,PLACE(i)]);CLUBAT.push([at(q)+.2,PLACE(i)]);cue('wall',t0);const a=at(q)+.2;cue('reg',a+.35,NL(i));cue('circle',a+1.9);L(i,0,W2,t=>{reg(t,a,i,{end:o.end?at(o.end):undefined,fill:o.fill});o.f&&o.f(t)})}
