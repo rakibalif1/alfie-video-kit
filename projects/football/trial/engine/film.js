@@ -6,7 +6,7 @@ L(0,2,['which','We'],t=>{blk(t,'s0.2:asks-.1','YOUGOV ASKED BRITAIN',960,900,150
 L(0,3,['And','stay'],t=>S(t,'s0.3:jury-.1','YOU ARE THE JURY',960,240,170,{end:'s0.3:And-.15'}));sc('s0.3:jury-.1');JUR.push([at('s0.3:guilty')-.1,at('s0.3:And')-.1]);cue('stamp','s0.3:guilty');cue('stamp','s0.3:guilty+.35');
 /* 20 */
 club(1,20,'BRIGHTON',8,'s01a1','s01b1',['NOT A FOOTBALL CLUB.','A SHOP.'],'','eight');
-L(1,2,['price','hundred/2'],t=>{ex(t,'s1.2','A');wht(t,'s1.2:sold-.1','MOISÉS CAICEDO',960,900,170,{end:'s1.2:price-.15'});S(t,'s1.2:price','£100 MILLION',960,880,220,{end:'s1.2:hundred/2-.1'});S(t,'s1.2:hundred/2-.1','UP TO £115 MILLION',960,880,190)});sc('s1.2:one-.1','s1.2:price','s1.2:hundred/2-.1');
+L(1,2,['price','hundred/2'],t=>{ex(t,'s1.2','A');wht(t,'s1.2:sold-.1','MOISÉS CAICEDO',960,900,170,{end:'s1.2:price-.15'});S(t,'s1.2:price','£100 MILLION',960,880,220,{end:'s1.2:hundred/2-.1'});S(t,'s1.2:hundred/2-.1','UP TO £115 MILLION',960,880,190)});sc('s1.2:sold-.1','s1.2:price','s1.2:hundred/2-.1');
 L(1,3,['Unless'],t=>df(t,'s1.3'));
 /* 19 */
 club(2,19,'BRENTFORD',9,'s02a1','s02b1',['PLAYING FOOTBALL','WITH A CALCULATOR.'],'','Nine');
@@ -59,7 +59,7 @@ L(13,3);L(13,4,[],t=>{df(t,'s13.4');S(t,'s13.4:more-.1','MOST SEASONS AT THE TOP
 /* 8 */
 club(14,8,'LEEDS UNITED',18,'s14a1','s14b1',['CHAMPIONS OF EUROPE.','WHEN THEY ARE NOT.'],'','Eighteen');
 L(14,2,['fans','sing'],t=>{ex(t,'s14.2','A');blk(t,'s14.2:lost-.1','1975: LOST 2 - 0',960,880,190,{end:'s14.2:fans-.15'});hand(t,'s14.2:champions-.1','champions of Europe!',960,880,160)});sc('s14.2:lost-.1');nc('s14.2:champions-.1');
-L(14,3);L(14,4,['because','sent','In/2','prize'],t=>{t<at('s14.4:In')-.1&&ex(t,'s14.4','B');S(t,'s14.4:two-.1','£200,000',960,880,220,{end:'s14.4:because-.1'});wht(t,'s14.4:Marcelo-.1','MARCELO BIELSA',960,900,170,{end:'s14.4:In/2-.15'});t>at('s14.4:In/2')-.15&&df(t,'s14.4:In/2');S(t,'s14.4:prize-.1','FAIR PLAY PRIZE',960,880,190)});sc('s14.4:two-.1','s14.4:prize-.1');
+L(14,3);L(14,4,['because','sent','In/2','prize'],t=>{t<at('s14.4:In')-.1&&ex(t,'s14.4','B');S(t,'s14.4:two-.1','£200,000',960,880,220,{end:'s14.4:because-.1'});wht(t,'s14.4:Marcelo-.1','MARCELO BIELSA',960,960,120,{end:'s14.4:sent-.15'});t>at('s14.4:In/2')-.15&&df(t,'s14.4:In/2');S(t,'s14.4:prize-.1','FAIR PLAY PRIZE',960,880,190)});sc('s14.4:two-.1','s14.4:prize-.1');
 /* 7 */
 club(15,7,'LIVERPOOL',20,'s15a1','s15b1',['TRYING TO OWN','A CITY.'],'','Twenty');
 L(15,2,['office','People'],t=>{ex(t,'s15.2','A');no(t,'s15.2:word-.1','s15.2:no-.1','LIVERPOOL ™',960,880,200)});sc('s15.2:word-.1');nc('s15.2:no-.1');
@@ -78,7 +78,7 @@ L(17,5,['and']);L(17,6,[],t=>{df(t,'s17.6');S(t,'s17.6:every-.1','EVERY EUROPEAN
 club(18,4,'ARSENAL',25,'s18a1','s18b1',['TWO STRANGE','STORIES.'],'','twenty');
 L(18,2,['So','Eight/2','never'],t=>{ex(t,'s18.2','A');blk(t,'s18.2:nineteen-.1','1919',960,880,220,{end:'s18.2:vote-.15'});S(t,'s18.2:Eighteen-.1','ARSENAL 18',490,880,140,{end:'s18.2:never-.15'});wht(t,'s18.2:Eight/2-.1','TOTTENHAM 8',1400,880,140,{end:'s18.2:never-.15'});S(t,'s18.2:never-.1','NEVER DOWN AGAIN',960,880,190)});sc('s18.2:nineteen-.1','s18.2:Eighteen-.1','s18.2:Eight/2-.1','s18.2:never-.1');
 L(18,3,['manager','hired','dinner'],t=>{ex(t,'s18.3','B');blk(t,'s18.3:reported-.1','REPORTED IN 2024',960,880,170,{end:'s18.3:manager-.15'});wht(t,'s18.3:Arteta-.4','MIKEL ARTETA',960,900,170,{end:'s18.3:hired-.15'});S(t,'s18.3:pickpockets-.1','HIRED: PICKPOCKETS',960,880,180)});sc('s18.3:reported-.1','s18.3:pickpockets-.1');
-L(18,4,['Normally']);L(18,5,['And'],t=>{df(t,'s18.5');blk(t,'s18.5:Wenger-.4','ARSÈNE WENGER',960,250,150,{end:'s18.5:And-.15'});wht(t,'s18.5:without-.1','2004: 0 DEFEATS',960,880,190,{end:'s18.5:And-.15'});S(t,'s18.5:champions-.1','CHAMPIONS 2026',960,880,200)});sc('s18.5:without-.1','s18.5:champions-.1');
+L(18,4,['Normally']);L(18,5,['And'],t=>{df(t,'s18.5');blk(t,'s18.5:Wenger-.4','ARSÈNE WENGER',960,900,150,{end:'s18.5:without-.15'});wht(t,'s18.5:without-.1','2004: 0 DEFEATS',960,880,190,{end:'s18.5:And-.15'});S(t,'s18.5:champions-.1','CHAMPIONS 2026',960,880,200)});sc('s18.5:without-.1','s18.5:champions-.1');
 /* 3 */
 club(19,3,'TOTTENHAM',26,'s19a1','s19b1',['THIS CHARGE GOES TO','A PLATE OF LASAGNE.'],'','Twenty');
 L(19,2,['night','morning','lose'],t=>{ex(t,'s19.2','A');blk(t,'s19.2:fourth-.1','2006: 4TH PLACE',960,880,190,{end:'s19.2:night-.15'});wht(t,'s19.2:ten-.1','10 PLAYERS SICK',960,880,190,{end:'s19.2:lose-.15'});S(t,'s19.2:Arsenal/2-.1','ARSENAL 4TH',960,880,200)});sc('s19.2:fourth-.1','s19.2:ten-.1','s19.2:Arsenal/2-.1');
@@ -87,7 +87,7 @@ L(19,4);L(19,5,['defeat','City/2'],t=>{ex(t,'s19.5','B');blk(t,'s19.5:defeat-.1'
 L(19,6,[],t=>{df(t,'s19.6');S(t,'s19.6:first-.1','1963: FIRST IN EUROPE',960,880,170)});sc('s19.6:first-.1');
 /* 2 */
 club(20,2,'MANCHESTER CITY',28,'s20a1','s20b1',['A SHORTAGE','OF FRIENDS.'],'','Twenty');
-L(20,2,['stadium','manager','man','stick'],t=>{ex(t,'s20.2','A');wht(t,'s20.2:six-.1','6 - 3',960,880,250,{end:'s20.2:stadium-.15'});wht(t,'s20.2:Pep-.1','PEP GUARDIOLA',960,900,170,{end:'s20.2:more-.15'});blk(t,'s20.2:more-.1','PLEASE COME !',960,880,190,{end:'s20.2:man/2-.15'});S(t,'s20.2:stick-.1','STICK TO COACHING',960,880,180)});sc('s20.2:six-.1','s20.2:more-.1','s20.2:stick-.1');
+L(20,2,['stadium','manager','man/2','stick'],t=>{ex(t,'s20.2','A');wht(t,'s20.2:six-.1','6 - 3',960,880,250,{end:'s20.2:stadium-.15'});wht(t,'s20.2:Pep-.1','PEP GUARDIOLA',960,900,170,{end:'s20.2:more-.15'});blk(t,'s20.2:more-.1','PLEASE COME !',960,880,190,{end:'s20.2:man/2-.15'});S(t,'s20.2:stick-.1','STICK TO COACHING',960,880,180)});sc('s20.2:six-.1','s20.2:more-.1','s20.2:stick-.1');
 L(20,3,['They'],t=>{ex(t,'s20.3','B');blk(t,'s20.3:Polish-.1','MADE IN POLAND',960,880,190)});sc('s20.3:Polish-.1');
 L(20,4);L(20,5,['So'],t=>wht(t,'s20.5:not-.1','NOT FINISHED',960,880,200));sc('s20.5:not-.1');
 L(20,6,['average'],t=>{df(t,'s20.6');blk(t,'s20.6:third-.1','THIRD DIVISION',960,880,190,{end:'s20.6:average-.15'});S(t,'s20.6:twenty-.1','28,000 STILL CAME',960,880,190)});sc('s20.6:third-.1','s20.6:twenty-.1');
