@@ -34,3 +34,10 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - No match clips, TV pictures, commentary, badges, league logos, official kit designs or modern press photos. Plain shirts in club colours, drawn stadiums, maps, charts, free photos with credit.
 - Thumbnails: 2 to 4 big words, real photo background, no player's face that suggests support.
 - Description always says: independent, not connected to any club, league or association.
+
+## HOW WE REPLY TO COMMENTS (owner rule, Dec 27 2026)
+- Claude writes the reply, the owner copies and pastes it. Humble, careful, never arguing. Order: thank them (say what was good about their comment) > our point in one calm line, or say plainly that we missed it > welcome them, make them feel part of the channel > one easy question (which club or story next?) or a kind ask to share.
+- Three to six short sentences, easy English. Never say we checked something we did not check. Never announce the next film. Not the same words twice.
+- Every channel check: `python3 projects/football/tools/comments.py` lists the comments we have not answered. Write each reply and REMIND the owner, in every chat message until it is on YouTube, whatever we are talking about.
+- When comments correct a fact, look if the next film says the same thing and fix it before upload.
+- Waiting since Dec 27: @paulgillan6585, @goonerak2913, @brianshockledge3241 (second comment), all on the age film.

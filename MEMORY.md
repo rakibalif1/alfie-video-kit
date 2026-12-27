@@ -585,3 +585,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - LESSONS: a cue word now matches the exact word first ("No" no longer matches "November"); `word/2` still counts beginnings of words. Check with the FINAL timing that no label sits on a mouth or on the last row of a table. Search a photo's own page for the place: a "stadium" picture was the rival's ground.
 - Count the finished pieces before joining (render.sh now stops when one is missing): one crashed piece almost made the film ten seconds too short. Archive photos can have a museum stamp stuck on them; round-camera street photos (Panoramax) must go through post/tools/pano_view.py first.
 - Finished and waiting for upload on Dec 27 (one a day): trial, school, size, houses, names, rivalries. Next film idea with evidence: NEXT.md number 6 (curses).
+
+## OWNER RULE (Dec 27 2026): COMMENTS ON CLUBOPEDIA
+- At every channel check read the comments too (projects/football/tools/comments.py). For each one not answered: write a humble, welcoming reply to copy and paste, and remind the owner in every message until it is on YouTube. Full rule: projects/football/CHANNEL.md, "HOW WE REPLY TO COMMENTS".
+- Before an upload, look if viewers' corrections are handled in that film. The names film got three new lines this way (names/tools/patch1.py + splice.py: change a finished film in 15 minutes instead of an hour).
