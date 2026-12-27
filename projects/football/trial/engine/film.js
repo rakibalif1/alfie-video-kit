@@ -6,7 +6,7 @@ L(0,2,['which','We'],t=>{blk(t,'s0.2:asks-.1','YOUGOV ASKED BRITAIN',960,900,150
 L(0,3,['And','stay'],t=>S(t,'s0.3:jury-.1','YOU ARE THE JURY',960,240,170,{end:'s0.3:And-.15'}));sc('s0.3:jury-.1');JUR.push([at('s0.3:guilty')-.1,at('s0.3:And')-.1]);cue('stamp','s0.3:guilty');cue('stamp','s0.3:guilty+.35');
 /* 20 */
 club(1,20,'BRIGHTON',8,'s01a1','s01b1',['NOT A FOOTBALL CLUB.','A SHOP.'],'','eight');
-L(1,2,['price','hundred/2'],t=>{ex(t,'s1.2','A');wht(t,'s1.2:one-.1','ONE PLAYER',960,900,190,{end:'s1.2:price-.15'});S(t,'s1.2:price','£100 MILLION',960,880,220,{end:'s1.2:hundred/2-.1'});S(t,'s1.2:hundred/2-.1','UP TO £115 MILLION',960,880,190)});sc('s1.2:one-.1','s1.2:price','s1.2:hundred/2-.1');
+L(1,2,['price','hundred/2'],t=>{ex(t,'s1.2','A');wht(t,'s1.2:sold-.1','MOISÉS CAICEDO',960,900,170,{end:'s1.2:price-.15'});S(t,'s1.2:price','£100 MILLION',960,880,220,{end:'s1.2:hundred/2-.1'});S(t,'s1.2:hundred/2-.1','UP TO £115 MILLION',960,880,190)});sc('s1.2:one-.1','s1.2:price','s1.2:hundred/2-.1');
 L(1,3,['Unless'],t=>df(t,'s1.3'));
 /* 19 */
 club(2,19,'BRENTFORD',9,'s02a1','s02b1',['PLAYING FOOTBALL','WITH A CALCULATOR.'],'','Nine');
@@ -22,7 +22,7 @@ L(4,2,['Milan/2','Bournemouth'],t=>{ex(t,'s4.2','A');blk(t,'s4.2:Milan/2-.1','MI
 L(4,3);L(4,4,['Now'],t=>{df(t,'s4.4');no(t,'s4.4:minus-.1','s4.4:survived-.1','-17 POINTS',960,880,190,{end:'s4.4:Now-.15'});S(t,'s4.4:Europe-.1','EUROPE',960,880,220)});sc('s4.4:minus-.1','s4.4:Europe-.1');nc('s4.4:survived-.1');
 /* 16 */
 club(5,16,'NEWCASTLE UNITED',12,'s05a1','s05b1',['CELEBRATING','TOO EARLY.'],'','Twelve');
-L(5,2,['April','Then','much'],t=>{ex(t,'s5.2','A');wht(t,'s5.2:twelve-.1','12 POINTS IN FRONT',960,880,170,{end:'s5.2:April-.15'});blk(t,'s5.2:gone-.1','GONE',960,880,220,{end:'s5.2:Then-.15'});hand(t,'s5.2:love-.1','he would LOVE it!',960,880,170)});sc('s5.2:twelve-.1','s5.2:gone-.1');nc('s5.2:love-.1');
+L(5,2,['April','Then','went','much'],t=>{ex(t,'s5.2','A');wht(t,'s5.2:twelve-.1','12 POINTS IN FRONT',960,880,170,{end:'s5.2:April-.15'});blk(t,'s5.2:gone-.1','GONE',960,880,220,{end:'s5.2:Then-.15'});wht(t,'s5.2:Kevin-.1','KEVIN KEEGAN',960,900,170,{end:'s5.2:went-.1'});hand(t,'s5.2:love-.1','he would LOVE it!',960,880,170)});sc('s5.2:twelve-.1','s5.2:gone-.1');nc('s5.2:love-.1');
 L(5,3,[],t=>S(t,'s5.3:second-.1','2ND PLACE',960,880,220));sc('s5.3:second-.1');
 L(5,4,['In/2'],t=>{df(t,'s5.4');blk(t,'s5.4:seventy-.1','70 YEARS',960,880,210,{end:'s5.4:In/2-.15'});S(t,'s5.4:won-.1','2025: FINALLY',960,880,200)});sc('s5.4:seventy-.1','s5.4:won-.1');
 /* 15 */
@@ -35,7 +35,7 @@ L(7,2,['got'],t=>{ex(t,'s7.2','A');blk(t,'s7.2:Ed-.1','ED SHEERAN',960,860,200,{
 L(7,3);L(7,4,['In/4','they/2'],t=>{ex(t,'s7.4','B');const e='s7.4:In/4-.15';wht(t,'s7.4:up-.1','2024 UP',380,880,130,{end:e});S(t,'s7.4:down-.1','2025 DOWN',960,880,130,{end:e});wht(t,'s7.4:up/2-.1','2026 UP',1530,880,130,{end:e});t>at('s7.4:In/4')-.15&&df(t,'s7.4:In/4');S(t,'s7.4:won-.1','1962: CHAMPIONS',960,880,190)});sc('s7.4:up-.1','s7.4:down-.1','s7.4:up/2-.1','s7.4:won-.1');
 /* 13 */
 club(8,13,'COVENTRY CITY',13,'s08a1','s08b1',['READING THE ANSWERS','DURING THE EXAM.'],'','Thirteen');
-L(8,2,['late','Sunderland'],t=>{ex(t,'s8.2','A');blk(t,'s8.2:nineteen-.1','1977',960,880,220,{end:'s8.2:late-.15'});wht(t,'s8.2:late','KICK-OFF: LATE',960,880,190,{end:'s8.2:Sunderland-.15'});blk(t,'s8.2:lost-.1','SUNDERLAND LOST',960,880,180)});sc('s8.2:nineteen-.1','s8.2:late','s8.2:lost-.1');
+L(8,2,['late','Sunderland','boss'],t=>{ex(t,'s8.2','A');blk(t,'s8.2:nineteen-.1','1977',960,880,220,{end:'s8.2:late-.15'});wht(t,'s8.2:late','KICK-OFF: LATE',960,880,190,{end:'s8.2:Sunderland-.15'});blk(t,'s8.2:lost-.1','SUNDERLAND LOST',960,880,180,{end:'s8.2:boss-.15'});wht(t,'s8.2:Jimmy-.1','JIMMY HILL',960,900,170)});sc('s8.2:nineteen-.1','s8.2:late','s8.2:lost-.1');
 L(8,3,['nobody'],t=>S(t,'s8.3:safe-.1','2 - 2 = BOTH SAFE',960,880,190));sc('s8.3:safe-.1');
 L(8,4);L(8,5,['cleared','And'],t=>{df(t,'s8.5:In');S(t,'s8.5:back-.1','BACK AFTER 25 YEARS',960,880,170)});sc('s8.5:back-.1');
 /* 12 */
@@ -44,7 +44,7 @@ L(9,2,['Of','fewest'],t=>{ex(t,'s9.2','A');blk(t,'s9.2:million-.1','1,000,000+ C
 L(9,3);L(9,4,['All'],t=>{df(t,'s9.4');no(t,'s9.4:four-.1','s9.4:still-.1','JUVENTUS 4 - 1',960,880,190,{end:'s9.4:All-.15'});S(t,'s9.4:final-.1','THE FINAL',960,880,210)});sc('s9.4:four-.1','s9.4:final-.1');nc('s9.4:still-.1');
 /* 11 */
 club(10,11,'SUNDERLAND',14,'s10a1','s10b1',['WINNING WITH','A BEACH BALL.'],'','Fourteen');
-L(10,2,['fan','Sunderland/2','flies'],t=>{ex(t,'s10.2','A');blk(t,'s10.2:Liverpool-.1','2009',960,880,220,{end:'s10.2:fan-.15'});S(t,'s10.2:goal/2-.1','IT COUNTS: 1 - 0',960,880,200)});sc('s10.2:Liverpool-.1','s10.2:goal/2-.1');
+L(10,2,['fan','Darren','flies'],t=>{ex(t,'s10.2','A');blk(t,'s10.2:Liverpool-.1','2009',960,880,220,{end:'s10.2:fan-.15'});wht(t,'s10.2:Darren-.05','DARREN BENT',960,900,170,{end:'s10.2:flies-.15'});S(t,'s10.2:goal/2-.1','IT COUNTS: 1 - 0',960,880,200)});sc('s10.2:Liverpool-.1','s10.2:goal/2-.1');
 L(10,3);L(10,4,['Now'],t=>{df(t,'s10.4');S(t,'s10.4:seventh-.1','7TH PLACE',960,880,210,{end:'s10.4:Now-.15'});S(t,'s10.4:Europe-.1','EUROPE',960,880,220)});sc('s10.4:seventh-.1','s10.4:Europe-.1');
 /* half time */
 CLUBAT.push([at('s11.0-.2'),0]);L(11,0,['Arsenal','One','Say'],t=>{const e='s11.0:One-.15',y=300;[['Arsenal','ARSENAL',480,330],['Liverpool','LIVERPOOL',1420,330],['Chelsea','CHELSEA',480,560],['Tottenham','TOTTENHAM',1420,560],['Both','MANCHESTER x 2',960,800]].forEach(([w,s,x,yy])=>blk(t,'s11.0:'+w+'-.1',s,x,yy,150,{end:e}));S(t,'s11.0:third-.1','1 IN 3',960,880,260,{end:'s11.0:Say-.15'});S(t,'s11.0:Say','YOUR NUMBER ONE ?',960,880,190)});sc(...['Arsenal','Liverpool','Chelsea','Tottenham','Both','third'].map(w=>'s11.0:'+w+'-.1'),'s11.0:Say');
@@ -59,16 +59,16 @@ L(13,3);L(13,4,[],t=>{df(t,'s13.4');S(t,'s13.4:more-.1','MOST SEASONS AT THE TOP
 /* 8 */
 club(14,8,'LEEDS UNITED',18,'s14a1','s14b1',['CHAMPIONS OF EUROPE.','WHEN THEY ARE NOT.'],'','Eighteen');
 L(14,2,['fans','sing'],t=>{ex(t,'s14.2','A');blk(t,'s14.2:lost-.1','1975: LOST 2 - 0',960,880,190,{end:'s14.2:fans-.15'});hand(t,'s14.2:champions-.1','champions of Europe!',960,880,160)});sc('s14.2:lost-.1');nc('s14.2:champions-.1');
-L(14,3);L(14,4,['because','sent','In/2','prize'],t=>{t<at('s14.4:In')-.1&&ex(t,'s14.4','B');S(t,'s14.4:two-.1','£200,000',960,880,220,{end:'s14.4:In/2-.15'});t>at('s14.4:In/2')-.15&&df(t,'s14.4:In/2');S(t,'s14.4:prize-.1','FAIR PLAY PRIZE',960,880,190)});sc('s14.4:two-.1','s14.4:prize-.1');
+L(14,3);L(14,4,['because','sent','In/2','prize'],t=>{t<at('s14.4:In')-.1&&ex(t,'s14.4','B');S(t,'s14.4:two-.1','£200,000',960,880,220,{end:'s14.4:because-.1'});wht(t,'s14.4:Marcelo-.1','MARCELO BIELSA',960,900,170,{end:'s14.4:In/2-.15'});t>at('s14.4:In/2')-.15&&df(t,'s14.4:In/2');S(t,'s14.4:prize-.1','FAIR PLAY PRIZE',960,880,190)});sc('s14.4:two-.1','s14.4:prize-.1');
 /* 7 */
 club(15,7,'LIVERPOOL',20,'s15a1','s15b1',['TRYING TO OWN','A CITY.'],'','Twenty');
 L(15,2,['office','People'],t=>{ex(t,'s15.2','A');no(t,'s15.2:word-.1','s15.2:no-.1','LIVERPOOL ™',960,880,200)});sc('s15.2:word-.1');nc('s15.2:no-.1');
-L(15,3,['United','white','They'],t=>{ex(t,'s15.3','B');blk(t,'s15.3:cup-.1','CUP FINAL 1996',960,880,190,{end:'s15.3:United-.15'});wht(t,'s15.3:cream-.1','CREAM WHITE SUITS',960,880,180,{end:'s15.3:They-.15'});S(t,'s15.3:They','0 - 1',960,880,260)});sc('s15.3:cup-.1','s15.3:cream-.1','s15.3:They');
+L(15,3,['Robbie','white','They'],t=>{ex(t,'s15.3','B');blk(t,'s15.3:cup-.1','CUP FINAL 1996',960,880,190,{end:'s15.3:Robbie-.15'});wht(t,'s15.3:Robbie-.05','ROBBIE FOWLER',960,900,170,{end:'s15.3:cream-.15'});wht(t,'s15.3:cream-.1','CREAM WHITE SUITS',960,880,180,{end:'s15.3:They-.15'});S(t,'s15.3:They','0 - 1',960,880,260)});sc('s15.3:cup-.1','s15.3:cream-.1','s15.3:They');
 L(15,4);L(15,5,['most','all'],t=>{df(t,'s15.5');S(t,'s15.5:most-.1','MOST LIKED: 35%',960,880,200)});sc('s15.5:most-.1');
 /* 6 */
 club(16,6,'ASTON VILLA',22,'s16a1','s16b1',['FORGETTING THINGS.'],'','Twenty');
 L(16,2,['In','season'],t=>{ex(t,'s16.2','A');no(t,'s16.2:Prepared-.1','s16.2:took-.1','PREPARED',960,880,210)});sc('s16.2:Prepared-.1');nc('s16.2:took-.1');
-L(16,3);L(16,4,['brain','In','won'],t=>{t<at('s16.4:In')-.1&&ex(t,'s16.4','B');no(t,'s16.4:Villa-.1','s16.4:West-.1','ASTON VILLA',560,880,150,{end:'s16.4:brain-.15'});S(t,'s16.4:West-.1','WEST HAM ?',1400,880,150,{end:'s16.4:brain-.15'});t>at('s16.4:In')-.15&&df(t,'s16.4:In');blk(t,'s16.4:idea-.1','THE FOOTBALL LEAGUE, 1888',960,880,150,{end:'s16.4:And-.1'});S(t,'s16.4:Europa-.1','EUROPA LEAGUE 2026',960,880,180)});sc('s16.4:Villa-.1','s16.4:West-.1','s16.4:idea-.1','s16.4:Europa-.1');nc('s16.4:West-.1');
+L(16,3);L(16,4,['brain','In','William','won'],t=>{t<at('s16.4:In')-.1&&ex(t,'s16.4','B');wht(t,'s16.4:David-.1','DAVID CAMERON',960,250,150,{end:'s16.4:brain-.15'});no(t,'s16.4:Villa-.1','s16.4:West-.1','ASTON VILLA',560,880,150,{end:'s16.4:brain-.15'});S(t,'s16.4:West-.1','WEST HAM ?',1400,880,150,{end:'s16.4:brain-.15'});t>at('s16.4:In')-.15&&df(t,'s16.4:In');wht(t,'s16.4:William-.05','WILLIAM McGREGOR',960,900,160,{end:'s16.4:idea-.15'});blk(t,'s16.4:idea-.1','THE FOOTBALL LEAGUE, 1888',960,880,150,{end:'s16.4:And-.1'});S(t,'s16.4:Europa-.1','EUROPA LEAGUE 2026',960,880,180)});sc('s16.4:Villa-.1','s16.4:West-.1','s16.4:idea-.1','s16.4:Europa-.1');nc('s16.4:West-.1');
 /* 5 */
 club(17,5,'CHELSEA',25,'s17a1','s17b1',['DANGEROUS','VEGETABLES.'],'','five');
 L(17,2,['In','Throw'],t=>{ex(t,'s17.2','A');S(t,'s17.2:celery-.1','CELERY',960,880,220,{end:'s17.2:In-.15'});blk(t,'s17.2:home-.1','BRING IT: GO HOME',960,680,160);S(t,'s17.2:banned-.1','THROW IT: BANNED',960,900,170)});sc('s17.2:celery-.1','s17.2:home-.1','s17.2:banned-.1');
@@ -77,8 +77,8 @@ L(17,5,['and']);L(17,6,[],t=>{df(t,'s17.6');S(t,'s17.6:every-.1','EVERY EUROPEAN
 /* 4 */
 club(18,4,'ARSENAL',25,'s18a1','s18b1',['TWO STRANGE','STORIES.'],'','twenty');
 L(18,2,['So','Eight/2','never'],t=>{ex(t,'s18.2','A');blk(t,'s18.2:nineteen-.1','1919',960,880,220,{end:'s18.2:vote-.15'});S(t,'s18.2:Eighteen-.1','ARSENAL 18',490,880,140,{end:'s18.2:never-.15'});wht(t,'s18.2:Eight/2-.1','TOTTENHAM 8',1400,880,140,{end:'s18.2:never-.15'});S(t,'s18.2:never-.1','NEVER DOWN AGAIN',960,880,190)});sc('s18.2:nineteen-.1','s18.2:Eighteen-.1','s18.2:Eight/2-.1','s18.2:never-.1');
-L(18,3,['manager','hired','dinner'],t=>{ex(t,'s18.3','B');blk(t,'s18.3:reported-.1','REPORTED IN 2024',960,880,170,{end:'s18.3:manager-.15'});S(t,'s18.3:pickpockets-.1','HIRED: PICKPOCKETS',960,880,180)});sc('s18.3:reported-.1','s18.3:pickpockets-.1');
-L(18,4,['Normally']);L(18,5,['And'],t=>{df(t,'s18.5');wht(t,'s18.5:without-.1','2004: 0 DEFEATS',960,880,190,{end:'s18.5:And-.15'});S(t,'s18.5:champions-.1','CHAMPIONS 2026',960,880,200)});sc('s18.5:without-.1','s18.5:champions-.1');
+L(18,3,['manager','hired','dinner'],t=>{ex(t,'s18.3','B');blk(t,'s18.3:reported-.1','REPORTED IN 2024',960,880,170,{end:'s18.3:manager-.15'});wht(t,'s18.3:Arteta-.4','MIKEL ARTETA',960,900,170,{end:'s18.3:hired-.15'});S(t,'s18.3:pickpockets-.1','HIRED: PICKPOCKETS',960,880,180)});sc('s18.3:reported-.1','s18.3:pickpockets-.1');
+L(18,4,['Normally']);L(18,5,['And'],t=>{df(t,'s18.5');blk(t,'s18.5:Wenger-.4','ARSÈNE WENGER',960,250,150,{end:'s18.5:And-.15'});wht(t,'s18.5:without-.1','2004: 0 DEFEATS',960,880,190,{end:'s18.5:And-.15'});S(t,'s18.5:champions-.1','CHAMPIONS 2026',960,880,200)});sc('s18.5:without-.1','s18.5:champions-.1');
 /* 3 */
 club(19,3,'TOTTENHAM',26,'s19a1','s19b1',['THIS CHARGE GOES TO','A PLATE OF LASAGNE.'],'','Twenty');
 L(19,2,['night','morning','lose'],t=>{ex(t,'s19.2','A');blk(t,'s19.2:fourth-.1','2006: 4TH PLACE',960,880,190,{end:'s19.2:night-.15'});wht(t,'s19.2:ten-.1','10 PLAYERS SICK',960,880,190,{end:'s19.2:lose-.15'});S(t,'s19.2:Arsenal/2-.1','ARSENAL 4TH',960,880,200)});sc('s19.2:fourth-.1','s19.2:ten-.1','s19.2:Arsenal/2-.1');
@@ -87,13 +87,13 @@ L(19,4);L(19,5,['defeat','City/2'],t=>{ex(t,'s19.5','B');blk(t,'s19.5:defeat-.1'
 L(19,6,[],t=>{df(t,'s19.6');S(t,'s19.6:first-.1','1963: FIRST IN EUROPE',960,880,170)});sc('s19.6:first-.1');
 /* 2 */
 club(20,2,'MANCHESTER CITY',28,'s20a1','s20b1',['A SHORTAGE','OF FRIENDS.'],'','Twenty');
-L(20,2,['stadium','man','stick'],t=>{ex(t,'s20.2','A');wht(t,'s20.2:six-.1','6 - 3',960,880,250,{end:'s20.2:stadium-.15'});blk(t,'s20.2:more-.1','PLEASE COME !',960,880,190,{end:'s20.2:man/2-.15'});S(t,'s20.2:stick-.1','STICK TO COACHING',960,880,180)});sc('s20.2:six-.1','s20.2:more-.1','s20.2:stick-.1');
+L(20,2,['stadium','manager','man','stick'],t=>{ex(t,'s20.2','A');wht(t,'s20.2:six-.1','6 - 3',960,880,250,{end:'s20.2:stadium-.15'});wht(t,'s20.2:Pep-.1','PEP GUARDIOLA',960,900,170,{end:'s20.2:more-.15'});blk(t,'s20.2:more-.1','PLEASE COME !',960,880,190,{end:'s20.2:man/2-.15'});S(t,'s20.2:stick-.1','STICK TO COACHING',960,880,180)});sc('s20.2:six-.1','s20.2:more-.1','s20.2:stick-.1');
 L(20,3,['They'],t=>{ex(t,'s20.3','B');blk(t,'s20.3:Polish-.1','MADE IN POLAND',960,880,190)});sc('s20.3:Polish-.1');
 L(20,4);L(20,5,['So'],t=>wht(t,'s20.5:not-.1','NOT FINISHED',960,880,200));sc('s20.5:not-.1');
 L(20,6,['average'],t=>{df(t,'s20.6');blk(t,'s20.6:third-.1','THIRD DIVISION',960,880,190,{end:'s20.6:average-.15'});S(t,'s20.6:twenty-.1','28,000 STILL CAME',960,880,190)});sc('s20.6:third-.1','s20.6:twenty-.1');
 /* 1 */
 club(21,1,'MANCHESTER UNITED',34,'s21a1','s21b1',['BLAMING THE SHIRT.'],'Number','Thirty');
-L(21,2,['half','cannot','come'],t=>{ex(t,'s21.2','A');blk(t,'s21.2:grey-.1','1996: GREY SHIRTS',960,880,180,{end:'s21.2:half-.15'});S(t,'s21.2:three-.1','3 - 0',960,880,250,{end:'s21.2:manager-.1'});wht(t,'s21.2:blue-.1','BLUE AND WHITE',960,880,190)});sc('s21.2:grey-.1','s21.2:three-.1','s21.2:blue-.1');
+L(21,2,['half','manager','cannot','come'],t=>{ex(t,'s21.2','A');blk(t,'s21.2:grey-.1','1996: GREY SHIRTS',960,880,180,{end:'s21.2:half-.15'});S(t,'s21.2:three-.1','3 - 0',960,880,250,{end:'s21.2:manager-.1'});blk(t,'s21.2:Alex-.1','ALEX FERGUSON',960,900,170,{end:'s21.2:cannot-.1'});wht(t,'s21.2:blue-.1','BLUE AND WHITE',960,880,190)});sc('s21.2:grey-.1','s21.2:three-.1','s21.2:blue-.1');
 L(21,3,[],t=>S(t,'s21.3:shirt-.1','SHIRT: GUILTY ?',960,880,200));sc('s21.3:shirt-.1');
 L(21,4,['And'],t=>{ex(t,'s21.4','B');wht(t,'s21.4:noodle-.1','OFFICIAL NOODLES',960,880,190,{end:'s21.4:And-.1'});S(t,'s21.4:tractor-.1','OFFICIAL TRACTOR',960,880,190)});sc('s21.4:noodle-.1','s21.4:tractor-.1');
 L(21,5);
