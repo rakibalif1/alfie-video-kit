@@ -63,7 +63,7 @@ Fr('s3.7-.1',{h:'CARRICK IS OUT',p:'carr2',d:'12 November 2026',fly:'spin',mk:mU
 POR('s3.7:Six-.1','poch1','l',A(S('s3.7:Mauricio-.1','MAURICIO',1390,430,160),S('s3.7:Pochettino-.1','POCHETTINO',1390,650,160)));
 POR('s3.8-.1','poch2','r',A(HAND('s3.8:outside-.1','from Argentina',530,560,150)));
 shot('s3.8:He/2-.1','dynamo',[.5,.4,1.02],[.5,.35,1.2],A(R_('s3.8:five-.1','LOST 5 OF THE FIRST 6',960,900,130)));
-shot('s3.9-.1','trart2',[.5,.35,1.0],[.5,.38,1.12],A(S('s3.9:Arsenal-.1','AT ARSENAL, 20 DECEMBER',960,920,120)));
+shot('s3.9-.1','trart1',[.5,.35,1.0],[.5,.38,1.12],A(S('s3.9:Arsenal-.1','AT ARSENAL, 20 DECEMBER',960,920,120)));
 POR('s3.9:Fernandes-.1','bruno1','r',A(HAND('s3.9:twice-.1','2 goals',530,400,230),R_('s3.9:lose-.1','ARSENAL 3',530,660,150),R_('s3.9:lose','UNITED 2',530,860,150)));
 POR('s3.10-.1','bruno3','l',A(S('s3.10:Fernandes-.1','BRUNO FERNANDES',1390,220,100),S('s3.10:won-.1','"IT WON\'T HAPPEN',1390,520,110),S('s3.10:Manchester-.1','TO MANCHESTER',1390,680,110),S('s3.10:Manchester+.3','UNITED"',1390,840,110)));
 Fr('s3.11:It-.2',{h:'IT DID',p:'mud2',d:'April 1937',fly:'drop'});
