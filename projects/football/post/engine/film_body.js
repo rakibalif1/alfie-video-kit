@@ -49,7 +49,7 @@ L(8,2,['Five','Ten','Until'],T(8,2,[['One','1 YEAR',250],['Five','5 YEARS',250],
 L(8,3,['Those'],jk(8,3,['Sausage, dry.','Since 2009.'],{z:100}));
 /* 7 */
 club(9,['against']);
-L(9,1,['Villa','It','goalkeeper/2','And'],T(9,1,[['September','SEPTEMBER 2002',210],['throwin','A THROW-IN, BACK HOME',175],['safest','THE SAFEST BALL',210],['under','UNDER HIS FOOT ...',200],['goal','... GOAL',270,'st']]));
+L(9,1,['Villa','It','goalkeeper/2','And/2'],T(9,1,[['September','SEPTEMBER 2002',210],['throwin','A THROW-IN, BACK HOME',175],['safest','THE SAFEST BALL',210],['under','UNDER HIS FOOT ...',200],['goal','... GOAL',270,'st']]));
 L(9,2,['The','And'],T(9,2,[['never','RULE: NO TOUCH, NO GOAL',165],['did','"HE TOUCHED IT"',210,'wh'],['agreed','BIRMINGHAM: "YES !"',190]]));
 L(9,3,['But'],jk(9,3,['Return to','sender'],{z:118}));
 L(9,4,['They'],T(9,4,[['March','LAST LETTER: MARCH 2019',165],['more','SILENCE',260,'st']]));

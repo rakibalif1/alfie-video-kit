@@ -130,7 +130,7 @@ L(21,2,['In/2','So'],t=>{S(t,'s21.2:eightythree-.1','83,260 PEOPLE',960,880,190,
 L(21,3,[],jk(21,3,['Thank you,','neighbour']));
 /* without the telephone */
 CLUBAT.push([at('s22.0-.2'),0]);
-{const a='s22.0:when-.1',b='s22.0:Take-.1',c='s22.0:Count-.1',e='s22.0:Now-.1';cue('dial',b,89);cue('dial',e,94);cue('whoosh',c);
+{const a='s22.0:when-.1',b='s22.0:Take/2-.1',c='s22.0:Count-.1',e='s22.0:Now-.1';cue('dial',b,89);cue('dial',e,94);cue('whoosh',c);
  const two=t=>{X.fillStyle='rgba(8,24,18,.62)';X.fillRect(0,0,W,H);const z=io(cl((t-at(c))/1.4)),l=mix(89.2,74.4,z),m=mix(94.2,74.2,z),w=t>at(e);dial(t,at(a)-.3,at(a),50,520,350,290,{val:l,s:l.toFixed(1),c:w?RED:'#2a2526'});dial(t,at(a)-.15,at(a),50,1400,350,290,{val:m,s:m.toFixed(1),c:w?'#2a2526':RED});blk(t,a,'LIVERPOOL',520,790,120);blk(t,a,'MANCHESTER UNITED',1400,790,104);if(t>at(b)&&t<at(e))wht(t,b,'WITHOUT FOLLOWERS',960,960,120);if(w)S(t,e,'No. 1 = LIVERPOOL',960,985,120)};
  L(22,0,['when'],t=>{if(t>at(a))two(t)});L(22,1,['It'],t=>S(t,'s22.1:Does-.1','DOES A TELEPHONE COUNT ?',960,880,150));sc('s22.1:Does-.1',e)}
 /* the whole museum in one line, from mouse to whale */

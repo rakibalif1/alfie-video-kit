@@ -38,7 +38,7 @@ shot('s4.2-.1',P.mcity1,...V.mcity1);
 shot('s4.2:took-.4',P.mo_mci2,...V.mo_mci2,t=>{wht(t,'s4.2:took-.3','RÚBEN DIAS',960,1010,80);S(t,'s4.2:whole-.2','THE WHOLE CITY',960,850,150)});sc('s4.2:whole-.2');
 shot('s4.3-.1',P.nich,...V.nich,t=>{blk(t,'s4.3:brand-.2','A NEW CLUB ?',470,900,130);wht(t,'s4.3:name-.4','A NEW NAME ?',1450,900,130)});sc('s4.3:brand-.2','s4.3:name-.4');
 /* 16 Fulham */
-club(5,16,P.church,"ST ANDREW'S",'FULHAM','s5.0:Saint-.1','FIRST NAME',...V.church);
+club(5,16,P.church,"ST ANDREW'S",'FULHAM','s5.0:Saint/2-.1','FIRST NAME',...V.church);
 shot(after(5,16,1.5),P.mo_ful1,...V.mo_ful1,t=>who(t,'ANTONEE ROBINSON'));
 shot('s5.1:But-.1',P.ful2,...V.ful2);
 shot('s5.2-.1',P.ful3,...V.ful3,t=>{blk(t,'s5.2+.1','1910',400,94,110);no(t,'s5.2:Fulham-.1','s5.2:Arsenal+.5','FULHAM ARSENAL',960,860,170)});sc('s5.2:Fulham-.1');nc('s5.2:Arsenal+.5');
@@ -58,7 +58,7 @@ shot('s7.1:river/2-.3',P.brent,...V.brent,t=>{blk(t,'s7.1:Brent/3-.1','BRENT',62
 shot('s7.2-.1',P.bre1,...V.bre1,t=>blk(t,'s7.2:nineteen-.1','1967',400,94,110));
 shot('s7.2:Queens-.1',P.bre2,...V.bre2,t=>{no(t,'s7.2:Brentford-.1','s7.2:more-.1','BRENTFORD',960,860,190);hand(t,'s7.2:Them-.1','them again!',1000,280,160)});sc('s7.2:Brentford-.1');nc('s7.2:more-.1');
 shot('s7.3-.1',P.bre3,...V.bre3,t=>{blk(t,'s7.3+.1','1968',400,94,110);no(t,'s7.3:Brentford-.1','s7.3:found-.1','BRENTFORD BOROUGH',960,860,160)});sc('s7.3:Brentford-.1');nc('s7.3:found-.1');
-shot('s7.3:And-.1',P.mo_bre2,...V.mo_bre2,t=>{wht(t,'s7.3:And','KEVIN SCHADE',960,1010,80);S(t,'s7.3:still-.1','STILL BRENTFORD',960,820,170)});sc('s7.3:still-.1');
+shot('s7.3:And/2-.1',P.mo_bre2,...V.mo_bre2,t=>{wht(t,'s7.3:And/2','KEVIN SCHADE',960,1010,80);S(t,'s7.3:still-.1','STILL BRENTFORD',960,820,170)});sc('s7.3:still-.1');
 /* 13 Sunderland */
 club(8,13,P.teachers,'THE TEACHERS','SUNDERLAND','s8.0:teachers-.2','FIRST NAME',...V.teachers);
 shot(after(8,13,1.4),P.mo_sun1,...V.mo_sun1,t=>who(t,'GRANIT XHAKA'));
@@ -88,7 +88,7 @@ shot(after(11,10,1.0),P.mo_eve1,...V.mo_eve1,t=>{wht(t,-9,'JORDAN PICKFORD',960,
 shot('s11.1:hundred-.05',P.eve2,...V.eve2,t=>S(t,'s11.1:Walton-.1','WALTON',960,860,180));sc('s11.1:Walton-.1');
 shot('s11.1:Now-.1',P.eve3,...V.eve3,t=>S(t,'s11.1:Vauxhall-.1','VAUXHALL',960,860,180));sc('s11.1:Vauxhall-.1');
 shot('s11.2-.1',P.chile1,...V.chile1,t=>S(t,'s11.2:Chile-.1','EVERTON, CHILE',960,860,180));sc('s11.2:Chile-.1');
-shot('s11.2:In-.1',P.ship,...V.ship,t=>blk(t,'s11.2:nineteen-.1','1909',400,94,110));cue('train','s11.2:In-.1');
+shot('s11.2:In/2-.1',P.ship,...V.ship,t=>blk(t,'s11.2:nineteen-.1','1909',400,94,110));cue('train','s11.2:In/2-.1');
 shot('s11.2:some-.1',P.chile2,...V.chile2);
 shot('s11.2:Most-.1',P.chile4,...V.chile4);
 shot('s11.3-.1',P.chile3,...V.chile3,t=>hand(t,'s11.3:good-.1','good weather!',960,240,170));nc('s11.3:good-.1');
@@ -116,7 +116,7 @@ shot('s14.3:Another-.1',P.mo_bri2,...V.mo_bri2,t=>{wht(t,'s14.3:Another','JACK H
 /* 6 Hull */
 club(15,6,P.edward,"KING'S TOWN",'HULL CITY',"s15.0:King/2-.1",'WHAT IT MEANS',...V.edward);
 shot(after(15,6,1.3),P.hul1,...V.hul1,t=>S(t,'s15.1:Kingston-.1','KINGSTON UPON HULL',960,870,160));sc('s15.1:Kingston-.1');
-shot('s15.2-.1',P.hul2,...V.hul2,t=>letters(t,'s15.2:letters-.2','s15.2:A/2-.2','s15.2:O-.2','s15.2:There-.1'),{dim:.45});sc('s15.2:letters-.2');
+shot('s15.2-.1',P.hul2,...V.hul2,t=>letters(t,'s15.2:letters-.2','s15.2:A/4-.2','s15.2:O/2-.2','s15.2:There-.1'),{dim:.45});sc('s15.2:letters-.2');
 shot('s15.2:Out-.1',P.mo_hul2,...V.mo_hul2,t=>{wht(t,'s15.2:Out','BROOKE NORTON-CUFFY',960,1010,80);S(t,'s15.2:ninety-.1','1 OF 92',960,800,210)});sc('s15.2:ninety-.1');
 shot('s15.3-.1',P.tiger,...V.tiger,t=>{blk(t,'s15.3+.1','2013',400,94,110);wht(t,'s15.3:Hull-.1','HULL TIGERS',960,870,200)});sc('s15.3:Hull-.1');
 shot('s15.4-.1',P.hul4,...V.hul4,t=>{hand(t,'s15.4:City-.1','City till we die',960,330,190);no(t,'s15.4:no-.4','s15.4:no','HULL TIGERS',960,760,190);blk(t,'s15.4:Twice-.1','TWICE',1480,960,120,{rot:-6})});sc('s15.4:no-.4','s15.4:Twice-.1');nc('s15.4:City-.1','s15.4:no');
@@ -149,7 +149,7 @@ shot('s18.4-.1',P.gillespie,...V.gillespie,t=>S(t,'s18.4:Gillespie-.1','GILLESPI
 /* 2 Crystal Palace */
 club(19,2,P.glazier,'THE GLAZIERS','CRYSTAL PALACE','s19.0:Glaziers-.1','OLD NICKNAME',...V.glazier);
 shot(after(19,2),P.palace1,...V.palace1);
-shot('s19.1:comedy-.3',P.palace2,...V.palace2,t=>{print(P.punch,520,560,600,{r:'s19.1:comedy-.2',t,rot:-4});hand(t,'s19.1:palace-.1','“a palace of crystal”',1310,560,110)},{dim:.2});pc('s19.1:comedy-.2');nc('s19.1:palace-.1');
+shot('s19.1:comedy-.3',P.palace2,...V.palace2,t=>{print(P.punch,520,560,600,{r:'s19.1:comedy-.2',t,rot:-4});hand(t,'s19.1:palace/2-.1','“a palace of crystal”',1310,560,110)},{dim:.2});pc('s19.1:comedy-.2');nc('s19.1:palace/2-.1');
 shot('s19.2-.1',P.palace3,...V.palace3);
 shot('s19.2:And/2-.1',P.palace4,...V.palace4);
 shot('s19.3-.1',P.handel,...V.handel,t=>{wht(t,'s19.3:eighteen-.1','THE CLUB: 1861',480,900,118);blk(t,'s19.3:historians-.1','HISTORIANS: 1905 ?',1400,900,118)});sc('s19.3:eighteen-.1','s19.3:historians-.1');

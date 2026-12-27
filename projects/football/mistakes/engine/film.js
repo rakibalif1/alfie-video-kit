@@ -13,7 +13,7 @@ seg(1,2,[],[['B','s1.2:tip-.1','A TIP']]);
 seg(1,3,['Eberechi','In'],[['W','s1.3:Eberechi-.1','EBERECHI EZE','s1.3:about-.15'],['B','s1.3:four-.1','ABOUT £4 MILLION','s1.3:In-.15'],['B','s1.3:sixty-.1','£60 MILLION']]);
 /* 19 */
 club(2,19,'IPSWICH TOWN','£3.1M',3,'s02a1','Ipswich','Three');
-seg(2,1,['So','Champions','One','And/2'],[['T','s2.1:fifth-.1','5TH IN 2001','s2.1:So-.15'],['N','s2.1:Finidi-.1','FINIDI GEORGE','s2.1:One-.15'],['T','s2.1:relegated-.1','ONE YEAR LATER: DOWN','s2.1:And/2-.15'],['T','s2.1:end-.2','PAID HIM TO GO']],till_({s:'s2.1:shopping-.1',name:'IPSWICH TOWN',rows:[['s2.1:bought-.1','BOUGHT 2001','£3.1M'],['s2.1:paid-.1','GOT BACK','£0']],tot:['s2.1:contract+.45','£3.1M']}));
+seg(2,1,['So','Champions','One/2','And/2'],[['T','s2.1:fifth-.1','5TH IN 2001','s2.1:So-.15'],['N','s2.1:Finidi-.1','FINIDI GEORGE','s2.1:One/2-.15'],['T','s2.1:relegated-.1','ONE YEAR LATER: DOWN','s2.1:And/2-.15'],['T','s2.1:end-.2','PAID HIM TO GO']],till_({s:'s2.1:shopping-.1',name:'IPSWICH TOWN',rows:[['s2.1:bought-.1','BOUGHT 2001','£3.1M'],['s2.1:paid-.1','GOT BACK','£0']],tot:['s2.1:contract+.45','£3.1M']}));
 seg(2,2,['Ipswich'],[['W','s2.2:back-.1','BRING IT BACK','s2.2:Ipswich-.15'],['B','s2.2:paid-.1','PAY AGAIN']]);
 /* 18 */
 club(3,18,'NEWCASTLE UNITED','£7.5M',7.5,'s03a1','Newcastle','seven');
@@ -38,7 +38,7 @@ seg(7,2,['For','And'],[['K','s7.2:eleven-.1','ABOUT 11,000 SEATS','s7.2:For-.15'
 /* 13 */
 club(8,13,'LEEDS UNITED','£15.5M',15.5,'s08a1','Leeds','Fifteen');
 seg(8,1,['Jean','contract','He','Leeds/3','But','Leipzig/2'],[['N','s8.1:Marcelo-.1','MARCELO BIELSA','s8.1:borrowed-.1'],['N','s8.1:Augustin-.4','JEAN-KÉVIN AUGUSTIN','s8.1:contract-.2'],['T','s8.1:must-.1','UP = YOU MUST BUY HIM','s8.1:He-.15'],['Y','s8.1:up/2-.1','2020: UP !','s8.1:But-.15'],['T','s8.1:late-.1','"SORRY, TOO LATE"','s8.1:Leipzig/2-.15'],['T','s8.1:court-.1','COURT: PAY, PLEASE']],till_({s:'s8.1:borrowed-.1',name:'LEEDS UNITED',rows:[['s8.1:borrowed+.1','BORROWED','2020'],['s8.1:forty-.1','MINUTES PLAYED','48'],['s8.1:pay-.1','HAD TO PAY','£15.5M']],tot:['s8.1:million+.5','£15.5M']}));
-seg(8,2,['I'],[['B','s8.2:three-.1','£320,000 A MINUTE','s8.2:I-.15'],['K','s8.2:crying-.1','TEARS OF JOY']]);
+seg(8,2,['I/2'],[['B','s8.2:three-.1','£320,000 A MINUTE','s8.2:I/2-.15'],['K','s8.2:crying-.1','TEARS OF JOY']]);
 /* 12 */
 club(9,12,'ASTON VILLA','£18M',18,'s09a1','Aston','Eighteen');
 seg(9,1,['In/3','Then','And/3'],[['N','s9.1:Darren-.1','DARREN BENT','s9.1:In/3-.15'],['Y','s9.1:winning-.1','1 - 0 !','s9.1:Then-.15'],['T','s9.1:Fulham-.1','LENT TO FULHAM','s9.1:Brighton-.25'],['T','s9.1:Brighton-.2','LENT TO BRIGHTON','s9.1:Derby-.25'],['T','s9.1:Derby-.2','LENT TO DERBY']],till_({s:'s9.1:expensive-.1',name:'ASTON VILLA',rows:[['s9.1:expensive+.1','BOUGHT 2011','£18M'],['s9.1:nothing-.1','GOT BACK','£0']],tot:['s9.1:nothing+.5','£18M']}));
@@ -59,7 +59,7 @@ seg(12,2,['staff'],[['K','s12.2:closes-.1','CLOSING TIME','s12.2:staff-.15'],['B
 /* 9 */
 club(13,9,'CRYSTAL PALACE','£22M',22,'s13a1','Crystal','twenty');
 seg(13,1,['Christian','Then','But','Wayne'],[['N','s13.1:Christian-.1','CHRISTIAN BENTEKE','s13.1:Seventeen-.15'],['T','s13.1:three-.15','3 GOALS','s13.1:one-.2'],['T','s13.1:one-.15','1 GOAL','s13.1:two-.2'],['T','s13.1:two-.15','2 GOALS','s13.1:Later-.15'],['T','s13.1:Washington-.1','TO WASHINGTON','s13.1:Wayne-.15'],['N','s13.1:Wayne-.1','WAYNE ROONEY']],till_({s:'s13.1:paid-.1',name:'CRYSTAL PALACE',rows:[['s13.1:twentyseven-.1','BOUGHT 2016','£27M'],['s13.1:Seventeen-.1','GOALS, SEASON 1','17'],['s13.1:two-.1','NEXT 3 SEASONS','6'],['s13.1:Washington-.1','GOT BACK, ABOUT','£5M']],tot:['s13.1:Washington+.7','£22M']}));
-seg(13,2,['I'],[['B','s13.2:one-.1','WORKS FOR 1 YEAR','s13.2:I-.15'],['K','s13.2:guarantee-.1','GUARANTEE: OVER']]);
+seg(13,2,['I/2'],[['B','s13.2:one-.1','WORKS FOR 1 YEAR','s13.2:I/2-.15'],['K','s13.2:guarantee-.1','GUARANTEE: OVER']]);
 /* 8 */
 club(14,8,'FULHAM','£25M',25,'s14a1','Fulham','Twenty');
 seg(14,1,['One','Everybody','Then','They'],[['N','s14.1:Jean-.1','JEAN MICHAËL SERI','s14.1:One-.15'],['T','s14.1:Barcelona-.1','ALMOST BARCELONA','s14.1:Everybody-.15'],['T','s14.1:down-.1','2019: DOWN','s14.1:They-.15'],['T','s14.1:Istanbul-.1','LENT TO ISTANBUL','s14.1:Bordeaux-.25'],['T','s14.1:Bordeaux-.2','LENT TO BORDEAUX','s14.1:And/2-.15']],till_({s:'s14.1:bought-.2',name:'FULHAM',rows:[['s14.1:Jean+.3','BOUGHT 2018','£25M'],['s14.1:nothing-.1','GOT BACK','£0']],tot:['s14.1:nothing+.5','£25M']}));
@@ -86,7 +86,7 @@ seg(19,1,['Nicolas','It','Unai','Wilfried','After'],[['N','s19.1:Nicolas-.1','NI
 seg(19,2,['But'],[['K','s19.2:gone-.1','PHONE: GONE','s19.2:But-.15'],['B','s19.2:paying-.1','STILL PAYING']]);
 /* 2 */
 club(20,2,'CHELSEA','£72.5M',72.5,'s20a1','Chelsea','Seventy');
-seg(20,1,['Everton','bought','Thomas','One','And'],[['N','s20.1:Romelu-.1','ROMELU LUKAKU','s20.1:bought-.15'],['N','s20.1:Thomas-.1','THOMAS TUCHEL','s20.1:Ninety-.15'],['T','s20.1:sent-.1','AWAY AGAIN','s20.1:And-.15'],['T','s20.1:Naples-.1','TO NAPLES']],till_({s:'s20.1:sold-.1',name:'CHELSEA',rows:[['s20.1:twentyeight-.1','SOLD 2014','£28M'],['s20.1:Ninety-.1','BOUGHT 2021','£97.5M'],['s20.1:twentyfive-.1','SOLD 2024, ABOUT','£25M']],tot:['s20.1:twentyfive+.8','£72.5M']}));
+seg(20,1,['Everton','bought','Thomas','One','And/2'],[['N','s20.1:Romelu-.1','ROMELU LUKAKU','s20.1:bought-.15'],['N','s20.1:Thomas-.1','THOMAS TUCHEL','s20.1:Ninety-.15'],['T','s20.1:sent-.1','AWAY AGAIN','s20.1:And/2-.15'],['T','s20.1:Naples-.1','TO NAPLES']],till_({s:'s20.1:sold-.1',name:'CHELSEA',rows:[['s20.1:twentyeight-.1','SOLD 2014','£28M'],['s20.1:Ninety-.1','BOUGHT 2021','£97.5M'],['s20.1:twentyfive-.1','SOLD 2024, ABOUT','£25M']],tot:['s20.1:twentyfive+.8','£72.5M']}));
 seg(20,2,['Bought','Sold/2','If'],[['K','s20.2:low-.1','SOLD: LOW','s20.2:Bought-.15'],['B','s20.2:high-.1','BOUGHT: HIGH','s20.2:Sold/2-.15'],['K','s20.2:low/2-.1','SOLD: LOW','s20.2:If-.15'],['B','s20.2:wallet-.1','HOLD YOUR WALLET']]);
 /* 1 */
 club(21,1,'MANCHESTER UNITED','£89M',89,'s21a1','Manchester','Eighty');
@@ -96,6 +96,6 @@ seg(21,2,['And/2'],[['T','s21.2:leaves-.1','GONE AGAIN','s21.2:And/2-.15'],['Y',
 seg(21,3,['sold','got/2','If'],[['K','s21.3:almost-.1','IN: ALMOST £0','s21.3:sold-.15'],['B','s21.3:eighty-.1','OUT: £89 MILLION','s21.3:got/2-.15'],['K','s21.3:nothing/2-.1','BACK IN: £0','s21.3:If-.15'],['W','s21.3:quiet-.1','NOBODY IS HOME']]);
 /* the end */
 CLUBAT.push([at('s22.0-.3'),0]);
-L(22,0,['And'],t=>{if(t<at('s22.0:And')-.15)list(t,'s22.0',{sum:'£560 MILLION',rs:'s22.0:five-.1'});else sign(t,'s22.0:January-.1','JANUARY: OPEN',960,960,170)},{dim:.35});cue('print','s22.0');cue('ching','s22.0:five');cue('sign','s22.0:January-.1');
+L(22,0,['And/2'],t=>{if(t<at('s22.0:And/2')-.15)list(t,'s22.0',{sum:'£560 MILLION',rs:'s22.0:five-.1'});else sign(t,'s22.0:January-.1','JANUARY: OPEN',960,960,170)},{dim:.35});cue('print','s22.0');cue('ching','s22.0:five');cue('sign','s22.0:January-.1');
 seg(22,1,['And','Send','And/3'],[['B','s22.1:biggest-.1','WHICH ONE WAS THE WORST ?','s22.1:Write-.15'],['W','s22.1:comments-.1','TELL ME IN THE COMMENTS','s22.1:Send-.15'],['K','s22.1:friend-.1','SEND IT TO A FRIEND','s22.1:And/3-.15'],['B','s22.1:subscribe-.1','SUBSCRIBE: CLUBOPEDIA']]);
 seg(22,2,[],[['B','s22.2:return-.1','NO RETURNS']]);
