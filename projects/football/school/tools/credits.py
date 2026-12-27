@@ -3,10 +3,14 @@ import json,re,os
 from collections import Counter
 H='/home/user/school/';R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/';M={}
 def lines(f): return [l.rstrip('\n') for l in open(H+f)] if os.path.exists(H+f) else []
-for f in ('pics_S.tsv','pics_F.tsv'): # KEY [what is seen] title licence author page
+for f in ('pics_S.tsv','pics_F.tsv','pics_O.tsv'): # KEY [what is seen] title licence author page
     for l in lines(f):
         q=l.split('\t') if '\t' in l else [x.strip() for x in l.split(' | ')]
         if len(q)>=5: M[('h_' if f[:2]=='pe' else '')+q[0]]=[q[-4],q[-3],q[-2].strip(' ,'),q[-1]]
+for f in ('want_F.txt','want_S.txt','lnew.txt'): # KEY file licence author page size
+    for l in lines(f):
+        q=[x.strip() for x in l.split('|')]
+        if len(q)>4: M.setdefault(q[0],[re.sub(r'\.(jpe?g|png)$','',q[1],flags=re.I),q[2],q[3],q[4]])
 for f in ('nacredits.txt',):
     for l in lines(f):
         q=[x.strip() for x in l.split(' | ')]
