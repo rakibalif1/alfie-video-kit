@@ -19,8 +19,16 @@ elif sys.argv[1]=='old' or sys.argv[1]=='new':
     os.makedirs('seg',exist_ok=True)
     def f(j): r=subprocess.run(f"ffmpeg -v error -y {j[1]} -an -frames:v {j[2]} {C.replace('-c:v libx264','-c:v libx264 -threads 2')} {j[0]}",shell=True);print(j[0],r.returncode,flush=True)
     with TP(4) as q: list(q.map(f,[j for i,j in enumerate(J) if (i%2==1)==(sys.argv[1]=='new')]))
+elif sys.argv[1]=='fix': # the first 0.2 s after a new part fades from the picture before it: film that bit new too, up to the next keyframe of the old part
+    P='/home/user/alfie-video-kit/projects/football/clubage/engine/render.sh'
+    for k in range(3):
+        o=f'seg/{2*k+2}.mp4';q=subprocess.run(f'ffprobe -v error -select_streams v -read_intervals %+12 -show_entries packet=pts_time,flags -of csv=p=0 {o}',shell=True,capture_output=True,text=True).stdout.split();p=[float(x.split(',')[0]) for x in q];b=min(p);K=min(round((float(x.split(',')[0])-b)*24) for x in q if ',K' in x and round((float(x.split(',')[0])-b)*24)>=5)
+        a=Z[k][1];subprocess.run(f'rm -rf nf{k}; W=1 bash {P} nf{k} {a/24:.6f} {(a+K+.01)/24:.6f}',shell=True,check=True)
+        subprocess.run(f'ffmpeg -v error -y -i nf{k}.mp4 -an -frames:v {K} {C} seg/f{k}.mp4',shell=True,check=True)
+        subprocess.run(f'ffmpeg -v error -y -ss {b+(K+.3)/24:.5f} -i {o} -an -c copy -avoid_negative_ts make_zero seg/c{k}.mp4',shell=True,check=True);print('fix',k,'frames',K,flush=True);J[2*k+2]=(f'seg/c{k}.mp4','',J[2*k+2][2]-K);J[2*k+1]=(J[2*k+1][0],K,J[2*k+1][2])
+    json.dump([[x[0],x[2]] for j,x in enumerate(J) for x in ([x,(f'seg/f{(j-1)//2}.mp4','',x[1])] if j%2 else [x])],open('seg/order.json','w'))
 else:
-    n=0
+    n=0;J=[(o,'',c) for o,c in json.load(open('seg/order.json'))]
     for o,_,c in J:
         g=int(subprocess.run(f'ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 {o}',shell=True,capture_output=True,text=True).stdout.strip().strip(','));assert g==c,(o,g,c)
     open('seg/list.txt','w').write(''.join(f"file '{o[4:]}'\n" for o,_,_ in J));subprocess.run('ffmpeg -v error -y -f concat -safe 0 -i seg/list.txt -c copy pic.mp4',shell=True,check=True);print('JOINED')
