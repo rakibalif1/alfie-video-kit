@@ -66,7 +66,7 @@ L(14,1,['thirtyfour','Four','That','And','It'],t=>{S(t,'s14.1:Blackburn-.1','199
 L(14,2,[],jk(14,2,['Player of the match'],{z:92,x:1380}));
 /* 9 Southampton */
 club(15,['And']);
-L(15,1,['I','Please','So','For','He/2'],t=>{S(t,'s15.1:George-.1','"I AM GEORGE WEAH"',960,890,190,{end:'s15.1:Please-.15'});wh(t,'s15.1:cousin-.1','"TAKE MY COUSIN"',960,890,190,{end:'s15.1:So-.15'});S(t,'s15.1:fiftythree-.1','53 MINUTES',960,890,220,{end:'s15.1:He/2-.15'});stamp(t,'s15.1:not-.1','WRONG NUMBER',960,800,180)});sc('s15.1:George-.1','s15.1:cousin-.1','s15.1:fiftythree-.1');cue('stamp','s15.1:not-.1');
+L(15,1,['I','Please','So/2','For','He/2'],t=>{S(t,'s15.1:George-.1','"I AM GEORGE WEAH"',960,890,190,{end:'s15.1:Please-.15'});wh(t,'s15.1:cousin-.1','"TAKE MY COUSIN"',960,890,190,{end:'s15.1:So/2-.15'});S(t,'s15.1:fiftythree-.1','53 MINUTES',960,890,220,{end:'s15.1:He/2-.15'});stamp(t,'s15.1:not-.1','WRONG NUMBER',960,800,180)});sc('s15.1:George-.1','s15.1:cousin-.1','s15.1:fiftythree-.1');cue('stamp','s15.1:not-.1');
 L(15,2,['Hello'],jk(15,2,['Signed: my mum'],{z:108}));
 /* 8 City */
 club(16,['And']);
@@ -85,16 +85,16 @@ L(19,1,['After','Then','And/2','Everton/2'],t=>{S(t,'s19.1:nineteen-.1','MAY 199
 L(19,2,['The'],jk(19,2,['Finished: 08:59'],{z:104}));
 /* 5 Tottenham */
 club(20,[],{fill:.7});
-L(20,1,['One','That','I'],t=>{S(t,'s20.1:how-.1','HOW MANY POINTS ?',960,890,190,{end:'s20.1:One-.15'});S(t,'s20.1:One-.1','1,992 POINTS',960,890,230,{end:'s20.1:That-.15'});S(t,'s20.1:That-.1','1992',960,890,300)});sc('s20.1:how-.1','s20.1:One-.1','s20.1:That-.1');
+L(20,1,['One','That','I/2'],t=>{S(t,'s20.1:how-.1','HOW MANY POINTS ?',960,890,190,{end:'s20.1:One-.15'});S(t,'s20.1:One-.1','1,992 POINTS',960,890,230,{end:'s20.1:That-.15'});S(t,'s20.1:That-.1','1992',960,890,300)});sc('s20.1:how-.1','s20.1:One-.1','s20.1:That-.1');
 L(20,2,['Then','They/3','before'],t=>{stamp(t,'s20.2:minus-.1','- 12 POINTS',960,800,210,{end:'s20.2:Then-.15'});stamp(t,'s20.2:all-.1','+ 12 POINTS',960,800,210,{c:OKG})});cue('stamp','s20.2:minus-.1');cue('stamp','s20.2:all-.1');
 L(20,3,['And'],jk(20,3,['Date: 1992. Good.'],{z:96}));
 /* 4 Chelsea */
 club(21,['Chelsea'],{pts:1});
 L(21,1,['But','In/3','After'],t=>{S(t,'s21.1:Five-.1','5 x CHAMPIONS',960,890,210,{end:'s21.1:But-.15'});wh(t,'s21.1:Vinnie-.1','VINNIE JONES',960,890,200,{end:'s21.1:In/3-.15'});S(t,'s21.1:three-.1','3 SECONDS',960,890,250)});sc('s21.1:Five-.1','s21.1:Vinnie-.1','s21.1:three-.1');
-L(21,2,['He'],jk(21,2,['Seat reserved'],{z:112}));
+L(21,2,['He/2'],jk(21,2,['Seat reserved'],{z:112}));
 /* 3 Liverpool */
 club(22,['Liverpool'],{pts:1});
-L(22,1,['And','It','Klopp','In/2'],t=>{S(t,'s22.1:eighteen-.1','18 TITLES',960,890,230,{end:'s22.1:And-.15'});S(t,'s22.1:twenty-.1','2020 !',960,890,260,{end:'s22.1:In/2-.15'});S(t,'s22.1:computer-.1','TOO MANY COMPUTER GAMES',960,890,155)});sc('s22.1:eighteen-.1','s22.1:twenty-.1','s22.1:computer-.1');
+L(22,1,['And','twenty','In/2'],t=>{S(t,'s22.1:eighteen-.1','18 TITLES',960,890,230,{end:'s22.1:And-.15'});S(t,'s22.1:twenty-.1','2020 !',960,890,260,{end:'s22.1:In/2-.15'});S(t,'s22.1:computer-.1','TOO MANY COMPUTER GAMES',960,890,155)});sc('s22.1:eighteen-.1','s22.1:twenty-.1','s22.1:computer-.1');
 L(22,2,['and'],jk(22,2,['Signed: every mum'],{z:94}));
 /* 2 Arsenal */
 club(23,['Arsenal'],{pts:1});
@@ -114,4 +114,4 @@ L(25,2,['And','It'],t=>{S(t,'s25.2:seventyeight-.1','78 GAMES, 0 DEFEATS',960,89
 L(26,1,['Send','And/2'],t=>{S(t,'s26.1:Tell-.1','WHO IS YOUR BEST PUPIL ?',960,890,165,{end:'s26.1:Send-.15'});wh(t,'s26.1:Send-.1','SEND IT TO A LATE FRIEND',960,890,165,{end:'s26.1:subscribe-.15'});S(t,'s26.1:subscribe-.1','SUBSCRIBE',960,890,240)});sc('s26.1:Tell-.1','s26.1:Send-.1','s26.1:subscribe-.1');
 L(26,2,['which'],jk(26,2,['Ipswich: room 1 ? 2 ?'],{z:88,x:1370}));
 /* names (owner rule, Dec 27 2026: always say and show who it is) */
-NAMES.push(['s2.2:Dave-.05','DAVE BASSETT','s2.2:He-.15'],['s3.2:George-.05','GEORGE BURLEY','s3.2:Better-.15'],['s4.1:Les-.05','LES FERDINAND','s4.1:Above-.15'],['s7.2:Jeremy-.05','JEREMY GOSS','s7.2:won-.15'],['s8.1:Gordon-.05','GORDON STRACHAN','s8.1:So-.15'],['s8.1:Frank-.05','FRANK LAMPARD',2.6],['s9.2:Paul-.05','PAUL SMITH',1.8],['s10.0:Bryan-.05','BRYAN ROBSON','s10.0:And-.15'],['s12.1:Eric-.05','ERIC CANTONA','s12.1:And-.15'],['s14.1:Alan-.05','ALAN SHEARER: 34 GOALS','s14.1:Four-.15'],['s15.1:Graeme-.05','GRAEME SOUNESS','s15.1:I-.15'],['s15.1:Ali-.05','ALI DIA','s15.1:For-.15'],['s16.1:Steve-.05','STEVE LOMAS','s16.1:But-.15'],['s17.1:Jack-.05','JACK GREALISH','s17.1:And-.15'],['s19.1:Graham-.05','GRAHAM STUART','s19.1:Everton/2-.15'],['s20.2:J-.05','JÜRGEN KLINSMANN','s20.2:They/3-.15'],['s22.1:Klopp-.05','JÜRGEN KLOPP','s22.1:In/2-.15'],['s23.1:Thierry-.05','THIERRY HENRY','s23.1:And/2-.15'],['s24.2:Eric-.05','ERIC CANTONA','s24.2:And-.15']);
+NAMES.push(['s4.1:Les-.05','LES FERDINAND','s4.1:Above-.15'],['s8.1:Gordon-.05','GORDON STRACHAN','s8.1:So-.15'],['s8.1:Frank-.05','FRANK LAMPARD','s8.2-.2'],['s10.0:Bryan-.05','BRYAN ROBSON','s10.0:And-.15'],['s12.1:Eric-.05','ERIC CANTONA','s12.1:And-.15'],['s14.1:Alan-.05','ALAN SHEARER: 34 GOALS','s14.1:Four-.15'],['s15.1:Graeme-.05','GRAEME SOUNESS','s15.1:I-.15'],['s16.1:Steve-.05','STEVE LOMAS','s16.1:But-.15'],['s17.1:Jack-.05','JACK GREALISH','s17.1:And-.15'],['s20.2:J-.05','JÜRGEN KLINSMANN','s20.2:They/3-.15'],['s22.1:Klopp-.05','JÜRGEN KLOPP','s22.1:In/2-.15'],['s23.1:Thierry-.05','THIERRY HENRY','s23.1:And/2-.15'],['s24.2:Eric-.05','ERIC CANTONA','s24.2:And-.15']);
