@@ -33,7 +33,7 @@ s02a1=t4950 .5
 s02a2=t1817 .5
 s02b1=t4980 .5
 s02b2=fer2 .5
-s02b3=h_ferry|fer1 .5
+s02b3=h_ferry|fer1 .3
 s02b4=h_hum1|br4 .5
 s02b5=h_hum4|br_open .5
 s02c1=br1 .5
@@ -43,7 +43,7 @@ s02d1=br_ribbon .5
 s02d2=dr_house .55
 s03a1=t4876 .5
 s03a2=f_qpr|t6757 .5
-s03b1=o_hello .55 .5 .17,.13,.83,.82
+s03b1=o_hello .12 .5 .17,.13,.83,.82
 s03b2=f_grif|t4875 .5
 s03b3=mv1 .6
 s03b4=f_grifh .5
@@ -66,10 +66,11 @@ s04d1=mw_bike .55
 s04d2=farm_sheep .55
 s05a1=t3502 .5
 s05a2=po_office .4
+s05p1=h_norris .3
 s05b1=f_cheb|t3507 .5
 s05b2=f_cc|t13860 .5
 s05b3=let_desk .4
-s05b4=dr_man .8
+s05b4=dr_man .45
 s05c1=t10337 .5
 s05c2=stev20 .5
 s05c3=l_lonpicc .5
@@ -92,7 +93,7 @@ s07a2=t1505 .5
 s07a3=ph_booth .5
 s07b1=t2064 .4
 s07b2=f_ell .5
-s07b3=ph_three .75
+s07b3=ph_three .5
 s07b4=ph_two .75
 s07b5=t12326 .4
 s07b6=ph_queue .5
@@ -186,12 +187,12 @@ s13c2=f_etih .9
 s13c3=paint2 .5
 s13c4=l_mancath .5 .5 .04,.3,.96,.96
 s13d1=pm_ptt .35
-s13d2=f_ot .5
+s13d2=f_ot .15 .5 0,0,1,.62
 s13d3=c_bridge .5
 s13d4=q_rack .4
 s13e1=q_m5 .3
 s13e2=pm_counter .5
-s14a1=f_highb|t1002 .5
+s14a1=t1002 .5
 s14a2=f_whl .5
 s14a3=l_lontraf .5
 s14b1=bike_hat .5
@@ -280,7 +281,7 @@ s17e2=t9493 .5 .5 .05,.05,.95,.98
 '''
 import os
 W='/home/user/post/raw/'
-RT=dict(t1505=.79,t1529=.77,t1530=.90,t1531=.86,t1546=.89,t1548=.89,t1628=.93,t1065=.85,t4009=.85,t1498=.84,t1545=.84) # white strip at the right side of the card
+RT=dict(t1505=.79,t1529=.77,t1530=.90,t1531=.86,t1546=.89,t1548=.89,t1628=.93,t1065=.85,t4009=.85,t1498=.84,t1118=.80,t1545=.84) # white strip at the right side of the card
 def box(f):
     if f in ('l_canal1','l_canal2','l_mancity','l_manpicc','l_mansq','l_mancath2','l_livdry2','l_livliver') or f.startswith('l_bir') and f!='l_birhall0' or f=='l_notmark': return '.2,.2,.97,.84'
     if f in ('l_livdock','l_livleave','l_livfruit'): return '.18,.2,.97,.84'

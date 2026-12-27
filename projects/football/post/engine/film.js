@@ -42,6 +42,7 @@ const jk=(i,j,Lz,o={},d)=>{const r=late('s'+i,j,d);cue('note',r);return t=>note(
 const T=(i,j,A)=>{const q='s'+i+'.'+j+':',f=A.map((b,n)=>{const[w,s,z,kd='S',o={}]=b,e=o.until?q+o.until+'-.15':o.keep?undefined:A[n+1]?q+A[n+1][0]+'-.12':undefined,r=q+w+'-.1';cue(kd=='st'?'stamp':'sign',r);const y=o.y||(kd=='st'?800:890),x=o.x||960,p={...o,end:e};delete p.y;return kd=='st'?t=>stamp(t,r,s,x,y,z,p):kd=='wh'?t=>wh(t,r,s,x,y,z,p):t=>S(t,r,s,x,y,z,p)});return t=>f.forEach(g=>g(t))};
 /* club(scene): number card, then the first photo with the letter over it for the whole first line */
 function club(i,W2=[],o={}){const q='s'+i+'.0',t0=at(q)-.72,e=ln('s'+i,0).end+.1;WALLS.push([t0,PLACE(i)]);CLUBAT.push([at(q)+.2,PLACE(i)]);cue('wall',t0);const a=at(q)+.2;cue('reg',a+.35,NL(i));cue('circle',a+1.9);L(i,0,W2,t=>{reg(t,a,i,{end:o.end?at(o.end):undefined,fill:o.fill});o.f&&o.f(t)})}
+// letters of the postman: scenes 0-17
 /* opening */
 use('s00a1');{const a=-1,q='s0.0';scene(a,(t,u)=>{photo('s00a1',[.5,.35,1.04+t*.012]);X.globalAlpha=.6;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;S(t,-.5,'WHO HATES WHO ?',960,890,230,{end:q+':hates-.15'})},'photo')}
 {const D=T(0,0,[['hates','EVERY CLUB HATES ANOTHER CLUB',150],['neighbour','AND IT LIVES NEXT DOOR',180]]);['s00a2','s00a3'].forEach((k,n)=>shot('s0.0:'+['hates','And'][n]+'-.15',k,...(V[k]||[]),D))}
@@ -71,7 +72,7 @@ L(4,2,['Here','and/2','And/3'],T(4,2,[['twentyfirst','21 APRIL 2026',210],['Cove
 L(4,3,['That'],jk(4,3,['Traffic: none.','Tears: many.'],{z:100}));
 /* 11 */
 {const a=at('s5.0:And-.05');cue('stamp',a+.5);club(5,['against','And'],{end:'s5.0:And-.2',f:t=>{if(t>a){print('s05p1',960,470,500,{t,r:a,rot:-3,v:[.5,.3,1]});stamp(t,a+.5,'HENRY NORRIS',960,930,120)}}})}
-L(5,1,['So','And/2','And/3'],T(5,1,[['stadium','NEW STADIUM, NO TEAM',185],['offered','DEAR FULHAM ...',210,'wh'],['Fifteen','£1,500 A YEAR ?',210],['no','NO, THANK YOU',210,'st']]));
+L(5,1,['So','And/3','And/4'],T(5,1,[['stadium','NEW STADIUM, NO TEAM',185],['offered','DEAR FULHAM ...',210,'wh'],['Fifteen','£1,500 A YEAR ?',210],['no','NO, THANK YOU',210,'st']]));
 L(5,2,['Right','And'],T(5,2,[['own','SO: HIS OWN CLUB',200],['Right','IN FULHAM !',240],['Chelsea','"CHELSEA"',250,'wh']]));
 L(5,3,['And'],jk(5,3,['Saved: £1,500','Lost: the peace'],{z:96}));
 L(5,4,[],T(5,4,[['coming','TO BE CONTINUED ...',190]]));
@@ -81,7 +82,7 @@ L(6,1,['Brian','and/2','Then','And/3'],T(6,1,[['Brian','BRIAN CLOUGH',210,'wh'],
 L(6,2,['And'],T(6,2,[['Brian','THE BRIAN CLOUGH TROPHY',165],['called','BRIAN CLOUGH WAY',200]]));
 L(6,3,['And'],jk(6,3,['New address:','1, Ex Street'],{z:104}));
 /* 9 */
-club(7,['against','And'],{end:'s7.0:And-.1',f:t=>S(t,'s7.0:expensive','THE EXPENSIVE PHONE CALL',960,890,165)});sc('s7.0:expensive');
+club(7,['against','And/2'],{end:'s7.0:And/2-.1',f:t=>S(t,'s7.0:expensive','THE EXPENSIVE PHONE CALL',960,890,165)});sc('s7.0:expensive');
 L(7,1,['Leeds','And','Can','No','But','What'],T(7,1,[['November','NOVEMBER 1992',210],['champions','LEEDS: CHAMPIONS',200],['calls','HELLO, MANCHESTER ?',185],['Denis','CAN WE BUY IRWIN ?',190],['No','NO.',330],['while','BUT NOW YOU ARE HERE ...',165],['Eric','WHAT ABOUT CANTONA ?',180]]));
 L(7,2,['For','And','for/2'],T(7,2,[['gone','GONE',280,'st'],['million','ABOUT £1 MILLION',210],['six','6 MONTHS LATER ...',200],['twentysix','CHAMPIONS, AFTER 26 YEARS',160,'st',{c:OKG}]]));
 L(7,3,['And','That'],jk(7,3,['A stamp:','much cheaper'],{z:104}));
@@ -107,14 +108,14 @@ L(11,3,['So','Before','Now'],T(11,3,[['Eagles','"EAGLES !"',240],['needed','WE N
 L(11,4,['Have'],jk(11,4,['Dol-phin!','(very angry)'],{z:108}));
 /* 5 */
 club(12,['against']);
-L(12,1,['these','And','Half','And/2','Nine'],T(12,1,[['different','2 TOWNS, 2 SIDES',210],['December','DECEMBER 1908',210],['One','HALF TIME 1 : 1',220],['eight','... 8 MORE GOALS',200],['Nine','1 : 9',330,'st']]));
+L(12,1,['these','And','Half','And/3','Nine'],T(12,1,[['different','2 TOWNS, 2 SIDES',210],['December','DECEMBER 1908',210],['One','HALF TIME 1 : 1',220],['eight','... 8 MORE GOALS',200],['Nine','1 : 9',330,'st']]));
 L(12,2,['Newcastle','With'],T(12,2,[['guess','WHO WAS CHAMPION ?',190],['Newcastle','NEWCASTLE !',240,'st',{c:OKG}],['nine','9 POINTS AHEAD',210]]));
 L(12,3,['No','Just'],jk(12,3,['Dear neighbour:','see trophy.'],{z:96}));
 L(12,4,['In','In/2'],T(12,4,[['nineties','THE NINETIES',220],['cereal','A TV BREAKFAST',210],['stopped','NOT IN SUNDERLAND',200,'st']]));
 /* 4 */
 club(13,['Manchester','against']);
-L(13,1,['In/2','Seventeen','And/2','Two'],T(13,1,[['almost','ALMOST FRIENDS',210],['nineteen','1906: CITY IN TROUBLE',180],['banned','17 PLAYERS BANNED',190,'st'],['sale','FOR SALE',250],['United','UNITED !',250,'wh'],['champions','1908: UNITED CHAMPIONS',170]]));
-{const D=T(13,2,[['waited','103 YEARS LATER ...',200],['striker','A STRIKER FROM UNITED',180],['huge','A HUGE BLUE POSTER',190],['Welcome','WELCOME TO MANCHESTER',185,'S',{bg:'#8ccaf2',c:'#0e2a4a',y:560,keep:1}]]);L(13,2,['In','And/2','It'],D)}
+L(13,1,['In/2','Seventeen','And/3','Two'],T(13,1,[['almost','ALMOST FRIENDS',210],['nineteen','1906: CITY IN TROUBLE',180],['banned','17 PLAYERS BANNED',190,'st'],['sale','FOR SALE',250],['United','UNITED !',250,'wh'],['champions','1908: UNITED CHAMPIONS',170]]));
+{const D=T(13,2,[['waited','103 YEARS LATER ...',200],['striker','A STRIKER FROM UNITED',180],['huge','A HUGE BLUE POSTER',190],['Welcome','WELCOME TO MANCHESTER',185,'S',{bg:'#8ccaf2',c:'#0e2a4a',y:560,keep:1}]]);L(13,2,['In','And/3','It'],D)}
 L(13,3,['Old','It','Please'],jk(13,3,['Manchester? No.','Trafford!'],{z:96}));
 L(13,4,['It'],T(13,4,[['next','NEXT: MARCH 2027',200],['number','LETTER No. 200',220]]));
 /* 3 */
@@ -127,7 +128,7 @@ L(14,5,['The/2'],jk(14,5,['It was him!','Signed: a parrot'],{z:92}));
 L(14,6,['Harry','As','They'],T(14,6,[['most','MOST GOALS EVER ?',200],['Harry','HARRY KANE',240,'wh'],['little','AS A BOY: ARSENAL',200],['sent','SENT HOME',240,'st']]));
 L(14,7,['In','And','Tottenham'],T(14,7,[['other','BUT ALSO ...',220],['war','THE WAR: NO STADIUM',190],['opened','WHO OPENED THE DOOR ?',175],['Tottenham','TOTTENHAM',250,'st',{c:OKG}]]));
 /* 2 */
-club(15,['against','And'],{end:'s15.0:And-.1',f:t=>S(t,'s15.0:older','OLDER THAN BOTH CLUBS',960,890,175)});sc('s15.0:older');
+club(15,['against','And/2'],{end:'s15.0:And/2-.1',f:t=>S(t,'s15.0:older','OLDER THAN BOTH CLUBS',960,890,175)});sc('s15.0:older');
 L(15,1,['Liverpool','And','and/3','Until','then'],T(15,1,[['cotton','MANCHESTER: COTTON',190],['harbour','LIVERPOOL: THE HARBOUR',170],['through','EVERYTHING GOES THROUGH HERE',140],['pay','PAY, PLEASE',240,'st'],['idea','AN IDEA !',250],['sea/2','THE SEA COMES TO US',185]]));
 L(15,2,['six','Thirtysix','And','straight','to'],T(15,2,[['six','6 YEARS OF DIGGING',190],['Thirtysix','36 MILES',250],['January','JANUARY 1894',220],['straight','STRAIGHT PAST LIVERPOOL',165],['Manchester','... TO MANCHESTER',200]]));
 L(15,3,['Liverpool','And/2'],T(15,3,[['four','4 MONTHS LATER',210],['won','LIVERPOOL 2 : 0',220],['down','DOWN !',270,'st']]));
@@ -135,7 +136,7 @@ L(15,4,['Manchester'],jk(15,4,['Fence: no.','Ocean: yes.'],{z:108}));
 L(15,5,['Twenty','Twenty/2'],T(15,5,[['more','130 YEARS LATER',210],['Twenty','20 TITLES HERE',220],['Twenty/2','20 TITLES THERE',220]]));
 /* 1 */
 CLUBAT.push([at('s16.0-.2'),0]);{const w=at('s16.0:Number')-.72,a=w+.92;WALLS.push([w,1]);CLUBAT.push([a,1]);cue('wall',w);cue('reg',a+.35,249);cue('circle',a+1.9);const D=T(16,0,[['heaviest','THE HEAVIEST BAG ?',200]]);const e=ln('s16',0).end+.1;L(16,0,['Number','against'],t=>{if(t<w+.5)D(t);reg(t,a,16,{fill:1.9})})}
-L(16,1,['They/2','Everton','And/2','when'],T(16,1,[['same','THE SAME STREET',210],['house','THE SAME HOUSE !',210],['Anfield','EVERTON AT ANFIELD',190],['champions','1891: CHAMPIONS',210],['not','LIVERPOOL: NOT BORN YET',165]]));
+L(16,1,['They/2','Everton','And/2','when'],T(16,1,[['same','THE SAME STREET',210],['house','THE SAME HOUSE !',210],['Anfield','EVERTON AT ANFIELD',190],['champions','1891: CHAMPIONS',210],['exist','LIVERPOOL: NOT BORN YET',165]]));
 L(16,2,['Everton','And','He','But','So'],T(16,2,[['rent','THE RENT, AGAIN',210],['moved','EVERTON MOVES OUT',195],['no','A STADIUM, NO TEAM',190],['name','"EVERTON" ?',230,'wh'],['not','NOT ALLOWED',230,'st'],['new','A NEW NAME ...',220]]));
 L(16,3,['Because','In/2','and/2','Merseyside'],T(16,3,[['friendly','THE FRIENDLY DERBY',190],['brother','ONE RED, ONE BLUE',200],['nineteen','WEMBLEY, 1984',220],['same','THE SAME SONG',210],['Merseyside','"MERSEYSIDE !"',220]]));
 L(16,4,['No'],T(16,4,[['red','RED CARDS',250,'st'],['ever','MOST IN THE PREMIER LEAGUE',155]]));
