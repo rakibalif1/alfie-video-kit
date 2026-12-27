@@ -27,6 +27,7 @@ function note(t,r,L,{x=1430,y=690,rot=3,z=92,end}={}){const a=at(r),u=t-a,k=back
 tag=function(n,k=1){X.save();X.translate(108,100);X.scale(back(k,2),back(k,2));X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=18;X.fillStyle=PAPER;X.beginPath();X.arc(0,0,66,0,7);X.fill();X.shadowColor='transparent';X.strokeStyle=RINK;X.lineWidth=7;X.beginPath();X.arc(0,0,54,.3,6.9);X.stroke();X.fillStyle=RINK;F('Al',58);X.textAlign='center';X.fillText(n,0,21);X.restore()};
 // all pictures of one script line. L(scene,line,[words where pictures 2,3.. start],draw). Keys s07c1, s07c2 ..
 function L(i,j,W2=[],f,o={}){const q='s'+i+'.'+j,kk='s'+String(i).padStart(2,'0')+'abcdefghijkl'[j],K=[1,2,3,4,5,6,7,8].map(n=>kk+n).filter(k=>k in P),R=[o.from||q+"-.15",...W2.map(w=>typeof w=='string'?(/^s\d+\./.test(w)?w:q+':'+w+'-.15'):w)];if(!K.length){console.log('NO LINE PICTURE '+kk);K.push(kk+1)}if(K.length<R.length)console.log('FEWER PICTURES '+kk+' '+K.length+' of '+R.length);K.slice(0,R.length).forEach((k,n)=>shot(R[n],k,...(V[k]||[]),f,o))}
+const NAMES=[];/* [word, name, until (word or seconds)]: a white name strip at the top */
 const ln=(s,i)=>LN.filter(q=>q.scene==s)[i],late=(s,i,d=.75)=>ln(s,i).end-d;
 const jk=(i,j,Lz,o={},d)=>{const r=late('s'+i,j,d);cue('note',r);return t=>note(t,r,Lz,o)};
 /* club(scene): chalkboard with the number, then the first photo with the register over it for the whole first line */

@@ -3,5 +3,6 @@ const load=k=>new Promise(r=>{const i=new Image;i.decoding='sync';i.onload=()=>{
 window.ready=Promise.all([...['Al','B6','B7','B8','Ka','SE','PH','GH'].map(f=>document.fonts.load('40px '+f)),...[...USED].map(load)]);
 window.seek=async t=>{await window.ready;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.fillStyle='#000';X.fillRect(0,0,W,H);let s=SC[0];for(const q of SC)if(q[0]<=t)s=q;s[1](t,t-s[0]);
  let n=null;for(const q of CLUBAT)if(q[0]<=t)n=q;if(n&&n[1])tag(n[1],cl((t-n[0])/.3));
+ for(const[r,n,e]of NAMES)wh(t,r,n,960,150,104,{end:typeof e=='number'?at(r)+e:e});
  for(const[d,n]of WALLS)if(t>=d&&t<d+1.2)wall(t,d,n);
  X.globalAlpha=.09;X.globalCompositeOperation='overlay';const f=Math.floor(t*12);X.drawImage(GR,-(rnd(f)*40),-(rnd(f+9)*40),W+80,H+80);X.globalCompositeOperation='source-over';X.globalAlpha=1;return 1};
