@@ -8,7 +8,7 @@ L(0,1,[],jk(0,1,['Good neighbours,','a little loud.'],{x:1380,y:640}));
 L(0,2,['Every','We'],t=>{S(t,'s0.2:twenty-.1','20 STADIUMS',960,880,200,{end:'s0.2:Every-.15'});wht(t,'s0.2:secret-.1','20 SECRETS',960,880,200,{end:'s0.2:We-.15'});blk(t,'s0.2:strangest-.1','THE STRANGEST = No. 1',960,880,170)});sc('s0.2:twenty-.1','s0.2:secret-.1','s0.2:strangest-.1');
 L(0,3,[],t=>S(t,'s0.3:Choose-.1','WHICH ONE DO YOU BUY ?',960,880,170));sc('s0.3:Choose-.1');
 /* 20 */
-HW[4]=['This'];HW[5]=['Built'];
+HW[4]=['This'];
 house(1,20,'PORTMAN ROAD','IPSWICH',30014,'Portman','thirty');
 {const k=secret(1);L(1,1,['So','People'],t=>{k(t);wht(t,'s1.1:dogs-.1','DOG RACES',960,880,200)});sc('s1.1:dogs-.1')}
 L(1,2,[],jk(1,2,['Offside rule:','not known']));

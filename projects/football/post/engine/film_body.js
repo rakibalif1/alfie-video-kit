@@ -91,7 +91,7 @@ L(15,3,['Liverpool','And/2'],T(15,3,[['four','4 MONTHS LATER',210],['won','LIVER
 L(15,4,['Manchester'],jk(15,4,['Fence: no.','Ocean: yes.'],{z:108}));
 L(15,5,['Twenty','Twenty/2'],T(15,5,[['more','130 YEARS LATER',210],['Twenty','20 TITLES HERE',220],['Twenty/2','20 TITLES THERE',220]]));
 /* 1 */
-CLUBAT.push([at('s16.0-.2'),0]);{const w=at('s16.0:Number')-.72,a=w+.92;WALLS.push([w,1]);CLUBAT.push([a,1]);cue('wall',w);cue('reg',a+.35,249);cue('circle',a+1.9);const D=T(16,0,[['heaviest','THE HEAVIEST BAG ?',200]]);const e=ln('s16',0).end+.1;L(16,0,['Number','against'],t=>{if(t<w+.5)D(t);reg(t,a,16,{fill:1.9})})}
+CLUBAT.push([at('s16.0-.2'),0]);{const w=at('s16.0:Number')-.72,a=w+.92;WALLS.push([w,1]);CLUBAT.push([a,1]);cue('wall',w);cue('reg',a+.35,249);cue('circle',a+1.9);const D=T(16,0,[['heaviest','THE HEAVIEST BAG ?',200]]);const e=ln('s16',0).end+.1;L(16,0,['Number','against'],t=>{if(t<w+.5)D(t);if(t>a)for(const[r,k,z]of[[a,2,'s16.0:against-.1'],['s16.0:against-.1',3]])wh(t,r,WHO['s16a'+k],960,575,92,{end:z});reg(t,a,16,{fill:1.9})})}
 L(16,1,['They/2','Everton','And/2','when'],T(16,1,[['same','THE SAME STREET',210],['house','THE SAME HOUSE !',210],['Anfield','EVERTON AT ANFIELD',190],['champions','1891: CHAMPIONS',210],['exist','LIVERPOOL: NOT BORN YET',165]]));
 L(16,2,['Everton','And','He','But','So'],T(16,2,[['rent','THE RENT, AGAIN',210],['moved','EVERTON MOVES OUT',195],['no','A STADIUM, NO TEAM',190],['name','"EVERTON" ?',230,'wh'],['not','NOT ALLOWED',230,'st'],['new','A NEW NAME ...',220]]));
 L(16,3,['Because','In/2','and/2','Merseyside'],T(16,3,[['friendly','THE FRIENDLY DERBY',190],['brother','ONE RED, ONE BLUE',200],['nineteen','WEMBLEY, 1984',220],['same','THE SAME SONG',210],['Merseyside','"MERSEYSIDE !"',220]]));
