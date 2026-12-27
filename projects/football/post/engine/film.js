@@ -57,7 +57,7 @@ L(1,2,['these','Five/2'],T(1,2,[['Between','1960 TO 2011',220],['five','5 MATCHE
 L(1,3,['That/2'],jk(1,3,['See you in','ten years!'],{z:104}));
 /* 14 */
 club(2,['against']);
-L(2,1,['If','ferry','And','longest'],T(2,1,[['more','OVER 1 MILE OF WATER',180],['wait','WAIT FOR THE FERRY',190],['nineteen','1981: THE BRIDGE',210],['longest','LONGEST SPAN IN THE WORLD',160]]));
+L(2,1,['If','wait','And','longest'],T(2,1,[['more','OVER 1 MILE OF WATER',180],['wait','WAIT FOR THE FERRY',190],['nineteen','1981: THE BRIDGE',210],['longest','LONGEST SPAN IN THE WORLD',160]]));
 L(2,2,['And','Once'],T(2,2,[['last','THE LAST 28 YEARS',200],['Once','1 MATCH',260,'st']]));
 L(2,3,['nobody'],jk(2,3,['Sorry,','we missed you'],{z:104}));
 /* 13 */
@@ -102,7 +102,7 @@ CLUBAT.push([at('s10.0-.2'),0]);{const q=ln('s10',0),b=q.end+.15,P6=[11,12,13,14
 sc('s10.0:Which-.1');
 /* 6 */
 club(11,['against']);
-L(11,1,['There','So','cup','Brighton','The','Saved','And/3'],T(11,1,[['forty','40 MILES APART',220],['coffee','HERE COMES THE COFFEE',175],['December','DECEMBER 1976',210],['third','CUP GAME, 3RD TIME',190],['score','PENALTY: GOAL !',210,'st',{c:OKG}],['again','"AGAIN !"',250,'wh'],['Saved','SAVED !',260,'st'],['one','PALACE 1 : 0',230]]));
+L(11,1,['There','So','cup','Brighton','referee','Saved','And/3'],T(11,1,[['forty','40 MILES APART',220],['coffee','HERE COMES THE COFFEE',175],['December','DECEMBER 1976',210],['third','CUP GAME, 3RD TIME',190],['score','PENALTY: GOAL !',210,'st',{c:OKG}],['again','"AGAIN !"',250,'wh'],['Saved','SAVED !',260,'st'],['one','PALACE 1 : 0',230]]));
 L(11,2,['somebody','And/2','throws/2','your'],T(11,2,[['somebody','SPLASH !',260,'st'],['story','SO THE STORY GOES ...',185],['money','COINS ON THE FLOOR',190],['worth','"NOT EVEN WORTH THAT"',180,'wh']]));
 L(11,3,['So','Before','Now'],T(11,3,[['Eagles','"EAGLES !"',240],['needed','WE NEED A BIRD TOO',190],['Dolphins','"DOLPHINS"',230],['Seagulls','"SEAGULLS !"',230]]));
 L(11,4,['Have'],jk(11,4,['Dol-phin!','(very angry)'],{z:108}));
@@ -115,7 +115,7 @@ L(12,4,['In','In/2'],T(12,4,[['nineties','THE NINETIES',220],['cereal','A TV BRE
 /* 4 */
 club(13,['Manchester','against']);
 L(13,1,['In/2','Seventeen','And/3','Two'],T(13,1,[['almost','ALMOST FRIENDS',210],['nineteen','1906: CITY IN TROUBLE',180],['banned','17 PLAYERS BANNED',190,'st'],['sale','FOR SALE',250],['United','UNITED !',250,'wh'],['champions','1908: UNITED CHAMPIONS',170]]));
-{const D=T(13,2,[['waited','103 YEARS LATER ...',200],['striker','A STRIKER FROM UNITED',180],['huge','A HUGE BLUE POSTER',190],['Welcome','WELCOME TO MANCHESTER',185,'S',{bg:'#8ccaf2',c:'#0e2a4a',y:560,keep:1}]]);L(13,2,['In','And/3','It'],D)}
+{const D=T(13,2,[['waited','103 YEARS LATER ...',200],['striker','A STRIKER FROM UNITED',180],['huge','A HUGE BLUE POSTER',190],['Welcome','WELCOME TO MANCHESTER',185,'S',{bg:'#8ccaf2',c:'#0e2a4a',y:560,keep:1}]]);L(13,2,['In','And/4','It'],D)}
 L(13,3,['Old','It','Please'],jk(13,3,['Manchester? No.','Trafford!'],{z:96}));
 L(13,4,['It'],T(13,4,[['next','NEXT: MARCH 2027',200],['number','LETTER No. 200',220]]));
 /* 3 */
@@ -146,6 +146,6 @@ CLUBAT.push([at('s17.0-.2'),0]);
 L(17,0,['And','Nobody'],T(17,0,[['empty','THE BAG IS EMPTY',200],['two','249 LETTERS ...',220],['need','... BECAUSE YOU NEED HIM',160]]));
 L(17,1,['One','Nobody'],T(17,1,[['empty','NOBODY NEXT DOOR',200],['No','NO LIGHTS. NO SONGS.',190],['Nobody','NOBODY TO BEAT',210]]));
 /* the whole ranking: every letter of every quarrel */
-{const E1=at('s17.2-.15'),A=at('s17.2:Who-.15'),O=[16,15,14,13,12,11,9,8,7,6,5,4,3,2,1];L(17,2,[],T(17,2,[['write','NOW YOU WRITE ONE',200]]));cue('reg',A+.3,120);scene(A,(t,u)=>{X.drawImage(KP,0,0);X.fillStyle='rgba(247,237,214,.93)';rr(40,26,1840,1028,12);X.fill();const D2=at('s17.2:next');O.forEach((i,n)=>{const c=C[i],y=52+n*58.5,k=cl((u-.1-n*.05)/.25);if(k<=0)return;X.globalAlpha=k;X.textAlign='right';X.fillStyle=RINK;F('Al',42);X.fillText(PLACE(i),116,y+42);X.textAlign='left';F('B8',42);let s=c[0]+' - '+c[1],z=42;while(TW(s,'B8',z)>560)z--;X.fillStyle='#2a2526';X.fillText(s,140,y+42);const N=NL(i),p=cl((u-.3-n*.05)/1.5),m=Math.floor(p*N);for(let j=0;j<m;j++){X.fillStyle=colr(c,j);X.fillRect(716+Math.floor(j/3)*12.1,y+4+(j%3)*15.4,10.4,13)}X.fillStyle=INK;F('Al',40);X.fillText(m,730+Math.ceil(N/3)*12.1,y+42);X.globalAlpha=1});S(t,'s17.2:real-.1','WHO IS YOUR REAL RIVAL ?',960,990,112,{end:'s17.2:wrong-.15'});stamp(t,'s17.2:wrong-.1','WRONG PLACE ?',1500,820,110,{end:'s17.2:Tell-.15'});S(t,'s17.2:Tell-.1','TELL ME IN THE COMMENTS',960,990,112,{end:'s17.2:see-.15'});S(t,'s17.2:see-.1','AND WHAT DO YOU WANT NEXT ?',960,990,108)},'board');sc('s17.2:real-.1','s17.2:Tell-.1','s17.2:see-.1');cue('stamp','s17.2:wrong-.1')}
+{const E1=at('s17.2-.15'),A=at('s17.2:Who-.15'),O=[16,15,14,13,12,11,9,8,7,6,5,4,3,2,1];L(17,2,[],T(17,2,[['write','NOW YOU WRITE ONE',200]]));cue('reg',A+.3,120);scene(A,(t,u)=>{X.drawImage(KP,0,0);X.fillStyle='rgba(247,237,214,.93)';rr(40,26,1840,1028,12);X.fill();const D2=at('s17.2:next');O.forEach((i,n)=>{const c=C[i],y=44+n*55,k=cl((u-.1-n*.05)/.25);if(k<=0)return;X.globalAlpha=k;X.textAlign='right';X.fillStyle=RINK;F('Al',42);X.fillText(PLACE(i),116,y+42);X.textAlign='left';F('B8',42);let s=c[0]+' - '+c[1],z=42;while(TW(s,'B8',z)>560)z--;X.fillStyle='#2a2526';X.fillText(s,140,y+42);const N=NL(i),p=cl((u-.3-n*.05)/1.5),m=Math.floor(p*N);for(let j=0;j<m;j++){X.fillStyle=colr(c,j);X.fillRect(716+Math.floor(j/3)*12.1,y+4+(j%3)*15.4,10.4,13)}X.fillStyle=INK;F('Al',40);X.fillText(m,730+Math.ceil(N/3)*12.1,y+42);X.globalAlpha=1});S(t,'s17.2:real-.1','WHO IS YOUR REAL RIVAL ?',960,990,112,{end:'s17.2:wrong-.15'});stamp(t,'s17.2:wrong-.1','WRONG PLACE ?',1500,820,110,{end:'s17.2:Tell-.15'});S(t,'s17.2:Tell-.1','TELL ME IN THE COMMENTS',960,990,112,{end:'s17.2:see-.15'});S(t,'s17.2:see-.1','AND WHAT DO YOU WANT NEXT ?',960,990,108)},'board');sc('s17.2:real-.1','s17.2:Tell-.1','s17.2:see-.1');cue('stamp','s17.2:wrong-.1')}
 L(17,3,['And'],T(17,3,[['Send','SEND IT ACROSS THE STREET',160,'wh'],['subscribe','SUBSCRIBE',260]]));
-L(17,4,['I'],jk(17,4,['P.S. My size','is thirty-four.'],{z:96}));
+L(17,4,['I'],jk(17,4,['P.S. My size','is thirty-four.'],{z:96,y:850}));

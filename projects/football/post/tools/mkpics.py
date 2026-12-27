@@ -43,7 +43,7 @@ s02d1=br_ribbon .5
 s02d2=dr_house .55
 s03a1=t4876 .5
 s03a2=f_qpr|t6757 .5
-s03b1=o_hello .12 .5 .17,.13,.83,.82
+s03b1=o_hello .29 .5 .17,.13,.83,.82
 s03b2=f_grif|t4875 .5
 s03b3=mv1 .6
 s03b4=f_grifh .5
@@ -216,7 +216,7 @@ s14f1=t12511 .45
 s14f2=pa_ara .4
 s14g1=spu9 .5
 s14g2=spu6 .5
-s14g3=scarf_lad .4
+s14g3=scarf_lad .55
 s14g4=dr_snow .25
 s14h1=pm_door2 .4
 s14h2=wart .5
@@ -277,7 +277,7 @@ s17c1=wr_two .5
 s17d1=t11482 .3 .5 .04,.03,.96,.8
 s17d2=t3631 .5
 s17e1=dog_scarf2 .5
-s17e2=t9493 .5 .5 .05,.05,.95,.98
+s17e2=t9524 .12 .5 .1,.035,.7,.97
 '''
 import os
 W='/home/user/post/raw/'
