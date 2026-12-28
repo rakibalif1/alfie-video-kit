@@ -82,7 +82,7 @@ q(8,6,[[0,'fen6',mid,[],{dim:.5,g:t=>hbars(t,'THE PRICE',[['s8.6:price-.1','CAMA
 q(8,7,[[0,'k_roof',mid,[['roof','THE ROOF !','w']]],['The/2','vvd11',[.5,.3,1],[['Van','VIRGIL|VAN DIJK'],['end','CONTRACT|ENDS IN|SUMMER','r']]]]);
 /* 9 the verdict */
 q(9,0,[[0,'ira2',[.5,.3,1.05],[['believe','WHAT I|BELIEVE','w']],{nm:'ANDONI IRAOLA'}],['Liverpool','fen9',mid,[['far','NOT FAR AWAY'],['fourth','PLACE 4','n']]]]);
-q(9,1,[[0,'szo1',[.45,.3,1.05],[['Two','2 MORE|GOALS']],{nm:'DOMINIK SZOBOSZLAI'}],['at','fen3',mid,[],{dim:.5,g:t=>hbars(t,'POINTS AFTER 17 MATCHES',[['s9.1:one-.1','LIVERPOOL',t<at('s9.1:Everton')?30:t<at('s9.1:Hull')?32:34,t<at('s9.1:Everton')?'30':t<at('s9.1:Hull')?'32':'34',LR],['s9.1:Manchester-.2','MANCHESTER CITY',34,'34',BL]],38)}]]);
+q(9,1,[[0,'fen3',mid,[],{dim:.5,g:t=>hbars(t,t<at('s9.1:Everton')?'AFTER BOXING DAY':'WITH 2 MORE GOALS',[['s9.1-1','LIVERPOOL',t<at('s9.1:Everton')?30:t<at('s9.1:Hull')?32:34,t<at('s9.1:Everton')?'30':t<at('s9.1:Hull')?'30+2':'30+4',LR],['s9.1:Manchester-.2','MANCHESTER CITY',34,'34',BL]],38)}]]);
 q(9,2,[[0,'wirtz5',[.45,.4,1.05],[['not','NOT MORE MONEY','r']]],['It','k_salt2',mid,[['salt','SALT !']]],['Salt/2','k_sjar',mid,[['cheap','CHEAP','w'],['boring','AND BORING','w']]],['and','k_salt',mid,[['nothing','BUT YOU NEED IT','n']]]]);
 q(9,3,[[0,'fen8',mid,[],{dim:.55,g:t=>{tags(t,[['s9.3:striker-.1','A','STRIKER'],['s9.3:midfielder-.1','B','MIDFIELD'],['s9.3:nothing-.1','C','NOTHING']],430);sign(t,'s9.3:Write','WRITE A, B OR C',960,840,150,{k:'n'})}}],['And','k_man',mid,[['next','WHAT NEXT ?','w']]]]);
 q(9,4,[[0,'sal7',mid,[['Subscribe','SUBSCRIBE','n']]],['this','sal10',mid,[['friend','SEND IT TO A FRIEND']]]]);
