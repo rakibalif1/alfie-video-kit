@@ -6,7 +6,7 @@ L(0,1,['So','We/2','And'],t=>{S(t,'s0.1:big-.1','"WE ARE A BIG CLUB"',960,880,17
 {const W5=['Trophies','Seasons','People','Money','followers'],F5=[['1','TROPHIES'],['2','SEASONS AT THE TOP'],['3','PEOPLE'],['4','MONEY'],['5','FOLLOWERS']];
 L(0,2,[...W5.slice(1),'biggest','So'],t=>{W5.forEach((w,i)=>{const n=i<4?'s0.2:'+W5[i+1]+'-.15':'s0.2:biggest-.15';if(t<at(n))wht(t,'s0.2:'+w+'-.08',F5[i].join('. '),960,890,190,{end:n})});S(t,'s0.2:twenty-.1','20 POINTS EACH',960,890,180,{end:'s0.2:So-.15'});if(t>at('s0.2:So-.1'))dial(t,at('s0.2:So-.1'),at('s0.2:one-.1'),100,960,520,400)});sc(...W5.map(w=>'s0.2:'+w+'-.08'),'s0.2:twenty-.1');cue('dial','s0.2:one-.1',100)}
 L(0,3,['Some','Some/2'],jk(0,3,['Dear museum,','I am NOT a mouse.'],{x:1330,y:800,z:104},1.1));
-L(0,4,[],t=>{S(t,'s0.4:Guess-.1','YOUR GUESS: 1 TO 20 ?',960,880,180)});sc('s0.4:Guess-.1');
+L(0,4,[],t=>{S(t,'s0.4:new-.1','A NEW NUMBER 1 ?',960,880,190)});sc('s0.4:new-.1');
 /* 20 */
 club(1,0,'Eight','Hull');
 {const k=tiles(1,1,4.4,1);L(1,1,['For'],t=>{k(t);S(t,'s1.1:waited-.1','104 YEARS OF WAITING',960,880,170)});sc('s1.1:waited-.1')}
@@ -49,7 +49,7 @@ club(10,0,'Twenty','An');
 {const k=tiles(10,1,3.6);L(10,1,['Forest','No'],t=>{k(t);wht(t,'s10.1:once-.1','LEAGUE: 1',560,880,180,{end:'s10.1:No-.15'});S(t,'s10.1:twice-.1','EUROPE: 2',1380,880,180,{end:'s10.1:No-.15'})});sc('s10.1:once-.1','s10.1:twice-.1')}
 L(10,2,['And'],jk(10,2,['Street: 1st prize','Europe: 1st prize x 2'],{z:80,x:1370}));
 /* half time */
-CLUBAT.push([at('s11.0-.2'),0]);L(11,0,['And','Is'],t=>{const e='s11.0:And-.15';[['Newcastle','NEWCASTLE',480,640],['Everton','EVERTON',1420,640],['Aston','ASTON VILLA',960,880]].forEach(([w,s,x,y])=>wht(t,'s11.0:'+w+'-.1',s,x,y,150,{end:e}));blk(t,'s11.0:six-.1','6 GIANTS',960,880,220,{end:'s11.0:Is-.15'});S(t,'s11.0:still-.1','STILL HERE ?',960,880,210)});sc(...['Newcastle','Everton','Aston','six','still'].map(w=>'s11.0:'+w+'-.1'));
+CLUBAT.push([at('s11.0-.2'),0]);L(11,0,['And','If'],t=>{const e='s11.0:And-.15';[['Newcastle','NEWCASTLE',480,640],['Everton','EVERTON',1420,640],['Aston','ASTON VILLA',960,880]].forEach(([w,s,x,y])=>wht(t,'s11.0:'+w+'-.1',s,x,y,150,{end:e}));blk(t,'s11.0:six-.1','6 GIANTS',960,880,220,{end:'s11.0:If-.15'});S(t,'s11.0:subscribe-.1','SUBSCRIBE',960,880,220)});sc(...['Newcastle','Everton','Aston','six','subscribe'].map(w=>'s11.0:'+w+'-.1'));
 /* 10 */
 club(12,0,'Thirty','this');
 {const k=tiles(12,1,3.2,0);L(12,1,['And','And/2'],t=>{k(t);S(t,'s12.1:seventyfive-.1','75,118 PEOPLE',960,880,190,{end:'s12.1:And/2-.15'});wht(t,'s12.1:growing-.1','STILL GROWING',960,880,190)});sc('s12.1:seventyfive-.1','s12.1:growing-.1')}

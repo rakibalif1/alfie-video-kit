@@ -3,7 +3,7 @@ s0|M|curious|On one side, a mouse. On the other side, a blue whale. And somewher
 s0|M|warm|Every fan says, we are a big club. So today, nobody is allowed to talk. We put all twenty Premier League clubs on a scale. And the scale only knows numbers.
 s0|M|clear|Five of them. Trophies. Seasons in the top division. People in the stadium. Money. And followers on the phone. The biggest club in each one gets twenty points. So a perfect giant has one hundred.
 s0|M|dry|And then, every club gets an animal of the right size. Some of you will be happy. Some of you will write me a letter.[J]
-s0|M|curious|Quick, before we start. Guess the place of your club, from one to twenty. Ready?[P0.9]
+s0|M|curious|And stay until the end. Because there, I take one thing off the scale, and suddenly, there is a new number one.[P0.6]
 s1|M|clear|Number twenty. The scale hardly moves. Eight points. Hull City is a mouse.
 s1|M|tell|No big trophy. And only six seasons in the top division, the fewest of all twenty. For the very first one, this club waited a hundred and four years.
 s1|M|dry|The nickname of Hull is, the Tigers. Nobody has told the mouse.[J]
@@ -35,7 +35,7 @@ s9|M|dry|So somewhere in the snow, on a dark Saturday, there is a man who is ver
 s10|M|clear|Number eleven. Twenty-nine points. Nottingham Forest. An animal from the forest. So of course, a stag.
 s10|M|tell|And the stag has a record that sounds like a mistake. Forest have won the English league once. And the European Cup, twice. No other club in Europe has won that cup more often than its own league.
 s10|M|dry|Imagine, you win the cooking prize of your street, once. And then the cooking prize of Europe, two times.[J]
-s11|M|curious|Ten clubs are left. Newcastle, Everton, Aston Villa. And the six giants. Two of them are so close together, that I had to look at the scale twice. Is your club still here?[P0.9]
+s11|M|curious|Ten clubs are left. Newcastle, Everton, Aston Villa. And the six giants. Two of them are so close together, that I had to look at the scale twice. If your club is still here, subscribe. It weighs nothing.[P0.7]
 s12|M|clear|Number ten. Thirty-two points. Sunderland. The nickname is, the Black Cats. And the scale says, this is a very big cat. A tiger.
 s12|M|tell|Six times champions of England. And in nineteen thirty-three, seventy-five thousand people came to one cup game here. On a Wednesday. And this tiger is still growing, because the money we counted is from the second division.
 s12|M|dry|So there is a real tiger in the Premier League. Please, nobody tell Hull.[J]
@@ -61,7 +61,7 @@ s18|M|dry|There was a European final on television. Even the elephant stayed on 
 s19|M|clear|Number three. Seventy-seven point five. Only two tenths more than Arsenal. Manchester City is an orca. Fast, clever, and these days, it is always hungry.
 s19|M|tell|But this orca was once a small fish. In nineteen sixty-five, only eight thousand people came to see City against Swindon. In the second division. Today, the club has a hundred and eighty million followers.
 s19|M|dry|There were eight thousand people that day. And I have already met fifty thousand who say, I was there.[J]
-s20|M|curious|Two are left. And you know exactly which two. But who is bigger?[P0.9]
+s20|M|curious|Two are left. And you know exactly which two. But who is bigger?[P0.5]
 s20|M|clear|Number two. Eighty-nine points. Liverpool.
 s20|M|tell|Forty-seven big trophies, more than any other club in England. And more money than any other club, seven hundred and three million pounds in one year. Liverpool is a humpback whale. Because it is enormous. And because it is the only animal on this list that sings.
 s20|M|story|And Norway, again. Liverpool believe that they have almost eight hundred thousand fans there. That is one of seven people in the whole country.
@@ -71,7 +71,7 @@ s21|M|tell|Forty-four big trophies. The biggest crowd, almost seventy-four thous
 s21|M|story|And the strangest thing is this. The biggest home crowd that United ever had in the league, eighty-three thousand people, was not at Old Trafford. In nineteen forty-eight, their own stadium was broken. So they played at the ground of Manchester City.
 s21|M|dry|The whale had its biggest party in the kitchen of the neighbour.[J]
 s22|M|curious|But wait. Something happens, when we take one thing off the scale. Take away the followers. Count only trophies, seasons, crowd and money. And look. Now, Liverpool is number one.
-s22|M|story|So who is the biggest club in England? It depends on one question. Does a telephone count?[P0.9]
+s22|M|story|So who is the biggest club in England? It depends on one question. Does a telephone count?[P0.6]
 s23|M|warm|Twenty clubs, from a mouse to a whale. The scale can count cups, and people, and money. But it cannot weigh how much you love the mouse.
 s23|M|curious|So, is the scale right? Write your club and your animal in the comments, and tell us what you want to see next. Send this to a friend who supports a hedgehog. And subscribe to Clubopedia.
 s23|M|dry|And please, be nice to the letters department. It is only me.[J][P1.6]
