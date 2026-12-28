@@ -8,7 +8,7 @@ cut=lambda x,n=26:(lambda y:y if len(y)<=n else y[:n].rsplit(' ',1)[0].rstrip(' 
 for k,v in sorted(C.items()):
     T,lic,by,pg=(v+['','',''])[:4];lic=re.sub('Public domain mark','Public domain',lic);full.append(f"{k} | {T} | {lic} | {by} | {pg}\n")
     if not lic.startswith(('CC BY','GFDL')): continue
-    t=re.sub(r'\.\w{3,4}$|File:| ?- geograph.*','',T);by=re.sub(r'\s*\(.*','',by).strip(' "')
+    t=re.sub(r'\.\w{3,4}$|File:| ?- geograph.*','',T);by=re.sub(r'https?://www.flickr.com/photos/([^/]+)/?',r'\1 on Flickr',by);by=re.sub(r'^\(:|:\)$','',by);by=re.sub(r'\s*[(/;:].*|\s+from .*|\s+[Dd]erivative work.*','',re.sub(r'^(Original(ly)?( uploader was)?:?|photo taken by flickr user|Alex_Ferguson_02.jpg : \* Alex_Ferguson.jpg :)\s*','',by)).strip(' "')
     if t.startswith('Street photo'): by+=' / Panoramax';t='street photos'
     L.setdefault(lic,{}).setdefault(by,[]);cut(t) in L[lic][by] or L[lic][by].append(cut(t))
 cr='Real pictures, cropped and with text on them. '+'. '.join(f"{l}: "+', '.join((b if l.endswith('4.0') else f"{b} ({', '.join(t)})") for b,t in sorted(q.items())) for l,q in sorted(L.items()))+'. Public domain and CC0: Wellcome Collection, Rijksmuseum, Nationaal Archief / Anefo, The British Library, The Metropolitan Museum of Art, Europeana, Wikimedia Commons, StockSnap, ISO Republic, Negative Space.'

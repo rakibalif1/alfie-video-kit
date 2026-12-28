@@ -5,6 +5,7 @@ subprocess.run('ffmpeg -v error -y -i audio/vo.wav -af atempo=1.08 vo.wav && ffm
 O=json.load(open('audio/lines_old.json'));N=json.load(open('audio/lines.json'));m={int(a):b for a,b in json.load(open('map.json')).items()};W=json.load(open('words_old.json'));out=[]
 x=np.fromfile('v16.raw','float32')
 for i,l in enumerate(O):
+    if i not in m: continue
     a,b=l['start']*K,(l['start']+l['dur'])*K;n=N[m[i]];assert abs(n['dur']-l['dur'])<.002 and n['text']==l['text'];d=n['start']*K-a
     out+=[(w[0]+d,w[1]+d,w[2]) for w in W if a-.15<=(w[0]+w[1])/2<b+.2]
 from faster_whisper import WhisperModel

@@ -170,10 +170,10 @@ shot('s20.4-.1',P.spurs,...V.spurs);
 shot('s20.4:That-.1',P.tot3,...V.tot3);
 /* end */
 CLUBAT.push([at('s21.0-.1'),0]);cue('clank','s21.0+.2');cue('flap','s21.0+.1',60);
-shot('s21.0-.1',P.station2,...V.station2,t=>wall(t,'s21.0-.1','s21.0+.1'),{dim:.35});
+shot('s21.0-.1',P.station2,...V.station2,t=>wall(t,'s21.0-.1','s21.0+.1',{step:.03}),{dim:.35});
 
-shot('s21.0:if-.1',P.sad,...V.sad,t=>wht(t,'s21.0:boring-.1','A BORING NAME ?',960,900,170));sc('s21.0:boring-.1');
-shot('s21.0:You-.1',P.mo_mun2,...V.mo_mun2,t=>{wht(t,'s21.0:You+.1','KOBBIE MAINOO',960,1010,80);S(t,'s21.0:Manchester-.1','MANCHESTER CELTIC',960,850,170)});sc('s21.0:Manchester-.1');
+shot('s21.0:And-.1',P.sad,...V.sad,t=>wht(t,'s21.0:boring-.1','A BORING NAME ?',960,900,170));sc('s21.0:boring-.1');
+shot('s21.0:It-.1',P.mo_mun2,...V.mo_mun2,t=>{wht(t,'s21.0:It+.1','KOBBIE MAINOO',960,1010,80);S(t,'s21.0:Manchester-.1','MANCHESTER CELTIC',960,850,170)});sc('s21.0:Manchester-.1');
 shot('s21.1-.1',P.mo_for2,...V.mo_for2,t=>{wall(t,'s20.3','s20.3:So');S(t,'s21.1:strangest-.2','WHICH IS THE STRANGEST ?',960,1018,70)},{dim:.35});sc('s21.1:strangest-.2');
 {const r='s21.1:subscribe-.1',q='s21.1:Club-.15';cue('clank',r);cue('flap',r,17);cue('flap',q,17);cue('bell',at(q)+.8);
 shot('s21.1:subscribe-.4',P.crowdD,...V.crowdD,t=>{board(t,{n:'1',t0:'s21.1:subscribe-.4',clue:'SUBSCRIBE',ca:r,name:'CLUBOPEDIA',rev:q,ask:99999,lab:'NEXT STOP',lab2:'SHARE IT WITH A FRIEND',y:360})});}
