@@ -70,14 +70,14 @@ K(14,2,'s14a1 nineteen>s14c1 fans>s14c3',[['b','lost','1975: LOST 2 - 0',960,880
 K(14,3,'s14e5',[['h','tells','shhh ...',960,880,240]]);
 /* 7 */
 C(15,7,'LIVERPOOL',20,'mp_15a','ALEXIS MAC ALLISTER','Twenty');
-PQ(15,1,'trn_liv3 word>s15c2',t=>no(t,'s15.1:trademark-.1','s15.1:no-.1','LIVERPOOL ™',960,880,200));sc('s15.1:trademark-.1');nc('s15.1:no-.1');
+PQ(15,1,'liv_8 word>s15c2',t=>no(t,'s15.1:trademark-.1','s15.1:no-.1','LIVERPOOL ™',960,880,200));sc('s15.1:trademark-.1');nc('s15.1:no-.1');
 K(15,2,'s15a1',[['b','Half','500,000 PEOPLE',960,880,180,'They'],['r','already','ALREADY IN USE',960,880,190]]);
 K(15,3,'s15d1 Robbie>s15d2 cream>hf_suit',[['b','cup','CUP FINAL 1996',960,880,190,'Robbie'],['w','Robbie','ROBBIE FOWLER',960,900,170,'cream'],['w','cream','CREAM WHITE SUITS',960,880,180,'they'],['r','lose','0 - 1',960,880,260]]);
 K(15,4,'hf_waiter So>hf_glasses',[['w','waiters','11 WAITERS',960,880,200,'So'],['r','cup','1 CUP, PLEASE',960,880,200]]);
 K(15,5,'s15c1',[['r','most','MOST LIKED: 35%',960,880,190],['w','most','VIRGIL VAN DIJK',960,1025,70]]);
 /* 6 */
 C(16,6,'ASTON VILLA',22,'mp_09a','AMADOU ONANA','Twenty');
-PQ(16,1,'s16c2 season>s16e5',t=>{const e={end:'s16.1:season-.15'};no(t,'s16.1:Prepared-.1','s16.1:took-.1','PREPARED',960,880,210,e);S(t,'s16.1:relegated-.1','RELEGATED',960,880,200)});sc('s16.1:Prepared-.1','s16.1:relegated-.1');nc('s16.1:took-.1');
+PQ(16,1,'s16c2 season>avl_1',t=>{const e={end:'s16.1:season-.15'};no(t,'s16.1:Prepared-.1','s16.1:took-.1','PREPARED',960,880,210,e);S(t,'s16.1:relegated-.1','RELEGATED',960,880,200)});sc('s16.1:Prepared-.1','s16.1:relegated-.1');nc('s16.1:took-.1');
 K(16,2,'s16e3',[['r','honest','HONEST BADGE',960,880,200]]);
 K(16,3,'s16e2 David>s16e1',[['w','David','DAVID CAMERON',960,250,150,'support'],['r','West','WEST HAM ?',960,960,150]]);
 PU(16,4,'hf_scared','West','IN A WEST HAM SCARF',165);
