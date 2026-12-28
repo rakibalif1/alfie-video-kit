@@ -42,7 +42,7 @@ K(7,1,'s07e1 Ed>s07c1',[['r','seventeen','No. 17',960,880,240,'It'],['b','Ed','E
 K(7,2,'s07c2 World>hf_tour',[['r','World','WORLD TOUR',960,880,210]]);
 /* 13 */
 C(8,13,'COVENTRY CITY',13,'mo_cov1','HAJI WRIGHT','Thirteen');
-K(8,1,'s08c2 Sunderland>s08c3 Jimmy>s08c4 result>s08c1',[['b','nineteen','1977',960,880,220,'late'],['w','late','LATE',960,880,220,'Sunderland'],['b','lost','SUNDERLAND LOST',960,880,180,'Jimmy'],['w','Jimmy','JIMMY HILL',960,900,170,'result'],['r','scoreboard','NOW EVERYBODY KNOWS',960,900,160]]);
+K(8,1,'s08c2 Sunderland>s08c3 boss>s08c4 result>s08c1',[['b','nineteen','1977',960,880,220,'late'],['w','late','LATE',960,880,220,'Sunderland'],['b','lost','SUNDERLAND LOST',960,880,180,'boss'],['w','Jimmy','JIMMY HILL',960,900,170,'result'],['r','scoreboard','NOW EVERYBODY KNOWS',960,900,160]]);
 K(8,2,'s08d1',[['r','both','NO MORE GOALS = SAFE',960,880,170]]);
 K(8,3,'hf_friends',[['r','friends','VERY GOOD FRIENDS',960,880,185]]);
 /* 12 */
