@@ -1,0 +1,71 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). H = one storyteller. [P1] = silence after the line. [J] = joke, gets a laugh.
+s1|H|curious|Arsenal are the champions of England. And they are top of the league again.
+s1|H|tense|So why are their fans so nervous? Because of one number. 1935.||So why are their fans so nervous? Because of one number. Nineteen thirty-five.
+s1|H|clear|That was the last time Arsenal won the league, and then won it again. Since then they tried ten times.
+s1|H|serious|Ten times the crown broke. This season is try number eleven.
+s1|H|curious|So today we open a little repair shop. We take the broken crowns from the shelf, and we look what broke.
+s1|H|excited|And at the end we put the new crown on the table, and you will see a crack that was not there in October.
+s2|H|story|Let us begin with the one time it worked. 1933, champions. 1934, champions. 1935, champions.||Let us begin with the one time it worked. Nineteen thirty-three, champions. Thirty-four, champions. Thirty-five, champions.
+s2|H|curious|How did they do it? They were already the best. And they still went shopping.
+s2|H|tell|In March 1934 they bought a striker from Southampton. Ted Drake. Six and a half thousand pounds.||In March nineteen thirty-four they bought a striker from Southampton. Ted Drake. Six and a half thousand pounds.
+s2|H|surprised|The next season he scored 42 goals in 41 matches.||The next season he scored forty-two goals in forty-one matches.
+s2|H|dry|In the other match he was probably just tired.[J]
+s2|H|warm|So here is the first rule of the shop. Buy new goals while you are still winning. Remember that. We need it in January.
+s3|H|curious|And now the shelf. Crown number one, 1936. Drake scores seven goals in one match, away at Aston Villa. Seven! It is still a record.||And now the shelf. Crown number one, nineteen thirty-six. Drake scores seven goals in one match, away at Aston Villa. Seven! It is still a record.
+s3|H|dry|And Arsenal finish sixth. One man scored a goal for every place, and one extra.[J]
+s3|H|story|Two years later they are champions again. And this time they buy the most expensive player in Britain. Bryn Jones. Fourteen thousand pounds.
+s3|H|tell|He scores four league goals. The whole team scores twenty-two fewer than the year before. Fifth place.
+s3|H|dry|That is three and a half thousand pounds for one goal. For that price, I would like to keep the ball.[J]
+s3|H|tense|And 1953 is the worst crown of all. The champions play eight matches, and win none.||And nineteen fifty-three is the worst crown of all. The champions play eight matches, and win none.
+s3|H|surprised|At Sunderland they lose seven one. The champions of England are bottom of the table.
+s3|H|dry|The good news is, they were still on the front page of the table. You just had to turn it upside down.[J]
+s4|H|curious|Now the shelf with the colour photos. 1989. Alan Smith was the best scorer in the country, with 23 goals. The next season, ten.||Now the shelf with the colour photos. Nineteen eighty-nine. Alan Smith was the best scorer in the country, with twenty-three goals. The next season, ten.
+s4|H|tell|1991. Champions with only one defeat. They buy Ian Wright, and Wright scores and scores. But the team finishes fourth.||Nineteen ninety-one. Champions with only one defeat. They buy Ian Wright, and Wright scores and scores. But the team finishes fourth.
+s4|H|surprised|And in the cup they lose to little Wrexham. The year before, Wrexham finished in place 92. Of 92.||And in the cup they lose to little Wrexham. The year before, Wrexham finished in place ninety-two. Of ninety-two.
+s4|H|dry|To find a worse team, Arsenal would have needed a park.[J]
+s4|H|story|Then comes Arsène Wenger. He changes everything. The food, the training, the football. He wins the league three times.||Then comes Arsen Venger. He changes everything. The food, the training, the football. He wins the league three times.
+s4|H|serious|And he never keeps it. Not once. And these three crowns are the ones that really hurt.
+s5|H|tell|1999. Wenger wants the Dutch striker Patrick Kluivert. But Arsenal pay nobody more than 30,000 pounds a week, and Kluivert wants 40,000.||Nineteen ninety-nine. Venger wants the Dutch striker Patrick Kluivert. But Arsenal pay nobody more than thirty thousand pounds a week, and Kluivert wants forty.
+s5|H|tense|So he goes to Barcelona. Arsenal let in only 17 goals all season. But they do not score enough. And they lose the title by one point.||So he goes to Barcelona. Arsenal let in only seventeen goals all season. But they do not score enough. And they lose the title by one point.
+s5|H|dry|Today, a footballer can lose ten thousand pounds behind the sofa.[J]
+s5|H|story|2003. In March, Arsenal are eight points in front. In April they lead two nil at Bolton. It ends two two.||Two thousand and three. In March, Arsenal are eight points in front. In April they lead two nil at Bolton. It ends two two.
+s5|H|serious|And Alex Ferguson's Manchester United do not stop. At the end, eight points in front is five points behind.
+s5|H|excited|And then, 2004. The Invincibles. 49 league matches without a defeat. Thierry Henry, Patrick Vieira, Dennis Bergkamp.||And then, two thousand and four. The Invincibles. Forty-nine league matches without a defeat. Terry On-ree, Patrick Vieira, Dennis Berg-kamp.
+s5|H|tense|Then comes match number 50. Old Trafford. Manchester United win two nil. And in the tunnel, somebody throws a pizza. It lands on Alex Ferguson.||Then comes match number fifty. Old Trafford. Manchester United win two nil. And in the tunnel, somebody throws a pizza. It lands on Alex Ferguson.
+s5|H|curious|Thirteen years later, the man told everybody. It was Cesc Fàbregas. He was 17.||Thirteen years later, the man told everybody. It was Sesk Fabregas. He was seventeen.
+s5|H|dry|Today he is a manager himself. I hope his players eat soup with a very small spoon.[J]
+s5|H|serious|But look at that night, and the seven matches after it. Eight matches, only two wins. The points were gone, and Chelsea were away.
+s5|H|warm|By the way, a subscription also breaks if nobody looks after it. So subscribe to Clubopedia now. This one we repair for free.
+s6|H|clear|So why did the crowns break? It is nearly always one of four things.
+s6|H|tell|One. The goals stop. 1939, 1990, 1999.||One. The goals stop. Nineteen thirty-nine, nineteen ninety, nineteen ninety-nine.
+s6|H|tell|Two. A new star comes, and the team is not the same team. Three. One bad night, and the heads go down.
+s6|H|tell|And four. A neighbour gets very, very good. Ferguson's United. Mourinho's Chelsea.
+s6|H|curious|Now let us put the new crown on the table. Arsenal, season 2026 to 27. And we test it, four times.||Now let us put the new crown on the table. Arsenal, this season. And we test it, four times.
+s7|H|proud|First, how they won it. Mikel Arteta built a wall. And when the wall got bored, it scored from a corner.
+s7|H|surprised|19 goals from corners in one season. A record.||Nineteen goals from corners in one season. A record.
+s7|H|dry|Other teams were afraid to kick the ball out.[J]
+s7|H|curious|This season, the trick stopped. In the first ten matches, they scored from fewer than two corners in a hundred. Last season it was nearly nine.
+s7|H|tell|So Arteta changed the plan. More passes through the middle. The captain, Martin Ødegaard, finds the gap, and Kai Havertz runs into it.||So Arteta changed the plan. More passes through the middle. The captain, Martin Erdegord, finds the gap, and Kye Haverts runs into it.
+s7|H|excited|And it worked. After nine matches, Arsenal had 24 points. The Invincibles, after nine matches? 25. Nearly the same start.||And it worked. After nine matches, Arsenal had twenty-four points. The Invincibles, after nine matches? Twenty-five. Nearly the same start.
+s7|H|tense|And here is the crack. In the first ten matches, five goals against them. In the next seven matches, ten.
+s7|H|serious|Nine matches in a row, in all competitions, without a clean sheet. The wall has a hole. Number nine was at Crystal Palace, two days after Christmas, and it cost them the win.
+s7|H|tell|They were in front. Then a free kick, and a header by Axel Disasi. One one. And Arteta said, we need to look at ourselves in the mirror.||They were in front. Then a free kick, and a header by Axel Dee-sazi. One one. And Arteta said, we need to look at ourselves in the mirror.
+s7|H|dry|A footballer looking in a mirror. That should not be the difficult part.[J]
+s7|H|story|And one bad night they had too. In October, in the League Cup, against little Fleetwood Town. From the fourth division. Penalties. Out.
+s7|H|dry|First Wrexham, now Fleetwood. Arsenal do not lose to small clubs. They make them famous.[J]
+s8|H|curious|So, test number four. The neighbours. And this is the good news.
+s8|H|clear|In 2004, after 17 matches, Arsenal had 35 points. And Chelsea were five points in front.||In two thousand and four, after seventeen matches, Arsenal had thirty-five points. And Chelsea were five points in front.
+s8|H|proud|This season, after 17 matches, Arsenal had 38. And the second team, Manchester City, were four points behind.||This season, after seventeen matches, Arsenal had thirty-eight. And the second team, Manchester City, were four points behind.
+s8|H|hopeful|There is no Ferguson, and no Mourinho's Chelsea. Everybody is dropping points. Maybe this crown does not have to be perfect. It only has to break later than the others.
+s8|H|curious|And do you remember rule one? Buy new goals while you are winning. That brings us to January.
+s8|H|tell|The newspapers write about Antonio Nusa, a winger from Norway. He plays for Leipzig. The price could be around 100 million euros.||The newspapers write about Antonio Noosa, a winger from Norway. He plays for Leipzig. The price could be around a hundred million euros.
+s8|H|clear|But this is a rumour. In Germany they say, Leipzig do not want to sell him before the summer.
+s8|H|surprised|And one more thing. When Nusa left Bruges, the club bought a new man for his place. Christos Tzolis. And in summer, Arsenal bought Tzolis.||And one more thing. When Noosa left Bruges, the club bought a new man for his place. Christos Joe-lis. And in summer, Arsenal bought Joe-lis.
+s8|H|dry|So now they want the man that their new man was the new man for. That is not a transfer. That is a family tree.[J]
+s8|H|tell|And Vinícius Júnior from Real Madrid? One newspaper says Arsenal still ask. Another says, that is over. So we write it down in pencil.||And Vinicius Junior from Real Madrid? One newspaper says Arsenal still ask. Another says, that is over. So we write it down in pencil.
+s9|H|serious|Here is what I believe. This is not the best Arsenal team that ever tried it. The Invincibles were better.
+s9|H|hopeful|But it may be the best chance since 1935. If they close the hole at the back, and if somebody brings new goals in January.||But it may be the best chance since nineteen thirty-five. If they close the hole at the back, and if somebody brings new goals in January.
+s9|H|tense|And look at the last day of the season. The thirtieth of May, at home, against Brighton. The team that beat them three nil in September.
+s9|H|curious|So, what do you say? Will crown number eleven hold, or will it break? Write hold or break in the comments, and tell us what you want to see next.
+s9|H|warm|Subscribe to Clubopedia, and send this to a friend who supports Arsenal.
+s9|H|dry|And please, hide the pizza first.[J]
