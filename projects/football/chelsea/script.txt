@@ -12,7 +12,7 @@ s2|C|story|In 2022, new owners bought Chelsea. Two and a half billion pounds. Th
 s2|C|tense|But players cost money. So the losses grew. 90 million, in one year.
 s2|C|clear|Now the trick. If a club sells a building, that money counts. The loss gets smaller.
 s2|C|tell|The Premier League looked at the price of the hotels, and said: fine. It was allowed by the rules of the game.
-s2|C|surprised|Then came the women's team. And a loss turned into a profit of 128 million.
+s2|C|surprised|Then came the women's team. And a loss turned into a profit of 128 million.||Then came the women's team. And a loss turned into a profit of one hundred twenty eight million pounds.
 s2|C|serious|But UEFA, the boss of European football, uses other rules. There, such a sale does not count. Chelsea had to pay a fine of 31 million euros.
 s2|C|dry|It is the oldest problem of every board game. At your friend's house, the rules are different.[J]
 s3|C|story|And the funny thing is: Chelsea were once the cheapest club in the shop.
