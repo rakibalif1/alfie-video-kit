@@ -88,11 +88,11 @@ CLUBAT.push([at('s20.0-.2'),0]);L(20,0,['But'],t=>S(t,'s20.0:who-.1','WHO IS BIG
 {const q='s20.1';WALLS.push([at(q)-.72,2]);cue('wall',at(q)-.72);CLUBAT.push([at(q)+.2,2]);cue('dial',q+':Eighty-.1',89);L(20,1,[],t=>{shade(520,.9);dial(t,at(q)+.2,at(q+':Eighty-.1'),89);blk(t,q+':Liverpool-.1','LIVERPOOL',800,890,230)});sc(q+':Liverpool-.1')}
 {const k=tiles(20,2,99,0);cue('label','s20.2:Liverpool-.05');L(20,2,['And','Liverpool','Because/2'],t=>{if(t<at('s20.2:And-.15'))return k(t);S(t,'s20.2:seven-.1','£703 MILLION',960,880,210,{end:'s20.2:Liverpool-.15'});if(t>at('s20.2:Liverpool-.15')&&t<at('s20.2:Because/2-.15'))label(t,'s20.2:Liverpool-.05',20,560);S(t,'s20.2:sings-.1','IT SINGS',960,900,200)},{an:AN[20],ai:2});sc('s20.2:seven-.1','s20.2:sings-.1')}
 L(20,3,['That/2'],t=>S(t,'s20.3:one-.1','1 OF 7',960,880,260));sc('s20.3:one-.1');
-L(20,4,['one'],jk(20,4,['Hmm hmm hmm']));
+L(20,4,['one'],jk(20,4,['Hmm hmm hmm'],{x:1440,y:160}));
 /* 1 */
 club(21,0,'Ninety','Manchester',{w:['The']});
 {const k=tiles(21,1,99);L(21,1,['The','And','That'],t=>{if(t<at('s21.1:The-.15'))return k(t);wht(t,'s21.1:almost-.1','73,975 PEOPLE',960,880,190,{end:'s21.1:And-.15'});S(t,'s21.1:two-.1','236 MILLION',960,880,220,{end:'s21.1:That-.15'});blk(t,'s21.1:three-.1','3 x BRITAIN',960,880,210)});sc('s21.1:almost-.1','s21.1:two-.1','s21.1:three-.1')}
-L(21,2,['was','In/2','So'],t=>{S(t,'s21.2:eightythree-.1','83,260 PEOPLE',960,880,190,{end:'s21.2:In/2-.15'})});sc('s21.2:eightythree-.1');
+L(21,2,['was','In/2','So'],t=>{S(t,'s21.2:eightythree-.1','83,260 PEOPLE',960,880,190,{end:'s21.2:was-.15'})});sc('s21.2:eightythree-.1');
 L(21,3,[],jk(21,3,['Thank you,','neighbour']));
 /* without the telephone */
 CLUBAT.push([at('s22.0-.2'),0]);

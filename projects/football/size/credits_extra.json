@@ -425,12 +425,6 @@
 "Theo van Haren Noman, Nationaal Archief / Anefo",
 "http://hdl.handle.net/10648/a8a058d8-d0b4-102d-bcf8-003048976d84"
 ],
-"x_shout": [
-"Kop van een schreeuwende man",
-"Public domain",
-"Rijksmuseum",
-"https://www.europeana.eu/item/90402/RP_T_1989_302"
-],
 "x_hum": [
 "Zanger",
 "Public domain",
@@ -443,10 +437,16 @@
 "Rijksmuseum",
 "https://www.europeana.eu/item/90402/RP_P_1931_1132"
 ],
-"x_ot": [
-"Old trafford february 2010.jpg",
-"CC BY-SA 3.0",
-"Parrot of Doom",
-"https://commons.wikimedia.org/wiki/File:Old_trafford_february_2010.jpg"
+"x_shout2": [
+"Kop van een schreeuwende man",
+"Public domain",
+"Rijksmuseum",
+"https://www.europeana.eu/item/90402/RP_T_1989_302"
+],
+"x_ot2": [
+"2023 07 31 arne mueseler 00060-Verbessert-RR (53106651455).jpg",
+"CC BY-SA 2.0",
+"Arne Müseler from Salzburg, AT",
+"https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg"
 ]
 }
