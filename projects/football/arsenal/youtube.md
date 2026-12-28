@@ -1,26 +1,27 @@
 # TITLE (recommended)
-Man City Are Second. By February They Could Be Last
+Arsenal Won the League. Now the Part They Haven't Done Since 1935
 
 Other titles for a later test:
-- Man City's 958-Page Judgment, Explained in 10 Minutes
-- What Happens to Man City (and Haaland) in January?
+- Why Arsenal Never Win the League Twice in a Row
+- Arsenal 2026/27: Can They Do What the Invincibles Could Not?
 
 # DESCRIPTION
-Manchester City are second in the Premier League. Take away sixty points and they are last. We read the 958-page judgment, and explain it with a lemonade stand: what the judges say City did, what City answer, what could happen around 20 January, how Enzo Maresca's team plays, and the Haaland to Barcelona rumour.
+Arsenal are the champions, and top of the league again. But the last time Arsenal won the league and then won it again was 1935. Since then they tried ten times, and ten times the crown broke. We open a little repair shop: Ted Drake, Bryn Jones, Alan Smith, Ian Wright, Wenger's three crowns, the Invincibles and a flying pizza. Then we test the new crown: Mikel Arteta's plan, Ødegaard and Havertz, the goals against, the neighbours, and the January rumour about Antonio Nusa.
 
 CHAPTERS
 {{CHAPTERS}}
 
-What is fair: zero points, 42, 60, or out of the league? Write one number in the comments, and tell us what you want to see next. Send this to a friend who supports City (be kind), and subscribe to Clubopedia.
+Will crown number eleven hold, or will it break? Write HOLD or BREAK in the comments, and tell us what you want to see next. Send this to a friend who supports Arsenal, and subscribe to Clubopedia.
 
-IMPORTANT
-This is not the end of the story. Manchester City deny everything and have appealed; a decision on the appeal is expected in January 2027, and no punishment has been decided. The numbers for a possible points deduction are sums and opinions of others (BBC Sport, Kieran Maguire, University of Reading), not a prediction of ours. The players of today had nothing to do with the seasons 2009/10 to 2017/18. Transfer stories in the January chapter are rumours from newspapers. The film shows the position of 28 December 2026.
+GOOD TO KNOW
+The numbers for this season are the position after 17 league matches, 27 December 2026. Transfer stories in the January chapter are rumours from newspapers, not facts. Old match pictures without a name on them show football of that time, not that exact match.
 
 SOURCES
-The full decision (958 pages), Premier League, 6 December 2026: https://www.premierleague.com/en/news/4787008/independent-commissions-full-decision-on-manchester-city-6-december-2026
-Points sums: BBC Sport (Dale Johnson). Simulation: University of Reading, 26 September 2026
-Appeal and form: AP, AFP, Sky Sports. Style of play: Alex Keble, premierleague.com
-Rumours: Marca, Sport, TEAMtalk
+Results and tables: Wikipedia season pages, premierleague.com, ESPN
+Title defences: arseblog.com, September 2026
+Corners: arsenalcore.com, Opta Analyst. Crystal Palace match: The Telegraph
+The pizza: Sky Sports, FourFourTwo
+Rumours: LiveScore, Sky Sport Germany
 
 Found a mistake? Tell us in the comments and we will correct it.
 
@@ -29,10 +30,10 @@ Clubopedia is independent and is not connected to any club, league or football a
 PICTURES
 {{CREDITS}}
 
-#mancity #premierleague #haaland
+#arsenal #premierleague #arteta
 
 # TAGS
-man city, manchester city, man city charges explained, man city points deduction, man city verdict, man city appeal, man city 115 charges, haaland barcelona, erling haaland, enzo maresca, maresca tactics, man city january transfer window, premier league table, man city relegation, premier league news, clubopedia
+arsenal, arsenal premier league champions, arsenal title defence, arsenal 2026/27, mikel arteta, arsenal invincibles, arsenal history, pizzagate arsenal, martin odegaard, kai havertz, bukayo saka, viktor gyokeres, antonio nusa arsenal, arsenal january transfer window, why arsenal never win twice in a row, premier league title race, clubopedia
 
 # PINNED COMMENT
-What is fair for Manchester City: 0 points, 42, 60, or out of the league? 👇 Write one number. (City deny everything, and the appeal is still open.)
+Will Arsenal's crown number eleven HOLD or BREAK? 👇 One word. (And who should they buy in January?)

@@ -1,4 +1,4 @@
-# sound for the judgment book: voice + own quiet detective tunes + paper, marker pen, page turns. A laugh after every joke. run in full/ (cbvenv)
+# sound for the crown repair shop: voice + own quiet workshop tunes + paper tags, stamps, breaking crowns. A laugh after every joke. run in full/ (cbvenv)
 import json,re,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly
 T=json.load(open('tl.json'));Q=json.load(open('cues.json'));SR=48000;D=T['dur'];N=int(D*SR);v,sr=sf.read('voice.wav');v=v if v.ndim==1 else v.mean(1);v=resample_poly(v,SR,sr)[:N];v=np.pad(v,(0,N-len(v)));rg=np.random.default_rng(5)
@@ -16,6 +16,8 @@ def env(n,a,r):e=np.ones(n);a=max(1,min(int(a*SR),n));r=min(int(r*SR),n);e[:a]=n
 def put(b,x,t,g,p=0.):
     i=int(max(0,t)*SR);x=x[:max(0,N-i)];b[i:i+len(x),0]+=x*g*(1-max(0,p));b[i:i+len(x),1]+=x*g*(1+min(0,p))
 PC={}
+tap=lambda:(np.sin(2*np.pi*1450*tt(.06))+.6*np.sin(2*np.pi*3170*tt(.06)))*np.exp(-tt(.06)*90)
+met=lambda fs,d,k:sum(g*np.sin(2*np.pi*f*tt(d)) for f,g in fs)*np.exp(-tt(d)*k)
 def pia(m,d=1.2,b=.8,det=0):  # plucked string (Karplus-Strong), short like pizzicato
     if m in PC: return PC[m]
     n=int(SR/hz(m));L=int(.75*SR);r=np.random.default_rng(m);buf=r.uniform(-1,1,n);buf=np.convolve(np.r_[buf,buf,buf],np.ones(5)/5,'same')[n:2*n];y=np.empty(L);p=np.zeros(n)
@@ -31,11 +33,11 @@ _=None
 def vib(m,d=1.1): t=tt(d);f=hz(m);return (np.sin(2*np.pi*f*t)+.22*np.sin(2*np.pi*4*f*t)*np.exp(-t*7))*np.exp(-t*2.6)*(1+.13*np.sin(2*np.pi*5.2*t))*env(len(t),.004,.2)
 def bass(m,d=.5): t=tt(d);f=hz(m);return (np.sin(2*np.pi*f*t)+.3*np.sin(4*np.pi*f*t))*np.exp(-t*3.2)*env(len(t),.008,.12)
 shk=lambda:F(nz(.05),4200,9500)*env(int(.05*SR),.012,.03)
-# four small detective tunes in a minor key: walking plucked bass, soft bell piano, brushes. chords (bass + three notes), eight eighth notes a bar, four bars
-CH=dict(a=[(45,60,64,69),(41,57,60,65),(38,57,62,65),(40,56,59,64)],b=[(38,57,62,65),(43,58,62,67),(36,55,60,64),(45,57,61,64)],c=[(40,55,59,64),(36,55,60,64),(45,57,60,64),(47,57,59,63)],d=[(43,58,62,67),(39,55,58,63),(36,55,60,63),(38,54,57,62)])
-ME=dict(a=[69,_,_,72,_,_,76,_,77,_,76,_,72,_,_,_,74,_,_,77,_,74,_,_,71,_,_,68,_,_,_,_],b=[74,_,77,_,_,81,_,_,79,_,_,_,74,_,_,_,76,_,72,_,_,67,_,_,69,_,_,73,_,_,_,_],c=[76,_,_,71,_,_,67,_,_,72,_,_,76,_,_,_,72,_,_,69,_,_,_,_,71,_,75,_,_,_,_,_],d=[79,_,_,_,74,_,70,_,75,_,_,_,70,_,_,_,72,_,75,_,79,_,_,_,78,_,74,_,_,_,_,_])
-PL=[('s1','a',126,0),('s2','b',134,0),('s3','c',126,0),('s4','d',116,0),('s5','a',130,3),('s6','b',134,2),('s7','c',134,3),('s8','d',126,2),('s9','a',120,0)]
-QUIET=[(at('s1.1')-.2,end('s1',1)+.35),(at('s3.11')-.2,end('s3',11)+.5),(at('s4.0')-.3,end('s4',0)+.3)]
+# four small workshop tunes in major keys: plucked strings, a little music box, a hammer tapping. chords (bass + three notes), eight eighth notes a bar, four bars
+CH=dict(a=[(48,60,64,67),(45,60,64,69),(41,57,60,65),(43,59,62,67)],b=[(43,59,62,67),(48,60,64,67),(40,55,59,64),(38,57,62,66)],c=[(45,57,60,64),(41,57,60,65),(48,60,64,67),(43,55,59,62)],d=[(41,57,60,65),(46,58,62,65),(48,58,64,67),(41,57,60,65)])
+ME=dict(a=[72,_,76,_,79,_,76,_,72,_,_,74,76,_,_,_,77,_,76,_,72,_,69,_,71,_,_,74,_,_,_,_],b=[74,_,_,71,74,_,79,_,76,_,_,72,_,_,_,_,71,_,_,67,71,_,76,_,74,_,_,_,69,_,_,_],c=[76,_,_,_,72,_,69,_,72,_,_,_,69,_,_,_,79,_,76,_,72,_,_,_,74,_,71,_,_,_,_,_],d=[77,_,_,81,_,_,77,_,74,_,_,77,_,_,_,_,76,_,79,_,_,76,_,_,77,_,_,_,72,_,_,_])
+PL=[('s1','a',120,0),('s2','b',128,0),('s3','c',118,0),('s4','d',122,0),('s5','c',126,2),('s6','a',124,2),('s7','b',130,2),('s8','d',124,2),('s9','a',114,0)]
+QUIET=[(at('s1.1')-.2,end('s1',1)+.3),(at('s5.4')-.2,end('s5',4)+.3),(at('s7.6')-.2,end('s7',6)+.3)]
 for i,(s,k,bpm,tr) in enumerate(PL):
     a=.1 if i==0 else S0(s)-.45;b=(S0(PL[i+1][0])-.75) if i+1<len(PL) else D-3.0;B=60/bpm/2;n=0
     while a+n*B<b:
@@ -45,9 +47,9 @@ for i,(s,k,bpm,tr) in enumerate(PL):
             if n%8 in(3,6): [put(mus,pia(q,.6),t+.004*j,.26,-.25) for j,q in enumerate(c[1:])]
             m=ME[k][n%32]
             if m and n//32%3!=2: put(mus,vib(m+tr),t,.36,.25)
-            if n%2: put(mus,shk(),t,.07,.3)
+            if n%8 in(2,6): put(mus,tap(),t,.16,.35)
         n+=1
-[put(mus,vib(q,2.8),D-w,.45) for q,w in((57,2.9),(64,2.8),(69,2.7),(72,2.6),(76,2.4))]
+[put(mus,vib(q,2.8),D-w,.45) for q,w in((48,2.9),(60,2.8),(64,2.7),(67,2.6),(72,2.4))]
 
 for q,t,*_x in Q:
     p=rg.uniform(-.25,.25)
@@ -56,6 +58,8 @@ for q,t,*_x in Q:
     elif q=='page':put(fx,F(nz(.42),500,5200)*env(int(.42*SR),.14,.24),t,.2,.3)             # a page turns
     elif q=='tick':put(fx,F(nz(.03),900,6000)*np.exp(-tt(.03)*160),t,.16,.3)
     elif q=='hit':put(fx,np.sin(2*np.pi*72*tt(.5))*np.exp(-tt(.5)*8),t,.42);put(fx,F(nz(.08),300,2600)*np.exp(-tt(.08)*50),t,.22)
+    elif q=='break':put(fx,F(nz(.12),700,6500)*np.exp(-tt(.12)*45),t,.3,p);put(fx,met([(1130,.5),(1870,.4),(2990,.3)],.35,14),t,.16,p)
+    elif q=='crown':put(fx,met([(1320,.6),(1980,.35),(2640,.3)],.9,5),t,.2)
     elif q=='pen':put(fx,F(nz(.2),1500,6000)*env(int(.2*SR),.05,.1),t,.12,p)
 J=[i+2 for i,l in enumerate(json.load(open('episode.json'))['lines']) if l['joke']]
 lf=np.zeros(N)
