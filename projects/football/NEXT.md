@@ -26,3 +26,9 @@ Ranked by age 8,913 (about 1,000 more overnight), lowest point 119 to 107 (14 ho
 
 ## Upload plan (Dec 28 2026, 00:20 UTC)
 SCHEDULE (owner, Dec 28): 28 Dec midday original 22 (scheduled) | 29 Dec most expensive mistake (scheduled) | 30 Dec court film version 2 | 1 Jan stadium secrets | 3 Jan rivalries | 5 Jan club names, new version without guessing pauses | then three a week. The size film still has the old bm_lewis voice: voice it again with a woman before it is sent.
+
+## MONEY FACTS (checked Dec 28 2026)
+- Small step (memberships, Super Thanks): 500 subscribers + 3 public uploads in 90 days + 3,000 watch hours in 12 months. Reported unchanged in 2027.
+- Ads step: 1,000 subscribers + 4,000 hours until 31 Jan 2027; for new channels 8,000 hours from 1 Feb 2027 (vidIQ, The Next Web, Tubefilter; YouTube's help page says only that updates start on that day).
+- Refused: mass-produced or template content, copied content without real changes. So no two films may look or be told the same way.
+- "Ranked by age" at 28 Dec 01:04 UTC: 64,300 impressions, 4.2 % click rate, 5:43 watched on average (51 %), 208 watch hours from impressions, 94 % from the home page. Channel: 14 subscribers. The subscribers are the slow part: ask for the subscription at a good moment inside the film, not only at the end.
