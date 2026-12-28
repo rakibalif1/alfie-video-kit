@@ -23,7 +23,7 @@ s4|H|curious|Now the shelf with the colour photos. 1989. Alan Smith was the best
 s4|H|tell|1991. Champions with only one defeat. They buy Ian Wright, and Wright scores and scores. But the team finishes fourth.||Nineteen ninety-one. Champions with only one defeat. They buy Ian Wright, and Wright scores and scores. But the team finishes fourth.
 s4|H|surprised|And in the cup they lose to little Wrexham. The year before, Wrexham finished in place 92. Of 92.||And in the cup they lose to little Wrexham. The year before, Wrexham finished in place ninety-two. Of ninety-two.
 s4|H|dry|To find a worse team, Arsenal would have needed a park.[J]
-s4|H|story|Then comes Arsène Wenger. He changes everything. The food, the training, the football. He wins the league three times.||Then comes Arsen Venger. He changes everything. The food, the training, the football. He wins the league three times.
+s4|H|story|Then comes Arsène Wenger. He changes everything. The food, the training, the football. He wins the league three times.||Then comes Arsène Wenger. He changes everything. The food, the training, the football. He wins the league three times.
 s4|H|serious|And he never keeps it. Not once. And these three crowns are the ones that really hurt.
 s5|H|tell|1999. Wenger wants the Dutch striker Patrick Kluivert. But Arsenal pay nobody more than 30,000 pounds a week, and Kluivert wants 40,000.||Nineteen ninety-nine. Venger wants the Dutch striker Patrick Kluivert. But Arsenal pay nobody more than thirty thousand pounds a week, and Kluivert wants forty.
 s5|H|tense|So he goes to Barcelona. Arsenal let in only 17 goals all season. But they do not score enough. And they lose the title by one point.||So he goes to Barcelona. Arsenal let in only seventeen goals all season. But they do not score enough. And they lose the title by one point.
@@ -60,7 +60,7 @@ s8|H|hopeful|There is no Ferguson, and no Mourinho's Chelsea. Everybody is dropp
 s8|H|curious|And do you remember rule one? Buy new goals while you are winning. That brings us to January.
 s8|H|tell|The newspapers write about Antonio Nusa, a winger from Norway. He plays for Leipzig. The price could be around 100 million euros.||The newspapers write about Antonio Noosa, a winger from Norway. He plays for Leipzig. The price could be around a hundred million euros.
 s8|H|clear|But this is a rumour. In Germany they say, Leipzig do not want to sell him before the summer.
-s8|H|surprised|And one more thing. When Nusa left Bruges, the club bought a new man for his place. Christos Tzolis. And in summer, Arsenal bought Tzolis.||And one more thing. When Noosa left Bruges, the club bought a new man for his place. Christos Joe-lis. And in summer, Arsenal bought Joe-lis.
+s8|H|surprised|And one more thing. When Nusa left Bruges, the club bought a new man for his place. Christos Tzolis. And this summer, Arsenal bought Tzolis.||And one more thing. When Noosa left Bruges, the club bought a new man for his place. Christos Joe-lis. And this summer, Arsenal bought Joe-lis.
 s8|H|dry|So now they want the man that their new man was the new man for. That is not a transfer. That is a family tree.[J]
 s8|H|tell|And Vinícius Júnior from Real Madrid? One newspaper says Arsenal still ask. Another says, that is over. So we write it down in pencil.||And Vinicius Junior from Real Madrid? One newspaper says Arsenal still ask. Another says, that is over. So we write it down in pencil.
 s9|H|serious|Here is what I believe. This is not the best Arsenal team that ever tried it. The Invincibles were better.
