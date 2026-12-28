@@ -1,0 +1,75 @@
+# scene|who|emotion|text on screen || spoken spelling. L = one storyteller, she works at the theatre door. [P1] = silence after the line. [J] = joke, gets a laugh.
+s1|L|curious|This is the best team in Italy.
+s1|L|proud|Sixteen league matches before Christmas. Not one defeat.
+s1|L|tense|And this is their stadium.
+s1|L|surprised|Seventy thousand seats. On the 30th of August, 6,058 people came.||Seventy thousand seats. On the thirtieth of August, six thousand and fifty-eight people came.
+s1|L|clear|That is more than ten empty seats for every person.
+s1|L|dry|One for your coat. One for your bag. And eight for your legs.[J]
+s1|L|tell|And no, they did not forget the match. They stay away on purpose. Because of one man.
+s1|L|curious|The club is Lazio, from Rome. So why would anybody walk out of the best show in the country?||The club is Latsio, from Rome. So why would anybody walk out of the best show in the country?
+s2|L|warm|Think of a football club as a theatre. You need a stage. You need actors. You need people in the seats.
+s2|L|clear|And somewhere upstairs, there is a man who owns the building.
+s2|L|story|At Lazio, that is Claudio Lotito. He bought the club in 2004.||At Latsio, that is Claudio Loteeto. He bought the club in two thousand and four.
+s2|L|tell|He likes to speak Latin. And he carries three telephones. He said so himself. No WhatsApp on any of them.||He likes to speak Latin. And he carries three telephones. He said so himself. No Whats App on any of them.
+s2|L|dry|So if you sent him a message, and he did not answer, please do not take it personally.[J]
+s2|L|serious|And let us be fair. When he came, the club was almost broke. There was a tax bill so big that they agreed to pay it in 23 years.||And let us be fair. When he came, the club was almost broke. There was a tax bill so big that they agreed to pay it in twenty-three years.
+s2|L|surprised|The last payments are due in 2027.||The last payments are due in twenty twenty-seven.
+s2|L|dry|Some of Lazio's players are younger than this bill.[J]||Some of Latsio's players are younger than this bill.
+s2|L|clear|Under him, Lazio have paid their bills, and they have won cups. That is his side.||Under him, Latsio have paid their bills, and they have won cups. That is his side.
+s2|L|tell|The fans see it differently. Two seasons without European football. Too many promises, they say. They want him to sell. He says no.
+s3|L|story|So in January 2026, they did the one thing every audience can do. They stayed at home.||So in January, twenty twenty-six, they did the one thing every audience can do. They stayed at home.
+s3|L|clear|And in June they made it a rule. No season tickets. No home matches. But go to every match away from home.
+s3|L|dry|So they drive seven hundred kilometres to see Lazio in Turin. But not across the street.[J]||So they drive seven hundred kilometres to see Latsio in Turin. But not across the street.
+s3|L|tell|Look at the season tickets. Last season, almost 30,000.||Look at the season tickets. Last season, almost thirty thousand.
+s3|L|surprised|This season, fewer than 5,000. Nine out of ten people did not come back.||This season, fewer than five thousand. Nine out of ten people did not come back.
+s3|L|serious|And the owner? He said he respects their choice. He cannot force anybody to come.
+s3|L|curious|So there is a stage with no audience. And now they need a new director. Who would want this job?
+s4|L|story|Gennaro Gattuso. As a player he was champion of the world. Not the most elegant one.||Gennaro Gattoozo. As a player he was champion of the world. Not the most elegant one.
+s4|L|tell|Before a big match with Milan, everybody was nervous. So he took a snail, a living one, and he ate it.
+s4|L|dry|Later he said: I have done worse things than that. Nobody asked him for the list.[J]
+s4|L|serious|But this spring, he was the coach of Italy. One match away from the World Cup. Against Bosnia. Penalties.
+s4|L|serious|Italy stayed at home. For the third World Cup in a row.
+s4|L|tell|Three days later, he was out of a job. And in June, Lazio called.||Three days later, he was out of a job. And in June, Latsio called.
+s4|L|clear|Lazio had just finished ninth. Nobody in Rome danced in the street.||Latsio had just finished ninth. Nobody in Rome danced in the street.
+s4|L|tense|And then came the first night. A cup match at home, against little Mantova, from the second division.||And then came the first night. A cup match at home, against little Mantova, from the second division.
+s4|L|surprised|Nil two. Out of the cup. In August.||Nil two. Out of the cup. In August.
+s4|L|dry|At least very few people saw it.[J]
+s5|L|curious|And then something happened that nobody expected.
+s5|L|clear|They stopped losing.
+s5|L|story|One nil in Bologna. One nil against Genoa, in front of those 6,058.||One nil in Bologna. One nil against Genoa, in front of those six thousand and fifty-eight.
+s5|L|excited|Three nil at Juventus. Six at Sassuolo. Then six more at Frosinone.||Three nil at Juventus. Six at Sassuolo. Then six more at Frosinonay.
+s5|L|proud|Thirteen wins, three draws, no defeats. 42 points. Five more than Inter in second place.||Thirteen wins, three draws, no defeats. Forty-two points. Five more than Inter in second place.
+s5|L|surprised|It is the best start in the history of the club. And they are 126 years old.||It is the best start in the history of the club. And they are one hundred and twenty-six years old.
+s5|L|dry|And Gattuso? In September, after five matches without a defeat, he said: we need 27 more points to stay up.[J]||And Gattoozo? In September, after five matches without a defeat, he said: we need twenty-seven more points to stay up.
+s5|L|warm|A great show, and nobody in the seats. We know this feeling. So please, subscribe to Clubopedia. We have many free seats, and all of them are in the first row.[J]||A great show, and nobody in the seats. We know this feeling. So please, subscribe to Club-o-pedia. We have many free seats, and all of them are in the first row.
+s6|L|curious|So how do they do it? Three simple tricks. You can look for them in every match.
+s6|L|clear|Trick one. Let the big team have the ball. They pass, and pass, and pass. And they come closer and closer.
+s6|L|tense|And behind them, there is suddenly a lot of grass.
+s6|L|clear|Trick two. Use that grass. On the left, the captain, Mattia Zaccagni. On the right, Gustav Isaksen, from Denmark. They stay wide, and they run.||Trick two. Use that grass. On the left, the captain, Mattia Zackahnyee. On the right, Gustav Eesaksen, from Denmark. They stay wide, and they run.
+s6|L|clear|Trick three. The man who comes late. Davide Frattesi is a midfielder. The defenders look at the strikers. And then he walks in through the back door.||Trick three. The man who comes late. Davide Frattayzee is a midfielder. The defenders look at the strikers. And then he walks in through the back door.
+s6|L|proud|Six league goals before Christmas.
+s6|L|dry|Every party has this friend. He comes late, he eats the best piece of cake, and he goes home happy.[J]
+s6|L|tell|And the best one is not even a star. Tijjani Noslin. Seven league goals. Two years ago Lazio bought him from Verona.||And the best scorer is not even a star. Tiyahni Nosslin. Seven league goals. Two years ago Latsio bought him from Verona.
+s7|L|story|And then came December. And a message from the fans. For one month, we come back.
+s7|L|warm|Not for the owner, they said. For the team.
+s7|L|excited|On the 6th of December, against Atalanta, the stadium had a voice again. 43,000 people.||On the sixth of December, against Atalanta, the stadium had a voice again. Forty-three thousand people.
+s7|L|tense|And after all those months, what did they see? Nil two.||And after all those months, what did they see? Nil two.
+s7|L|dry|Imagine it. You come back after almost a year, and it is your fault.[J]
+s7|L|proud|But the stadium sang, and the team came back. Two two.
+s7|L|excited|One week later, the derby against Roma. 64,000. Noslin scores after four minutes. Then a penalty for Zaccagni. Two one.||One week later, the derby against Roma. Sixty-four thousand. Nosslin scores after four minutes. Then a penalty for Zackahnyee. Two one.
+s7|L|proud|And on the 22nd of December, in Milan, the Super Cup against Inter. Isaksen. And again Isaksen. The first trophy in seven years.||And on the twenty-second of December, in Milan, the Super Cup against Inter. Eesaksen. And again Eesaksen. The first trophy in seven years.
+s8|L|curious|Can they really win the league? They have done it only twice. In 1974. And in the year 2000, with the strangest last day ever.||Can they really win the league? They have done it only twice. In nineteen seventy-four. And in the year two thousand, with the strangest last day ever.
+s8|L|story|Juventus were two points in front. They only had to win in Perugia. And then the rain came.||Juventus were two points in front. They only had to win in Perooja. And then the rain came.
+s8|L|tell|The match stopped for more than an hour. The pitch was a lake.
+s8|L|tense|In Rome, Lazio had already won. The players sat in the dressing room and waited. The fans held radios to their ears.||In Rome, Latsio had already won. The players sat in the dressing room and waited. The fans held radios to their ears.
+s8|L|excited|Then Perugia scored. And Lazio were the champions of Italy.||Then Perooja scored. And Latsio were the champions of Italy.
+s8|L|dry|The best player of the season was a cloud.[J]
+s8|L|serious|But this time, be careful. They scored forty goals from chances for about twenty-seven. That kind of luck gets tired.
+s8|L|tell|And in January, the shop may stay closed. The newspapers write that Lazio must first close a gap of about five million euros. The owner says there is no ban.||And in January, the shop may stay closed. The newspapers write that Latsio must first close a gap of about five million euros. The owner says there is no ban.
+s8|L|clear|If it opens, they want to keep Frattesi for ten million, and find one more midfielder. That is a rumour.||If it opens, they want to keep Frattayzee for ten million, and find one more midfielder. That is a rumour.
+s9|L|warm|And the seats? The fans said it clearly. One month. December is over.
+s9|L|curious|So the best team in Italy may play for the title in an almost silent stadium.
+s9|L|serious|Gattuso said it best. For me, football without fans is not football.||Gattoozo said it best. For me, football without fans is not football.
+s9|L|curious|What would you do? Go in and sing for your team? Or stay outside, until the owner sells? Write it in the comments. And tell us what you want to see next.
+s9|L|warm|Subscribe, and send this to a friend who never misses a match.
+s9|L|dry|And thank you for staying until the end. In this theatre, that makes you a full house.[J]
