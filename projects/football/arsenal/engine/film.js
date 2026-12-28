@@ -18,7 +18,7 @@ q(2,5,[[0,'x_man',mid,[['rule','RULE 1','n']]],['Buy','x_shopw',mid,[['goals','B
 const P1={n:'1935/36',h:'CROWN NUMBER 1',rows:[['s3.0:seven','Drake at Villa','7 GOALS',1],['s3.1:sixth','The end','PLACE 6']],big:['s3.1:sixth+.35','BROKEN']};
 q(3,0,[[0,'x_shelf',mid,[['shelf','THE SHELF']]],['Crown','a_drk2',mid,[['Drake','TED DRAKE']],{page:P1}],['away','n_g4',mid,[['record','STILL A RECORD']],{keep:1,page:P1}]]);
 q(3,1,[[0,'n_k1',mid,[],{keep:1,page:P1}],['One','n_g2',mid,[['one','6 PLACES, 7 GOALS']],{keep:1,page:P1}]]);
-q(3,2,[[0,'n_s3',mid,[['champions','1938: CHAMPIONS']]],['And','x_pig',mid,[['expensive','A RECORD PRICE','w']]],['Bryn','x_coin',mid,[['Bryn','BRYN JONES: £14,000']]]]);
+q(3,2,[[0,'n_s1',mid,[['champions','1938: CHAMPIONS']]],['And','x_pig',mid,[['expensive','A RECORD PRICE','w']]],['Bryn','x_coin',mid,[['Bryn','BRYN JONES: £14,000']]]]);
 const P2={n:'1938/39',h:'THE EXPENSIVE STAR',rows:[['s3.3:four','Bryn Jones','4 GOALS'],['s3.3:twenty','The team','−22 GOALS',1],['s3.3:Fifth','The end','PLACE 5']],big:['s3.3:Fifth+.35','BROKEN']};
 q(3,3,[[0,'n_g1',mid,[],{page:P2}],['whole','n_k3',mid,[],{keep:1,page:P2}]]);
 q(3,4,[[0,'x_mono',mid,[['goal','£3,500 FOR 1 GOAL']]],['For','x_oldball',mid,[['keep','MY BALL','n']]]]);
