@@ -25,4 +25,4 @@ Ranked by age 8,913 (about 1,000 more overnight), lowest point 119 to 107 (14 ho
 - AUDIT of finished films: scripts are fine and most people are named; pictures are too old: school 70 percent black and white, post 52, size 48, houses 48, names 41, trial 44 (was about 60). Fix = today's match photos (see MEMORY.md, Timmy96).
 
 ## Upload plan (Dec 28 2026, 00:20 UTC)
-OWNER CHANGED IT (Dec 28): 28 Dec original 22 | 29 Dec court film version 2 | 30 Dec most expensive mistake | 1 Jan stadium secrets | 3 Jan rivalries | 5 Jan club names (without guessing pauses) | then three a week. The size film still has the old bm_lewis voice: voice it again with a woman before it is sent.
+SCHEDULE (owner, Dec 28): 28 Dec midday original 22 (scheduled) | 29 Dec most expensive mistake (scheduled) | 30 Dec court film version 2 | 1 Jan stadium secrets | 3 Jan rivalries | 5 Jan club names, new version without guessing pauses | then three a week. The size film still has the old bm_lewis voice: voice it again with a woman before it is sent.
