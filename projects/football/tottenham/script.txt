@@ -1,0 +1,52 @@
+# Tottenham: the satnav. DRAFT 28 Dec 2026, before Brighton (29 Dec), City (3 Jan), Fulham (6 Jan). Lines with # CHECK above them hold numbers that change
+s1|T|curious|Imagine a car that drives more than any other car in the country.
+s1|T|dry|It is beautiful. It cost over three hundred million pounds. And it almost never arrives.
+s1|T|clear|That car is Tottenham.
+# CHECK
+s1|T|surprised|No team in the Premier League has the ball more. And after seventeen matches, they had scored eighteen goals.
+s1|T|dry|[J] About one goal per match. My grandmother parks faster than that.
+s1|T|curious|So where does all that ball go? And who can fix it in January? Please put on your seat belt.
+s2|T|story|First, let us look where this trip started. Because last spring, the car was hanging over a cliff.
+s2|T|serious|March 2026. Tottenham are fighting against relegation. They change the driver twice in one season.
+s2|T|clear|The third driver is an Italian: Roberto De Zerbi. He says he lives for football twenty-four hours a day.
+s2|T|serious|It goes down to the very last day. They need a result against Everton. They win, one nil. They stay up.
+s2|T|proud|De Zerbi called it the biggest achievement of his career. And he came second in France the year before.
+s2|T|dry|[J] Some coaches collect trophies. He collected one more season with the same address.
+s3|T|excited|Then came the summer. And the shopping.
+s3|T|clear|Sandro Tonali, ninety-two and a half million pounds. Mateus Fernandes, eighty-five. Sávio, seventy-five. Jan Paul van Hecke, fifty-two.
+s3|T|clear|More than three hundred and eleven million, all together. A new engine, new wheels, new windows.
+s3|T|worried|And then the season began. Three nil at Brentford. Nil two against Newcastle. Two draws without a goal. And a defeat against Aston Villa.
+s3|T|serious|Five matches. No win. Last place.
+s3|T|dry|[J] The navigation says: please turn around, if possible.
+s4|T|determined|But De Zerbi did not turn around. And that is the interesting part. Because he has a plan, and you can see it in every match.
+s4|T|clear|Step one. The goalkeeper has the ball. And he waits. He passes it very short, right in front of his own goal.
+s4|T|curious|That looks crazy. But it is a trap. The other team comes closer, to steal the ball.
+s4|T|clear|Step two. Now there is space behind them. One quick pass through the middle, and the road is free.
+s4|T|clear|Step three. The ball goes wide, to the wing. And there, one man runs at one defender.
+s4|T|relieved|And it worked. A draw at Manchester United. Then two nil at Chelsea, their first win there since 2018. Five wins in six matches.
+s4|T|clear|Against Crystal Palace, they had the ball for seventy-nine percent of the match.
+s4|T|dry|[J] The other team could have brought a book. It is a nice park, after all.
+s5|T|dry|By the way. You have reached the middle of this video. In fifty metres, there is a button on the right. It says subscribe. Turn there, please. It is free, and there is no traffic.
+s6|T|serious|So what is wrong? Let us look at the end of the road. The last ten metres.
+s6|T|clear|Experts count how good the chances of a team are. In defence, Tottenham were second best in the league. In attack, only fourteenth.
+s6|T|curious|So they drive for an hour, and then they stand in front of the house, and look for the keys.
+s6|T|clear|Dominic Solanke, the striker, has two league goals. Omar Marmoush, the other one, has one.
+s6|T|surprised|Jan Paul van Hecke has two as well. He is a defender.
+s6|T|honest|At Liverpool, Solanke was alone in front of the goalkeeper, in the very first minute. He put it wide. In the last minutes he had another big chance. Over the bar. Tottenham lost, two one.
+s6|T|kind|De Zerbi still believes in him. He says Solanke is sensitive, and smart. And let us be fair: he has fought with injuries for a long time.
+s7|T|warm|And who is the top scorer? James Maddison. A midfielder. Five goals.
+s7|T|clear|One against Coventry. One at Liverpool. And on Boxing Day against Bournemouth, the only goal of the match.
+s7|T|dry|[J] He is like the friend who only wanted to come along, and now he is driving.
+s7|T|clear|There is one more number. After fifteen matches, De Zerbi had changed fifty-two men in his first eleven. More than any other coach in the league.
+s7|T|curious|He never used the same team twice. Is that clever, or is it part of the problem? Even the fans do not agree.
+s8|T|curious|And now January. The window is open until the first of February. Everybody says: Tottenham need a striker.
+s8|T|clear|One name is Gustavo Varela, from Monza in Italy. He is twenty-one, and he had twelve goals in fourteen matches. But many clubs want him.
+s8|T|clear|Richarlison could leave, to Trabzonspor in Turkey. And Marmoush must be bought next summer, for sixty million.
+s8|T|honest|De Zerbi says the club must be smart, and not just buy somebody. All the names are rumours. Only the problem is real.
+s9|T|story|So, will this car arrive? Look at the map. In the middle of December they were lost again. No win in four matches.
+# CHECK
+s9|T|hopeful|But Europe was only four points away. With this defence, and this much ball, one good striker could change the whole trip.
+s9|T|firm|Because having the ball is not the goal. The goal is the goal.
+s9|T|curious|What would you do? A, buy a striker now, for a lot of money. Or B, wait, and trust Solanke. Write it in the comments. And tell us which club we should drive to after this.
+s9|T|warm|Send this to a Tottenham fan. They have waited long enough. And subscribe to Clubopedia.
+s9|T|dry|[J] You have reached your destination. At least one of us has.
