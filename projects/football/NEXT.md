@@ -23,3 +23,6 @@ Ranked by age 8,913 (about 1,000 more overnight), lowest point 119 to 107 (14 ho
 - Rivals' thumbnails use club badges and cartoons; we do not use badges as graphics, so big faces must do that job.
 - Later ideas with proof: every club in one city explained (Madrid 269k, Manchester 227k, Liverpool 183k), curses, manager sacked next.
 - AUDIT of finished films: scripts are fine and most people are named; pictures are too old: school 70 percent black and white, post 52, size 48, houses 48, names 41, trial 44 (was about 60). Fix = today's match photos (see MEMORY.md, Timmy96).
+
+## Upload plan (Dec 28 2026, 00:20 UTC)
+28 Dec court film (sent) | 29 Dec original 22, new version (sent) | 30 Dec most expensive mistake (rendering) | 31 Dec club names, new version (sent) | then size, stadiums, rivalries (rendering one after the other).
