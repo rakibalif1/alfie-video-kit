@@ -22,7 +22,7 @@ for t in pack/03_THUMBNAIL_?_?_*; do mv $t $(echo $t | sed "s/_\([ABC]\)_\1_/_\1
 cp credits_all.txt pack/CREDITS_all.txt
 cat > pack/00_START_HERE.md <<'G'
 # Upload guide: Liverpool's £331 Million Attack Scores Like Hull City. Here's Why
-Uploading takes about 10 minutes. First look at the top right: the channel must be **Clubopedia**.
+Uploading takes about 10 minutes. **Wait for my OK on 7 January** (after Liverpool's matches against Villa, Coventry and Sunderland). First look at the top right: the channel must be **Clubopedia**.
 
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, then the description (chapters and credits are inside).

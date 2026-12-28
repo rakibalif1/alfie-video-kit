@@ -41,11 +41,11 @@ q(5,1,[[0,'cou3',[.5,.3,1.05],[['Philippe','PHILIPPE|COUTINHO']]],['the','cou2',
 q(5,2,[[0,'cou4',mid,[['yes','SOLD !','r']]],['They','k_chef',mid,[['best','THE BEST COOK','w']]]]);
 q(5,3,[[0,'k_pia2',mid,[['artist','ANOTHER ARTIST ?','w'],['No','NO !','r']]],['A','vvd3',mid,[['defender','A DEFENDER'],['75','£75 MILLION','n']]],['Virgil','vvd13',[.55,.2,1.15],[['Virgil','VIRGIL|VAN DIJK']]]]);
 q(5,4,[[0,'ali3',mid,[['goalkeeper','A GOALKEEPER'],['67','£67 MILLION','n']]],['Alisson','ali2',[.5,.2,1.2],[['Alisson','ALISSON|BECKER']]]]);
-q(5,5,[[0,'k_cook',mid,[],{bg:1,g:t=>{tags(t,[['s5.5:75-.1','VAN DIJK','£75m'],['s5.5:67-.1','ALISSON','£67m'],['s5.5:142-.1','TOGETHER','£142m','#fdfbf2']],420);if(t>at('s5.5:67'))txt('+',670,470,150,'#fff');if(t>at('s5.5:142'))txt('=',1250,470,150,'#fff');sign(t,'s5.5:Exactly','EXACTLY ONE COUTINHO',960,830,150,{k:'n'})}}]]);
+q(5,5,[[0,'k_cook',mid,[],{bg:1,g:t=>{sign(t,'s5.5-.1','NOW COUNT',960,480,190,{end:'s5.5:75-.12'});tags(t,[['s5.5:75-.1','VAN DIJK','£75m'],['s5.5:67-.1','ALISSON','£67m'],['s5.5:142-.1','TOGETHER','£142m','#fdfbf2']],420);if(t>at('s5.5:67'))txt('+',670,470,150,'#fff');if(t>at('s5.5:142'))txt('=',1250,470,150,'#fff');sign(t,'s5.5:Exactly','EXACTLY ONE COUTINHO',960,830,150,{k:'n'})}}]]);
 q(5,6,[[0,'k_pia3',mid,[['piano','SOLD: ONE PIANO','r']]],['bought','k_roof2',mid,[['roof','BOUGHT: ONE ROOF']]],['Until','k_umb',mid,[['rains','AND THEN IT RAINS','n']]]]);
 q(5,7,[[0,'par1',mid,[['2019','2019']]],['champions','fin1',mid,[['Europe','CHAMPIONS OF EUROPE']]],['In/2','anf8',mid,[['champions/2','2020: CHAMPIONS OF ENGLAND','n'],['thirty','FIRST TIME IN 30 YEARS']]]]);
 q(5,8,[[0,'k_oni2',mid,[['not','NOT THE EXPENSIVE ONE','r']]],['Buy/2','k_spi',mid,[['missing','THE MISSING|ONE']]]]);
-q(5,9,[[0,'k_steam',mid,[],{bg:1,g:t=>{pot(t,960,440,1.3,{q:t>at('s5.9:You')-.1&&t<at('s5.9:Subscribe')?'YOU':0});sign(t,'s5.9:You-.05','MISSING: YOU',960,975,130,{end:'s5.9:Subscribe-.06'});sign(t,'s5.9:Subscribe-.05','SUBSCRIBE',960,975,150,{k:'n'})}}],['It/2','k_fr',mid,[['nothing','PRICE: £0'],['125','£125 MILLION LESS','w']]]]);
+q(5,9,[[0,'k_steam',mid,[],{bg:1,g:t=>{pot(t,960,440,1.3,{q:t>at('s5.9:You')-.1&&t<at('s5.9:Subscribe')?'YOU':0});sign(t,'s5.9:You-.05','MISSING: YOU',960,975,130,{end:'s5.9:Subscribe-.06'});sign(t,'s5.9:Subscribe-.05','SUBSCRIBE',960,975,150,{k:'n'})}}],['It/2','k_fr',mid,[['nothing','PRICE: £0']]],['That','isak8',mid,[['125','£125 MILLION LESS','w']],{side:0}]]);
 /* 6 the new cook */
 q(6,0,[[0,'k_chef2',mid,[['taste','THE STEW OF TODAY','w']]],['The/2','ira3',[.5,.3,1.05],[['Andoni','ANDONI|IRAOLA']]],['He','ira5',[.5,.25,1.05],[['Bournemouth','FROM|BOURNEMOUTH','w']]]]);
 const RUN=(t,a,b,c)=>{pitch();const u=io((t-a)/1),v=io((t-b)/.55),g=io((t-c)/.5),w=Math.sin(t*1.5)*10;for(const p of[[1690,540],[1500,250],[1520,820],[1180,300+w]])man(...p,'#f2f2f2','');const O=[1320,560];man(...O,'#f2f2f2','');for(const[x,y]of[[900,360],[920,780],[1010,560]])man(mix(x,O[0]-(1010-x)*.35-92,u),mix(y,O[1]+(y-560)*.42,u),LR,'');man(420,300+w,LR,'');man(430,780-w,LR,'');const S=[1430,400];man(mix(1100,S[0],v),mix(200,S[1],v),LR,'');const B=v<=0?[mix(O[0]+56,O[0]-50,cl((t-b+.35)/.3)),O[1]]:g<=0?[mix(O[0]-50,S[0]+50,v),mix(O[1],S[1]+30,v)]:[mix(S[0]+50,1850,g),mix(S[1]+30,500,g)];ball(...B,20)};
@@ -64,7 +64,7 @@ q(7,2,[[0,'hul2',mid,[['Hull','AT HULL','s'],['seven','MINUTE 7','w']]],['the','
 q(7,3,[[0,'isakn3',mid,[['fair','BE FAIR','w'],['54','54 GOALS FOR NEWCASTLE']]],['You','isak1',mid,[['forget','YOU DO NOT|FORGET THAT','n']],{nm:'ALEXANDER ISAK'}]]);
 q(7,4,[[0,'ron1',[.35,.4,1.1],[['Cristiano','CRISTIANO RONALDO']]],['Goals','ketb',[.5,.45,1.05],[['ketchup','GOALS =|KETCHUP','n']]],['You','k_ket',mid,[['nothing','NOTHING COMES','w']]]]);
 const SPL=t=>{const u=out((t-at('s7.5:all')+.1)/.25);if(u<=0)return;X.fillStyle='#c41420';for(let i=0;i<26;i++){const a=i*2.4,d=(150+rnd(i)*760)*u,r=(40+rnd(i+50)*130)*u;X.beginPath();X.arc(960+Math.cos(a)*d,430+Math.sin(a)*d*.55,r,0,7);X.fill()}X.beginPath();X.arc(960,430,330*u,0,7);X.fill();X.fillStyle='rgba(255,255,255,.35)';X.beginPath();X.ellipse(840,300,90*u,34*u,-.5,0,7);X.fill()};
-q(7,5,[[0,'k_res2',mid,[],{bg:1,g:t=>{SPL(t);sign(t,'s7.5:once-.1','ALL AT ONCE !',960,480,190)}}]]);
+q(7,5,[[0,'k_res2',mid,[],{bg:1,g:t=>{sign(t,'s7.5-.1','AND THEN ...',960,480,190,{k:'w',end:'s7.5:once-.12'});SPL(t);sign(t,'s7.5:once-.1','ALL AT ONCE !',960,480,190)}}]]);
 q(7,6,[[0,'ira1',[.5,.3,1.05],[['expensive','THE MOST|EXPENSIVE|KETCHUP']]],['They','k_res',mid,[],{bg:1,g:t=>{const h=at('s7.6:hit'),a=t>h?Math.sin((t-h)*22)*Math.exp(-(t-h)*1.6)*.12:0;X.save();X.translate(960,480);X.rotate(a);print('ketb',0,0,560,{t,rot:0,v:[.5,.5,1.05]});X.restore();sign(t,'s7.6:hit-.05','HIT THE BOTTLE',960,985,120,{k:'n'})}}]]);
 q(7,7,[[0,'gak1',[.5,.3,1.05],[['real','THE REAL|PROBLEM','r']],{nm:'CODY GAKPO'}],['Behind','mac1',[.45,.3,1.05],[['nobody','NOBODY|HAS MORE|THAN 3','n']],{nm:'ALEXIS MAC ALLISTER'}]]);
 q(7,8,[[0,'barc2',[.5,.3,1.05],[['had','1 GOAL','w'],['106','£106|MILLION','n']],{nm:'BRADLEY BARCOLA'}]]);
@@ -78,7 +78,7 @@ q(8,2,[[0,'ira4',[.5,.3,1.05],[['needs','NEEDS A|BALL WINNER']],{nm:'ANDONI IRAO
 q(8,3,[[0,'k_news',mid,[['newspapers','THE NEWSPAPERS SAY','w']]],['Lamine','cam2',[.5,.25,1.15],[['Lamine','LAMINE|CAMARA'],['22','22 YEARS|OLD','w']]],['and','mon2',mid,[['Monaco','MONACO','s'],['rumour','THIS IS A RUMOUR','r']]]]);
 q(8,4,[[0,'cam1',[.45,.4,1.1],[['Chelsea','ALMOST AT CHELSEA','s'],['47','£47 MILLION']]],['At','mon1',mid,[['no','MONACO SAID NO','r']]]]);
 q(8,5,[[0,'mhar1',mid,[['stay','STILL IN MONACO','w']]],['In','k_par',mid,[]],['Poor','k_sun',mid,[['Poor','POOR MAN']]]]);
-q(8,6,[[0,'fen6',mid,[],{dim:.5,g:t=>hbars(t,'THE PRICE',[['s8.6:half-.3','CAMARA (SEPTEMBER)',47,'£47m',GOLD],['s8.6:Barcola-.3','BARCOLA',106,'£106m',LR]],112)}]]);
+q(8,6,[[0,'fen6',mid,[],{dim:.5,g:t=>hbars(t,'THE PRICE',[['s8.6:price-.1','CAMARA (SEPTEMBER)',47,'£47m',GOLD],['s8.6:Barcola-.3','BARCOLA',106,'£106m',LR]],112)}]]);
 q(8,7,[[0,'k_roof',mid,[['roof','THE ROOF !','w']]],['The/2','vvd11',[.5,.3,1],[['Van','VIRGIL|VAN DIJK'],['end','CONTRACT|ENDS IN|SUMMER','r']]]]);
 /* 9 the verdict */
 q(9,0,[[0,'ira2',[.5,.3,1.05],[['believe','WHAT I|BELIEVE','w']],{nm:'ANDONI IRAOLA'}],['Liverpool','fen9',mid,[['far','NOT FAR AWAY'],['fourth','PLACE 4','n']]]]);
