@@ -35,7 +35,7 @@ s5|H|tense|Then comes match number 50. Old Trafford. Manchester United win two n
 s5|H|curious|Thirteen years later, the man told everybody. It was Cesc Fàbregas. He was 17.||Thirteen years later, the man told everybody. It was Sesk Fabregas. He was seventeen.
 s5|H|dry|Today he is a manager himself. I hope his players eat soup with a very small spoon.[J]
 s5|H|serious|But look at that night, and the seven matches after it. Eight matches, only two wins. The points were gone, and Chelsea were away.
-s5|H|warm|By the way, a subscription also breaks if nobody looks after it. So subscribe to Clubopedia now. This one we repair for free.
+s5|H|warm|By the way, a subscription also breaks if nobody looks after it. So subscribe to Clubopedia now. This one we repair for free.||By the way, a subscription also breaks if nobody looks after it. So subscribe to Club-o-pedia now. This one we repair for free.
 s6|H|clear|So why did the crowns break? It is nearly always one of four things.
 s6|H|tell|One. The goals stop. 1939, 1990, 1999.||One. The goals stop. Nineteen thirty-nine, nineteen ninety, nineteen ninety-nine.
 s6|H|tell|Two. A new star comes, and the team is not the same team. Three. One bad night, and the heads go down.
@@ -67,5 +67,5 @@ s9|H|serious|Here is what I believe. This is not the best Arsenal team that ever
 s9|H|hopeful|But it may be the best chance since 1935. If they close the hole at the back, and if somebody brings new goals in January.||But it may be the best chance since nineteen thirty-five. If they close the hole at the back, and if somebody brings new goals in January.
 s9|H|tense|And look at the last day of the season. The thirtieth of May, at home, against Brighton. The team that beat them three nil in September.
 s9|H|curious|So, what do you say? Will crown number eleven hold, or will it break? Write hold or break in the comments, and tell us what you want to see next.
-s9|H|warm|Subscribe to Clubopedia, and send this to a friend who supports Arsenal.
+s9|H|warm|Subscribe to Clubopedia, and send this to a friend who supports Arsenal.||Subscribe to Club-o-pedia, and send this to a friend who supports Arsenal.
 s9|H|dry|And please, hide the pizza first.[J]
