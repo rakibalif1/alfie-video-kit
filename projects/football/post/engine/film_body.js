@@ -54,8 +54,8 @@ L(9,2,['The','And'],T(9,2,[['never','RULE: NO TOUCH, NO GOAL',165],['did','"HE T
 L(9,3,['But'],jk(9,3,['Return to','sender'],{z:118}));
 L(9,4,['They'],T(9,4,[['March','LAST LETTER: MARCH 2019',165],['more','SILENCE',260,'st']]));
 /* riddle */
-CLUBAT.push([at('s10.0-.2'),0]);{const q=ln('s10',0),b=q.end+.15,P6=[11,12,13,14,15,16];cue('tick5',b);const D=T(10,0,[['Six','6 BAGS LEFT',230],['strange','SOMETHING IS STRANGE',185],['same','SAME NUMBER OF WINS',185]]);L(10,0,['And','Which'],t=>{if(t<at('s10.0:Which-.12'))return D(t);X.fillStyle='rgba(16,10,6,.62)';X.fillRect(0,0,W,H);const u=t-at('s10.0:Which-.1');P6.forEach((i,n)=>{const k=back(cl((u-n*.12)/.3),1.4);if(k<=0)return;X.save();X.translate(n%2?1330:590,330+Math.floor(n/2)*225);X.rotate((rnd(n+4)-.5)*.04);X.scale(k,k);envel(690,186,{air:14,flap:0});let z=70;const s=C[i][0]+' - '+C[i][1];while(TW(s,'B8',z)>620)z-=2;F('B8',z);X.textAlign='center';X.fillStyle=INK;X.fillText(s,0,z*.36);X.restore()});S(t,'s10.0:Which-.1','WHICH ONE ?',960,150,120);if(t>b){const n=cl(Math.ceil(5-(t-b)/.62),0,5),k=((t-b)/.62)%1;if(n>0){X.fillStyle=RINK;X.beginPath();X.arc(960,985,86,0,7);X.fill();X.lineWidth=12;X.strokeStyle='#fff';X.beginPath();X.arc(960,985,74,-1.57,-1.57+6.283*(1-k));X.stroke();X.fillStyle='#fff';F('Al',100);X.textAlign='center';X.fillText(n,960,1022)}}})}
-sc('s10.0:Which-.1');
+CLUBAT.push([at('s10.0-.2'),0]);L(10,0,['And','If'],T(10,0,[['Six','6 BAGS LEFT',230],['strange','SOMETHING IS STRANGE',185],['same','SAME NUMBER OF WINS',185],['subscribe','SUBSCRIBE',230]]));
+
 /* 6 */
 club(11,['against']);
 L(11,1,['There','So','cup','Brighton','referee','Saved','And/3'],T(11,1,[['forty','40 MILES APART',220],['coffee','HERE COMES THE COFFEE',175],['December','DECEMBER 1976',210],['third','CUP GAME, 3RD TIME',190],['score','PENALTY: GOAL !',210,'st',{c:OKG}],['again','"AGAIN !"',250,'wh'],['Saved','SAVED !',260,'st'],['one','PALACE 1 : 0',230]]));

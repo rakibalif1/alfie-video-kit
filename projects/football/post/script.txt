@@ -42,7 +42,7 @@ s9|P|story|September, two thousand and two. A Villa player takes a throw-in, bac
 s9|P|curious|Now, a throw-in alone is never a goal. Unless somebody touches it. The referee said, he did. And everybody in Birmingham agreed.
 s9|P|dry|Three nil. I have lost many letters in my life. But never into my own postbox.[J]
 s9|P|tell|And since March, twenty nineteen, not one letter. They have not played each other for more than seven years.
-s10|P|curious|Six bags are left. And in one of them, something is very strange. After all those matches, both clubs have won exactly the same number. Which quarrel is it? You have five seconds.[P3.2]
+s10|P|curious|Six bags are left. And in one of them, something is very strange. After all those matches, both clubs have won exactly the same number. If you like my letters, subscribe. It costs no stamp.[P0.7]
 s11|P|clear|Number six. A hundred and forty-six letters. Crystal Palace, against Brighton. Fifty-two wins here. And fifty-two wins there.
 s11|P|story|And they are not even neighbours. There are forty miles between them. So here comes the coffee. December, nineteen seventy-six. A cup game, already played for the third time. Brighton get a penalty, and score. The referee says, again. They shoot again. Saved. And Palace win, one nil.
 s11|P|tell|Then the Brighton manager walks to the tunnel, and somebody throws coffee over him. And so the story goes, he takes some money out of his pocket, throws it on the floor, and tells the Palace fans, your club is not even worth that.
