@@ -4,7 +4,7 @@ s0|T|firm|Order in the court! All twenty Premier League clubs are on trial today
 s0|T|tell|I did not choose the order. YouGov asked people in Britain, which clubs do you dislike? Number twenty is the least hated. Number one is disliked by every third person.
 s0|T|dry|You hear the evidence. I give the punishment. And if I say something bad about your club, please remember, I am the one with the hammer.[J]
 s1|T|clear|Number twenty. Brighton. Only eight percent dislike them.
-s1|T|tell|Their crime? They are not a football club. They are a shop. They sold Moisés Caicedo to Chelsea, for up to a hundred and fifteen million pounds. A British record.
+s1|T|tell|Their crime? They are not a football club. They are a shop. They sold Moisés Caicedo to Chelsea. The price? Up to a hundred and fifteen million pounds. A British record.||Their crime? They are not a football club. They are a shop. They sold Moises Kai-saydo to Chelsea. The price? Up to one hundred and fifteen million pounds. A British record.
 s1|T|dry|The punishment. After every game, the players must ask the fans, do you need a bag?[J]
 s2|T|clear|Number nineteen. Brentford. Nine percent.
 s2|T|tell|Their owner made his money in football betting. So this club knows everything about chances. And they needed ten attempts, to go up through the play-offs. Ten.
@@ -67,9 +67,9 @@ s18|T|dry|It is more than a hundred years ago. And somewhere, a Tottenham fan is
 s18|T|tell|And in twenty twenty-four, it was reported that their manager, Mikel Arteta, hired professional pickpockets. At dinner, they secretly robbed his own players. The lesson was, stay awake.
 s18|T|dry|Phones gone. Wallets gone. Normally at Arsenal, that is the job of the ticket office.[J]
 s19|T|clear|Number three. Tottenham Hotspur. Twenty-six percent.
-s19|T|story|Two thousand and six, the last day of the season. Tottenham are fourth, in front of Arsenal. But in the morning, about ten players are sick. They lose, and Arsenal take their place. And everybody blames the lasagne.
+s19|T|story|Two thousand and six, the last day of the season. Tottenham are fourth, in front of Arsenal. But in the morning, about ten players are sick. They lose, and Arsenal take their place. And everybody blames the lasagne.||Two thousand and six, the last day of the season. Tottenham are fourth, in front of Arsenal. But in the morning, about ten players are sick. They lose, and Arsenal take their place. And everybody blames the lasagna.
 s19|T|tell|Then came the test results. It was a virus. The lasagne was innocent.
-s19|T|dry|Twenty years later, still nobody has said sorry to the lasagne.[J]
+s19|T|dry|Twenty years later, still nobody has said sorry to the lasagne.[J]||Twenty years later, still nobody has said sorry to the lasagna.
 s19|T|story|And in twenty twenty-four, Tottenham played against Manchester City. A defeat would hurt Arsenal. City scored. And some Tottenham fans cheered.
 s19|T|dry|Other fans want to be happy. Tottenham fans just want Arsenal to be sad.[J]
 s20|T|clear|Number two. Manchester City. Twenty-eight percent.

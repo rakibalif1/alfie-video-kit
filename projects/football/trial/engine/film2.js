@@ -8,7 +8,7 @@ const K=(i,j,s,G=[],f)=>{const q='s'+i+'.'+j,R=w=>typeof w=='number'?at(q)+w:q+'
 const PU=(i,j,s,w,x,z=170,h)=>K(i,j,s,[['b',0,'THE PUNISHMENT',960,150,110],[h?'h':'r',w,x,960,880,z]]);
 const K_=(r,k,f)=>shot(r,k,...V[k],f);
 /* opening */
-K(0,0,'trn_ars3 rob>hf_wallet Liverpool>s13c4 Manchester>h_mun',[['r','pickpockets','PICKPOCKETS',960,880,200,'Liverpool'],['r','own/2','OWN THE WORD ?',960,880,190,'Manchester'],['r','shirt','BLAME THE SHIRT',960,880,190]]);cue('gavel',.12);
+K(0,0,'trn_ars3 rob>hf_wallet Liverpool>s13c4 Manchester>h_mun',[['w','paid','ARSENAL PAID ...',960,880,180,'rob'],['r','rob','PICKPOCKETS !',960,880,200,'Liverpool'],['r','own/2','OWN THE WORD ?',960,880,190,'Manchester'],['r','shirt','BLAME THE SHIRT',960,880,190]]);cue('gavel',.12);
 K(0,1,'s00b1 charge>s12b1',[['r','twenty','ALL 20 IN COURT',960,250,170,'charge']],t=>sheet(t,'s0.1:charge-.1','1 - 20',['EVERYBODY HATES YOU.']));cue('gavel','s0.1:Order-.1');cue('gavel','s0.1:Order+.3');cue('print','s0.1:charge');cue('type',at('s0.1:charge')+.5,20);
 K(0,2,'s00c1 Number>s00c3 Number/2>hf_crowd',[['b','YouGov','YOUGOV ASKED BRITAIN',960,880,150,'Number'],['w','least','20 = LEAST HATED',960,880,170,'Number/2'],['r','Number/2','1 = MOST HATED',960,880,190]]);
 K(0,3,'s00d1 punishment>s17b1 hammer>hf_hammer');cue('gavel','s0.3:hammer+.45');cue('gavel','s0.3:hammer+.75');
