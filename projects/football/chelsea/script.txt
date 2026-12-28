@@ -2,7 +2,7 @@
 s1|C|curious|This football club owned two hotels, right beside its stadium.
 s1|C|clear|In 2023 it sold them. For 76 and a half million pounds.
 s1|C|curious|And who was the buyer? Another company, with the same owners.
-s1|C|dry|It is like selling your sofa to your wife. You get the money. And you still sit on the sofa.[J]
+s1|C|dry|It is like selling your bicycle to your brother. You get the money. And tomorrow you ride it again.[J]
 s1|C|surprised|One year later, they sold their own women's team. For almost 200 million. Guess who bought it.
 s1|C|tell|This is Chelsea. And nobody in football plays the money game like they do.
 s1|C|curious|So how does this game work? Is it clever? And does it make the team any better?
