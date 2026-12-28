@@ -42,7 +42,7 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - Three to six short sentences, easy English. Never say we checked something we did not check. Never announce the next film. Not the same words twice.
 - Every channel check: `python3 projects/football/tools/comments.py` lists the comments we have not answered. Write each reply and REMIND the owner, in every chat message until it is on YouTube, whatever we are talking about.
 - When comments correct a fact, look if the next film says the same thing and fix it before upload.
-- Waiting since Dec 27: @paulgillan6585, @goonerak2913, @brianshockledge3241 (second comment), all on the age film.
+- Waiting since Dec 28: @PaulBrennan-b6m, @Tris2000, @AlanBurrows-w6w, @SteveVaughanUK, @Billycann5, @erniebarker-t3w, @onthekippaxsince75 (age film), @BuriedBadges (lost stadiums).
 
 ## OWNER RULES (Dec 28 2026): WHAT WORKED AND WHAT DID NOT
 - LIKED: "All 22 Original Premier League Clubs" (school register): the lady teacher (bf_alice, 1.15x), one character who talks to the viewer, short jokes about everyday life that end on the funny word.
