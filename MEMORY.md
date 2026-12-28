@@ -623,6 +623,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## CLUBOPEDIA: OWNER FEEDBACK AND FILMS OF DEC 28 2026
 - Owner LOVES the school register film (22 original clubs): lady teacher voice bf_alice, sweet persona, jokes land. He rejected the first court film: old man's voice, 14 minutes, slow, the same five steps for every club. Rules since then: projects/football/CHANNEL.md "OWNER RULES (Dec 28 2026)": lists of twenty at most about 10 minutes, no fixed template per club, never bm_lewis, no guessing games and no silent countdowns.
-- DONE and sent: "Every Premier League Club's Most Expensive Mistake" (11:07, returns desk, projects/football/mistakes, scheduled for 29 Dec) and the names film version 2 without the pauses (11:01, for 5 Jan).
+- DONE and sent: "Every Premier League Club's Most Expensive Mistake" (11:07, returns desk, projects/football/mistakes, scheduled for 29 Dec) and the names film version 2 without the pauses (11:01, for 30 Dec).
 - MONEY: see the end of projects/football/NEXT.md. Ads need 1,000 subscribers and, for new channels from 1 Feb 2027, 8,000 watch hours. Subscribers are the slow part, so every film asks for the subscription once in the MIDDLE too, as part of the story.
 - LESSON: a YouTube description over 5,000 characters stops the pack: for "4.0" licences list only the photographers' names (pack.sh of mistakes).
