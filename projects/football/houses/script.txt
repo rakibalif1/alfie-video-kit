@@ -56,7 +56,7 @@ s17|E|tell|And about the roof, I have to be honest. In May twenty twenty-four, w
 s17|E|dry|So I write, swimming pool. Sometimes.[J]
 s18|E|clear|Number four. Anfield. The home of Liverpool. But who lived here first?
 s18|E|tell|Everton. Their biggest rival. They had a fight about the rent, and moved out. And in the tunnel, there is a sign. This is Anfield. The manager put it there, to make the other team nervous.
-s18|E|surprised|But here is the secret. The first sign left the tunnel long ago. In twenty twenty-six it was sold, for a hundred and fifteen thousand pounds. And now it hangs in a hotel, on the same street.
+s18|E|surprised|But here is the secret. The first sign left the tunnel long ago. In twenty twenty-six it was sold, for a hundred and fifteen thousand pounds. And today it hangs in a hotel, in the same street.
 s18|E|dry|So the most frightening sign in football is now frightening people at breakfast.[J]
 s19|E|clear|Number three. Tottenham. The most modern house in the street. And it has a secret in the floor.
 s19|E|tell|The pitch can disappear. The grass is cut into three giant pieces, and they roll away, under the seats. It takes about twenty-five minutes. And below it, there is another pitch, for American football.
