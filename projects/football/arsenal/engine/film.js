@@ -25,7 +25,7 @@ q(3,4,[[0,'x_mono',mid,[['goal','£3,500 FOR 1 GOAL']]],['For','x_oldball',mid,[
 const P3={n:'1953/54',h:'THE WORST CROWN',rows:[['s3.5:eight','First 8 matches','0 WINS'],['s3.6:seven','At Sunderland','1-7',1],['s3.6:bottom','The table','LAST']],big:['s3.6:bottom+.35','BROKEN']};
 q(3,5,[[0,'x_crown3',mid,[['1953','1953','r']]],['champions','n_g3',mid,[],{page:P3}]]);
 q(3,6,[[0,'b_rok',mid,[['Sunderland','SUNDERLAND’S OLD HOME']],{keep:1,page:P3}],['champions','n_g5',mid,[],{keep:1,page:P3}]]);
-q(3,7,[[0,'x_note',mid,[],{bg:1,g:t=>{flip(t,'s3.7','s3.7:upside-.15');sign(t,'s3.7:front-.05','THE FRONT PAGE',1560,300,84,{end:'s3.7:upside-.3'})}}]]);
+q(3,7,[[0,'x_note',mid,[],{bg:1,g:t=>{flip(t,'s3.7','s3.7:upside-.15');sign(t,'s3.7:front-.05','THE FRONT|PAGE',1590,330,84,{end:'s3.7:upside-.3'})}}]]);
 /* 4 the shelf, in colour */
 const P4={n:'1989/90',h:'THE GOALS STOP',rows:[['s4.0:23','Alan Smith, before','23 GOALS'],['s4.0:ten','Alan Smith, after','10 GOALS',1]],big:['s4.0:ten+.15','BROKEN']};
 q(4,0,[[0,'x_shop2',mid,[['colour','NOW IN COLOUR']]],['1989','b_hb3',mid,[['best','TOP SCORER: ALAN SMITH']],{page:P4}],['next','b_marb',mid,[],{keep:1,page:P4}]]);
