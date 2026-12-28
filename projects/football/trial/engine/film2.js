@@ -54,7 +54,7 @@ C(10,11,'SUNDERLAND',14,'mp_12b','ENZO LE FÉE','Fourteen');
 K(10,1,'s10e1 fan>hf_ball Darren>s10c3 flies>s10c2',[['b','two','2009',960,880,220,'fan'],['r','beach','A BEACH BALL',960,880,190,'Darren'],['w','Darren','DARREN BENT',960,900,170,'flies'],['r','counts','IT COUNTS !',960,880,220]]);
 K(10,2,'s10c1 Best>s10d1',[['b','Liverpool','A LIVERPOOL FAN',960,880,180,'Best'],['r','Best','BEST PASS OF THE SEASON',960,880,155]]);
 /* half time */
-CLUBAT.push([at('s11.0-.2'),0]);K(11,0,'s11a2 One>s11a3 Say>s00d2',[['b','Arsenal','ARSENAL',480,330,150,'One'],['b','Liverpool','LIVERPOOL',1420,330,150,'One'],['b','Chelsea','CHELSEA',480,560,150,'One'],['b','Tottenham','TOTTENHAM',1420,560,150,'One'],['b','Both','MANCHESTER x 2',960,800,150,'One'],['r','third','1 IN 3',960,880,260,'Say'],['r','Say','YOUR NUMBER ONE ?',960,880,190]]);
+CLUBAT.push([at('s11.0-.2'),0]);K(11,0,'s11a2 One>s11a3 subscribe>s00d2',[['b','Arsenal','ARSENAL',480,330,150,'One'],['b','Liverpool','LIVERPOOL',1420,330,150,'One'],['b','Chelsea','CHELSEA',480,560,150,'One'],['b','Tottenham','TOTTENHAM',1420,560,150,'One'],['b','Both','MANCHESTER x 2',960,800,150,'One'],['r','third','1 IN 3',960,880,260,'subscribe'],['r','subscribe','SUBSCRIBE: FREE',960,880,190]]);
 /* 10 */
 C(12,10,'CRYSTAL PALACE',17,'mp_11a','CHRIS RICHARDS','Seventeen');
 K(12,1,'s12a1 new>s12c1 Other>s12c2 Palace>s12c3 flew>s12c4',[['r','Eagles','THE EAGLES',960,880,210,'Other'],['r','real','A REAL EAGLE',960,900,190,'For']]);

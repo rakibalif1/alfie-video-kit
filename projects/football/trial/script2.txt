@@ -34,7 +34,7 @@ s9|T|dry|When the referee makes a mistake, they do not shout. They write him a l
 s10|T|clear|Number eleven. Sunderland. Fourteen percent.
 s10|T|story|Two thousand and nine, against Liverpool. A fan throws a red beach ball on the pitch. Darren Bent shoots. The ball hits the beach ball, and flies into the goal. And the goal counts!
 s10|T|dry|And who threw it? A Liverpool fan. Best pass of the season.[J]
-s11|T|curious|Ten clubs are done. And look who is still waiting outside. Arsenal. Liverpool. Chelsea. Tottenham. Both clubs from Manchester. One of them is disliked by every third person in the country. Say your number one now.
+s11|T|curious|Ten clubs are done. And look who is still waiting outside. Arsenal. Liverpool. Chelsea. Tottenham. Both clubs from Manchester. One of them is disliked by every third person in the country. If you want to see who it is, subscribe. It is free. And in this court, that is rare.
 s12|T|clear|Number ten. Crystal Palace. Seventeen percent.
 s12|T|tell|In nineteen seventy-three, they took a new nickname. The Eagles. Other clubs would buy a costume. Palace got a real eagle. For years, it flew through the stadium before the match.
 s12|T|dry|The pigeons gave this club one star.[J]
