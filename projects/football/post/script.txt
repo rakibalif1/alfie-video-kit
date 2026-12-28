@@ -55,7 +55,7 @@ s12|P|dry|That is the best answer to an angry letter that I have ever seen. No w
 s12|P|tell|And it is not only the mustard. In the nineties, the Newcastle manager was on television, for a breakfast cereal. In Sunderland, fans stopped buying it.
 s13|P|clear|Four bags are left. And number four has a hundred and ninety-nine letters. Manchester City, against Manchester United.
 s13|P|story|In the beginning, they were almost friends. In nineteen hundred and six, City were in big trouble. Seventeen players were banned, and had to be sold. And who came to the sale, with a shopping bag? United. Two years later, United were champions, for the first time ever.
-s13|P|tell|And City waited a hundred and three years for the perfect answer. In two thousand and nine, they signed a striker, who had just played for United. And they put up a huge blue poster in the middle of town. It said, Welcome to Manchester.
+s13|P|tell|And City waited a hundred and three years for the perfect answer. In two thousand and nine, they signed Carlos Tevez, who had just played for United. And they put up a huge blue poster in the middle of town. It said, Welcome to Manchester.
 s13|P|dry|And as a postman, I have to say this. Old Trafford is not in the city of Manchester. It is just over the border, in Trafford. Please write the correct address.[J]
 s13|P|curious|The next match is planned for March. It will be letter number two hundred.
 s14|P|clear|Number three. One letter more. Two hundred. Arsenal, against Tottenham. And look who is here. The moustache.

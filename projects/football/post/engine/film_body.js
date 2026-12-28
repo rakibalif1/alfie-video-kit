@@ -71,7 +71,7 @@ L(12,4,['In','In/2'],T(12,4,[['nineties','THE NINETIES',220],['cereal','A TV BRE
 /* 4 */
 club(13,['Manchester','against']);
 L(13,1,['In/2','Seventeen','And/3','Two'],T(13,1,[['almost','ALMOST FRIENDS',210],['nineteen','1906: CITY IN TROUBLE',180],['banned','17 PLAYERS BANNED',190,'st'],['sale','FOR SALE',250],['United','UNITED !',250,'wh'],['champions','1908: UNITED CHAMPIONS',170]]));
-{const D=T(13,2,[['waited','103 YEARS LATER ...',200],['striker','A STRIKER FROM UNITED',180],['huge','A HUGE BLUE POSTER',190],['Welcome','WELCOME TO MANCHESTER',185,'S',{bg:'#8ccaf2',c:'#0e2a4a',y:560,keep:1}]]);L(13,2,['In','And/4','It'],D)}
+{const D=T(13,2,[['waited','103 YEARS LATER ...',200],['Carlos','CARLOS TEVEZ',220,'wh'],['huge','A HUGE BLUE POSTER',190],['Welcome','WELCOME TO MANCHESTER',185,'S',{bg:'#8ccaf2',c:'#0e2a4a',y:560,keep:1}]]);L(13,2,['In','And/4','It'],D)}
 L(13,3,['Old','It','Please'],jk(13,3,['Manchester? No.','Trafford!'],{z:96}));
 L(13,4,['It'],T(13,4,[['next','NEXT: MARCH 2027',200],['number','LETTER No. 200',220]]));
 /* 3 */
@@ -86,7 +86,7 @@ L(14,7,['In','And','Tottenham'],T(14,7,[['other','BUT ALSO ...',220],['war','THE
 /* 2 */
 club(15,['against','And/2'],{end:'s15.0:And/2-.1',f:t=>S(t,'s15.0:older','OLDER THAN BOTH CLUBS',960,890,175)});sc('s15.0:older');
 L(15,1,['Liverpool','And','and/3','Until','then'],T(15,1,[['cotton','MANCHESTER: COTTON',190],['harbour','LIVERPOOL: THE HARBOUR',170],['through','EVERYTHING GOES THROUGH HERE',140],['pay','PAY, PLEASE',240,'st'],['idea','AN IDEA !',250],['sea/2','THE SEA COMES TO US',185]]));
-L(15,2,['six','Thirtysix','And','straight','to'],T(15,2,[['six','6 YEARS OF DIGGING',190],['Thirtysix','36 MILES',250],['January','JANUARY 1894',220],['straight','STRAIGHT PAST LIVERPOOL',165],['Manchester','... TO MANCHESTER',200]]));
+L(15,2,['Thirtysix','And','straight','to'],T(15,2,[['six','6 YEARS OF DIGGING',190],['Thirtysix','36 MILES',250],['January','JANUARY 1894',220],['straight','STRAIGHT PAST LIVERPOOL',165],['Manchester','... TO MANCHESTER',200]]));
 L(15,3,['Liverpool','And/2'],T(15,3,[['four','4 MONTHS LATER',210],['won','LIVERPOOL 2 : 0',220],['down','DOWN !',270,'st']]));
 L(15,4,['Manchester'],jk(15,4,['Fence: no.','Ocean: yes.'],{z:108}));
 L(15,5,['Twenty','Twenty/2'],T(15,5,[['more','130 YEARS LATER',210],['Twenty','20 TITLES HERE',220],['Twenty/2','20 TITLES THERE',220]]));
