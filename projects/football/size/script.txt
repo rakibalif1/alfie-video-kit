@@ -8,7 +8,7 @@ s1|M|clear|Number twenty. The scale hardly moves. Eight points. Hull City is a m
 s1|M|tell|No big trophy. And only six seasons in the top division, the fewest of all twenty. For the very first one, this club waited a hundred and four years.
 s1|M|dry|The nickname of Hull is, the Tigers. Nobody has told the mouse.[J]
 s2|M|clear|Number nineteen. Ten points. Bournemouth is a hedgehog. Small, but nobody likes to step on it.
-s2|M|tell|It has the smallest stadium in the league. About eleven thousand people come to a game. But in nineteen fifty-seven, Manchester United came for a cup game. And almost twenty-nine thousand people squeezed in, on the same spot.
+s2|M|tell|It has the smallest stadium in the league. About eleven thousand people come to a game. But in nineteen fifty-seven, Manchester United came for a cup game. And almost twenty-nine thousand people squeezed in, on the very same spot.
 s2|M|dry|If you dropped your sandwich that day, you never saw it again.[J]
 s3|M|clear|Number eighteen. Twelve points. Brentford is a squirrel. Small, quick, and very good at saving money.
 s3|M|tell|But once, it had terrible luck. In the season that ended in nineteen thirty, Brentford won every single home game in the league. Twenty-one out of twenty-one. And do you know what they got for it?

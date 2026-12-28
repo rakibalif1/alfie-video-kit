@@ -6,7 +6,7 @@ L(0,1,['So','We/2','And'],t=>{S(t,'s0.1:big-.1','"WE ARE A BIG CLUB"',960,880,17
 {const W5=['Trophies','Seasons','People','Money','followers'],F5=[['1','TROPHIES'],['2','SEASONS AT THE TOP'],['3','PEOPLE'],['4','MONEY'],['5','FOLLOWERS']];
 L(0,2,[...W5.slice(1),'biggest','So'],t=>{W5.forEach((w,i)=>{const n=i<4?'s0.2:'+W5[i+1]+'-.15':'s0.2:biggest-.15';if(t<at(n))wht(t,'s0.2:'+w+'-.08',F5[i].join('. '),960,890,190,{end:n})});S(t,'s0.2:twenty-.1','20 POINTS EACH',960,890,180,{end:'s0.2:So-.15'});if(t>at('s0.2:So-.1'))dial(t,at('s0.2:So-.1'),at('s0.2:one-.1'),100,960,520,400)});sc(...W5.map(w=>'s0.2:'+w+'-.08'),'s0.2:twenty-.1');cue('dial','s0.2:one-.1',100)}
 L(0,3,['Some','Some/2'],jk(0,3,['Dear museum,','I am NOT a mouse.'],{x:1330,y:800,z:104},1.1));
-L(0,4,[],t=>{S(t,'s0.4:new-.1','A NEW NUMBER 1 ?',960,880,190)});sc('s0.4:new-.1');
+L(0,4,['suddenly'],t=>{S(t,'s0.4:new-.1','A NEW NUMBER 1 ?',960,880,190)});sc('s0.4:new-.1');
 /* 20 */
 club(1,0,'Eight','Hull');
 {const k=tiles(1,1,4.4,1);L(1,1,['For'],t=>{k(t);S(t,'s1.1:waited-.1','104 YEARS OF WAITING',960,880,170)});sc('s1.1:waited-.1')}
@@ -24,14 +24,14 @@ club(4,0,'Fifteen','Coventry');
 {const k=tiles(4,1,3.4,0);L(4,1,['In/2','So'],t=>{k(t);wht(t,'s4.1:sixtyfive-.1','1965: BIG SCREENS',960,880,180)});sc('s4.1:sixtyfive-.1')}
 L(4,2,[],jk(4,2,['Away game,','warm feet']));
 /* 16 */
-L(5,0,[],t=>{const n='s5.0:Between-.1';S(t,n,'4 CLUBS, LESS THAN 1 POINT',960,880,150)});sc('s5.0:Between-.1');
+L(5,0,['Between'],t=>{const n='s5.0:Between-.1';S(t,n,'4 CLUBS, LESS THAN 1 POINT',960,880,150)});sc('s5.0:Between-.1');
 club(5,1,'Eighteen','Brighton');
 {const k=tiles(5,2,3.6);L(5,2,['One','Today'],t=>{k(t);blk(t,'s5.2:one/2-.1','1,025 PEOPLE',960,880,190,{end:'s5.2:Today-.15'});S(t,'s5.2:thirty-.1','31,379 PEOPLE',960,880,190)});sc('s5.2:one/2-.1','s5.2:thirty-.1')}
 L(5,3,['A/3'],jk(5,3,['Seagull, XXL'],{y:850}));
 /* 15 */
 club(6,0,null,'Ipswich');
 {const k=tiles(6,1,3.4,0);L(6,1,['The','few'],t=>{k(t);wht(t,'s6.1:thirty-.1','WHOLE TEAM: £30,000',960,880,170,{end:'s6.1:few-.15'});S(t,'s6.1:one-.1','1 MAN: 3 x AS MUCH',960,880,180)});sc('s6.1:thirty-.1','s6.1:one-.1')}
-L(6,2,[],t=>S(t,'s6.2:strange-.1','A STRANGE PRICE ?',960,880,180));sc('s6.2:strange-.1');
+L(6,2,['there'],t=>S(t,'s6.2:strange-.1','A STRANGE PRICE ?',960,880,180));sc('s6.2:strange-.1');
 /* 14 */
 club(7,0,null,'Crystal');
 {const k=tiles(7,1,2.7,0);L(7,1,['And','and/2'],t=>{k(t);S(t,'s7.1:two-.1','2 IN 2 YEARS',960,880,210)});sc('s7.1:two-.1')}
@@ -43,7 +43,7 @@ L(8,2,[],jk(8,2,['Shoe found:','£250']));
 /* 12 */
 club(9,0,'Twenty','Leeds');
 {const k=tiles(9,1,3.4);L(9,1,['In/2','Most'],t=>{k(t);S(t,'s9.1:eight-.1','8,000+ MEMBERS',960,880,190)});sc('s9.1:eight-.1')}
-L(9,2,[],jk(9,2,['Temperature: -20','Mood: -30']));
+L(9,2,['there'],jk(9,2,['Temperature: -20','Mood: -30']));
 /* 11 */
 club(10,0,'Twenty','An');
 {const k=tiles(10,1,3.6);L(10,1,['Forest','No'],t=>{k(t);wht(t,'s10.1:once-.1','LEAGUE: 1',560,880,180,{end:'s10.1:No-.15'});S(t,'s10.1:twice-.1','EUROPE: 2',1380,880,180,{end:'s10.1:No-.15'})});sc('s10.1:once-.1','s10.1:twice-.1')}
@@ -88,11 +88,11 @@ CLUBAT.push([at('s20.0-.2'),0]);L(20,0,['But'],t=>S(t,'s20.0:who-.1','WHO IS BIG
 {const q='s20.1';WALLS.push([at(q)-.72,2]);cue('wall',at(q)-.72);CLUBAT.push([at(q)+.2,2]);cue('dial',q+':Eighty-.1',89);L(20,1,[],t=>{shade(520,.9);dial(t,at(q)+.2,at(q+':Eighty-.1'),89);blk(t,q+':Liverpool-.1','LIVERPOOL',800,890,230)});sc(q+':Liverpool-.1')}
 {const k=tiles(20,2,99,0);cue('label','s20.2:Liverpool-.05');L(20,2,['And','Liverpool','Because/2'],t=>{if(t<at('s20.2:And-.15'))return k(t);S(t,'s20.2:seven-.1','£703 MILLION',960,880,210,{end:'s20.2:Liverpool-.15'});if(t>at('s20.2:Liverpool-.15')&&t<at('s20.2:Because/2-.15'))label(t,'s20.2:Liverpool-.05',20,560);S(t,'s20.2:sings-.1','IT SINGS',960,900,200)},{an:AN[20],ai:2});sc('s20.2:seven-.1','s20.2:sings-.1')}
 L(20,3,['That/2'],t=>S(t,'s20.3:one-.1','1 OF 7',960,880,260));sc('s20.3:one-.1');
-L(20,4,[],jk(20,4,['Hmm hmm hmm']));
+L(20,4,['one'],jk(20,4,['Hmm hmm hmm']));
 /* 1 */
 club(21,0,'Ninety','Manchester',{w:['The']});
 {const k=tiles(21,1,99);L(21,1,['The','And','That'],t=>{if(t<at('s21.1:The-.15'))return k(t);wht(t,'s21.1:almost-.1','73,975 PEOPLE',960,880,190,{end:'s21.1:And-.15'});S(t,'s21.1:two-.1','236 MILLION',960,880,220,{end:'s21.1:That-.15'});blk(t,'s21.1:three-.1','3 x BRITAIN',960,880,210)});sc('s21.1:almost-.1','s21.1:two-.1','s21.1:three-.1')}
-L(21,2,['In/2','So'],t=>{S(t,'s21.2:eightythree-.1','83,260 PEOPLE',960,880,190,{end:'s21.2:In/2-.15'})});sc('s21.2:eightythree-.1');
+L(21,2,['was','In/2','So'],t=>{S(t,'s21.2:eightythree-.1','83,260 PEOPLE',960,880,190,{end:'s21.2:In/2-.15'})});sc('s21.2:eightythree-.1');
 L(21,3,[],jk(21,3,['Thank you,','neighbour']));
 /* without the telephone */
 CLUBAT.push([at('s22.0-.2'),0]);
@@ -102,6 +102,6 @@ CLUBAT.push([at('s22.0-.2'),0]);
 /* the whole museum in one line, from mouse to whale */
 {const O=[1,2,3,4,5,6,7,8,9,10,12,13,14,15,16,17,18,19,20,21],A0=at('s23.0-.1'),A1=at('s23.0:But-.15');let x=0;const PO=O.map((i,n)=>{const w=230+n*n*2.1,o=[x+w/2,w];x+=w+70;return o}),LEN=x;
  scene(A0,(t,u)=>{const g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a4d3e');g.addColorStop(1,DGR);X.fillStyle=g;X.fillRect(0,0,W,H);const k=cl((t-A0)/(A1-A0+.4)),s=mix(-500,LEN-W+120,k*k*(3-2*k)*.45+k*.55);O.forEach((i,n)=>{const[c,w]=PO[n],px=c-s;if(px<-w||px>W+w)return;const h=w*.62;X.save();X.translate(px,500);X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=30;X.shadowOffsetY=12;X.fillStyle=BRASS;X.fillRect(-w/2-12,-h/2-12,w+24,h+24);X.shadowColor='transparent';X.beginPath();X.rect(-w/2,-h/2,w,h);X.clip();X.translate(-w/2,-h/2);photo(AN[i],[.5,.5,1],{w,h});X.restore();X.textAlign='center';let z=mix(46,96,n/19);while(TW(C[i][0],'B8',z)>w+50)z-=2;X.fillStyle=IV;X.fillText(C[i][0],px,500+h/2+z+26)});X.globalAlpha=.6;X.drawImage(VG,0,0,W,H);X.globalAlpha=1},'row');cue('whoosh',A0+.2)}
-L(23,0,[],t=>S(t,'s23.0:love-.1','LOVE: NOT ON THE SCALE',960,880,160),{from:'s23.0:But-.15'});sc('s23.0:love-.1');
+L(23,0,['how'],t=>S(t,'s23.0:love-.1','LOVE: NOT ON THE SCALE',960,880,160),{from:'s23.0:But-.15'});sc('s23.0:love-.1');
 L(23,1,['Write','and/2','Send','and/3'],t=>{S(t,'s23.1:Write-.1','YOUR CLUB = WHICH ANIMAL ?',960,880,145,{end:'s23.1:Send-.15'});wht(t,'s23.1:Send-.1','SEND IT TO A HEDGEHOG',960,880,160,{end:'s23.1:subscribe-.15'});S(t,'s23.1:subscribe-.1','SUBSCRIBE',960,880,230)});sc('s23.1:Write-.1','s23.1:Send-.1','s23.1:subscribe-.1');
 L(23,2,[],t=>S(t,'s23.2:It-.1','CLUBOPEDIA',960,900,220));sc('s23.2:It-.1');
