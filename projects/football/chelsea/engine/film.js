@@ -3,10 +3,10 @@ const mid=[.5,.5,1],BLU='#2f7bff',OP='#f3efe6',RD='#d8203a',GRN='#24a35f';
 const money=(t,r0,r1,a,b,y=880,f=n=>'£'+n.toFixed(1)+' MILLION')=>{const u=io((t-at(r0))/(at(r1)-at(r0)));card(480,y-88,960,150,'#fffdf4');txt(f(mix(a,b,u)),960,y+26,112,INK)};
 const pile=(t,r,n,x,y,w,s,c,d=.07)=>{for(let i=0;i<n;i++)note(x+(rnd(i+n)-.5)*w*.18,y-i*w*.045,w,s,{c,rot:(rnd(i*7+n)-.5)*14,k:(t-at(r)-i*d)/.25})};
 /* 1 opening */
-q(1,0,[[0,'stb4',[.45,.5,1.1],[['two','THIS CLUB OWNED 2 HOTELS']],{g:t=>{hut(470,610,150,RD,(t-at('s1.0:two'))/.35);hut(700,650,150,RD,(t-at('s1.0:two')-.2)/.35)}}]]);
+q(1,0,[[0,'stb4',[.45,.5,1.1],[['football','LOOK BESIDE THE STADIUM','w'],['two','THIS CLUB OWNED 2 HOTELS']],{g:t=>{hut(470,610,150,RD,(t-at('s1.0:two'))/.35);hut(700,650,150,RD,(t-at('s1.0:two')-.2)/.35)}}]]);
 q(1,1,[[0,'c_hot1',mid,[['2023','2023: SOLD !','r']]],['For','c_board',mid,[],{bg:1,g:t=>{pile(t,'s1.1:For-.2',14,960,620,620,'£5M','#a8dfb4');money(t,'s1.1:For','s1.1:million',0,76.5,900)}}]]);
 q(1,2,[[0,'c_cuff',[.5,.25,1],[['buyer','THE BUYER ?','w']]],['Another','c_off',[.5,.4,1],[['same','THE SAME|OWNERS !','n']]]]);
-q(1,3,[[0,'c_bike2',mid,[['bicycle','1 BICYCLE. SOLD','w']]],['brother','c_bro2',mid,[['You','THE MONEY: YOURS','s']]],['And','c_ride',mid,[['ride','THE BICYCLE: ALSO YOURS ?']]]]);
+q(1,3,[[0,'c_bike2',mid,[['selling','1 BICYCLE. SOLD','w']]],['brother','c_bro2',mid,[['You','THE MONEY: YOURS','s']]],['And','c_ride',mid,[['ride','THE BICYCLE: ALSO YOURS ?']]]]);
 q(1,4,[[0,'wom5',mid,[['women','THE WOMEN\'S TEAM','n']]],['For','wom4',mid,[['200','ALMOST £200 MILLION','s']]],['Guess','c_lob',mid,[['Guess','THE SAME BUYER','r']]]]);
 q(1,5,[[0,'stb2',mid,[['Chelsea','CHELSEA','n']]],['And','c_board',mid,[['money','THE MONEY GAME']]]]);
 q(1,6,[[0,'c_dice',mid,[['how','HOW DOES IT WORK ?','w']]],['Is','c_hot3',mid,[['clever','IS IT CLEVER ?']]],['And','pal5',[.5,.3,1.1],[['team','IS THE TEAM|BETTER ?','n']],{nm:'COLE PALMER'}]]);
@@ -26,19 +26,19 @@ q(3,1,[[0,'sup1',mid,[['1982','1982','w'],['second','SECOND DIVISION'],['debts',
 q(3,2,[[0,'c_board',mid,[],{bg:1,g:t=>{const u=back((t-at('s3.2:one')+.15)/.35);if(u>0){X.save();X.translate(960,500);X.scale(u,u);X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=50;X.fillStyle='#c9a13b';X.beginPath();X.arc(0,0,330,0,7);X.fill();X.shadowColor='transparent';X.fillStyle='#f0d27a';X.beginPath();X.arc(0,0,295,0,7);X.fill();txt('£1',0,125,350,'#7b5a12');X.restore()}}}]]);
 q(3,3,[[0,'c_hot4',mid,[['hotel','A HOTEL IN CHELSEA','w']],{full:1}],['that','c_wat2',mid,[['water','£1 ? NOT EVEN THIS','r']]]]);
 q(3,4,[[0,'c_clk',mid,[['21','21 YEARS LATER','w'],['80','DEBTS: £80 MILLION','r']],{full:1}],['And','c_tab2',mid,[['one','ONE MATCH','y']]]]);
-q(3,5,[[0,'c_board',mid,[],{bg:1,g:t=>{sign(t,'s3.5+.1','11 MAY 2003',960,190,110,{k:'w'});sign(t,'s3.5:Chelsea-.1','CHELSEA',420,560,150,{k:'n',rot:-3});sign(t,'s3.5:against-.1','v',880,560,110);sign(t,'s3.5:Liverpool-.1','LIVERPOOL',1475,560,122,{k:'r',rot:3})}}],['The/2','c_chs3',mid,[['Champions','THE CHAMPIONS LEAGUE !']]]]);
+q(3,5,[[0,'c_board',mid,[],{bg:1,g:t=>{sign(t,'s3.5+.1','11 MAY 2003',960,520,230,{k:'w',end:'s3.5:Chelsea-.12'});sign(t,'s3.5:Chelsea-.12','11 MAY 2003',960,190,110,{k:'w'});sign(t,'s3.5:Chelsea-.1','CHELSEA',420,560,150,{k:'n',rot:-3});sign(t,'s3.5:against-.1','v',880,560,110);sign(t,'s3.5:Liverpool-.1','LIVERPOOL',1475,560,122,{k:'r',rot:3})}}],['The/2','c_chs3',mid,[['Champions','THE CHAMPIONS LEAGUE !']]]]);
 q(3,6,[[0,'gro2',[.5,.35,1.2],[['Jesper','JESPER GRØNKJÆR']],{full:1}],['Two','gro1',[.6,.4,1.05],[['Two','2 - 1 !','s']]]]);
 q(3,7,[[0,'abr3',[.5,.3,1.05],[['Roman','ROMAN|ABRAMOVICH'],['bought','BUYS IT','n']]],['And','abr1',mid,[['rich','THE RICH YEARS','s']]]]);
 /* 4 time */
 q(4,0,[[0,'c_din',mid,[['next','TRICK 2','w'],['time','TIME','y']],{full:1}]]);
-q(4,1,[[0,'enz3',[.5,.3,1.05],[['buy','BUY A|PLAYER','w']],{nm:'ENZO FERNÁNDEZ'}],['You/2','c_board',mid,[],{bg:1,g:t=>{const n=5,k=io((t-at('s4.1:divide')+.1)/.6);for(let i=0;i<n;i++){const x=mix(960+(i-2)*4,960+(i-2)*340,k);note(x,470,300,k>.9?'YEAR '+(i+1):'£',{rot:mix(0,(rnd(i)-.5)*6,k)})}sign(t,'s4.1:years-.1','THE PRICE : THE YEARS',960,800,130)}}]]);
+q(4,1,[[0,'enz3',[.5,.3,1.05],[['buy','BUY A|PLAYER','w']],{nm:'ENZO FERNÁNDEZ'}],['You/2','c_board',mid,[],{bg:1,g:t=>{const n=5,k=io((t-at('s4.1:divide')+.1)/.6);for(let i=0;i<n;i++){const x=mix(960+(i-2)*4,960+(i-2)*340,k);note(x,470,mix(760,300,k),k>.9?'YEAR '+(i+1):'£',{rot:mix((i-2)*2,(rnd(i)-.5)*6,k)})}sign(t,'s4.1:years-.1','THE PRICE : THE YEARS',960,800,130)}}]]);
 q(4,2,[[0,'mus1',mid,[['five','WHY 5 YEARS ?','w'],['eight','WHY NOT 8 AND A HALF ?','n']]]]);
 q(4,3,[[0,'enz5',[.5,.4,1.05],[['107','£107|MILLION','y']],{nm:'ENZO FERNÁNDEZ'}],['In','c_board',mid,[],{bg:1,dim:.5,g:t=>hbars(t,'WHAT IT COSTS EVERY YEAR',[['s4.3:In-.1','IN 5 YEARS',21.4,'£21M',RD],['s4.3:eight-.1','IN 8 AND A HALF YEARS',12.6,'< £13M',GRN]],26)}]]);
 q(4,4,[[0,'drs1',mid,[['changed','THE RULE CHANGED','r'],['five','5 YEARS AT MOST','w']]]]);
 q(4,5,[[0,'pal4',[.4,.4,1.05],[['long','LONG|CONTRACTS','w']]],['Cole','pal1',[.5,.18,1.25],[['Cole','COLE|PALMER','n'],]],['Until','pal3',[.5,.2,1.1],[['2034','UNTIL|2034 !','y']],{side:0,nm:'COLE PALMER'}]]);
 q(4,6,[[0,'c_cal',mid,[['2034','2034 !','r']]],['I','c_din2',[.5,.6,1.05],[['dinner','AND|TONIGHT ?','w']]]]);
 /* 5 buy, sell, swap */
-q(5,0,[[0,'c_board',mid,[],{bg:1,g:t=>{[['Buy','BUY','s'],['Sell','SELL','r'],['Swap','SWAP','y'],['again','AND AGAIN !','n']].forEach(([w,s,k],i)=>sign(t,'s5.0:'+w+'-.1',s,i<3?380+i*580:960,i<3?400:760,i<3?150:180,{k,rot:[-5,3,-3,2][i]}))}}]]);
+q(5,0,[[0,'c_board',mid,[],{bg:1,g:t=>{sign(t,'s5.0+.1','TRICK 3',960,540,230,{k:'w',end:'s5.0:Buy-.12'});[['Buy','BUY','s'],['Sell','SELL','r'],['Swap','SWAP','y'],['again','AND AGAIN !','n']].forEach(([w,s,k],i)=>sign(t,'s5.0:'+w+'-.1',s,i<3?380+i*580:960,i<3?400:760,i<3?150:180,{k,rot:[-5,3,-3,2][i]}))}}]]);
 q(5,1,[[0,'cwt1',mid,[['forty','MORE THAN 40 PLAYERS','n']]],['More/2','cai1',[.5,.25,1.05],[['one','£1.5 BILLION|AND MORE','s']],{nm:'MOISÉS CAICEDO'}]]);
 q(5,2,[[0,'rog4',[.5,.25,1.1],[['Morgan','MORGAN|ROGERS','n']]],['117','rog1',[.5,.25,1.1],[['117','£117|MILLION','y'],['most','THEIR|RECORD','r']],{side:0,nm:'MORGAN ROGERS'}]]);
 q(5,3,[[0,'enz2',[.5,.25,1.1],[['Enzo','ENZO|FERNÁNDEZ','w'],['Manchester','TO MAN|CITY']]],['For','enz4',[.5,.25,1.1],[['125','£125|MILLION','s']],{side:0,nm:'ENZO FERNÁNDEZ'}]]);
@@ -62,7 +62,7 @@ q(7,1,[[0,'c_board',mid,[],{bg:1,g:t=>{pitch();const w=Math.sin(t*3)*230;DF.forE
 const ringd=t=>{X.save();X.strokeStyle=GOLD;X.lineWidth=9;DF.forEach(([x,y])=>{X.beginPath();X.arc(x,y,62+Math.sin(t*8)*5,0,7);X.stroke()});X.restore()};
 q(7,2,[[0,'c_board',mid,[],{bg:1,g:t=>{pitch();const v=io((t-at('s7.2:five')+.3)/.8);[[1000,300],[1000,540],[1000,780],[1180,430],[1180,650]].forEach(([x,y],i)=>man(x,y,BLU,''));[[1250,130,1560,130,''],[1300,400,1580,350,'ROGERS'],[1330,540,1610,540,''],[1300,690,1580,740,'PALMER'],[1250,950,1560,950,'']].forEach(([a,b,c,d,n],i)=>man(mix(a,c,v),mix(b,d,v),BLU,t>at('s7.2:Palmer')-.2?n:''));if(v>.95){X.save();X.strokeStyle='rgba(255,211,77,.8)';X.lineWidth=10;X.setLineDash([26,20]);X.beginPath();X.moveTo(1500,70);X.lineTo(1500,1010);X.stroke();X.restore()}man(1790,540,'#f2a93b','');sign(t,'s7.2:Two-.1','2',150,170,150);sign(t,'s7.2:five-.1','5 PLAYERS IN ONE LINE',470,930,84,{k:'w'})}}],['Joo','jpe1',[.45,.2,1.3],[['Joo','JOÃO PEDRO|WAITS','n']]]]);
 q(7,3,[[0,'cai2',[.5,.25,1.05],[['Three','NUMBER 3'],['win','WIN IT BACK.|QUICKLY !','r']],{nm:'MOISÉS CAICEDO'}],['Because','cwc1',mid,[['space','A LOT OF SPACE','w']]]]);
-q(7,4,[[0,'fvc3',mid,[['fun','SO MUCH FUN','y']]],['After','c_board',mid,[],{bg:1,g:t=>{txt('AFTER 17 MATCHES',960,120,80,'#fff');balls(t,'s7.4:33-.1','s7.4:goals',33,17,310,230,82,33);txt('SCORED',960,450,70,GOLD);if(t>at('s7.4:let')-.2)balls(t,'s7.4:let','s7.4:30+.3',30,17,310,590,82,33);if(t>at('s7.4:let'))txt('LET IN',960,810,70,'#ff8d96');sign(t,'s7.4:33-.1','33',1770,280,110,{k:'s'});sign(t,'s7.4:30-.1','30',1770,640,110,{k:'r'})}}]]);
+q(7,4,[[0,'fvc3',mid,[['fun','SO MUCH FUN','y']]],['After','c_board',mid,[],{bg:1,g:t=>{txt('AFTER 17 MATCHES',960,120,80,'#fff');balls(t,'s7.4:After+.3','s7.4:goals',33,17,310,230,82,33);txt('SCORED',960,450,70,GOLD);if(t>at('s7.4:let')-.2)balls(t,'s7.4:let','s7.4:30+.3',30,17,310,590,82,33);if(t>at('s7.4:let'))txt('LET IN',960,810,70,'#ff8d96');sign(t,'s7.4:33-.1','33',1770,280,110,{k:'s'});sign(t,'s7.4:30-.1','30',1770,640,110,{k:'r'})}}]]);
 q(7,5,[[0,'net2',[.5,.25,1.05],[['four','ALMOST|4 GOALS|A MATCH'],['half','MORE THAN|HALF:|CHELSEA !','n']],{nm:'PEDRO NETO'}]]);
 q(7,6,[[0,'rog5',[.5,.25,1.05],[['Three','CHELSEA 3|LIVERPOOL 0','s'],['Three/2','MAN CITY 3|CHELSEA 3','w']],{nm:'MORGAN ROGERS'}],['But','fvc1',mid,[['four','CHELSEA 1  LEEDS 4','r']]]]);
 q(7,7,[[0,'pal2',[.5,.2,1.2],[['eighth','PLACE 8','n']],{nm:'COLE PALMER'}],['Four','net1',[.5,.25,1.1],[['Four','4 POINTS|BEHIND','w']],{side:0,nm:'PEDRO NETO'}]]);
@@ -77,7 +77,7 @@ q(8,5,[[0,'qua1',[.5,.25,1.05],[['Jarell','JARELL|QUANSAH','n']]],['In','sco1',[
 q(9,0,[[0,'c_board',mid,[],{bg:1,g:t=>{sign(t,'s9.0:clever-.1','CLEVER ?',470,540,150,{k:'s',rot:-4});sign(t,'s9.0:too-.1','TOO CLEVER ?',1400,540,135,{k:'r',rot:4})}}]]);
 q(9,1,[[0,'ter1',[.5,.45,1.05],[['gap','A GAP IN|THE RULES','w'],['allowed','IT WAS|ALLOWED','s']]],['But','c_board',mid,[],{bg:1,g:t=>{hut(700,700,330,RD,(t-at('s9.1:hotel')+.1)/.35);hut(1220,700,330,RD,(t-at('s9.1:hotel')-.1)/.35);sign(t,'s9.1:once-.2','SOLD. ONLY ONCE',960,860,130)}}]]);
 q(9,2,[[0,'cai3',[.5,.25,1.05],[['team','A GOOD|TEAM','n'],['yourself','NOT FOR|SALE','r']],{nm:'MOISÉS CAICEDO'}]]);
-q(9,3,[[0,'c_board',mid,[],{bg:1,g:t=>{tags(t,[['s9.3:clever-.2','A: CLEVER','BUSINESS'],['s9.3:should-.2','B: SHOULD NEVER','BE ALLOWED']],400,'#fffdf4');sign(t,'s9.3:comments-.2','WRITE IT IN THE COMMENTS',960,800,110,{k:'n'})}}],['And','c_fam',mid,[['next','WHAT NEXT ?','y']]]]);
+q(9,3,[[0,'c_board',mid,[],{bg:1,g:t=>{sign(t,'s9.3+.05','WHAT DO YOU THINK ?',960,520,170,{k:'w',end:'s9.3:clever-.25'});tags(t,[['s9.3:clever-.2','A: CLEVER','BUSINESS'],['s9.3:should-.2','B: SHOULD NEVER','BE ALLOWED']],400,'#fffdf4');sign(t,'s9.3:comments-.2','WRITE IT IN THE COMMENTS',960,800,110,{k:'n'})}}],['And','c_fam',mid,[['next','WHAT NEXT ?','y']]]]);
 q(9,4,[[0,'mas1',[.5,.35,1.05],[['Subscribe','SUBSCRIBE','r'],['friend','SEND IT TO|A FRIEND']]]]);
 q(9,5,[[0,'qua2',[.5,.35,1.05],[['like','NOT FOR|YOU ?','w']],{nm:'JARELL QUANSAH'}],['I','c_bike',mid,[['sell','SOLD TO MY BROTHER !','s']],{full:1}]]);
 ['pot2','poc2','mar1','ros2'].forEach(k=>USED.add(k));
