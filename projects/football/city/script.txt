@@ -1,0 +1,77 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). H = one storyteller. [P1] = silence after the line. [J] = joke, gets a laugh.
+s1|H|curious|Manchester City have thirty-four points. They are second in the Premier League.
+s1|H|tense|Now take away sixty. That is minus twenty-six.[P0.4]
+s1|H|surprised|Last place. And not only last. They would need nine wins, just to be above zero.
+s1|H|serious|This is not a computer game. Money experts say a punishment like that is possible. And the next big answer comes in January.
+s1|H|curious|It all starts with this. A judgment of 958 pages. We opened it for you, and we looked for the pages that matter.||It all starts with this. A judgment of nine hundred and fifty-eight pages. We opened it for you, and we looked for the pages that matter.
+s1|H|excited|What the judges say City did. What City answer. What happens to Haaland. And why Manchester United fans should read the small print.
+s2|H|warm|Let us make it easy. You have a lemonade stand. Nobody buys anything.
+s2|H|tell|But you have a very rich uncle. Every night he puts his own money in the box. And in your book you write, a great day, many customers.
+s2|H|serious|In football, that matters. Because a club may only spend about as much as it earns. And a present from the owner does not count.
+s2|H|clear|Three independent experts were the judges. And they say, City did exactly that. For nine seasons, from 2009 to 2018.||Three independent experts were the judges. And they say, City did exactly that. For nine seasons, from two thousand and nine to twenty eighteen.
+s2|H|tell|City wrote down 950 million pounds from sponsors in Abu Dhabi. The judges say, only 119 million really came from the sponsors.||City wrote down nine hundred and fifty million pounds from sponsors in Abu Dhabi. The judges say, only a hundred and nineteen million really came from the sponsors.
+s2|H|surprised|The other 830 million came from the owner's own company. So for every eight pounds in the box, one was from a customer.||The other eight hundred and thirty million came from the owner's own company. So for every eight pounds in the box, one was from a customer.
+s2|H|dry|My lemonade stand was just like that. The one customer was my mum.[J]
+s2|H|story|How did the world find out? In 2017, somebody hacked the computers of the club. One year later, a German magazine printed the emails.||How did the world find out? In twenty seventeen, somebody hacked the computers of the club. One year later, a German magazine printed the emails.
+s2|H|tell|The Premier League looked for more than four years. Then came the hearing. Forty-two days. And then the judges needed almost two more years to write it all down.
+s2|H|dry|My homework was also late. But it was never 958 pages late.[J]||My homework was also late. But it was never nine hundred and fifty-eight pages late.[J]
+s3|H|curious|Now some pages from the book. Page 17. A record that nobody wants. The biggest loss in one season. Chelsea, 140 million pounds.||Now some pages from the book. Page seventeen. A record that nobody wants. The biggest loss in one season. Chelsea, a hundred and forty million pounds.
+s3|H|tell|City were afraid to break it. And the judges say, without the owner's hidden money, they would have broken it.
+s3|H|curious|Page 503. The shirt sponsor, the airline Etihad.||Page five hundred and three. The shirt sponsor, the airline Etihad.
+s3|H|tell|The contract says 65 million pounds. And then an email does the sum. Minus eight million, the part that comes from the airline.||The contract says sixty-five million pounds. And then an email does the sum. Minus eight million, the part that comes from the airline.
+s3|H|curious|Page 543. Roberto Mancini, the manager who won City the league in 2012.||Page five hundred and forty-three. Roberto Mancini, the manager who won City the league in twenty twelve.
+s3|H|story|There was also a second contract, with a club in Abu Dhabi. The work? At least four days a year. The pay? One point seven five million pounds a year.
+s3|H|surprised|More than his basic pay in Manchester. The judges say this was really City's bill, and the owner paid it.
+s3|H|dry|That is more than four hundred thousand pounds a day. I hope lunch was included.[J]
+s3|H|story|And page 488. May 2013. City lose the cup final against little Wigan. Three days later, Mancini is sacked.||And page four hundred and eighty-eight. May twenty thirteen. City lose the cup final against little Wigan. Three days later, Mancini is sacked.
+s3|H|tense|Now City must pay him off. And suddenly they are 9.9 million pounds short of the money rules. With one week left.||Now City must pay him off. And suddenly they are nearly ten million pounds short of the money rules. With one week left.
+s3|H|serious|So the sponsor contracts got bigger. In a matter of days. And the judges say, nobody even asked the sponsors.
+s3|H|surprised|Can we do that, somebody asks. And a board member writes back. Of course. We can do what we want.[P0.5]
+s3|H|dry|He told the judges that it was sarcasm. The judges did not laugh.[J]
+s4|H|firm|Now stop. Because this story has another side, and it is not finished.
+s4|H|clear|City say, we did nothing wrong. They say the extra money came from the government of Abu Dhabi, as help for the sponsors. Not from the owner.
+s4|H|tell|The judges did not believe that. City say the judgment is unsafe, and full of clear mistakes.
+s4|H|surprised|And City have won a fight like this before. In 2020, UEFA threw them out of the Champions League for two years. The highest sports court cancelled it.||And City have won a fight like this before. In twenty twenty, you-ay-fa threw them out of the Champions League for two years. The highest sports court cancelled it.
+s4|H|tense|So City appealed. In December, three new judges listened to everything. They have thirty days. That means, around the twentieth of January.
+s4|H|warm|And please remember one thing. The players of today have nothing to do with it. When those nine seasons ended, Erling Haaland was seventeen, and played in Norway.
+s5|H|curious|So what happens now? There are three doors.
+s5|H|dry|But first, subscribe to Clubopedia. It is free. There is no second contract.[J]
+s5|H|hopeful|Door one. City win the appeal. Then the big charges fall, and half of the internet has to say sorry.[J]
+s5|H|tell|Door two. City lose, and pay a fine. The rules allow it. But the football money expert Kieran Maguire says, a large number of points is almost certain.
+s5|H|tense|And that is door three. How many points? Here is the sum.
+s5|H|clear|Everton broke the spending rule. Minus six. Nottingham Forest broke it. Minus four. Both were about one bad period.
+s5|H|surprised|The BBC took the same formula, and put in the numbers of City. Minus seventy-seven. And counted in the softest way? Still minus forty-two.
+s5|H|tell|Maguire's own guess is fifty to sixty. And a university in England let a computer play the season, a hundred thousand times.
+s5|H|clear|Minus thirty, and City land in the middle of the table. Minus fifty, they very likely go down. Minus sixty? Down, in ninety-nine of a hundred.
+s5|H|serious|On paper, they could even be thrown out of the league. But not tomorrow. First the appeal. Then a new hearing, only about the punishment. And then, perhaps, the lawyers start again.
+s5|H|dry|At this moment, the best paid position at City is not striker. It is lawyer.[J]
+s6|H|curious|And who smiles, if City fall? The same computer has an answer.
+s6|H|tell|In September, Arsenal won the title in sixty-seven of a hundred seasons. With a heavy punishment for City, in eighty-three.
+s6|H|excited|Brighton's chance of the Champions League goes up from thirty-one percent, to forty-six. Little Brighton.
+s6|H|surprised|And now, Manchester United. Their danger of going down drops from forty-two percent, to twenty-seven.
+s6|H|dry|So City could save United. What are neighbours for?[J]
+s6|H|tell|Arsenal, Liverpool, United and Tottenham already sent letters in 2024. If City lose for good, they may ask for money.||Arsenal, Liverpool, United and Tottenham already sent letters in twenty twenty-four. If City lose for good, they may ask for money.
+s6|H|warm|And the old trophies? City won the league three times in those nine seasons. 2012, 2014, 2018. Nobody has decided anything about them. For now, Agüero's goal still counts.||And the old trophies? City won the league three times in those nine seasons. Twenty twelve, twenty fourteen, twenty eighteen. Nobody has decided anything about them. For now, Agwero's goal still counts.
+s7|H|curious|And in the middle of all this, one man has to win football matches. Enzo Maresca.
+s7|H|dry|He took the job after ten years of Pep Guardiola. That is like singing karaoke, right after the real singer.[J]
+s7|H|story|When newspapers asked him about the verdict, his people sent back one line from the old Greek thinker Socrates. The only thing I know, is that I know nothing.
+s7|H|dry|His lawyer was probably very happy.[J]
+s7|H|clear|So how do his City play? With the ball, almost like Guardiola. Three at the back, two in front of them, and five players in one line, from side to side.
+s7|H|excited|Without the ball, it is new. Guardiola's team protected a space. Maresca's team takes a man. Everybody gets one opponent, and follows him everywhere.
+s7|H|dry|Like a little brother.[J]
+s7|H|tense|It is brave. But if one player loses his man, the door is open. Barcelona found that door, and won two one.
+s7|H|surprised|Now look at this. Before the verdict had time to hurt, seven league matches, seven wins. After that, ten matches, three wins.
+s7|H|tell|In December they were in front in three matches in a row, and threw away six points. And about his goalkeeper, Donnarumma, Maresca said, we cannot continue to concede silly goals.
+s7|H|proud|What keeps them alive has a name. Erling Haaland. Sixteen goals in seventeen league matches. On Boxing Day he scored for the seventh match in a row.
+s8|H|curious|And that brings us to January. The transfer window is open, and nobody knows in which division City will play.
+s8|H|tell|In summer they bought Enzo Fernández for 125 million, and Elliot Anderson for 116 million. For January, Maresca says there is no plan for any player.||In summer they bought Enzo Fernandez for a hundred and twenty-five million, and Elliot Anderson for a hundred and sixteen million. For January, Maresca says there is no plan for any player.
+s8|H|tell|The newspapers say something else. They write about a right-back. Michael Kayode from Brentford is one name. But this is a rumour, not a fact.
+s8|H|excited|The biggest rumour goes the other way. Spanish newspapers say Haaland's people have talked to Barcelona, about next summer.
+s8|H|clear|His contract runs until 2034. And another newspaper in Barcelona says, we cannot pay that. So for now, he stays.||His contract runs until twenty thirty-four. And another newspaper in Barcelona says, we cannot pay that. So for now, he stays.
+s8|H|dry|But imagine Haaland in the second division. The goalkeepers would ask for a rumour of their own.[J]
+s9|H|serious|So here is what I believe. Two things are true at the same time.
+s9|H|serious|The first judges read everything, and they were very clear. And this team, with these players, can really play.
+s9|H|tense|The next answer comes around the twentieth of January. Then you will know which door it is.
+s9|H|curious|What is fair? Zero points? Forty-two? Sixty? Or out of the league? Write one number in the comments, and tell us what you want to see next.
+s9|H|warm|Subscribe to Clubopedia, and send this to a friend who supports City. Be kind.
+s9|H|dry|They still have 957 pages to read.[J]||They still have nine hundred and fifty-seven pages to read.[J]
