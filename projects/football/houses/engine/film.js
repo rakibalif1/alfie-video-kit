@@ -49,7 +49,7 @@ house(10,11,'STADIUM OF LIGHT','SUNDERLAND',49000,'Stadium');
 {const k=secret(10);L(10,1,['For'],t=>{k(t);blk(t,'s10.1:coal-.1','A COAL MINE',960,880,200)});sc('s10.1:coal-.1')}
 L(10,2,['And','The/2'],t=>S(t,'s10.2:never-.1','ALWAYS ON',960,880,200));sc('s10.2:never-.1');
 /* half time */
-CLUBAT.push([at('s11.0-.2'),0]);L(11,0,['Now','And/2'],t=>{const e='s11.0:And/2-.15';S(t,'s11.0:favourite-.1','YOUR FAVOURITE SO FAR ?',960,880,160,{end:'s11.0:Now-.15'});[['Liverpool','LIVERPOOL',480,650],['Tottenham','TOTTENHAM',1430,650],['Chelsea','CHELSEA',400,880],['Manchester','MANCHESTER UTD',1345,880]].forEach(([w,s,x,y])=>blk(t,'s11.0:'+w+'-.1',s,x,y,150,{end:e}));S(t,'s11.0:strange-.1','NOW IT GETS STRANGE',960,880,180)});sc(...['favourite','Liverpool','Tottenham','Chelsea','Manchester','strange'].map(w=>'s11.0:'+w+'-.1'));
+CLUBAT.push([at('s11.0-.2'),0]);L(11,0,['Now','And/2'],t=>{const e='s11.0:And/2-.15';S(t,'s11.0:favourite-.1','YOUR FAVOURITE SO FAR ?',960,880,160,{end:'s11.0:Now-.15'});[['Liverpool','LIVERPOOL',480,650],['Tottenham','TOTTENHAM',1430,650],['Chelsea','CHELSEA',400,880],['Manchester','MANCHESTER UTD',1345,880]].forEach(([w,s,x,y])=>blk(t,'s11.0:'+w+'-.1',s,x,y,150,{end:e}));S(t,'s11.0:strange-.1','NOW IT GETS STRANGE',960,880,180,{end:'s11.0:keys-.2'});S(t,'s11.0:subscribe-.1','SUBSCRIBE',960,880,220)});sc(...['favourite','Liverpool','Tottenham','Chelsea','Manchester','strange'].map(w=>'s11.0:'+w+'-.1'));
 /* 10 */
 house(12,10,'THE CITY GROUND','NOTTINGHAM',30400,'City');
 {const k=secret(12);L(12,1,['Behind','And'],t=>{k(t);S(t,'s12.1:sunshine-.1','KEEP THE SUNSHINE',960,880,180)});sc('s12.1:sunshine-.1')}

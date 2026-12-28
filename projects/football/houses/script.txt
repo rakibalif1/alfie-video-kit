@@ -33,7 +33,7 @@ s9|E|story|And long before football, this was an amusement park, with gardens, a
 s10|E|clear|House number eleven. The Stadium of Light, in Sunderland. And here, please look down.
 s10|E|serious|Under this house, there was a coal mine. For more than a hundred and fifty years, men went down into the dark, right here.
 s10|E|warm|That is why it has this name. And in front of the stadium stands a giant miner's lamp. The light inside is never switched off.[P0.9]
-s11|E|curious|Ten houses are gone. Do you have a favourite? Now we go to the expensive street. Liverpool, Tottenham, Chelsea, and Manchester United are still for sale. And from here, it gets really strange.[P0.9]
+s11|E|curious|Ten houses are gone. Do you have a favourite? Now we go to the expensive street. Liverpool, Tottenham, Chelsea, and Manchester United are still for sale. And from here, it gets really strange. If you want the keys to the last ten, subscribe. It is cheaper than a deposit.[P0.9]
 s12|E|clear|House number ten. Nottingham. The City Ground, on the river.
 s12|E|tell|Look at the roof. It goes down in the middle, like a broken hat. That is not a mistake. Behind it, there are normal houses. And the council said, these people must keep their sunshine.
 s12|E|warm|So a whole stand has a strange roof, because of a few gardens. I think that is the nicest secret on this list.[P0.9]

@@ -23,7 +23,7 @@ s3|H|curious|Page 543. Roberto Mancini, the manager who won City the league in 2
 s3|H|story|There was also a second contract, with a club in Abu Dhabi. The work? At least four days a year. The pay? One point seven five million pounds a year.
 s3|H|surprised|More than his basic pay in Manchester. The judges say this was really City's bill, and the owner paid it.
 s3|H|dry|That is more than four hundred thousand pounds a day. I hope lunch was included.[J]
-s3|H|story|And page 488. May 2013. City lose the cup final against little Wigan. Three days later, Mancini is sacked.||And page four hundred and eighty-eight. May twenty thirteen. City lose the cup final against little Wigan. Three days later, Mancini is sacked.
+s3|H|story|And page 488. May 2013. City lose the cup final against little Wigan. A few days later, the manager, Mancini, is sacked.||And page four hundred and eighty-eight. May twenty thirteen. City lose the cup final against little Wigan. A few days later, the manager, Mancini, is sacked.
 s3|H|tense|Now City must pay him off. And suddenly they are 9.9 million pounds short of the money rules. With one week left.||Now City must pay him off. And suddenly they are nearly ten million pounds short of the money rules. With one week left.
 s3|H|serious|So the sponsor contracts got bigger. In a matter of days. And the judges say, nobody even asked the sponsors.
 s3|H|surprised|Can we do that, somebody asks. And a board member writes back. Of course. We can do what we want.[P0.5]
@@ -36,7 +36,7 @@ s4|H|tense|So City appealed. In December, three new judges listened to everythin
 s4|H|warm|And please remember one thing. The players of today have nothing to do with it. When those nine seasons ended, Erling Haaland was seventeen, and played in Norway.
 s5|H|curious|So what happens now? There are three doors.
 s5|H|dry|But first, subscribe to Clubopedia. It is free. There is no second contract.[J]
-s5|H|hopeful|Door one. City win the appeal. Then the big charges fall, and half of the internet has to say sorry.[J]
+s5|H|hopeful|Door one. City win the appeal. Then the big charges are gone, and half of the internet has to say sorry.[J]
 s5|H|tell|Door two. City lose, and pay a fine. The rules allow it. But the football money expert Kieran Maguire says, a large number of points is almost certain.
 s5|H|tense|And that is door three. How many points? Here is the sum.
 s5|H|clear|Everton broke the spending rule. Minus six. Nottingham Forest broke it. Minus four. Both were about one bad period.
@@ -51,7 +51,7 @@ s6|H|excited|Brighton's chance of the Champions League goes up from thirty-one p
 s6|H|surprised|And now, Manchester United. Their danger of going down drops from forty-two percent, to twenty-seven.
 s6|H|dry|So City could save United. What are neighbours for?[J]
 s6|H|tell|Arsenal, Liverpool, United and Tottenham already sent letters in 2024. If City lose for good, they may ask for money.||Arsenal, Liverpool, United and Tottenham already sent letters in twenty twenty-four. If City lose for good, they may ask for money.
-s6|H|warm|And the old trophies? City won the league three times in those nine seasons. 2012, 2014, 2018. Nobody has decided anything about them. For now, Agüero's goal still counts.||And the old trophies? City won the league three times in those nine seasons. Twenty twelve, twenty fourteen, twenty eighteen. Nobody has decided anything about them. For now, Agwero's goal still counts.
+s6|H|warm|And the old trophies? City won the league three times in those nine seasons. 2012, 2014, 2018. Nobody has decided anything about them. For now, Sergio Agüero's goal still counts.||And the old trophies? City won the league three times in those nine seasons. Twenty twelve, twenty fourteen, twenty eighteen. Nobody has decided anything about them. For now, Sergio Aguero's goal still counts.
 s7|H|curious|And in the middle of all this, one man has to win football matches. Enzo Maresca.
 s7|H|dry|He took the job after ten years of Pep Guardiola. That is like singing karaoke, right after the real singer.[J]
 s7|H|story|When newspapers asked him about the verdict, his people sent back one line from the old Greek thinker Socrates. The only thing I know, is that I know nothing.
