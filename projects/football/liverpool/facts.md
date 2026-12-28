@@ -1,0 +1,15 @@
+# Liverpool film: facts (28 Dec 2026). Numbers after 17 league matches, Boxing Day 2026. RE-CHECK after Villa (30 Dec), Coventry (2 Jan), Sunderland (5 Jan)
+- Fees: Isak £125m (Wikipedia, BBC), Wirtz £100m guaranteed + up to 16 (Wikipedia), Barcola £106m guaranteed, up to 123 (Sky, ITV, Flashscore). Sum 331. League goals 2026/27: Isak 7, Wirtz 3, Barcola 1 = 11 (Wikipedia season page). 331/11 = 30.1.
+- Goals 24 v Hull 23, position 4th 30 points (own sum from fixturedownload results). City 34, Arsenal 38. Goals against: Brighton 11, Leeds 14, Arsenal 15, then Liverpool, Hull, Brentford, Spurs 17.
+- Hull: 17 first-team signings, about £159m (Wikipedia list), about £150m (Squawka, Bean Counter). 331/2 = 165.
+- Scouse, Scousers: Wikipedia "Scouse (food)". Not the only theory of course: the word came from lobscouse.
+- Keegan £33,000 from Scunthorpe 1971, 3 titles, European Cup 1977, to Hamburg £500,000. Dalglish £440,000 British record, 6 titles, 3 European Cups (Wikipedia). 125m/33k = 3,787.
+- 31 Jan 2011: Torres £50m, Suárez £22.8m (agreed with Ajax 28 Jan, signed 31 Jan), Carroll £35m; Carroll 44 league matches 6 goals; Suárez 31 in 33 in 2013/14.
+- Coutinho £105m rising to 142 (Jan 2018); Van Dijk £75m (Jan 2018); Alisson £66.8m (July 2018).
+- Iraola from Bournemouth 4 June 2026. Salah £36.9m, 2017 to 2026. Wirtz Player of the Month November; 10 open-play chances v United 22 Nov, 4-0.
+- Isak: 4.91 xG in last 7 league matches, 0 goals (premierleaguenewsnow, rousingthekop); scored twice at Brugge 25 Nov in Europe. Miss at Hull in minute 7. Newcastle league goals 10+21+23 = 54.
+- Ketchup: Ronaldo before World Cup 2010 (goal.com, sportskeeda); Van Nistelrooy used it too.
+- Ekitike 17 goals last season, back February at the earliest (BBC via premierleaguenewsnow). Gravenberch heel, no return date (This Is Anfield).
+- Camara, 22, Monaco: Sky Sports; £47m agreed with Chelsea on deadline day, Monaco pulled out. RUMOUR.
+- Van Dijk and Alisson out of contract June 2027 (Sky).
+- "level with City": Everton 1-1 and Hull 1-1 as wins = 34 points.
