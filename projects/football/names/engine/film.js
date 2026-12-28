@@ -9,8 +9,8 @@ shot('s0.2:One-.1',P.chelsea2,...V.chelsea2,t=>S(t,'s0.2:London-.1','LONDON FC ?
 shot('s0.2:One/2-.1',P.palaceA,...V.palaceA,t=>print(P.punch,960,520,560,{r:'s0.2:comedy-.4',t,rot:-4}));pc('s0.2:comedy-.4');
 shot('s0.2:still-.3',P.battle,...V.battle,t=>S(t,'s0.2:battle-.1','1403',960,850,230));sc('s0.2:battle-.1');
 shot('s0.3-.1',P.station,...V.station,t=>wall(t,'s0.3-.1','s0.3:twenty-.2',{hide:1,step:.05}),{dim:.35});cue('clank','s0.3+.2');cue('flap','s0.3:twenty-.2',34);
-{const c='s0.4:clue-.1',r='s0.4:letters+.1';for(const d of[0,.8,1.6])cue('lamp',at('s0.4:three-.1')+d);cue('flap',c,12);cue('flap',r,17);cue('bell',at(r)+.8);
-shot('s0.4-.1',P.guess,...V.guess,t=>{board(t,{n:'20',t0:'s0.4-.1',clue:'THE CLUE',ca:c,name:'THE CLUB',rev:r,ask:at('s0.4:three-.1')+3,lab:'OLD NAME OR MEANING',lab2:'TODAY',y:760});hand(t,'s0.4:count','keep count!',960,690,130)});}
+{const c='s0.4:old-.1',r='s0.4:letters+.1';cue('flap',c,12);cue('flap',r,17);cue('bell',at(r)+.8);
+shot('s0.4-.1',P.guess,...V.guess,t=>{board(t,{n:'20',t0:'s0.4-.1',clue:'THE OLD NAME',ca:c,name:'THE CLUB',rev:r,lab:'OLD NAME OR MEANING',lab2:'TODAY',y:760})});}
 /* 20 Leeds */
 club(1,20,P.monk,'LOIDIS','LEEDS UNITED','s1.0:this','WRITTEN IN 731',...V.monk);
 shot(after(1,20),P.mo_lee1,...V.mo_lee1,t=>who(t,'DANIEL JAMES'));
@@ -81,7 +81,7 @@ shot('s10.2:A-.1',P.rocca,...V.rocca,t=>hand(t,'s10.2:his-.1','my idea!',960,260
 shot('s10.3-.1',P.engine80,...V.engine80,t=>{wht(t,'s10.3:club-.1','THE CLUB SAYS',960,240,120);S(t,'s10.3:seventy-.5','1878',960,480,230)});sc('s10.3:club-.1','s10.3:seventy-.5');
 shot('s10.3:But-.1',P.oldgame,...V.oldgame,t=>{blk(t,'s10.3:first-.1','FIRST KNOWN MATCH',960,120,110);S(t,'s10.3:November-.1','NOVEMBER 1880',1530,970,104)});sc('s10.3:first-.1','s10.3:November-.1');
 shot('s10.3:One-.1',P.map81,...V.map81,t=>{print(P.plate80,960,440,1000,{r:'s10.3:One',t,rot:-3,asp:.6});wht(t,'s10.3:Saint-.2',"ST MARK'S: ONE WEEK EARLIER",960,910,120)},{dim:.35});pc('s10.3:One');sc('s10.3:Saint-.2');
-CLUBAT.push([at('s10.4-.1'),0]);shot('s10.4-.1',P.mo_new2,...V.mo_new2,t=>{wht(t,'s10.4+.2','ANTHONY ELANGA',960,1010,80);S(t,'s10.4:ten-.1','10 CLUBS',520,850,140);wht(t,'s10.4:points-.2','YOUR POINTS ?',1330,850,140)});sc('s10.4:ten-.1','s10.4:points-.2');
+CLUBAT.push([at('s10.4-.1'),0]);shot('s10.4-.1',P.mo_new2,...V.mo_new2,t=>{wht(t,'s10.4+.2','ANTHONY ELANGA',960,1010,80);S(t,'s10.4:strange-.2','NOW IT GETS STRANGE',960,850,150)});sc('s10.4:strange-.2');
 /* 10 Everton */
 club(11,10,P.boar,'WILD BOAR FARM','EVERTON','s11.0:Wild-.1','WHAT IT MEANS',...V.boar);
 shot(after(11,10,1.0),P.mo_eve1,...V.mo_eve1,t=>{wht(t,-9,'JORDAN PICKFORD',960,1010,80);no(t,'s11.1:not-.1','s11.1:Everton/2+.3','IN EVERTON',960,820,170)});sc('s11.1:not-.1');nc('s11.1:Everton/2+.3');
@@ -171,8 +171,9 @@ shot('s20.4:That-.1',P.tot3,...V.tot3);
 /* end */
 CLUBAT.push([at('s21.0-.1'),0]);cue('clank','s21.0+.2');cue('flap','s21.0+.1',60);
 shot('s21.0-.1',P.station2,...V.station2,t=>wall(t,'s21.0-.1','s21.0+.1'),{dim:.35});
-shot('s21.0:Fifteen-.1',P.mo_mun2,...V.mo_mun2,t=>{wht(t,'s21.0:Fifteen','KOBBIE MAINOO',960,1010,80);S(t,'s21.0:Fifteen-.1','15 OR MORE',960,850,160)});sc('s21.0:Fifteen-.1');
-shot('s21.0:Under-.1',P.sad,...V.sad,t=>wht(t,'s21.0:Under-.1','UNDER 5',960,900,170));sc('s21.0:Under-.1');
+
+shot('s21.0:if-.1',P.sad,...V.sad,t=>wht(t,'s21.0:boring-.1','A BORING NAME ?',960,900,170));sc('s21.0:boring-.1');
+shot('s21.0:You-.1',P.mo_mun2,...V.mo_mun2,t=>{wht(t,'s21.0:You+.1','KOBBIE MAINOO',960,1010,80);S(t,'s21.0:Manchester-.1','MANCHESTER CELTIC',960,850,170)});sc('s21.0:Manchester-.1');
 shot('s21.1-.1',P.mo_for2,...V.mo_for2,t=>{wall(t,'s20.3','s20.3:So');S(t,'s21.1:strangest-.2','WHICH IS THE STRANGEST ?',960,1018,70)},{dim:.35});sc('s21.1:strangest-.2');
 {const r='s21.1:subscribe-.1',q='s21.1:Club-.15';cue('clank',r);cue('flap',r,17);cue('flap',q,17);cue('bell',at(q)+.8);
 shot('s21.1:subscribe-.4',P.crowdD,...V.crowdD,t=>{board(t,{n:'1',t0:'s21.1:subscribe-.4',clue:'SUBSCRIBE',ca:r,name:'CLUBOPEDIA',rev:q,ask:99999,lab:'NEXT STOP',lab2:'SHARE IT WITH A FRIEND',y:360})});}

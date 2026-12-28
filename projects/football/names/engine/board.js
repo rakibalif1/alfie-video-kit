@@ -40,8 +40,6 @@ const NC=17;function board(t,o){const t0=at(o.t0),k=back(cl((t-t0)/.55),1.1),x0=
  X.save();X.translate(x0,-300);X.rotate(sw);X.translate(-x0,300);steel(x,y,w,h);
  X.save();X.fillStyle=RED;rr(x+38,y+26,150,62,9);X.fill();X.fillStyle='#fff';F('Al',46);X.textAlign='center';X.fillText(o.n,x+113,y+73);X.restore();
  const rv=at(o.rev),tq=at(o.ask??o.rev)-3;X.textAlign='left';F('B7',44);X.fillStyle='#cfcad4';X.fillText(t<rv?(o.lab||'FIRST NAME'):(o.lab2||'TODAY'),x+210,y+73);
- // three lamps count down
- if(t<rv)for(let i=0;i<3;i++){const a=rv-3+i,on=t>=a;X.beginPath();X.arc(x+w-60-(2-i)*52,y+57,17,0,7);X.fillStyle=on?YEL:'#35323a';X.fill();if(on){X.save();X.globalAlpha=.4*Math.exp(-(t-a)*3)+.18;X.shadowColor=YEL;X.shadowBlur=40;X.fill();X.restore()}}
  row(t,[[t0+.25,o.ph||'? ? ?','y'],[o.ca??t0+.3,o.clue,'k'],[rv,o.name,'r']],x+38,y+102,NC,cw,ch,{seed:o.seed||+o.n||1});X.restore()}
 /* enamel station sign: for places and words */
 function sign(t,r,s,x,y,z,{bg=RED,c='#fff',end,rot=0,f='B8',px=.55,from='up'}={}){const a=at(r),k=back(cl((t-a)/.32),1.5);if(t<a||end!=null&&t>at(end))return;const w=TW(s,f,z)+z*px*2,h=z*1.42;X.save();X.translate(x,y+(from=='up'?(1-k)*60:0));X.rotate(rot*Math.PI/180);X.globalAlpha=cl((t-a)/.12);X.scale(mix(.7,1,k),mix(.7,1,k));X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=30;X.shadowOffsetY=10;X.fillStyle=bg;rr(-w/2,-h/2,w,h,z*.16);X.fill();X.shadowColor='transparent';X.strokeStyle=c;X.lineWidth=Math.max(3,z*.045);rr(-w/2+z*.11,-h/2+z*.11,w-z*.22,h-z*.22,z*.1);X.stroke();
@@ -62,7 +60,7 @@ const CLUBAT=[];let LASTN=0;
 function shot(r,n,a=[.5,.5,1],b=[a[0],a[1],a[2]*1.07],f,o={}){use(n);const i=SC.length;scene(r,(t,u)=>{const t0=at(r),t1=SC[i+1]?SC[i+1][0]:TL.dur,p=SC[i-1];if(u<.18&&p&&!o.cut){p[1](t,t-p[0],1);X.globalAlpha=cl(u/.18)}go(n,a,b,t,t0,t1+.2,{dim:o.dim||0});X.globalAlpha=1;X.globalAlpha=.75;X.drawImage(VG,0,0,W,H);X.globalAlpha=1;if(f)f(t,u)},'photo')}
 /* ---------- helpers for this film ---------- */
 // club(scene number, place, picture, clue, name, word where the clue appears, label, crops)
-function club(i,n,pic,clue,name,cw,lab,a=[.5,.5,1],b,o={}){const s='s'+i,rv=at(s+'.1')-.12,t0=at(s+'.0')-.3;CLUBAT.push([t0-.02,0]);cue('clank',t0+.3);cue('flap',t0+.3,8);cue('flap',cw,clue.length+4);for(const d of[3,2,1])cue('lamp',rv-d);cue('flap',rv,17);cue('bell',rv+.75);
+function club(i,n,pic,clue,name,cw,lab,a=[.5,.5,1],b,o={}){const s='s'+i,rv=at(s+'.1')-.12,t0=at(s+'.0')-.3;CLUBAT.push([t0-.02,0]);cue('clank',t0+.3);cue('flap',t0+.3,8);cue('flap',cw,clue.length+4);cue('flap',rv,17);cue('bell',rv+.75);
  shot(t0,pic,a,b,t=>board(t,{n:String(n),t0,name,rev:rv,lab,lab2:o.lab2,clue,ca:cw,y:o.y}),o)}
 // today's player of the club, full screen, with name, between the answer on the board and the story
 const NOW={1:['mo_lee1','DANIEL JAMES'],2:['mo_ips1','LEIF DAVIS'],3:['mo_new1','DAN BURN'],4:['mo_mci1',"NICO O'REILLY"],5:['mo_ful1','ANTONEE ROBINSON'],6:['mo_liv1','VIRGIL VAN DIJK'],7:['mo_bre1','IGOR THIAGO'],8:['mo_sun1','GRANIT XHAKA'],9:['mo_bou1','JUSTIN KLUIVERT'],10:['mo_mun1','MATHEUS CUNHA'],11:['mo_eve1','JORDAN PICKFORD'],12:['mo_cov1','HAJI WRIGHT'],13:['mo_vil2','JOHN McGINN'],14:['mo_bri1','KAORU MITOMA'],15:['mo_hul1','OLI McBURNIE'],16:['mo_che2','PEDRO NETO'],17:['mo_for1','MORGAN GIBBS-WHITE'],18:['mo_ars1','BUKAYO SAKA'],19:['mo_pal1','DEAN HENDERSON'],20:['mo_tot1','MICKY VAN DE VEN']};

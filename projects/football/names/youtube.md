@@ -2,16 +2,16 @@
 Every Premier League Club Name Explained, Ranked by How Strange It Is
 
 Other titles for a later test:
-- Can You Guess the Premier League Club From Its Old Name? (2026/27)
+- Manchester Celtic? The Real Story Behind Every Premier League Club Name (2026/27)
 - What Every Premier League Club Name Really Means, Ranked
 
 # DESCRIPTION
-Manchester Celtic. Coventry Talbot. Fulham Park Rangers. Hull Tigers. All of these names were almost real. We ranked the names of all 20 Premier League clubs of 2026/27, from "that makes sense" to "wait, what?", and you can play along: the board shows an old name or what the name means, you have three seconds, then the letters turn. One point for every club.
+Manchester Celtic. Coventry Talbot. Fulham Park Rangers. Hull Tigers. All of these names were almost real. We ranked the names of all 20 Premier League clubs of 2026/27, from "that makes sense" to "wait, what?". First you see the old name, or what the name really means. Then the letters turn.
 
 CHAPTERS
 {{CHAPTERS}}
 
-How many did you get out of 20? Write your score in the comments, and tell us what you want to see next. Send this to a friend who thinks they know football, and subscribe to Clubopedia.
+Which name is the strangest? Tell us in the comments, and tell us what you want to see next. Send this to a friend who thinks they know football, and subscribe to Clubopedia.
 
 HOW WE MADE THE RANKING
 There is no official list of strange names, so this order is our opinion. A plain place name is at the bottom. The more surprises there are in a name, the higher it goes. The stories are facts: we looked for two sources for each one.
@@ -40,7 +40,7 @@ PICTURES
 #premierleague #footballhistory #clubopedia
 
 # TAGS
-premier league club names explained, every premier league club name, football club names meaning, guess the football club, premier league quiz, old football club names, original names of football clubs, why is it called tottenham hotspur, why is it called arsenal, crystal palace name, nottingham forest name, hull city tigers, manchester united newton heath, afc bournemouth meaning, premier league 2026/27, football history, clubopedia
+premier league club names explained, every premier league club name, football club names meaning, old football club names, original names of football clubs, why is it called tottenham hotspur, why is it called arsenal, crystal palace name, nottingham forest name, hull city tigers, manchester united newton heath, afc bournemouth meaning, premier league 2026/27, football history, clubopedia
 
 # PINNED COMMENT
-How many did you get out of 20? 👇 And be honest: which name is stranger, Tottenham Hotspur or Crystal Palace?
+Be honest: which name is stranger, Tottenham Hotspur or Crystal Palace?

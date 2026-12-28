@@ -43,3 +43,9 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - Every channel check: `python3 projects/football/tools/comments.py` lists the comments we have not answered. Write each reply and REMIND the owner, in every chat message until it is on YouTube, whatever we are talking about.
 - When comments correct a fact, look if the next film says the same thing and fix it before upload.
 - Waiting since Dec 27: @paulgillan6585, @goonerak2913, @brianshockledge3241 (second comment), all on the age film.
+
+## OWNER RULES (Dec 28 2026): WHAT WORKED AND WHAT DID NOT
+- LIKED: "All 22 Original Premier League Clubs" (school register): the lady teacher (bf_alice, 1.15x), one character who talks to the viewer, short jokes about everyday life that end on the funny word.
+- NOT LIKED: the first court film (14 minutes, old man's voice bm_lewis at 1.08x, every club told in the same five steps, grey pictures). Rule: ten minutes or less for a list of twenty, no fixed template per club, never bm_lewis again.
+- NO GUESSING GAMES in list films: no silent countdowns, no "count your points". Viewers come to be entertained. A question is fine only if the answer comes at once.
+- Posting: one film a day until about 30 December, then every second day, then three a week (from about 6 January 2027).
