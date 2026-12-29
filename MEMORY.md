@@ -655,3 +655,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 
 ## OWNER RULE (from Dec 28 2026, holds for EVERY channel): NEVER THE VOICE bm_lewis
 - The owner rejected the old man's voice bm_lewis (and its Chatterbox copy). Storytellers are ladies the owner likes: bf_alice first, also bf_emma and bf_isabella. The UK history film was recorded again for this reason (Dec 29).
+## CLUBOPEDIA: WHY SOME FILMS DO NOT GET VIEWS (research Dec 29 2026)
+- Winners from small channels in the last month: all twenty clubs ranked by a sharp money or shame metric (going bust 267k, most overpaid player 209k, how far the 22 originals fell 302k); Man United doom ("Can Man United Survive?" 748k). Short loaded thumbnail words, big club badges.
+- Our weak ones: long hopeful titles about one club. Age ranking (simple, all fans, argument in comments) 21k. Next new film to make: which Premier League club is closest to going broke, all twenty.
+- Owner wants clickbait. Allowed: true, sharp, question hooks. Never call a person a liar or accuse anyone (a question mark is no legal shield). Owner to decide on club badges in thumbnails.
