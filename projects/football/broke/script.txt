@@ -17,7 +17,7 @@ s3|F|dry|That is like saying your bedroom is tidy, while the house is on fire.[J
 s3|F|curious|Rumour. Sport also says Villa are watching Trent Alexander-Arnold in Madrid. A move before summer looks unlikely. But what a story.
 s4|F|clear|Number seventeen. Manchester City. One bell.
 s4|F|tell|A loss of ten million, on almost seven hundred million of income. It is their only losing year in five. Their biggest worry is not in these accounts. It is the judges' findings against them, which City deny and are appealing.
-s4|F|curious|Now a huge rumour. The Spanish paper AS says Erling Haaland has a clause that helps him choose when to leave. Real Madrid, Barcelona and Paris are all keen.||Now a huge rumour. The Spanish paper Ass says Erling Haaland has a clause that helps him choose when to leave. Real Madrid, Barcelona and Paris are all keen.
+s4|F|curious|Now a huge rumour. The Spanish paper AS says Erling Haaland has a clause that helps him choose when to leave. Real Madrid, Barcelona and Paris are all keen.||Now a huge rumour. A Spanish sports paper says Erling Haaland has a clause that helps him choose when to leave. Real Madrid, Barcelona and Paris are all keen.
 s5|F|clear|Number sixteen. Newcastle United. Two bells.
 s5|F|tell|A profit of thirty-five million last year. But four losing years in five, and three quarters of the money goes on wages.
 s6|F|clear|Number fifteen. Arsenal. Two bells.

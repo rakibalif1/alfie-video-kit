@@ -49,3 +49,8 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - NOT LIKED: the first court film (14 minutes, old man's voice bm_lewis at 1.08x, every club told in the same five steps, grey pictures). Rule: ten minutes or less for a list of twenty, no fixed template per club, never bm_lewis again.
 - NO GUESSING GAMES in list films: no silent countdowns, no "count your points". Viewers come to be entertained. A question is fine only if the answer comes at once.
 - Posting: one film a day until about 30 December, then every second day, then three a week (from about 6 January 2027).
+
+## OWNER RULES (Dec 29 2026)
+- Faster films: voice tempo about 1.2; something new on screen about every second (new photo every 1.5 to 2 s plus zooms, stamps, cut-ins); more fun pictures.
+- Put January transfer rumours in films, each with the outlet's name and date on screen, labelled RUMOUR (BBC gossip column is a good list).
+- Thumbnails: several real faces, a stadium or other photo behind (never a plain colour), club badge allowed, 1 to 3 huge words.
