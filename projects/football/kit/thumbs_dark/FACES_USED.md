@@ -16,11 +16,11 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 
 - Dec 29 evening, m5.mjs (big badges): Arsenal = Odegaard od1; mistakes = Pogba pg5; names = Rogers r34; money = giA, rg4, br27. These replace the m4 versions.
 
-## SCHEDULED (not public yet; confirm with the owner's screenshot, they mixed old and new thumbnails and titles on Dec 29)
-| planned | film | colour | font | main object | faces |
-|---|---|---|---|---|---|
-| 30 Dec | going broke | black, red glow | Archivo Black | three heads + three badges | Gibbs-White, Rogers, Bruno |
-| 31 Dec | expensive mistake | yellow | Archivo Black | crossed-out price + badge | Pogba |
-| 1 Jan | how big is your club | see size/thumb_bigsix.mjs | see there | one player per Big Six club | see there |
-| 2 Jan | Arsenal | red | Archivo Black | broken badge | Odegaard |
-| 4 Jan | club names | blue | Archivo Black | giant Chelsea badge | Rogers (repeat: also in going broke) |
+## SCHEDULED (from the owner's Studio screenshot of Dec 29, 20:56; not public yet)
+| day | film | thumbnail set now | my advice |
+|---|---|---|---|
+| 30 Dec | going broke | NOT in the list yet | m6.mjs brk_C: green, British coins, Anton, face left, Gibbs-White, three badges |
+| 31 Dec 12:00 | expensive mistake | old m4 dark, three heads | m5.mjs mis_B: yellow, crossed-out price, Pogba |
+| 1 Jan | how big is your club | NOT in the list yet | size/thumb_bigsix.mjs: blue, six players |
+| 2 Jan 10:00 | Arsenal | m5.mjs ars_B: red, broken badge, Odegaard | keep |
+| 4 Jan 12:00 | club names | old m4 dark, three heads (Bruno, Rogers, Pickford) | m5.mjs nam_B: blue, giant Chelsea badge, Rogers |
