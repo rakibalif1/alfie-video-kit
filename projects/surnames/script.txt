@@ -6,7 +6,7 @@ s0|excited|Your surname is a message from a stranger, seven hundred years ago. I
 s0|sly|And one name on this list means: I stand in old urine all day.
 s0|clear|So here are the 40 most common surnames, from official birth records. Every baby in England and Wales, for 30 years. Find yours.||So here are the forty most common surnames, from official birth records. Every baby in England and Wales, for thirty years. Find yours.
 s1|story|First, a problem. A medieval village. Six men. And all of them are called John.
-s1|story|So people say: John the baker. John on the hill. John, the son of Will.
+s1|story|So people say: John the baker. John on the hill. And John, who is the son of Will.
 s1|clear|Then comes the tax man, with a list. He writes the nickname down. The children keep it. And that is a surname.
 s2|firm|Number 40. Baker. No mystery. He baked. But the old word for a woman who baked? Baxter.||Number forty. Baker. No mystery. He baked. But the old word for a woman who baked? Baxter.
 s2|clear|39. Clark. That is a clerk. He could read and write, when almost nobody could.||Thirty-nine. Clark. That is a clerk. He could read and write, when almost nobody could.
@@ -54,7 +54,7 @@ s6|curious|Then they came to Britain. The form said: surname. They wrote one dow
 s7|firm|Number 5. Taylor. The cutter. From a French word, because in 1066 the Normans came from France, and brought their words with them.||Number five. Taylor. The cutter. From a French word, because in ten sixty-six the Normans came from France, and brought their words with them.
 s7|firm|Number 4. Khan. This one is a title. A khan was a ruler, on the grasslands of Asia. Like Genghis Khan.||Number four. Khan. This one is a title. A khan was a ruler, on the grasslands of Asia. Like Genghis Khan.
 s7|sly|So on this list, King was a costume. And Khan was the real king.
-s7|story|Number 3. Williams. William the Conqueror won England in 1066. And suddenly, everybody called their son William.||Number three. Williams. William the Conqueror won England in ten sixty-six. And suddenly, everybody called their son William.
+s7|story|Number 3. Williams. William the Conqueror won England in 1066. And suddenly, everybody named their son William.||Number three. Williams. William the Conqueror won England in ten sixty-six. And suddenly, everybody named their son William.
 s7|clear|It is like naming your baby after the man who took your house. [JOKE]
 s8|curious|Number 2. Jones. Say it slowly. Jones. Johns. John's child.||Number two. Jones. Say it slowly. Jones. Johns. John's child.
 s8|surprised|The old Welsh alphabet did not even have a letter J. And Wales is full of Joneses.||The old Welsh alphabet did not even have a letter Jay. And Wales is full of Joneses.
