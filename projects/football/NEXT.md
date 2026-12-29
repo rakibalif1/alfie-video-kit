@@ -49,3 +49,9 @@ January (rumour): Nusa of Leipzig, Vinicius (see research/jan2027_plans.md).
 
 ## Channel check Dec 28 2026, 19:25 UTC
 Age 16,370 (about 2,800 in six hours, still speeding up), lowest 428, stadiums 249, Christmas 198, Man United 169, original 22: 30 after 7 hours. Next film started: Lazio (projects/football/research/lazio_facts.md). Claim: "The best team in Italy plays in front of empty seats": first and unbeaten while their own fans boycott home matches.
+
+## NEXT FILM, chosen from the Studio numbers (Dec 29 2026, late)
+1. "Every Championship Club Ranked by Age (2026/27)": the format of our 25,000-view film with 24 other clubs. Evidence: "All 24 EFL Championship Stadiums 2026/27 Ranked by Capacity" 370k, "Every Championship Club Ranked by Debt" and "Top 10 EFL Championship Stadiums" already send us viewers, 78% of viewers are 55 or older. End screen: the Premier League age film, and the other way round.
+2. "All 24 Clubs That Were Champions of England: Where Are They Now?" (Preston to Leicester). Evidence: "22 Original clubs, how far they fell" 302k, "Every English Football Club Explained" 171k. Risk: "longest wait for a trophy" got only 517, so lead with the fall, not the waiting.
+3. "What Is Left of England's Old Football Grounds" (161k and 117k for others in the last year), but our own stadium film was weak (336): only with a sharper hook.
+Still missing before the script: audience retention graph of the age film (where do they leave?).

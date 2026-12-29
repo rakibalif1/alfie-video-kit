@@ -72,3 +72,20 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
   7. Nothing important in the bottom right corner (YouTube shows the length there).
   8. Forbidden: plain backgrounds without a photo, old photos for a film about today, chopped heads.
   9. Check at full size and at 320 px, next to the current winners, before sending. Give the owner the photo credits for the description.
+
+## OWNER RULES (Dec 29 2026, late): END SCREEN IN EVERY FILM, NO SMALL COPY
+- The small copy of the video is not needed any more. Send the full video only.
+- END SCREEN: only YouTube Studio can make the clickable boxes, a video file cannot. So the work is split:
+  - The film (from the next one on): the last 15 to 20 seconds are built for it. Calm picture, an empty place for one video box on the left and one round subscribe place on the right, no sign, face or caption under them, voice says "this one is about ..." and points to an EXISTING public film (never a promise of a future film).
+  - The upload guide names the exact film for the box (public, closest topic; the biggest film when in doubt) and says: last 15 seconds, video box + subscribe.
+- Also in every upload guide: playlist, chapters, subtitles, pinned comment with a question AND a link to one other film.
+- Cards (small i in the corner) are for phone and computer; most of our viewers watch on TV, so the voice must do that work.
+
+## WHO WATCHES (Studio, 1 to 28 December 2026; nearly all of it is one film, "Ranked by Age", so check again in January)
+- Age: 65+ 47.6%, 55-64 30.8%, 45-54 12.3%, 35-44 5.9%, 25-34 2.3%, 13-17 1.1%. Men 94.3%. UK 75.5%, Australia 4.4%, USA 3.2%.
+- Watch time: TV 62.3%, mobile 14.7%, tablet 13.2%, computer 9.6%. English subtitles on in 28.1% of views.
+- Found through: home page (browse) 93.6%, suggested 4.8%, search 0.7%, end screens 19 views. New viewers 99.8%. 7.5k viewers, +21 subscribers.
+- Searches that led here: aston villa, leeds united, safc, arsenal, chelsea, everton, sunderland: old clubs, not only the big six.
+- Suggested beside: predictions, "Which Premier League Club Has Been Relegated...", "Every Championship Club Ranked by Debt", "Top 10 EFL Championship Stadiums RANKED".
+- Impressions / views of new viewers (rough, not YouTube's click rate): age 131.8k / 20.9k; lowest 6.8k / 461; stadiums 6.5k / 318; Man United 1.7k / 255; Christmas 1.6k / 204.
+- MEANING: write for a man of 60 on his sofa. Letters big enough for a TV across the room, names of old players and grounds he remembers, clear voice, real old photos are welcome next to today's faces. Test calmer cuts (2 to 3 seconds) in history films.
