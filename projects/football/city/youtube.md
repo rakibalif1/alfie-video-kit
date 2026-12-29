@@ -27,6 +27,8 @@ Found a mistake? Tell us in the comments and we will correct it.
 
 Clubopedia is independent and is not connected to any club, league or football association. The voice is made with a computer.
 
+Thumbnail photos: Gianluigi Donnarumma by MichaelEmilio (CC BY 4.0, edited).
+
 PICTURES
 {{CREDITS}}
 
