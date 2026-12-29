@@ -15,3 +15,12 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 - Club names: Bruno Croatia v Portugal 136, Rogers England v Ghana 034, Pickford England v Ghana 049
 
 - Dec 29 evening, m5.mjs (big badges): Arsenal = Odegaard od1; mistakes = Pogba pg5; names = Rogers r34; money = giA, rg4, br27. These replace the m4 versions.
+
+## SCHEDULED (not public yet; confirm with the owner's screenshot, they mixed old and new thumbnails and titles on Dec 29)
+| planned | film | colour | font | main object | faces |
+|---|---|---|---|---|---|
+| 30 Dec | going broke | black, red glow | Archivo Black | three heads + three badges | Gibbs-White, Rogers, Bruno |
+| 31 Dec | expensive mistake | yellow | Archivo Black | crossed-out price + badge | Pogba |
+| 1 Jan | how big is your club | see size/thumb_bigsix.mjs | see there | one player per Big Six club | see there |
+| 2 Jan | Arsenal | red | Archivo Black | broken badge | Odegaard |
+| 4 Jan | club names | blue | Archivo Black | giant Chelsea badge | Rogers (repeat: also in going broke) |
