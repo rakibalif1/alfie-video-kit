@@ -58,7 +58,7 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
   1. Maker: kit/thumbs_dark. g.py gets 1280 px photos, cut.py makes clean cut-outs, w.mjs and m2.mjs hold the layouts. Copy a layout, change names and words.
   2. Background: a dark real stadium. Behind the heads one soft glow in one colour (red for danger, blue for Chelsea or Lazio).
   3. Words: MORE THAN ONE WORD IS ALLOWED (owner). One huge white line of 1 to 3 short words at the top, behind the heads, as wide as the picture. If it needs more, one red tag with 2 to 4 words ("NEVER WENT DOWN", "1ST IN ITALY"). Never more than two text blocks. It must be readable at phone size.
-  4. Faces: one to three big faces, newest free photos (2026 first), named players who still play for that club, whole head visible, same light on all, shirts a little darker. Do not use the same face on two thumbnails that go up one after the other.
+  4. Faces: one to three big faces, newest free photos (2026 first), named players who still play for that club, whole head visible, same light on all, shirts a little darker. NEVER the same face on two thumbnails (owner): read kit/thumbs_dark/FACES_USED.md first and add the new faces to it.
   5. Club badges are allowed on thumbnails (owner accepts the risk), small, at the bottom.
   6. The words must be true and answered in the film. Text is about the club or the money, never a stamp on a person.
   7. Nothing important in the bottom right corner (YouTube shows the length there).
