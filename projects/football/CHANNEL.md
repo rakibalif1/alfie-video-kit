@@ -110,3 +110,8 @@ RULES from this, for every ranking film:
 3. Every club starts with a big number and its name, and has its own chapter.
 4. After number one is told: at most 25 seconds. No bonus facts there; put the best extra fact in the middle.
 5. Never sound like a goodbye before the end screen. End screen = the full 20 seconds YouTube allows. The question, "share" and "subscribe" are said over the end screen; one subscribe line stays in the middle.
+
+## RE-CUT A FINISHED FILM (Dec 29 2026)
+- `~/.alfie/cbvenv/bin/python tools/recut.py PLAN.json` (plans: FILM/recut.json) changes the order of the lines of a finished film in minutes: rules after the first club, winner teased early, no long goodbye, a real end screen with a frame for the next film. Then `tools/repack.py` makes the five upload files and a guide with the exact end-screen time.
+- Record the end sentence ("You can watch that film now. It is right here, on your screen.") with the film's own voice.
+- Never name a league position that can change before the upload day: say "end the year second".

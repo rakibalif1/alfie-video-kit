@@ -1,0 +1,88 @@
+{
+ "dir": "/home/user/broke",
+ "title": "Which Premier League Club Is Closest to Going Broke? All 20 Ranked",
+ "order": [
+  [
+   0,
+   1
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   10,
+   38
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   39,
+   68
+  ],
+  [
+   70,
+   70
+  ],
+  [
+   69,
+   69
+  ],
+  [
+   71,
+   71
+  ]
+ ],
+ "end": 72,
+ "ptr": "/home/user/ptr/broke/take1.wav",
+ "ptr_text": "Want to know which club is the oldest of them all? You can watch that film now. It is right here, on your screen.",
+ "next": "/home/user/alfie-video-kit/projects/football/kit/next_age.jpg",
+ "signs": [
+  [
+   "-",
+   "HOW MANY BELLS HAS YOUR CLUB?"
+  ],
+  [
+   "comments",
+   "TELL ME IN THE COMMENTS"
+  ],
+  [
+   "send",
+   "SEND IT TO A FRIEND"
+  ],
+  [
+   "subscribe",
+   "SUBSCRIBE: CLUBOPEDIA"
+  ]
+ ],
+ "colour": "14,120,60",
+ "chapters": {
+  "0": "Going broke?",
+  "6": "20: Liverpool",
+  "12": "18: Aston Villa",
+  "16": "17: Manchester City",
+  "19": "16: Newcastle United",
+  "21": "15: Arsenal",
+  "25": "14: Manchester United",
+  "29": "13: Ipswich Town",
+  "33": "12: Crystal Palace",
+  "35": "11: Everton",
+  "39": "10 and 9: Sunderland, Brentford",
+  "44": "8: Tottenham Hotspur",
+  "48": "7: Fulham",
+  "50": "6: Brighton",
+  "54": "5: Leeds United",
+  "56": "4: Hull City",
+  "59": "3: Chelsea",
+  "63": "2: Coventry City",
+  "66": "1: Nottingham Forest",
+  "2": "The five bells, and 19: Bournemouth",
+  "71": "All 20 clubs"
+ }
+}

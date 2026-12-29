@@ -1,6 +1,6 @@
 # scene|who|emotion|text on screen || spoken spelling (only when different). H = one storyteller. [P1] = silence after the line. [J] = joke, gets a laugh.
-s1|H|curious|Manchester City have thirty-four points. They are second in the Premier League.
-s1|H|tense|Now take away sixty. That is minus twenty-six.[P0.4]
+s1|H|curious|Manchester City end the year second in the Premier League. With thirty-five points.
+s1|H|tense|Now take away sixty. That is minus twenty-five.[P0.4]
 s1|H|surprised|Last place. And not only last. They would need nine wins, just to be above zero.
 s1|H|serious|This is not a computer game. Money experts say a punishment like that is possible. And the next big answer comes in January.
 s1|H|curious|It all starts with this. A judgment of 958 pages. We opened it for you, and we looked for the pages that matter.||It all starts with this. A judgment of nine hundred and fifty-eight pages. We opened it for you, and we looked for the pages that matter.
@@ -60,9 +60,9 @@ s7|H|clear|So how do his City play? With the ball, almost like Guardiola. Three 
 s7|H|excited|Without the ball, it is new. Guardiola's team protected a space. Maresca's team takes a man. Everybody gets one opponent, and follows him everywhere.
 s7|H|dry|Like a little brother.[J]
 s7|H|tense|It is brave. But if one player loses his man, the door is open. Barcelona found that door, and won two one.
-s7|H|surprised|Now look at this. Before the verdict had time to hurt, seven league matches, seven wins. After that, ten matches, three wins.
-s7|H|tell|In December they were in front in three matches in a row, and threw away six points. And about his goalkeeper, Donnarumma, Maresca said, we cannot continue to concede silly goals.
-s7|H|proud|What keeps them alive has a name. Erling Haaland. Sixteen goals in seventeen league matches. On Boxing Day he scored for the seventh match in a row.
+s7|H|surprised|Now look at this. Before the verdict had time to hurt, seven league matches, seven wins. After that, eleven matches, three wins.
+s7|H|tell|In December they were in front in three matches in a row, and threw away six points. We cannot continue to concede silly goals, said Maresca. Then he put his goalkeeper, Donnarumma, on the bench.
+s7|H|proud|What keeps them alive has a name. Erling Haaland. Sixteen goals in eighteen league matches. He scored in seven matches in a row. Then came Everton, and it was nil nil.
 s8|H|curious|And that brings us to January. The transfer window is open, and nobody knows in which division City will play.
 s8|H|tell|In summer they bought Enzo Fernández for 125 million, and Elliot Anderson for 116 million. For January, Maresca says there is no plan for any player.||In summer they bought Enzo Fernandez for a hundred and twenty-five million, and Elliot Anderson for a hundred and sixteen million. For January, Maresca says there is no plan for any player.
 s8|H|tell|The newspapers say something else. They write about a right-back. Michael Kayode from Brentford is one name. But this is a rumour, not a fact.

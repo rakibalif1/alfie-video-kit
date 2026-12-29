@@ -19,3 +19,5 @@ Main source: the full decision of the independent commission, 18 September 2026,
 - Fees: Enzo Fernandez 125 million, Elliot Anderson 116 million (Wikipedia season page).
 - January: Maresca says no plan for any position or player. Rumours only: right-backs Kayode (Brentford, TEAMtalk), Read (Feyenoord). Haaland to Barcelona: Marca says his side made contact about the summer; Sport says Barcelona cannot pay.
 - LEGAL CARE: say "the judges say", "the commission found"; always City's answer; never "cheats", never "relegated"; players of today had nothing to do with it.
+
+- UPDATE 29 December 2026: Everton 0-0 Manchester City (ESPN, Sky Sports live). City: 35 points after 18 matches, second (Arsenal 38, Brighton 34). 35 minus 60 = minus 25. Since the seven wins: 11 matches, 3 wins. Haaland started, no goal: 16 in 18. Maresca left Donnarumma out and played Rulli (ESPN, Foot Africa).

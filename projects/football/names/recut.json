@@ -1,0 +1,56 @@
+{
+ "dir": "/home/user/names",
+ "title": "Every Premier League Club Name Explained, Ranked by How Strange It Is",
+ "order": [
+  [
+   0,
+   3
+  ],
+  [
+   5,
+   86
+  ]
+ ],
+ "end": 88,
+ "ptr": "/home/user/ptr/names/take1.wav",
+ "ptr_text": "And which of these clubs is the oldest? You can watch that film now. It is right here, on your screen.",
+ "next": "/home/user/alfie-video-kit/projects/football/kit/next_age.jpg",
+ "signs": [
+  [
+   "-",
+   "DO YOU AGREE?"
+  ],
+  [
+   "tell",
+   "TELL US IN THE COMMENTS"
+  ],
+  [
+   "subscribe",
+   "SUBSCRIBE: CLUBOPEDIA"
+  ]
+ ],
+ "colour": "30,80,230",
+ "chapters": {
+  "0": "Manchester Celtic?",
+  "5": "Number 20: a monk's city",
+  "9": "Number 19: read it out loud",
+  "12": "Number 18: Stanley",
+  "16": "Number 17: St Mark's",
+  "20": "Number 16: St Andrew's",
+  "24": "Number 15: the muddy pool",
+  "27": "Number 14: river crossing",
+  "31": "Number 13: the teachers",
+  "34": "Number 12: Boscombe",
+  "38": "Number 11: Newton Heath",
+  "43": "Number 10: wild boar farm",
+  "47": "Number 9: the singers",
+  "51": "Number 8: east farm, house",
+  "55": "Number 7: Beorhthelm's farm",
+  "59": "Number 6: king's town",
+  "64": "Number 5: chalk landing",
+  "67": "Number 4: the shinty players",
+  "71": "Number 3: Dial Square",
+  "76": "Number 2: the glaziers",
+  "82": "Number 1: Henry Percy"
+ }
+}

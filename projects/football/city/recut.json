@@ -1,0 +1,47 @@
+{
+ "dir": "/home/user/city",
+ "title": "Man City Could Be LAST by February: The 958-Page Judgment",
+ "order": [
+  [
+   0,
+   72
+  ]
+ ],
+ "end": [
+  73,
+  74
+ ],
+ "ptr": "/home/user/ptr/city/take0.wav",
+ "ptr_text": "And which club is closest to going broke? You can watch that film now. It is right here, on your screen.",
+ "next": "/home/user/upload_two/MONEY_3_THUMBNAIL.jpg",
+ "signs": [
+  [
+   "fair",
+   "WHAT IS FAIR?"
+  ],
+  [
+   "number",
+   "WRITE ONE NUMBER"
+  ],
+  [
+   "Subscribe",
+   "SUBSCRIBE: CLUBOPEDIA"
+  ],
+  [
+   "send",
+   "SEND IT TO A FRIEND"
+  ]
+ ],
+ "colour": "28,44,91",
+ "chapters": {
+  "0": "35 points minus 60",
+  "6": "The lemonade stand: what the judges say",
+  "16": "Pages from the judgment",
+  "29": "What City answer",
+  "35": "Three doors: win, fine or points",
+  "46": "Who smiles if City fall?",
+  "53": "Enzo Maresca and how City play now",
+  "64": "January: Haaland, Barcelona and a right-back",
+  "70": "What I believe"
+ }
+}

@@ -1,8 +1,8 @@
 // Manchester City: what happens when. q(scene, line, [[first word, picture, focus, labels, options], ..])
 const mid=[.5,.5,1],DK={dim:.62},DRS={dim:.72,cut:1};
 /* 1 opening */
-q(1,0,[[0,'c_tr4',[.62,.3,1.05],[['second','SECOND PLACE']],{g:t=>board(t,34,34,'s1.0','s1.0+1',420,270)}]]);
-q(1,1,[[0,'x_empty',mid,[['away','NOW TAKE AWAY 60','n']],{g:t=>board(t,34,-26,'s1.1:sixty-.1','s1.1:twenty+.2',960,440,1.35)}]]);
+q(1,0,[[0,'c_tr4',[.62,.3,1.05],[['second','SECOND PLACE']],{g:t=>board(t,35,35,'s1.0','s1.0+1',420,270)}]]);
+q(1,1,[[0,'x_empty',mid,[['away','NOW TAKE AWAY 60','n']],{g:t=>board(t,35,-25,'s1.1:sixty-.1','s1.1:twenty+.2',960,440,1.35)}]]);
 q(1,2,[[0,'c_st1',mid,[],{dim:.55,g:t=>ladder(t,'s1.2','s1.2:only+.2')}],['They','c_fu2',[.5,.75,1.25],[['nine','9 WINS|JUST TO GET|ABOVE ZERO']]]]);
 q(1,3,[[0,'x_game',mid,[['not','NOT A GAME','n']]],['Money','x_calc1',mid,[['possible','POSSIBLE']]],['next','x_cal',[.5,.4,1],[['January','JANUARY']]]]);
 q(1,4,[[0,'x_bk1',mid,[]],['958','x_pages',mid,[['958','958 PAGES']]],['We','x_gl',mid,[['matter','THE PAGES THAT MATTER','n']]]]);
@@ -77,9 +77,9 @@ q(7,5,[[0,'c_ps4',mid,[['new','THIS IS NEW']]],['Guardiola','c_ps1',mid,[['space
 q(7,6,[[0,'x_bro',mid,[['little','WAIT FOR ME !']]]]);
 const hole=t=>{pitch(t);const a=at('s7.7:loses-.1'),u=io((t-a)/2.2);OP.forEach((o,i)=>{const p=i==1?[mix(1230,360,u),mix(470,540,u)]:opp(i,t);const b=i==1?[mix(1150,1010,u),mix(490,610,u)]:[p[0]-78,p[1]+18];if(i!=1||u<.12){X.strokeStyle='rgba(255,238,0,.9)';X.lineWidth=8;X.beginPath();X.moveTo(...b);X.lineTo(...p);X.stroke()}man(...p,RED,'');man(...b,SKY,'',42)});man(120,540,'#e0a100','')};
 q(7,7,[[0,'c_gu2',mid,[['brave','BRAVE']]],['if','c_ps1',mid,[['open','OPEN !','r']],{g:hole}],['Barcelona','c_ya1',[.5,.28,1.25],[['two','BARCELONA 2|CITY 1','r']]]]);
-q(7,8,[[0,'c_pa4',mid,[]],['seven','c_ps3',mid,[],{dim:.66,g:t=>{sign(t,'s7.8:seven-.05','7 MATCHES, 7 WINS',960,170,110);boxes(t,'s7.8:seven/2-.1','WWWWWWW',370,.1);sign(t,'s7.8:ten-.05','10 MATCHES, 3 WINS',960,640,110,{k:'n'});boxes(t,'s7.8:three-.1','WWWNNNNNNN',840,.07)}}]]);
-q(7,9,[[0,'c_ps5',mid,[['front','IN FRONT, 3 TIMES','s']]],['threw','c_ps7',mid,[['six','6 POINTS LOST','r']]],['about','c_do1',[.5,.3,1.2],[['Donnarumma','GIANLUIGI|DONNARUMMA']]],['we','c_ma2',[.5,.3,1.15],[['silly','“SILLY GOALS”','w']]]]);
-q(7,10,[[0,'c_tr1',[.4,.35,1],[]],['Erling','c_tr3',[.42,.4,1.05],[['Erling','ERLING HAALAND']]],['Sixteen','c_ha8',[.5,.3,1.1],[['Sixteen','16 GOALS|17 MATCHES']]],['On','c_ha6',[.5,.35,1],[['seventh','7 MATCHES|IN A ROW']]]]);
+q(7,8,[[0,'c_pa4',mid,[]],['seven','c_ps3',mid,[],{dim:.66,g:t=>{sign(t,'s7.8:seven-.05','7 MATCHES, 7 WINS',960,170,110);boxes(t,'s7.8:seven/2-.1','WWWWWWW',370,.1);sign(t,'s7.8:eleven-.05','11 MATCHES, 3 WINS',960,640,110,{k:'n'});boxes(t,'s7.8:three-.1','WWWNNNNNNNN',840,.07)}}]]);
+q(7,9,[[0,'c_ps5',mid,[['front','IN FRONT, 3 TIMES','s']]],['threw','c_ps7',mid,[['six','6 POINTS LOST','r']]],['We','c_ma2',[.5,.3,1.15],[['silly','“SILLY GOALS”','w']]],['Then','c_do1',[.5,.3,1.2],[['Donnarumma','GIANLUIGI|DONNARUMMA'],['bench','ON THE BENCH','r']]]]);
+q(7,10,[[0,'c_tr1',[.4,.35,1],[]],['Erling','c_tr3',[.42,.4,1.05],[['Erling','ERLING HAALAND']]],['Sixteen','c_ha8',[.5,.3,1.1],[['Sixteen','16 GOALS|18 MATCHES']]],['scored','c_ha6',[.5,.35,1],[['seven','7 MATCHES|IN A ROW']]],['Then','c_pa2',mid,[['nil','EVERTON 0|CITY 0','r']]]]);
 /* 8 January */
 q(8,0,[[0,'x_pl3',mid,[['January','JANUARY']]],['nobody','c_pa2',mid,[['division','WHICH DIVISION ?','n']]]]);
 q(8,1,[[0,'c_en1',[.45,.28,1.2],[['Enzo','ENZO|FERNÁNDEZ','s'],]],['Elliot','c_an1',[.5,.3,1.35],[['Elliot','ELLIOT|ANDERSON','s']]],['January','c_ma5',[.5,.4,1],[['no','NO PLAN,|SAYS MARESCA','n']]]]);

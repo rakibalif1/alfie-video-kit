@@ -1,0 +1,70 @@
+{
+ "dir": "/home/user/size",
+ "title": "How Big Is Your Club REALLY? All 20 Premier League Clubs Ranked by Size (2026/27)",
+ "order": [
+  [
+   0,
+   1
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   8,
+   72
+  ]
+ ],
+ "end": 74,
+ "ptr": "/home/user/ptr/size/take1.wav",
+ "ptr_text": "And which club is the oldest of them all? You can watch that film now. It is right here, on your screen.",
+ "next": "/home/user/alfie-video-kit/projects/football/kit/next_age.jpg",
+ "signs": [
+  [
+   "-",
+   "IS THE SCALE RIGHT?"
+  ],
+  [
+   "write",
+   "TELL US IN THE COMMENTS"
+  ],
+  [
+   "send",
+   "SEND IT TO A HEDGEHOG"
+  ],
+  [
+   "subscribe",
+   "SUBSCRIBE: CLUBOPEDIA"
+  ]
+ ],
+ "colour": "120,30,200",
+ "chapters": {
+  "0": "A mouse, a whale and your club",
+  "5": "20: Hull City",
+  "8": "19: Bournemouth",
+  "11": "18: Brentford",
+  "14": "17: Coventry",
+  "17": "16: Brighton",
+  "21": "15: Ipswich",
+  "24": "14: Crystal Palace",
+  "27": "13: Fulham",
+  "30": "12: Leeds United",
+  "33": "11: Nottingham Forest",
+  "36": "Ten clubs are left",
+  "37": "10: Sunderland",
+  "40": "9: Newcastle",
+  "43": "8: Everton",
+  "46": "7: Aston Villa",
+  "49": "6: Chelsea",
+  "52": "5: Tottenham",
+  "55": "4: Arsenal",
+  "59": "3: Manchester City",
+  "62": "2: Liverpool",
+  "67": "1: Manchester United",
+  "71": "Does a telephone count?"
+ }
+}
