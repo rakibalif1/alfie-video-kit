@@ -232,7 +232,7 @@
    "who": "T",
    "emotion": "warm",
    "text": "Stay with me, and by the end, you will be able to read it.",
-   "say": "Stay with me, and by the end, you will be able to read it.",
+   "say": "Stay with me. And by the end, you will be able to read it.",
    "joke": false,
    "scene": "s1"
   },
@@ -304,7 +304,7 @@
    "who": "T",
    "emotion": "story",
    "text": "Six thousand years ago, the first farmers arrived. Their ancestors came from around the Aegean Sea, near Greece and Turkey.",
-   "say": "Six thousand years ago, the first farmers arrived. Their ancestors came from around the Uh-jee-un Sea, near Greece and Turkey.",
+   "say": "Six thousand years ago, the first farmers arrived. Their ancestors came from around the Aegean Sea, near Greece and Turkey.",
    "joke": false,
    "scene": "s3"
   },
@@ -416,7 +416,7 @@
    "who": "T",
    "emotion": "story",
    "text": "A man called Barates came here all the way from Palmyra in Syria. He made it for his wife.",
-   "say": "A man called Bah-rah-tays came here all the way from Palmyra in Syria. He made it for his wife.",
+   "say": "A man called Barrattes came here all the way from Palmyra in Syria. He made it for his wife.",
    "joke": false,
    "scene": "s5"
   },
@@ -439,8 +439,8 @@
   {
    "who": "T",
    "emotion": "tender",
-   "text": "It says: Regina, the freed woman of Barates. Alas.",
-   "say": "It says: Re-jeena, the freed woman of Bah-rah-tays. Alas.",
+   "text": "It says this: Regina, the freed woman of Barates. Alas.",
+   "say": "It says this. Rejeena, the freed woman of Barrattes. Alas.",
    "joke": false,
    "scene": "s5"
   },
@@ -672,7 +672,7 @@
    "who": "T",
    "emotion": "story",
    "text": "About fifty thousand people escape to England. They are called Huguenots.",
-   "say": "About fifty thousand people escape to England. They are called Hyoo-guh-nots.",
+   "say": "About fifty thousand people escape to England. They are called Huguenots.",
    "joke": false,
    "scene": "s9"
   },
@@ -728,7 +728,7 @@
    "who": "T",
    "emotion": "tender",
    "text": "And high on the wall, the first refugees left a sundial, with two words in Latin. Umbra sumus. We are shadow.",
-   "say": "And high on the wall, the first refugees left a sundial, with two words in Latin. Oom-bra soo-mooss. We are shadow.",
+   "say": "And high on the wall, the first refugees left a sundial, with two words in Latin. Umbra sumus. We are shadow.",
    "joke": false,
    "scene": "s9"
   },
@@ -760,7 +760,7 @@
    "who": "T",
    "emotion": "story",
    "text": "One of them was Dean Mahomed, from Patna. In eighteen ten, he opened a curry house in London.",
-   "say": "One of them was Dean Ma-hommed, from Patna. In eighteen ten, he opened a curry house in London.",
+   "say": "One of them was Dean Mahomed from Patna. In eighteen ten, he opened a curry house in London.",
    "joke": false,
    "scene": "s10"
   },
@@ -863,8 +863,8 @@
   {
    "who": "T",
    "emotion": "warm",
-   "text": "Seven words. Seven arrivals. And it is just a normal English sentence.",
-   "say": "Seven words. Seven arrivals. And it is just a normal English sentence.",
+   "text": "Seven words, and seven arrivals. And it is just a normal English sentence.",
+   "say": "Seven words, and seven arrivals. And it is just a normal English sentence.",
    "joke": false,
    "scene": "s12"
   },

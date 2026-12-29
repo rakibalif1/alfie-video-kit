@@ -659,3 +659,19 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Winners from small channels in the last month: all twenty clubs ranked by a sharp money or shame metric (going bust 267k, most overpaid player 209k, how far the 22 originals fell 302k); Man United doom ("Can Man United Survive?" 748k). Short loaded thumbnail words, big club badges.
 - Our weak ones: long hopeful titles about one club. Age ranking (simple, all fans, argument in comments) 21k. Next new film to make: which Premier League club is closest to going broke, all twenty.
 - Owner wants clickbait. Allowed: true, sharp, question hooks. Never call a person a liar or accuse anyone (a question mark is no legal shield). Owner to decide on club badges in thumbnails.
+
+
+## UK HISTORY FILM, "LIVING PAINTINGS" LOOK (Dec 29 2026), idea 2 of the new direction
+- "Where Do British People Come From? 10,000 Years of Newcomers", 8:21, 158 real pictures (museums, Wikimedia, CC0 stock), one lady storyteller (bf_alice through Chatterbox, 1.12x), a relief globe, one sentence with seven missing words. DONE and whole pack sent Dec 29. Code, facts, credits: projects/newcomers (engine/README.md explains the steps). This look fits any history or culture topic.
+- Thumbnail faces now used: face_oldwild, face_bluesky, face_orangehair.
+- LESSONS: (1) read the newest owner rules in this file again before the voice is recorded: the first voice was one the owner had rejected on the football channel. (2) `labaudit.cjs` prints every name label beside the title of the picture under it: it found a print from the wrong year. (3) Word cards must end 0.6 s before the next line starts. (4) Voice lines can hold nonsense in the MIDDLE too: check each line alone (early.py), record two or three spellings of a hard name and keep the best. (5) Rijksmuseum pictures are free and large: iiif.micr.io link inside the object page. (6) "vanished" sounds like "banished": say "disappeared".
+- Next ideas of the new direction, in order: hackers and bank accounts, AI and your UK job, first home, English stories, 3-day emergency kit (projects/topics/new_direction_2026-12-25.md).
+- SENDING LIMIT: one file may be at most 400 MB in the chat. Encode the master to about 320 MB (crf 23.6 for this look) BEFORE sending, otherwise the main video does not arrive.
+
+## CHANNEL STUDY AND NEW DIRECTION (Dec 29 2026), owner's idea, waiting for the final yes
+- Owner: @desithinkersuk gets no views, Clubopedia does. Wants broader subjects that British people also watch: UK life, home cooking against fast food, money, gym, motivation. Study with all numbers: projects/topics/channel_study_2026-12-29.md.
+- Reasons: narrow subject (visa, tax), no "find yourself" in the film, thumbnails with cartoons or stock strangers, the name "Desi Thinkers UK", films too short.
+- Proposed order: 1 the 40 most common surnames ranked (ONS newborn data 1996 to 2025), 2 every British house ranked by cold, 3 supermarkets and ready meal against home cooked, 4 where your salary puts you, 5 body films with NHS facts. Length 10 to 15 minutes when the facts fill it. Gym and motivation speeches: not now.
+- OWNER RULE: the stock-face thumbnails are NOT nice. New rules at the top of projects/director/THUMBNAIL_RULES.md: show the thing itself, never a stock stranger.
+- UK history film got three new thumbnails (Cheddar Man "WAS HE FIRST?", four faces "WHO IS BRITISH?", map "WHO CAME FIRST?").
+- Tool: tools/topic_ratio.py NAME year "search" ... shows how often tiny channels win on a subject.
