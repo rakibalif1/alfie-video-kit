@@ -8,3 +8,5 @@ Season used: 2024/25 filed accounts (Leeds staff £102.7m of £137m from press r
 - Man United 2025/26 seventh loss, £689m: sportcal.com/news/man-united-post-record-revenue-for-2025-26-but-losses-debt-widen/
 - Forest loss: £71.1m (group accounts) / £78.9m (club company): say "more than seventy million".
 - Sunderland 2025/26 profit £4.6m: press reports of Dec 2026 (one source found; say "report a small profit").
+## Rumours (BBC Sport gossip column, Tuesday 29 Dec 2026, bbc.co.uk/sport/football/articles/cmq88kj9pgk3o, and 'Youth, exits...' cqvggey73kp7o)
+Show on screen: RUMOUR + the outlet + 29 Dec 2026. Liverpool/Chelsea Carreras (Sport), Villa Alexander-Arnold (Sport), Haaland clause (AS), Arsenal Nusa (BBC), Amad (Mail; Sunderland: Talksport), Ipswich Corberan (Guardian), Everton R. Fernandez (Telegraph), Tottenham Aghehowa (Teamtalk), Brighton Oh Hyeon-gyu (journalist on X), Forest Rory Phillips (Daily Record). Check before upload that none has been overtaken.

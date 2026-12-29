@@ -4,44 +4,55 @@ s0|F|tell|So which club is closest to going broke? I opened the accounts of all 
 s0|F|warm|Every club gets five alarm bells. Did it lose money last year? Did it lose money in four of the last five years? Do wages eat more than seventy pence of every pound? Does it owe more than it owns? And did the loss swallow more than a tenth of everything it earned?
 s0|F|clear|More bells, more danger. When two clubs have the same number of bells, the bigger hole goes higher.
 s0|F|tell|To be fair, nobody here is closing down tomorrow. But in eighteen of these clubs, the directors wrote that they can carry on because the owner supports them. So what if the owner stops?
+s0|F|excited|And stay close. There are January rumours on the way, with the name of who said it. And the number one club rings every single bell.
 s1|F|clear|Number twenty. Liverpool. No bells at all.
 s1|F|tell|They earned seven hundred and three million pounds, and made a profit of fifteen million. But there is one little note. Liverpool owe their parent company two hundred and eighteen million pounds, and the accounts say it can be asked for at any time.
 s1|F|dry|It is like owing your mum money. Nothing happens, as long as she likes you.[J]
+s1|F|curious|Rumour time. In Spain, the paper Sport says Liverpool are interested in Alvaro Carreras, the Real Madrid left back.||Rumour time. In Spain, the paper Sport says Liverpool are interested in Alvaro Carrerras, the Real Madrid left back.
 s2|F|clear|Number nineteen. Bournemouth. One bell.
 s2|F|tell|They made a profit of nearly fifteen million. But wages take eighty-seven pence of every pound. That is the bell.
 s3|F|clear|Number eighteen. Aston Villa. One bell.
 s3|F|tell|The club shows a profit of seventeen million. Lovely. But the company sitting above the club lost ninety-seven million in the same year.
 s3|F|dry|That is like saying your bedroom is tidy, while the house is on fire.[J]
+s3|F|curious|Rumour. Sport also says Villa are watching Trent Alexander-Arnold in Madrid. A move before summer looks unlikely. But what a story.
 s4|F|clear|Number seventeen. Manchester City. One bell.
 s4|F|tell|A loss of ten million, on almost seven hundred million of income. It is their only losing year in five. Their biggest worry is not in these accounts. It is the judges' findings against them, which City deny and are appealing.
+s4|F|curious|Now a huge rumour. The Spanish paper AS says Erling Haaland has a clause that helps him choose when to leave. Real Madrid, Barcelona and Paris are all keen.||Now a huge rumour. The Spanish paper Ass says Erling Haaland has a clause that helps him choose when to leave. Real Madrid, Barcelona and Paris are all keen.
 s5|F|clear|Number sixteen. Newcastle United. Two bells.
 s5|F|tell|A profit of thirty-five million last year. But four losing years in five, and three quarters of the money goes on wages.
 s6|F|clear|Number fifteen. Arsenal. Two bells.
 s6|F|surprised|Five losing years in a row. Yes, Arsenal. The last loss was tiny, about one million. And they owe their owners three hundred and forty million pounds.
 s6|F|warm|The good news is, the owners must give two years' notice before asking for it back.
+s6|F|curious|And the word on Arsenal. The BBC reports they are chasing Antonio Nusa of Leipzig, who is valued at more than eighty million pounds. They could once have had him for twenty-five.||And the word on Arsenal. The BBC reports they are chasing Antonio Noosa of Leipzig, who is valued at more than eighty million pounds. They could once have had him for twenty-five.
 s7|F|clear|Number fourteen. Manchester United. Two bells.
 s7|F|surprised|United lose money like it is a tradition. The newest accounts show a seventh losing year in a row. And they owe six hundred and eighty-nine million pounds.
 s7|F|dry|Their wages are only forty-seven pence in the pound. The problem is not the shopping. It is the credit card.[J]
+s7|F|curious|Rumour. The Mail says AC Milan, Atletico Madrid and others are keeping an eye on Amad Diallo. Selling him would help the bills. Fans would not like it.||Rumour. The Mail says A C Milan, Atletico Madrid and others are keeping an eye on A-mad Dee-allo. Selling him would help the bills. Fans would not like it.
 s8|F|clear|Number thirteen. Ipswich Town. Two bells.
 s8|F|tell|Ipswich have lost money in every season on the record we checked. Last time, about eleven million. But wages are under control.
 s8|F|warm|Now, a quick thing before the alarms get loud. If you like football with the numbers opened up, subscribe to Clubopedia. It costs nothing. Which is more than some clubs can say.[J]
+s8|F|curious|And Ipswich want a new head coach. The Guardian says talks with Carlos Corberan are far along.||And Ipswich want a new head coach. The Guardian says talks with Carlos Corberran are far along.
 s9|F|clear|Number twelve. Crystal Palace. Three bells.
 s9|F|tell|Palace made a profit. But they have owed more than they owned in all five years we looked at, wages take three quarters, and four of those five years were losses.
 s10|F|clear|Number eleven. Everton. Three bells.
 s10|F|tell|Five losses in five years. The old owner was owed four hundred and fifty million pounds, and it was turned into shares. Poof. Gone. Everton still owe about four hundred and sixty-nine million to lenders, and the new owners are already exploring a sale.
 s10|F|dry|They built a beautiful new stadium. The house is lovely. Please do not ask about the mortgage.[J]
+s10|F|curious|Rumour. The Telegraph says Everton want Espanyol striker Roberto Fernandez, and are ready to pay twenty-nine million pounds. With what? Good question.
 s11|F|clear|Number ten. Sunderland. Three bells.
 s11|F|surprised|In twenty twenty-four twenty-five, Sunderland paid one pound thirty-four in wages for every pound they earned. Then they went up to the Premier League, and they now report a small profit. That is a comeback.
+s11|F|curious|And Talksport says Sunderland would like Amad Diallo back.||And Talksport says Sunderland would like A-mad Dee-allo back.
 s12|F|clear|Number nine. Brentford. Three bells.
 s12|F|tell|The clever club. But last year they lost twenty million, and three quarters of the money went on wages.
 s13|F|clear|Number eight. Tottenham. Three bells.
 s13|F|surprised|Tottenham lost one hundred and twenty-one million pounds. They owe eight hundred and fifty-two million, the biggest debt of any club itself. Most of it built the stadium, at a low rate of about three per cent.
 s13|F|dry|So they are deep in debt, with a very nice roof.[J]
+s13|F|curious|Rumour. Teamtalk says Tottenham will push for Porto striker Samu Aghehowa in January. More shopping. Of course.||Rumour. Teamtalk says Tottenham will push for Porto striker Samu Aggy-howa in January. More shopping. Of course.
 s14|F|clear|Number seven. Fulham. Four bells.
 s14|F|tell|Five losses in five years, and the last one was forty-four million. Wages take eighty-six pence in the pound. The owner is very rich. He needs to be.[J]
 s15|F|clear|Number six. Brighton. Four bells.
 s15|F|surprised|Brighton, the smart shoppers. Yet they lost fifty-six million, and they owe their owner, Tony Bloom, four hundred and six million pounds. No interest. But he can ask for it at any time.
 s15|F|warm|He is a lifelong fan. So the alarm is loud, and everybody is calm.
+s15|F|curious|And there is talk that Brighton like the Korean striker Oh Hyeon-gyu of Besiktas.||And there is talk that Brighton like the Korean striker Oh Hyun-gyoo of Beshiktash.
 s16|F|clear|Number five. Leeds United. Four bells.
 s16|F|tell|To win promotion, Leeds spent big, and lost forty-nine million in one season. And their owners are reported to be looking for new investors.
 s17|F|clear|Number four. Hull City. Four bells.
@@ -50,6 +61,7 @@ s17|F|dry|You do not need to be good at maths. In fact, it helps if you are not.
 s18|F|clear|Number three. Chelsea. Four bells.
 s18|F|surprised|Here is the two hundred and sixty-two million pound loss. The biggest in Premier League history. And above the club, the parent company owes about one point four billion pounds.
 s18|F|dry|Chelsea's answer to a big bill has been simple. Sell a hotel. Sell the women's team. To their own owners. It was allowed by the rules.[J]
+s18|F|curious|Still shopping? Of course. Sport in Spain says Chelsea also like that Real Madrid left back, Carreras.||Still shopping? Of course. Sport in Spain says Chelsea also like that Real Madrid left back, Carrerras.
 s19|F|clear|Number two. Coventry City. Four bells.
 s19|F|tell|The most loved comeback of the year. But look at the last Championship accounts. A loss of twenty-five million, on only thirty-four million of income. That is seventy-four pence of every pound, gone.
 s19|F|warm|It bought them a place in the Premier League. Now they need to stay there.
@@ -57,5 +69,6 @@ s20|F|serious|And number one. Ring all five. Nottingham Forest.
 s20|F|surprised|A loss of more than seventy million pounds. Four losing years in five. Three quarters of the money on wages. And they owe two hundred and forty-seven million more than they own.
 s20|F|tell|Part of what they owe their owner can be asked for at any time. His accounts said he did not plan to, for the next twelve months.
 s20|F|warm|Does that mean Forest are going bust? No. It means Forest need their owner more than anybody. While he pays, the music plays. The question is what happens when it stops.
+s20|F|curious|And even Forest are shopping. The Daily Record says they want a sixteen year old from Aberdeen, Rory Phillips.
 s21|F|tell|These are the last full accounts we could compare, mostly from the twenty twenty-four twenty-five season. A bell is a warning, not a death certificate.
 s22|F|warm|So how many bells does your club ring? Were you surprised? Tell me in the comments, and tell me what to look at next. Send this to the friend who is always broke before payday. And subscribe to Clubopedia.
