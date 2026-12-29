@@ -1,7 +1,8 @@
 # TITLE (recommended)
-Arsenal Won the League. Now the Part They Haven't Done Since 1935
+Arsenal Have NEVER Won Back-to-Back Premier Leagues. Here's Why
 
 Other titles for a later test:
+- Arsenal Won the League. Now the Part They Haven't Done Since 1935 (title until Dec 29)
 - Why Arsenal Never Win the League Twice in a Row
 - Arsenal 2026/27: Can They Do What the Invincibles Could Not?
 
@@ -12,6 +13,8 @@ CHAPTERS
 {{CHAPTERS}}
 
 Will crown number eleven hold, or will it break? Write HOLD or BREAK in the comments, and tell us what you want to see next. Send this to a friend who supports Arsenal, and subscribe to Clubopedia.
+
+Thumbnail photos: Martin Ødegaard by Bryan Berlin, Viktor Gyökeres and Eberechi Eze by Chensiyuan, stadium by Oltnilhn (CC BY-SA 4.0, edited).
 
 GOOD TO KNOW
 The numbers for this season are the position after 17 league matches, 27 December 2026. Transfer stories in the January chapter are rumours from newspapers, not facts. Old match pictures without a name on them show football of that time, not that exact match.

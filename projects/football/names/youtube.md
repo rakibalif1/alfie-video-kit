@@ -1,7 +1,8 @@
 # TITLE (recommended)
-Every Premier League Club Name Explained, Ranked by How Strange It Is
+Chelsea Don't Play in Chelsea: The Truth About Every Club Name
 
 Other titles for a later test:
+- Every Premier League Club Name Explained, Ranked by How Strange It Is (title until Dec 29)
 - Manchester Celtic? The Real Story Behind Every Premier League Club Name (2026/27)
 - What Every Premier League Club Name Really Means, Ranked
 
@@ -12,6 +13,8 @@ CHAPTERS
 {{CHAPTERS}}
 
 Which name is the strangest? Tell us in the comments, and tell us what you want to see next. Send this to a friend who thinks they know football, and subscribe to Clubopedia.
+
+Thumbnail photos: Bruno Fernandes, Morgan Rogers and Jordan Pickford by Bryan Berlin (CC BY-SA 4.0, edited), stadium by Bex Walton (CC BY 2.0, edited).
 
 HOW WE MADE THE RANKING
 There is no official list of strange names, so this order is our opinion. A plain place name is at the bottom. The more surprises there are in a name, the higher it goes. The stories are facts: we looked for two sources for each one.

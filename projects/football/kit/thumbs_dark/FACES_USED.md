@@ -10,3 +10,6 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 - Lazio: Frattesi June 2025 D 48 (neck crop), Rovella June 2025 A 22, Mandas 09052026 (3)
 - 22 original clubs: Bruno Croatia v Portugal 2 July 2026-081, Saka arsenal 2025, Mac Allister Argentina v Spain 19 July 2026-162
 - Going broke: Gibbs-White Nottingham Forest 2025, Morgan Rogers England v Ghana 054, Bruno USMNT v Portugal Mar 31 2026-27
+- Arsenal (m4.mjs): Ødegaard France v Norway 011, Gyökeres 2026, Eze 2026
+- Expensive mistake: Pogba Cannes 2025, Lukaku Belgium v USA 038, Pépé Ivory Coast v Ecuador 30
+- Club names: Bruno Croatia v Portugal 136, Rogers England v Ghana 034, Pickford England v Ghana 049
