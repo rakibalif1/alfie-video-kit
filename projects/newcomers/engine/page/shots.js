@@ -118,7 +118,7 @@ const S=[
 [56,null,{i:'lark',c:[.5,.35,1.02,.5,.3,1.3]}],
 [56,'farmer',{i:'pottercows',c:[.5,.55,1.02,.5,.55,1.35]}],
 [56,'French',{i:'roastbeef',c:[.5,.6,1.1,.52,.62,2.0],g:'sepia'}],
-[57,null,{i:'louis2',c:[.5,.3,1.02,.5,.26,1.25],g:'sepia'}],
+[57,null,{i:'kingdrinks',c:[.5,.5,1.05,.62,.42,1.4],g:'warm'}],
 [58,null,{i:'clifford',c:[.5,.5,1.05,.5,.42,1.25],g:'cold',w:'rain'}],
 [58,'The',{i:'jewshouse2',c:[.5,.55,1.05,.5,.5,1.25],g:'cold'}],
 [59,null,{i:'edward1',c:[.5,.34,1.0,.5,.25,1.2],g:'dark'}],
