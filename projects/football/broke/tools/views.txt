@@ -1,0 +1,4 @@
+bk_umbrella .5,.62,1
+bk_husky .5,.4,1
+bk_chess .5,.55,1
+bk_storm .5,.6,1
