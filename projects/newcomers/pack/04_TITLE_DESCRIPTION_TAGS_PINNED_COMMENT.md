@@ -43,6 +43,7 @@ Word origins: Merriam-Webster, Oxford English Dictionary
 Scientists are careful about Cheddar Man: dark skin is probable, not certain. The words for old peoples (Celts, Saxons) are simple names for complicated groups.
 
 PICTURES
+Thumbnail: adapted from "Cheddar Man" by Werner Ustorf (CC BY-SA 2.0) and "NMS Lewis Chessmen" by National Museums Scotland (CC BY-SA 4.0). Same licences apply.
 CC BY 2.0: Archives New Zealand, Chris Combe, Dave, Garry Knight, Mark Ramsay, Simon Harriyott, garethwiscombe, judepics | CC BY 2.5: Berig, Diliff | CC BY 3.0: Photo by Jane Cartledge | CC BY 4.0: APK, Abigail Baker and Alison Cooley, Brennan Stokkermans, Duncan Sayer, Joscha Gretzinger, John Hines, Michael McCormick, Keziah Warburton, Erin Seb, TobyEditor | CC BY-SA 2.0: Alan Murray-Rust, Andrew Dunn, Fabio Venni, Matt Preston, Tomek Augustyn, Werner Ustorf | CC BY-SA 2.5: Karamell | CC BY-SA 3.0: Bernard Gagnon, Diliff, Fæ, Immanuel Giel, Jeffrey Pfau, Kim Traynor, Lemur12, Rijksmuseum van Oudheden, Leiden, StoneColdCrazy at English Wikipedia, Wknight94, Ziko-C | CC BY-SA 4.0: Ario1234, Benjamin Smith, Bobulous, ClemRutter, Colgill, David Sedlecký, Doyle of London, Francesc Fort, Geni, Kabuto 7, National Museums Scotland, Petter Ulleland, Rhagfyr, Tgec17, The wub | Open Government Licence: The Crown Globe: made with Natural Earth (public domain).
 
 #britishhistory #lifeintheuk #history

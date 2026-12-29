@@ -662,3 +662,11 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - LESSONS: (1) read the newest owner rules in this file again before the voice is recorded: the first voice was one the owner had rejected on the football channel. (2) `labaudit.cjs` prints every name label beside the title of the picture under it: it found a print from the wrong year. (3) Word cards must end 0.6 s before the next line starts. (4) Voice lines can hold nonsense in the MIDDLE too: check each line alone (early.py), record two or three spellings of a hard name and keep the best. (5) Rijksmuseum pictures are free and large: iiif.micr.io link inside the object page. (6) "vanished" sounds like "banished": say "disappeared".
 - Next ideas of the new direction, in order: hackers and bank accounts, AI and your UK job, first home, English stories, 3-day emergency kit (projects/topics/new_direction_2026-12-25.md).
 - SENDING LIMIT: one file may be at most 400 MB in the chat. Encode the master to about 320 MB (crf 23.6 for this look) BEFORE sending, otherwise the main video does not arrive.
+
+## CHANNEL STUDY AND NEW DIRECTION (Dec 29 2026), owner's idea, waiting for the final yes
+- Owner: @desithinkersuk gets no views, Clubopedia does. Wants broader subjects that British people also watch: UK life, home cooking against fast food, money, gym, motivation. Study with all numbers: projects/topics/channel_study_2026-12-29.md.
+- Reasons: narrow subject (visa, tax), no "find yourself" in the film, thumbnails with cartoons or stock strangers, the name "Desi Thinkers UK", films too short.
+- Proposed order: 1 the 40 most common surnames ranked (ONS newborn data 1996 to 2025), 2 every British house ranked by cold, 3 supermarkets and ready meal against home cooked, 4 where your salary puts you, 5 body films with NHS facts. Length 10 to 15 minutes when the facts fill it. Gym and motivation speeches: not now.
+- OWNER RULE: the stock-face thumbnails are NOT nice. New rules at the top of projects/director/THUMBNAIL_RULES.md: show the thing itself, never a stock stranger.
+- UK history film got three new thumbnails (Cheddar Man "WAS HE FIRST?", four faces "WHO IS BRITISH?", map "WHO CAME FIRST?").
+- Tool: tools/topic_ratio.py NAME year "search" ... shows how often tiny channels win on a subject.

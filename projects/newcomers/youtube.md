@@ -32,6 +32,7 @@ Word origins: Merriam-Webster, Oxford English Dictionary
 Scientists are careful about Cheddar Man: dark skin is probable, not certain. The words for old peoples (Celts, Saxons) are simple names for complicated groups.
 
 PICTURES
+Thumbnail: adapted from "Cheddar Man" by Werner Ustorf (CC BY-SA 2.0) and "NMS Lewis Chessmen" by National Museums Scotland (CC BY-SA 4.0). Same licences apply.
 {{CREDITS}}
 
 #britishhistory #lifeintheuk #history

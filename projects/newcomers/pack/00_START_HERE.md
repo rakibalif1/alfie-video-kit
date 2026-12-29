@@ -4,7 +4,7 @@ About 8 and a half minutes. Best time to publish: 12:00 UK.
 ## The video
 1. Open YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the recommended title, then the description (the chapters are already inside).
-3. Thumbnail: upload `03_THUMBNAIL_A` (90% VANISHED). If YouTube offers "Test & compare", add B and C too.
+3. Thumbnail: upload `03_THUMBNAIL_A` (WAS HE FIRST?). If YouTube offers "Test & compare", add B and C too.
 4. Press "Show more": copy the tags. Audience: "No, it's not made for kids". Language: English. Category: Education.
 5. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
 6. Visibility: Public, or Schedule for 12:00 UK. Press Publish.
