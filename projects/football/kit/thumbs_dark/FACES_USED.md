@@ -5,3 +5,8 @@ The same person may come back (the captain should!), the same PHOTO never.
 - Lazio film: Lotito 2017, Rovella June 2025 A 22, Mandas 09052026 (3)
 - 22 original clubs: Bruno v Liverpool Aug 2022 (12), Saka arsenal 2025, Mac Allister 04012026 (3)
 - Going broke: Palmer 20042025 (1), Gibbs-White, Bruno v Brentford May 2022 (16); B: Morgan Rogers
+
+Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft ones were rejected):
+- Lazio: Frattesi June 2025 D 48 (neck crop), Rovella June 2025 A 22, Mandas 09052026 (3)
+- 22 original clubs: Bruno Croatia v Portugal 2 July 2026-081, Saka arsenal 2025, Mac Allister Argentina v Spain 19 July 2026-162
+- Going broke: Gibbs-White Nottingham Forest 2025, Morgan Rogers England v Ghana 054, Bruno USMNT v Portugal Mar 31 2026-27
