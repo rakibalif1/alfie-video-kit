@@ -30,4 +30,4 @@ The film is 7 minutes 40 seconds long. Uploading takes about 10 minutes. First l
 6. Visibility: Schedule for Monday 28 December, 17:00 UK. One film every two or three days is enough.
 7. Open the video, paste the pinned comment from file 04, press the three dots > Pin.
 G
-[ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4; ls -la pack
+ls -la pack

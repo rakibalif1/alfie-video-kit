@@ -32,4 +32,4 @@ Uploading takes about 10 minutes. First look at the top right: the channel must 
 6. End screen: add the film "Every Premier League Club Ranked by Age" and the subscribe button.
 7. Open the video, paste the pinned comment from file 04, press the three dots > Pin.
 G
-[ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4; ls -la pack
+ls -la pack

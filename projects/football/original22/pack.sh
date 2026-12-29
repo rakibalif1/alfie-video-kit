@@ -30,4 +30,4 @@ About 8 minutes. First look at the top right: the channel must be **Clubopedia**
 6. Visibility: Schedule for Thursday 31 December, 17:00 UK, three days after the film about the lost clubs.
 7. Open the video, paste the pinned comment from file 04, press the three dots > Pin.
 G
-[ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4; ls -la pack
+ls -la pack

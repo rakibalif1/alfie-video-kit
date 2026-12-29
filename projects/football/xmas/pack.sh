@@ -30,4 +30,4 @@ First look at the top right: the channel must be **Clubopedia**.
 6. Visibility: Public. Publish now, do not schedule.
 7. Open the video, paste the pinned comment from file 04, press the three dots > Pin.
 G
-[ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4; ls -la pack
+ls -la pack

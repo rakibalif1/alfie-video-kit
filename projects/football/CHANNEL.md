@@ -89,3 +89,10 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - Suggested beside: predictions, "Which Premier League Club Has Been Relegated...", "Every Championship Club Ranked by Debt", "Top 10 EFL Championship Stadiums RANKED".
 - Impressions / views of new viewers (rough, not YouTube's click rate): age 131.8k / 20.9k; lowest 6.8k / 461; stadiums 6.5k / 318; Man United 1.7k / 255; Christmas 1.6k / 204.
 - MEANING: write for a man of 60 on his sofa. Letters big enough for a TV across the room, names of old players and grounds he remembers, clear voice, real old photos are welcome next to today's faces. Test calmer cuts (2 to 3 seconds) in history films.
+
+## AUTOMATE (owner rule, Dec 29 2026: "automate as many things as you can for me, always put that as a rule")
+- Do everything that can be done without the owner's YouTube login, without asking: topic, research, script, film, checks, thumbnail (after looking at the whole channel), title, texts, subtitles, chapters, credits, comment replies, watching the schedule, correcting facts before a film goes public.
+- Three times a day the scheduled task "Clubopedia channel check" does the round (views, comments, schedule, facts, next film).
+- What only the owner can do, because it needs their login: upload, set thumbnail, end screen, schedule, post replies, pin, send Studio screenshots. Give it as short steps with files whose names say the order. NEVER ask for a password or code, never offer to log in.
+- One-time settings that save the owner work every time: Studio > Settings > Upload defaults (category Sports, language English, not made for kids), and "Import from video" for the end screen.
+- Whenever the owner has to do the same thing twice, ask: can a tool or a setting do it?
