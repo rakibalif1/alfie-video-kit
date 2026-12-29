@@ -51,7 +51,7 @@ q(5,5,[[0,'c_ev2',mid,[['Minus','EVERTON: −6','r']]],['Nottingham','c_fo1',mid
 q(5,6,[[0,'x_news1',mid,[['same','THE BBC DID THE SUM','n']]],['Minus','c_bu1',mid,[],{dim:.78,g:t=>minus(t,[['s5.6:Minus-.2','EVERTON',6,'#8fa3c8'],['s5.6:Minus-.05','FOREST',4,'#8fa3c8'],['s5.6:seventy-.2','CITY',77],['s5.6:forty-.3','CITY, SOFT SUM',42]])}]]);
 q(5,7,[[0,'x_chess',mid,[['fifty','MAGUIRE: 50 TO 60','r']]],['university','x_book2',mid,[['university','UNIVERSITY OF READING','n']]],['hundred','x_game2',mid,[['thousand','100,000 SEASONS']]]]);
 q(5,8,[[0,'c_wo2',mid,[['thirty','−30: MIDDLE OF THE TABLE','s']]],['Minus/2','x_down1',mid,[['fifty','−50: VERY LIKELY DOWN','r']]],['Minus/3','x_leave2',mid,[['sixty','−60: DOWN, 99 OF 100','r']]]]);
-q(5,9,[[0,'x_light',mid,[['thrown','OUT OF THE LEAGUE ?','r'],['tomorrow','NOT TOMORROW','n']]],['First','x_bk2',mid,[],{dim:.5,g:t=>[['First','1. THE APPEAL','y'],['new','2. A NEW HEARING','w'],['lawyers','3. LAWYERS. AGAIN.','n']].forEach(([w,s,k],i)=>sign(t,'s5.9:'+w+'-.1',s,960,290+i*230,140,{k}))}]]);
+q(5,9,[[0,'x_light',mid,[['thrown','OUT OF THE LEAGUE ?','r']]],['First','x_bk2',mid,[],{dim:.5,g:t=>[['First','1. THE APPEAL','y'],['new','2. A NEW HEARING','w'],['lawyers','3. LAWYERS. AGAIN.','n']].forEach(([w,s,k],i)=>sign(t,'s5.9:'+w+'-.1',s,960,290+i*230,140,{k}))}]]);
 q(5,10,[[0,'c_ha4',[.5,.3,1.2],[['striker','STRIKER ?']]],['It','x_phone1',mid,[['lawyer','LAWYER !','n']]]]);
 /* 6 who smiles */
 q(6,0,[[0,'c_sk1',[.5,.28,1.3],[['smiles','WHO|SMILES ?']]],['same','c_vd1',[.5,.4,1],[['answer','THE COMPUTER KNOWS','n']]]]);
