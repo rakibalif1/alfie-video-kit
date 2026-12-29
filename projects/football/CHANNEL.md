@@ -96,3 +96,17 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - What only the owner can do, because it needs their login: upload, set thumbnail, end screen, schedule, post replies, pin, send Studio screenshots. Give it as short steps with files whose names say the order. NEVER ask for a password or code, never offer to log in.
 - One-time settings that save the owner work every time: Studio > Settings > Upload defaults (category Sports, language English, not made for kids), and "Import from video" for the end screen.
 - Whenever the owner has to do the same thing twice, ask: can a tool or a setting do it?
+
+## WHERE VIEWERS LEAVE (retention of "Ranked by Age", Studio, Dec 29 2026: average 4:45 = 42.6% of 11:11; 71% still there at 0:30, YouTube says above typical)
+What the curve does, matched to the film (times read from the graph, about 5 seconds exact):
+- 0:00 to 1:10: from 100% to about 55%. The biggest loss. That is the opening, the rules ("we use the date generally accepted") and the first club (Leeds, 1919).
+- 2:30 to 8:20: almost flat, about 40%. Who stays, stays. Clubs in the middle do not lose people.
+- Small jumps up at 5:05 (Coventry, number 10) and 5:58 (Man City, number 8): the starts of new clubs, probably people jumping to their club by chapter.
+- 8:30 to 9:15: UP to about 48%, highest at "Number 1, the oldest club". They skip forward to the winner.
+- After 9:45 it slides, from 10:26 (extra facts) faster, at 10:59 ("So, referee...", the goodbye) it falls to 14%.
+RULES from this, for every ranking film:
+1. First club on screen by 0:20 to 0:25. No rules at the start: rules go into the description or one short line later.
+2. Tease number one in the first 15 seconds, and again half-way, without naming it.
+3. Every club starts with a big number and its name, and has its own chapter.
+4. After number one is told: at most 25 seconds. No bonus facts there; put the best extra fact in the middle.
+5. Never sound like a goodbye before the end screen. End screen = the full 20 seconds YouTube allows. The question, "share" and "subscribe" are said over the end screen; one subscribe line stays in the middle.
