@@ -5,7 +5,7 @@ Spine: one English sentence with seven missing words. Each arrival gives one wor
 [JOKE] = short soft laugh after the line.
 
 ## 1 HOOK
-[grave] The people who built Stonehenge almost vanished.
+[grave] The people who built Stonehenge almost disappeared.
 [grave] Within a few hundred years, about ninety percent of the ancestry in Britain had changed.
 [story] New people had come, by sea.
 [story] It was not the first time. And it was not the last.
@@ -43,7 +43,7 @@ Spine: one English sentence with seven missing words. Each arrival gives one wor
 [story] But it was not only an army of Italians. On Hadrian's Wall, there were people from Syria, from Romania, and from North Africa.
 [warm] And newcomers were cold, even then. In this letter, somebody sends a soldier a parcel. Socks. And two pairs of underpants. [JOKE]
 [story] Now look at this stone. It is a grave.
-[story] A man called Barates came here from Palmyra, in Syria. He made it for his wife.
+[story] A man called Barates came here all the way from Palmyra in Syria. He made it for his wife.
 [story] Her name was Regina. She was British. She had been his slave. He freed her, and he married her.
 [tender] The big letters are in Latin. But at the bottom, he added one line in his own language.
 [tender] It says: Regina, the freed woman of Barates. Alas.
@@ -58,7 +58,7 @@ Spine: one English sentence with seven missing words. Each arrival gives one wor
 [curious] One of these peoples was called the Angles. Their new home became the land of the Angles. England.
 [warm] So yes. Even the word England came here by boat.
 [story] In one of their graves, in Kent, lies a girl of about eleven. About a third of her ancestry was West African.
-[tender] She was buried with a comb and a spoon, next to her relatives. She was simply one of the family.
+[tender] She was buried next to her relatives, with a comb and a spoon. She was simply one of the family.
 [story] They named a day of the week after their god of thunder.
 [warm] Our third word. Thursday.
 

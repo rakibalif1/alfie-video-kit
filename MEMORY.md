@@ -648,3 +648,6 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Chelsea film in production (projects/football/chelsea): money board game look, voice bm_daniel, own swing music. Season numbers must be checked after Ipswich (30 Dec) before the final render.
 - CHELSEA STATE (Dec 28, 23:00): voice checked, all 37 pieces filmed and looked at in /home/user/che. After Ipswich (30 Dec) check s7.4 to s7.7 (17 matches, 33-30, eighth, four points), change the text or voice if needed, film only those pieces again, then `bash last.sh` and send the pack (about 14 January).
 - TOTTENHAM next (projects/football/tottenham/script.txt, research/tottenham_facts.md, photos in /home/user/tot): satnav look, "the car that has the ball most and never arrives". Numbers must be checked after Brighton (29 Dec), City (3 Jan), Fulham (6 Jan) before the voice of those lines. Free photos of this season: Wikimedia user Ecco4k, "31.10.26" (Tottenham v Crystal Palace).
+
+## OWNER RULE (from Dec 28 2026, holds for EVERY channel): NEVER THE VOICE bm_lewis
+- The owner rejected the old man's voice bm_lewis (and its Chatterbox copy). Storytellers are ladies the owner likes: bf_alice first, also bf_emma and bf_isabella. The UK history film was recorded again for this reason (Dec 29).
