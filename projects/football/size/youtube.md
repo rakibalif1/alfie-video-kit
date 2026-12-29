@@ -22,6 +22,8 @@ Five things, 20 points each. The biggest club in each one gets 20, all others ge
 5. Followers on five networks, spring 2026.
 The choice of these five things is ours. Numbers 13 to 16, 5 and 6, and 3 and 4 are so close that another source can change their order. Liverpool's number of fans in Norway is the club's own estimate.
 
+Thumbnail photos: Erling Haaland by Bryan Berlin, stadium by Oltnilhn (CC BY-SA 4.0, edited).
+
 SOURCES
 Trophies: Wikipedia, list of English clubs by honours
 Seasons: https://www.myfootballfacts.com
