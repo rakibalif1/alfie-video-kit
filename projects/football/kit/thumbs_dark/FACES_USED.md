@@ -13,3 +13,5 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 - Arsenal (m4.mjs): Ødegaard France v Norway 011, Gyökeres 2026, Eze 2026
 - Expensive mistake: Pogba Cannes 2025, Lukaku Belgium v USA 038, Pépé Ivory Coast v Ecuador 30
 - Club names: Bruno Croatia v Portugal 136, Rogers England v Ghana 034, Pickford England v Ghana 049
+
+- Dec 29 evening, m5.mjs (big badges): Arsenal = Odegaard od1; mistakes = Pogba pg5; names = Rogers r34; money = giA, rg4, br27. These replace the m4 versions.
