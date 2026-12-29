@@ -6,7 +6,7 @@ s0|excited|Your surname is a message from a stranger, seven hundred years ago. I
 s0|sly|And one name on this list means: I stand in old urine all day.
 s0|clear|So here are the 40 most common surnames, from official birth records. Every baby in England and Wales, for 30 years. Find yours.||So here are the forty most common surnames, from official birth records. Every baby in England and Wales, for thirty years. Find yours.
 s1|story|First, a problem. A medieval village. Six men. And all of them are called John.
-s1|story|So people say: John the baker. John on the hill. John, son of Will.
+s1|story|So people say: John the baker. John on the hill. John, the son of Will.
 s1|clear|Then comes the tax man, with a list. He writes the nickname down. The children keep it. And that is a surname.
 s2|firm|Number 40. Baker. No mystery. He baked. But the old word for a woman who baked? Baxter.||Number forty. Baker. No mystery. He baked. But the old word for a woman who baked? Baxter.
 s2|clear|39. Clark. That is a clerk. He could read and write, when almost nobody could.||Thirty-nine. Clark. That is a clerk. He could read and write, when almost nobody could.
@@ -15,9 +15,9 @@ s2|sly|So your royal blood was a costume. [JOKE]
 s2|serious|37. Hill. He lived near a hill. And no name on this list is falling faster. Half of the baby Hills are gone, in 30 years.||Thirty-seven. Hill. He lived near a hill. And no name on this list is falling faster. Half of the baby Hills are gone, in thirty years.
 s2|clear|36. Morris. From the name Maurice. It meant dark, like a Moor from North Africa.||Thirty-six. Morris. From the name Maurice. It meant dark, like a Moor from North Africa.
 s2|clear|35. Moore. Most of them lived by a moor. Wild, wet, empty land.||Thirty-five. Moore. Most of them lived by a moor. Wild, wet, empty land.
-s2|firm|34. Ward. The guard. He watched the walls while you slept.||Thirty-four. Ward. The guard. He watched the walls while you slept.
+s2|firm|Number 34. Ward. The guard. He watched the walls while you slept.||Number thirty-four. Ward. The guard. He watched the walls while you slept.
 s2|clear|33. Cooper. He made barrels. Beer, fish, butter, gunpowder. Everything travelled in a barrel.||Thirty-three. Cooper. He made barrels. Beer, fish, butter, gunpowder. Everything travelled in a barrel.
-s2|clear|32. Turner. He turned wood on a machine, and made your bowl and your spoon.||Thirty-two. Turner. He turned wood on a machine, and made your bowl and your spoon.
+s2|clear|32. Turner. He turned wood on a machine, to make your bowl and your spoon.||Thirty-two. Turner. He turned wood on a machine, to make your bowl and your spoon.
 s2|sly|31. Wood. He lived near a wood. But in old English, wood had a second meaning. Mad.||Thirty-one. Wood. He lived near a wood. But in old English, wood had a second meaning. Mad.
 s2|sly|Ask your grandmother which one you are. [JOKE]
 s3|firm|30. Martin. From Mars, the Roman god of war.||Thirty. Martin. From Mars, the Roman god of war.
@@ -32,7 +32,7 @@ s3|sly|23. White. Somebody looked at his hair once. Seven hundred years later, i
 s3|warm|22. Hughes. Son of Hugh. It means heart, and mind. 21. Edwards. Edward means the guard of riches.||Twenty-two. Hughes. Son of Hugh. It means heart, and mind. Twenty-one. Edwards. Edward means the guard of riches.
 s4|grave|Now stop for a second. Some famous names are almost gone. Last year, there were 23 baby Shakespeares.||Now stop for a second. Some famous names are almost gone. Last year, there were twenty-three baby Shakespeares.
 s4|grave|13 Darwins. And 9 Pankhursts. In the whole of England and Wales.||Thirteen Darwins. And nine Pankhursts. In the whole of England and Wales.
-s5|sly|Number 20. Walker. You think: he walked. He did. In urine.||Number twenty. Walker. You think: he walked. He did. In urine.
+s5|sly|Number 20. Walker. You think he walked everywhere. He did. In urine.||Number twenty. Walker. You think he walked everywhere. He did. In urine.
 s5|story|New wool cloth was stiff and greasy. So men stood in a tub of old urine, and walked on the cloth, for hours. That made it clean, and thick.
 s5|sly|In other towns, the same job was called Fuller, or Tucker. So Mr Walker, Mr Fuller and Mr Tucker, you shared a tub. [JOKE]||In other towns, the same job was called Fuller, or Tucker. So Mister Walker, Mister Fuller and Mister Tucker, you shared a tub.
 s5|clear|19. Wright. It means maker. He made carts, wheels and ships. That is why a person who makes plays is a playwright.||Nineteen. Wright. It means maker. He made carts, wheels and ships. That is why a person who makes plays is a playwright.

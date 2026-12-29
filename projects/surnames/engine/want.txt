@@ -117,7 +117,7 @@ f_lewis | Leona_Lewis_attends_the_Premiere_of_the_Film_"ARGYLLE"_at_Odeon_Luxe_L
 f_louis | Louis_XIV_of_France.jpg
 f_white | Werchter070718_p2_(5_of_37)_(53977414178)_(cropped).jpg
 f_hughes | Howard_Hughes_1938.jpg
-f_edwards | Jonathan_Edwards_olympics_2000_(cropped).jpg
+f_edwards | Jonathan Edwards olympics 2000.jpg
 f_shakespeare | William_Shakespeare_by_John_Taylor,_edited.jpg
 f_darwin | Charles_Darwin_seated_crop.jpg
 f_pankhurst | Emmeline_Pankhurst,_seated_(1913).jpg
@@ -136,17 +136,17 @@ f_brown | James_Brown_1996_(HQ).jpg
 f_ali | Muhammad_Ali_NYWTS.jpg
 f_ahmed | Riz_Ahmed-7658_(cropped).jpg
 f_taylor | Taylor,_Elizabeth_posed.jpg
-f_khan | Khan-devon_press_(cropped).jpg
+f_khan | Khan-devon press.jpg
 f_genghis | YuanEmperorAlbumGenghisPortrait.jpg
-f_clark | Petula Clark (4980154444) (cropped).jpg
+f_clark | Petula Clark (4980154444).jpg
 f_smitha | Adam Smith The Muir portrait.jpg
 f_robbie | Robbie Williams at the 2024 Toronto International Film Festival (cropped).jpg
-f_tomjones | Sir Tom Jones at The Queen's Birthday Party (cropped-2).jpg
+f_tomjones | Sir Tom Jones at The Queen's Birthday Party.jpg
 f_maggie | Maggie Smith - Vintage (trim).jpg
 f_will | TechCrunch Disrupt San Francisco 2019 - Day 1 (48834070763) (cropped).jpg
 f_serena | Serena-Smiling-2020.png
 f_grace | GraceJonesCPBowl260724 (127 of 129) (53883799067) (cropped).jpg
-f_ward | ShayneWard 022 (cropped 2).jpg
+f_ward | ShayneWard 022.jpg
 f_fauja | Fauja Singh (3x4 cropped).jpg
 f_harman | Harmanpreet Kaur with 2025 Women's Cricket World Cup trophy.jpg
 f_gurung | PrabalGurung-byPhilipRomano.jpg
@@ -154,7 +154,6 @@ p_hill | Ivinghoe Beacon seen from The Ridgeway.jpg
 p_penyfan | Pen y Fan from Cribyn.jpg
 p_scafell | Scafell massif.jpg
 p_moor | Rannoch Moor.jpg
-p_exmoor | Malmsmead Hill, Exmoor - geograph.org.uk - 80944.jpg
 p_nymoor | North York Moors National Park.jpg
 p_ward | Bodiam-castle-10My8-1197.jpg
 p_conwy | Conwy Castle, water view1.jpg
@@ -167,7 +166,6 @@ p_haddon | Haddon Hall.jpg
 p_finch | Finchingfield village green (geograph 2496080).jpg
 p_biddenden | Chipperfield, War Memorial and The Two Brewers - geograph.org.uk - 122311.jpg
 p_louis14 | Chateau Versailles Galerie des Glaces.jpg
-p_clovis | Saint Remy baptise Clovis détail.jpg
 p_birthplace | Shakespeare's birthplace Stratford - upon - Avon - panoramio.jpg
 p_beagle | PSM V57 D097 Hms beagle in the straits of magellan.png
 p_tortoise | Galapagos giant tortoise Geochelone elephantopus.jpg
@@ -220,13 +218,12 @@ p_colosseum | Colosseo 2020.jpg
 p_stmatthew | Bayeux Tapestry scene1 EDWARD REX.jpg
 p_crown | Coronation Chair-0001.jpg
 p_moorish | Granada - View from Mirador de San Nicolás - 02.jpg
-p_mauritius | StMaurice2.jpg
+p_mauritius | Mathis Gothart Grünewald 011.jpg
 p_morocco | Ksar Aït Benhaddou, Marocco (أيت بن حدو، المغرب, ⴰⵢⵜ ⵃⴰⴷⴷⵓ).jpg
 wr_flight | First flight2.jpg
 x_naadam | Festiwal Naadam na stepie na obrzeżach Ułan Bator 12.JPG
 x_mhorse | A mongolian boy riding a horse.jpg
 x_camp | Encampment of nomad.jpg
-x_printer | Front view of Printer.jpg
 x_beard | Redhead close up.jpg
 g_garrick | William Hogarth - David Garrick as Richard III - Google Art Project.jpg
 p_gunpowder | Black Powder-1.JPG
@@ -236,7 +233,7 @@ p_krakow | Krakow Rynek Glowny panorama 2.jpg
 p_saintthomas | Thomas the Apostle. Detail of the mosaic in the Basilica of San Vitale. Ravena, Italy.jpg
 p_reymers | Marinus Claesz. van Reymerswaele 001.jpg
 p_stadium | Principality Stadium May 3, 2016.jpg
-p_kingjohn | Jan tomb.jpg
+p_kingjohn | King John from De Rege Johanne.jpg
 p_tally | Medieval tally sticks.jpg
 p_hugh | Hug-lin-pi.jpg
 p_vsword | Viking swords closeup.jpg
@@ -256,15 +253,13 @@ x_bangla | A Glimpse of Rural Life in Bangladesh.jpg
 x_talk | A conversation session of village people.jpg
 x_smile | A smiling farmer on a winter morning.jpg
 x_bdlife | Bd life.jpg
-x_ahir | Ahir woman.jpg
-x_koli | Koli woman.jpg
 x_vik | Otto Bache - Vikingernes hjemkomst - 1879.png
 by_w | Bayeux Tapestry scene55 William Hastings battlefield.jpg
-by_ship | Bayeux Tapestry scene38 Ships Pevensey.jpg
-by_fight | Bayeux Tapestry scene52 battle Harold brothers.jpg
 by_s51 | Bayeux Tapestry scene51 Battle of Hastings Norman knights and archers.jpg
-by_s39 | Bayeux Tapestry scene39 Horses landing.jpg
 x_nonna | An Italian Grandma.jpg
 x_abuela | Abuelita (115395297).jpeg
 x_patel | Dhrobana, Gujarat 370510, India - panoramio.jpg
 x_kutch | Khavda pottery from Ludia village in Gujarat.jpg
+x_brother | Brother HL-2240 Printer.jpg
+x_laser10 | Laser printer 10 (8656022533).jpg
+p_crib | Crib Goch.jpg
