@@ -54,4 +54,13 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
 - Faster films: voice tempo about 1.2; something new on screen about every second (new photo every 1.5 to 2 s plus zooms, stamps, cut-ins); more fun pictures.
 - Put January transfer rumours in films, each with the outlet's name and date on screen, labelled RUMOUR (BBC gossip column is a good list).
 - Thumbnails: several real faces, a stadium or other photo behind (never a plain colour), club badge allowed, 1 to 3 huge words.
-- THUMBNAIL STANDARD (owner, Dec 29, wins over older ones): kit/thumbs_dark (g.py gets 1280 px photos, cut.py clean cut-outs, w.mjs the picture). Dark grey stadium, ONE huge white word behind the heads (fits the width), three big faces with the newest free photos (2026), same light and red glow on all, shirts darkened, small club badge bottom left. No white sticker outline, no yellow text with black border, no coloured background. Before making one, look at the thumbnails of the current winners side by side with ours.
+- THUMBNAIL RULES (owner APPROVED this style on Dec 29 2026: "Yes, good pick". They win over every older thumbnail rule for Clubopedia)
+  1. Maker: kit/thumbs_dark. g.py gets 1280 px photos, cut.py makes clean cut-outs, w.mjs and m2.mjs hold the layouts. Copy a layout, change names and words.
+  2. Background: a dark real stadium. Behind the heads one soft glow in one colour (red for danger, blue for Chelsea or Lazio).
+  3. Words: MORE THAN ONE WORD IS ALLOWED (owner). One huge white line of 1 to 3 short words at the top, behind the heads, as wide as the picture. If it needs more, one red tag with 2 to 4 words ("NEVER WENT DOWN", "1ST IN ITALY"). Never more than two text blocks. It must be readable at phone size.
+  4. Faces: one to three big faces, newest free photos (2026 first), named players who still play for that club, whole head visible, same light on all, shirts a little darker. Do not use the same face on two thumbnails that go up one after the other.
+  5. Club badges are allowed on thumbnails (owner accepts the risk), small, at the bottom.
+  6. The words must be true and answered in the film. Text is about the club or the money, never a stamp on a person.
+  7. Nothing important in the bottom right corner (YouTube shows the length there).
+  8. Forbidden: white sticker outlines, yellow text with a black edge, coloured backgrounds, old photos for a film about today, chopped heads.
+  9. Check at full size and at 320 px, next to the current winners, before sending. Give the owner the photo credits for the description.
