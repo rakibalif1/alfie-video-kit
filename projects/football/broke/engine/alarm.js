@@ -1,7 +1,7 @@
 // the alarm room. Uses the drawing tools of mistakes/engine/shop.js (loaded first): at(), sign(), cross(), print() ...
 // line(scene, line, club, {word:'picture'}, labels, {rum:'OUTLET'}): pictures named at a word come at that word, the gaps are filled from POOL[club], about one new picture every STEP seconds.
 const STEP=1.55,FIL={},SHORT=[],SEEN=new Set();
-const next=c=>{const q=POOL[c]||[];while(q.length){const k=q.shift();if(!SEEN.has(k)&&k in P){SEEN.add(k);return k}}SHORT.push(c);return null};
+const next=c=>{const q=POOL[c]||[];while(q.length){const k=q.shift();if(!SEEN.has(k)&&k in P){SEEN.add(k);return k}}if(c!='x'){SHORT.push(c);return null}const b=Object.keys(POOL).filter(z=>z!='x').sort((a,b)=>left(b)-left(a))[0];return left(b)?next(b):(SHORT.push(c),null)},left=c=>POOL[c].filter(k=>!SEEN.has(k)&&k in P).length;
 const view=k=>k in V?V[k][0]:[.5,.4,1];
 /* one picture: slow move, and a jump closer half way through when it stays longer */
 const MOV=[[1,1.12,0,0],[1.14,1.02,0,0],[1.1,1.1,-.035,.035],[1.1,1.1,.035,-.035],[1.02,1.16,0,-.02]];
@@ -48,8 +48,8 @@ function pound(t,r,v,end){const a=at(r);if(t<a||end!=null&&t>at(end))return;cons
 const RUM=[];
 function line(i,j,club,W2={},A=[],o={}){const q='s'+i+'.'+j,l=LN.filter(z=>z.scene=='s'+i)[j],a=l.start-.12,prev=j==0?a-.1:a,all=LN.indexOf(l),nx=LN[all+1],b=nx?nx.start-(nx.scene!=l.scene?.22:.12):TL.dur;
  const an=Object.entries(W2).map(([w,k])=>[w=='-'?prev:at(q+':'+w)-.12,k]).filter(z=>(z[1] in P)||(console.log('NO PICTURE '+z[1]),0)).sort((x,y)=>x[0]-y[0]);an.forEach(z=>SEEN.add(z[1]));
- LATER.push(()=>{const T=[...an];if(!T.length||T[0][0]>prev+.7)T.unshift([prev,null]);else T[0][0]=Math.min(T[0][0],prev);T.push([b]);
-  for(let n=0;n<T.length-1;n++){const[x,k]=T[n],y=T[n+1][0],m=Math.max(1,Math.round((y-x)/STEP));for(let g=0;g<m;g++){const kk=g==0&&k?k:next(club);if(kk)add(x+(y-x)*g/m,kk,g==0&&j==0&&n==0?{tr:'alarm'}:{})}}});
+ LATER[club=='x'?'push':'unshift'](()=>{const T=[...an];if(!T.length||T[0][0]>prev+.7)T.unshift([prev,null]);else T[0][0]=Math.min(T[0][0],prev);T.push([b]);
+  for(let n=0;n<T.length-1;n++){const[x,k]=T[n],y=T[n+1][0],m=Math.max(1,Math.round((y-x)/(club=='x'?2.4:STEP)));for(let g=0;g<m;g++){const kk=g==0&&k?k:next(club);if(kk)add(x+(y-x)*g/m,kk,g==0&&j==0&&n==0?{tr:'alarm'}:{})}}});
  if(o.rum){over(at(o.at?q+':'+o.at:q),b,t=>rumour(t,l.start,b,o.rum));CUES.push(['paper',l.start,0])}
  if(o.src)over(a,b,t=>src(t,a,b,o.src));
  const D={N:(t,r,s,e)=>wht(t,r,s,960,965,fit(s,'B8',120,1700),{end:e}),T:(t,r,s,e)=>blk(t,r,s,960,955,fit(s,'B8',140,1700),{end:e}),Y:(t,r,s,e)=>sign(t,r,s,960,945,fit(s,'B8',165,1700),{end:e}),R:(t,r,s,e)=>red(t,r,s,960,945,fit(s,'B8',165,1700),{end:e}),C:(t,r,v,p,z,s,e)=>count(t,r,v,p,z,s,e),W:(t,r,v,e)=>pound(t,r,v,e)};

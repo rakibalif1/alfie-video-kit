@@ -1,4 +1,10 @@
 {
+"ars01": [
+"Josh Kroenke",
+"CC BY-SA 4.0",
+"Chensiyuan",
+"https://commons.wikimedia.org/wiki/File:Josh_Kroenke.jpg"
+],
 "ars02": [
 "1 kai havertz 2026 (cropped)",
 "CC BY-SA 4.0",
@@ -89,6 +95,12 @@
 "West Midlands Police",
 "https://commons.wikimedia.org/wiki/File:Day_97_-_West_Midlands_Police_-_Police_horses_near_Villa_Park.jpg"
 ],
+"avl09": [
+"Inside Villa Park - geograph.org.uk - 1191451",
+"CC BY-SA 2.0",
+"Philip Halling",
+"https://commons.wikimedia.org/wiki/File:Inside_Villa_Park_-_geograph.org.uk_-_1191451.jpg"
+],
 "avl23": [
 "John McGinn 2023",
 "CC BY-SA 4.0",
@@ -100,6 +112,12 @@
 "CC0",
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Fabian_Hürzeler_24012026_(1).jpg"
+],
+"bha02": [
+"Kaoru Mitoma 2026",
+"CC BY-SA 4.0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_2026.jpg"
 ],
 "bha03": [
 "Yankuba Minteh 24012026 (1)",
@@ -185,11 +203,11 @@
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:AFC_Bournemouth_Players_27122025_(4).jpg"
 ],
-"bo203": [
-"AFC Bournemouth Players 27122025 (5)",
-"CC0",
+"bo204": [
+"Eli Junior Kroupi",
+"CC BY-SA 4.0",
 "Timmy96",
-"https://commons.wikimedia.org/wiki/File:AFC_Bournemouth_Players_27122025_(5).jpg"
+"https://commons.wikimedia.org/wiki/File:Eli_Junior_Kroupi.jpg"
 ],
 "bo205": [
 "Đorđe Petrović 27122025 (1)",
@@ -347,12 +365,6 @@
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Igor_Thiago_05092026_(2).jpg"
 ],
-"bre04": [
-"Mikkel Damsgaard 05092026 (1)",
-"CC0",
-"Timmy96",
-"https://commons.wikimedia.org/wiki/File:Mikkel_Damsgaard_05092026_(1).jpg"
-],
 "bre05": [
 "Nathan Collins 05092026 (1)",
 "CC0",
@@ -407,11 +419,29 @@
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Fábio_Carvalho_05092026_(1).jpg"
 ],
+"che01": [
+"Cole Palmer 20042025 (1) (cropped)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Cole_Palmer_20042025_(1)_(cropped).jpg"
+],
+"che02": [
+"Roméo Lavia 20042025 (1)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Roméo_Lavia_20042025_(1).jpg"
+],
 "che03": [
 "Trevoh Chalobah 20042025 (1)",
 "CC0",
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Trevoh_Chalobah_20042025_(1).jpg"
+],
+"che04": [
+"Malo Gusto 20042025 (1)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Malo_Gusto_20042025_(1).jpg"
 ],
 "che06": [
 "Fulham v Chelsea 20042025 (3)",
@@ -509,6 +539,24 @@
 "Chensiyuan",
 "https://commons.wikimedia.org/wiki/File:1_Daichi_Kamada_2026.jpg"
 ],
+"cry11": [
+"2023 09 09 arne mueseler 17 17 51 00742-Verbessert-RR (53284384393)",
+"CC BY-SA 2.0",
+"Arne Müseler from Salzburg, AT",
+"https://commons.wikimedia.org/wiki/File:2023_09_09_arne_mueseler_17_17_51_00742-Verbessert-RR_(53284384393).jpg"
+],
+"cry12": [
+"2023 09 09 arne mueseler 17 18 25 00744-Verbessert-RR (53283239287)",
+"CC BY-SA 2.0",
+"Arne Müseler from Salzburg, AT",
+"https://commons.wikimedia.org/wiki/File:2023_09_09_arne_mueseler_17_18_25_00744-Verbessert-RR_(53283239287).jpg"
+],
+"cry13": [
+"Holmesdale Stand, Selhurst Park",
+"CC BY 2.0",
+"Matt Churchill",
+"https://commons.wikimedia.org/wiki/File:Holmesdale_Stand,_Selhurst_Park.jpg"
+],
 "ev201": [
 "Air raid siren outside Hill Dickinson Stadium",
 "CC0",
@@ -604,6 +652,42 @@
 "CC0",
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:João_Virgínia_10052025_(1).jpg"
+],
+"eve21": [
+"Iliman Ndiaye France v Senegal 16 June 2026-243",
+"CC BY-SA 4.0",
+"Bryan Berlin",
+"https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg"
+],
+"eve22": [
+"Hill Dickinson Stadium Everton v Ipswich Town 2026 1",
+"CC BY 4.0",
+"Tomsk Toffee",
+"https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_Everton_v_Ipswich_Town_2026_1.jpg"
+],
+"eve23": [
+"Hill Dickinson Stadium Everton v Ipswich Town 2026 3",
+"CC BY 4.0",
+"Tomsk Toffee",
+"https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_Everton_v_Ipswich_Town_2026_3.jpg"
+],
+"eve24": [
+"Hill Dickinson Stadium exterior 2026 3",
+"CC BY-SA 4.0",
+"Tomsk Toffee",
+"https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_exterior_2026_3.jpg"
+],
+"eve25": [
+"Everton Sunderland 2026",
+"CC BY-SA 4.0",
+"Tomsk Toffee",
+"https://commons.wikimedia.org/wiki/File:Everton_Sunderland_2026.jpg"
+],
+"eve26": [
+"Hill Dickinson Stadium Everton bench 2026",
+"CC BY 4.0",
+"Tomsk Toffee",
+"https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_Everton_bench_2026.jpg"
 ],
 "fu201": [
 "Álvaro Arbeloa 07112026 (1)",
@@ -725,12 +809,6 @@
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(1).jpg"
 ],
-"hul02": [
-"Lewie Coyle 17102026 (1)",
-"CC0",
-"Timmy96",
-"https://commons.wikimedia.org/wiki/File:Lewie_Coyle_17102026_(1).jpg"
-],
 "hul03": [
 "Regan Slater 17102026 (1)",
 "CC0",
@@ -820,6 +898,54 @@
 "CC BY-SA 4.0",
 "James Cracknell",
 "https://commons.wikimedia.org/wiki/File:Portman_Road_02.jpg"
+],
+"ips12": [
+"Portman Road 04",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Portman_Road_04.jpg"
+],
+"ips13": [
+"Portman Road 07",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Portman_Road_07.jpg"
+],
+"ips14": [
+"Portman Road 09",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Portman_Road_09.jpg"
+],
+"ips15": [
+"Portman Road 12",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Portman_Road_12.jpg"
+],
+"ips16": [
+"Portman Road 15",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Portman_Road_15.jpg"
+],
+"ips17": [
+"Portman Road 18",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Portman_Road_18.jpg"
+],
+"ips19": [
+"Sir Bobby Robson statue",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Sir_Bobby_Robson_statue.jpg"
+],
+"ips20": [
+"Town v Millwall, Nov 2023",
+"CC BY-SA 4.0",
+"James Cracknell",
+"https://commons.wikimedia.org/wiki/File:Town_v_Millwall,_Nov_2023.jpg"
 ],
 "le201": [
 "Wilfried Gnonto 13092025 (1)",
@@ -1175,12 +1301,6 @@
 "Anthony Parkes",
 "https://commons.wikimedia.org/wiki/File:'Fred_the_Red'_at_Old_Trafford_Stadium_-_geograph.org.uk_-_5670088.jpg"
 ],
-"ne203": [
-"Nick Woltemade 24052026 (1)",
-"CC0",
-"Timmy96",
-"https://commons.wikimedia.org/wiki/File:Nick_Woltemade_24052026_(1).jpg"
-],
 "ne204": [
 "Jacob Ramsey 24052026 (1)",
 "CC0",
@@ -1373,11 +1493,83 @@
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Fulham_v_Nottingham_Forest_22122025_(12).jpg"
 ],
+"nfo21": [
+"NFFC City Ground Trent End 2025",
+"CC BY 4.0",
+"NottinghamNinja",
+"https://commons.wikimedia.org/wiki/File:NFFC_City_Ground_Trent_End_2025.jpg"
+],
+"nfo22": [
+"NFFC The Brian Clough Stand 2025",
+"CC BY 4.0",
+"NottinghamNinja",
+"https://commons.wikimedia.org/wiki/File:NFFC_The_Brian_Clough_Stand_2025.jpg"
+],
+"nfo23": [
+"NFFC The Bridgford Stand 2025",
+"CC BY 4.0",
+"NottinghamNinja",
+"https://commons.wikimedia.org/wiki/File:NFFC_The_Bridgford_Stand_2025.jpg"
+],
+"nfo24": [
+"River Trent and City Ground - geograph.org.uk - 8335672",
+"CC BY-SA 2.0",
+"DS Pugh",
+"https://commons.wikimedia.org/wiki/File:River_Trent_and_City_Ground_-_geograph.org.uk_-_8335672.jpg"
+],
+"nfo25": [
+"Fulham v Nottingham Forest 22122025 (4)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_v_Nottingham_Forest_22122025_(4).jpg"
+],
+"nfo26": [
+"Fulham v Nottingham Forest 22122025 (7)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_v_Nottingham_Forest_22122025_(7).jpg"
+],
+"nfo27": [
+"Callum Hudson-Odoi, Omari Hutchinson and Nikola Milenković 22122025 (1)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Callum_Hudson-Odoi,_Omari_Hutchinson_and_Nikola_Milenković_22122025_(1).jpg"
+],
+"nfo28": [
+"Fulham v Nottingham Forest 22122025 (14)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_v_Nottingham_Forest_22122025_(14).jpg"
+],
+"nfo29": [
+"Fulham v Nottingham Forest 22122025 (9)",
+"CC0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Fulham_v_Nottingham_Forest_22122025_(9).jpg"
+],
+"nfo31": [
+"Morgan Gibbs-White - Nottingham Forest - 2025",
+"CC0",
+"Sebalston",
+"https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_-_Nottingham_Forest_-_2025.jpg"
+],
+"o_bloom": [
+"Tony bloom",
+"CC BY-SA 3.0",
+"Photos by flipchip / LasVegasVegas.com",
+"https://commons.wikimedia.org/wiki/File:Tony_bloom.jpg"
+],
 "o_henry": [
 "John W Henry-Fenway",
 "CC BY-SA 4.0",
 "Webjedi",
 "https://commons.wikimedia.org/wiki/File:John_W_Henry-Fenway.jpg"
+],
+"o_henry2": [
+"Vålerenga - Liverpool John W. Henry (5999230953)",
+"CC BY-SA 2.0",
+"Inge Knoff from Oslo, Norway",
+"https://commons.wikimedia.org/wiki/File:Vålerenga_-_Liverpool_John_W._Henry_(5999230953).jpg"
 ],
 "o_kroe2": [
 "1 josh stan kroenke 2026",
@@ -1414,6 +1606,12 @@
 "CC BY-SA 4.0",
 "Bryan Berlin",
 "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D'Ivoire_v_Ecuador_14_June_2026-248.jpg"
+],
+"r_carr1": [
+"ÁlvaroCarreras",
+"CC BY 3.0",
+"Sport Lisboa e Benfica",
+"https://commons.wikimedia.org/wiki/File:ÁlvaroCarreras.jpg"
 ],
 "r_carr2": [
 "Partido Galicia - Panamá en Balaídos 102",
@@ -1456,6 +1654,12 @@
 "CC BY-SA 4.0",
 "Werner100359",
 "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_FC_Porto_(2025-09-25_UEFA_Euro_League_)_73.jpg"
+],
+"r_trent1": [
+"LFC Parade 2019 01 Trent Alexander-Arnold",
+"CC BY 2.0",
+"Eric The Fish from UK",
+"https://commons.wikimedia.org/wiki/File:LFC_Parade_2019_01_Trent_Alexander-Arnold.jpg"
 ],
 "r_trent2": [
 "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2100 by Stepro",
@@ -1552,6 +1756,12 @@
 "CC0",
 "Timmy96",
 "https://commons.wikimedia.org/wiki/File:Brian_Brobbey_05092026_(1).jpg"
+],
+"sun12": [
+"Dan Ballard",
+"CC BY-SA 4.0",
+"Timmy96",
+"https://commons.wikimedia.org/wiki/File:Dan_Ballard.jpg"
 ],
 "sun13": [
 "Reinildo Mandava 05092026 (1)",
@@ -1774,12 +1984,6 @@
 "CC0",
 "Fra Casa",
 "https://commons.wikimedia.org/wiki/File:Manchester_City_-_Burnley_31_Jan_2024.jpg"
-],
-"xmci3": [
-"Wolves and Man City players line up.jpg",
-"CC BY 4.0",
-"Bex.Walton",
-"https://commons.wikimedia.org/wiki/File:Wolves_and_Man_City_players_line_up.jpg"
 ],
 "xars1": [
 "1 arsenal crystal palace epl champions 2026.jpg",
@@ -2584,6 +2788,18 @@
 "CC BY-SA 4.0",
 "Chensiyuan",
 "https://commons.wikimedia.org/wiki/File:1_josh_stan_kroenke_2026.jpg"
+],
+"che51": [
+"Morgan Rogers England v Ghana 23 June 2026-034",
+"CC BY-SA 4.0",
+"Bryan Berlin",
+"https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Ghana_23_June_2026-034.jpg"
+],
+"che52": [
+"Morgan Rogers England v Panama 27 June 26-144",
+"CC BY-SA 4.0",
+"Bryan Berlin",
+"https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Panama_27_June_26-144.jpg"
 ],
 "t_bruno": [
 "Bruno Fernandes v PSG preseason 2026",

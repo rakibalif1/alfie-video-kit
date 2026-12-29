@@ -4,7 +4,7 @@ s0|F|tell|So which club is closest to going broke? I opened the accounts of all 
 s0|F|warm|Every club gets five alarm bells. Did it lose money last year? Did it lose money in four of the last five years? Do wages eat more than seventy pence of every pound? Does it owe more than it owns? And did the loss swallow more than a tenth of everything it earned?
 s0|F|clear|More bells, more danger. When two clubs have the same number of bells, the bigger hole goes higher.
 s0|F|tell|To be fair, nobody here is closing down tomorrow. But in eighteen of these clubs, the directors wrote that they can carry on because the owner supports them. So what if the owner stops?
-s0|F|excited|And stay close. There are January rumours on the way, with the name of who said it. And the number one club rings every single bell.
+s0|F|excited|And stay close. January rumours are on the way, each one with the name of who said it. And the number one club rings every single bell.
 s1|F|clear|Number twenty. Liverpool. No bells at all.
 s1|F|tell|They earned seven hundred and three million pounds, and made a profit of fifteen million. But there is one little note. Liverpool owe their parent company two hundred and eighteen million pounds, and the accounts say it can be asked for at any time.
 s1|F|dry|It is like owing your mum money. Nothing happens, as long as she likes you.[J]
@@ -54,7 +54,7 @@ s15|F|surprised|Brighton, the smart shoppers. Yet they lost fifty-six million, a
 s15|F|warm|He is a lifelong fan. So the alarm is loud, and everybody is calm.
 s15|F|curious|And there is talk that Brighton like the Korean striker Oh Hyeon-gyu of Besiktas.||And there is talk that Brighton like the Korean striker Oh Hyun-gyoo of Beshiktash.
 s16|F|clear|Number five. Leeds United. Four bells.
-s16|F|tell|To win promotion, Leeds spent big, and lost forty-nine million in one season. And their owners are reported to be looking for new investors.
+s16|F|tell|To win promotion, Leeds spent a lot of money, and lost forty-nine million in one season. And their owners are reported to be looking for new investors.
 s17|F|clear|Number four. Hull City. Four bells.
 s17|F|surprised|Hull paid one pound forty-two in wages, for every single pound they earned. And they owe more than they own.
 s17|F|dry|You do not need to be good at maths. In fact, it helps if you are not.[J]
