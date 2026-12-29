@@ -33,5 +33,5 @@ Make them in YouTube Studio: open the video > Edit > Clips / Create Short. Good 
 Look at Studio > Analytics > Reach. If the click rate is under 4%, change to thumbnail B.
 Facts were checked in December 2026. The list of all picture credits is in `CREDITS_all.txt`.
 G
-[ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4
+ffmpeg -v error -y -i full/picsmall.mp4 -i full/loud.wav -c:v copy -c:a aac -b:a 128k -movflags +faststart small.mp4; [ -f small.mp4 ] && cp small.mp4 pack/05_SMALL_COPY_$N.mp4
 ls -la pack
