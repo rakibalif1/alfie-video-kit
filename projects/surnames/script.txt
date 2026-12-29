@@ -1,0 +1,74 @@
+# scene|emotion|text shown in captions||spoken spelling (only if different). [JOKE] = short soft laugh after it. One storyteller (T = bf_emma)
+s0|firm|In 1996, the name Smith was beating Khan by more than 5,000 babies.||In nineteen ninety-six, the name Smith was beating Khan by more than five thousand babies.
+s0|surprised|Last year? By 330.||Last year? By three hundred and thirty.
+s0|curious|But Smith is not the real number one in Britain. The real one is hiding, inside four different names.
+s0|excited|Your surname is a message from a stranger, seven hundred years ago. It says what he did, where he lived, or who his dad was.
+s0|sly|And one name on this list means: I stand in old urine all day.
+s0|clear|So here are the 40 most common surnames, from official birth records. Every baby in England and Wales, for 30 years. Find yours.||So here are the forty most common surnames, from official birth records. Every baby in England and Wales, for thirty years. Find yours.
+s1|story|First, a problem. A medieval village. Six men. And all of them are called John.
+s1|story|So people say: John the baker. John on the hill. John, son of Will.
+s1|clear|Then comes the tax man, with a list. He writes the nickname down. The children keep it. And that is a surname.
+s2|firm|Number 40. Baker. No mystery. He baked. But the old word for a woman who baked? Baxter.||Number forty. Baker. No mystery. He baked. But the old word for a woman who baked? Baxter.
+s2|clear|39. Clark. That is a clerk. He could read and write, when almost nobody could.||Thirty-nine. Clark. That is a clerk. He could read and write, when almost nobody could.
+s2|sly|38. King. Sorry. Probably not royal. Often it was a nickname, for a man who played the king in the village show.||Thirty-eight. King. Sorry. Probably not royal. Often it was a nickname, for a man who played the king in the village show.
+s2|sly|So your royal blood was a costume. [JOKE]
+s2|serious|37. Hill. He lived near a hill. And no name on this list is falling faster. Half of the baby Hills are gone, in 30 years.||Thirty-seven. Hill. He lived near a hill. And no name on this list is falling faster. Half of the baby Hills are gone, in thirty years.
+s2|clear|36. Morris. From the name Maurice. It meant dark, like a Moor from North Africa.||Thirty-six. Morris. From the name Maurice. It meant dark, like a Moor from North Africa.
+s2|clear|35. Moore. Most of them lived by a moor. Wild, wet, empty land.||Thirty-five. Moore. Most of them lived by a moor. Wild, wet, empty land.
+s2|firm|34. Ward. The guard. He watched the walls while you slept.||Thirty-four. Ward. The guard. He watched the walls while you slept.
+s2|clear|33. Cooper. He made barrels. Beer, fish, butter, gunpowder. Everything travelled in a barrel.||Thirty-three. Cooper. He made barrels. Beer, fish, butter, gunpowder. Everything travelled in a barrel.
+s2|clear|32. Turner. He turned wood on a machine, and made your bowl and your spoon.||Thirty-two. Turner. He turned wood on a machine, and made your bowl and your spoon.
+s2|sly|31. Wood. He lived near a wood. But in old English, wood had a second meaning. Mad.||Thirty-one. Wood. He lived near a wood. But in old English, wood had a second meaning. Mad.
+s2|sly|Ask your grandmother which one you are. [JOKE]
+s3|firm|30. Martin. From Mars, the Roman god of war.||Thirty. Martin. From Mars, the Roman god of war.
+s3|sly|Perfect for Martin, who works in accounts, and is afraid of the printer. [JOKE]
+s3|curious|29. Jackson. The son of Jack. And Jack was a nickname for John. Remember that. We need it later.||Twenty-nine. Jackson. The son of Jack. And Jack was a nickname for John. Remember that. We need it later.
+s3|clear|28. Hall. He worked in the big house. He did not own it.||Twenty-eight. Hall. He worked in the big house. He did not own it.
+s3|surprised|27. Clarke. Again! But this one has an E at the end.||Twenty-seven. Clarke. Again! But this one has an E at the end.
+s3|excited|And look what one letter does. Put the two Clarks together, and they jump all the way up to number 11.||And look what one letter does. Put the two Clarks together, and they jump all the way up to number eleven.
+s3|clear|26. Harris. Son of Harry. 25. Green. He lived by the village green.||Twenty-six. Harris. Son of Harry. Twenty-five. Green. He lived by the village green.
+s3|story|24. Lewis. It means famous battle. It is the same name as Louis, the name of eighteen French kings.||Twenty-four. Lewis. It means famous battle. It is the same name as Louis, the name of eighteen French kings.
+s3|sly|23. White. Somebody looked at his hair once. Seven hundred years later, it is still in your passport. [JOKE]||Twenty-three. White. Somebody looked at his hair once. Seven hundred years later, it is still in your passport.
+s3|warm|22. Hughes. Son of Hugh. It means heart, and mind. 21. Edwards. Edward means the guard of riches.||Twenty-two. Hughes. Son of Hugh. It means heart, and mind. Twenty-one. Edwards. Edward means the guard of riches.
+s4|grave|Now stop for a second. Some famous names are almost gone. Last year, there were 23 baby Shakespeares.||Now stop for a second. Some famous names are almost gone. Last year, there were twenty-three baby Shakespeares.
+s4|grave|13 Darwins. And 9 Pankhursts. In the whole of England and Wales.||Thirteen Darwins. And nine Pankhursts. In the whole of England and Wales.
+s5|sly|Number 20. Walker. You think: he walked. He did. In urine.||Number twenty. Walker. You think: he walked. He did. In urine.
+s5|story|New wool cloth was stiff and greasy. So men stood in a tub of old urine, and walked on the cloth, for hours. That made it clean, and thick.
+s5|sly|In other towns, the same job was called Fuller, or Tucker. So Mr Walker, Mr Fuller and Mr Tucker, you shared a tub. [JOKE]||In other towns, the same job was called Fuller, or Tucker. So Mister Walker, Mister Fuller and Mister Tucker, you shared a tub.
+s5|clear|19. Wright. It means maker. He made carts, wheels and ships. That is why a person who makes plays is a playwright.||Nineteen. Wright. It means maker. He made carts, wheels and ships. That is why a person who makes plays is a playwright.
+s5|clear|18. Thompson. The son of Tom. The P means nothing. It just moved in, and never left. [JOKE]||Eighteen. Thompson. The son of Tom. The P means nothing. It just moved in, and never left.
+s5|clear|17. Robinson. Son of Robin. And Robin was a pet name for Robert.||Seventeen. Robinson. Son of Robin. And Robin was a pet name for Robert.
+s5|warm|16. Patel. In Gujarat, in India, the Patel was the head of the village.||Sixteen. Patel. In Gujarat, in India, the Patel was the head of the village.
+s5|clear|15. Roberts. Robert again. It means bright fame. 14. Wilson. The son of Will.||Fifteen. Roberts. Robert again. It means bright fame. Fourteen. Wilson. The son of Will.
+s5|curious|13. Johnson. The son of John. Keep counting. That is two for John.||Thirteen. Johnson. The son of John. Keep counting. That is two for John.
+s5|sly|12. Thomas. It means twin. So somewhere, there is another one of you. [JOKE]||Twelve. Thomas. It means twin. So somewhere, there is another one of you.
+s5|excited|11. Evans. And Evan is John, in Welsh. That is three.||Eleven. Evans. And Evan is John, in Welsh. That is three.
+s6|warm|Ten names left. If yours has not come yet, press subscribe while you wait.
+s6|firm|Number 10. Davies. The son of David. Very big in Wales, because David is the saint of Wales.||Number ten. Davies. The son of David. Very big in Wales, because David is the saint of Wales.
+s6|warm|9. Hussain. In Arabic, it means good, and handsome.||Nine. Hussain. In Arabic, it means good, and handsome.
+s6|sly|Every Hussain watching this already knew that. [JOKE]
+s6|clear|8. Brown. He had brown hair, or brown clothes. And in those days, that was enough effort. [JOKE]||Eight. Brown. He had brown hair, or brown clothes. And in those days, that was enough effort.
+s6|warm|7. Ali. It means high, and noble. 6. Ahmed. It means the one who is praised.||Seven. Ali. It means high, and noble. Six. Ahmed. It means the one who is praised.
+s6|story|Now look at this. Many families from Pakistan and Bangladesh had no fixed surname. The last name was just another given name.
+s6|curious|Then they came to Britain. The form said: surname. They wrote one down. The children kept it. Just like those six Johns.
+s7|firm|Number 5. Taylor. The cutter. From a French word, because in 1066 the Normans came from France, and brought their words with them.||Number five. Taylor. The cutter. From a French word, because in ten sixty-six the Normans came from France, and brought their words with them.
+s7|firm|Number 4. Khan. This one is a title. A khan was a ruler, on the grasslands of Asia. Like Genghis Khan.||Number four. Khan. This one is a title. A khan was a ruler, on the grasslands of Asia. Like Genghis Khan.
+s7|sly|So on this list, King was a costume. And Khan was the real king.
+s7|story|Number 3. Williams. William the Conqueror won England in 1066. And suddenly, everybody called their son William.||Number three. Williams. William the Conqueror won England in ten sixty-six. And suddenly, everybody called their son William.
+s7|clear|It is like naming your baby after the man who took your house. [JOKE]
+s8|curious|Number 2. Jones. Say it slowly. Jones. Johns. John's child.||Number two. Jones. Say it slowly. Jones. Johns. John's child.
+s8|surprised|The old Welsh alphabet did not even have a letter J. And Wales is full of Joneses.||The old Welsh alphabet did not even have a letter Jay. And Wales is full of Joneses.
+s8|excited|So now, count. Jackson. Johnson. Evans. Jones. Four names, one John. More than 300,000 babies.||So now, count. Jackson. Johnson. Evans. Jones. Four names, one John. More than three hundred thousand babies.
+s8|firm|That is the real number one. Britain is a country of Johns.
+s9|firm|But on paper, number 1 is Smith. He hit hot metal. He made the nails, the horseshoes, the ploughs and the swords.||But on paper, number one is Smith. He hit hot metal. He made the nails, the horseshoes, the ploughs and the swords.
+s9|clear|Every village needed one. And so did every country. Schmidt, in Germany. Kowalski, in Poland. Haddad, in Arabic. And in Italy, Ferrari.
+s9|sly|Yes. A Ferrari is just a very expensive Smith. [JOKE]
+s10|serious|But that list counts 30 years. Now look at last year alone.||But that list counts thirty years. Now look at last year alone.
+s10|firm|1, Smith. 2, Khan. 3, Ahmed. 4, Ali. 5, Jones.||One, Smith. Two, Khan. Three, Ahmed. Four, Ali. Five, Jones.
+s10|surprised|And Singh jumps from 46th to seventh. It means lion. Kaur is tenth. Many people translate it as princess.||And Singh jumps from forty-sixth to seventh. It means lion. Core is tenth. Many people translate it as princess.
+s10|excited|And the fastest climber of all? Gurung, from the mountains of Nepal. In 1996, three babies. Last year, 352.||And the fastest climber of all? Goo-roong, from the mountains of Nepal. In nineteen ninety-six, three babies. Last year, three hundred and fifty-two.
+s10|curious|If the gap keeps closing, Khan could be number one very soon. Nobody knows.
+s11|story|But look where the old names came from. Taylor is French. Thomas is from the Middle East. Martin is Roman.
+s11|warm|So many names here began the same way. Somebody arrived. And somebody with a pen asked: who are you?
+s11|warm|So, who are you? Write your surname in the comments, and what it means.
+s11|sly|Subscribe, and send this to a friend. If you know a Walker, be gentle. [JOKE]
