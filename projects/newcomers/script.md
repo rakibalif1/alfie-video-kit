@@ -46,7 +46,7 @@ Spine: one English sentence with seven missing words. Each arrival gives one wor
 [story] A man called Barates came here all the way from Palmyra in Syria. He made it for his wife.
 [story] Her name was Regina. She was British. She had been his slave. He freed her, and he married her.
 [tender] The big letters are in Latin. But at the bottom, he added one line in his own language.
-[tender] It says: Regina, the freed woman of Barates. Alas.
+[tender] It says this: Regina, the freed woman of Barates. Alas.
 [tender] He was more than two thousand miles from home. And he wrote his grief in the only words that felt right.
 [story] The Romans left their roads behind them. In Latin, a paved road was strata.
 [warm] Our second word. Street.
@@ -113,7 +113,7 @@ Spine: one English sentence with seven missing words. Each arrival gives one wor
 ## 12 THE SENTENCE
 [warm] Now, look at our sentence again.
 [tender] On Thursday, they shared beef curry with a refugee, in a street by the Thames.
-[warm] Seven words. Seven arrivals. And it is just a normal English sentence.
+[warm] Seven words, and seven arrivals. And it is just a normal English sentence.
 [story] So where do British people come from? Go back far enough, and every family in Britain came from somewhere else.
 [warm] And if you came last year, or last week, you are not outside this story. You are on its newest page.
 [curious] English is still collecting words. Shampoo came from Hindi. Sofa came from Arabic.
