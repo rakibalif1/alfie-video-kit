@@ -26,4 +26,4 @@ TAGS
 surname meanings, most common surnames uk, british surnames, last name meaning, what does my surname mean, english surnames origin, welsh surnames, smith surname, jones surname, khan surname, patel surname, walker surname meaning, family history, genealogy, common last names
 
 PINNED COMMENT
-What is your surname, and what does it mean? If it is not in the top 40, write it here and I will look up the meaning.
+What is your surname, and what does it mean? Is it in the top 40?
