@@ -2,9 +2,9 @@
  "title": "Newcomers",
  "narrator": "Z",
  "voices": {
-  "L": [
-   "bm_lewis",
-   0.92,
+  "T": [
+   "bf_alice",
+   0.97,
    "en-gb"
   ]
  },
@@ -165,7 +165,7 @@
  },
  "lines": [
   {
-   "who": "L",
+   "who": "T",
    "emotion": "JOKE",
    "text": "= short soft laugh after the line.",
    "say": "= short soft laugh after the line.",
@@ -173,7 +173,7 @@
    "scene": "s0"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "The people who built Stonehenge almost disappeared.",
    "say": "The people who built Stonehenge almost disappeared.",
@@ -181,7 +181,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Within a few hundred years, about ninety percent of the ancestry in Britain had changed.",
    "say": "Within a few hundred years, about ninety percent of the ancestry in Britain had changed.",
@@ -189,7 +189,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "New people had come, by sea.",
    "say": "New people had come, by sea.",
@@ -197,7 +197,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "It was not the first time. And it was not the last.",
    "say": "It was not the first time. And it was not the last.",
@@ -205,7 +205,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "curious",
    "text": "So where do British people really come from?",
    "say": "So where do British people really come from?",
@@ -213,7 +213,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Look at this simple English sentence. Seven words are missing.",
    "say": "Look at this simple English sentence. Seven words are missing.",
@@ -221,7 +221,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Each one was brought here by a different group of newcomers.",
    "say": "Each one was brought here by a different group of newcomers.",
@@ -229,7 +229,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Stay with me, and by the end, you will be able to read it.",
    "say": "Stay with me, and by the end, you will be able to read it.",
@@ -237,7 +237,7 @@
    "scene": "s1"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Twelve thousand years ago, Britain was not an island.",
    "say": "Twelve thousand years ago, Britain was not an island.",
@@ -245,7 +245,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "You could walk here from Europe, across land that is now under the North Sea.",
    "say": "You could walk here from Europe, across land that is now under the North Sea.",
@@ -253,7 +253,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "And people did. They followed the animals.",
    "say": "And people did. They followed the animals.",
@@ -261,7 +261,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "curious",
    "text": "This is one of them. Cheddar Man. He lived about ten thousand years ago.",
    "say": "This is one of them. Cheddar Man. He lived about ten thousand years ago.",
@@ -269,7 +269,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "His DNA says he probably had dark skin, and light eyes.",
    "say": "His DNA says he probably had dark skin, and light eyes.",
@@ -277,7 +277,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "careful",
    "text": "Scientists are still careful about the exact colour.",
    "say": "Scientists are still careful about the exact colour.",
@@ -285,7 +285,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Then the ice melted, and the sea rose. About eight thousand years ago, Britain became an island.",
    "say": "Then the ice melted, and the sea rose. About eight thousand years ago, Britain became an island.",
@@ -293,7 +293,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "From now on, everybody would need a boat.",
    "say": "From now on, everybody would need a boat.",
@@ -301,7 +301,7 @@
    "scene": "s2"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Six thousand years ago, the first farmers arrived. Their ancestors came from around the Aegean Sea, near Greece and Turkey.",
    "say": "Six thousand years ago, the first farmers arrived. Their ancestors came from around the Uh-jee-un Sea, near Greece and Turkey.",
@@ -309,7 +309,7 @@
    "scene": "s3"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "They brought sheep, wheat and pottery. And later, they raised these stones.",
    "say": "They brought sheep, wheat and pottery. And later, they raised these stones.",
@@ -317,7 +317,7 @@
    "scene": "s3"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Then came the Beaker people. We named them after the cups in their graves.",
    "say": "Then came the Beaker people. We named them after the cups in their graves.",
@@ -325,7 +325,7 @@
    "scene": "s3"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "And the families who built Stonehenge almost disappear from the record.",
    "say": "And the families who built Stonehenge almost disappear from the record.",
@@ -333,7 +333,7 @@
    "scene": "s3"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "careful",
    "text": "Was it disease? Was it war? Nobody knows for sure.",
    "say": "Was it disease? Was it war? Nobody knows for sure.",
@@ -341,7 +341,7 @@
    "scene": "s3"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "What language did they speak? We do not know one single word of it.",
    "say": "What language did they speak? We do not know one single word of it.",
@@ -349,7 +349,7 @@
    "scene": "s3"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "About three thousand years ago, more families crossed the sea, from what is now France.",
    "say": "About three thousand years ago, more families crossed the sea, from what is now France.",
@@ -357,7 +357,7 @@
    "scene": "s4"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "careful",
    "text": "They may have brought the Celtic languages. Welsh and Gaelic are still alive today.",
    "say": "They may have brought the Celtic languages. Welsh and Gaelic are still alive today.",
@@ -365,7 +365,7 @@
    "scene": "s4"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "And they gave us names that nobody could remove. The name of this river is more than two thousand years old.",
    "say": "And they gave us names that nobody could remove. The name of this river is more than two thousand years old.",
@@ -373,7 +373,7 @@
    "scene": "s4"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Our first word. Thames.",
    "say": "Our first word. Thames.",
@@ -381,7 +381,7 @@
    "scene": "s4"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "In the year forty-three, a Roman army landed.",
    "say": "In the year forty-three, a Roman army landed.",
@@ -389,7 +389,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "But it was not only an army of Italians. On Hadrian's Wall, there were people from Syria, from Romania, and from North Africa.",
    "say": "But it was not only an army of Italians. On Hadrian's Wall, there were people from Syria, from Romania, and from North Africa.",
@@ -397,7 +397,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "And newcomers were cold, even then. In this letter, somebody sends a soldier a parcel. Socks. And two pairs of underpants.",
    "say": "And newcomers were cold, even then. In this letter, somebody sends a soldier a parcel. Socks. And two pairs of underpants.",
@@ -405,7 +405,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Now look at this stone. It is a grave.",
    "say": "Now look at this stone. It is a grave.",
@@ -413,7 +413,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "A man called Barates came here all the way from Palmyra in Syria. He made it for his wife.",
    "say": "A man called Bah-rah-tays came here all the way from Palmyra in Syria. He made it for his wife.",
@@ -421,7 +421,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Her name was Regina. She was British. She had been his slave. He freed her, and he married her.",
    "say": "Her name was Re-jeena. She was British. She had been his slave. He freed her, and he married her.",
@@ -429,7 +429,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "The big letters are in Latin. But at the bottom, he added one line in his own language.",
    "say": "The big letters are in Latin. But at the bottom, he added one line in his own language.",
@@ -437,7 +437,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "It says: Regina, the freed woman of Barates. Alas.",
    "say": "It says: Re-jeena, the freed woman of Bah-rah-tays. Alas.",
@@ -445,7 +445,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "He was more than two thousand miles from home. And he wrote his grief in the only words that felt right.",
    "say": "He was more than two thousand miles from home. And he wrote his grief in the only words that felt right.",
@@ -453,7 +453,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "The Romans left their roads behind them. In Latin, a paved road was strata.",
    "say": "The Romans left their roads behind them. In Latin, a paved road was strah-ta.",
@@ -461,7 +461,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Our second word. Street.",
    "say": "Our second word. Street.",
@@ -469,7 +469,7 @@
    "scene": "s5"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Around the year four hundred and ten, Rome let go of Britain.",
    "say": "Around the year four hundred and ten, Rome let go of Britain.",
@@ -477,7 +477,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "And boats came again, from the lands we now call Germany, Denmark and the Netherlands.",
    "say": "And boats came again, from the lands we now call Germany, Denmark and the Netherlands.",
@@ -485,7 +485,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "In old graves in the east of England, about three quarters of the ancestry came from across that sea.",
    "say": "In old graves in the east of England, about three quarters of the ancestry came from across that sea.",
@@ -493,7 +493,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "curious",
    "text": "One of these peoples was called the Angles. Their new home became the land of the Angles. England.",
    "say": "One of these peoples was called the Angles. Their new home became the land of the Angles. England.",
@@ -501,7 +501,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "So yes. Even the word England came here by boat.",
    "say": "So yes. Even the word England came here by boat.",
@@ -509,7 +509,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "In one of their graves, in Kent, lies a girl of about eleven. About a third of her ancestry was West African.",
    "say": "In one of their graves, in Kent, lies a girl of about eleven. About a third of her ancestry was West African.",
@@ -517,7 +517,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "She was buried next to her relatives, with a comb and a spoon. She was simply one of the family.",
    "say": "She was buried next to her relatives, with a comb and a spoon. She was simply one of the family.",
@@ -525,7 +525,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "They named a day of the week after their god of thunder.",
    "say": "They named a day of the week after their god of thunder.",
@@ -533,7 +533,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Our third word. Thursday.",
    "say": "Our third word. Thursday.",
@@ -541,7 +541,7 @@
    "scene": "s6"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "In the year seven hundred and ninety-three, ships came out of the mist at Lindisfarne. The Vikings killed the monks, and took the gold.",
    "say": "In the year seven hundred and ninety-three, ships came out of the mist at Lindisfarne. The Vikings killed the monks, and took the gold.",
@@ -549,7 +549,7 @@
    "scene": "s7"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "First they came to steal. Then they came to stay.",
    "say": "First they came to steal. Then they came to stay.",
@@ -557,7 +557,7 @@
    "scene": "s7"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "They farmed, they married, and they changed the way we speak. Sky. Egg. Knife. Window.",
    "say": "They farmed, they married, and they changed the way we speak. Sky. Egg. Knife. Window.",
@@ -565,7 +565,7 @@
    "scene": "s7"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Even husband is a Viking word. It means master of the house. Not every wife has been informed.",
    "say": "Even husband is a Viking word. It means master of the house. Not every wife has been informed.",
@@ -573,7 +573,7 @@
    "scene": "s7"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "And they gave English one tiny word, that you use every single day.",
    "say": "And they gave English one tiny word, that you use every single day.",
@@ -581,7 +581,7 @@
    "scene": "s7"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Our fourth word. They.",
    "say": "Our fourth word. They.",
@@ -589,7 +589,7 @@
    "scene": "s7"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Ten sixty-six. William of Normandy crosses the Channel. The English king dies in the battle.",
    "say": "Ten sixty-six. William of Normandy crosses the Channel. The English king dies in the battle.",
@@ -597,7 +597,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "There were not many Normans. But they took almost everything.",
    "say": "There were not many Normans. But they took almost everything.",
@@ -605,7 +605,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "About four thousand English lords lost their land. Around two hundred Normans got it.",
    "say": "About four thousand English lords lost their land. Around two hundred Normans got it.",
@@ -613,7 +613,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "For three hundred years, the kings of England spoke French as their first language.",
    "say": "For three hundred years, the kings of England spoke French as their first language.",
@@ -621,7 +621,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "You can still hear who did the work. The English farmer kept the cow. The French lord ate the beef.",
    "say": "You can still hear who did the work. The English farmer kept the cow. The French lord ate the beef.",
@@ -629,7 +629,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Our fifth word. Beef.",
    "say": "Our fifth word. Beef.",
@@ -637,7 +637,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "But this story has closed doors too. The Normans had brought Jewish families from France.",
    "say": "But this story has closed doors too. The Normans had brought Jewish families from France.",
@@ -645,7 +645,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "In twelve ninety, the king ordered every Jew to leave England. About three thousand people.",
    "say": "In twelve ninety, the king ordered every Jew to leave England. About three thousand people.",
@@ -653,7 +653,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "They were not allowed back for more than three hundred and sixty years.",
    "say": "They were not allowed back for more than three hundred and sixty years.",
@@ -661,7 +661,7 @@
    "scene": "s8"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Now France, in sixteen eighty-five. The king makes the Protestant religion a crime.",
    "say": "Now France, in sixteen eighty-five. The king makes the Protestant religion a crime.",
@@ -669,7 +669,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "About fifty thousand people escape to England. They are called Huguenots.",
    "say": "About fifty thousand people escape to England. They are called Hyoo-guh-nots.",
@@ -677,7 +677,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "They were weavers and clockmakers. And they brought a French word that English did not have.",
    "say": "They were weavers and clockmakers. And they brought a French word that English did not have.",
@@ -685,7 +685,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Our sixth word. Refugee.",
    "say": "Our sixth word. Refugee.",
@@ -693,7 +693,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "They built this church in East London, in seventeen forty-three.",
    "say": "They built this church in East London, in seventeen forty-three.",
@@ -701,7 +701,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Later, Jewish families escaped here from the Russian Empire. In eighteen ninety-eight, the church became a synagogue.",
    "say": "Later, Jewish families escaped here from the Russian Empire. In eighteen ninety-eight, the church became a synagogue.",
@@ -709,7 +709,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Then families came from Bangladesh. In nineteen seventy-six, the synagogue became a mosque.",
    "say": "Then families came from Bangladesh. In nineteen seventy-six, the synagogue became a mosque.",
@@ -717,7 +717,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "The same walls. The same door.",
    "say": "The same walls. The same door.",
@@ -725,7 +725,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "And high on the wall, the first refugees left a sundial, with two words in Latin. Umbra sumus. We are shadow.",
    "say": "And high on the wall, the first refugees left a sundial, with two words in Latin. Oom-bra soo-mooss. We are shadow.",
@@ -733,7 +733,7 @@
    "scene": "s9"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "But Britain did not only wait for boats. It sent them.",
    "say": "But Britain did not only wait for boats. It sent them.",
@@ -741,7 +741,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "British ships carried more than three million Africans into slavery. Around four hundred thousand of them did not survive the journey.",
    "say": "British ships carried more than three million Africans into slavery. Around four hundred thousand of them did not survive the journey.",
@@ -749,7 +749,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Britain ruled India, and lands on every continent. And it told the people there: you are British too.",
    "say": "Britain ruled India, and lands on every continent. And it told the people there: you are British too.",
@@ -757,7 +757,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "One of them was Dean Mahomed, from Patna. In eighteen ten, he opened a curry house in London.",
    "say": "One of them was Dean Ma-hommed, from Patna. In eighteen ten, he opened a curry house in London.",
@@ -765,7 +765,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Two years later, he was bankrupt. Britain was not ready for curry. I think it is ready now.",
    "say": "Two years later, he was bankrupt. Britain was not ready for curry. I think it is ready now.",
@@ -773,7 +773,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "The word probably comes from Tamil, in South India.",
    "say": "The word probably comes from Tamil, in South India.",
@@ -781,7 +781,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "And that is our seventh word. Curry.",
    "say": "And that is our seventh word. Curry.",
@@ -789,7 +789,7 @@
    "scene": "s10"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Nineteen forty. The Battle of Britain. In this squadron, most of the pilots are Polish. It was one of the best in the whole battle.",
    "say": "Nineteen forty. The Battle of Britain. In this squadron, most of the pilots are Polish. It was one of the best in the whole battle.",
@@ -797,7 +797,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "June nineteen forty-eight. The Empire Windrush brings more than a thousand passengers. Most of them came from the Caribbean.",
    "say": "June nineteen forty-eight. The Empire Windrush brings more than a thousand passengers. Most of them came from the Caribbean.",
@@ -805,7 +805,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "They drove the buses. They nursed the sick. And many were refused a room, because of the colour of their skin.",
    "say": "They drove the buses. They nursed the sick. And many were refused a room, because of the colour of their skin.",
@@ -813,7 +813,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "grave",
    "text": "Seventy years later, the government had to say sorry, because it had treated some of them as illegal in their own home.",
    "say": "Seventy years later, the government had to say sorry, because it had treated some of them as illegal in their own home.",
@@ -821,7 +821,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Nineteen seventy-two. Uganda throws out its Asian families. They get ninety days. About twenty-seven thousand land in Britain, many with one suitcase.",
    "say": "Nineteen seventy-two. Uganda throws out its Asian families. They get ninety days. About twenty-seven thousand land in Britain, many with one suitcase.",
@@ -829,7 +829,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "Today, about one in six people in England and Wales was born in another country.",
    "say": "Today, about one in six people in England and Wales was born in another country.",
@@ -837,7 +837,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "careful",
    "text": "People here have argued about newcomers for hundreds of years. They still do. That is part of the story too.",
    "say": "People here have argued about newcomers for hundreds of years. They still do. That is part of the story too.",
@@ -845,7 +845,7 @@
    "scene": "s11"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Now, look at our sentence again.",
    "say": "Now, look at our sentence again.",
@@ -853,7 +853,7 @@
    "scene": "s12"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "tender",
    "text": "On Thursday, they shared beef curry with a refugee, in a street by the Thames.",
    "say": "On Thursday, they shared beef curry with a refugee, in a street by the Thames.",
@@ -861,7 +861,7 @@
    "scene": "s12"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Seven words. Seven arrivals. And it is just a normal English sentence.",
    "say": "Seven words. Seven arrivals. And it is just a normal English sentence.",
@@ -869,7 +869,7 @@
    "scene": "s12"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "story",
    "text": "So where do British people come from? Go back far enough, and every family in Britain came from somewhere else.",
    "say": "So where do British people come from? Go back far enough, and every family in Britain came from somewhere else.",
@@ -877,7 +877,7 @@
    "scene": "s12"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "And if you came last year, or last week, you are not outside this story. You are on its newest page.",
    "say": "And if you came last year, or last week, you are not outside this story. You are on its newest page.",
@@ -885,7 +885,7 @@
    "scene": "s12"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "curious",
    "text": "English is still collecting words. Shampoo came from Hindi. Sofa came from Arabic.",
    "say": "English is still collecting words. Shampoo came from Hindi. Sofa came from Arabic.",
@@ -893,7 +893,7 @@
    "scene": "s12"
   },
   {
-   "who": "L",
+   "who": "T",
    "emotion": "warm",
    "text": "Which word did your language give to English? Tell me in the comments. And subscribe, for more stories like this one.",
    "say": "Which word did your language give to English? Tell me in the comments. And subscribe, for more stories like this one.",

@@ -651,3 +651,7 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## CLUBOPEDIA: SCHEDULE AND BIG SIX THUMBNAIL (Dec 29 2026)
 - Owner's schedule: 29 Lazio (but Liverpool was public early on 29: asked), 30 names, 31 most expensive mistake, 1 Jan size ("How Big Is Your Club"), 2 Jan 10:00 Arsenal (re-check after Arsenal v Fulham on 30 Dec). Suggested: 3 Jan Man City, 4 Jan stadium secrets, 5 Jan rivalries.
 - Big Six thumbnail for the size film: size/thumb_bigsix.mjs (one real player per club in the club shirt, so badges come from the photo, never drawn logos). Sent to the owner Dec 29.
+
+
+## OWNER RULE (from Dec 28 2026, holds for EVERY channel): NEVER THE VOICE bm_lewis
+- The owner rejected the old man's voice bm_lewis (and its Chatterbox copy). Storytellers are ladies the owner likes: bf_alice first, also bf_emma and bf_isabella. The UK history film was recorded again for this reason (Dec 29).
