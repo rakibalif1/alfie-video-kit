@@ -14,7 +14,7 @@ CHAPTERS
 
 Which one was the worst? And which mistake of your own club did we forget? Tell us in the comments, and tell us what you want to see next. Send this to a friend who always buys the wrong thing, and subscribe to Clubopedia.
 
-Thumbnail photos: Paul Pogba by Gilzetbase (CC BY-SA 4.0, edited).
+Thumbnail photos: Paul Pogba by Gilzetbase, stadium by Oltnilhn (CC BY-SA 4.0, edited).
 
 HOW THE RANKING WORKS
 What the club paid, minus what it got back when the player left. Wages, loan fees and inflation are not counted. Clubs often keep fees secret, so most numbers are the ones reported by the press ("about"). Where reports disagree we say so: Nottingham Forest's fee is £20 million at Sky Sports and £10 million in other reports, and Newcastle, Brighton, Crystal Palace and Chelsea's sale prices are estimates. Coventry's number is the difference between the reported price of their stadium in 2022 and in 2025. We chose one story for every club: some clubs have other expensive ones.
