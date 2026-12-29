@@ -4,6 +4,7 @@
 3. White + yellow letters on dark, at most one red label. Everything readable at 168 x 94 pixels: make that small sheet every time.
 4. Three really different ideas per film (one big face, a row to choose from, a map or before/after), not three colours of one idea.
 5. CC BY / CC BY-SA pictures are allowed when the photographer is named in the description ("Thumbnail: adapted from ...").
+6. BEST RECIPE (Dec 29 evening, owner wants punchy clickbait): ONE huge extreme face from a famous old painting (public domain) on the right, 2 to 4 giant words left that talk to YOU or shock ("YOUR NAME MEANS WHAT?!"). Look first at the 20 most viewed videos of the topic. A different painting per film. The film must answer it. Example: projects/surnames/thumbs.mjs, evidence thumbs_research.md there.
 Evidence: projects/topics/channel_study_2026-12-29.md. Example code: projects/newcomers/thumbs_v2.mjs.
 
 # Titles, thumbnails and jokes (owner, Dec 24 2026)
