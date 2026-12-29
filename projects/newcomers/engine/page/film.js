@@ -4,7 +4,7 @@ const L=TL.lines;function at(l,w){if(l>=L.length)return TL.dur;if(w==null)return
 S.forEach(s=>{s.a=at(s[0],s[1])-(s[2].e??.22)});S.sort((x,y)=>x.a-y.a);S[0].a=0;S.forEach((s,i)=>{s.b=i+1<S.length?S[i+1].a:TL.dur+1;s.o=s[2]});
 // short pictures borrow a little time from a long neighbour; pictures with a name label need more
 S.forEach(s=>{s.a0=s.a;s.b0=s.b});O.forEach(o=>{if(o.k=='lab'){const t=at(...o.t)+.24,q=S.find(x=>x.a0<=t&&x.b0>t);if(q){q.lab=1;o.q=q}}});
-for(let r=0;r<3;r++)S.forEach((s,i)=>{const len=x=>x.b-x.a,want=s.lab?2.5:1.5,keep=x=>x.lab?2.6:2,n=S[i+1],p=S[i-1];if(s.o.quick)return;let m=want-len(s);if(m>.05&&n&&!n.o.quick){const g=Math.max(0,Math.min(m,(n[1]==null?.15:.5)-(s.b-s.b0),len(n)-keep(n)));s.b+=g;n.a+=g;m-=g}if(m>.05&&p&&!p.o.quick&&i>1){const g=Math.max(0,Math.min(m,.8-(s.a0-s.a),len(p)-keep(p)));s.a-=g;p.b-=g}});
+for(let r=0;r<3;r++)S.forEach((s,i)=>{const len=x=>x.b-x.a,want=s.lab?2.5:1.5,keep=x=>x.lab?2.6:2,n=S[i+1],p=S[i-1];if(s.o.quick)return;let m=want-len(s);if(m>.05&&n&&!n.o.quick){const g=Math.max(0,Math.min(m,(n[1]==null?.15:.5)-(s.b-s.b0),len(n)-keep(n)));s.b+=g;n.a+=g;m-=g}if(m>.05&&p&&!p.o.quick&&i>1){const g=Math.max(0,Math.min(m,(WD.some(w=>w.l==p[0])&&s[0]!=p[0]?0:.8)-(s.a0-s.a),len(p)-keep(p)));s.a-=g;p.b-=g}});
 // ---------- WebGL painting camera
 const gl=$('#gl').getContext('webgl2',{preserveDrawingBuffer:true,antialias:false}),VS=`#version 300 es
 in vec2 p;out vec2 v;void main(){v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}`,FS=`#version 300 es

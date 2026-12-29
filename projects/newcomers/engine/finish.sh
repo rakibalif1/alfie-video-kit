@@ -4,7 +4,7 @@ cd /home/user/newcomers/full; mkdir -p final; N=where_british_people_come_from_l
 python3 - <<'P'
 import json
 T=json.load(open('tl.json'));s=[l['start'] for l in T['lines']]
-C=[(0,'The people who vanished'),(s[8],'When Britain was not an island'),(s[16],'The people of Stonehenge'),(s[22],'Word 1: a name older than Rome'),(s[26],'Word 2: the Romans'),(s[37],'Word 3: how England got its name'),(s[46],'Word 4: the Vikings'),(s[52],'Word 5: 1066'),(s[61],'Word 6: the refugees'),(s[70],'Word 7: the empire'),(s[77],'The last hundred years'),(s[84],'The sentence, complete')]
+C=[(0,'The people who disappeared'),(s[8],'When Britain was not an island'),(s[16],'The people of Stonehenge'),(s[22],'Word 1: a name older than Rome'),(s[26],'Word 2: the Romans'),(s[37],'Word 3: how England got its name'),(s[46],'Word 4: the Vikings'),(s[52],'Word 5: 1066'),(s[61],'Word 6: the refugees'),(s[70],'Word 7: the empire'),(s[77],'The last hundred years'),(s[84],'The sentence, complete')]
 o=';FFMETADATA1\ntitle=Where Do British People Come From? 10,000 Years of Newcomers\n'
 for (a,n),b in zip(C,[c[0] for c in C[1:]]+[T['dur']]): o+=f'[CHAPTER]\nTIMEBASE=1/1000\nSTART={int(a*1000)}\nEND={int(b*1000)}\ntitle={n}\n'
 open('chapters.txt','w').write(o);open('chapters_yt.txt','w').write('\n'.join('%d:%02d %s'%(a//60,a%60,n) for a,n in C))

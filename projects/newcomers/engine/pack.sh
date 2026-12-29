@@ -14,7 +14,7 @@ rm -rf pack; python3 $K/tools/make_upload_pack.py --out pack --video $F/${N}_MAS
 cp credits_all.txt pack/CREDITS_all.txt
 cat > pack/00_START_HERE.md <<'G'
 # Upload guide: Where Do British People Come From?
-About 10 minutes. Best time to publish: 12:00 UK.
+About 8 and a half minutes. Best time to publish: 12:00 UK.
 
 ## The video
 1. Open YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
@@ -27,7 +27,7 @@ About 10 minutes. Best time to publish: 12:00 UK.
 8. This topic can bring angry comments. Studio > Settings > Community > turn on "Hold potentially inappropriate comments for review".
 
 ## Shorts
-Make them in YouTube Studio: open the video > Edit > Clips / Create Short. Good moments: the people who vanished (start), the Roman soldier's socks, the husband joke, the church that became a synagogue and a mosque.
+Make them in YouTube Studio: open the video > Edit > Clips / Create Short. Good moments: the people who disappeared (start), the Roman soldier's socks, the husband joke, the church that became a synagogue and a mosque.
 
 ## One day later
 Look at Studio > Analytics > Reach. If the click rate is under 4%, change to thumbnail B.
