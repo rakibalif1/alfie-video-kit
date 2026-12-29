@@ -14,7 +14,7 @@ CHAPTERS
 
 Which name is the strangest? Tell us in the comments, and tell us what you want to see next. Send this to a friend who thinks they know football, and subscribe to Clubopedia.
 
-Thumbnail photos: Bruno Fernandes, Morgan Rogers and Jordan Pickford by Bryan Berlin (CC BY-SA 4.0, edited), stadium by Bex Walton (CC BY 2.0, edited).
+Thumbnail photos: Morgan Rogers by Bryan Berlin (CC BY-SA 4.0, edited), stadium by Bex Walton (CC BY 2.0, edited).
 
 HOW WE MADE THE RANKING
 There is no official list of strange names, so this order is our opinion. A plain place name is at the bottom. The more surprises there are in a name, the higher it goes. The stories are facts: we looked for two sources for each one.
