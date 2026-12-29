@@ -109,4 +109,5 @@ S(72,null,'s_family8',{tr:'zoom'});K(72,null,'SUBSCRIBE','r',{s:250,ro:-3,dur:1}
 // ---------- extra pictures so nothing stays longer than three seconds
 S(2,'britain','p_liver',{tr:'whipL'});S(4,'stand','fu_pomp2',{tr:'whipU'});S(5,'england','p_bradford',{tr:'strips'});S(5,'30','s_baby6',{tr:'zoom'});S(12,'costume','lu_mount',{tr:'flash',m:'f',f:[.5,.4]});S(20,'one','x_abuela',{tr:'whipU'});S(26,'together','cl_buch',{tr:'glitch'});S(29,'later','s_passport6',{tr:'whipL'});S(35,'mr/3','fu_armley',{tr:'whipR',g:'dark'});S(35,'tucker/2','m_fulljp',{tr:'whipL'});S(42,'another','s_sheep0',{tr:'zoom'});S(44,'come','p_caitlin',{tr:'whipU'});S(47,'already','s_lion6',{tr:'flash'});S(58,'even','s_hills5',{tr:'whipL'});S(60,'country','s_sheep3',{tr:'whipU'});S(63,'expensive','sm_scis',{tr:'spin',m:'f',f:[.5,.55]});
 S(59,'evans','co_millet',{g:'dark',tr:'whipL'});
+S(0,'name','s_mother30',{g:'dark',tr:'zoom'});
 }

@@ -48,6 +48,7 @@ for(let i=1;i<SH.length-1;i++)if(SH[i].t-SH[i-1].t<.3&&!SH[i].o.burst)SH[i].t=SH
 let q=0,pv='';SH.forEach((s,i)=>{s.k=i;s.b=i+1<SH.length?SH[i+1].t:TL.dur;const P=PICS[s.i];if(!P){(window.NOPIC=window.NOPIC||[]).push(s.i);s.i=Object.keys(PICS)[i%5]}s.ar=PICS[s.i][0]/PICS[s.i][1];s.h=PICS[s.i][1];s.card=s.o.m?s.o.m=='c':s.ar<1.12||s.o.face;let n=s.o.tr;if(!n){n=s.o.burst?'cut':TR[q++%TR.length]}s.tr=n;s.td=Math.min(TD[n],(i?s.t-SH[i-1].t:1)*.75,(s.b-s.t)*.75);if(i)SFX.push([s.t-s.td/2,n=='cut'?'click':n])});
 NM.forEach((n,i)=>{n.b=i+1<NM.length?NM[i+1].t:TL.dur;for(const x of XS)if(x>n.t+.3&&x<n.b)n.b=x;const s=SH.filter(s=>s.t>n.t+.35)[0];n.fly=n.o.hold?n.t+n.o.hold:Math.min(Math.max(s?s.t:n.t+1.6,n.t+.75),n.b-.35);SFX.push([n.t,'slap'])});
 for(const k of KS){if(k.end){const s=SH.filter(s=>s.t<=k.t+.01).pop();k.dur=s.b-k.t;}else SFX.push([k.t,'pop'])}
+for(const k of KS)if(!k.who&&k.c!='h'&&!k.o.keep){const s=SH.find(s=>s.t>k.t+.7);if(s&&s.t<k.t+k.dur)k.dur=s.t-k.t+.06}
 for(const k of KS)if(k.o&&k.o.cap){const s=SH.filter(s=>s.t<=k.t+.05).pop();k.dur=Math.min(k.dur,s.b-k.t-.02)}
 for(const k of KS)if(!k.who&&k.c!='h')for(const j of KS)if(!j.who&&j.c!='h'&&j.t>k.t+.05&&j.t<k.t+k.dur&&(j.o.x||.5)==(k.o.x||.5)&&Math.abs((j.o.y||.42)-(k.o.y||.42))<.2)k.dur=j.t-k.t;
 const o=$('#ov');KS.forEach((k,i)=>{const e=document.createElement('div');e.className=k.who?'who':'k '+k.c;e.innerHTML=k.who||k.txt;if(k.o&&k.o.s)e.style.fontSize=k.o.s+'px';o.append(e);k.e=e});
