@@ -70,7 +70,7 @@ WH=[wh(.26,400,1800),wh(.22,900,2600),wh(.3,300,1200)]
 lastcut=-1
 for q,t,*_x in Q:
     p=rg.uniform(-.25,.25);x=_x[0] if _x else 0
-    if q=='bell':[put(fx,din(620,1.6,2.6)+.6*din(931,1.4,3.2),t+.02+.24*j,.2) for j in range(2)];continue
+    if q=='bell':[put(fx,din(620,1.6,2.6)+.6*din(931,1.6,3.2),t+.02+.24*j,.2) for j in range(2)];continue
     if q=='win':put(fx,crowd(2.0,.25,1.3),t+.05,.16);put(fx,din(880,1.2,3.5),t,.12);continue
     if q=='pop':put(fx,F(nz(.09),500,5000)*np.exp(-tt(.09)*75),t,.42,p);put(fx,np.sin(2*np.pi*170*tt(.12))*np.exp(-tt(.12)*40),t,.25,p)
     elif q=='party':[put(fx,din(f,.9,5),t+.05+.02*j,.07,.3) for j,f in enumerate((2093,3136))]

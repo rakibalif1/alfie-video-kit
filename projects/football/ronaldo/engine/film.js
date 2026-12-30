@@ -36,7 +36,7 @@ line(8,2,'r',{},[['Y','one-.1','MOST NEVER REACH 100','Ronaldo-.1'],['R','nearly
 round(9,9,'IN THE AIR');line(9,0,'r');line(9,1,'r',{'-':'!r16a'});vs(9,1,{M:['about',30],R:['one',162],pm:'m09d',pr:'r19b',s:'GOALS WITH THE HEAD'});
 line(9,2,'r');line(9,3,'r',{},[['T','Right-.1','RIGHT FOOT','Left-.1'],['Y','Penalties-.1','PENALTIES','Free-.1'],['T','most-.1','"THE MOST COMPLETE PLAYER"','Can-.1'],['R','name-.1','NAME ANOTHER ONE']]);win('s9.3:three','R');
 round(10,10,'TIME');line(10,0,'r');
-line(10,1,'r',{},[['T','thirty-.1','AFTER 30 ?','Ronaldo-.1'],['R','ninety-.1','94 GOALS FOR PORTUGAL','And-.1'],['Y','forty-.1','41: THE OLDEST EVER']]);
+line(10,1,'r',{'scored':'r07b'},[['T','thirty-.1','AFTER 30 ?','Ronaldo-.1'],['R','ninety-.1','94 GOALS FOR PORTUGAL','And-.1'],['Y','forty-.1','41: THE OLDEST EVER']]);
 line(10,2,'x',{'-':'r23a','England':'r06f','Spain':'r11d','Italy':'r19a','Messi':'m11f'},[['T','everywhere-.1','HE DID IT EVERYWHERE','Champion-.1'],['Y','England-.1','ENGLAND','Spain-.3'],['Y','Spain-.1','SPAIN','Italy-.3'],['Y','Italy-.1','ITALY','Messi-.1'],['T','one/2-.1','MESSI: ONE CLUB UNTIL 34']]);line(10,3,'x',{'-':'o_stairs'});line(10,4,'x',{'-':'r25c','Can':'o_stad'});win('s10.4:four','R');
 round(11,11,'CHAMPIONS LEAGUE');line(11,0,'r',{'-':'r18f'});
 line(11,1,'x',{'-':'m26i','one':'m18f','The/2':'r17b','every/2':'r09e'},[['T','four-.1','EVERY 4 YEARS','Seven-.1'],['R','every/2-.1','EVERY SINGLE YEAR','against-.1']]);
