@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Second photo finder, for when Wikimedia is busy: StockSnap, ISO Republic, Negative Space (all CC0, commercial use OK). Not UK-specific: check for foreign plugs, plates, signs.
+"""Second photo finder, for when Wikimedia is busy: Negative Space (CC0, commercial use OK). StockSnap and ISO Republic refuse AI robots (checked 30 Dec 2026): left alone. Not UK-specific: check for foreign plugs, plates, signs.
  cc0.py find OUTDIR "key=words" ...   -> OUTDIR/key.jpg numbered sheets + cc0.json
  cc0.py keep OUTDIR key#n:newname ... -> photos/newname.jpg + credit (then depth.py newname)"""
 import sys,os,json,re,io,time,urllib.parse,urllib.request
@@ -27,7 +27,7 @@ if c=='find':
         except Exception: return Image.new('RGB',(236,133),'red')
     for a in sys.argv[3:]:
         k,q=a.split('=')
-        with TP(3) as ex: r=[y for z in ex.map(lambda n:site(n,q)[:14],['stocksnap','iso','neg']) for y in z]
+        with TP(3) as ex: r=[y for z in ex.map(lambda n:site(n,q)[:28],['neg']) for y in z]
         J[k]=r;json.dump(J,open(jf,'w'))
         if not r: print(k,0); continue
         S=Image.new('RGB',(8*240,(len(r)+7)//8*150));D=ImageDraw.Draw(S)
