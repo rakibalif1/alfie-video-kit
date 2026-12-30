@@ -25,7 +25,7 @@ Owner, Dec 30 2026: "anything we change here should apply to that channel as wel
 4. One big main object + 1 to 6 huge words. Football: club badge big, sharp real face. UK channel: THE THING itself (house, food, map, famous painting, real person of the story). Never a stranger from a stock photo.
 5. If a living person is shown: somebody in the news right now, still active, and really part of the film.
 6. Always a real photo behind, never a plain colour. Source face at least 500 pixels wide, thumbnail 2560 x 1440. Check full size, 320 px and 168 px, next to the winners. Bottom right corner stays empty.
-7. A film that is still growing keeps its title and thumbnail. When it slows down: YouTube's A/B test, thumbnail only.
+7. A film that is still growing keeps its title and thumbnail. When it slows down: YouTube's A/B test, thumbnail only. A NEW film may start its test right after it is public (computer only, advanced features needed, up to 3 pictures, up to two weeks, winner = watch time, any change stops it). The two pictures must be really different.
 8. Makers to copy: projects/football/kit/thumbs_dark (m5 to m8, cut.py, gb.py), football/champ/thumb.mjs, football/champions/thumb.mjs, surnames/thumbs.mjs.
 
 ## 3. Script
