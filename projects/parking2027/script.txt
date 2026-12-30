@@ -29,7 +29,7 @@ s7|clear|In Scotland, it is banned. In London, it has been banned for about 50 y
 s7|firm|The plan is for January 2027. Councils get the power to ticket a car that blocks the pavement for no good reason. Even outside your own house.||The plan is for January, twenty twenty-seven. Councils get the power to ticket a car that blocks the pavement for no good reason. Even outside your own house.
 s7|sceptical|And the £130 from the headlines? That is an old London price. On the day I made this film, nobody had announced the real one.||And the one hundred and thirty pounds from the headlines? That is an old London price. On the day I made this film, nobody had announced the real one.
 s7|warm|So leave room for a pram, or a wheelchair. If you take the pavement, they have to take the road.
-s8|joke|Number 9. London. £160. Same yellow line, better view. [JOKE]||Number nine. London. One hundred and sixty pounds. Same yellow line, better view.
+s8|joke|Number 9. London. £160. Same yellow line. But a much better view. [JOKE]||Number nine. London. One hundred and sixty pounds. Same yellow line. But a much better view.
 s8|surprised|And some drivers do not hurry to pay. Foreign embassies and international organisations. In May 2025, they still owed more than £1.3 million in parking fines.||And some drivers do not hurry to pay. Foreign embassies and international organisations. In May twenty twenty-five, they still owed more than one point three million pounds in parking fines.
 s8|joke|They have diplomatic immunity. You have a small car with a strange noise. [JOKE]
 s9|clear|Number 8. £170. That is the private ticket that you threw in the bin.||Number eight. One hundred and seventy pounds. That is the private ticket that you threw in the bin.
@@ -38,7 +38,7 @@ s10|joke|We are half-way. If this film saves you even £20, press subscribe. Tha
 s10|curious|And that bill of £24,500? It also started small. £100. Per day.||And that bill of twenty-four thousand, five hundred pounds? It also started small. One hundred pounds. Per day.
 s11|clear|Number 7. The council ticket again, £70. But this time, you put every letter in a drawer.||Number seven. The council ticket again, seventy pounds. But this time, you put every letter in a drawer.
 s11|firm|After 28 days, 70 becomes 105. Then come the bailiffs. £79 for the letter. £247 for the visit.||After twenty-eight days, seventy becomes one hundred and five. Then come the bailiffs. Seventy-nine pounds for the letter. Two hundred and forty-seven pounds for the visit.
-s11|surprised|Together: £431. And the court fee comes on top.||Together: four hundred and thirty-one pounds. And the court fee comes on top.
+s11|surprised|All together, £431. And the court fee comes on top.||All together, four hundred and thirty-one pounds. And the court fee comes on top.
 s11|joke|That is a very expensive drawer. [JOKE]
 s12|curious|Number 6. You walk back to your car in London. And there is no car.||Number six. You walk back to your car in London. And there is no car.
 s12|firm|It was towed. The ticket, plus £280 to get it back. That makes 440.||It was towed. The ticket, plus two hundred and eighty pounds to get it back. That makes four hundred and forty.
