@@ -48,11 +48,13 @@ function count(t,r,v,p,q,s,end){const a=at(r);if(t<a||end!=null&&t>at(end))retur
 function line(i,j,club,W2={},A=[],o={}){const q='s'+i+'.'+j,l=LN.filter(z=>z.scene=='s'+i)[j],a=l.start-.12,prev=j==0?a-.1:a,all=LN.indexOf(l),nx=LN[all+1],b=nx?nx.start-(nx.scene!=l.scene?.22:.12):TL.dur;
  const an=Object.entries(W2).map(([w,k])=>[w=='-'?prev:at(q+':'+w)-.12,k]).filter(z=>(z[1] in P)||(console.log('NO PICTURE '+z[1]),0)).sort((x,y)=>x[0]-y[0]);an.forEach(z=>SEEN.add(z[1]));
  LATER[club=='x'?'push':'unshift'](()=>{const T=[...an];if(!T.length||T[0][0]>prev+.7)T.unshift([prev,null]);else T[0][0]=Math.min(T[0][0],prev);T.push([b]);
-  for(let n=0;n<T.length-1;n++){const[x,k]=T[n],y=T[n+1][0],m=Math.max(1,Math.round((y-x)/(club=='x'?2.8:STEP)));for(let g=0;g<m;g++){const kk=g==0&&k?k:next(club);if(kk)add(x+(y-x)*g/m,kk,g==0&&j==0&&n==0?{tr:'door'}:{})}}});
+  for(let n=0;n<T.length-1;n++){const[x,k]=T[n],y=T[n+1][0],m=j==0&&k&&club!='x'&&i<23&&!o.multi?1:Math.max(1,Math.round((y-x)/(club=='x'?2.8:STEP)));for(let g=0;g<m;g++){const kk=g==0&&k?k:next(club);if(kk)add(x+(y-x)*g/m,kk,g==0&&j==0&&n==0?{tr:'door'}:{})}}});
  if(o.src)over(a,b,t=>src(t,a,b,o.src));
  const D={N:(t,r,s,e)=>tick(t,r,s,960,955,fit(s,'B8',120,1640),{end:e}),T:(t,r,s,e)=>tick(t,r,s,960,945,fit(s,'B8',130,1640),{end:e}),Y:(t,r,s,e)=>tick(t,r,s,960,940,fit(s,'B8',150,1640),{end:e,bg:GOLD}),R:(t,r,s,e)=>tick(t,r,s,960,940,fit(s,'B8',150,1640),{end:e,bg:COR,c:'#fff'}),C:(t,r,v,p,z,s,e)=>count(t,r,v,p,z,s,e)};
  const R=r=>r==null?null:typeof r=='string'&&!/^s\d/.test(r)?q+':'+r:r;
  A=A.map(z=>{z=[...z];z[1]=R(z[1]);const e=z[0]=='C'?6:3;z[e]=R(z[e]);return z});A.forEach((z,n)=>{const e=z[0]=='C'?6:3;if(z[e]==null)z[e]=A[n+1]?A[n+1][1]:b;CUES.push([z[0]=='C'||z[0]=='W'?'count':'sign',at(z[1]),0])});
+ // a label ends at the first end word AFTER its start and stays at least 1.6 s, never over the next label
+ A.forEach((z,n)=>{const e=z[0]=='C'?6:3,st=at(z[1]),lim=A[n+1]?at(A[n+1][1])-.05:b;let v=at(z[e]);const m=/:([A-Za-z0-9]+).*?([+-][\d.]+)?$/.exec(z[e]);if(v<st+.2&&m){const w=l.words.find(w=>w[0]>st+.4&&CLEAN(w[1])==CLEAN(m[1]));v=w?w[0]+(+m[2]||0):lim}z[e]=Math.min(Math.max(v,st+1.6),lim)});
  over(a,b,t=>A.forEach(([k,...z])=>D[k](t,...z)))}
 const LATER=[];
 /* name of the player in the picture, small, top left */

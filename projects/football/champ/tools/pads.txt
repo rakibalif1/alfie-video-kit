@@ -1,0 +1,12 @@
+car12 0,1
+car13 0,1
+der12 0,0.8
+bk_wolf 0,1
+bk_cow2 0,1
+bk_fire 0,1
+blb13 0,0.72
+sto16 0,1
+wre29 0,1
+wre30 0,0.85
+wre32 0,0.85
+wre24 0,1
