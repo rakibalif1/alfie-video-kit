@@ -1,0 +1,16 @@
+tot03 0,1
+tot20 0,1
+eve01 0,1
+mun02 0,1
+avl13 0,.95
+ips01 0,1
+bk_victoria2 0,1
+por20 0,.75
+ips04 0,.8
+dan08 0,1
+ips02 0,1
+lei06 0,.8
+lei08 0,1
+shw17 0,1
+wol20 0,1
+hud16 0,1
