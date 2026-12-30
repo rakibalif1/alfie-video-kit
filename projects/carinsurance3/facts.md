@@ -16,4 +16,6 @@ Prices: Confused.com / WTW price index, quarter 3 of 2026 (more than 6 million q
 | Magic Roundabout Swindon: five small ones round one, inner circle runs anticlockwise | Wikipedia |
 | Cairnwell Pass A93, 670 m, highest main road, closed by snow at times | Wikipedia, OS says 668 m |
 | London slowest capital, about 10 mph | TomTom Traffic Index 2025 |
-| Ford Dagenham: almost 11 million cars | Wikipedia / BBC |
+| Ford Dagenham: 10,980,368 vehicles built, last one February 2002 | Barking & Dagenham Post; New Statesman ("11 million by 2002") |
+| Magic Roundabout: outer ring clockwise, inner ring anticlockwise | swindonpost.co.uk, Wikipedia |
+| Chicken about 9 mph | newlifeonahomestead.com and others (joke, average figure) |

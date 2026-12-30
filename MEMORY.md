@@ -706,3 +706,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Order of the next films: houses by cold, place names, towns, neighbours' pay, vanished sweets (projects/topics/research_2026-12-30.md). Thumbnail study: projects/shared/UK_THUMBNAIL_STUDY.md. Houses film (projects/houses): title, opening and two thumbnails made. APPROVED by the owner on Dec 30, but FIRST fix the finished films that wait for upload (surnames, UK history, UK cities) under the shared rules; they go up one by one, then the houses film is made.
 - Owner wants all houses explained with pictures: terraced, semi, detached, Tudor, Georgian, Victorian, Edwardian, house words. These go inside the cold ranking.
 - PICTURES OF STREETS: Panoramax search by map box (projects/houses/px2.py makes the list, sh.py a sheet, get.py full size). The label stands UNDER its picture. Paint over real door numbers.
+
+## UK CHANNEL: WAYS TO BUY A CAR DONE (Dec 30 2026)
+- "Every Way to Buy a Car in Britain, Ranked by What It Really Costs", 7:35, fast photo look, bf_alice, 244 pictures, full pack sent. Replaces carfinance and carloan. Code: projects/buycar. The FCA payout line changes fast: re-check before reusing.
+- NEXT in this chat: projects/carinsurance3 (17 regions, road signs + map), then uniranked, newcomers, surnames under the shared rules.
+- LESSONS: before filming, compare every picture with the CREDITS of all older films (25 were repeats). Look for phone numbers of real firms next to words like "crime", and bank cards with digits. Wikimedia categories can be read as normal web pages when the search is busy (crawl.py). The sound limiter must run at 192 kHz, otherwise the AAC file peaks too high.

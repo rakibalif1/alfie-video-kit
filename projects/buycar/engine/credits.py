@@ -15,7 +15,7 @@ for u in U:
             G[li].append(re.split(r'[,(]| from | at ',by)[0].strip()[:32])
     elif u in C:A.append(f"{C[u][0].split('/')[-1]} | {C[u][1]} | CC0")
     elif u[2:] in M:
-        d=M[u[2:]];A.append(f"{d['t']} | {d.get('who') or d.get('by','')} | {d['lic']} | {d.get("page","")}")
+        d=M[u[2:]];A.append(f"{d['t']} | {d.get('who') or d.get('by','')} | {d['lic']} | {d.get('page','')}")
         if d['lic'].startswith('CC BY'):G[d['lic']].append((d.get('by') or d.get('who',''))[:40])
     else:bad.append(u)
 open(H+'credits_all.txt','w').write('Picture credits: Every Way to Buy a Car in Britain\n\n'+'\n'.join(sorted(A))+'\n')
