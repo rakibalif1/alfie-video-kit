@@ -1,7 +1,7 @@
 """voice + script -> voice.wav, page/time.js (line, word and caption times), full.srt. 'mock' = guessed times"""
 import json,re,sys,difflib,numpy as np
 MOCK='mock' in sys.argv;SP=float(next((a[3:] for a in sys.argv if a.startswith('SP=')),1.0));E=json.load(open('episode.json'))['lines'];off=1 if E[0]['text'].startswith('=') else 0;E=E[off:];N=len(E)
-XA={1:.35,2:.2,5:.3,8:.5,20:1.0,33:.3,35:.7,47:.35,49:.2,57:.3,60:.35,64:.5,67:1.0,71:.5,72:2.2};AIR={i:(1.0 if l['joke'] else XA.get(i,.35 if i+1<N and E[i+1]['scene']!=l['scene'] else .1)) for i,l in enumerate(E)}
+XA={1:.25,4:.3,32:.2,33:.3,52:.3,55:.45,56:.5,59:1.1,61:.6,66:6.0};AIR={i:(1.0 if l['joke'] else XA.get(i,.35 if i+1<N and E[i+1]['scene']!=l['scene'] else .1)) for i,l in enumerate(E)}
 if MOCK:
     t=.1;st=[];en=[]
     for i,l in enumerate(E): d=len(l['say'])/17.5+.15;st.append(t);en.append(t+d);t+=d+.12+AIR.get(i,.15)
