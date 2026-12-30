@@ -32,3 +32,7 @@ So: title and first half sound like Messi has won, second half is Ronaldo's come
 - João Neves after Portugal v DR Congo 1-1, June 2026: "We know what Cristiano has done for us ... He is just another player here to help. He is no different from the others." (Sports Mole / Marca, Legit, Lance, CRHoy). Some read it as a compliment.
 - 28 Sep 2026 bench for 90 minutes v Norway (beIN, Goal); walked out; statement 6 Oct: coach broke his word (Al Jazeera, SI, Gulf News); retired from Portugal 5 Nov (SI). No current teammate liked or commented on the statement: A Bola, repeated by 365scores and zamin.uz.
 - Fair side, said in the film: Vitinha "I just hope he comes back" (TNT Sports Brasil), Diogo Costa "it would be a joy" (Record). Record's deputy editor: no organised boycott. So we never say teammates sabotaged or betrayed him.
+
+## Both retired from international football (owner's idea, checked 30 Dec 2026)
+- Messi: announced 31 Aug 2026; farewell match v Benin, Monumental, Buenos Aires, 6 Oct 2026, 3-0, scored a penalty; more than 85,000 tickets sold out in 90 minutes; eyes glistened (AP via WSAW, NBC Sports; date also FIFA, ESPN).
+- Ronaldo: statement about the walkout and the broken word came out on the same day, 6 Oct 2026 (Reuters via Al Jazeera; Sahara Reporters). Retired 5 Nov 2026 in a five-minute video (Reuters, FourFourTwo). We do not say "no farewell match": not confirmed that none is planned.

@@ -61,3 +61,4 @@ Do everything that needs no login without asking; the owner only uploads, sets t
 - 93.6% of views came from the home page, 0.7% from search: title + thumbnail + a subject for everybody decide.
 - The biggest loss is in the first 70 seconds (100% to 55%): rules and slow openings. In the middle people stay. They skip forward to number one and leave at the first "goodbye".
 - Watched on TV 62%, mostly by men over 55. That is FOOTBALL's audience: the UK channel must check its own in Studio > Analytics > Audience.
+- UK channel, Dec 2026 (projects/topics/uk_channel_analytics_2026-12-30.md): 18 long films = 252 views, at most 53 seconds watched per view, home page at most 9.5%, phone 66%. So: broad subjects, strong first 30 seconds, thumbnail and labels readable on a PHONE.

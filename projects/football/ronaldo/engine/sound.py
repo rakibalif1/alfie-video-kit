@@ -37,7 +37,7 @@ KICK=np.sin(2*np.pi*(48*tt(.28)+22*(1-np.exp(-tt(.28)*28))/6))*np.exp(-tt(.28)*1
 CH=dict(M=[(45,57,60,64),(45,57,60,64),(50,57,62,65),(50,57,62,65),(40,56,59,64),(40,56,59,62),(45,57,60,64),(40,56,59,64)],R=[(40,59,64,67),(40,59,64,67),(43,59,62,67),(38,57,62,66),(40,59,64,67),(40,59,64,67),(36,60,64,67),(35,59,63,66)])
 TUN=[(76,3),(77,3),(76,2),(74,3),(72,5),(74,3),(76,3),(74,2),(69,8),(71,3),(72,3),(74,2),(71,3),(68,5),(69,3),(72,3),(76,2),(71,8)]
 S1=json.load(open('episode.json'));NS=16;PL=[(f's{i}','R' if i==0 or i>6 else 'M',(124 if 1<=i<=6 else 104+max(0,i-7)*2.5),[0,0,2,0,3,-2,2,0,0,2,3,0,2,-5,-3,0][i]) for i in range(NS)]
-QUIET=[(at('s1.2')-.2,at('s1.2:eight')),(at('s6.3:Most')-.2,at('s6.4')-.1),(at('s12.2')-.2,at('s12.3')-.1),(at('s13.2:At')-.2,at('s13.3')-.1),(at('s13.3:It')-.2,at('s13.4')-.1),(at('s14.1:Which')-.2,end('s14',1))]
+QUIET=[(at('s1.2')-.2,at('s1.2:eight')),(at('s6.3:Most')-.2,at('s6.4')-.1),(at('s12.2')-.2,at('s12.3')-.1),(at('s13.2:At')-.2,at('s13.3')-.1),(at('s13.3:It')-.2,at('s13.4')-.1),(at('s13.6')-.2,at('s13.7')-.1),(at('s14.1:Which')-.2,end('s14',1))]
 for i,(s,k,bpm,tr) in enumerate(PL):
     a=.1 if i==0 else S0(s)-.1;b=(S0(PL[i+1][0])-.55) if i+1<len(PL) else D-2.8;E=60/bpm/2;n=0
     ok=lambda x:x<b and not any(q<=x<w for q,w in QUIET)
@@ -70,7 +70,7 @@ WH=[wh(.26,400,1800),wh(.22,900,2600),wh(.3,300,1200)]
 lastcut=-1
 for q,t,*_x in Q:
     p=rg.uniform(-.25,.25);x=_x[0] if _x else 0
-    if q=='bell':[put(fx,din(620,1.6,2.6)+.6*din(931,1.4,3.2),t+.02+.24*j,.2) for j in range(2)];continue
+    if q=='bell':[put(fx,din(620,1.6,2.6)+.6*din(931,1.6,3.2),t+.02+.24*j,.2) for j in range(2)];continue
     if q=='win':put(fx,crowd(2.0,.25,1.3),t+.05,.16);put(fx,din(880,1.2,3.5),t,.12);continue
     if q=='pop':put(fx,F(nz(.09),500,5000)*np.exp(-tt(.09)*75),t,.42,p);put(fx,np.sin(2*np.pi*170*tt(.12))*np.exp(-tt(.12)*40),t,.25,p)
     elif q=='party':[put(fx,din(f,.9,5),t+.05+.02*j,.07,.3) for j,f in enumerate((2093,3136))]
