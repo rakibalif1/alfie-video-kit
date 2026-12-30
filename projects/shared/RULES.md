@@ -11,11 +11,25 @@ Owner, Dec 30 2026: "anything we change here should apply to that channel as wel
 | Best engine to copy | projects/football/champions (newest), broke | projects/surnames (newest), newcomers |
 | Look | red, black, white logo; own look per film | own look per film; no football branding |
 
+## 0. CHECKLIST FOR EVERY NEW VIDEO (owner, Dec 30 2026: "every video from now on follows that")
+Go through it in this order. A film that misses a point is not ready.
+1. **Pull, then look** at WHO_DOES_WHAT.md and add your line. The film that goes public first is made first; other films wait. Films may be shared out between chats (write a HANDOVER.md).
+2. **Trend first:** `trend.sh` + one news search of this week. The trend decides the angle, title, first sentence and description, if it fits the channel (section 1, point 0).
+3. **Truth:** check the headline in the official source. If the headline is wrong, say so in the film: that is a reason to watch us.
+4. **Title and thumbnail** before the script. The coming year (2027) in title, thumbnail, description and film; official figures keep their true year.
+5. **No introduction.** First words = hook. Second hook within ten seconds. First item by 0:20 to 0:25 (section 3).
+6. **Something for everybody:** rank or list all of it, from small to shocking, number one teased early and half-way.
+7. **Voice** by a lady the owner likes, checked line by line. **Pictures** real, free, new about every second, never used before, ten kinds of quick transitions; number plates, door numbers and names hidden.
+8. **Own look** per film (cards, colours, transitions, music) on the newest fast engine.
+9. **Fix everything yourself**, then ONE full pack: guide, video, subtitles, thumbnails, texts. The owner does not wait for drafts and never has to say "go".
+10. New rule from the owner in a chat? Write it into this file the same minute and push.
+
 ## 1. Research comes first, no film without it
 1. Topic must be for EVERYONE in the audience ("where am I in this?"): all twenty clubs, all surnames, all houses, all salaries. Subjects for a few people (one club, one visa) stay small. Proof: the ranking of all clubs has 29,000 views, films on one club 40 to 300.
 2. Measure before choosing: `projects/football/tools/topic_ratio.py NAME year "search" ...` (how often tiny channels win), `out.py month "search" ...` (films much bigger than their channel), `chan.py URL ...` (what a rival's films get). Take a subject where channels under 5,000 subscribers pass 10,000 views, not where only giants win.
 3. Look at the 20 most watched films of that subject this month: title, thumbnail, length, first 30 seconds, how often the picture changes. Write what they share, and what nobody has told yet, into the film's demand.md. Say honestly how many you looked at.
 4. Every fact has two good sources, in facts.md. Say plainly what is uncertain.
+0. **TREND FIRST (owner, Dec 30 2026), before topic, title AND script:** find what people search and read about RIGHT NOW, then open the film with it. `bash projects/shared/trend.sh "word" "word"` shows today's most searched subjects in Britain and what Google and YouTube offer when somebody types the word; then one news search for this week. Rules: (a) it must fit the channel (UK life and money, or football); a trend that does not fit is left alone; (b) the trending words go into the title, the first sentence and the description; (c) headlines are often wrong: read the official source and tell the viewer the truth, that is our advantage; (d) write the evidence with the date into demand.md; (e) a trend is short: publish within days. Example: parking film, headline "£130 pavement fines from January 2027".
 5. After three days compare views with the forecast and write the lesson down.
 
 ## 2. Title and thumbnail (decided BEFORE the script)
@@ -29,7 +43,7 @@ Owner, Dec 30 2026: "anything we change here should apply to that channel as wel
 8. Makers to copy: projects/football/kit/thumbs_dark (m5 to m8, cut.py, gb.py), football/champ/thumb.mjs, football/champions/thumb.mjs, surnames/thumbs.mjs.
 
 ## 3. Script
-1. Hook in the first sentence. First item on screen by 0:20 to 0:25. No rules or explanations at the start; how the ranking is made comes after the first item.
+1. **NO INTRODUCTION, straight into the hook (owner, Dec 30 2026).** Never "welcome", "in this video", "today we", "here is a list of", never who we are or what comes. The first words are already the story, the shock or the danger. Proof: slow openings lost 45% of the viewers in 70 seconds. Hook in the first sentence. First item on screen by 0:20 to 0:25. No rules or explanations at the start; how the ranking is made comes after the first item.
 2. Tease number one in the first 15 seconds and again half-way, without naming it.
 3. A new hook, surprise or joke every 15 to 30 seconds. No fixed template per item. No guessing games, no silent countdowns.
 4. One storyteller who talks to "you", one simple promise. Easy English. (Sam and Alfie are not needed.)
@@ -39,11 +53,11 @@ Owner, Dec 30 2026: "anything we change here should apply to that channel as wel
 8. Length: a ranking of twenty about 8 to 11 minutes; longer only when the facts fill it.
 
 ## 4. Voice
-Chatterbox, free, never ElevenLabs. Ladies the owner likes: bf_alice first, bf_emma, bf_isabella (men that were fine: bm_george, bm_daniel). NEVER bm_lewis. Tempo about 1.2, same number in after_voice.sh and timing.py. Check every line alone with projects/football/school/tools/lineasr.py: the voice sometimes swallows or invents words.
+Chatterbox, free, never ElevenLabs. Ladies the owner likes: bf_alice first, bf_emma, bf_isabella (men that were fine: bm_george, bm_daniel). NEVER bm_lewis. **FAST voice-over: tempo 1.2 to 1.25**, short gaps between lines, same number in after_voice.sh and timing.py. Check every line alone with projects/football/school/tools/lineasr.py: the voice sometimes swallows or invents words.
 
 ## 5. Pictures, cuts and music
-1. Real photos, full screen, matched to the exact word. Something new every 1 to 2 seconds (photo, zoom, stamp, cut-in), slower (2 to 3 s) for history. About ten kinds of transitions, several cameras, no dead picture over 5 seconds.
-2. Never repeat a photo, in the film or from older films. A label belongs to one picture, stays at least 1.6 seconds and never covers a face.
+1. **FAST (owner, Dec 30 2026, stricter than before): a new picture about every second** (average 1 to 1.5 seconds, at least 40 different pictures per minute, nothing longer than 3 seconds, history and sad moments too, only slightly slower). Real photos, full screen, matched to the exact word. **At least ten kinds of transitions, very quick (under 0.4 seconds), never the same one twice in a row.** Collect MORE pictures than needed before the render: a 7-minute film needs about 300.
+2. **NEVER use the same picture again**, not twice in one film and not from an older film. `cues.cjs` lists doubles, compare file names with the CREDITS files of older films. A label belongs to one picture, stays at least 1.6 seconds (or as long as its picture) and never covers a face.
 3. Free licences only, credited. Many archives, not only Wikimedia. Never agency photos, Google pictures, TV or other people's videos. A site that refuses robots is left alone.
 4. Each film has its own look and its own music, but the same quality. Music about 28 dB under the voice.
 5. Big letters: they must be readable on a TV across the room.

@@ -1,0 +1,12 @@
+// parking 2027: A car on the pavement (trend: "£130 fine from January 2027?"), B windscreen full of tickets (£24,500)
+import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');
+const F='/home/user/parking/full/',b=f=>fs.readFileSync(f).toString('base64'),J=f=>`data:image/jpeg;base64,${b(f)}`;
+const css=`<style>@font-face{font-family:A;src:url(data:font/ttf;base64,${b(F+'page/f/anton.ttf')})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#111;font-family:A;color:#fff}img,svg,div{position:absolute}.t{line-height:1;white-space:nowrap;-webkit-text-stroke:22px #000;paint-order:stroke fill;filter:drop-shadow(0 9px 0 rgba(0,0,0,.55))}</style>`;
+const t=(x,y,z,s,c='#fff',e='')=>`<div class=t style="left:${x}px;top:${y}px;font-size:${z}px;color:${c};${e}">${s}</div>`,Y='#ffd60a',R='#e8112d';
+const TT={
+A_pavement_130:`<img src="${J('/home/user/parking/thumbs/car.jpg')}" style="left:-215px;top:-330px;width:1760px;filter:saturate(1.35) contrast(1.1) brightness(1.05)"><div style="inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),transparent 52%)"></div>
+<svg width=1280 height=720><ellipse cx=686 cy=478 rx=105 ry=118 fill=none stroke=#000 stroke-width=34 /><ellipse cx=686 cy=478 rx=105 ry=118 fill=none stroke=${R} stroke-width=20 /></svg>`+t(34,26,150,'NEW FINE','#fff')+t(26,186,272,'£130?',Y)+`<div style="left:40px;top:540px;background:${R};padding:6px 34px 14px;font-size:120px;line-height:1.05;transform:rotate(-3deg);box-shadow:0 10px 30px #000">2027</div>`,
+B_24500:`<img src="${J(F+'raw/w054.jpg')}" style="left:0;top:-412px;width:1280px;filter:saturate(1.45) contrast(1.12) brightness(1.12)"><div style="inset:0;background:radial-gradient(ellipse at 45% 50%,rgba(0,0,0,.5),transparent 60%)"></div>`+t(128,170,268,'£24,500',Y)+t(300,452,132,'TO PARK?!','#fff'),
+C_notice:`<img src="${J(F+'raw/w049.jpg')}" style="left:-250px;top:-92px;width:1330px;filter:saturate(1.35) contrast(1.12)"><div style="inset:0;background:linear-gradient(270deg,rgba(8,8,10,1) 16%,rgba(8,8,10,.85) 36%,transparent 48%)"></div>`+t(800,44,190,'PAY','#fff')+t(790,250,330,'£0?',Y),
+};
+process.chdir('/home/user/parking/thumbs');const br=await chromium.launch();for(const k in TT){const p=await br.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});await p.setContent(css+TT[k]);await p.evaluate(()=>document.fonts.ready.then(()=>1));await p.waitForTimeout(200);await p.screenshot({path:k+'.jpg',type:'jpeg',quality:92})}await br.close();
