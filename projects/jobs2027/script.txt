@@ -11,7 +11,7 @@ s1|serious|26. Prison officer. £41,015. And they do not ask for any qualificati
 s1|sly|You do all of your time in prison. But they let you go home for dinner. [JOKE]
 s2|clear|Quick rule. No bosses on this list. Only jobs where the government's careers service shows a way in without university.
 s2|clear|And typical means the person in the middle, who works full time and has had the job for over a year. Beginners start lower. We will be honest about that.
-s3|clear|25. Data analyst. £41,247. 24. Writers and translators. £41,250.||Twenty-five. Data analyst. Twenty-four. Writers and translators. Both, about forty-one thousand, two hundred.
+s3|clear|25. Data analyst. 24. Writers and translators. Both, about £41,250.||Twenty-five. Data analyst. Twenty-four. Writers and translators. Both, about forty-one thousand, two hundred.
 s3|sly|So the person who loves numbers and the person who hates numbers are three pounds apart. [JOKE]
 s3|clear|23. The estimator. £41,372. He looks at a broken roof, breathes in slowly, and tells you the price.||Twenty-three. The estimator. Forty-one thousand, four hundred. He looks at a broken roof, breathes in slowly, and tells you the price.
 s3|sly|The breathing is the expensive part. [JOKE]
@@ -25,7 +25,7 @@ s4|excited|17. Producers in television and theatre. £41,984. You can start by c
 s4|clear|16. The engineer who brings your internet back. £41,989.||Sixteen. The engineer who brings your internet back. Forty-two thousand.
 s4|sly|He says he will come between eight and six. He never says which month. [JOKE]
 s5|clear|15. Fridges and air conditioning. £42,199. Every supermarket, every hospital, every data centre needs this person.||Fifteen. Fridges and air conditioning. Forty-two thousand, two hundred. Every supermarket, every hospital, every data centre needs this person.
-s5|firm|14. The groundworker. £42,381. Before the house, before the road, somebody has to dig the hole. And his pay jumped 11% in one year.||Fourteen. The groundworker. Forty-two thousand, four hundred. Before the house, before the road, somebody has to dig the hole. And the typical pay jumped eleven percent in one year.
+s5|firm|14. The groundworker. £42,381. Before the house, before the road, somebody has to dig the hole. And the typical pay jumped 11% in one year.||Fourteen. The groundworker. Forty-two thousand, four hundred. Before the house, before the road, somebody has to dig the hole. And the typical pay jumped eleven percent in one year.
 s5|sly|Finally, a job where being in a hole is a good sign. [JOKE]
 s5|clear|13. The mechanic who repairs electric machines. £44,785.||Thirteen. The mechanic who repairs electric machines. Forty-four thousand, eight hundred.
 s5|warm|12. The firefighter. £44,844. Everybody else runs out of the building. They walk in.||Twelve. The firefighter. Forty-four thousand, eight hundred. Everybody else runs out of the building. They walk in.
@@ -34,13 +34,13 @@ s6|curious|Now, a job that is missing from this list. Because the official table
 s6|story|A dark room. Quiet voices. And thousands of people in the sky, who trust you completely. The air traffic controller.
 s6|excited|One real job advert, from the company that runs Britain's sky, offers £74,000 to £140,000.||One real job advert, from the company that runs Britain's sky, offers seventy-four thousand to a hundred and forty thousand pounds.
 s6|surprised|The door in? Good school exams, and a very strange aptitude test. They even pay you while you learn.
-s6|warm|If one of these jobs is for somebody you know, press subscribe, and send it to them. Now, the top eleven.
+s6|warm|If one of these jobs is for somebody you know, press subscribe, and send it to them. Now we go into the top eleven.
 s7|clear|11. The engineering technician. £45,867. The one who actually makes the engineer's idea work.||Eleven. The engineering technician. Forty-five thousand, nine hundred. The one who actually makes the engineer's idea work.
 s7|sly|10. Health and safety. £48,105. The person who says: please, do not stand on that chair.||Ten. Health and safety. Forty-eight thousand, one hundred. The person who says: please, do not stand on that chair.
 s7|sly|He was not invited to the party. But he has already checked the exits. [JOKE]
-s7|firm|9. The scaffolder. £48,764. The architect, after about seven years of training? £47,664.||Nine. The scaffolder. Forty-eight thousand, eight hundred. The architect, after about seven years of training? Forty-seven thousand, seven hundred.
+s7|firm|9. The scaffolder. £48,764. The architect, after about seven years of training? Only £47,664.||Nine. The scaffolder. Forty-eight thousand, eight hundred. The architect, after about seven years of training? Only forty-seven thousand and seven hundred pounds.
 s7|clear|You can become a scaffolder with a two-year apprenticeship. You are paid from the first day. And your gym is free.
-s7|clear|8. The aircraft mechanic. £48,965. Every flight you ever took, somebody signed a paper that said: this is safe.||Eight. The aircraft mechanic. Forty-nine thousand. Every flight you ever took, somebody signed a paper that said: this is safe.
+s7|clear|8. The aircraft mechanic. £48,965. Every flight you ever took, somebody signed a paper first, to say that the plane is safe.||Eight. The aircraft mechanic. Forty-nine thousand. Every flight you ever took, somebody signed a paper first, to say that the plane is safe.
 s7|firm|7. The track worker. £49,009. At night, when the last train is gone, they walk out and repair the railway.||Seven. The track worker. Forty-nine thousand. At night, when the last train is gone, they walk out and repair the railway.
 s7|curious|Railway. Remember that word. It is about to come back. Again, and again.
 s8|excited|6. The crane driver. £49,106. The best view in the city.||Six. The crane driver. Forty-nine thousand, one hundred. The best view in the city.
@@ -51,13 +51,13 @@ s8|sly|And the guard is the only one of them who gets to shut the doors on peopl
 s9|curious|4. The underwriter. £51,226. You have never met them. But they decided what your car insurance costs.||Four. The underwriter. Fifty-one thousand, two hundred. You have never met them. But they decided what your car insurance costs.
 s9|clear|You can start straight from school, with an apprenticeship at an insurance company.
 s9|firm|3. The police officer. £52,569. People think you need a degree now. You do not.||Three. The police officer. Fifty-two thousand, six hundred. People think you need a degree now. You do not.
-s9|clear|There is a two-year programme. You join, you train, and you are paid the whole time. You usually need one or two A levels, or something equal to that.||There is a two-year programme. You join, you train, and you are paid the whole time. You usually need one or two Ay levels, or something equal to that.
+s9|clear|There is a two-year programme. You join, you train, and you are paid the whole time. You usually need one or two A levels, or something equal to that.||There is a two-year programme. You join, you train, and you are paid the whole time. You usually need one or two A-levels, or something equal to that.
 s10|story|Now number 2. The room you have never noticed. Every time your train stops in the middle of nowhere, somebody in that room has a reason.||Now, number two. The room you have never noticed. Every time your train stops in the middle of nowhere, somebody in that room has a reason.
 s10|excited|The railway signaller. With the people who move and guide the trains, £58,370. A solicitor? £57,197.||The railway signaller. With the people who move and guide the trains, fifty-eight thousand, four hundred. A solicitor? Fifty-seven thousand, two hundred.
 s10|firm|You need good English and maths. You do not need any experience. Network Rail teaches you the rest.
-s11|excited|And number 1. The railway again. The train driver. £74,375.||And number one. The railway again. The train driver. Seventy-four thousand, four hundred.
-s11|surprised|That is more than £40 an hour, for a normal 36 hour week. More than the head of a school.||That is more than forty pounds an hour, for a normal thirty-six hour week. More than the typical head teacher.
-s11|excited|And there is something new. Since summer 2026, you can drive a train at 18. Before, it was 20.||And there is something new. Since summer twenty twenty-six, you can drive a train at eighteen. Before, it was twenty.
+s11|excited|And number 1. The railway again. The train driver. £74,375.||And number one. The railway again. The train driver. Seventy-four thousand and four hundred pounds.
+s11|surprised|That is more than £40 an hour, for a normal 36 hour week. More than the typical head teacher.||That is more than forty pounds an hour, for a normal thirty-six hour week. More than the typical head teacher.
+s11|excited|And there is something new. Since summer 2026, you can drive a train at 18. The old limit was 20.||And there is something new. Since summer twenty twenty-six, you can drive a train at eighteen. The old limit was twenty.
 s11|serious|So why is not everybody doing it? Because everybody is trying. One train company had 8 places. In two weeks, 5,000 people applied.||So why is not everybody doing it? Because everybody is trying. One train company had eight places. In two weeks, five thousand people applied.
 s11|clear|Then come the tests. Not maths. Attention. Can you watch the same boring thing for an hour, and still see the one mistake?
 s11|sly|Parents of small children: you are already qualified. [JOKE]

@@ -7,7 +7,7 @@ const TR=['whipL','zoom','flash','wipe','whipR','glitch','strips','whipU','circl
 // S(line, word, picture, options)
 function S(l,w,i,o={}){SH.push({t:W(l,w)+(o.d||0),i,o,l})}
 // N(line, word, rank, name, kind, face, label, options): name badge + face
-function N(l,w,rank,name,kind,face,who,o={}){const t=W(l,w)+(o.d||0);NM.push({t,rank,name,kind,o});if(face){SH.push({t,i:face,l,o:{x:.72,face:1,...o}});who&&KS.push({t:t+.18,who,l,end:'shot'})}}
+function N(l,w,rank,name,kind,face,who,o={}){const t=W(l,w)+(o.d||0),n={t,rank,name,kind,o,ft:t};NM.push(n);if(face){const b=SH.find(s=>s.l==l&&Math.abs(s.t-t)<.4);if(b){n.ft=t+1.2;b.o.x=b.o.x||.72}SH.push({t:n.ft,i:face,l,o:{x:.72,face:1,...o}});who&&KS.push({t:t+.18,who,l,end:'shot'})}}
 let XS=[];function X(l,w){XS.push(W(l,w))}
 function K(l,w,txt,c='y',o={}){KS.push({t:W(l,w)+(o.d||0),txt,c,o,l,dur:o.dur||1.3})}
 function D(l,w,l2,w2,f,o={}){DM.push({a:W(l,w)+(o.d||0),b:W(l2,w2)+(o.e||0),f})}
@@ -46,9 +46,9 @@ const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRA
 function init(){SPEC();initGL();SH.sort((a,b)=>a.t-b.t);NM.sort((a,b)=>a.t-b.t);SH[0].t=0;
 for(let i=1;i<SH.length-1;i++)if(SH[i].t-SH[i-1].t<.3&&!SH[i].o.burst)SH[i].t=SH[i-1].t+.3;
 let q=0,pv='';SH.forEach((s,i)=>{s.k=i;s.b=i+1<SH.length?SH[i+1].t:TL.dur;const P=PICS[s.i];if(!P){(window.NOPIC=window.NOPIC||[]).push(s.i);s.i=Object.keys(PICS)[i%Object.keys(PICS).length]}s.ar=PICS[s.i][0]/PICS[s.i][1];s.h=PICS[s.i][1];s.card=s.o.m?s.o.m=='c':s.ar<1.12||s.o.face;let n=s.o.tr;if(!n){n=s.o.burst?'cut':TR[q++%TR.length]}s.tr=n;s.td=Math.min(TD[n],(i?s.t-SH[i-1].t:1)*.75,(s.b-s.t)*.75);if(i)SFX.push([s.t-s.td/2,n=='cut'?'click':n])});
-NM.forEach((n,i)=>{n.b=i+1<NM.length?NM[i+1].t:TL.dur;for(const x of XS)if(x>n.t+.3&&x<n.b)n.b=x;const s=SH.filter(s=>s.t>n.t+.35)[0];n.fly=n.o.hold?n.t+n.o.hold:Math.min(Math.max(s?s.t:n.t+1.6,n.t+.75),n.b-.35);SFX.push([n.t,'slap'])});
+NM.forEach((n,i)=>{n.b=i+1<NM.length?NM[i+1].t:TL.dur;for(const x of XS)if(x>n.t+.3&&x<n.b)n.b=x;const s=SH.filter(s=>s.t>n.ft+.35)[0];n.fly=n.o.hold?n.t+n.o.hold:Math.min(Math.max(s?s.t:n.t+1.6,n.t+.75),n.b-.35);SFX.push([n.t,'slap'])});
 for(const k of KS){if(k.end){const s=SH.filter(s=>s.t<=k.t+.01).pop();k.dur=s.b-k.t;}else SFX.push([k.t,'pop'])}
-for(const k of KS)if(!k.who&&k.c!='h'&&!k.o.keep){const s=SH.find(s=>s.t>k.t+.7);if(s&&s.t<k.t+k.dur)k.dur=s.t-k.t+.06}
+for(const k of KS)if(!k.who&&k.c!='h'&&!k.o.keep){const s=SH.find(s=>s.t>k.t+.45);if(s&&s.t<k.t+k.dur)k.dur=s.t-k.t+.06}
 for(const k of KS)if(k.o&&k.o.cap){const s=SH.filter(s=>s.t<=k.t+.05).pop();k.dur=Math.min(k.dur,s.b-k.t-.02)}
 for(const k of KS)if(!k.who&&k.c!='h')for(const j of KS)if(!j.who&&j.c!='h'&&j.t>k.t+.05&&j.t<k.t+k.dur&&(j.o.x||.5)==(k.o.x||.5)&&Math.abs((j.o.y||.42)-(k.o.y||.42))<.2)k.dur=j.t-k.t;
 const o=$('#ov');KS.forEach((k,i)=>{const e=document.createElement('div');e.className=k.who?'who':'k '+k.c;e.innerHTML=k.who||k.txt;if(k.o&&k.o.s)e.style.fontSize=k.o.s+'px';o.append(e);k.e=e});
@@ -57,7 +57,7 @@ for(const[i,h]of[['rk',''],['kd','']]){const e=document.createElement('div');e.i
 DM.forEach(d=>{d.e=document.createElement('div');d.e.style.cssText='position:absolute;inset:0';$('#dom').append(d.e);d.f.make&&d.f.make(d.e,d)});
 $('#ticks').innerHTML='<s></s>'+NM.filter(n=>n.rank).map(n=>`<i style="left:${PX(n.kind)-4}px"></i>`).join('');let j=0;const all=TL.lines.flatMap(l=>l.words);TL.caps.forEach(c=>{const n=c[2].split(' ').length;c.w=all.slice(j,j+n);j+=n});SFX.sort((a,b)=>a[0]-b[0])}
 const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB'),PX=v=>(v-38000)/38000*1920;
-function badge(n,pay,rank){const s=Math.min(170,1.72*1000/Math.max(n.length,9)*1.12);return`<i></i><p><span>WAGE SLIP</span><span>${rank?'No. '+rank:'UK 2026'}</span></p><div style="font-size:${s}px">${n}</div><u>${pay?gbp(pay):'£ ? ? ?'}</u><q>typical year, full time</q><b>DEGREE<br>NOT NEEDED</b>`}
+function badge(n,pay,rank){const s=Math.min(170,1.5*1000/Math.max(n.length,9)*1.12);return`<i></i><p><span>WAGE SLIP</span><span>${rank?'No. '+rank:'UK 2026'}</span></p><div style="font-size:${s}px">${n}</div><u>${pay?gbp(pay):'£ ? ? ?'}</u><q>typical year, full time</q><b>DEGREE<br>NOT NEEDED</b>`}
 function need(a,b){return[...new Set(SH.filter(s=>s.t<b+.5&&s.b>a-.5).map(s=>s.i))]}
 async function load(n){for(const k of n){if(TX[k])continue;const im=new Image;im.src='pic/'+k+'.jpg';try{await im.decode()}catch(e){(window.BAD=window.BAD||[]).push(k);continue}const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);TX[k]=t}for(const k in TX)if(!n.includes(k)){gl.deleteTexture(TX[k]);delete TX[k]}const s=[];for(const d of DM)if(d.imgs)for(const u of d.imgs){const im=new Image;im.src=u;s.push(im.decode().catch(()=>{}))}await Promise.all(s)}
 function cam(s,t){const o=s.o,dt=Math.max(-.2,t-s.t),L=Math.max(.6,s.b-s.t),dir=(o.z&&o.z[1]<o.z[0])||(!o.z&&s.k%2)?-1:1,z0=o.z?lp(o.z[0],o.z[1],cl(dt/L)):dir>0?1.04+.035*dt:1.04+.035*Math.max(0,L-dt),kick=.1*Math.exp(-7*Math.max(0,dt));let hit=0;for(const n of NM)if(t>=n.t&&t<n.t+.6)hit+=.035*Math.exp(-9*(t-n.t))*Math.cos((t-n.t)*26);

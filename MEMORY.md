@@ -715,3 +715,17 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Trend first (what people search right now), no introduction (straight into the hook), the coming year in the title, everything we decide in a chat goes into the rules at once.
 - Order: parking 2027, parents visa 2027, cities 2027 (shared between three chats, see projects/shared/WHO_DOES_WHAT.md), then the houses film.
 - Pictures: Wikimedia category pages + one photo every 5 seconds worked on Dec 30; Panoramax thumbnails did not answer.
+
+## HIGHEST PAYING UK JOBS WITHOUT A DEGREE DONE (Dec 30 2026), wage slip look
+- "Highest Paying UK Jobs Without a Degree, Ranked (2027)", 7:25, one storyteller (bf_isabella, tempo 1.2), 254 different real photos, a paper wage slip per job, pay bars true to scale, 9 jokes. For 3 January 12:00, replaces the old part-time jobs film. Code, facts, credits: projects/jobs2027. Pay = ONS 2026: new figures autumn 2027.
+- PICTURES BY CATEGORY: read the Wikimedia category pages (engine/crawl2.py), choose by name (pick.txt + pick.py), check licences (lic.py), download with dl.py: 270 photos in two hours without the busy search. British driver's cabs: category "Driving cabs of rail vehicles of the United Kingdom".
+- LESSONS: Chatterbox invents words at the end of a line after a lonely number ("seven hundred."): write "and seven hundred pounds". Say "A-levels", not "A levels". Check that XA in timing.py (pauses per line) is written new for each film. A label on the last word of a line jumps to the next picture: hang it on an earlier word. When copying an engine, the caption text and the spoken text must say the same thing.
+
+## PARKING 2027 VIDEO DONE (Dec 30 2026)
+- "UK Parking Rules 2027: Every Ticket Ranked, From £0 to £24,500", 6:33, fast photo engine, own look (yellow parking tickets, windscreen-wiper, barrier and torn-paper transitions), bf_alice at 1.2x, 325 different pictures (a new one every 1.2 seconds), full pack sent for 31 December 12:00. Code, facts, credits: projects/parking2027. Pavement price and first day were not announced on 30 December: re-check before reusing.
+- KIT: `P(first line, last line, 'pic pic ...')` in page/spec.js fills long shots with new pictures of the same subject by itself (film.js FILL). `engine/plates.py` finds number plates (free detector, runs here) and prep.py hides them.
+- LESSONS: nothing else may use the processor while the voice records (the plate finder made it twenty times slower). Look at the "false hits" of the plate finder one by one before removing them. Wikimedia photos that are only 640 pixels wide come as 500-pixel copies: ask for bigger originals first; the engine shows small ones as framed cards. A file name ending in .png caused a ten-minute wait.
+
+## UK CHANNEL: WHICH COUNTRIES DOES BRITAIN REFUSE MOST DONE (Dec 30 2026), departures board look
+- "Which Countries Does Britain Refuse Most? 83 Passports Ranked (2027)", 6:45, bf_isabella 1.22x, 334 pictures, split-flap board + passport stamps. For 1 January 12:00; replaces the parents visitor visa film. Code, facts, texts: projects/parents2027. Numbers = Home Office, year to September 2026: re-check before reusing.
+- LESSONS: a country's passport or a smiling stranger must never stand under a bad general line ("the hardest passport", "some agents"). Credits must also cover pictures that are ONLY in the thumbnails. A name label ends with that person's photo. New sheet = new file name, otherwise an old sheet is checked by mistake.

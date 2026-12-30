@@ -47,7 +47,8 @@ Go through it in this order. A film that misses a point is not ready.
 2. Tease number one in the first 15 seconds and again half-way, without naming it.
 3. A new hook, surprise or joke every 15 to 30 seconds. No fixed template per item. No guessing games, no silent countdowns.
 4. One storyteller who talks to "you", one simple promise. Easy English. (Sam and Alfie are not needed.)
-5. Jokes only from true facts, each with a short laugh after it; never on a plain fact, never on death or disaster. Never repeat a joke.
+5. **JOKES NEED TIMING (owner, Dec 30 2026).** The film stays fast, but a joke gets room: a short pause (about 0.4 s) BEFORE the punchline, the punchline spoken slower and with more feeling (tempo about 1.08, emotion `joke`), then a CLEAR laugh that everybody hears (about 5 dB under the voice, 1.6 to 2.4 s), then a small gap (about 0.3 s), and only then the next fact. The laugh tells people: this was a joke, not a fact. The laugh never runs under spoken words. Copy: projects/parking2027/engine (timing.py HOLD, sound.py).
+   Jokes only from true facts, each with a laugh after it; never on a plain fact, never on death or disaster. Never repeat a joke.
 6. Real people get their name and their real, free photo. Never name a position or price that can change before upload day.
 7. One subscribe line in the MIDDLE. After number one at most 25 seconds. Never sound like goodbye before the end screen. Never announce a future film.
 8. Length: a ranking of twenty about 8 to 11 minutes; longer only when the facts fill it.
@@ -55,17 +56,19 @@ Go through it in this order. A film that misses a point is not ready.
 ## 4. Voice
 Chatterbox, free, never ElevenLabs. Ladies the owner likes: bf_alice first, bf_emma, bf_isabella (men that were fine: bm_george, bm_daniel). NEVER bm_lewis. **FAST voice-over: tempo 1.2 to 1.25**, short gaps between lines, same number in after_voice.sh and timing.py. Check every line alone with projects/football/school/tools/lineasr.py: the voice sometimes swallows or invents words.
 
+**Emotion (owner, Dec 30 2026):** fast does not mean flat. Surprise, curiosity, shock and jokes are recorded with clearly more feeling (Chatterbox exaggeration 0.7 to 0.85, cfg 0.3 to 0.38); only plain facts stay calm.
+
 ## 5. Pictures, cuts and music
 1. **FAST (owner, Dec 30 2026, stricter than before): a new picture about every second** (average 1 to 1.5 seconds, at least 40 different pictures per minute, nothing longer than 3 seconds, history and sad moments too, only slightly slower). Real photos, full screen, matched to the exact word. **At least ten kinds of transitions, very quick (under 0.4 seconds), never the same one twice in a row.** Collect MORE pictures than needed before the render: a 7-minute film needs about 300.
 2. **NEVER use the same picture again**, not twice in one film and not from an older film. `cues.cjs` lists doubles, compare file names with the CREDITS files of older films. A label belongs to one picture, stays at least 1.6 seconds (or as long as its picture) and never covers a face.
 3. Free licences only, credited. Many archives, not only Wikimedia. Never agency photos, Google pictures, TV or other people's videos. A site that refuses robots is left alone.
-4. Each film has its own look and its own music, but the same quality. Music about 28 dB under the voice.
+4. Each film has its own look and its own music, but the same quality. **Music must be clearly HEARD (owner, Dec 30 2026: "very, very low, you can't even hear it"):** about 17 to 18 dB under the voice, a little louder in pauses and under pictures without words, and with notes that a phone speaker can play (melody above 300 Hz, not only bass). The old number of 28 dB is wrong.
 5. Big letters: they must be readable on a TV across the room.
 
 ## 6. Before sending, always
 Look at stills of every shot with the final timing, then at a sheet of the finished film. Fix every weak spot yourself. Check with `vendor/ffmpeg-skill/scripts/check.py --platform youtube`. One heavy job at a time, always with a watcher.
 Send ONE final full pack: guide, full video (no small copy), subtitles, thumbnail, texts with credits. No Shorts.
-End screen: the last 20 seconds are built for it (empty place for a video and the subscribe circle); the voice points to an EXISTING public film and the guide names it.
+**NO END SCREEN BOXES IN THE FILM (owner, Dec 30 2026), both channels, every film:** no "watch next" box, no subscribe circle, no empty frame, and the voice does not send people to a certain film. The owner puts YouTube's own cards on the last seconds in YouTube Studio. The film simply ends with real pictures and music for about 10 to 15 seconds from the last question on, without labels, so that the cards cover nothing.
 Every film ends with: subscribe, share with a friend, tell us in the comments what you want to see.
 
 ## 7. Working with the owner

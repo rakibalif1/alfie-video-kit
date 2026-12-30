@@ -74,7 +74,7 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
   8. Forbidden: plain backgrounds without a photo, old photos for a film about today, chopped heads.
   9. Check at full size and at 320 px, next to the current winners, before sending. Give the owner the photo credits for the description.
 
-## OWNER RULES (Dec 29 2026, late): END SCREEN IN EVERY FILM, NO SMALL COPY
+## OWNER RULES (Dec 29 2026, late): END SCREEN IN EVERY FILM, NO SMALL COPY (REPLACED Dec 30 2026: no boxes in the film at all, see projects/shared/RULES.md section 6)
 - The small copy of the video is not needed any more. Send the full video only.
 - END SCREEN: only YouTube Studio can make the clickable boxes, a video file cannot. So the work is split:
   - The film (from the next one on): the last 15 to 20 seconds are built for it. Calm picture, an empty place for one video box on the left and one round subscribe place on the right, no sign, face or caption under them, voice says "this one is about ..." and points to an EXISTING public film (never a promise of a future film).

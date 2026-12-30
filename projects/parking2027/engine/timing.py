@@ -1,7 +1,11 @@
 """voice + script -> voice.wav, page/time.js (line, word and caption times), full.srt. 'mock' = guessed times"""
 import json,re,sys,difflib,numpy as np
 MOCK='mock' in sys.argv;SP=float(next((a[3:] for a in sys.argv if a.startswith('SP=')),1.0));E=json.load(open('episode.json'))['lines'];off=1 if E[0]['text'].startswith('=') else 0;E=E[off:];N=len(E)
-XA={2:.4,28:.2,54:.4,55:.7,58:.2,59:.6,60:1.0,61:.3,62:.3,63:4.0};AIR={i:(1.0 if l['joke'] else XA.get(i,.35 if i+1<N and E[i+1]['scene']!=l['scene'] else .1)) for i,l in enumerate(E)}
+HOLD={6:('It has taken longer',.45),11:('Everybody',.45),14:('The number',.5),17:('a blanket',.4),20:('Because',.45),24:('And that one',.6),31:('Same yellow',.45),33:('You have',.5),36:('No appeal',.45),41:None,44:('and does not',.4)}
+LAUGH=[2.0,1.9,2.3,2.0,2.2,1.9,2.0,2.2];JK=[i for i,l in enumerate(E) if l['joke']];assert set(JK)==set(HOLD),(JK,set(HOLD))
+XA={1:.25,2:.4,16:.2,23:.25,28:.2,40:.55,54:.4,55:.7,58:.2,59:.6,60:1.0,61:.3,62:5.5}
+AIR={i:XA.get(i,.35 if i+1<N and E[i+1]['scene']!=l['scene'] else .1) for i,l in enumerate(E)}
+for n,i in enumerate(JK): AIR[i]=.12+LAUGH[n%8]+.1+(.15 if i+1<N and E[i+1]['scene']!=E[i]['scene'] else 0)   # tiny breath, the whole laugh, small gap
 if MOCK:
     t=.1;st=[];en=[]
     for i,l in enumerate(E): d=len(l['say'])/17.5+.15;st.append(t);en.append(t+d);t+=d+.12+AIR.get(i,.15)
@@ -10,8 +14,12 @@ else:
     import soundfile as sf
     x,sr=sf.read('vo.wav');A=json.load(open('audio/lines.json'))[off:];k=1/SP;W0=json.load(open('words.json'));out=[np.zeros(int(.25*sr))];t=.1;st=[];en=[];asr=[]
     for i,l in enumerate(A):
-        a=l['start']*k;b=a+l['dur']*k;nx=A[i+1]['start']*k if i+1<N else len(x)/sr;gap=min(nx-b,.18);out.append(x[int(a*sr):int((b+gap)*sr)]);st.append(t);en.append(t+b-a)
-        asr.append([(w[0]-a+t,w[1]-a+t,w[2]) for w in W0 if a-.15<=(w[0]+w[1])/2<b+.2]);t+=len(out[-1])/sr
+        a=l['start']*k;b=a+l['dur']*k;nx=A[i+1]['start']*k if i+1<N else len(x)/sr;gap=min(nx-b,.18);y=x[int(a*sr):int((b+gap)*sr)];wl=[(w[0]-a,w[1]-a,w[2]) for w in W0 if a-.15<=(w[0]+w[1])/2<b+.2];hs=0
+        if HOLD.get(i):   # pause before the punchline: cut at the quietest point just before its first word
+            ph,hs=HOLD[i];tw=E[i]['text'].split();fw=ph.split();j=next(j for j in range(len(tw)) if tw[j:j+len(fw)]==fw or [q.strip('.,?!') for q in tw[j:j+len(fw)]]==fw);nw=lambda w:re.sub(r'[^a-z0-9]','',w.lower());c=[q for q,w in enumerate(wl) if nw(w[2])==nw(fw[0]) and (len(fw)<2 or q+1<len(wl) and nw(wl[q+1][2])==nw(fw[1]))];assert c,(i,ph,[w[2] for w in wl]);q=c[-1];w0=wl[q][0];lo=max(0,wl[q-1][1]-.12);hh=int(.02*sr);cand=np.arange(int(lo*sr),int((w0+.06)*sr),hh//2);cut=min(cand,key=lambda p:(y[p:p+hh]**2).sum())+hh//2
+            y=np.concatenate([y[:cut],np.zeros(int(hs*sr)),y[cut:]]);wl=[(u+hs,v+hs,w) if n>=q else (u,v,w) for n,(u,v,w) in enumerate(wl)];wl[q]=(max(wl[q][0],cut/sr+hs),)+wl[q][1:];print('hold',i,repr(ph),'at',round(cut/sr,2),'quiet',round(float(np.sqrt((y[max(0,cut-hh//2):cut]**2).mean())),4))
+        out.append(y);st.append(t);en.append(t+b-a+hs)
+        asr.append([(u+t,v+t,w) for u,v,w in wl]);t+=len(y)/sr
         z=np.zeros(int(AIR.get(i,.12)*sr));out.append(z);t+=len(z)/sr
     v=np.concatenate(out);sf.write('voice.wav',v,sr);D=len(v)/sr
 nz=lambda w:re.sub(r'[^a-z0-9]','',w.lower())
@@ -52,7 +60,7 @@ for i in range(N):
         a=c[0][0];b=m[j+1][0][0] if j+1<len(m) else en[i]+.35
         if caps and caps[-1][1]>a: caps[-1][1]=round(float(a),2)
         caps.append([round(float(a),2),round(float(b),2),tx(c)])
-T=dict(dur=round(D,3),lines=lines,caps=caps);json.dump(T,open('tl.json','w'));open('page/time.js','w').write('window.TL='+json.dumps(T,ensure_ascii=False))
+T=dict(dur=round(D,3),lines=lines,caps=caps,laughs=[[round(en[i]+.12,3),n%8+1] for n,i in enumerate(JK)]);json.dump(T,open('tl.json','w'));open('page/time.js','w').write('window.TL='+json.dumps(T,ensure_ascii=False))
 f=lambda t:('%02d:%02d:%06.3f'%(t//3600,t%3600//60,t%60)).replace('.',',')
 open('full.srt','w').write(''.join(f"{i+1}\n{f(a)} --> {f(b)}\n{x}\n\n" for i,(a,b,x) in enumerate(caps)))
 print('film',round(D,1),'s lines',N,'captions',len(caps),'longest',max(len(c[2]) for c in caps))
