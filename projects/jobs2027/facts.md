@@ -24,3 +24,11 @@ Rule: ONS table 14.7a full-time; only job groups 3 to 9 (groups 1 and 2 are boss
 1 train and tram drivers 74,376 | 2 rail transport operatives (signallers) 58,370 | 3 police to sergeant 52,569 | 4 insurance underwriters 51,226 | 5 rail travel assistants (guards) 49,395 | 6 crane 49,106 (49.5 hours a week, only 18.64 an hour) | 7 track workers 49,009 | 8 aircraft maintenance 48,965 | 9 scaffolders 48,764 | 10 health and safety 48,105 | 11 engineering technicians 45,867 | 12 firefighters 44,844 | 13 electrical service mechanics 44,785 | 14 groundworkers 42,381 | 15 air-con 42,199 | 16 telecoms 41,989 | 17 TV and theatre producers 41,984 | 18 maintenance fitters 41,943 | 19 lorry 41,735 (47.8 hours) | 20 business sales 41,694 | 21 public services officers 41,535 | 22 road workers 41,451 | 23 estimators 41,372 | 24 writers 41,250 | 25 data analysts 41,247 | 26 prison officers 41,015 | 27 database and web content 40,998 | 28 electricians 40,717. Typical full-time worker 40,911.
 Bonus: air traffic controller, NATS job advert 74,250 to 140,798.70, no ONS figure; software developers 59,863 (degree group, but NCS shows an apprenticeship). Train driver minimum age 18 from 30 June 2026 (GOV.UK press release; confirm it is in force). c2c: over 5,000 applicants in two weeks for 8 places (one recruitment page only: find a second source).
 Running joke idea: the railway keeps coming back (places 1, 2, 5, 7).
+
+## Added while making the film (30 Dec 2026)
+- Train driver: ONS says 74,375.5, shown everywhere as £74,375. £40.34 an hour, 36 hours a week. Typical full-time head teacher 73,110. Secondary teacher 49,491 against guard 49,395 (gap £96).
+- Driver age 18: in force since summer 2026 (GOV.UK "Doors opened for school leavers to become train drivers" and "Just got your GCSE results").
+- c2c: more than 5,000 applicants in two weeks for 8 trainee places (c2c-online.co.uk, 23 April 2025).
+- Scaffolder: level 2 apprenticeship, 18 to 24 months (Skills England ST0359). Architect full-time 47,664; solicitor 57,197; barrister about 55,000.
+- Police: two-year programme (PCEP) without a degree, normally GCSEs and 1 or 2 A levels. Prison officer: no qualifications asked. Signaller: no experience needed (Network Rail).
+- Groundworkers: +11.4% in a year. Hours: crane 49.5 (£18.64 an hour), lorry 47.8 (£17.17 an hour).
