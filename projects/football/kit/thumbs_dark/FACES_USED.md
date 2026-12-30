@@ -26,3 +26,4 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 3 Jan | Man City | cream page, yellow marker, Donnarumma |
 | 4 Jan 12:00 | club names | blue, giant Chelsea badge, Rogers |
 | 5 Jan 12:00 | Championship by age | Ryan Reynolds, orange stadium with bunting, Wrexham + Stoke badges, WRONG AGE? |
+- 6 Jan 24 CHAMPIONS (planned): Marcus Rashford, summer 2026, big Man United badge, 'HOW LOW?', red-grey staircase. Vardy dropped (owner: retired).

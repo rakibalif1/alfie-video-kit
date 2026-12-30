@@ -12,3 +12,7 @@ Titles: Wikipedia "List of English football champions" (24 clubs). Stories: Wiki
 - Portsmouth 1949, 1950, Montgomery president, fourth division 1978. Derby 1972: players in Majorca, Clough on holiday, one point ahead. Burnley 1960: top for the first time after the last match (2-1 at Man City).
 - Preston 1889: unbeaten, no goal conceded in the Cup. Huddersfield 1924, 1925, 1926; 1924 by 0.024 of goal average over Cardiff. Leicester 2016 (5,000 to 1), relegated to League One in April 2026.
 - Sheffield Wednesday 1903, 1904, 1929, 1930; 2025-26 administration, minus 18 points, finished on 0; new owners; first home win on the last day.
+
+## Old heroes, free photos (searched Dec 30 2026)
+- Raich Carter: England 8-2 Netherlands, Huddersfield, 27 Nov 1946 (he scored twice: rsssf.org). Public-domain newsreel, openbeelden.nl/media/1195714: stills o_car1, o_car2 (raw/). The film does not say which man he is: never put his name on one face.
+- Gallacher, Seed, Saunders: nothing free found in Europeana, Library of Congress, DigitalNZ, NYPL, Internet Archive. Wikimedia search was busy (429), Gallica refuses automatic requests (403). Wikipedia's photos of them are not free.

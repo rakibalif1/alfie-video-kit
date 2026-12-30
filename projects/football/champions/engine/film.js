@@ -32,7 +32,7 @@ club2(10,15,'NOTTINGHAM FOREST',1,14,'One');line(10,0,'nfo',{'-':'nfo09'});
 line(10,1,'nfo',{'-':'nfo08','second':'nfo03','One':'nfo07','European':'nfo10'},[['N','Brian-.1','BRIAN CLOUGH','second-.1'],['Y','champions-.1','1978: CHAMPIONS','And-.1'],['R','Twice-.15','EUROPEAN CUP x 2']]);
 line(10,2,'nfo',{'-':'nfo11','They':'dan05'},[['Y','Champions-.05','EUROPE 2','champions/2-.1'],['T','champions/2-.1','ENGLAND 1','They-.1']]);
 club2(11,14,'SUNDERLAND',6,15,'Six');line(11,0,'sun',{'-':'sun11'});
-line(11,1,'sun',{'-':'sun01','captain':'sun12','youngest':'sun16','local':'sun10'},[['Y','nineteen-.1','CHAMPIONS 1936','Their-.1'],['N','Raich-.1','RAICH CARTER','was/2-.1'],['T','youngest-.1','YOUNGEST CAPTAIN','And-.1'],['R','local-.1','A LOCAL BOY']]);
+line(11,1,'sun',{'-':'sun01','captain':'o_car1','youngest':'sun16','local':'sun10'},[['Y','nineteen-.1','CHAMPIONS 1936','Their-.1'],['N','captain-.1','RAICH CARTER PLAYED IN THIS ENGLAND TEAM, 1946','youngest-.15'],['T','youngest-.1','YOUNGEST CAPTAIN','And-.1'],['R','local-.1','A LOCAL BOY']]);
 club2(12,13,'MANCHESTER UNITED',20,17,'Twenty');line(12,0,'mun',{'-':'mun12'});
 line(12,1,'mun',{'-':'mun05','In':'mun04','last':'mun11','year':'mun02','And':'mun08'},[['T','nineteen-.1','1999: THREE TROPHIES','The-.1'],['N','Alex-.1','ALEX FERGUSON','And-.1'],['R','wrong-.1','THE WRONG HALF']]);
 line(12,2,'x',{'-':'dan06'},[['T','teacher-.1','THE TEACHER WENT HOME']]);
