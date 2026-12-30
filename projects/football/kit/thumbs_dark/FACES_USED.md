@@ -28,3 +28,4 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 5 Jan 12:00 | Championship by age | Ryan Reynolds, orange stadium with bunting, Wrexham + Stoke badges, WRONG AGE? |
 - 6 Jan 24 CHAMPIONS (planned): Marcus Rashford, summer 2026, big Man United badge, 'HOW LOW?', red-grey staircase. Vardy dropped (owner: retired).
 - 31 Dec A/B TEST (owner's idea): A = yellow, Pogba, crossed-out price; B = m9.mjs, white stadium, Lukaku + Pogba + Pepe, three badges with losses, '£233 MILLION GONE'. Result by about 14 Jan: write it here.
+- 1 Jan 17:00 (second film of the bank holiday, if ready): RONALDO against MESSI, boxing night. Champions film moves behind it in production, stays 6 Jan.

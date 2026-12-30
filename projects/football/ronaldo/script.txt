@@ -1,62 +1,58 @@
-# scene|who|emotion|text || spoken spelling. [J] = joke line, a laugh follows. R = ring announcer (bf_isabella). Look: boxing night, twelve rounds
-s0|R|story|Right foot. Left foot. Head. Penalties. Free kicks. Cristiano Ronaldo can score with everything. He once said it himself: I am the most complete player who ever existed.
-s0|R|tell|So why do so many people still put one small man in front of him? Lionel Messi. Tonight we settle it. Twelve rounds, only numbers. And round nine will hurt.
-s1|R|clear|Round one. The goals.
-s1|R|tell|Ronaldo ended twenty twenty-six with nine hundred and ninety-two goals. Messi has nine hundred and thirty-seven. No living footballer has more goals than Ronaldo. Not one.
-s1|R|dry|He is so close to one thousand that he says his partner is counting too. She wants eight more goals, and then she wants him at home.[J]
-s1|R|clear|Round one goes to Ronaldo.
-s2|R|clear|Round two. The wrong foot.
-s2|R|tell|Ronaldo is right-footed. But he scored one hundred and eighty-eight goals with his left. Messi scored about one hundred and eleven with his weaker foot.
-s2|R|warm|Think about that. A good striker is happy with one hundred goals in his whole career. Ronaldo has nearly two hundred with the foot he does not even like.[J]
+# scene|who|emotion|text || spoken spelling. [J] = joke line, a laugh follows. R = ring announcer (bf_isabella). Look: boxing night, twelve rounds. ORDER = OWNER'S IDEA (30 Dec): Messi wins the first six rounds, then Ronaldo comes back. No judge at the end
+s0|R|story|Eight golden balls. One World Cup. More goals, if you take away the penalties. On paper, Lionel Messi has already won this fight.
+s0|R|tell|So why does half of the world still shout the other name? Cristiano Ronaldo. Twelve rounds, only numbers. And if you are a Messi fan, enjoy the first six. Because after that, it hurts.
+s1|R|clear|Round one. The golden ball.
+s1|R|tell|Every year, the best player in the world gets the Ballon d'Or. Ronaldo has five. That is more than everybody else in history. Except one man. || Every year, the best player in the world gets the Ballon dor. Ronaldo has five. That is more than everybody else in history. Except one man.
+s1|R|quiet|Messi has eight.
+s1|R|clear|Round one goes to Messi.
+s2|R|clear|Round two. The World Cup.
+s2|R|story|The knockout matches. One bad day, and you go home. For twenty years, Ronaldo did not score in one of them. Not one goal. Eight matches, twenty-nine shots.
+s2|R|quiet|The first one came in the summer of twenty twenty-six, against Croatia. It was a penalty.
+s2|R|tell|Messi has seven. Two of them came in one final, against France. And that night, he lifted the cup. Ronaldo never did.
 s2|R|clear|Two, nil.
-s3|R|clear|Round three. In the air.
-s3|R|tell|More than one hundred and sixty goals with his head. Messi has about thirty. Ronaldo is one metre eighty-seven. Messi is one metre seventy.
-s3|R|dry|When Ronaldo jumps, Messi can walk under him and keep his hat on.[J]
-s3|R|clear|Three, nil. This is becoming embarrassing.
-s4|R|clear|Round four. The penalties.
-s4|R|tell|One hundred and eighty-five goals from the spot. One man, one ball, the whole stadium screaming at him. Messi has one hundred and fifteen. The round goes to Ronaldo.
-s4|R|quiet|But remember that number. One hundred and eighty-five. It comes back later, and it bites.
-s5|R|clear|Round five. Hard work.
-s5|R|story|Most strikers get slower after thirty, and the goals stop. Ronaldo scored ninety-four goals for Portugal after his thirtieth birthday. Ninety-four. Only a few men have scored that many for their country in a whole life.
-s5|R|tell|At forty-one, he became the oldest man ever to score in a World Cup knockout match. He is still playing, and he is still angry when he does not score.
-s5|R|dry|At forty-one, I need a break after the stairs.[J]
-s5|R|clear|Five, nil.
-s6|R|clear|Round six. The Champions League.
-s6|R|tell|The biggest club competition on earth. Ronaldo won it five times, Messi four times. Ronaldo has one hundred and forty goals there. Messi has one hundred and twenty-nine.
-s6|R|warm|Six rounds. Six, nil. Any normal fight is over now. If you are a Ronaldo fan, subscribe now, while you are happy.[J]
-s7|R|serious|Because now the small man stands up.
-s7|R|clear|Round seven. Free kicks.
-s7|R|tell|You know the picture. Ronaldo takes five steps back. Legs wide. Deep breath. The whole world gets its phone out. He has scored about sixty-five of them.
-s7|R|quiet|Messi just walks up and does it. And he has scored more. Sixty-nine in one count, seventy-six in another. More than Ronaldo in every list we checked.
+s3|R|clear|Round three. No penalties.
+s3|R|tell|Ronaldo has more goals than any other living footballer. But one hundred and eighty-five of them are penalties. So let us take every penalty away, from both men.
+s3|R|quiet|Ronaldo has eight hundred and six. Messi has eight hundred and twenty-two. In about one hundred and sixty fewer matches.
+s3|R|dry|Somewhere in the world, a Ronaldo fan has just thrown his phone.[J]
+s3|R|clear|Three, nil.
+s4|R|clear|Round four. The last pass.
+s4|R|tell|People count assists in different ways, so we looked at three lists. In every one, Messi has more than one hundred more than Ronaldo.
+s4|R|dry|Messi is like a waiter who also cooks, and then washes your car.[J]
+s4|R|clear|Four, nil.
+s5|R|clear|Round five. Goals per game.
+s5|R|tell|In one hundred matches, Ronaldo scores seventy-three goals. Messi scores seventy-nine. Five, nil.
+s6|R|clear|Round six. Free kicks.
+s6|R|tell|You know the picture. Ronaldo takes a few steps back. Legs wide. Deep breath. The whole world gets its phone out.
+s6|R|quiet|Messi just walks up and does it. And he has scored more of them, in every list we checked.
+s6|R|clear|Six rounds. Six, nil. Most people would stop the fight here.
+s6|R|warm|Do not go home. And subscribe before the bell, because the man in the other corner has never in his life accepted six, nil.[J]
+s7|R|serious|Round seven. The goals.
+s7|R|tell|Ronaldo ended twenty twenty-six with nine hundred and ninety-two goals. Messi has nine hundred and thirty-seven. And who decided that penalties do not count? One man, one ball, a whole stadium screaming at you. Try it.
+s7|R|dry|He is so close to one thousand that he says his partner is counting too. Eight more goals, and then she wants him at home.[J]
 s7|R|clear|Six, one.
-s8|R|clear|Round eight. Goals per game.
-s8|R|tell|Ronaldo has more goals. He has also played about one hundred and sixty more matches. That is three extra seasons.
-s8|R|tell|So let us be fair, and divide. Ronaldo scores seventy-three goals in one hundred games. Messi scores seventy-nine.
-s8|R|clear|Six, two. And here comes the round that hurts.
-s9|R|clear|Round nine. No penalties.
-s9|R|story|Remember the number? One hundred and eighty-five. Take every penalty away, from both of them. Only goals from the game itself, and free kicks.
-s9|R|quiet|Ronaldo has eight hundred and six. Messi has eight hundred and twenty-two.
-s9|R|serious|The man with fewer goals has more goals. In fewer matches. And his job was not even to stand in front of the goal.
-s9|R|dry|Somewhere in the world, a Ronaldo fan has just thrown his phone.[J]
-s9|R|clear|Six, three.
-s10|R|clear|Round ten. The last pass.
-s10|R|tell|People count these passes in different ways, so we looked at three lists. In every one, Messi has more than one hundred assists more than Ronaldo.
-s10|R|story|This is the real difference. Ronaldo is the end of the attack. Messi is the beginning, the middle and the end. If you stop Ronaldo getting the ball, you have a chance. If you stop Messi shooting, he gives the goal to somebody else.
-s10|R|dry|It is like a waiter who also cooks, and then washes your car.[J]
-s10|R|clear|Six, four.
-s11|R|clear|Round eleven. The World Cup.
-s11|R|story|Ronaldo played at six World Cups, and he scored at every single one. No man had ever done that before. But look at the knockout matches, where one bad day sends you home.
-s11|R|quiet|For twenty years, he did not score in one of them. Not one goal. Eight matches, twenty-nine shots. The first one came in the summer of twenty twenty-six, against Croatia. It was a penalty.
-s11|R|tell|Messi has seven goals in those matches. Two of them came in one final, against France, in twenty twenty-two. And that night, he lifted the cup.
-s11|R|serious|Ronaldo never did. For many people, the whole fight ends right here. Six, five.
-s12|R|clear|The last round. The golden ball.
-s12|R|tell|Every year, the best player in the world gets the Ballon d'Or. Ronaldo has five. That is more than everybody else in history. Except one man. || Every year, the best player in the world gets the Ballon dor. Ronaldo has five. That is more than everybody else in history. Except one man.
-s12|R|quiet|Messi has eight.
-s12|R|serious|Six rounds each. After twelve rounds, it is a draw.
-s13|R|story|So we need one more thing. What happened when they stood on the same grass? They met thirty-six times.
-s13|R|tell|Goals: Messi twenty-two, Ronaldo twenty-one. Nearly the same. Assists: Messi twelve, Ronaldo one. Wins: Ronaldo eleven. Messi sixteen.
-s14|R|quiet|And there is your answer. Ronaldo was right. He may be the most complete player who ever lived. Look at the first six rounds. He can do everything.
-s14|R|serious|But complete is not the same word as best. Ronaldo finished the attack. Messi was the attack. That is why so many people still put him in front.
-s14|R|warm|Now the other side, because it is only fair. Ronaldo won the league in England, in Spain and in Italy. He won the Euros with Portugal. And he did it with work, and work, and more work. If you have a son or a daughter who wants to play, which story do you tell them?
-s15|R|warm|So, who wins your fight? Write one name in the comments. Only one. And send this to the friend who will not agree with you.
-s15|R|warm|Ronaldo's old club has had big problems of its own. Can Manchester United really go down? That film is right here, on your screen. Subscribe, and I will keep a seat for you at the ring.
+s8|R|clear|Round eight. The wrong foot.
+s8|R|tell|Ronaldo is right-footed. But he scored one hundred and eighty-eight goals with his left. Messi scored about one hundred and eleven with his weaker foot.
+s8|R|warm|Many good strikers never reach one hundred goals. Ronaldo has nearly two hundred, with the foot he does not even like.[J]
+s8|R|clear|Six, two.
+s9|R|clear|Round nine. In the air.
+s9|R|tell|More than one hundred and sixty goals with his head. Messi has about thirty.
+s9|R|dry|When Ronaldo jumps, Messi can walk under him and keep his hat on.[J]
+s9|R|tell|Right foot. Left foot. Head. Penalties. Free kicks. He once said: I am the most complete player who ever existed. Can you name another one? Six, three.
+s10|R|clear|Round ten. Time.
+s10|R|story|Most strikers get slower after thirty, and the goals stop. Ronaldo scored ninety-four goals for Portugal after his thirtieth birthday. Ninety-four. And at forty-one, he became the oldest man ever to score in a World Cup knockout match.
+s10|R|dry|At forty-one, I need a break after the stairs.[J]
+s10|R|clear|Six, four. Can you hear the crowd?
+s11|R|clear|Round eleven. The Champions League.
+s11|R|tell|The World Cup comes every four years. Seven or eight matches, one summer. The Champions League comes every single year, against the best clubs on earth.
+s11|R|quiet|Ronaldo won it five times. Messi four times. And in the knockout matches, where Messi was so strong for his country, Ronaldo has sixty-seven goals. Messi has fewer than fifty.
+s11|R|clear|Six, five.
+s12|R|serious|The last round. The country.
+s12|R|story|Before Lionel Messi was born, Argentina had already won two World Cups. The shirt was heavy with gold when he put it on.
+s12|R|quiet|And Portugal? Before Ronaldo, the men's team had never won a big trophy. Not one. Not even with the great Eusébio. || And Portugal? Before Ronaldo, the men's team had never won a big trophy. Not one. Not even with the great Eusebio.
+s12|R|tell|With Ronaldo, they won the Euros, and then the Nations League. Twice.
+s12|R|story|Messi fans will say: in the final of the Euros, Ronaldo was hurt after twenty-five minutes. That is true. He came back, stood next to his coach, and shouted at everybody until Portugal were champions.
+s12|R|dry|It is the only final in history with two managers, and one of them had a bandage on his knee.[J]
+s13|R|serious|Six, six. Twelve rounds, and nobody is on the floor.
+s13|R|quiet|One man was given a gift, and he made it look easy. The other man built himself, piece by piece, and never stopped. Which one is the greatest? The numbers will not tell you. Both sides have been using only their half of them.
+s14|R|warm|So round thirteen is yours. Write one name in the comments. Only one. And send this to the friend who will write the other one.
+s14|R|warm|Ronaldo's old club has had big problems of its own. Can Manchester United really go down? That film is right here, on your screen. Subscribe, and I will keep a seat for you at the ring.

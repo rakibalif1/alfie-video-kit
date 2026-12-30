@@ -17,3 +17,10 @@
 Quote: "most complete player to have existed", Feb 2025 (ESPN, TNT Sports, SI). "Eight more goals": Globe Soccer Awards, Dubai, 28 Dec 2026 (beIN). Scored at six World Cups: ESPN.
 "Best" is an opinion: the film gives numbers and lets the viewer vote. No insults against either man.
 Demand: PedTalksFutbol 318,787 (2 months), Sticker Album Football 96,854 (3 weeks), D1EZ 102,606 (1 month).
+
+## Order decided 30 Dec 2026 (owner's idea, tested)
+124 films of the last year on Messi/Ronaldo, sorted by title: "against Ronaldo / for Messi" 33 films, middle value 52,493 views; open question 52 films, 35,078; "for Ronaldo / against Messi" 39 films, 8,565. Most comments per 1,000 views: films about hate and injustice (Hate against Messi 8.4, "sad now" 7.7, rigged 7.6). Search results only, small sample, big channels included: a hint, no proof.
+So: title and first half sound like Messi has won, second half is Ronaldo's comeback, end is a draw, viewers are round 13.
+- Champions League knockout goals: Ronaldo 67 (UEFA); Messi 46 to 49 depending on date, so "fewer than fifty".
+- Argentina World Cups 1978 and 1986; Messi born 24 June 1987. Portugal: Euro 2016 first major trophy (UEFA, CBS), Nations League 2019 and 2025 (ESPN). Ronaldo went off after 25 minutes of the 2016 final.
+- Never say Portugal's team was bad: "had never won a big trophy" is the true, strong version.
