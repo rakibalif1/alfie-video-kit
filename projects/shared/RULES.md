@@ -11,6 +11,19 @@ Owner, Dec 30 2026: "anything we change here should apply to that channel as wel
 | Best engine to copy | projects/football/champions (newest), broke | projects/surnames (newest), newcomers |
 | Look | red, black, white logo; own look per film | own look per film; no football branding |
 
+## 0. CHECKLIST FOR EVERY NEW VIDEO (owner, Dec 30 2026: "every video from now on follows that")
+Go through it in this order. A film that misses a point is not ready.
+1. **Pull, then look** at WHO_DOES_WHAT.md and add your line. The film that goes public first is made first; other films wait. Films may be shared out between chats (write a HANDOVER.md).
+2. **Trend first:** `trend.sh` + one news search of this week. The trend decides the angle, title, first sentence and description, if it fits the channel (section 1, point 0).
+3. **Truth:** check the headline in the official source. If the headline is wrong, say so in the film: that is a reason to watch us.
+4. **Title and thumbnail** before the script. The coming year (2027) in title, thumbnail, description and film; official figures keep their true year.
+5. **No introduction.** First words = hook. Second hook within ten seconds. First item by 0:20 to 0:25 (section 3).
+6. **Something for everybody:** rank or list all of it, from small to shocking, number one teased early and half-way.
+7. **Voice** by a lady the owner likes, checked line by line. **Pictures** real, free, new every 1 to 2 seconds, never used before; number plates, door numbers and names hidden.
+8. **Own look** per film (cards, colours, transitions, music) on the newest fast engine.
+9. **Fix everything yourself**, then ONE full pack: guide, video, subtitles, thumbnails, texts. The owner does not wait for drafts and never has to say "go".
+10. New rule from the owner in a chat? Write it into this file the same minute and push.
+
 ## 1. Research comes first, no film without it
 1. Topic must be for EVERYONE in the audience ("where am I in this?"): all twenty clubs, all surnames, all houses, all salaries. Subjects for a few people (one club, one visa) stay small. Proof: the ranking of all clubs has 29,000 views, films on one club 40 to 300.
 2. Measure before choosing: `projects/football/tools/topic_ratio.py NAME year "search" ...` (how often tiny channels win), `out.py month "search" ...` (films much bigger than their channel), `chan.py URL ...` (what a rival's films get). Take a subject where channels under 5,000 subscribers pass 10,000 views, not where only giants win.
