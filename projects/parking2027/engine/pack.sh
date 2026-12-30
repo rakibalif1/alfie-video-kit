@@ -15,7 +15,7 @@ This film replaces "Parking Ticket UK 2026", planned for 31 December, 12:00 UK.
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`. Schedule: 31 December, 12:00.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, the description (chapters are inside) and, under "Show more", the tags. "No, it's not made for kids". Language: English. Category: Education.
 3. Thumbnail: upload `03_THUMBNAIL_A`. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
-4. End screen: put the TV Licence video in the yellow box and the Subscribe circle in the red circle, both from the start of the last 18 seconds.
+4. End screen (Studio, step "Video elements"): add your video card and the subscribe card yourself, anywhere, in the last 12 seconds. The film has no boxes of its own.
 5. When the new film is scheduled, open the old parking film and remove its schedule (set it to Private).
 
 ## After it is public

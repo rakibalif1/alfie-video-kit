@@ -3,7 +3,7 @@ import json,sys,subprocess,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt
 sys.path.insert(0,'/home/user/alfie-video-kit/tools')
 from laugh_track import make_laugh
-T=json.load(open('tl.json'));Q=json.load(open('cues.json'));E=[l for l in json.load(open('episode.json'))['lines'] if l['text'][0]!='='];D=T['dur'];SR=48000;N=int(D*SR);MUS=float(sys.argv[1]) if len(sys.argv)>1 else -17;FXG=float(sys.argv[2]) if len(sys.argv)>2 else 1;LAU=float(sys.argv[3]) if len(sys.argv)>3 else -5
+T=json.load(open('tl.json'));Q=json.load(open('cues.json'));E=[l for l in json.load(open('episode.json'))['lines'] if l['text'][0]!='='];D=T['dur'];SR=48000;N=int(D*SR);MUS=float(sys.argv[1]) if len(sys.argv)>1 else -16;FXG=float(sys.argv[2]) if len(sys.argv)>2 else 1;LAU=float(sys.argv[3]) if len(sys.argv)>3 else -3.5
 def load(p): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)
 vo=load('voice.wav')[:N];vo=np.pad(vo,((0,N-len(vo)),(0,0)));vr=np.sqrt((vo[np.abs(vo).max(1)>.02]**2).mean());rng=np.random.default_rng(3);st=lambda y:np.stack([y,y],1);hz=lambda n:440*2**((n-69)/12)
 def flt(y,a,b,o=2): return sosfilt(butter(o,[a,b],'band',fs=SR,output='sos'),y,axis=0)
@@ -45,9 +45,9 @@ for bi,(a,root,mi,ly) in enumerate(BL[:-1]):
     b=BL[bi+1][0];k=int(np.ceil(a/(B/4)));j=0
     while k*B/4<b-.05:
         t=k*B/4+(B/4*.3 if k%2 else 0);bar=(j//16)%4;q=j%16;ch=(MIN if mi else MAJ)[bar];r=root+ch[0]
-        if 'b' in ly and q in(0,3,7,8,11,14): put(m,bass((r-12 if r>50 else r)+(12 if q in(7,14) else 0)),t,.6 if q in(0,8) else .42)
+        if 'b' in ly and q in(0,3,7,8,11,14): put(m,bass((r-12 if r>50 else r)+(12 if q in(7,14) else 0)),t,.36 if q in(0,8) else .25)
         if 'c' in ly and q in(4,12): put(m,clap(q),t,.36)
-        if 'c' in ly and q in(0,6,8): put(m,kick(),t,.7)
+        if 'c' in ly and q in(0,6,8): put(m,kick(),t,.38)
         if 'h' in ly: put(m,hat(q),t,.22 if q%4==2 else .1,.3)
         if 'p' in ly and RIF[(q+bi*5)%16] is not None: put(m,pluck(root+24+ch[RIF[(q+bi*5)%16]]),t,.5,.35*(-1)**q)
         if 's' in ly and q in(4,10): put(m,stab(tuple(root+12+c for c in ch)),t,.24,-.2)
