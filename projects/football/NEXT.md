@@ -55,3 +55,8 @@ Age 16,370 (about 2,800 in six hours, still speeding up), lowest 428, stadiums 2
 2. "All 24 Clubs That Were Champions of England: Where Are They Now?" (Preston to Leicester). Evidence: "22 Original clubs, how far they fell" 302k, "Every English Football Club Explained" 171k. Risk: "longest wait for a trophy" got only 517, so lead with the fall, not the waiting.
 3. "What Is Left of England's Old Football Grounds" (161k and 117k for others in the last year), but our own stadium film was weak (336): only with a sharper hook.
 Still missing before the script: audience retention graph of the age film (where do they leave?).
+
+## AGE FILM: KEEP TITLE AND THUMBNAIL FOR NOW (researched Dec 30 2026, question of the owner)
+- 29,490 views on day five, still about 250 an hour (about 6,000 a day), 94% from the home page. Small channels with the same subject got 10,500 (3 years) and 32,800 (8 years). A winner that still grows is not replaced.
+- At every channel check compare the last 24 hours. When it falls under 2,000 views a day on two days in a row, tell the owner to start YouTube's own A/B test (Studio on a computer, up to three thumbnails, winner = most watch time): A = the thumbnail of today, B = one new one. Title stays the same, never change both at once.
+- Until then: work on the NEW films around it (Championship by age on 5 January has the end screen that points here).
