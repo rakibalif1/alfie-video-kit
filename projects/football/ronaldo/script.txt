@@ -24,10 +24,10 @@ s5|R|tell|In one hundred matches, Ronaldo scores seventy-three goals. Messi scor
 s6|R|clear|Round six. Free kicks.
 s6|R|tell|You know the picture. Ronaldo takes a few steps back. Legs wide. Deep breath. The whole world gets its phone out.
 s6|R|quiet|Messi just walks up and does it. And he has scored more of them, in every list we checked.
-s6|R|clear|Six rounds. Six, nil. Most people would stop the fight here.
+s6|R|clear|Six rounds. Six, nil. Messi fans are already typing: the debate is over. Most people would stop the fight here.
 s6|R|warm|Do not go home. And subscribe before the bell, because the man in the other corner has never in his life accepted six, nil.[J]
 s7|R|serious|Round seven. The goals.
-s7|R|tell|Ronaldo ended twenty twenty-six with nine hundred and ninety-two goals. Messi has nine hundred and thirty-seven. And who decided that penalties do not count? One man, one ball, a whole stadium screaming at you. Try it.
+s7|R|tell|Ronaldo ended twenty twenty-six with nine hundred and ninety-two goals. Messi has nine hundred and thirty-seven. And yes, we know what Messi fans call him: Penaldo. But who decided that penalties do not count? One man, one ball, a whole stadium screaming at you. Try it.
 s7|R|dry|He is so close to one thousand that he says his partner is counting too. Eight more goals, and then she wants him at home.[J]
 s7|R|clear|Six, one.
 s8|R|clear|Round eight. The wrong foot.
@@ -40,6 +40,7 @@ s9|R|dry|When Ronaldo jumps, Messi can walk under him and keep his hat on.[J]
 s9|R|tell|Right foot. Left foot. Head. Penalties. Free kicks. He once said: I am the most complete player who ever existed. Can you name another one? Six, three.
 s10|R|clear|Round ten. Time.
 s10|R|story|Most strikers get slower after thirty, and the goals stop. Ronaldo scored ninety-four goals for Portugal after his thirtieth birthday. Ninety-four. And at forty-one, he became the oldest man ever to score in a World Cup knockout match.
+s10|R|tell|And his fans always say one thing: he did it everywhere. Champion in England. Champion in Spain. Champion in Italy. Messi stayed with one club until he was thirty-four.
 s10|R|dry|At forty-one, I need a break after the stairs.[J]
 s10|R|clear|Six, four. Can you hear the crowd?
 s11|R|clear|Round eleven. The Champions League.
@@ -54,5 +55,5 @@ s12|R|story|Messi fans will say: in the final of the Euros, Ronaldo was hurt aft
 s12|R|dry|It is the only final in history with two managers, and one of them had a bandage on his knee.[J]
 s13|R|serious|Six, six. Twelve rounds, and nobody is on the floor.
 s13|R|quiet|One man was given a gift, and he made it look easy. The other man built himself, piece by piece, and never stopped. Which one is the greatest? The numbers will not tell you. Both sides have been using only their half of them.
-s14|R|warm|So round thirteen is yours. Write one name in the comments. Only one. And send this to the friend who will write the other one.
+s14|R|warm|So round thirteen is yours. And we left one fight for you: the goals in Saudi Arabia, and the goals in Miami. Do they count? Write one name in the comments. Only one. And send this to the friend who will write the other one.
 s14|R|warm|Ronaldo's old club has had big problems of its own. Can Manchester United really go down? That film is right here, on your screen. Subscribe, and I will keep a seat for you at the ring.

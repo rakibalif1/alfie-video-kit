@@ -24,3 +24,4 @@ So: title and first half sound like Messi has won, second half is Ronaldo's come
 - Champions League knockout goals: Ronaldo 67 (UEFA); Messi 46 to 49 depending on date, so "fewer than fifty".
 - Argentina World Cups 1978 and 1986; Messi born 24 June 1987. Portugal: Euro 2016 first major trophy (UEFA, CBS), Nations League 2019 and 2025 (ESPN). Ronaldo went off after 25 minutes of the 2016 final.
 - Never say Portugal's team was bad: "had never won a big trophy" is the true, strong version.
+- Fans' own arguments used (30 Dec): "debate over", "Penaldo", "he did it everywhere" (league champion in England, Spain, Italy), "Messi at one club until 34" (left Barcelona Aug 2021, born 24 June 1987). Left open on purpose for the comments: goals in Saudi Arabia and Miami. Not used: claims that a World Cup was fixed (no proof).

@@ -24,10 +24,10 @@ line(5,1,'m',{'-':'!r22e'});vs(5,1,{M:['seventy/2',79],R:['seventy',73],pm:'m15f
 round(6,6,'FREE KICKS');line(6,0,'r');
 line(6,1,'r',{'-':'r08f','whole':'o_phone'},[['T','steps-.1','A FEW STEPS BACK','Legs-.1'],['R','Legs-.1','LEGS WIDE','Deep-.1'],['Y','whole-.1','PHONES OUT']]);
 line(6,2,'m',{'-':'m15g'},[['T','walks-.1','MESSI JUST DOES IT','And-.1'],['Y','every-.1','MORE, IN EVERY LIST']]);
-line(6,3,'x',{'-':'o_fight1','Most':'o_fight2'},[['R','stop-.1','STOP THE FIGHT ?']]);win('s6.3:Six/2','M');
+line(6,3,'x',{'-':'o_fight1','Messi':'o_phone2','Most':'o_fight2'},[['T','debate-.1','"DEBATE OVER"','Most-.1'],['R','stop-.1','STOP THE FIGHT ?']]);win('s6.3:Six/2','M');
 line(6,4,'r',{'-':'o_boxer','because':'r23f'},[['Y','subscribe-.1','SUBSCRIBE','because-.1'],['R','never-.1','NEVER ACCEPTED 6 - 0']]);
 round(7,7,'THE GOALS');line(7,0,'r');
-line(7,1,'r',{'-':'!r25b','And':'r26e','a':'r18h'},[['T','penalties-.1','WHO SAID THEY DO NOT COUNT ?','One-.1'],['R','Try-.1','TRY IT']]);
+line(7,1,'r',{'-':'!r25b','And':'r26e','a':'r18h'},[['R','Penaldo-.1','"PENALDO"','But-.1'],['T','penalties-.1','WHO SAID THEY DO NOT COUNT ?','One-.1'],['R','Try-.1','TRY IT']]);
 vs(7,1,{M:['Messi+.4',937],R:['nine',992],pm:'m25a',pr:'r25d',s:'GOALS UNTIL THE END OF 2026',to:'And-.1'});
 line(7,2,'r',{},[['Y','one-.1','1,000 ?','Eight-.1'],['R','Eight-.1','8 MORE']]);line(7,3,'r');win('s7.3:one','R');
 round(8,8,'THE WRONG FOOT');line(8,0,'r');line(8,1,'r',{'-':'r09g','Ronaldo':'r09g','But':'!r21e'},[['T','right-.1','RIGHT-FOOTED','But-.1']]);
@@ -37,7 +37,7 @@ round(9,9,'IN THE AIR');line(9,0,'r');line(9,1,'r',{'-':'!r19b'});vs(9,1,{M:['ab
 line(9,2,'r');line(9,3,'r',{},[['T','Right-.1','RIGHT FOOT','Left-.1'],['Y','Penalties-.1','PENALTIES','Free-.1'],['T','most-.1','"THE MOST COMPLETE PLAYER"','Can-.1'],['R','name-.1','NAME ANOTHER ONE']]);win('s9.3:three','R');
 round(10,10,'TIME');line(10,0,'r');
 line(10,1,'r',{},[['T','thirty-.1','AFTER 30 ?','Ronaldo-.1'],['R','ninety-.1','94 GOALS FOR PORTUGAL','And-.1'],['Y','forty-.1','41: THE OLDEST EVER']]);
-line(10,2,'x',{'-':'o_stairs'});line(10,3,'x',{'-':'r23d','Can':'o_crowd2'});win('s10.3:four','R');
+line(10,2,'x',{'-':'r23g','England':'r08c','Spain':'r12a','Italy':'r19g','Messi':'m11f'},[['T','everywhere-.1','HE DID IT EVERYWHERE','Champion-.1'],['Y','England-.1','ENGLAND','Spain-.3'],['Y','Spain-.1','SPAIN','Italy-.3'],['Y','Italy-.1','ITALY','Messi-.1'],['T','one/2-.1','MESSI: ONE CLUB UNTIL 34']]);line(10,3,'x',{'-':'o_stairs'});line(10,4,'x',{'-':'r23d','Can':'o_crowd2'});win('s10.4:four','R');
 round(11,11,'CHAMPIONS LEAGUE');line(11,0,'r',{'-':'r18e'});
 line(11,1,'x',{'-':'m26h','one':'m18f','The/2':'r17b','every/2':'r15f'},[['T','four-.1','EVERY 4 YEARS','Seven-.1'],['R','every/2-.1','EVERY SINGLE YEAR','against-.1']]);
 line(11,2,'r',{'-':'!r16b','And':'r12e','Ronaldo/2':'!r13f'},[['T','knockout-.1','KNOCKOUT MATCHES','Ronaldo/2-.1']]);
@@ -50,5 +50,5 @@ line(12,3,'r',{},[['Y','Euros-.1','EUROPEAN CHAMPIONS 2016','and-.1'],['R','Twic
 line(12,4,'r',{},[['T','twenty-.1','HURT AFTER 25 MINUTES','That-.1'],['Y','champions-.1','CHAMPIONS']]);line(12,5,'r');
 line(13,0,'x',{'-':'o_fight3','nobody':'r11e'},[['Y','nobody-.1','NOBODY IS ON THE FLOOR']]);win('s13.0:Six/2','R');
 line(13,1,'x',{'-':'m06b','made':'m08d','The':'r04a','piece':'r16e','Which':'r11e','Both':'m11b'},[['T','gift-.1','A GIFT','The-.1'],['R','built-.1','BUILT HIMSELF','Which-.1'],['Y','greatest-.1','THE GREATEST ?','The/2-.1'],['T','half-.1','ONLY HALF OF THE NUMBERS']]);
-line(14,0,'x',{'-':'m11b'},[['Y','round-.1','ROUND 13 IS YOURS','Write-.1'],['R','one-.1','WRITE ONE NAME','And-.1'],['T','send-.1','SEND IT TO THE OTHER SIDE']]);
+line(14,0,'x',{'-':'m11b','Saudi':'r23b','Miami':'m25e','Do':'o_phone'},[['Y','round-.1','ROUND 13 IS YOURS','And-.1'],['T','Saudi-.1','SAUDI ARABIA GOALS','and-.1'],['T','Miami-.3','MIAMI GOALS','Do-.1'],['R','Do-.1','DO THEY COUNT ?','Write-.1'],['R','one-.1','WRITE ONE NAME','And-.1'],['T','send-.1','SEND IT TO THE OTHER SIDE']]);
 line(14,1,'x',{'-':'r21b'});endcard(at('s14.1')-.12);
