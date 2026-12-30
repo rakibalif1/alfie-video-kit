@@ -5,3 +5,4 @@
 Older films: run projects/football/tools/channel_thumbs.sh OUT.jpg desithinkersuk
 - Jobs 2027 (film made 30 Dec, for 3 January): A yellow and red train, navy, yellow number "£74,375 NO DEGREE", red arrow; B barrister's wig against train, blue band "WHO EARNS MORE?"
 - Ways to buy a car (30 Dec, sent): A purple Ford Fiesta + yellow UK number plate "NOT YOURS"; B red Nissan Juke £507 against rusty old BMW £96, "A MONTH?"
+- Parking 2027 (30 Dec, for 31 December): A red car on the pavement, "NEW FINE £130?" white + yellow, red ring, red tag 2027; B windscreen with yellow tickets, "£24,500 TO PARK?!"; C yellow penalty notice, "PAY £0?"
