@@ -5,7 +5,7 @@ Y='/root/.local/bin/yt-dlp';H={'clubopedia':'Clubopedia','desithinkersuk':'desit
 def waiting(cs):
     t={}
     for c in cs: t.setdefault(c['id'].split('.')[0],[]).append(c)
-    return [x for x in t.values() if x[-1]['author']!=ME]
+    return [x for x in t.values() if x[-1]['author'].lower()!=ME.lower()]
 def one(e):
     for _ in range(3):
         p=subprocess.run([Y,'--skip-download','--write-comments','--extractor-args','youtube:max_comments=200,all,all,all','-J','https://www.youtube.com/watch?v='+e['id']],capture_output=True,text=True)
