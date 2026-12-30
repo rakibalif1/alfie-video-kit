@@ -20,7 +20,7 @@ P
 O=/home/user/new/pack_champions; mkdir -p $O; P=08_24_CHAMPIONS; es=$(python3 -c "import json;d=json.load(open('full/tl.json'));t=int([l for l in d['lines'] if l['scene']=='s28'][1]['start']+1.5);t=max(t,int(d['dur']-20)+1);print('%d:%02d'%divmod(t,60))")
 V=$F/${N}_MASTER.mp4; ln -f $V $O/${P}_1_VIDEO.mp4 || cp $V $O/${P}_1_VIDEO.mp4; cp $F/$N.srt $O/${P}_2_SUBTITLES.srt; cp thumbs/best.jpg $O/${P}_3_THUMBNAIL.jpg; cp $F/youtube.md $O/${P}_4_TEXT.md
 cat > $O/${P}_0_GUIDE.md <<G
-# All 24 Champions of England, Ranked: Who Fell the Furthest?
+# All 24 Champions of England, Ranked (2027): Who Fell the Furthest?
 Schedule for: **6 January 2027, 12:00**. End screen starts at **$es**.
 
 1. studio.youtube.com, top right must say **Clubopedia**. Create > Upload videos > ${P}_1_VIDEO.mp4.

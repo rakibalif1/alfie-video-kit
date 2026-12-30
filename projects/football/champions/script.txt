@@ -7,35 +7,35 @@ s1|A|dry|Twenty-two years. The shoes were already out of fashion.[J]
 s2|A|clear|Number twenty-three. Manchester City. Ten titles.
 s2|A|tell|In nineteen thirty-seven they were champions. In nineteen thirty-eight they were relegated. And in that same season, nobody in the division scored more goals than they did.
 s2|A|dry|No other champion has ever gone down the very next year. They did not leave the dance. They fell through the floor.[J]
-s3|A|clear|Number twenty-two. Leeds United. Three titles.
-s3|A|tell|In nineteen ninety-two they were the last team ever to lift me. The next season was the first Premier League season. And Leeds did not win one single away match.
-s3|A|dry|They missed me so much, they could only play at home.[J]
-s4|A|clear|Number twenty-one. Liverpool. Twenty titles.
-s4|A|story|Between nineteen ninety and twenty twenty they won nothing in the league. Thirty years. And when the great night came at last, Anfield was empty. The whole country was at home, because of the pandemic.
-s4|A|warm|They came back in twenty twenty-five, and won it again. This time with everybody there.
-s5|A|clear|Number twenty. Aston Villa. Seven titles.
-s5|A|tell|Their last one was in nineteen eighty-one. Forty-two matches, and in the whole season they used only fourteen players. Fourteen.
-s5|A|dry|Today, some clubs have more than fourteen people for the haircuts.[J]
-s6|A|clear|Number nineteen. Chelsea. Six titles.
-s6|A|tell|In nineteen fifty-five they were champions for the first time, and they were invited to the very first European Cup. But the men of the Football League said, stay at home. It will only disturb you. So Chelsea stayed at home.
-s6|A|dry|A small competition. I believe it is still going.[J]
+s3|A|clear|Number twenty-two. Liverpool. Twenty titles.
+s3|A|story|Between nineteen ninety and twenty twenty they won nothing in the league. Thirty years. And when the great night came at last, Anfield was empty. The whole country was at home, because of the pandemic.
+s3|A|warm|They came back in twenty twenty-five, and won it again. This time with everybody there.
+s4|A|clear|Number twenty-one. Leeds United. Three titles.
+s4|A|tell|In nineteen ninety-two they were the last team ever to lift me. The next season was the first Premier League season. And Leeds did not win one single away match.
+s4|A|dry|They missed me so much, they could only play at home.[J]
+s5|A|clear|Number twenty. Chelsea. Six titles.
+s5|A|tell|In nineteen fifty-five they were champions for the first time, and they were invited to the very first European Cup. But the men of the Football League said, stay at home. It will only disturb you. So Chelsea stayed at home.
+s5|A|dry|A small competition. I believe it is still going.[J]
+s6|A|clear|Number nineteen. Aston Villa. Seven titles.
+s6|A|tell|Their last one was in nineteen eighty-one. Forty-two matches, and in the whole season they used only fourteen players. Fourteen.
+s6|A|dry|Today, some clubs have more than fourteen people for the haircuts.[J]
 s7|A|clear|Number eighteen. Newcastle United. Four titles.
 s7|A|tell|The last one was in nineteen twenty-seven. Their captain was Hughie Gallacher, and he was only twenty-three when that season began.
 s7|A|dry|Almost a hundred years ago. I kept the dress. You never know.[J]
 s8|A|clear|Number seventeen. Tottenham Hotspur. Two titles.
 s8|A|tell|In nineteen fifty they came up from the second division. In nineteen fifty-one they were champions. Ten years later they won the league and the Cup in one season.
 s8|A|dry|That was nineteen sixty-one. We still write to each other at Christmas.[J]
-s9|A|clear|Number sixteen. Everton. Nine titles.
-s9|A|story|Everton were my very first dance, in eighteen ninety-one. And in nineteen twenty-eight, their centre forward Dixie Dean scored sixty league goals in one season. Nobody has done it since, in almost a hundred years.
-s9|A|quiet|Their last title was in nineteen eighty-seven.
-s10|A|clear|Number fifteen. Nottingham Forest. One title.
-s10|A|tell|In nineteen seventy-seven, Brian Clough's team came up from the second division. One year later they were champions. And after that they won the European Cup. Twice.
-s10|A|dry|Champions of Europe two times, champions of England one time. They only dance at home when they are in the mood.[J]
-s11|A|clear|Number fourteen. Sunderland. Six titles.
-s11|A|tell|The last one was in nineteen thirty-six. Their captain, Raich Carter, was the youngest man who had ever led a team to the title. And he was a local boy.
-s12|A|clear|Number thirteen. Manchester United. Twenty titles.
-s12|A|serious|No club has more. In nineteen ninety-nine they won the league, the Cup and the Champions League in one season. The last title was in twenty thirteen, the year Alex Ferguson said goodbye. And they finished twenty twenty-six in the wrong half of the table.
-s12|A|dry|Some men stop dancing when the teacher retires.[J]
+s9|A|clear|Number sixteen. Nottingham Forest. One title.
+s9|A|tell|In nineteen seventy-seven, Brian Clough's team came up from the second division. One year later they were champions. And after that they won the European Cup. Twice.
+s9|A|dry|Champions of Europe two times, champions of England one time. They only dance at home when they are in the mood.[J]
+s10|A|clear|Number fifteen. Everton. Nine titles.
+s10|A|story|Everton were my very first dance, in eighteen ninety-one. And in nineteen twenty-eight, their centre forward Dixie Dean scored sixty league goals in one season. Nobody has done it since, in almost a hundred years.
+s10|A|quiet|Their last title was in nineteen eighty-seven.
+s11|A|clear|Number fourteen. Manchester United. Twenty titles.
+s11|A|serious|No club has more. In nineteen ninety-nine they won the league, the Cup and the Champions League in one season. The last title was in twenty thirteen, the year Alex Ferguson said goodbye. And they finished twenty twenty-six in the wrong half of the table.
+s11|A|dry|Some men stop dancing when the teacher retires.[J]
+s12|A|clear|Number thirteen. Sunderland. Six titles.
+s12|A|tell|The last one was in nineteen thirty-six. Their captain, Raich Carter, was the youngest man who had ever led a team to the title. And he was a local boy.
 s13|A|clear|Number twelve. Ipswich Town. One title.
 s13|A|story|This one is a fairy tale. In nineteen sixty-one, Ipswich played in the top division for the first time in their history. And they won it. At the first try.
 s13|A|curious|Their manager was a quiet man, called Alf Ramsey. Four years after that, he won the World Cup with England.
