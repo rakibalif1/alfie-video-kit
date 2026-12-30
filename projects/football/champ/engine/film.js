@@ -10,7 +10,7 @@ line(2,1,'cha',{'-':'cha17','After':'cha11','haddock':'bk_haddock','Addicks':'ch
 line(2,2,'cha',{'-':'bk_lion','wolves':'bk_wolf','Charlton':'cha02','supper':'cha05'},[['T','supper-.2',"SOMEBODY'S SUPPER"]]);
 club2(3,22,'NORWICH CITY','1902',124,'Nineteen');line(3,0,'nor',{'-':'nor04'});
 line(3,1,'nor',{'-':'nor40','canaries':'bk_canary','chairman':'bk_canary2','Canaries':'nor06','yellow':'nor09'},[['T','canaries-.1','THE CANARY CITY','So-.1'],['Y','Canaries-.1','THE CANARIES']]);
-line(3,2,'nor',{'-':'bk_mic','singing':'nor10','team':'nor08'},[['T','On-.1','"ON THE BALL, CITY"','The-.1'],['Y','singing-.1','FIRST THE SONG, THEN THE TEAM']]);
+line(3,2,'nor',{'-':'bk_mic','singing':'nor11','team':'nor08'},[['T','On-.1','"ON THE BALL, CITY"','The-.1'],['Y','singing-.1','FIRST THE SONG, THEN THE TEAM']]);
 club2(4,21,'CARDIFF CITY','1899',127,'Eighteen');line(4,0,'car',{'-':'car10'});
 line(4,1,'car',{'Later':'car01','answer':'car14'},[['T','cricketers-.1','CRICKETERS WHO GOT COLD','Later-.1'],['R','no-.1','NO !','You-.05'],['Y','not-.1','"NOT GOOD ENOUGH"']]);
 line(4,2,'car',{'nineteen':'car13','beat':'car12','No':'car08'},[['Y','nineteen-.1','1927: THE FA CUP LEAVES ENGLAND','No-.1'],['T','other-.1','NOBODY ELSE EVER DID IT']]);
