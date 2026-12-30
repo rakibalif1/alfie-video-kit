@@ -11,7 +11,7 @@ function N(l,w,rank,name,kind,face,who,o={}){const t=W(l,w)+(o.d||0);NM.push({t,
 // P(line, ['key','key@word','key@word/2', ...]) : pictures of a line; those without a word are spread evenly on the word starts
 function P(l,L){const w=TL.lines[l].words.map(x=>x[0]),E=TL.lines[l+1]?TL.lines[l+1].start:TL.dur;const A=L.map((x,i)=>{const[k,q]=(typeof x=='string'?x:x[0]).split('@');return{k,o:typeof x=='string'?{}:x[1]||{},t:q?W(l,q):i?null:TL.lines[l].start,fix:!!q||!i}});
 for(let i=0;i<A.length;i++)if(A[i].t==null){let j=i;while(j<A.length&&A[j].t==null)j++;const a=A[i-1].t,b=j<A.length?A[j].t:E,n=j-i+1;for(let m=i;m<j;m++){const g=a+(b-a)*(m-i+1)/n,c=w.filter(x=>x>A[m-1].t+.55&&x<b-.5);A[m].t=c.length?c.reduce((p,x)=>Math.abs(x-g)<Math.abs(p-g)?x:p):g}}
-for(const a of A)SH.push({t:a.t,i:a.k,o:a.o,l})}
+const q=A.filter((a,i)=>!i||(i+1<A.length?A[i+1].t:E)-a.t>=.5);for(const a of q)SH.push({t:a.t,i:a.k,o:a.o,l})}
 let XS=[];function X(l,w){XS.push(W(l,w))}
 function K(l,w,txt,c='y',o={}){KS.push({t:W(l,w)+(o.d||0),txt,c,o,l,dur:o.dur||1.3})}
 function D(l,w,l2,w2,f,o={}){DM.push({a:W(l,w)+(o.d||0),b:W(l2,w2)+(o.e||0),f})}
@@ -47,7 +47,7 @@ void main(){vec3 c=vec3(0);float p=P;float e=p<.5?4.*p*p*p:1.-pow(-2.*p+2.,3.)/2
 let gl,U={},TX={},use=0;
 function initGL(){gl=$('#gl').getContext('webgl2',{antialias:false,preserveDrawingBuffer:true});const pr=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(pr,h)}gl.linkProgram(pr);gl.useProgram(pr);
 const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);for(const n of['A','B','a0','a1','a2','b0','b1','b2','P','T','seed','ty'])U[n]=gl.getUniformLocation(pr,n);gl.uniform1i(U.A,0);gl.uniform1i(U.B,1)}
-function init(){SPEC();initGL();SH.sort((a,b)=>a.t-b.t);NM.sort((a,b)=>a.t-b.t);SH[0].t=0;
+function init(){SPEC();initGL();SH.sort((a,b)=>a.t-b.t);SH=SH.filter((x,i)=>!i||i+1>=SH.length||SH[i+1].t-x.t>=.45);NM.sort((a,b)=>a.t-b.t);SH[0].t=0;
 for(let i=1;i<SH.length-1;i++)if(SH[i].t-SH[i-1].t<.3&&!SH[i].o.burst)SH[i].t=SH[i-1].t+.3;
 let q=0,pv='';SH.forEach((s,i)=>{s.k=i;s.b=i+1<SH.length?SH[i+1].t:TL.dur;const P=PICS[s.i];if(!P){(window.NOPIC=window.NOPIC||[]).push(s.i);s.i=Object.keys(PICS)[i%5]}s.ar=PICS[s.i][0]/PICS[s.i][1];s.h=PICS[s.i][1];s.card=s.o.m?s.o.m=='c':s.ar<1.12||PICS[s.i][0]<700||s.o.face;let n=s.o.tr;if(!n){n=s.o.burst?'cut':TR[q++%TR.length]}s.tr=n;s.td=Math.min(TD[n],(i?s.t-SH[i-1].t:1)*.75,(s.b-s.t)*.75);if(i)SFX.push([s.t-s.td/2,n=='cut'?'click':n])});
 NM.forEach((n,i)=>{n.b=i+1<NM.length?NM[i+1].t:TL.dur;for(const x of XS)if(x>n.t+.3&&x<n.b)n.b=x;const s=SH.filter(s=>s.t>n.t+.35)[0];n.fly=n.o.hold?n.t+n.o.hold:Math.min(Math.max(s?s.t:n.t+1.6,n.t+.75),n.b-.35);SFX.push([n.t,'slap'])});

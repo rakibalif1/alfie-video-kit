@@ -14,7 +14,7 @@ The officers' own guide: https://www.gov.uk/government/publications/visit-guidan
 The Eritrea announcement: https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action
 
 HOW WE COUNTED
-Home Office, entry clearance visa outcomes, year to September 2026 (published 26 November 2026). Visitor visas only. Refused as a share of issued plus refused, our own sums. Every nationality with at least 1,000 decisions is in. The numbers show decisions about applications, not people, and not parents only. Fee £135 in December 2026. £70 million = 558,693 refusals at the old basic fee of £127.
+Home Office, entry clearance visa outcomes, year to September 2026 (published 26 November 2026). Visitor visas only. Refused as a share of issued plus refused, our own sums. Every nationality or territory on the Home Office list with at least 1,000 decisions is in. The numbers show decisions about applications, not people, and not parents only. Fee £135 in December 2026. £70 million = 558,693 refusals at the old basic fee of £127.
 
 General information, December 2026. This is not legal advice. Always check GOV.UK before you apply.
 

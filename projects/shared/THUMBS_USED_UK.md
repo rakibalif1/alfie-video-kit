@@ -5,3 +5,4 @@
 Older films: run projects/football/tools/channel_thumbs.sh OUT.jpg desithinkersuk
 - Jobs 2027 (30 Dec, waits for OK): A yellow and red train, navy, yellow number "£74,375 NO DEGREE", red arrow; B barrister's wig against train, blue band "WHO EARNS MORE?"
 - Ways to buy a car (30 Dec, sent): A purple Ford Fiesta + yellow UK number plate "NOT YOURS"; B red Nissan Juke £507 against rusty old BMW £96, "A MONTH?"
+- Visa refusals ranked (1 Jan 2027): A red bar "REFUSED MOST 2027?" over four real passport covers with 38% 45% 57% ?; B yellow bar "UK VISA: NO! 2027", split-flap board NIGERIA 38%, PAKISTAN 45%, ???????? 67%
