@@ -25,4 +25,4 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 2 Jan 10:00 | Arsenal | red, broken badge, Odegaard |
 | 3 Jan | Man City | cream page, yellow marker, Donnarumma |
 | 4 Jan 12:00 | club names | blue, giant Chelsea badge, Rogers |
-| 5 Jan 12:00 (in production) | Championship by age | teal birthday look, no face from this table |
+| 5 Jan 12:00 | Championship by age | Ryan Reynolds, orange stadium with bunting, Wrexham + Stoke badges, WRONG AGE? |
