@@ -1,8 +1,10 @@
 # Who works on which film right now (every chat: pull, look here, add your line BEFORE you start)
 | Film | Chat | State |
 |---|---|---|
-| 1 Parking 2027 (projects/parking2027/HANDOVER.md, due 31 Dec), 2 parents visitor visa 2027 (1 Jan), 3 UK cities 2027 (2 Jan) | "Account skills and memory check" | handed over by the owner 30 Dec evening |
+| **PRIORITY 1** Parking 2027 (projects/parking2027, due 31 Dec 12:00) | "Account skills and memory check" | in production 30 Dec, 19:00 UTC |
+| **PRIORITY 2** Parents visitor visa 2027 (projects/parents2027/HANDOVER.md, due 1 Jan 12:00) | "UK driving and car finance / housing" (owner 30 Dec: put your own films on hold) | in production 30 Dec, 19:20 UTC |
+| **PRIORITY 3** UK cities 2027 (projects/cities2027/HANDOVER.md, due 2 Jan 12:00) | "World War video hooks" (owner 30 Dec: put your own films on hold) | handed over |
 | Highest paying UK jobs without a degree 2027 (projects/jobs2027, due 3 Jan) | "World War video hooks" | in production 30 Dec |
-| Every way to buy a car, ranked (projects/buycar, replaces carfinance + carloan) | "UK driving and car finance / housing" | voice and photos running 30 Dec |
-| Car insurance in all 17 parts of the UK, ranked (projects/carinsurance3, replaces carinsurance2) | same chat | next |
+| Every way to buy a car, ranked (projects/buycar, SENT 30 Dec, replaces carfinance + carloan) | "UK driving and car finance / housing" | DONE, pack sent 30 Dec |
+| Car insurance in all 17 parts of the UK, ranked (projects/carinsurance3, replaces carinsurance2) | same chat | on hold, script, photos and engine ready |
 | Then: universities, UK history, surnames under the shared rules | same chat | after the two car films |

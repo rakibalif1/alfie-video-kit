@@ -4,3 +4,4 @@
 - Houses film (30 Dec, waits for OK): A frozen blue terrace house with ice and red arrow "COLDEST HOUSE?"; B old house against tower block, red band "WHICH IS COLDER?"
 Older films: run projects/football/tools/channel_thumbs.sh OUT.jpg desithinkersuk
 - Jobs 2027 (30 Dec, waits for OK): A yellow and red train, navy, yellow number "£74,375 NO DEGREE", red arrow; B barrister's wig against train, blue band "WHO EARNS MORE?"
+- Ways to buy a car (30 Dec, sent): A purple Ford Fiesta + yellow UK number plate "NOT YOURS"; B red Nissan Juke £507 against rusty old BMW £96, "A MONTH?"

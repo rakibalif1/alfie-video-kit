@@ -1,0 +1,65 @@
+# scene|emotion|text shown in captions||spoken spelling (only if different). [JOKE] = short soft laugh after it. One storyteller (T = bf_alice)
+s0|firm|Your car. Your street. Two wheels on the pavement. In 2027, that can become a ticket, all over England.||Your car. Your street. Two wheels on the pavement. In twenty twenty-seven, that can become a ticket, all over England.
+s0|curious|The headlines say: £130. Is that true? We will get to it.||The headlines say, one hundred and thirty pounds. Is that true? We will get to it.
+s0|surprised|And one driver ignored about 200 parking tickets. Her bill was £24,500.||And one driver ignored about two hundred parking tickets. Her bill was twenty-four thousand, five hundred pounds.
+s1|clear|Every parking ticket in Britain, ranked. Number 16 should cost you nothing. You come back to a private car park, a few minutes late.||Every parking ticket in Britain, ranked. Number sixteen should cost you nothing. You come back to a private car park, a few minutes late.
+s1|firm|Under the new code, you get 10 minutes to leave. And 5 minutes at the start, to decide if you even want to stay.||Under the new code, you get ten minutes to leave. And five minutes at the start, to decide if you even want to stay.
+s1|clear|So a ticket for minute nine? Do not pay it. Appeal.
+s1|sly|Airport drop-off zones are not in yet. The government is still thinking about those 5 minutes. It has taken longer than 5 minutes. [JOKE]||Airport drop-off zones are not in yet. The government is still thinking about those five minutes. It has taken longer than five minutes.
+s2|clear|Number 15. Zero again, if you have proof. The only machine is broken. Your car is broken. Or you are.||Number fifteen. Zero again, if you have proof. The only machine is broken. Your car is broken. Or you are.
+s2|firm|Illness. A late doctor. A late childminder. Stuck in the queue to get out. Send the proof, and the ticket should be cancelled.
+s2|story|That idea is old. In 1960, on the very first day of London's traffic wardens, one of them gave a ticket to a doctor. He was on an emergency call.||That idea is old. In nineteen sixty, on the very first day of London's traffic wardens, one of them gave a ticket to a doctor. He was on an emergency call.
+s2|sly|Two pounds. It was cancelled. Everybody has a difficult first day at work. [JOKE]
+s3|clear|Number 14. £20. You paid, but you typed the wrong registration.||Number fourteen. Twenty pounds. You paid, but you typed the wrong registration.
+s3|firm|That used to cost up to £100. Now, if you prove that you paid, they must cut it to 20.||That used to cost up to one hundred pounds. Now, if you prove that you paid, they must cut it to twenty.
+s3|sly|And if you only typed the letter O, and not a zero? Then you should pay zero. The number, not the letter. [JOKE]||And if you only typed the letter oh, and not a zero? Then you should pay zero. The number, not the letter.
+s4|clear|Number 13. You are parked, and the engine is still running. In England and Scotland, that is £20, if you refuse to switch it off.||Number thirteen. You are parked, and the engine is still running. In England and Scotland, that is twenty pounds, if you refuse to switch it off.
+s4|surprised|In Wales? Since September 2026, up to £150.||In Wales? Since September twenty twenty-six, up to one hundred and fifty pounds.
+s4|sly|If you are cold, a blanket is cheaper. [JOKE]
+s5|clear|Number 12. The classic. A council ticket outside London: up to £70. Pay in 14 days, and it is half.||Number twelve. The classic. A council ticket, outside London. Up to seventy pounds. Pay in fourteen days, and it is half.
+s5|firm|But first, look at the name. Penalty charge? That is the council. Parking charge? That is a private company.
+s5|sly|Both are called a P C N. Because that would be too easy. [JOKE]||Both are called a pee, see, en. Because two different names would be too easy.
+s5|excited|And if the council says no, you can ask an independent judge, for free. In London, drivers won almost half of those cases.
+s6|clear|Number 11. £100. The private car park. That is the most they can ask, and in the first 14 days, at least 40% must come off.||Number eleven. One hundred pounds. The private car park. That is the most they can ask, and in the first fourteen days, at least forty percent must come off.
+s6|surprised|They sent almost 17 million of these in one year. That is one every 2 seconds.||They sent almost seventeen million of these in one year. That is one every two seconds.
+s6|sly|There goes one. There goes another one. And that one was yours. [JOKE]
+s6|firm|But be careful. If you pay, you usually lose the right to appeal. So appeal first. It is free.
+s7|clear|Number 10. £100 in Scotland. Two wheels on the pavement.||Number ten. One hundred pounds in Scotland. Two wheels on the pavement.
+s7|clear|In Scotland, it is banned. In London, it has been banned for about 50 years. And in the rest of England?||In Scotland, it is banned. In London, it has been banned for about fifty years. And in the rest of England?
+s7|firm|The plan is for January 2027. Councils get the power to ticket a car that blocks the pavement for no good reason. Even outside your own house.||The plan is for January, twenty twenty-seven. Councils get the power to ticket a car that blocks the pavement for no good reason. Even outside your own house.
+s7|sceptical|And the £130 from the headlines? That is an old London price. On the day I made this film, nobody had announced the real one.||And the one hundred and thirty pounds from the headlines? That is an old London price. On the day I made this film, nobody had announced the real one.
+s7|warm|So leave room for a pram, or a wheelchair. If you take the pavement, they have to take the road.
+s8|clear|Number 9. London. £160. Same yellow line, better view. [JOKE]||Number nine. London. One hundred and sixty pounds. Same yellow line, better view.
+s8|surprised|And some drivers do not hurry to pay. Foreign embassies and international organisations. In May 2025, they still owed more than £1.3 million in parking fines.||And some drivers do not hurry to pay. Foreign embassies and international organisations. In May twenty twenty-five, they still owed more than one point three million pounds in parking fines.
+s8|sly|They have diplomatic immunity. You have a small car with a strange noise. [JOKE]
+s9|clear|Number 8. £170. That is the private ticket that you threw in the bin.||Number eight. One hundred and seventy pounds. That is the private ticket that you threw in the bin.
+s9|firm|They can add up to £70 for chasing you. Then they can go to court. Lose there, do not pay, and it can stay on your credit record for 6 years.||They can add up to seventy pounds for chasing you. Then they can go to court. Lose there, do not pay, and it can stay on your credit record for six years.
+s10|excited|We are half-way. If this film saves you even £20, press subscribe. That one costs zero. No appeal needed. [JOKE]||We are half-way. If this film saves you even twenty pounds, press subscribe. That one costs zero. No appeal needed.
+s10|curious|And that bill of £24,500? It also started small. £100. Per day.||And that bill of twenty-four thousand, five hundred pounds? It also started small. One hundred pounds. Per day.
+s11|clear|Number 7. The council ticket again, £70. But this time, you put every letter in a drawer.||Number seven. The council ticket again, seventy pounds. But this time, you put every letter in a drawer.
+s11|firm|After 28 days, 70 becomes 105. Then come the bailiffs. £79 for the letter. £247 for the visit.||After twenty-eight days, seventy becomes one hundred and five. Then come the bailiffs. Seventy-nine pounds for the letter. Two hundred and forty-seven pounds for the visit.
+s11|surprised|Together: £431. And the court fee comes on top.||Together: four hundred and thirty-one pounds. And the court fee comes on top.
+s11|sly|That is a very expensive drawer. [JOKE]
+s12|curious|Number 6. You walk back to your car in London. And there is no car.||Number six. You walk back to your car in London. And there is no car.
+s12|firm|It was towed. The ticket, plus £280 to get it back. That makes 440.||It was towed. The ticket, plus two hundred and eighty pounds to get it back. That makes four hundred and forty.
+s12|sly|And £55 for every extra day. Your car sleeps outside, and does not even get breakfast. [JOKE]||And fifty-five pounds for every extra day. Your car sleeps outside, and does not even get breakfast.
+s13|surprised|Number 5 can cost up to £1,000. And you can get it right outside your own home.||Number five can cost up to one thousand pounds. And you can get it right outside your own home.
+s13|firm|At night, on the road, your car must face the same way as the traffic. Unless it stands in a marked parking space.
+s13|clear|Why? The red reflectors are at the back. Park the wrong way round, and in the dark, other drivers may see you too late.
+s14|firm|Number 4. Also up to £1,000, and they can take the badge away. Using somebody else's Blue Badge.||Number four. Also up to one thousand pounds, and they can take the badge away. Using somebody else's Blue Badge.
+s14|clear|The badge belongs to the person, not to the car. If grandma is at home, the badge has a day off too.
+s15|firm|Number 3. Up to £1,000, and 3 points on your licence. Parking on the zigzag lines at a crossing.||Number three. Up to one thousand pounds, and three points on your licence. Parking on the zigzag lines at a crossing.
+s15|warm|Those lines are not decoration. They keep a space open, so that a driver can see a child, before the child steps out.
+s16|curious|Number 2. £1,906. That is what a parking company wanted from one driver in Derby.||Number two. One thousand, nine hundred and six pounds. That is what a parking company wanted from one driver in Derby.
+s16|surprised|And she had paid for her parking! Just not within 5 minutes of driving in.||And she had paid for her parking! Just not within five minutes of driving in.
+s16|excited|It went as far as a court claim. The story was in the news. And then, the company dropped it.
+s16|firm|So a big number in a letter is not the end. Keep every receipt.
+s17|firm|And number 1. £24,500.||And number one. Twenty-four thousand, five hundred pounds.
+s17|story|The driver parked at the flats where her family lived, in Dundee. The signs said: no permit, £100 a day.||The driver parked at the flats where her family lived, in Dundee. The signs said: no permit, one hundred pounds a day.
+s17|story|The tickets came, and came, and came. She did not pay. She believed that a private company could not make her.
+s17|firm|In 2017, a judge in Dundee decided: it could. The signs were a contract.||In twenty seventeen, a judge in Dundee decided: it could. The signs were a contract.
+s17|curious|And the permit? The judgment says what the owners of those flats had to pay for one.
+s17|surprised|Nothing. £0.||Nothing. Zero pounds.
+s18|clear|So: check who sent it. Take a photo. Appeal in time. And never use the drawer.
+s18|warm|What is the most unfair ticket you ever got? Tell us in the comments, send this to the friend who only parks for two minutes, and subscribe.
+s18|curious|And if another official letter is waiting at home, the one about the TV licence, this film shows you what it can really do.||And if another official letter is waiting at home, the one about the tee vee licence, this film shows you what it can really do.

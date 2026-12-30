@@ -14,7 +14,7 @@ CHAPTERS
 Round thirteen is yours. Write one name in the comments, and tell us: do the goals in Saudi Arabia and Miami count? Send this to the friend who will write the other name, and subscribe to Clubopedia.
 
 THE TWO CORNERS
-Every quote has a name and a year. De Paul to FIFA (2020), Emiliano Martínez to Olé (2021), João Neves at the 2026 World Cup, as reported by Marca. The missing likes were reported by A Bola. Fair is fair: Vitinha and Diogo Costa both said they wanted Ronaldo back.
+Every quote has a name and a year. De Paul to FIFA (2020), Emiliano Martínez to Olé (2021), João Neves at the 2026 World Cup, as reported by Marca. The missing likes were reported by A Bola. Messi's farewell match (6 October 2026) was reported by AP and ESPN, Ronaldo's message of the same day by Reuters. Fair is fair: Vitinha and Diogo Costa both said they wanted Ronaldo back.
 
 HOW WE COUNT
 Goals for club and country until the end of December 2026. Assists and free kicks are counted differently by different sites, so we only use them where every list we checked gives the same winner. We chose the twelve rounds, and another choice could end differently.

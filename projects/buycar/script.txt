@@ -44,7 +44,7 @@ s9|excited|No bank. No interest. No letters. You drive away, and the seat still 
 s9|surprised|And it still costs £278 a month. Because the car is melting.||And it still costs two hundred and seventy-eight pounds a month. Because the car is melting.
 s9|story|In the first year it loses about £5,000. That is £14 a day. Also on Sunday. Also in the garage, doing nothing.||In the first year it loses about five thousand pounds. That is fourteen pounds a day. Also on Sunday. Also in the garage, doing nothing.
 s9|sly|Like a very expensive cat. [JOKE]
-s9|clear|One trick here. Pay a small part by credit card. If the car costs between £100 and £30,000, the card company may have to help when something goes wrong.||One trick here. Pay a small part by credit card. If the car costs between a hundred and thirty thousand pounds, the card company may have to help when something goes wrong.
+s9|clear|One trick here. Pay a small part by credit card. If the car costs more than £100, and not more than £30,000, the card company may have to help when something goes wrong.||One trick here. Pay a small part by credit card. If the car costs more than a hundred pounds, and not more than thirty thousand pounds, the card company may have to help when something goes wrong.
 s9|sly|And don't shout, I'm paying cash! Dealers can earn money on finance. So agree the price first. Then tell them how you pay.
 s10|firm|Number four. And now cash gets beaten. By renting. The lease.
 s10|clear|About £2,000 at the start, then £220 a month. Real cost: £269.||About two thousand pounds at the start, then two hundred and twenty a month. Real cost: two hundred and sixty-nine.
@@ -61,7 +61,7 @@ s12|sly|Find that person. Say thank you. [JOKE]
 s12|firm|Pay it from savings, add one big repair, and the real cost is £199 a month.||Pay it from savings, add one big repair, and the real cost is a hundred and ninety-nine pounds a month.
 s13|firm|Number two. The old car for £5,000. Not pretty. Very clever.||Number two. The old car for five thousand pounds. Not pretty. Very clever.
 s13|story|It already lost its money, long before it met you. Say it loses half again. And say it breaks every year, with an average bill of £650.||It already lost its money, long before it met you. Say it loses half again. And say it breaks every year, with an average bill of six hundred and fifty pounds.
-s13|surprised|Even then: £124 a month. A quarter of number nine.||Even then: a hundred and twenty-four pounds a month. A quarter of number nine.
+s13|surprised|And still, only £124 a month. A quarter of number nine.||And still, only a hundred and twenty-four pounds a month. A quarter of number nine.
 s13|clear|Before you pay, three checks. The MOT history, free on GOV.UK. The log book. And a history check, for up to £20. It shows if somebody still owes money on it.||Before you pay, three checks. The M O T history, free on the government website. The log book. And a history check, for up to twenty pounds. It shows if somebody still owes money on it.
 s13|serious|Then type the number plate into the clean air checker. In London, the wrong old car costs £12.50 for every day you drive it.||Then type the number plate into the clean air checker. In London, the wrong old car costs twelve pounds fifty for every day you drive it.
 s13|clear|Buy from a dealer, and you get 30 days to send back a faulty car. Buy from a man in a car park, and you get his first name.||Buy from a dealer, and you get thirty days to send back a faulty car. Buy from a man in a car park, and you get his first name.
