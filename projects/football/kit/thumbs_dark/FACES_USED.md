@@ -26,6 +26,6 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 3 Jan | Man City | cream page, yellow marker, Donnarumma |
 | 4 Jan 12:00 | club names | blue, giant Chelsea badge, Rogers |
 | 5 Jan 12:00 | Championship by age | Ryan Reynolds, orange stadium with bunting, Wrexham + Stoke badges, WRONG AGE? |
-- 6 Jan 24 CHAMPIONS (planned): Marcus Rashford, summer 2026, big Man United badge, 'HOW LOW?', red-grey staircase. Vardy dropped (owner: retired).
+- 6 Jan 24 CHAMPIONS (film made): Marcus Rashford, summer 2026, big Man United badge, 'HOW LOW?', red-grey staircase. Vardy dropped (owner: retired).
 - 31 Dec A/B TEST (owner's idea): A = yellow, Pogba, crossed-out price; B = m9.mjs, white stadium, Lukaku + Pogba + Pepe, three badges with losses, '£233 MILLION GONE'. Result by about 14 Jan: write it here.
 - 1 Jan 17:00 MESSI v RONALDO (film finished 30 Dec): Messi 2026 + Ronaldo on the bench, '6-0', 'IT'S OVER?'. Champions stays 6 Jan.
