@@ -17,7 +17,7 @@ d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].
 open(D+'full/final/youtube.md','w').write(m);open(D+'credits_all.txt','w').writelines(full);print(cr)
 P
 [ $? = 0 ] || exit 1; [ "$1" = text ] && exit
-O=/home/user/new/pack_champions; mkdir -p $O; P=08_24_CHAMPIONS; es=$(python3 -c "import json;d=json.load(open('full/tl.json'));t=int([l for l in d['lines'] if l['scene']=='s28'][1]['start']+1.5);t=max(t,int(d['dur']-20)+1);print('%d:%02d'%divmod(t,60))")
+O=/home/user/new/pack_champions; mkdir -p $O; P=08_24_CHAMPIONS; es=$(python3 -c "import json;d=json.load(open('full/tl.json'));t=int([l for l in d['lines'] if l['scene']=='s28'][0]['start']+1);t=max(t,int(d['dur']-20)+1);print('%d:%02d'%divmod(t,60))")
 V=$F/${N}_MASTER.mp4; ln -f $V $O/${P}_1_VIDEO.mp4 || cp $V $O/${P}_1_VIDEO.mp4; cp $F/$N.srt $O/${P}_2_SUBTITLES.srt; cp thumbs/best.jpg $O/${P}_3_THUMBNAIL.jpg; cp $F/youtube.md $O/${P}_4_TEXT.md
 cat > $O/${P}_0_GUIDE.md <<G
 # All 24 Champions of England, Ranked (2027): Who Fell the Furthest?
@@ -28,7 +28,7 @@ Schedule for: **6 January 2027, 12:00**. End screen starts at **$es**.
 3. Thumbnail: ${P}_3_THUMBNAIL.jpg. Audience: not made for kids.
 4. Show more: paste the tags. Language English, category Sports, AI question: No.
 5. Subtitles: Add > Upload file > With timing > ${P}_2_SUBTITLES.srt.
-6. End screen: add **Video** > choose "Every Premier League Club Ranked by Age", put it exactly on the white frame on the left. Add **Subscribe**, put it on the round logo on the right. Let both start at $es and run to the end.
+6. End screen: add **Video** > choose "Every Premier League Club Ranked by Age" and put it on the left. Add **Subscribe** on the right. There is no box in the film any more, so any place is fine. Let both start at $es and run to the end.
 7. Schedule: 6 January 2027, 12:00.
 8. When it is public: paste the pinned comment (end of the text file) and pin it.
 G
