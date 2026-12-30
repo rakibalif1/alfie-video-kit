@@ -48,7 +48,7 @@ line(12,1,'m',{'-':'marada','The':'m10a'},[['Y','two-.1','2 WORLD CUPS BEFORE ME
 line(12,2,'x',{'-':'r06c','Not':'r06d','great':'eusebio'},[['T','never-.1','PORTUGAL: NO BIG TROPHY','Not-.1'],['R','Not-.1','NOT ONE','Not/2-.1'],['T','great-.1','EUSÉBIO']]);
 line(12,3,'r',{'-':'r06b','Euros':'r16b','Twice':'r17e'},[['Y','Euros-.1','EUROPEAN CHAMPIONS 2016','and-.1'],['R','Twice-.1','2 x NATIONS LEAGUE']]);
 line(12,4,'r',{'Ronaldo':'r18b','He':'r17f','until':'r11a'},[['T','twenty-.1','HURT AFTER 25 MINUTES','That-.1'],['Y','champions-.1','CHAMPIONS']]);line(12,5,'r');win('s12.5:bandage','R');
-line(13,0,'x',{'-':'o_ring3','look':'o_corner'},[['Y','corners-.1','THE TWO CORNERS']]);
+line(13,0,'x',{'-':'o_corner'},[['Y','corners-.1','THE TWO CORNERS']]);
 line(13,1,'x',{'-':'dep1','said':'dep6','goalkeeper':'dibu1'});quote(13,1,'Rodrigo','And','RODRIGO DE PAUL, 2020',"YOU'D GO TO WAR FOR HIM IF HE ASKED YOU TO",SKY);quote(13,1,'Emiliano','','EMILIANO MARTÍNEZ, 2021','I WANT TO DIE FOR HIM',SKY);
 line(13,2,'x',{'-':'r26h','Neves':'nev2','just':'nev1'},[['R','And-.1',"RONALDO'S CORNER ?",'At-.1']]);quote(13,2,'we','','JOÃO NEVES, JUNE 2026','HE IS JUST ANOTHER PLAYER HERE TO HELP',RD);
 line(13,3,'x',{'-':'jes1','bench':'r18c','Ronaldo':'r25c','broken':'r18d','Millions':'o_phone','teammates':'r10e'},[['T','Jorge-.1','COACH JORGE JESUS','left-.1'],['R','ninety-.1','90 MINUTES ON THE BENCH','Ronaldo-.1'],['Y','broken-.2','"HE BROKE HIS WORD"','Millions-.1'],['T','Millions-.1','18 MILLION LIKES','It-.1'],['R','not-.1','FROM TEAMMATES: 0']]);
