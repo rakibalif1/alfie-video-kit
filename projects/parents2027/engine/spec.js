@@ -36,7 +36,7 @@ P(13,['inn147',['pp1000@no',{g:G}],'inn727@103,469','inn144@times','ldn430@wembl
 // mistake 1
 P(14,['x_clock_12','st462@officers','x_read_20@guide','dc945@public','x_desk2_13@shows']);K(14,'guide','THE OFFICERS\' GUIDE','n',{y:.27,s:140});K(14,'5','5 MISTAKES','r',{y:.4,s:260,ro:-6,dur:1.4});
 P(15,['dc911','x_bills_20@money','dc909@big','x_phone_22@bank','x_laptop_5@before','pp880@guide','x_desk2_19@check','x_wallet_2@from']);MI(15,1);K(15,'nowhere','MONEY FROM NOWHERE','p',{y:.74,s:130});K(15,'big','+ £5,000','g',{y:.3,s:230});K(15,'check','WHERE FROM?','b',{y:.27,s:180});
-P(16,['x_suit_14','x_bills_8@secret','x_read_5@guide','st457@itself','x_desk2_12@no']);K(16,'secret','NO SECRET AMOUNT','b',{y:.27,s:160});K(16,'no/2','NO SET LEVEL OF FUNDS','n',{y:.3,s:125,dur:1.6});
+P(16,['x_suit_14','x_bills_8@secret','x_read_5@guide','st457@itself','x_desk2_12@no']);K(16,'secret','NO SECRET AMOUNT','b',{y:.27,s:160});K(16,'no/3','NO SET LEVEL OF FUNDS','n',{y:.3,s:125,dur:1.6});
 P(17,['dc925','x_clock_10@older','x_smile2_12@application']);K(17,'older','OLD MONEY WINS','g',{y:.74,s:160});
 // 59 to 43
 P(18,['jo167','jo166@20','az175@azerbaijan','az171@21','eg188@egypt','ge199@23','al211@albania','al205@27']);FLS(18,[['jordan','Jordan'],['azerbaijan','Azerbaijan'],['egypt','Egypt'],['23','Georgia'],['albania','Albania']]);
@@ -65,7 +65,7 @@ P(37,['x_suit_12','x_desk2_9@earliest','tr1139@trip','px467@answer','x_plane_22@
 P(38,['sc882','gm973@hospital','gm970@pays','gm972@half']);K(38,'insurance','TRAVEL INSURANCE','g',{y:.27,s:150});K(38,'one','1½ TIMES THE PRICE','r',{y:.28,s:150,ro:-4,dur:1.5});
 P(39,['x_happy_1','tea1165@costs','x_smile2_19@less']);K(39,'subscribe','SUBSCRIBE','r',{y:.78,s:190});K(39,'135','SAVE £135','g',{y:.27,s:200});
 // mistake 4
-P(40,['pp1009','pp1002@passport','dc926@mistake','gm955@mother','x_phone_15@writes','x_read_21@son','x_laptop_3@writes/2']);MI(40,4);K(40,'weeks','TWO WEEKS','g',{y:.27,s:210});K(40,'months','TWO MONTHS','r',{y:.27,s:210,ro:-6});
+P(40,['sc891','sc894@passport','dc926@mistake','gm955@mother','x_phone_15@writes','x_read_21@son','x_laptop_3@writes/2']);MI(40,4);K(40,'weeks','TWO WEEKS','g',{y:.27,s:210});K(40,'months','TWO MONTHS','r',{y:.27,s:210,ro:-6});
 P(41,['st455','x_office_2@doubt','x_phone2_18@read','tea1169@table','x_pair_10@one/2','gm960@story']);K(41,'doubt','DOUBT','r',{y:.36,s:300,ro:-8});K(41,'one/2','ONE FAMILY','n',{y:.26,s:180});K(41,'one/3','ONE STORY','g',{y:.78,s:180});
 // 17 to 7
 P(42,['pk757','pk748@45','iq702@iraq','iq324@49','ug530@uganda','ug533@50','x_money_12@coin']);FLS(42,[['number','Pakistan'],['iraq','Iraq'],['uganda','Uganda']],'the');K(42,'coin','50 : 50','b',{y:.36,s:330});
@@ -75,7 +75,7 @@ P(45,['sl1123','sl1126@54','gn548@guinea','ye1113@yemen','et354@are','et359@55']
 P(46,['x_office_10','x_suit_4@next','x_laptop_17@ask','gm980@hide','st447@hidden','px477@worse']);K(46,'ask','EVER REFUSED?','p',{y:.27,s:160});K(46,'hide','DO NOT HIDE IT','r',{y:.27,s:170,ro:-5});K(46,'worse','HIDING IS WORSE','b',{y:.74,s:160});
 // mistake 5
 P(47,['x_suit_10','sc893@disaster','st464@false','dc938@fake','ldn395@britain',['st452@10',{g:'red'}]]);MI(47,5);K(47,'false','FALSE DOCUMENT','r',{y:.3,s:170,ro:-6});K(47,'10','10 YEARS','r',{y:.38,s:340,ro:-8});
-P(48,['x_phone_19','x_money_2@agent','x_pension_1@you','sc886@10']);K(48,'agent','THE AGENT','p',{y:.27,s:180});K(48,'keeps','KEEPS THE MONEY','b',{y:.27,s:160});K(48,'keep','YOU KEEP THE 10 YEARS','r',{y:.27,s:130,ro:-4});
+P(48,['ldn394','x_money_2@agent','x_pension_1@you','sc886@10']);K(48,'agent','THE AGENT','p',{y:.27,s:180});K(48,'keeps','KEEPS THE MONEY','b',{y:.27,s:160});K(48,'keep','YOU KEEP THE 10 YEARS','r',{y:.27,s:130,ro:-4});
 P(49,['dc934','x_phone2_22@form','x_suit_19@read']);K(49,'never','READ. THEN SIGN.','n',{y:.27,s:170,dur:1.7});
 // 6 to 4
 P(50,['bd572','bd573@57','bd576@one','pp1019@50','bd565@countries','bd567@often','pp1016@no']);FL(50,'number','Bangladesh','one');K(50,'one','50 → 57','r',{y:.34,s:300,ro:-4,dur:1.8});
@@ -90,7 +90,7 @@ P(56,['af603','af609@lied','af1103@officer','so1065@home','so1080@prove','af1198
 P(57,['er377','er487@door','er490@eritrea','er491@59','er492@already',['er613@almost',{g:'red'}]]);K(57,'59','59 IN 100','b',{y:.34,s:260});K(57,'stops','CLOSED','r',{y:.4,s:300,ro:-10});
 P(58,['ldn400','ldn485@back','x_luggage_4@leave','er617@eritrea/2','er488@gimmick']);K(58,'political','“POLITICAL GIMMICK”','p',{y:.27,s:140,dur:1.6});
 P(59,['x_read_11','gm971@organ','rcj1@court','x_smile2_16@compelling']);K(59,'exceptions','A FEW EXCEPTIONS','g',{y:.27,s:160});K(59,'organ','ORGAN DONOR','n',{y:.74,s:170});K(59,'court','COURT ORDER','n',{y:.74,s:170});K(59,'compelling','COMPELLING REASONS','n',{y:.8,s:130});
-P(60,['hs1','hs2@let','ldn431@warning',['ldn406@countries',{}],'x_london_13@2027','x_london_18@list']);K(60,'home','SHABANA MAHMOOD, HOME SECRETARY','n',{y:.8,s:84,dur:2.6,keep:1});K(60,'warning','“A WARNING”','r',{y:.27,s:200,ro:-5});K(60,'2027','2027','b',{y:.36,s:400,dur:1.4});
+P(60,['hs1','hs2@let','ldn431@warning',['ldn406@countries',{}],'x_london_13@2027','x_london_18@list']);K(60,'home','SHABANA MAHMOOD, HOME SECRETARY','n',{y:.8,s:84,dur:Math.max(1.6,W(60,'warning')-W(60,'home')-.05),keep:1});K(60,'warning','“A WARNING”','r',{y:.27,s:200,ro:-5});K(60,'2027','2027','b',{y:.36,s:400,dur:1.4});
 // close
 P(61,['px465','x_coffee_2@panic','px901@appeal','x_happy_0@again','x_desk2_17@letter','x_table_19@answer']);K(61,'refused','REFUSED?','r',{y:.36,s:280,ro:-8});K(61,'again','APPLY AGAIN','g',{y:.27,s:200});K(61,'single','ANSWER EVERY POINT','n',{y:.27,s:145});
 P(62,['x_family_12','sc889@4','ldn947@yes','x_london_16@more','sc892@visas']);K(62,'4','4 IN 5: YES','g',{y:.33,s:260,dur:1.6});BIG(62,'2',62,'end','2,240,271','VISAS IN ONE YEAR',{z:1.5});

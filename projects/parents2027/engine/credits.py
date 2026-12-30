@@ -2,7 +2,7 @@
 import re,json,collections
 H='/home/user/par/';F=H+'full/';s=open(F+'page/spec.js').read()
 TH=open('/home/user/alfie-video-kit/projects/parents2027/thumbs.mjs').read()
-U=re.findall(r"'(\w+?)(?:@[^']*)?'",s[s.index('function SPEC'):])+re.findall(r"im\('(\w+)'",TH)
+U=re.findall(r"'(\w+?)(?:@[^']*)?'",s[s.index('function SPEC'):])+re.findall(r"(?:im|PP)\('(\w+)'",TH)
 W={a.strip():b.strip() for a,b in (l.replace('_',' ',0).split('|',1) for l in open(F+'want_all.txt') if '|' in l)};L=json.load(open(F+'lic.json'));C=json.load(open(F+'cc0used.json'));M={}
 U=[u for u in dict.fromkeys(U) if u in {l.split('|')[0].strip() for l in open(F+'want_all.txt')} or u in C]
 A=[];G=collections.defaultdict(list);bad=[]
@@ -13,7 +13,7 @@ for u in U:
         d=L[W[u]];by=clean(d['by']);li=d['lic'];A.append(f"{W[u]} | {by} | {li} | {d['page']}")
         if li.startswith('CC BY'):
             if not by or by=='?':bad.append((u,W[u]))
-            G[li].append(re.split(r'[,(]| from | at ',by)[0].strip()[:32])
+            G[li].append(re.split(r'[,(]| from | at ',by)[0].replace('This image was made by White Writer . Please credit this with : " White Writer','White Writer').strip()[:32])
     elif u in C:A.append(f"{C[u][0].split('/')[-1]} | {C[u][1]} | CC0")
     elif u[2:] in M:
         d=M[u[2:]];A.append(f"{d['t']} | {d.get('who') or d.get('by','')} | {d['lic']} | {d.get('page','')}")
