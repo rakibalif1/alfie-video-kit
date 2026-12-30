@@ -30,7 +30,7 @@ Owner, Dec 30 2026: "anything we change here should apply to that channel as wel
 8. Makers to copy: projects/football/kit/thumbs_dark (m5 to m8, cut.py, gb.py), football/champ/thumb.mjs, football/champions/thumb.mjs, surnames/thumbs.mjs.
 
 ## 3. Script
-1. Hook in the first sentence. First item on screen by 0:20 to 0:25. No rules or explanations at the start; how the ranking is made comes after the first item.
+1. **NO INTRODUCTION, straight into the hook (owner, Dec 30 2026).** Never "welcome", "in this video", "today we", "here is a list of", never who we are or what comes. The first words are already the story, the shock or the danger. Proof: slow openings lost 45% of the viewers in 70 seconds. Hook in the first sentence. First item on screen by 0:20 to 0:25. No rules or explanations at the start; how the ranking is made comes after the first item.
 2. Tease number one in the first 15 seconds and again half-way, without naming it.
 3. A new hook, surprise or joke every 15 to 30 seconds. No fixed template per item. No guessing games, no silent countdowns.
 4. One storyteller who talks to "you", one simple promise. Easy English. (Sam and Alfie are not needed.)

@@ -2,8 +2,7 @@
 s0|firm|Your car. Your street. Two wheels on the pavement. In 2027, that can become a ticket, all over England.||Your car. Your street. Two wheels on the pavement. In twenty twenty-seven, that can become a ticket, all over England.
 s0|curious|The headlines say: £130. Is that true? We will get to it.||The headlines say, one hundred and thirty pounds. Is that true? We will get to it.
 s0|surprised|And one driver ignored about 200 parking tickets. Her bill was £24,500.||And one driver ignored about two hundred parking tickets. Her bill was twenty-four thousand, five hundred pounds.
-s0|excited|So here is every kind of parking ticket in Britain, ranked from zero to the very top, with the rules for 2027.||So here is every kind of parking ticket in Britain, ranked, from zero to the very top. With the rules for twenty twenty-seven.
-s1|clear|Number 16 should cost you nothing. You come back to a private car park, a few minutes late.||Number sixteen should cost you nothing. You come back to a private car park, a few minutes late.
+s1|clear|Every parking ticket in Britain, ranked. Number 16 should cost you nothing. You come back to a private car park, a few minutes late.||Every parking ticket in Britain, ranked. Number sixteen should cost you nothing. You come back to a private car park, a few minutes late.
 s1|firm|Under the new code, you get 10 minutes to leave. And 5 minutes at the start, to decide if you even want to stay.||Under the new code, you get ten minutes to leave. And five minutes at the start, to decide if you even want to stay.
 s1|clear|So a ticket for minute nine? Do not pay it. Appeal.
 s1|sly|Airport drop-off zones are not in yet. The government is still thinking about those 5 minutes. It has taken longer than 5 minutes. [JOKE]||Airport drop-off zones are not in yet. The government is still thinking about those five minutes. It has taken longer than five minutes.
