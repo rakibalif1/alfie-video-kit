@@ -12,15 +12,15 @@ line(3,1,'lee',{'-':'lee06','next':'lee05','away':'lee04'},[['Y','last-.1','1992
 line(3,2,'lee',{'-':'lee12'},[['T','home-.1','ONLY AT HOME']]);
 club2(4,21,'LIVERPOOL',20,5,'Twenty/2');line(4,0,'liv',{'-':'liv09'});
 line(4,1,'liv',{'-':'liv17','Thirty':'liv12','empty':'liv15'},[['T','nineteen-.1','1990 TO 2020: NOTHING','And-.1'],['R','empty-.1','ANFIELD WAS EMPTY']]);
-line(4,2,'liv',{'-':'liv20'},[['Y','twenty-.1','CHAMPIONS 2025','This-.1'],['T','everybody-.1','THIS TIME WITH EVERYBODY']]);
+line(4,2,'liv',{'-':'liv01','won':'liv20'},[['Y','twenty-.1','CHAMPIONS 2025','This-.1'],['T','everybody-.1','THIS TIME WITH EVERYBODY']]);
 club2(5,20,'ASTON VILLA',7,6,'Seven');line(5,0,'avl',{'-':'avl11'});
 line(5,1,'avl',{'-':'avl12','Forty':'avl14','fourteen':'avl13'},[['Y','nineteen-.1','CHAMPIONS 1981','Forty-.1'],['T','matches-.1','42 MATCHES','and-.1'],['R','fourteen-.1','14 PLAYERS']]);
 line(5,2,'x',{'-':'bk_barber','haircuts':'bk_sciss'});
 club2(6,19,'CHELSEA',6,8,'Six');line(6,0,'che',{'-':'che05'});
-line(6,1,'che',{'-':'che02','first/2':'che06','said':'che08','So':'che04'},[['Y','champions-.1','CHAMPIONS 1955','and-.1'],['T','European-.1','THE FIRST EUROPEAN CUP','But-.1'],['R','stay-.1','STAY AT HOME','So-.1']]);
+line(6,1,'che',{'-':'che07','first/2':'che06','said':'che08','So':'che10'},[['Y','champions-.1','CHAMPIONS 1955','and-.1'],['T','European-.1','THE FIRST EUROPEAN CUP','But-.1'],['R','stay-.1','STAY AT HOME','So-.1']]);
 line(6,2,'che',{'-':'che01'},[['T','going-.2','IT IS STILL GOING']]);
 club2(7,18,'NEWCASTLE UNITED',4,9,'Four');line(7,0,'new',{'-':'new10'});
-line(7,1,'new',{'-':'new01','captain':'new12','twenty/2':'new13'},[['Y','nineteen-.1','CHAMPIONS 1927','Their-.1'],['N','Hughie-.1','HUGHIE GALLACHER, 23']]);
+line(7,1,'new',{'-':'new01','captain':'new15','twenty/2':'new13'},[['Y','nineteen-.1','CHAMPIONS 1927','Their-.1'],['N','Hughie-.1','HUGHIE GALLACHER, 23']]);
 line(7,2,'x',{'-':'bk_heels'},[['T','dress-.1','I KEPT THE DRESS']]);
 club2(8,17,'TOTTENHAM HOTSPUR',2,11,'Two');line(8,0,'tot',{'-':'tot07'});
 line(8,1,'tot',{'-':'tot03','champions':'tot05','Ten':'tot21','Cup':'tot01'},[['T','nineteen-.1','1950: PROMOTED','In/2-.1'],['Y','champions-.1','1951: CHAMPIONS','Ten-.1'],['R','league-.1','1961: LEAGUE + CUP']]);
@@ -44,7 +44,7 @@ club2(15,11,'WOLVERHAMPTON WANDERERS',3,23,'Three');line(15,0,'wol',{'-':'wol16'
 line(15,1,'wol',{'-':'wol12','captain':'wol20','In':'wol14','Today':'wol07'},[['N','Billy-.1','BILLY WRIGHT','In-.1'],['R','fourth-.1','1986: DIVISION 4','Today-.1'],['T','second-.1','2026: DIVISION 2']]);
 line(15,2,'x',{'-':'bk_room','nice':'bk_view'},[['Y','view-.2','WITH A VIEW']]);
 club2(16,10,'WEST BROMWICH ALBION',1,24,'One');line(16,0,'wba',{'-':'wba05'});
-line(16,1,'wba',{'-':'wba21','They':'wba20','And':'wba10'},[['Y','twenty-.1','CHAMPIONS 1920','They-.1'],['T','one-.1','104 GOALS: A RECORD','And-.1'],['R','never-.1','NEVER AGAIN']]);
+line(16,1,'wba',{'-':'wba21','They':'wba20','And':'wba11'},[['Y','twenty-.1','CHAMPIONS 1920','They-.1'],['T','one-.1','104 GOALS: A RECORD','And-.1'],['R','never-.1','NEVER AGAIN']]);
 club2(17,9,'SHEFFIELD UNITED',1,29,'One');line(17,0,'shu',{'-':'shu02'});
 line(17,1,'shu',{'-':'shu07','Queen':'bk_victoria','Only':'shu05','We':'shu08'},[['Y','Eighteen-.05','CHAMPIONS 1898','Queen-.1'],['N','Queen-.1','QUEEN VICTORIA','Only-.1'],['T','waited-.1','STILL WAITING']]);
 line(17,2,'x',{'-':'shu01','portrait':'bk_victoria2'},[['R','portrait-.1','A PORTRAIT ?']]);
@@ -71,7 +71,7 @@ line(25,1,'lei',{'-':'lei11','And':'lei04','Jamie':'lei01','Riyad':'lei07','whol
 line(25,2,'lei',{'-':'lei17'},[['R','third-.1','2026: DIVISION 3']]);
 club2(26,1,'SHEFFIELD WEDNESDAY',4,54,'Four');line(26,0,'shw',{'-':'shw07'});
 line(26,1,'shw',{'-':'shw17','Last':'shw19','eighteen':'shw29','And':'shw08','No':'shw12'},[['Y','nineteen-.1','CHAMPIONS 1929 + 1930','Last-.1'],['T','two-.1','2 WINS IN 46 MATCHES','They/2-.1'],['R','eighteen-.1','18 POINTS TAKEN AWAY','And-.1'],['R','zero-.1','0 POINTS','No-.1'],['T','No-.1','THE LOWEST EVER']]);
-line(26,2,'shw',{'-':'shw04','first':'shw27','And':'shw20'},[['T','owners-.1','NEW OWNERS','The-.1'],['Y','home-.1','THE FIRST HOME WIN','And-.1'],['Y','points-.1','POINTS AGAIN !']]);
+line(26,2,'shw',{'-':'shw04','first':'shw13','And':'shw21'},[['T','owners-.1','NEW OWNERS','The-.1'],['Y','home-.1','THE FIRST HOME WIN','And-.1'],['Y','points-.1','POINTS AGAIN !']]);
 line(27,0,'x',{'-':'lad03','In':'lei03','younger':'mus02','Today':'mus01','Manchester':'mus09'},[['R','fell-.1','I FELL TOO','In-.1'],['T','nineteen-.1','1992: A NEW LEAGUE','and-.1'],['T','younger-.1','A YOUNGER TROPHY','Today-.1'],['Y','museum-.1','NOW: IN A MUSEUM']]);
 line(28,0,'x',{'-':'shw06','comments':'liv05','send':'bk_dance2'},[['Y','next-.1','WHO COMES BACK NEXT ?','Tell-.1'],['R','comments-.2','TELL ME IN THE COMMENTS','and-.1'],['T','send-.1','SEND IT TO A FRIEND']]);
 line(28,1,'x',{'-':'dan10'},[]);
