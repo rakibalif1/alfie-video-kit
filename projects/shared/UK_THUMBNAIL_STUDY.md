@@ -17,3 +17,6 @@ The thing itself + one strange detail + 2 to 4 words + one arrow OR one comparis
 
 ## Titles
 Surprise or "yours" wins: "England's County Names Are Stranger Than You Think" 499,000 (1,680 subscribers). School titles die: "What Do English Place Names Mean?" 16 to 400.
+
+## Added 30 Dec: jobs, cities, parking, visas (about 90 more thumbnails looked at)
+Jobs: a big pay number + "no degree". Cities: one run-down or pretty street, or the map. Parking and tax: "NEW RULES 2027", a sign, a yellow notice. Visas: only rows of passports with a number win. Many of these channels show politicians with invented posts: never do that. Details: projects/jobs2027/demand.md
