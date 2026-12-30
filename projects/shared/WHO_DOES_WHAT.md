@@ -8,3 +8,5 @@
 | Every way to buy a car, ranked (projects/buycar, SENT 30 Dec, replaces carfinance + carloan) | "UK driving and car finance / housing" | DONE, pack sent 30 Dec |
 | Car insurance in all 17 parts of the UK, ranked (projects/carinsurance3, replaces carinsurance2) | same chat | IN PRODUCTION: re-recorded for the new joke, music and ending rules |
 | Then: universities, UK history, surnames under the shared rules | same chat | after the two car films |
+
+**UPLOAD ORDER APPROVED (owner, 30 Dec), always 12:00 UK:** 31 Dec parking, 1 Jan jobs2027, 2 Jan cities2027, 3 Jan buycar, 4 Jan parents2027. The dates in the table above are replaced by these. Jobs, buycar and parents2027 need the new sound (louder music, real laughs, joke pauses, no end boxes) and a NEW full pack the evening before their day.

@@ -1,4 +1,4 @@
-# Upload order for @desithinkersuk, checked 30 Dec 2026, 23:40 UTC (recommendation, owner decides)
+# Upload order for @desithinkersuk, checked 30 Dec 2026, 23:40 UTC (APPROVED by the owner, 30 Dec 2026)
 Method: 4 YouTube searches per subject, this week and this month, films over 2.5 minutes (about 70 to 95 films per subject); subscribers read from the channel pages.
 | Day, 12:00 UK | Film | Evidence |
 |---|---|---|
@@ -8,4 +8,4 @@ Method: 4 YouTube searches per subject, this week and this month, films over 2.5
 | 3 Jan | Ways to buy a car | "How Is Everyone Affording Expensive Cars In The UK??" 54,000 from 531 subs; "The Car Finance Illusion" 110,000 from 12,400 subs |
 | 4 Jan | Countries Britain refuses most | "UK Airport Refuses Entry to Pakistani Couple" 65,000 from 1,250 subs, but most visa films stay small (median about 400) |
 Google Trends 30 Dec: only names and New Year honours, nothing that fits the channel.
-Jobs, cars and countries were mixed with the OLD quiet sound: new mix needed before upload.
+Jobs, cars and countries were mixed with the OLD quiet sound: new mix needed before upload. New packs due the evening before each upload day: jobs 31 Dec, cars 2 Jan, countries 3 Jan.
