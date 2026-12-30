@@ -17,12 +17,12 @@ line(4,2,'car',{'nineteen':'car13','beat':'car12','No':'car08'},[['Y','nineteen-
 club2(5,20,'PORTSMOUTH','1898',128,'Eighteen');line(5,0,'por',{'-':'por15'});
 line(5,1,'por',{'-':'por08','beer':'bk_beer','pitch':'por14','players':'por06'},[['T','company-.1','A COMPANY: YES','What-.1'],['R','pitch-.1','A PITCH: NO','Or-.1'],['R','players-.1','PLAYERS: NO']]);
 line(5,2,'por',{'-':'por07','Arthur':'por17','Sherlock':'bk_holmes','He':'por18','But':'por19'},[['N','Arthur-.1','ARTHUR CONAN DOYLE','the/2-.1'],['T','goal-.1','HE DID PLAY IN GOAL','But-.1'],['R','different-.1','FOR AN OLDER PORTSMOUTH CLUB']]);
-line(5,3,'por',{'-':'por16','wrong':'por10'},[['Y','solved-.1','CASE CLOSED','He-.1'],['T','wrong-.1','WRONG CLUB']]);
+line(5,3,'por',{'-':'por16','wrong':'por12'},[['Y','solved-.1','CASE CLOSED','He-.1'],['T','wrong-.1','WRONG CLUB']]);
 club2(6,19,'WEST HAM UNITED','1895',131,'Eighteen');line(6,0,'whu',{'-':'whu18'});
 line(6,1,'whu',{'-':'whu13','shipyard':'whu14','That':'whu05','hammers':'bk_tools','men/2':'whu16'},[['T','shipyard-.1','THE THAMES IRONWORKS','That-.1'],['Y','hammers-.1','2 HAMMERS: THE TOOLS']]);
 line(6,2,'whu',{'-':'whu08','Warrior':'whu09','floats':'whu19','Portsmouth':'whu12'},[['N','Warrior-.1','HMS WARRIOR','You-.1'],['Y','Portsmouth-.1','PORTSMOUTH !']]);
 club2(7,18,'BRISTOL CITY','1894',132,'Eighteen');line(7,0,'bri',{'-':'bri10'});
-line(7,1,'bri',{'-':'bk_hill','free':'bk_crowd','enormous':'bri14','And':'bri12'},[['T','free-.1','WATCHING FOR FREE','So-.1'],['Y','enormous-.1','ENORMOUS SHEETS','And-.1'],['R','adverts-.1','SOLD: ADVERTS ON THE SHEETS']]);
+line(7,1,'bri',{'-':'bk_hill','free':'bk_crowd','enormous':'bri09','And':'bri15'},[['T','free-.1','WATCHING FOR FREE','So-.1'],['Y','enormous-.1','ENORMOUS SHEETS','And-.1'],['R','adverts-.1','SOLD: ADVERTS ON THE SHEETS']]);
 line(7,2,'bri',{'-':'bri01','invented':'bk_tv'},[['T','invented-.1','THEY INVENTED TELEVISION']]);
 club2(8,17,'SHEFFIELD UNITED','1889',137,'Eighteen');line(8,0,'shu',{'-':'shu11'});
 line(8,1,'shu',{'-':'shu15','more':'shu14','Six':'shu02'},[['T','cricket-.1','A CRICKET GROUND','One-.1'],['Y','twentytwo-.1','22,000 PEOPLE PAID','Six-.1'],['R','Six-.1','6 DAYS LATER: A CLUB']]);
@@ -30,7 +30,7 @@ line(8,2,'shu',{'-':'shu41','cash':'bk_till2'},[['Y','cash-.1','LOVE AT THE CASH
 club2(9,16,'SOUTHAMPTON','1885',141,'November');line(9,0,'sou',{'-':'sou12'});
 line(9,1,'sou',{'-':'sou08','Saints':'sou09','Nearly':'sou11','signed':'sou13','Kevin':'sou15'},[['T','Church-.3',"ST MARY'S CHURCH",'That-.1'],['Y','Saints-.1','THE SAINTS','Nearly-.1'],['N','Kevin-.1','KEVIN KEEGAN']]);
 club2(10,15,'MILLWALL','1885',141,'eighteen');line(10,0,'mil',{'-':'mil17'});
-line(10,1,'mil',{'-':'bk_jam2','Many':'mil08','secretary':'mil09','father':'mil10'},[['T','jam-.1','THE JAM FACTORY','Many-.1'],['Y','seventeen-.1','THE SECRETARY WAS 17']]);
+line(10,1,'mil',{'-':'mil10','jam':'bk_jam2','Many':'mil08','secretary':'mil09','father':'mil11'},[['T','jam-.1','THE JAM FACTORY','Many-.1'],['Y','seventeen-.1','THE SECRETARY WAS 17']]);
 line(10,2,'mil',{'-':'mil13','today':'mil14','It':'mil02'},[['R','no-.1','"NO ONE LIKES US"','It-.1'],['T','sweet-.1','NOT SWEET FOR LONG']]);
 club2(11,14,'LINCOLN CITY','1884',142,'Eighteen');line(11,0,'lin',{'-':'lin10'});
 line(11,1,'lin',{'-':'lin11','stone':'lin15','Cathedral':'lin17','angel':'lin16'},[['Y','nine-.1','FIRST MATCH: 9-1','They/2-.1'],['N','Imps-.1','THE LINCOLN IMP','The-.1'],['T','angel-.1','TURNED TO STONE']]);
