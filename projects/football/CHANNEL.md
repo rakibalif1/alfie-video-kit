@@ -115,3 +115,8 @@ RULES from this, for every ranking film:
 - `~/.alfie/cbvenv/bin/python tools/recut.py PLAN.json` (plans: FILM/recut.json) changes the order of the lines of a finished film in minutes: rules after the first club, winner teased early, no long goodbye, a real end screen with a frame for the next film. Then `tools/repack.py` makes the five upload files and a guide with the exact end-screen time.
 - Record the end sentence ("You can watch that film now. It is right here, on your screen.") with the film's own voice.
 - Never name a league position that can change before the upload day: say "end the year second".
+
+## OWNER RULE (Dec 30 2026): THE THUMBNAIL FACE IS SOMEBODY HYPED RIGHT NOW
+- The face on every thumbnail is a player or manager who is in the news NOW: controversial, on everybody's lips, still active. Never a retired player, also not for a history film. Check the news of the same week before choosing, and check that the person still plays and for which club.
+- The face must belong to a club that is in the film, so the promise stays true. All other face rules stay (not in the last five or next five thumbnails, free photo, sharp).
+- When a photo of an old hero is "not free" on Wikipedia, do not stop there: search cigarette cards, Dutch, Swedish, Argentine, Australian and New Zealand archives, Internet Archive, Europeana and Flickr Commons before giving up.
