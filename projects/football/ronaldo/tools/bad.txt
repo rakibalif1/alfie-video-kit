@@ -1,2 +1,4 @@
 m22j m26k r14a r25f r25g m14a m14c m06a o_gym o_gym2 eusebio2 r07c
 m23b m23c m23d m23e m23f m23g m12b m15f m16b m25a m25b m25d m20a r18a r12d r26a r13d r09d r22g r19c r21c m18d m16d m16g m19a m10f
+r16c
+m10b

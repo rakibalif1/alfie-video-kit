@@ -33,7 +33,7 @@ line(7,2,'r',{},[['Y','one-.1','1,000 ?','Eight-.1'],['R','Eight-.1','8 MORE']])
 round(8,8,'THE WRONG FOOT');line(8,0,'r');line(8,1,'r',{'-':'r09g','But':'!r12c'},[['T','right-.1','RIGHT-FOOTED','But-.1']]);
 vs(8,1,{M:['one/2',111],R:['one',188],pm:'m12c',pr:'r16f',s:'GOALS WITH THE WEAKER FOOT',from:'But-.1'});
 line(8,2,'r',{},[['Y','one-.1','MOST NEVER REACH 100','Ronaldo-.1'],['R','nearly-.1','NEARLY 200']]);line(8,3,'r');win('s8.3:two','R');
-round(9,9,'IN THE AIR');line(9,0,'r');line(9,1,'r',{'-':'!r16a'});vs(9,1,{M:['about',30],R:['one',162],pm:'m10b',pr:'r19b',s:'GOALS WITH THE HEAD'});
+round(9,9,'IN THE AIR');line(9,0,'r');line(9,1,'r',{'-':'!r16a'});vs(9,1,{M:['about',30],R:['one',162],pm:'m09d',pr:'r19b',s:'GOALS WITH THE HEAD'});
 line(9,2,'r');line(9,3,'r',{},[['T','Right-.1','RIGHT FOOT','Left-.1'],['Y','Penalties-.1','PENALTIES','Free-.1'],['T','most-.1','"THE MOST COMPLETE PLAYER"','Can-.1'],['R','name-.1','NAME ANOTHER ONE']]);win('s9.3:three','R');
 round(10,10,'TIME');line(10,0,'r');
 line(10,1,'r',{},[['T','thirty-.1','AFTER 30 ?','Ronaldo-.1'],['R','ninety-.1','94 GOALS FOR PORTUGAL','And-.1'],['Y','forty-.1','41: THE OLDEST EVER']]);
@@ -41,7 +41,7 @@ line(10,2,'x',{'-':'r23d','England':'r06f','Spain':'r11d','Italy':'r19a','Messi'
 round(11,11,'CHAMPIONS LEAGUE');line(11,0,'r',{'-':'r18f'});
 line(11,1,'x',{'-':'m26i','one':'m18f','The/2':'r17b','every/2':'r09e'},[['T','four-.1','EVERY 4 YEARS','Seven-.1'],['R','every/2-.1','EVERY SINGLE YEAR','against-.1']]);
 line(11,2,'r',{'-':'!r12a','And':'r12e','Ronaldo/2':'!r15d'},[['T','knockout-.1','KNOCKOUT MATCHES','Ronaldo/2-.1']]);
-vs(11,2,{M:['Messi',4],R:['five',5],pm:'m15e',pr:'r18e',s:'CHAMPIONS LEAGUE TITLES',to:'And-.1'});
+vs(11,2,{M:['Messi',4],R:['five',5],pm:'m11a',pr:'r18e',s:'CHAMPIONS LEAGUE TITLES',to:'And-.1'});
 vs(11,2,{M:['fewer',46],R:['sixty',67],pm:'m12d',pr:'r15f',s:'KNOCKOUT GOALS',from:'Ronaldo/2-.1'});line(11,3,'r');win('s11.3:five','R');
 round(12,12,'THE COUNTRY');line(12,0,'x',{'-':'r24a'});
 line(12,1,'m',{'-':'marada','The':'m10a'},[['Y','two-.1','2 WORLD CUPS BEFORE MESSI','The-.1'],['T','heavy-.1','HEAVY WITH GOLD']]);
