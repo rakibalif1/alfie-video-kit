@@ -1,7 +1,7 @@
 # Who works on which film right now (every chat: pull, look here, add your line BEFORE you start)
 | Film | Chat | State |
 |---|---|---|
-| **PRIORITY 1** Parking 2027 (projects/parking2027, due 31 Dec 12:00) | "Account skills and memory check" | in production 30 Dec, 19:00 UTC |
+| **PRIORITY 1** Parking 2027 (projects/parking2027, due 31 Dec 12:00) | "Account skills and memory check" | DONE, pack sent 30 Dec, 20:45 UTC |
 | **PRIORITY 2** Parents visitor visa 2027 (projects/parents2027/HANDOVER.md, due 1 Jan 12:00) | "UK driving and car finance / housing" (owner 30 Dec: put your own films on hold) | in production 30 Dec, 19:20 UTC |
 | **PRIORITY 3** UK cities 2027 (projects/cities2027/HANDOVER.md, due 2 Jan 12:00) | "World War video hooks" (owner 30 Dec: put your own films on hold) | handed over |
 | Highest paying UK jobs without a degree 2027 (projects/jobs2027, for 3 Jan 12:00) | "World War video hooks" | DONE, pack sent 30 Dec |
