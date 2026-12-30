@@ -1,5 +1,5 @@
 # What wins on thumbnails about British life (study, 30 Dec 2026)
-**What was really done:** about 1,950 films of this year compared by numbers (views, subscribers, length); about 90 thumbnails looked at; 57 small preview pictures from inside 18 films. **Not done:** no film was watched, no first 30 seconds, no speech or cutting speed measured. YouTube asks this machine to prove it is not a robot, and we do not go around that.
+**What was really done:** about 1,950 films of this year compared by numbers (views, subscribers, length); about 90 thumbnails looked at; 54 small preview pictures from inside 18 films. **Not done:** no film was watched, no first 30 seconds, no speech or cutting speed measured. YouTube asks this machine to prove it is not a robot, and we do not go around that.
 
 ## What the winners share
 1. ONE ordinary thing fills the picture: a house, a street, a sweet, a map. The viewer thinks "that is my street".
