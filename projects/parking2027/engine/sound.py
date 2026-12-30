@@ -78,8 +78,8 @@ def anvil():
 fx=np.zeros((N,2));n=0
 for t,k in Q:
     x={'cut':click,'click':click,'slap':slap,'pop':pop,'flash':flash,'glitch':glitch,'wipe':lambda:whoosh(.36,1),'strips':lambda:whoosh(.38,0),'circle':lambda:whoosh(.36,1,200,3200),'spin':lambda:whoosh(.34,0),'zoom':lambda:whoosh(.34,1,200,6500)}.get(k,lambda:whoosh(.3,n%2));put(fx,x(),t,{'slap':.5,'click':.22,'pop':.3,'flash':.34,'glitch':.3}.get(k,.42),.35*(-1)**n);n+=1
-W=lambda l,w:next((a for a,x in T['lines'][l]['words'] if x.lower().strip('.,?!:')==w),T['lines'][l]['start'])
-for l,w in((2,'2450'),(39,'431'),(42,'440'),(60,None)): put(fx,ding(88),W(l,w or '')+.05,.3)
+W=lambda l,w:next((a for a,x in T['lines'][l]['words'] if ''.join(c for c in x.lower() if c.isalnum())==w),T['lines'][l]['start'])
+for l,w in((2,'24500'),(39,'431'),(42,'440'),(55,'24500'),(60,None)): put(fx,ding(88),W(l,w or 'nothing')+.05,.3)
 for i,l in enumerate(E):
     if l['joke']:
         y=make_laugh(1.5,seed=i+11,intensity=.55) if 'intensity' in make_laugh.__code__.co_varnames else make_laugh(1.5,seed=i+11)
