@@ -1,9 +1,9 @@
 """voice + script -> voice.wav, page/time.js (line, word and caption times), full.srt. 'mock' = guessed times"""
 import json,re,sys,difflib,numpy as np
 MOCK='mock' in sys.argv;SP=float(next((a[3:] for a in sys.argv if a.startswith('SP=')),1.0));E=json.load(open('episode.json'))['lines'];off=1 if E[0]['text'].startswith('=') else 0;E=E[off:];N=len(E)
-HOLD={6:('It has taken longer',.45),11:('Everybody',.45),14:('The number',.5),17:('a blanket',.4),20:('Because',.45),24:('And that one',.6),31:('Same yellow',.45),33:('You have',.5),36:('No appeal',.45),41:None,44:('and does not',.4)}
+HOLD={6:('It has taken longer',.45),10:('Everybody',.45),13:('The number',.5),16:('a blanket',.4),19:('Because',.45),23:('And that one',.6),30:('But a',.45),32:('You have',.5),35:('No appeal',.45),40:None,43:('Your car',.4)}
 LAUGH=[2.0,1.9,2.3,2.0,2.2,1.9,2.0,2.2];JK=[i for i,l in enumerate(E) if l['joke']];assert set(JK)==set(HOLD),(JK,set(HOLD))
-XA={1:.25,2:.4,16:.2,23:.25,28:.2,40:.55,54:.4,55:.7,58:.2,59:.6,60:1.0,61:.3,62:5.5}
+XA={1:.25,2:.4,15:.2,22:.25,28:.2,39:.55,54:.4,55:.7,58:.2,59:.6,60:1.0,61:.3,62:5.5}
 AIR={i:XA.get(i,.35 if i+1<N and E[i+1]['scene']!=l['scene'] else .1) for i,l in enumerate(E)}
 for n,i in enumerate(JK): AIR[i]=.12+LAUGH[n%8]+.1+(.15 if i+1<N and E[i+1]['scene']!=E[i]['scene'] else 0)   # tiny breath, the whole laugh, small gap
 if MOCK:
