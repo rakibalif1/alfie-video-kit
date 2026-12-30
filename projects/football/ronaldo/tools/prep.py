@@ -20,7 +20,7 @@ for k,(p,box) in src.items():
     if not os.path.exists(o) or os.path.getmtime(o)<os.path.getmtime(p):
         I=ImageOps.exif_transpose(Image.open(p)).convert('RGB')
         if box:I=I.crop((int(box[0]*I.width),int(box[1]*I.height),int(box[2]*I.width),int(box[3]*I.height)))
-        if k in NM and k not in PD and I.width/I.height<1.2:PD[k]=[0,min(1,1.25*I.width/I.height)]
+        if k[0] in 'rm' and k not in PD and I.width/I.height<1.13:PD[k]=[0,min(1,1.25*I.width/I.height)]
         if k in PD:pad(I,*PD[k]).save(o,quality=90);I=Image.open(o)
         else:w=min(2000,max(1600 if I.width/I.height>1.2 else 1300,I.width));I=I.resize((w,round(w*I.height/I.width)),Image.LANCZOS);I.save(o,quality=88)
     else:I=Image.open(o)
