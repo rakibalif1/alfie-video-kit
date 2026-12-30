@@ -19,7 +19,7 @@ Go through it in this order. A film that misses a point is not ready.
 4. **Title and thumbnail** before the script. The coming year (2027) in title, thumbnail, description and film; official figures keep their true year.
 5. **No introduction.** First words = hook. Second hook within ten seconds. First item by 0:20 to 0:25 (section 3).
 6. **Something for everybody:** rank or list all of it, from small to shocking, number one teased early and half-way.
-7. **Voice** by a lady the owner likes, checked line by line. **Pictures** real, free, new every 1 to 2 seconds, never used before; number plates, door numbers and names hidden.
+7. **Voice** by a lady the owner likes, checked line by line. **Pictures** real, free, new about every second, never used before, ten kinds of quick transitions; number plates, door numbers and names hidden.
 8. **Own look** per film (cards, colours, transitions, music) on the newest fast engine.
 9. **Fix everything yourself**, then ONE full pack: guide, video, subtitles, thumbnails, texts. The owner does not wait for drafts and never has to say "go".
 10. New rule from the owner in a chat? Write it into this file the same minute and push.
@@ -53,11 +53,11 @@ Go through it in this order. A film that misses a point is not ready.
 8. Length: a ranking of twenty about 8 to 11 minutes; longer only when the facts fill it.
 
 ## 4. Voice
-Chatterbox, free, never ElevenLabs. Ladies the owner likes: bf_alice first, bf_emma, bf_isabella (men that were fine: bm_george, bm_daniel). NEVER bm_lewis. Tempo about 1.2, same number in after_voice.sh and timing.py. Check every line alone with projects/football/school/tools/lineasr.py: the voice sometimes swallows or invents words.
+Chatterbox, free, never ElevenLabs. Ladies the owner likes: bf_alice first, bf_emma, bf_isabella (men that were fine: bm_george, bm_daniel). NEVER bm_lewis. **FAST voice-over: tempo 1.2 to 1.25**, short gaps between lines, same number in after_voice.sh and timing.py. Check every line alone with projects/football/school/tools/lineasr.py: the voice sometimes swallows or invents words.
 
 ## 5. Pictures, cuts and music
-1. Real photos, full screen, matched to the exact word. Something new every 1 to 2 seconds (photo, zoom, stamp, cut-in), slower (2 to 3 s) for history. About ten kinds of transitions, several cameras, no dead picture over 5 seconds.
-2. Never repeat a photo, in the film or from older films. A label belongs to one picture, stays at least 1.6 seconds and never covers a face.
+1. **FAST (owner, Dec 30 2026, stricter than before): a new picture about every second** (average 1 to 1.5 seconds, at least 40 different pictures per minute, nothing longer than 3 seconds, history and sad moments too, only slightly slower). Real photos, full screen, matched to the exact word. **At least ten kinds of transitions, very quick (under 0.4 seconds), never the same one twice in a row.** Collect MORE pictures than needed before the render: a 7-minute film needs about 300.
+2. **NEVER use the same picture again**, not twice in one film and not from an older film. `cues.cjs` lists doubles, compare file names with the CREDITS files of older films. A label belongs to one picture, stays at least 1.6 seconds (or as long as its picture) and never covers a face.
 3. Free licences only, credited. Many archives, not only Wikimedia. Never agency photos, Google pictures, TV or other people's videos. A site that refuses robots is left alone.
 4. Each film has its own look and its own music, but the same quality. Music about 28 dB under the voice.
 5. Big letters: they must be readable on a TV across the room.
