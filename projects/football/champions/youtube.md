@@ -1,5 +1,5 @@
 # TITLE (recommended)
-All 24 Champions of England, Ranked: Who Fell the Furthest?
+All 24 Champions of England, Ranked (2027): Who Fell the Furthest?
 
 Other titles for a later test:
 - The 24 Champions of England: Where Are They Now?
@@ -20,7 +20,7 @@ GOOD TO KNOW
 The Lady is the real nickname of the old trophy, made in 1891. Her feelings are ours, the results are real.
 
 SOURCES
-League tables of 30 December 2026, Wikipedia season pages, National Football Museum, Google Arts and Culture
+League tables of 30 December 2026 (ESPN), Wikipedia season pages, National Football Museum, Google Arts and Culture
 
 Found a mistake? Tell us in the comments and we will correct it.
 

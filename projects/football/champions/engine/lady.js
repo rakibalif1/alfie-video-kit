@@ -1,6 +1,6 @@
 // The Lady: engraved silver plaques on burgundy, and a shaft at the right side where the club's little lamp falls through three divisions. Copy of champ/engine/party.js (same line(), add(), multi()) with other drawings.
 // line(scene, line, club, {word:'picture'}, labels, {rum:'OUTLET'}): pictures named at a word come at that word, the gaps are filled from POOL[club], about one new picture every STEP seconds.
-const STEP=2.5,FIL={},SHORT=[],SEEN=new Set();
+const STEP=1.5,FIL={},SHORT=[],SEEN=new Set();
 const next=c=>{const q=POOL[c]||[];while(q.length){const k=q.shift();if(!SEEN.has(k)&&k in P){SEEN.add(k);return k}}if(c!='x'){SHORT.push(c);return null}const b=Object.keys(POOL).filter(z=>z!='x').sort((a,b)=>left(b)-left(a))[0];return left(b)?next(b):(SHORT.push(c),null)},left=c=>POOL[c].filter(k=>!SEEN.has(k)&&k in P).length;
 const view=k=>k in V?V[k][0]:[.5,.4,1];
 /* one picture: slow move, and a jump closer half way through when it stays longer */
