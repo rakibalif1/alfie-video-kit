@@ -24,6 +24,8 @@ const NAMES=[[1,'Inner London'],[2,'Northern Ireland'],[3,'Outer London'],[4,'We
 // a region arrives: dark photo, map zooms in, green sign, price ring
 function REGN(l,w,n,name,pic,price,l2,w2,o={}){S(l,w,pic,{tr:'whipL',g:'dark',hold:1,...(o.s||{})});MAP(l,w,price[0],price[1],{hot:n,e:-.04,...(o.m||{})});S(price[0],price[1],pic,{tr:'zoom',...(o.s2||{})});N(l,w,n,name,0,null,null,{hold:Math.max(1.4,W(price[0],price[1])-W(l,w)-.3)});PR(price[0],price[1],PRC[n],{x:960,y:470,z:1.25,dur:Math.max(1.2,Math.min(1.9,W(l2,w2)-W(price[0],price[1])))})}
 function SPEC(){
+// during the laugh: a second picture that fits the joke
+[[6,'wa18'],[9,'bo775'],[13,'sw116'],[17,'hi580'],[23,'ab204'],[29,'se644'],[37,'em313'],[45,'nw382'],[62,'ck1']].forEach(([l,k],i)=>S(l,'end',k,{d:1.05,tr:['whipL','zoom','whipR','wipe'][i%4],hold:1}));
 // 0-2 hook
 S(0,null,'lo494',{tr:'cut',m:'f',z:[1.12,1.0]});K(0,'2027','2027','p',{y:.2,s:170,keep:1,dur:2.9});S(0,'insurance','lo533',{tr:'whipR'});K(0,'12','+12%','r',{y:.5,s:380,dur:1.8});S(0,'but','wa28',{tr:'whipL'});K(0,'address','YOUR ADDRESS?','g',{y:.3,s:170});
 S(1,null,'wa4',{tr:'whipR'});PR(1,'474',474,{x:960,y:430,z:1.35,dur:1.6});S(1,'another','lo493',{tr:'zoom'});PR(1,'1281',1281,{x:960,y:430,z:1.35,dur:1.6});S(1,'same','ou425',{tr:'wipe'});K(1,'country','SAME COUNTRY','g',{y:.3});S(1,'same/2','lo497',{tr:'whipU'});S(1,'same/3','lo698',{tr:'flash'});K(1,'rain','SAME RAIN','n',{y:.3});
