@@ -1,5 +1,5 @@
 TITLE
-UK Parking Rules 2027: Every Ticket Ranked, From £0 to £24,500
+New UK Parking Rules 2027: Every Ticket Ranked, £0 to £24,500
 
 OTHER TITLES
 1. New UK Parking Rules 2027: Pavement Fines, Private Tickets and the £24,500 Bill
