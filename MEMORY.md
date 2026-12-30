@@ -701,3 +701,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 ## CLUBOPEDIA: CHAMPIONSHIP BY AGE (Dec 30 2026), birthday party look
 - "Every Championship Club Ranked by Age (2026/27)", 9:02, one lady storyteller (bf_emma), bunting, cream club cards with an age badge, about 470 free photos, own birthday waltzes. For 5 January 12:00. Code, facts, credits: projects/football/champ. Clubs are for season 2026/27 only.
 - LESSONS: about 30 "today's players" had already left: check every name against the squad list before the photo goes in. A club card covers half the picture: show a stadium behind it, never a face. Count how long every label is on screen before filming (champ/tools/labels.cjs): several stood for less than half a second; party.js now keeps every label at least 1.6 seconds. The last line needs 11 seconds of air for a 20-second end screen (AIRX in chain.sh).
+
+## UK CHANNEL: RESEARCH OF DEC 30 2026
+- Order of the next films: houses by cold, place names, towns, neighbours' pay, vanished sweets (projects/topics/research_2026-12-30.md). Thumbnail study: projects/shared/UK_THUMBNAIL_STUDY.md. Houses film (projects/houses): title, opening and two thumbnails made, WAITS for the owner's OK.
+- Owner wants all houses explained with pictures: terraced, semi, detached, Tudor, Georgian, Victorian, Edwardian, house words. These go inside the cold ranking.
+- PICTURES OF STREETS: Panoramax search by map box (projects/houses/px2.py makes the list, sh.py a sheet, get.py full size). The label stands UNDER its picture. Paint over real door numbers.

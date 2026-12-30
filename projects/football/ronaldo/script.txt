@@ -9,12 +9,12 @@ s2|R|clear|Round two. The World Cup.
 s2|R|story|The knockout matches. One bad day, and you go home. For twenty years, Ronaldo did not score in one of them. Not one goal. Eight matches, twenty-nine shots.
 s2|R|quiet|The first one came in the summer of twenty twenty-six, against Croatia. It was a penalty.
 s2|R|tell|Messi has seven. Two of them came in one final, against France. And that night, he lifted the cup. Ronaldo never did.
-s2|R|clear|Two, nil.
+s2|R|clear|That makes it two, nil.
 s3|R|clear|Round three. No penalties.
 s3|R|tell|Ronaldo has more goals than any other living footballer. But one hundred and eighty-five of them are penalties. So let us take every penalty away, from both men.
 s3|R|quiet|Ronaldo has eight hundred and six. Messi has eight hundred and twenty-two. In about one hundred and sixty fewer matches.
 s3|R|dry|Somewhere in the world, a Ronaldo fan has just thrown his phone.[J]
-s3|R|clear|Three, nil.
+s3|R|clear|So now it is three, nil.
 s4|R|clear|Round four. The last pass.
 s4|R|tell|People count assists in different ways, so we looked at three lists. In every one, Messi has more than one hundred more than Ronaldo.
 s4|R|dry|Messi is like a waiter who also cooks, and then washes your car.[J]
@@ -22,10 +22,10 @@ s4|R|clear|Four, nil.
 s5|R|clear|Round five. Goals per game.
 s5|R|tell|In one hundred matches, Ronaldo scores seventy-three goals. Messi scores seventy-nine. Five, nil.
 s6|R|clear|Round six. Free kicks.
-s6|R|tell|You know the picture. Ronaldo takes a few steps back. Legs wide. Deep breath. The whole world gets its phone out.
+s6|R|tell|You all know the picture. Cristiano Ronaldo takes a few steps back. Legs wide. Deep breath. The whole world gets its phone out.
 s6|R|quiet|Messi just walks up and does it. And he has scored more of them, in every list we checked.
 s6|R|clear|Six rounds. Six, nil. Messi fans are already typing: the debate is over. Most people would stop the fight here.
-s6|R|warm|Do not go home. And subscribe before the bell, because the man in the other corner has never in his life accepted six, nil.[J]
+s6|R|warm|Do not go home. And subscribe before the bell, because the man in the other corner has never in his life accepted that he lost.[J]
 s7|R|serious|Round seven. The goals.
 s7|R|tell|Ronaldo ended twenty twenty-six with nine hundred and ninety-two goals. Messi has nine hundred and thirty-seven. And yes, we know what Messi fans call him: Penaldo. But who decided that penalties do not count? One man, one ball, a whole stadium screaming at you. Try it.
 s7|R|dry|He is so close to one thousand that he says his partner is counting too. Eight more goals, and then she wants him at home.[J]
@@ -33,12 +33,12 @@ s7|R|clear|Six, one.
 s8|R|clear|Round eight. The wrong foot.
 s8|R|tell|Ronaldo is right-footed. But he scored one hundred and eighty-eight goals with his left. Messi scored about one hundred and eleven with his weaker foot.
 s8|R|warm|Many good strikers never reach one hundred goals. Ronaldo has nearly two hundred, with the foot he does not even like.[J]
-s8|R|clear|Six, two.
+s8|R|clear|And it is six, two.
 s9|R|clear|Round nine. In the air.
 s9|R|tell|More than one hundred and sixty goals with his head. Messi has about thirty.
 s9|R|dry|When Ronaldo jumps, Messi can walk under him and keep his hat on.[J]
-s9|R|tell|Right foot. Left foot. Head. Penalties. Free kicks. He once said: I am the most complete player who ever existed. Can you name another one? Six, three.
-s10|R|clear|Round ten. Time.
+s9|R|tell|Right foot. Left foot. Head. Penalties. Free kicks. He once said: I am the most complete player who ever existed. Can you name another one? So it is six, three.
+s10|R|clear|Round ten. This one is about time.
 s10|R|story|Most strikers get slower after thirty, and the goals stop. Ronaldo scored ninety-four goals for Portugal after his thirtieth birthday. Ninety-four. And at forty-one, he became the oldest man ever to score in a World Cup knockout match.
 s10|R|tell|And his fans always say one thing: he did it everywhere. Champion in England. Champion in Spain. Champion in Italy. Messi stayed with one club until he was thirty-four.
 s10|R|dry|At forty-one, I need a break after the stairs.[J]
@@ -49,7 +49,7 @@ s11|R|quiet|Ronaldo won it five times. Messi four times. And in the knockout mat
 s11|R|clear|Six, five.
 s12|R|serious|The last round. The country.
 s12|R|story|Before Lionel Messi was born, Argentina had already won two World Cups. The shirt was heavy with gold when he put it on.
-s12|R|quiet|And Portugal? Before Ronaldo, the men's team had never won a big trophy. Not one. Not even with the great Eusébio. || And Portugal? Before Ronaldo, the men's team had never won a big trophy. Not one. Not even with the great Eusebio.
+s12|R|quiet|And Portugal? Before Ronaldo, the men's team had never won a big trophy. Not one. Not even with the great Eusébio. || And Portugal? Before Ronaldo, the men's team had never won a big trophy. Not one. Not even with the great Ay-oo-sebio.
 s12|R|tell|With Ronaldo, they won the Euros, and then the Nations League. Twice.
 s12|R|story|Messi fans will say: in the final of the Euros, Ronaldo was hurt after twenty-five minutes. That is true. He came back, stood next to his coach, and shouted at everybody until Portugal were champions.
 s12|R|dry|It is the only final in history with two managers, and one of them had a bandage on his knee.[J]

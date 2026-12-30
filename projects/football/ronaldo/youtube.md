@@ -13,11 +13,14 @@ CHAPTERS
 
 Round thirteen is yours. Write one name in the comments, and tell us: do the goals in Saudi Arabia and Miami count? Send this to the friend who will write the other name, and subscribe to Clubopedia.
 
+THE TWO CORNERS
+Every quote has a name and a year. De Paul to FIFA (2020), Emiliano Martínez to Olé (2021), João Neves at the 2026 World Cup, as reported by Marca. The missing likes were reported by A Bola. Fair is fair: Vitinha and Diogo Costa both said they wanted Ronaldo back.
+
 HOW WE COUNT
 Goals for club and country until the end of December 2026. Assists and free kicks are counted differently by different sites, so we only use them where every list we checked gives the same winner. We chose the twelve rounds, and another choice could end differently.
 
 SOURCES
-UEFA, ESPN, Fox Sports, beIN Sports, messivsronaldo.app, ronaldostats.app, messistat.com
+UEFA, FIFA, Al Jazeera, Sports Illustrated, Sports Mole, ESPN, Fox Sports, beIN Sports, messivsronaldo.app, ronaldostats.app, messistat.com
 
 Found a mistake? Tell us in the comments and we will correct it.
 
@@ -32,4 +35,4 @@ PICTURES
 messi vs ronaldo, ronaldo vs messi, messi, cristiano ronaldo, lionel messi, goat debate, messi or ronaldo, who is the goat, ronaldo 1000 goals, messi 8 ballon d'or, messi world cup, ronaldo world cup, penaldo, champions league goals, football stats, clubopedia
 
 # PINNED COMMENT
-Round 13 is yours 🥊 One name only: Messi or Ronaldo? And do the goals in Saudi Arabia and Miami count, yes or no?
+Round 13 is yours 🥊 One name only: Messi or Ronaldo? And who had the better teammates? Do the goals in Saudi Arabia and Miami count, yes or no?
