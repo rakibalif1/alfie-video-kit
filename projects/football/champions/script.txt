@@ -1,0 +1,77 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line, a laugh follows. A = The Lady, the old league trophy (bf_alice). Order = place in the table at the end of 2026
+s0|A|story|Twenty-four clubs have been champions of England. One of them ended the year bottom of the second division. Three are in the third. And one of those finished last season with zero points. Zero.
+s0|A|warm|I should know. I am the trophy. They call me the Lady, and I have danced with nearly all of them. So let us see who still looks good, and who fell the furthest.
+s1|A|clear|Number twenty-four. Arsenal. Fourteen titles.
+s1|A|tell|The champions of twenty twenty-six, and top again at the end of the year. They waited twenty-two years for that dance. No fall at all.
+s1|A|dry|Twenty-two years. The shoes were already out of fashion.[J]
+s2|A|clear|Number twenty-three. Manchester City. Ten titles.
+s2|A|tell|In nineteen thirty-seven they were champions. In nineteen thirty-eight they were relegated. And in that same season, nobody in the division scored more goals than they did.
+s2|A|dry|No other champion has ever gone down the very next year. They did not leave the dance. They fell through the floor.[J]
+s3|A|clear|Number twenty-two. Leeds United. Three titles.
+s3|A|tell|In nineteen ninety-two they were the last team ever to lift me. The next season was the first Premier League season. And Leeds did not win one single away match.
+s3|A|dry|They missed me so much, they could only play at home.[J]
+s4|A|clear|Number twenty-one. Liverpool. Twenty titles.
+s4|A|story|Between nineteen ninety and twenty twenty they won nothing in the league. Thirty years. And when the great night came at last, Anfield was empty. The whole country was at home, because of the pandemic.
+s4|A|warm|They came back in twenty twenty-five, and won it again. This time with everybody there.
+s5|A|clear|Number twenty. Aston Villa. Seven titles.
+s5|A|tell|Their last one was in nineteen eighty-one. Forty-two matches, and in the whole season they used only fourteen players. Fourteen.
+s5|A|dry|Today, some clubs have more than fourteen people for the haircuts.[J]
+s6|A|clear|Number nineteen. Chelsea. Six titles.
+s6|A|tell|In nineteen fifty-five they were champions for the first time, and they were invited to the very first European Cup. But the men of the Football League said, stay at home. It will only disturb you. So Chelsea stayed at home.
+s6|A|dry|A small competition. I believe it is still going.[J]
+s7|A|clear|Number eighteen. Newcastle United. Four titles.
+s7|A|tell|The last one was in nineteen twenty-seven. Their captain was Hughie Gallacher, and he was only twenty-three when that season began.
+s7|A|dry|Almost a hundred years ago. I kept the dress. You never know.[J]
+s8|A|clear|Number seventeen. Tottenham Hotspur. Two titles.
+s8|A|tell|In nineteen fifty they came up from the second division. In nineteen fifty-one they were champions. Ten years later they won the league and the Cup in one season.
+s8|A|dry|That was nineteen sixty-one. We still write to each other at Christmas.[J]
+s9|A|clear|Number sixteen. Everton. Nine titles.
+s9|A|story|Everton were my very first dance, in eighteen ninety-one. And in nineteen twenty-eight, their centre forward Dixie Dean scored sixty league goals in one season. Nobody has done it since, in almost a hundred years.
+s9|A|quiet|Their last title was in nineteen eighty-seven.
+s10|A|clear|Number fifteen. Nottingham Forest. One title.
+s10|A|tell|In nineteen seventy-seven, Brian Clough's team came up from the second division. One year later they were champions. And after that they won the European Cup. Twice.
+s10|A|dry|Champions of Europe two times, champions of England one time. They only dance at home when they are in the mood.[J]
+s11|A|clear|Number fourteen. Sunderland. Six titles.
+s11|A|tell|The last one was in nineteen thirty-six. Their captain, Raich Carter, was the youngest man who had ever led a team to the title. And he was a local boy.
+s12|A|clear|Number thirteen. Manchester United. Twenty titles.
+s12|A|serious|No club has more. In nineteen ninety-nine they won the league, the Cup and the Champions League in one season. The last title was in twenty thirteen, the year Alex Ferguson said goodbye. And they finished twenty twenty-six in the wrong half of the table.
+s12|A|dry|Some men stop dancing when the teacher retires.[J]
+s13|A|clear|Number twelve. Ipswich Town. One title.
+s13|A|story|This one is a fairy tale. In nineteen sixty-one, Ipswich played in the top division for the first time in their history. And they won it. At the first try.
+s13|A|curious|Their manager was a quiet man, called Alf Ramsey. Four years after that, he won the World Cup with England.
+s14|A|serious|And now, hold the handrail. Everybody from here on lives downstairs. And the lower we go, the better the stories get.
+s15|A|clear|Number eleven. Wolverhampton Wanderers. Three titles.
+s15|A|tell|All three came in the nineteen fifties, with their captain Billy Wright. In nineteen eighty-six they were in the fourth division. Today they are in the second.
+s15|A|dry|For Wolves, the second floor is not a fall. It is a nice room with a view.[J]
+s16|A|clear|Number ten. West Bromwich Albion. One title.
+s16|A|tell|Nineteen twenty. The first season after the war. They scored one hundred and four goals, more than any champion before them. And they never won the league again.
+s17|A|clear|Number nine. Sheffield United. One title.
+s17|A|story|Eighteen ninety-eight. Queen Victoria was still on the throne. Only one club has waited longer for its next title. We will meet them downstairs.
+s17|A|dry|If you know somebody who saw it, please check that he is a person. And not a portrait.[J]
+s18|A|warm|If you like old stories like these, subscribe to Clubopedia. It costs nothing, and I have been told I am good company.
+s19|A|clear|Number eight. Blackburn Rovers. Three titles.
+s19|A|story|Nineteen ninety-five. The last day. Blackburn lose at Liverpool, and then they stand there and wait for news. But Manchester United only draw at West Ham. Blackburn lost the match, and won the league.
+s19|A|serious|Twenty-two years later they were in the third division. The first Premier League champion that ever fell so far.
+s20|A|clear|Number seven. Portsmouth. Two titles.
+s20|A|tell|Champions in nineteen forty-nine, and again in nineteen fifty. Their president in those years was a famous soldier, Field Marshal Montgomery. And by nineteen seventy-eight, they were in the fourth division.
+s21|A|clear|Number six. Derby County. Two titles.
+s21|A|story|In nineteen seventy-two, Derby had played all their matches. Leeds and Liverpool could still catch them. So the players flew to Majorca, and the manager, Brian Clough, went on holiday with his family. And then Leeds lost, and Liverpool only drew.
+s21|A|dry|They won the league on a sunbed. I was very jealous.[J]
+s22|A|clear|Number five. Burnley. Two titles.
+s22|A|tell|In nineteen sixty they won the title on the very last day, at Manchester City. And that evening was the first time in the whole season that they were top of the table.
+s22|A|dry|One evening. The right evening. That is what I call good timing.[J]
+s23|A|clear|Number four. Preston North End. Two titles.
+s23|A|story|The first champions of all, in eighteen eighty-nine. They did not lose one single match. They won the Cup too, and nobody even scored a goal against them in it. People called them the Invincibles.
+s23|A|quiet|But they never danced with me. I was made two years later. The first champions of England got no trophy. And at the end of twenty twenty-six, they are bottom of the second division.
+s24|A|clear|Number three. Huddersfield Town. Three titles.
+s24|A|tell|Now we are in the third division. And here is the first club that ever won the league three times in a row. Nineteen twenty-four, twenty-five and twenty-six.
+s24|A|curious|The first one was the closest title ever. Huddersfield and Cardiff had the same points. The difference was a small part of one goal. You could not see it without a pencil.
+s25|A|clear|Number two. Leicester City. One title.
+s25|A|story|Twenty sixteen. The bookmakers said five thousand to one. And they did it. Jamie Vardy, Riyad Mahrez, and the whole world smiled.
+s25|A|quiet|Ten years later, Leicester went down to the third division.
+s26|A|serious|And number one. The champion that fell the furthest. Sheffield Wednesday. Four titles.
+s26|A|story|They won me twice in a row, in nineteen twenty-nine and nineteen thirty. Last season they won two matches out of forty-six. They lost eighteen points as a punishment, because the club ran out of money. And they finished with zero. No club in English league football ever had less.
+s26|A|warm|But listen. New owners came. The first home win came, on the very last day. And this season, there are points on the board again.
+s27|A|quiet|And me? I fell too. In nineteen ninety-two the big clubs made a new league, and found a younger trophy. Today I belong to a museum in Manchester.
+s28|A|warm|Which of these clubs should be the next one to come back? Tell me in the comments, and send this to a friend who still remembers.
+s28|A|warm|And if you want to know which club is the oldest of them all, that film is right here, on your screen. Subscribe, and I will keep a dance for you.
