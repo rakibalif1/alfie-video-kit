@@ -16,12 +16,13 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 
 - Dec 29 evening, m5.mjs (big badges): Arsenal = Odegaard od1; mistakes = Pogba pg5; names = Rogers r34; money = giA, rg4, br27. These replace the m4 versions.
 
-## SCHEDULED (from the owner's Studio screenshot of Dec 29, 20:56; not public yet)
-| day | film | thumbnail set now | my advice |
-|---|---|---|---|
-| 30 Dec 12:00 | going broke | upload pack sent | m6.mjs brk_C: green, British coins, Anton, face left, Gibbs-White, three badges |
-| 31 Dec 12:00 | expensive mistake | old m4 dark, three heads | m5.mjs mis_B: yellow, crossed-out price, Pogba |
-| 1 Jan 12:00 | how big is your club | upload pack sent | m7.mjs siz_A: purple, Barlow Condensed, Haaland in the middle, six badges |
-| 2 Jan 10:00 | Arsenal | m5.mjs ars_B: red, broken badge, Odegaard | keep |
-| 4 Jan 12:00 | club names | old m4 dark, three heads (Bruno, Rogers, Pickford) | m5.mjs nam_B: blue, giant Chelsea badge, Rogers |
-- 3 Jan Man City, m8.mjs (cream page, yellow marker, Alfa Slab): Donnarumma Norway v Italy June 2025 A 17 (suit).
+## SCHEDULED (all six re-cut packs were sent on Dec 29, evening; not public yet)
+| day | film | thumbnail |
+|---|---|---|
+| 30 Dec 12:00 | going broke | green, British coins, Gibbs-White |
+| 31 Dec 12:00 | expensive mistake | yellow, crossed-out price, Pogba |
+| 1 Jan 12:00 | how big is your club | purple, Haaland, six badges |
+| 2 Jan 10:00 | Arsenal | red, broken badge, Odegaard |
+| 3 Jan | Man City | cream page, yellow marker, Donnarumma |
+| 4 Jan 12:00 | club names | blue, giant Chelsea badge, Rogers |
+| 5 Jan 12:00 (in production) | Championship by age | teal birthday look, no face from this table |
