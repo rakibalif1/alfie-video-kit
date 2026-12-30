@@ -1,4 +1,4 @@
-# sound for the birthday party: voice + little music box waltzes of our own (plucked strings, bass, glockenspiel) + balloon pops, party blowers, whooshes. A laugh after every joke. run in full/ (cbvenv)
+# sound for the ballroom: voice + salon waltzes of our own (felt piano, double bass, a quiet violin), upstairs in major, downstairs in minor + soft effects. A laugh after every joke. run in full/ (cbvenv)
 import json,re,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly
 T=json.load(open('tl.json'));Q=json.load(open('cues.json'));SR=48000;D=T['dur'];N=int(D*SR);v,sr=sf.read('voice.wav');v=v if v.ndim==1 else v.mean(1);v=resample_poly(v,SR,sr)[:N];v=np.pad(v,(0,N-len(v)));rg=np.random.default_rng(5)
@@ -31,34 +31,39 @@ _=None
 def vib(m,d=1.1): t=tt(d);f=hz(m);return (np.sin(2*np.pi*f*t)+.22*np.sin(2*np.pi*4*f*t)*np.exp(-t*7))*np.exp(-t*2.6)*(1+.13*np.sin(2*np.pi*5.2*t))*env(len(t),.004,.2)
 def bass(m,d=.5): t=tt(d);f=hz(m);return (np.sin(2*np.pi*f*t)+.3*np.sin(4*np.pi*f*t))*np.exp(-t*3.2)*env(len(t),.008,.12)
 shk=lambda:F(nz(.05),4200,9500)*env(int(.05*SR),.012,.03)
-# four little birthday waltzes in major keys: a chord (bass + three notes) and six eighth notes for each of eight bars
-CH=dict(a=[(48,60,64,67),(45,60,64,69),(41,60,65,69),(43,59,62,67),(48,60,64,67),(40,59,64,67),(41,57,60,65),(43,59,62,65)],b=[(43,59,62,67),(47,59,62,66),(48,60,64,67),(45,57,60,64),(43,59,62,67),(40,59,64,67),(45,57,60,66),(50,57,60,66)],c=[(41,57,60,65),(46,58,62,65),(41,57,60,65),(48,58,60,64),(38,57,62,65),(46,58,62,65),(43,58,62,65),(48,58,60,64)],d=[(50,57,62,66),(43,59,62,67),(50,57,62,66),(45,57,61,64),(47,59,62,66),(43,59,62,67),(52,59,64,67),(45,55,61,64)])
-ME=dict(a=[[76,_,79,_,76,_],[72,_,_,_,76,_],[77,_,76,_,74,_],[74,_,_,_,_,_],[79,_,76,_,72,_],[71,_,_,_,76,_],[72,_,69,_,74,_],[71,_,_,67,_,_]],b=[[74,_,71,_,74,_],[78,_,_,_,74,_],[76,_,79,_,76,_],[72,_,_,_,_,_],[71,_,74,_,79,_],[76,_,_,_,71,_],[72,_,76,_,69,_],[74,_,_,_,_,_]],c=[[72,_,77,_,76,_],[74,_,_,_,70,_],[69,_,72,_,77,_],[76,_,_,_,_,_],[77,_,74,_,69,_],[70,_,_,_,74,_],[79,_,77,_,74,_],[72,_,_,_,_,_]],d=[[78,_,_,74,_,69],[71,_,74,_,79,_],[78,_,74,_,69,_],[73,_,_,_,_,_],[74,_,78,_,74,_],[71,_,_,_,67,_],[71,_,76,_,79,_],[73,_,_,_,69,_]])
-NS=26;PL=[(f's{i}','abcd'[i*3%4],[150,144,156][i%3],[0,2,-1,1,0,-2,3][i%7]) for i in range(NS)]
-QUIET=[(at('s0.0:And')-.1,end('s0',0)+.4),(at('s23.0')-.3,at('s23.1')-.1),(at('s23.3:The')-.1,end('s23',3)+.3),(at('s24.0')-.2,at('s24.0:Wrexham')-.05)]
+def fp(m,d=1.1):  # felt piano
+    t=tt(d);f=hz(m);return sum(g*np.sin(2*np.pi*f*k*(1+.0004*k*k)*t)*np.exp(-t*(2.2+k*1.5)) for k,g in((1,1),(2,.45),(3,.2),(4,.09),(5,.04)))*env(len(t),.006,.25)
+def vln(m,d):  # soft violin: bowed attack, late vibrato
+    t=tt(d);f=hz(m);ph=2*np.pi*f*t+.9*np.clip(t*2-.3,0,1)*np.sin(2*np.pi*5.4*t);return F(sum(np.sin(k*ph)/k**1.35 for k in range(1,8)),250,3800)*env(len(t),.09,.16)
+# four salon waltzes: chord (bass + three notes) per bar, tune = (note, beats) per bar. a, b upstairs (major), c, d downstairs (minor)
+CH=dict(a=[(41,57,60,65),(41,57,60,65),(48,58,60,64),(48,58,60,64),(43,58,62,65),(48,58,60,64),(41,57,60,65),(48,58,60,64)],b=[(46,58,62,65),(43,58,62,67),(48,57,60,63),(41,57,60,63),(46,58,62,65),(51,58,63,67),(41,57,60,63),(46,58,62,65)],c=[(45,57,60,64),(50,57,62,65),(52,56,59,64),(45,57,60,64),(41,57,60,65),(50,57,62,65),(52,56,59,62),(45,57,60,64)],d=[(43,58,62,67),(48,60,63,67),(50,57,60,66),(43,58,62,67),(51,58,63,67),(48,60,63,67),(50,57,60,66),(43,58,62,67)])
+ME=dict(a=[[(72,2),(69,1)],[(65,3)],[(67,1),(70,1),(76,1)],[(74,2),(72,1)],[(70,2),(74,1)],[(72,1),(70,1),(67,1)],[(69,3)],[(67,2),(_,1)]],b=[[(74,1),(77,2)],[(74,2),(70,1)],[(72,1),(75,2)],[(72,3)],[(70,1),(74,1),(77,1)],[(79,2),(75,1)],[(72,1),(69,1),(75,1)],[(74,3)]],c=[[(76,2),(72,1)],[(77,2),(74,1)],[(76,1),(74,1),(71,1)],[(72,3)],[(69,1),(72,1),(77,1)],[(74,2),(69,1)],[(68,1),(71,1),(74,1)],[(69,3)]],d=[[(70,1),(74,2)],[(75,2),(72,1)],[(74,1),(72,1),(69,1)],[(70,3)],[(79,2),(75,1)],[(72,1),(75,1),(74,1)],[(69,2),(66,1)],[(67,3)]])
+NS=29;PL=[(f's{i}',('cd' if 13<i<27 else 'ab')[i%2],[138,132,144][i%3],[0,2,-1,1,0,-2,3][i%7]) for i in range(NS)]
+QUIET=[(at('s0.0:zero')-.2,end('s0',0)+.5),(at('s4.1:Anfield')-.2,at('s4.2')-.1),(at('s23.2')-.2,at('s23.2:And')-.1),(at('s26.1:And')-.2,at('s26.2:New')-.1)]
 for i,(s,k,bpm,tr) in enumerate(PL):
-    a=.1 if i==0 else S0(s)-.45;b=(S0(PL[i+1][0])-.75) if i+1<len(PL) else D-3.0;B=60/bpm/2;n=0
-    while a+n*B<b:
-        t=a+n*B;bar=n//6%8;p=n%6;c=[q+tr for q in CH[k][bar]]
-        if not any(x<=t<y for x,y in QUIET):
-            if p==0: put(mus,bass(c[0]-(12 if c[0]>50 else 0),.6),t,.5)
-            if p in(2,4): [put(mus,pia(q,.6),t+.004*j,.26,-.25) for j,q in enumerate(c[1:])]
-            m=ME[k][bar][p]
-            if m and n//48%3!=2: put(mus,vib(m+tr+(12 if n//48%3==1 else 0)),t,.36,.25)
+    a=.1 if i==0 else S0(s)-.45;b=(S0(PL[i+1][0])-.75) if i+1<len(PL) else D-3.0;B=60/bpm;n=0
+    while a+n*3*B<b:
+        bar=n%8;c=[q+tr for q in CH[k][bar]];t=a+n*3*B;ok=lambda x:x<b and not any(q<=x<w for q,w in QUIET)
+        if ok(t):put(mus,bass(c[0]-(12 if c[0]>50 else 0),.8),t,.5)
+        for h in(1,2):
+            if ok(t+h*B):[put(mus,fp(q,.7),t+h*B+.005*j,.17,-.25) for j,q in enumerate(c[1:])]
+        w=0
+        for m,l in ME[k][bar]:
+            x=t+w*B;w+=l
+            if m and ok(x):
+                if n//8%2==0:put(mus,fp(m+tr+(12 if n//8%4==2 else 0),1.5),x,.42,.2)
+                else:put(mus,vln(m+tr,l*B*.98),x,.2,.3)
         n+=1
-    c=CH[k][0]
-    if i+1<len(PL): [put(mus,vib(q+tr,1.4),b+.03*j,.25) for j,q in enumerate(c[1:])]
-[put(mus,vib(q,2.8),D-w,.5) for q,w in((60,2.9),(64,2.8),(67,2.7),(71,2.6),(76,2.4))]
+    if i+1<len(PL): [put(mus,fp(q+tr,1.6),b+.04*j,.2) for j,q in enumerate(CH[k][0][1:])]
+[put(mus,fp(q,2.8),D-w,.45) for q,w in((53,2.95),(60,2.85),(65,2.75),(69,2.65),(77,2.4))]
 def din(f,d,dec): t=tt(d);return (np.sin(2*np.pi*f*t)+.5*np.sin(2*np.pi*2.76*f*t)*np.exp(-t*dec)+.25*np.sin(2*np.pi*5.4*f*t)*np.exp(-t*dec*2))*np.exp(-t*dec)
 def wh(d,a,b): y=nz(d);k=np.linspace(0,1,len(y));return (F(y,a,a*3)*(1-k)+F(y,b,b*2.4)*k)*np.sin(np.pi*k)**2
 WH=[wh(.26,400,1800),wh(.22,900,2600),wh(.3,300,1200)]
-def blow():  # paper party blower: a buzzy note that slides up and back
-    t=tt(.55);f=330+190*np.sin(np.pi*np.clip(t/.5,0,1))**.6;ph=2*np.pi*np.cumsum(f)/SR;return sum(np.sin(k*ph)/k**.7 for k in range(1,9))*env(len(t),.03,.12)*(1+.3*np.sin(2*np.pi*31*t))
-BL=blow();lastcut=-1
+lastcut=-1
 for q,t,*_x in Q:
     p=rg.uniform(-.25,.25);x=_x[0] if _x else 0
     if q=='pop':put(fx,F(nz(.09),500,5000)*np.exp(-tt(.09)*75),t,.42,p);put(fx,np.sin(2*np.pi*170*tt(.12))*np.exp(-tt(.12)*40),t,.25,p)
-    elif q=='party':put(fx,BL,t+.05,.07,.3)
+    elif q=='party':[put(fx,din(f,.9,5),t+.05+.02*j,.07,.3) for j,f in enumerate((2093,3136))]
     elif q=='cut':
         if t-lastcut>.6:put(fx,WH[int(x)%3],t-.08,.09,p);lastcut=t
     elif q=='hit':put(fx,np.sin(2*np.pi*(62*tt(.5)+18*np.exp(-tt(.5)*20)))*np.exp(-tt(.5)*8),t,.4);put(fx,F(nz(.12),300,2400)*np.exp(-tt(.12)*40),t,.2)
