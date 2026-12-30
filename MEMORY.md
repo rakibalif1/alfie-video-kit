@@ -715,3 +715,8 @@ This repo is public. It holds decisions and preferences for the owner's video pr
 - Trend first (what people search right now), no introduction (straight into the hook), the coming year in the title, everything we decide in a chat goes into the rules at once.
 - Order: parking 2027, parents visa 2027, cities 2027 (shared between three chats, see projects/shared/WHO_DOES_WHAT.md), then the houses film.
 - Pictures: Wikimedia category pages + one photo every 5 seconds worked on Dec 30; Panoramax thumbnails did not answer.
+
+## HIGHEST PAYING UK JOBS WITHOUT A DEGREE DONE (Dec 30 2026), wage slip look
+- "Highest Paying UK Jobs Without a Degree, Ranked (2027)", 7:25, one storyteller (bf_isabella, tempo 1.2), 254 different real photos, a paper wage slip per job, pay bars true to scale, 9 jokes. For 3 January 12:00, replaces the old part-time jobs film. Code, facts, credits: projects/jobs2027. Pay = ONS 2026: new figures autumn 2027.
+- PICTURES BY CATEGORY: read the Wikimedia category pages (engine/crawl2.py), choose by name (pick.txt + pick.py), check licences (lic.py), download with dl.py: 270 photos in two hours without the busy search. British driver's cabs: category "Driving cabs of rail vehicles of the United Kingdom".
+- LESSONS: Chatterbox invents words at the end of a line after a lonely number ("seven hundred."): write "and seven hundred pounds". Say "A-levels", not "A levels". Check that XA in timing.py (pauses per line) is written new for each film. A label on the last word of a line jumps to the next picture: hang it on an earlier word. When copying an engine, the caption text and the spoken text must say the same thing.
