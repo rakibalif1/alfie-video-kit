@@ -1,3 +1,6 @@
+# SHARED RULES FOR BOTH CHANNELS (owner, Dec 30 2026): loaded here, they win over older rules below
+@projects/shared/RULES.md
+
 # Read first — how this owner makes videos
 
 Before asking the owner anything, read `MEMORY.md` (all standing rules) and `projects/director/DIRECTOR_PLAYBOOK.md`.

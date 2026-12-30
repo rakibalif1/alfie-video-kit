@@ -1,7 +1,7 @@
-"""comments.py : every comment on the channel that @Clubopedia has not answered yet (newest word in a thread is not ours). Prints video, link, author, text."""
-import subprocess,json,time
+"""comments.py [clubopedia|desithinkersuk] : every comment on the channel that the channel itself has not answered yet (newest word in a thread is not ours). Prints video, link, author, text."""
+import subprocess,json,time,sys
 from concurrent.futures import ThreadPoolExecutor as TP
-Y='/root/.local/bin/yt-dlp';ME='@Clubopedia';C='https://www.youtube.com/channel/UC4goeHPAInP2_eEOc16S1BQ/videos'
+Y='/root/.local/bin/yt-dlp';H={'clubopedia':'Clubopedia','desithinkersuk':'desithinkersuk'}[sys.argv[1] if len(sys.argv)>1 else 'clubopedia'];ME='@'+H;C=f'https://www.youtube.com/@{H}/videos'
 def waiting(cs):
     t={}
     for c in cs: t.setdefault(c['id'].split('.')[0],[]).append(c)

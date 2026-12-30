@@ -1,3 +1,5 @@
+**First read projects/shared/RULES.md, part 2 (it wins).**
+
 # NEWEST RULES (Dec 29 2026, owner rejected the stock-face thumbnails). They win over everything below
 1. Show THE THING the film is about, huge: the real face, object, house, map, food. NEVER a stranger cut out of a stock photo (no white outline round a model). A face is right only when that person or statue is IN the story (Cheddar Man, a Roman emperor, Sutton Hoo helmet).
 2. One question or claim in 2 to 4 words ("WAS HE FIRST?", "WHO IS BRITISH?"). A number only if it means something alone.

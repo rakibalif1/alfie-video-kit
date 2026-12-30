@@ -1,5 +1,7 @@
 # Project memory (read this first in every new chat)
 
+**SHARED RULES (Dec 30 2026): projects/shared/RULES.md holds the newest rules for BOTH channels (research, thumbnails, script, voice, pictures, pack). It wins over older lines in this file. New general rules go there, not here.**
+
 This repo is public. It holds decisions and preferences for the owner's video project. No personal details belong here.
 
 ## CURRENT STATE (Nov 29 2026) — read first

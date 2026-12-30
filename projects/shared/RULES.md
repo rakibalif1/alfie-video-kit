@@ -1,0 +1,63 @@
+# SHARED RULES: BOTH CHANNELS (Clubopedia and @desithinkersuk)
+Owner, Dec 30 2026: "anything we change here should apply to that channel as well." This file is loaded in every chat through CLAUDE.md. **Where an older rule in CLAUDE.md, MEMORY.md, the director folder or the studio kit says something else, this file wins.** Newer typed words of the owner win over this file.
+
+**How to keep it true:** the owner gives a new rule in any chat > ask "is it only about football / only about the UK?" No > write it HERE. Yes > write it in the channel's own file. Commit small, pull first, push to `kit-v1`. Every chat runs `git pull` before a new film and before writing rules: a chat that is already open does not see new rules by itself.
+
+| | Clubopedia | @desithinkersuk (UK channel) |
+|---|---|---|
+| Own rules | projects/football/CHANNEL.md | projects/topics/channel_study_2026-12-29.md + MEMORY.md |
+| Next films | projects/football/NEXT.md | projects/topics/ |
+| Thumbnails used | projects/football/kit/thumbs_dark/FACES_USED.md | projects/shared/THUMBS_USED_UK.md |
+| Best engine to copy | projects/football/champions (newest), broke | projects/surnames (newest), newcomers |
+| Look | red, black, white logo; own look per film | own look per film; no football branding |
+
+## 1. Research comes first, no film without it
+1. Topic must be for EVERYONE in the audience ("where am I in this?"): all twenty clubs, all surnames, all houses, all salaries. Subjects for a few people (one club, one visa) stay small. Proof: the ranking of all clubs has 29,000 views, films on one club 40 to 300.
+2. Measure before choosing: `projects/football/tools/topic_ratio.py NAME year "search" ...` (how often tiny channels win), `out.py month "search" ...` (films much bigger than their channel), `chan.py URL ...` (what a rival's films get). Take a subject where channels under 5,000 subscribers pass 10,000 views, not where only giants win.
+3. Look at the 20 most watched films of that subject this month: title, thumbnail, length, first 30 seconds, how often the picture changes. Write what they share, and what nobody has told yet, into the film's demand.md. Say honestly how many you looked at.
+4. Every fact has two good sources, in facts.md. Say plainly what is uncertain.
+5. After three days compare views with the forecast and write the lesson down.
+
+## 2. Title and thumbnail (decided BEFORE the script)
+1. Title: the thing everybody searches + "Every ... Ranked" or a sharp question. The bitter truth sells: what people do not want to hear, but true and answered in the film. Never an accusation against a person.
+2. First look at the whole channel: `projects/football/tools/channel_thumbs.sh OUT.jpg Clubopedia|desithinkersuk`, plus the scheduled ones in the table above.
+3. Never two alike: against the last two and next two films change colour, font, layout and main object. No face from the last five or next five.
+4. One big main object + 1 to 6 huge words. Football: club badge big, sharp real face. UK channel: THE THING itself (house, food, map, famous painting, real person of the story). Never a stranger from a stock photo.
+5. If a living person is shown: somebody in the news right now, still active, and really part of the film.
+6. Always a real photo behind, never a plain colour. Source face at least 500 pixels wide, thumbnail 2560 x 1440. Check full size, 320 px and 168 px, next to the winners. Bottom right corner stays empty.
+7. A film that is still growing keeps its title and thumbnail. When it slows down: YouTube's A/B test, thumbnail only.
+8. Makers to copy: projects/football/kit/thumbs_dark (m5 to m8, cut.py, gb.py), football/champ/thumb.mjs, football/champions/thumb.mjs, surnames/thumbs.mjs.
+
+## 3. Script
+1. Hook in the first sentence. First item on screen by 0:20 to 0:25. No rules or explanations at the start; how the ranking is made comes after the first item.
+2. Tease number one in the first 15 seconds and again half-way, without naming it.
+3. A new hook, surprise or joke every 15 to 30 seconds. No fixed template per item. No guessing games, no silent countdowns.
+4. One storyteller who talks to "you", one simple promise. Easy English. (Sam and Alfie are not needed.)
+5. Jokes only from true facts, each with a short laugh after it; never on a plain fact, never on death or disaster. Never repeat a joke.
+6. Real people get their name and their real, free photo. Never name a position or price that can change before upload day.
+7. One subscribe line in the MIDDLE. After number one at most 25 seconds. Never sound like goodbye before the end screen. Never announce a future film.
+8. Length: a ranking of twenty about 8 to 11 minutes; longer only when the facts fill it.
+
+## 4. Voice
+Chatterbox, free, never ElevenLabs. Ladies the owner likes: bf_alice first, bf_emma, bf_isabella (men that were fine: bm_george, bm_daniel). NEVER bm_lewis. Tempo about 1.2, same number in after_voice.sh and timing.py. Check every line alone with projects/football/school/tools/lineasr.py: the voice sometimes swallows or invents words.
+
+## 5. Pictures, cuts and music
+1. Real photos, full screen, matched to the exact word. Something new every 1 to 2 seconds (photo, zoom, stamp, cut-in), slower (2 to 3 s) for history. About ten kinds of transitions, several cameras, no dead picture over 5 seconds.
+2. Never repeat a photo, in the film or from older films. A label belongs to one picture, stays at least 1.6 seconds and never covers a face.
+3. Free licences only, credited. Many archives, not only Wikimedia. Never agency photos, Google pictures, TV or other people's videos. A site that refuses robots is left alone.
+4. Each film has its own look and its own music, but the same quality. Music about 28 dB under the voice.
+5. Big letters: they must be readable on a TV across the room.
+
+## 6. Before sending, always
+Look at stills of every shot with the final timing, then at a sheet of the finished film. Fix every weak spot yourself. Check with `vendor/ffmpeg-skill/scripts/check.py --platform youtube`. One heavy job at a time, always with a watcher.
+Send ONE final full pack: guide, full video (no small copy), subtitles, thumbnail, texts with credits. No Shorts.
+End screen: the last 20 seconds are built for it (empty place for a video and the subscribe circle); the voice points to an EXISTING public film and the guide names it.
+Every film ends with: subscribe, share with a friend, tell us in the comments what you want to see.
+
+## 7. Working with the owner
+Do everything that needs no login without asking; the owner only uploads, sets the end screen and posts replies. Give short numbered steps. Write every comment reply ready to copy (`projects/football/tools/comments.py clubopedia|desithinkersuk`) and remind until it is posted. Never ask for passwords. Be honest about what is weak or unproven. The owner reads the chat aloud: easy, short sentences.
+
+## 8. What the numbers said (Clubopedia, Dec 2026)
+- 93.6% of views came from the home page, 0.7% from search: title + thumbnail + a subject for everybody decide.
+- The biggest loss is in the first 70 seconds (100% to 55%): rules and slow openings. In the middle people stay. They skip forward to number one and leave at the first "goodbye".
+- Watched on TV 62%, mostly by men over 55. That is FOOTBALL's audience: the UK channel must check its own in Studio > Analytics > Audience.

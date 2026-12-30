@@ -1,4 +1,5 @@
 # CLUBOPEDIA: channel style rules (Dec 25 2026)
+**Rules that fit both channels live in projects/shared/RULES.md. A new general rule goes THERE, only football rules go here.**
 Football clubs, explained. English football first, then Europe. Viewers: fans everywhere who read simple English. Faceless.
 Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK badge, saffron/navy/cream palette.
 
