@@ -1,0 +1,1 @@
+const RANK=[[9,'Bad credit finance',507],[8,'PCP',409],[7,'Hire purchase',332],[6,'Bank loan',325],[5,'New car, cash',278],[4,'Lease',269],[3,'One year old',199],[2,'Old car, £5,000',124],[1,'Keep your car',96]];
