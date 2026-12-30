@@ -1,5 +1,5 @@
 // which picture and which label comes at which word. Messi left / sky, Ronaldo right / red
-B0=at('s1.0')+.6;B1=at('s14.1')-.3;
+B0=at('s1.0')+.6;B1=at('s15.1')-.3;
 line(0,0,'x',{'-':'m26f','World':'m22h','More':'m26e','Lionel':'m26c'},[['Y','Eight-.1','8 GOLDEN BALLS','One-.1'],['T','World-.1','1 WORLD CUP','More-.1'],['R','penalties-.3','WITHOUT PENALTIES: MORE GOALS','On-.1']]);
 line(0,1,'x',{'-':'o_crowd2','Cristiano':'r26d','Twelve':'o_ring','Because':'r25b'},[['Y','half-.1','HALF THE WORLD','Cristiano-.1'],['R','Cristiano-.1','CRISTIANO RONALDO','Twelve-.1'],['T','Twelve-.1','12 ROUNDS. ONLY NUMBERS','and-.1'],['R','hurts-.4','AFTER ROUND 6, IT HURTS']]);
 round(1,1,'THE GOLDEN BALL');line(1,0,'m');
@@ -9,7 +9,7 @@ vs(1,2,{M:['eight',8],R:['s1.2-.05',5],pm:'m25f',pr:'r15a',s:"BALLON D'OR",to:'s
 round(2,2,'THE WORLD CUP');line(2,0,'x',{'-':'m26j'});
 line(2,1,'r',{'-':'r18g'},[['T','knockout-.1','KNOCKOUT MATCHES','For-.1'],['R','Not-.1','RONALDO: 0 GOALS','Eight-.1'],['Y','Eight-.1','8 MATCHES, 29 SHOTS']]);
 line(2,2,'r',{'-':'r26c','It':'r26g'},[['T','twenty-.1','CROATIA, 2 JULY 2026','It-.1'],['R','penalty-.2','A PENALTY']]);
-line(2,3,'m',{'-':'!m22c','And':'m22a','Ronaldo':'r26e'},[['Y','lifted-.2','CHAMPION 2022','Ronaldo-.1']]);
+line(2,3,'m',{'-':'!m22c','And':'m22a','Ronaldo':'r25e'},[['Y','lifted-.2','CHAMPION 2022','Ronaldo-.1']]);
 vs(2,3,{M:['seven',7],R:['s2.3-.05',1],pm:'m22g',pr:'r26f',s:'WORLD CUP KNOCKOUT GOALS',to:'France-.1'});line(2,4,'m');win('s2.4:Two','M');
 round(3,3,'NO PENALTIES');line(3,0,'r');
 line(3,1,'r',{'-':'r10b'},[['R','one-.1','185 PENALTIES','So-.1'],['T','take-.1','TAKE THEM ALL AWAY']]);
@@ -27,7 +27,7 @@ line(6,2,'m',{'-':'m15g','And':'m12f'},[['T','walks-.1','MESSI JUST DOES IT','An
 line(6,3,'x',{'-':'o_fight1','Messi':'o_phone2','Most':'o_fight2'},[['T','debate-.1','"DEBATE OVER"','Most-.1'],['R','stop-.1','STOP THE FIGHT ?']]);win('s6.3:Six/2','M');
 line(6,4,'r',{'-':'o_boxer','because':'r26b'},[['Y','subscribe-.1','SUBSCRIBE','because-.1'],['R','never-.1','NEVER ACCEPTED 6 - 0']]);
 round(7,7,'THE GOALS');line(7,0,'r');
-line(7,1,'r',{'-':'!r25e','And':'r13e','But':'r10c'},[['R','Penaldo-.1','"PENALDO"','But-.1'],['T','penalties-.1','WHO SAID THEY DO NOT COUNT ?','One-.1'],['R','Try-.1','TRY IT']]);
+line(7,1,'r',{'-':'!r11b','And':'r13e','But':'r10c'},[['R','Penaldo-.1','"PENALDO"','But-.1'],['T','penalties-.1','WHO SAID THEY DO NOT COUNT ?','One-.1'],['R','Try-.1','TRY IT']]);
 vs(7,1,{M:['Messi+.4',937],R:['nine',992],pm:'m26g',pr:'r23f',s:'GOALS UNTIL THE END OF 2026',to:'And-.1'});
 line(7,2,'r',{},[['Y','one-.1','1,000 ?','Eight-.1'],['R','Eight-.1','8 MORE']]);line(7,3,'r');win('s7.3:one','R');
 round(8,8,'THE WRONG FOOT');line(8,0,'r');line(8,1,'r',{'-':'r09g','But':'!r12c'},[['T','right-.1','RIGHT-FOOTED','But-.1']]);
@@ -48,7 +48,13 @@ line(12,1,'m',{'-':'marada','The':'m10a'},[['Y','two-.1','2 WORLD CUPS BEFORE ME
 line(12,2,'x',{'-':'r06c','Not':'r06d','great':'eusebio'},[['T','never-.1','PORTUGAL: NO BIG TROPHY','Not-.1'],['R','Not-.1','NOT ONE','Not/2-.1'],['T','great-.1','EUSÉBIO']]);
 line(12,3,'r',{},[['Y','Euros-.1','EUROPEAN CHAMPIONS 2016','and-.1'],['R','Twice-.1','2 x NATIONS LEAGUE']]);
 line(12,4,'r',{},[['T','twenty-.1','HURT AFTER 25 MINUTES','That-.1'],['Y','champions-.1','CHAMPIONS']]);line(12,5,'r');
-line(13,0,'x',{'-':'o_fight3','nobody':'r11e'},[['Y','nobody-.1','NOBODY IS ON THE FLOOR']]);win('s13.0:Six/2','R');
-line(13,1,'x',{'-':'m05b','made':'m08e','The':'r04a','piece':'r16e','Which':'m11c','Both':'o_ring3'},[['T','gift-.1','A GIFT','The-.1'],['R','built-.1','BUILT HIMSELF','Which-.1'],['Y','greatest-.1','THE GREATEST ?','The/2-.1'],['T','half-.1','ONLY HALF OF THE NUMBERS']]);
-line(14,0,'x',{'-':'m11b','Saudi':'r23b','Miami':'m25e'},[['Y','round-.1','ROUND 13 IS YOURS','And-.1'],['T','Saudi-.1','SAUDI ARABIA GOALS','and-.1'],['T','Miami-.3','MIAMI GOALS','Do-.1'],['R','Do-.1','DO THEY COUNT ?','Write-.1'],['R','one-.1','WRITE ONE NAME','And-.1'],['T','send-.1','SEND IT TO THE OTHER SIDE']]);
-line(14,1,'x',{'-':'r21b'});endcard(at('s14.1')-.12);
+line(13,0,'x',{'-':'o_ring3','look':'o_corner'},[['Y','corners-.1','THE TWO CORNERS']]);
+line(13,1,'x',{'-':'dep1','goalkeeper':'dibu1'});quote(13,1,'Rodrigo','And','RODRIGO DE PAUL, 2020',"YOU'D GO TO WAR FOR HIM IF HE ASKED YOU TO",SKY);quote(13,1,'Emiliano','','EMILIANO MARTÍNEZ, 2021','I WANT TO DIE FOR HIM',SKY);
+line(13,2,'x',{'-':'r26h','Neves':'nev1'},[['R','And-.1',"RONALDO'S CORNER ?",'At-.1']]);quote(13,2,'we','','JOÃO NEVES, JUNE 2026','HE IS JUST ANOTHER PLAYER HERE TO HELP',RD);
+line(13,3,'x',{'-':'jes1','bench':'r18c','Ronaldo':'r25c','broken':'r18d','Millions':'o_phone','teammates':'r10e'},[['T','Jorge-.1','COACH JORGE JESUS','left-.1'],['R','ninety-.1','90 MINUTES ON THE BENCH','Ronaldo-.1'],['Y','broken-.2','"HE BROKE HIS WORD"','Millions-.1'],['T','Millions-.1','18 MILLION LIKES','It-.1'],['R','not-.1','FROM TEAMMATES: 0']]);
+line(13,4,'x',{'-':'vit1','But':'r26e'},[['T','wanted-.1','"I HOPE HE COMES BACK"','But-.1'],['R','gone-.4','5 NOVEMBER 2026: THE END']]);
+line(13,5,'x',{'-':'m26a','Or':'m22d'},[['Y','better-.1','BECAUSE HE WAS BETTER ?','Or-.1'],['R','eleven-.1','OR BECAUSE OF THEM ?']]);
+line(14,0,'x',{'-':'o_fight3','nobody':'r11e'},[['Y','nobody-.1','NOBODY IS ON THE FLOOR']]);win('s14.0:Six/2','R');
+line(14,1,'x',{'-':'m05b','made':'m08e','The':'r04a','piece':'r16e','Which':'m11c'},[['T','gift-.1','A GIFT','The-.1'],['R','built-.1','BUILT HIMSELF','Which-.1'],['Y','greatest-.1','THE GREATEST ?']]);
+line(15,0,'x',{'-':'m11b','Saudi':'r23b','Miami':'m25e'},[['Y','round-.1','ROUND 13 IS YOURS','And-.1'],['T','Saudi-.1','SAUDI ARABIA GOALS','and-.1'],['T','Miami-.3','MIAMI GOALS','Do-.1'],['R','Do-.1','DO THEY COUNT ?','Write-.1'],['R','one-.1','WRITE ONE NAME','And-.1'],['T','send-.1','SEND IT TO THE OTHER SIDE']]);
+line(15,1,'x',{'-':'r21b'});endcard(at('s15.1')-.12);

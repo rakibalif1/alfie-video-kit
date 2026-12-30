@@ -25,3 +25,10 @@ So: title and first half sound like Messi has won, second half is Ronaldo's come
 - Argentina World Cups 1978 and 1986; Messi born 24 June 1987. Portugal: Euro 2016 first major trophy (UEFA, CBS), Nations League 2019 and 2025 (ESPN). Ronaldo went off after 25 minutes of the 2016 final.
 - Never say Portugal's team was bad: "had never won a big trophy" is the true, strong version.
 - Fans' own arguments used (30 Dec): "debate over", "Penaldo", "he did it everywhere" (league champion in England, Spain, Italy), "Messi at one club until 34" (left Barcelona Aug 2021, born 24 June 1987). Left open on purpose for the comments: goals in Saudi Arabia and Miami. Not used: claims that a World Cup was fixed (no proof).
+
+## The two corners (owner's idea, quotes checked 30 Dec 2026)
+- De Paul, FIFA interview 30 Sep 2020: "When he becomes your captain, you'd go to war for him if he asked you to." (inside.fifa.com, FIFA headline "I'd go to war for Messi if he asked me to")
+- Emiliano Martínez, Olé, July 2021: "I want to give him life, I want to die for him." (kickoff.com, africatodaynews)
+- João Neves after Portugal v DR Congo 1-1, June 2026: "We know what Cristiano has done for us ... He is just another player here to help. He is no different from the others." (Sports Mole / Marca, Legit, Lance, CRHoy). Some read it as a compliment.
+- 28 Sep 2026 bench for 90 minutes v Norway (beIN, Goal); walked out; statement 6 Oct: coach broke his word (Al Jazeera, SI, Gulf News); retired from Portugal 5 Nov (SI). No current teammate liked or commented on the statement: A Bola, repeated by 365scores and zamin.uz.
+- Fair side, said in the film: Vitinha "I just hope he comes back" (TNT Sports Brasil), Diogo Costa "it would be a joy" (Record). Record's deputy editor: no organised boycott. So we never say teammates sabotaged or betrayed him.

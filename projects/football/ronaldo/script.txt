@@ -53,7 +53,13 @@ s12|R|quiet|And Portugal? Before Ronaldo, the men's team had never won a big tro
 s12|R|tell|With Ronaldo, they won the Euros, and then the Nations League. Twice.
 s12|R|story|Messi fans will say: in the final of the Euros, Ronaldo was hurt after twenty-five minutes. That is true. He came back, stood next to his coach, and shouted at everybody until Portugal were champions.
 s12|R|dry|It is the only final in history with two managers, and one of them had a bandage on his knee.[J]
-s13|R|serious|Six, six. Twelve rounds, and nobody is on the floor.
-s13|R|quiet|One man was given a gift, and he made it look easy. The other man built himself, piece by piece, and never stopped. Which one is the greatest? The numbers will not tell you. Both sides have been using only their half of them.
-s14|R|warm|So round thirteen is yours. And we left one fight for you: the goals in Saudi Arabia, and the goals in Miami. Do they count? Write one name in the comments. Only one. And send this to the friend who will write the other one.
-s14|R|warm|Ronaldo's old club has had big problems of its own. Can Manchester United really go down? That film is right here, on your screen. Subscribe, and I will keep a seat for you at the ring.
+s13|R|serious|But no boxer fights alone. So look at the two corners.
+s13|R|story|In Messi's corner, Rodrigo De Paul said he would go to war for Messi, if Messi asked him to. And the goalkeeper, Emiliano Martínez, said: I want to die for him. || In Messi's corner, Rodrigo De Paul said he would go to war for Messi, if Messi asked him to. And the goalkeeper, Emiliano Martinez, said: I want to die for him.
+s13|R|quiet|And in Ronaldo's corner? At the World Cup, his own teammate João Neves said: we know what Cristiano has done for us. But he is just another player, here to help. || And in Ronaldo's corner? At the World Cup, his own teammate Joao Neves said: we know what Cristiano has done for us. But he is just another player, here to help.
+s13|R|tell|In September, the new coach, Jorge Jesus, left him on the bench for ninety minutes. Ronaldo walked out, and said the coach had broken his word. Millions of people liked his message. The newspaper A Bola looked for his teammates. It did not find one. || In September, the new coach, Jorge Jesus, left him on the bench for ninety minutes. Ronaldo walked out, and said the coach had broken his word. Millions of people liked his message. The newspaper Ah Bola looked for his teammates. It did not find one.
+s13|R|story|Later, some of them said they wanted him back. But in November, the captain of Portugal was gone.
+s13|R|serious|So here is the question nobody likes. Did Messi win because he was better? Or because eleven men were ready to go to war for him?
+s14|R|serious|Six, six. Twelve rounds, and nobody is on the floor.
+s14|R|quiet|One man was given a gift, and he made it look easy. The other man built himself, piece by piece, and never stopped. Which one is the greatest? The numbers will not tell you.
+s15|R|warm|So round thirteen is yours. And we left one fight for you: the goals in Saudi Arabia, and the goals in Miami. Do they count? Write one name in the comments. Only one. And send this to the friend who will write the other one.
+s15|R|warm|Ronaldo's old club has had big problems of its own. Can Manchester United really go down? That film is right here, on your screen. Subscribe, and I will keep a seat for you at the ring.

@@ -17,7 +17,7 @@ d=m.split('# DESCRIPTION')[1].split('# TAGS')[0].strip();t=m.split('# TAGS')[1].
 open(D+'full/final/youtube.md','w').write(m);open(D+'credits_all.txt','w').writelines(full);print(cr)
 P
 [ $? = 0 ] || exit 1; [ "$1" = text ] && exit
-O=/home/user/new/pack_ronaldo; mkdir -p $O; P=07_MESSI_RONALDO; es=$(python3 -c "import json;d=json.load(open('full/tl.json'));t=int([l for l in d['lines'] if l['scene']=='s14'][1]['start']+1.5);t=max(t,int(d['dur']-20)+1);print('%d:%02d'%divmod(t,60))")
+O=/home/user/new/pack_ronaldo; mkdir -p $O; P=07_MESSI_RONALDO; es=$(python3 -c "import json;d=json.load(open('full/tl.json'));t=int([l for l in d['lines'] if l['scene']=='s15'][1]['start']+1.5);t=max(t,int(d['dur']-20)+1);print('%d:%02d'%divmod(t,60))")
 V=$F/${N}_MASTER.mp4; ln -f $V $O/${P}_1_VIDEO.mp4 || cp $V $O/${P}_1_VIDEO.mp4; cp $F/$N.srt $O/${P}_2_SUBTITLES.srt; cp th/best.jpg $O/${P}_3_THUMBNAIL.jpg; cp $F/youtube.md $O/${P}_4_TEXT.md
 cat > $O/${P}_0_GUIDE.md <<G
 # Messi vs Ronaldo: It's 6-0. So Why Won't Ronaldo Fans Give Up?
