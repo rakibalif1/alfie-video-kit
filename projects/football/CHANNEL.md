@@ -142,3 +142,10 @@ Going broke film: 1,056 after 7 hours, 1,379 after 19 hours, still 1,379 after 2
 2. First line of every description and pinned comment: https://www.youtube.com/@Clubopedia?sub_confirmation=1
 3. Every film belongs to a playlist: "Every Club, Ranked" or "One Club, One Story".
 4. Target: 2 per 1,000 views. Compare films in Studio > Analytics > Audience.
+
+## GOING BROKE FILM, STUDIO NUMBERS (31 Dec 2026, 09:17, after 21 hours)
+14,200 impressions, click rate 2.7% (about 10% at first), 1,385 views, 646 engaged views, 2:37 watched on average of 8:13 (32%), 89% from the home page. Ranked by age at 28 Dec: 4.2%, 5:43 (51%).
+Shape: about 7,000 impressions in the first 8 hours, then YouTube doubled them to 14,000 within two hours in the evening; views hardly moved in that burst (rough: 1 to 2%), and the impressions stopped at once. So: it WAS shown widely, and the wide audience neither clicked nor stayed.
+Script: 40 seconds of rules (five alarm bells, tie rule) before the first club: against our own rule 3.1. Thumbnail: a question without a fact, small badges, a Forest player most people do not know.
+Next: new thumbnail (kit/thumbs_dark/m12_broke.mjs: Chelsea badge, -262M, in one year). Compare impressions and click rate 48 hours after the swap.
+TARGET for every film: click rate 4% or more, 45% or more watched.

@@ -4,7 +4,7 @@ The same person may come back (the captain should!), the same PHOTO never.
 - Liverpool film: Isak, Wirtz, Iraola
 - Lazio film: Lotito 2017, Rovella June 2025 A 22, Mandas 09052026 (3)
 - 22 original clubs: Bruno v Liverpool Aug 2022 (12), Saka arsenal 2025, Mac Allister 04012026 (3)
-- Going broke: Palmer 20042025 (1), Gibbs-White, Bruno v Brentford May 2022 (16); B: Morgan Rogers
+- Going broke: Palmer 20042025 (1), Gibbs-White, Bruno v Brentford May 2022 (16); B: Morgan Rogers; NEW 31 Dec: Rogers England v Ghana 054 again, orange, big Chelsea badge
 
 Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft ones were rejected):
 - Lazio: Frattesi June 2025 D 48 (neck crop), Rovella June 2025 A 22, Mandas 09052026 (3)
