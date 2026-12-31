@@ -1,5 +1,5 @@
 # Upload guide: Car Insurance 2027, every part of the UK ranked
-Public: any free day after 3 January 2027, 12:00 UK.
+Public: Tuesday 5 January 2027, 12:00 UK.
 
 1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, then the description (chapters are inside).
