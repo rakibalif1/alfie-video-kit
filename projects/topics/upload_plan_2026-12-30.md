@@ -9,3 +9,5 @@ Method: 4 YouTube searches per subject, this week and this month, films over 2.5
 | 4 Jan | Countries Britain refuses most | "UK Airport Refuses Entry to Pakistani Couple" 65,000 from 1,250 subs, but most visa films stay small (median about 400) |
 Google Trends 30 Dec: only names and New Year honours, nothing that fits the channel.
 Jobs, cars and countries were mixed with the OLD quiet sound: new mix needed before upload. New packs due the evening before each upload day: jobs 31 Dec, cars 2 Jan, countries 3 Jan.
+
+CHANGED 31 Dec, owner agreed: 31 Dec parking, 1 Jan houses (cold health alert until 4 Jan), 2 Jan cities, 3 Jan jobs, 4 Jan car buying, 5 Jan visa refusals, 6 Jan car insurance. All 12:00 UK.

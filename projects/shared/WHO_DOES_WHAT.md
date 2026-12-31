@@ -11,3 +11,5 @@
 | Then: universities, UK history, surnames under the shared rules | same chat | after the two car films |
 
 **UPLOAD ORDER APPROVED (owner, 30 Dec), always 12:00 UK:** 31 Dec parking, 1 Jan jobs2027, 2 Jan cities2027, 3 Jan buycar, 4 Jan parents2027, 5 Jan carinsurance3 (told to the owner 31 Dec). The dates in the table above are replaced by these. Jobs, buycar and parents2027 need the new sound (louder music, real laughs, joke pauses, no end boxes) and a NEW full pack the evening before their day.
+
+**NEW ORDER (owner agreed 31 Dec), 12:00 UK:** 31 Dec parking, 1 Jan houses, 2 Jan cities2027, 3 Jan jobs2027, 4 Jan buycar, 5 Jan parents2027, 6 Jan carinsurance3. This replaces the order above.

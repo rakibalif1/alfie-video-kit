@@ -10,9 +10,9 @@ rm -rf pack; python3 $K/tools/make_upload_pack.py --out pack --video $F/${N}_MAS
 cp credits_all.txt pack/CREDITS_all.txt; cp credits_all.txt $K/projects/houses/CREDITS.txt
 cat > pack/00_START_HERE.md <<'G'
 # Upload guide: Every Type of British House, Ranked by Cold (2027)
-The film mentions the cold health alert that ends on 4 January. Upload it on 3 January if you want it to be current.
+Upload on 1 January at 12:00 UK. The film mentions the cold health alert that ends on 4 January. Move the jobs film to 3 January, cars to 4, visa to 5, insurance to 6.
 
-1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`. Schedule it for 12:00 UK.
+1. YouTube Studio > Create > Upload videos > choose `01_VIDEO_..._MASTER.mp4`. Schedule it for 1 January, 12:00 UK.
 2. Open `04_TITLE_DESCRIPTION_TAGS_PINNED_COMMENT.md`. Copy the title, the description and, under "Show more", the tags. "No, it's not made for kids". Language: English. Category: Education.
 3. Thumbnail: upload `03_THUMBNAIL_A`. Subtitles: Add > Upload file > With timing > `02_SUBTITLES_english.srt`.
 4. End screen (Studio, "Video elements"): add your video card and the subscribe card yourself, in the last 10 seconds.

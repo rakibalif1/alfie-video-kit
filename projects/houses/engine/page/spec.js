@@ -79,3 +79,4 @@ S(54,3.21,'newb53');
 S(75,1.61,'cold47');
 S(75,5.37,'newb54');
 }
+window.SWAP={bits50:'vic15',door9:'vic7',warm31:'vic14',cold47:'vic13',b2b57:'vic8',warm40:'warm48',newb53:'newb59'};
