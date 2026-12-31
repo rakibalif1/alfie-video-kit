@@ -74,6 +74,12 @@ Not connected with the first channel: no Sam, Alfie, Max, Pay League, GOV.UK bad
   8. Forbidden: plain backgrounds without a photo, old photos for a film about today, chopped heads.
   9. Check at full size and at 320 px, next to the current winners, before sending. Give the owner the photo credits for the description.
 
+- 10. WHAT WINS (research Dec 31 2026: about 70 films over 50,000 views on champions and fallen clubs, 27 over 300,000 on Messi v Ronaldo; owner called our faded one-head pictures "shit"):
+  - STRONG CLEAN COLOUR, no pale photo soup: one or two flat bright colours over a blurred real photo. Letters stay on their own block of colour.
+  - ONE IDEA you get in a second: a score or number that cannot be true ("4x CHAMPIONS / 0 PTS"), THEN > NOW with a big red arrow, a row of badges with trophies and one hidden "?", two faces cut in half.
+  - The picture must tell the story without the title (Messi with his team, Ronaldo sitting alone). Look in the film's own photos for such pairs first.
+  - Always make 4 or 5 really different ones, look at them side by side at 640, 320 and 168 px, best three go into YouTube's test. Makers: kit/thumbs_dark/m10_champions.mjs, m11_messi_ronaldo.mjs.
+
 ## OWNER RULES (Dec 29 2026, late): END SCREEN IN EVERY FILM, NO SMALL COPY (REPLACED Dec 30 2026: no boxes in the film at all, see projects/shared/RULES.md section 6)
 - The small copy of the video is not needed any more. Send the full video only.
 - END SCREEN: only YouTube Studio can make the clickable boxes, a video file cannot. So the work is split:

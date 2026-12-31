@@ -8,3 +8,5 @@ Older films: run projects/football/tools/channel_thumbs.sh OUT.jpg desithinkersu
 - Visa refusals ranked (1 Jan 2027): A red bar "REFUSED MOST 2027?" over four real passport covers with 38% 45% 57% ?; B yellow bar "UK VISA: NO! 2027", split-flap board NIGERIA 38%, PAKISTAN 45%, ???????? 67%
 - Parking 2027 (30 Dec, for 31 December): A red car on the pavement, "NEW FINE £130?" white + yellow, red ring, red tag 2027; B windscreen with yellow tickets, "£24,500 TO PARK?!"; C yellow penalty notice, "PAY £0?"
 - Car insurance in 17 parts (31 Dec): A coloured map of the UK, road-sign rings £1,059 (red) and £517 (green), "CAR INSURANCE 2027?"; B crashed red car, huge white +12% with red edge, yellow bar "INSURANCE 2027"
+
+- Parking 2027, test set (31 Dec): A is live; D yellow tow truck, blue bar "WHERE'S MY CAR?", red £440!; E yellow tickets on a blue windscreen, red labels "DON'T PAY IT YET!"; F dusk street, orange "£1,000? AT YOUR OWN HOUSE", ring on a car. Maker: projects/parking2027/thumbs_more.mjs

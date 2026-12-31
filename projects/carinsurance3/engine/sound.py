@@ -45,12 +45,12 @@ for bi,(a,root,mi,ly) in enumerate(BL[:-1]):
     b=BL[bi+1][0];k=int(np.ceil(a/(B/4)));j=0
     while k*B/4<b-.05:
         t=k*B/4;bar=(j//16)%4;q=j%16;ch=(MIN if mi else MAJ)[bar];r=root+ch[0]
-        if 'b' in ly and q in(0,3,7,8,11,14): put(m,bass(r-12 if r>50 else r-0),t,.5 if q else .62)
+        if 'b' in ly and q in(0,3,7,8,11,14): put(m,bass(r-12 if r>50 else r-0),t,.3 if q else .38)
         if 'c' in ly and q in(4,12): put(m,clap(q),t,.42)
-        if 'c' in ly and q in(0,6,8,11): put(m,kick(),t,.75)
+        if 'c' in ly and q in(0,6,8,11): put(m,kick(),t,.45)
         if 'h' in ly and q%2==0: put(m,hat(q),t,.28 if q%4 else .16,.3)
-        if 'p' in ly and RIF[(q+bi*3)%16] is not None: put(m,pluck(root+24+ch[RIF[(q+bi*3)%16]]+(12 if (j//32)%2 and q in(6,14) else 0)),t,.44,.35*(-1)**q)
-        if 's' in ly and q in(4,10,13): put(m,stab(tuple(root+12+c for c in ch)),t,.24,-.2)
+        if 'p' in ly and RIF[(q+bi*3)%16] is not None: put(m,pluck(root+24+ch[RIF[(q+bi*3)%16]]+(12 if (j//32)%2 and q in(6,14) else 0)),t,.95,.35*(-1)**q)
+        if 's' in ly and q in(4,10,13): put(m,stab(tuple(root+12+c for c in ch)),t,.5,-.2)
         k+=1;j+=1
 m=sosfilt(butter(2,55,'high',fs=SR,output='sos'),m,axis=0)
 # effects from the page

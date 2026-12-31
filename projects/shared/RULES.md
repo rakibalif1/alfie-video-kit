@@ -39,7 +39,7 @@ Go through it in this order. A film that misses a point is not ready.
 4. One big main object + 1 to 6 huge words. Football: club badge big, sharp real face. UK channel: THE THING itself (house, food, map, famous painting, real person of the story). Never a stranger from a stock photo.
 5. If a living person is shown: somebody in the news right now, still active, and really part of the film.
 6. Always a real photo behind, never a plain colour. Source face at least 500 pixels wide, thumbnail 2560 x 1440. Check full size, 320 px and 168 px, next to the winners. Bottom right corner stays empty.
-7. A film that is still growing keeps its title and thumbnail. When it slows down: YouTube's A/B test, thumbnail only. A NEW film may start its test right after it is public (computer only, advanced features needed, up to 3 pictures, up to two weeks, winner = watch time, any change stops it). The two pictures must be really different.
+7. A film that is still growing keeps its title and thumbnail. When it slows down: YouTube's A/B test, thumbnail only. A NEW film may start its test right after it is public (computer only, advanced features needed, up to 3 pictures, up to two weeks, winner = watch time, any change stops it). The two pictures must be really different. Give the owner three new, really different pictures for the test with every pack.
 8. Makers to copy: projects/football/kit/thumbs_dark (m5 to m8, cut.py, gb.py), football/champ/thumb.mjs, football/champions/thumb.mjs, surnames/thumbs.mjs.
 
 ## 3. Script
@@ -73,10 +73,10 @@ Send ONE final full pack: guide, full video (no small copy), subtitles, thumbnai
 Every film ends with: subscribe, share with a friend, tell us in the comments what you want to see.
 
 ## 7. Working with the owner
-Do everything that needs no login without asking; the owner only uploads, sets the end screen and posts replies. Give short numbered steps. Write every comment reply ready to copy (`projects/football/tools/comments.py clubopedia|desithinkersuk`) and remind until it is posted. Never ask for passwords. Be honest about what is weak or unproven. The owner reads the chat aloud: easy, short sentences.
+Do everything that needs no login without asking; the owner only uploads, sets the end screen and posts replies. Give short numbered steps. Write every comment reply ready to copy (`projects/football/tools/comments.py clubopedia|desithinkersuk`) and remind until it is posted. **REPLIES, both channels (owner, Dec 31 2026), same style as Clubopedia:** humble and warm, never arguing. Thank them (say what was good) > our point in one calm line, or say plainly that we missed it > make them feel welcome > one easy question. Three to six short sentences in easy English; shorter under a comment that is only emojis. Never the same words twice, never say we checked something we did not, never announce a next film. If somebody writes in Bangla, Hindi or Urdu, start with a friendly word in that language. Never ask for passwords. Be honest about what is weak or unproven. The owner reads the chat aloud: easy, short sentences.
 
 ## 8. What the numbers said (Clubopedia, Dec 2026)
 - 93.6% of views came from the home page, 0.7% from search: title + thumbnail + a subject for everybody decide.
 - The biggest loss is in the first 70 seconds (100% to 55%): rules and slow openings. In the middle people stay. They skip forward to number one and leave at the first "goodbye".
 - Watched on TV 62%, mostly by men over 55. That is FOOTBALL's audience: the UK channel must check its own in Studio > Analytics > Audience.
-- UK channel, Dec 2026 (projects/topics/uk_channel_analytics_2026-12-30.md): 18 long films = 252 views, at most 53 seconds watched per view, home page at most 9.5%, phone 66%. So: broad subjects, strong first 30 seconds, thumbnail and labels readable on a PHONE.
+- UK channel, Dec 2026 (projects/topics/uk_channel_analytics_2026-12-30.md): 1,288 impressions in 28 days for ALL long films together, click rate 7.3% (fine), average view only 1:02, home page at most 9.5%, phone 66%. The films are hardly shown and people leave early; thumbnails are not the main problem. So: broad subjects, strong first 30 seconds, thumbnail and labels readable on a PHONE.

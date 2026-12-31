@@ -1,5 +1,5 @@
 # The 24 champions of England: facts (checked 30 December 2026)
-Order = place in the English pyramid at the end of 2026 (tables: ESPN standings API, all four divisions). Places of the Premier League clubs: final after the matches of 30 December.
+Order = place in the English pyramid at the end of 2026 (tables: ESPN standings API, all four divisions). Places of the Premier League clubs: final after the matches of 30 December (ESPN table; Villa 2-5 Liverpool and Ipswich 0-4 Chelsea also in the Bleacher Report live blog, Fulham 1-2 Arsenal in Opta Analyst).
 Titles: Wikipedia "List of English football champions" (24 clubs). Stories: Wikipedia season pages and club pages, read in full text on 30 December; second sources in brackets.
 - The Lady: trophy of 1891, first won by Everton, last lifted by Leeds in 1992, named after the little statue on top, National Football Museum (Google Arts and Culture, page of the museum). The EFL Championship winner still gets this design according to Wikipedia: only one source, so the film does NOT say it.
 - Man City: champions 1937, relegated 1938, only reigning champions ever relegated, top scorers of the division that season.
