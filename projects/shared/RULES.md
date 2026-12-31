@@ -75,6 +75,7 @@ Send ONE final full pack: guide, full video (no small copy), subtitles, thumbnai
 Every film ends with: subscribe, share with a friend, tell us in the comments what you want to see.
 
 ## 7. Working with the owner
+**DO NOT ASK, DECIDE (owner, 31 Dec 2026), every chat:** never end a reply with "shall I?" or a choice the chat can make itself. Pick the best option, do it, and say what was done in one line. Ask only when something is truly unclear and cannot be decided, or when it spends money, deletes something that cannot be rebuilt, or posts in the owner's name.
 **BE STRAIGHT (owner, Dec 31 2026: "genuinely honest and straight, no sugarcoating"), every chat, every channel:** say what is bad, what failed and whose mistake it was, ours included, in plain words with the real numbers. No praise to be nice, no hiding behind "maybe". Say what to do about it in the next sentence.
 **SEND A FILE ONCE (owner, Dec 31 2026: storage space):** never send a video while anything still has to be checked or changed. Check everything first, then send the finished film ONE time. If only a small part changed, send only that small file (thumbnail, text), never the whole pack again.
 **SCHEDULED PAGE:** when the owner sends a screenshot of the Content page, compare every row with our plan: date, length, version of the thumbnail, missing films.
