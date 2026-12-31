@@ -16,8 +16,23 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 
 - Dec 29 evening, m5.mjs (big badges): Arsenal = Odegaard od1; mistakes = Pogba pg5; names = Rogers r34; money = giA, rg4, br27. These replace the m4 versions.
 
-## SCHEDULED, NEW PLAN proposed 31 Dec 2026 (owner asked for room between films; replaces the table below as soon as the owner has moved them)
-31 Dec: nothing | 1 Jan 17:00 Messi v Ronaldo | 3 Jan 10:00 Man City | 5 Jan 12:00 worst waste of money (20 clubs) | 7 Jan 12:00 Arsenal (check table on 6 Jan night) | 9 Jan 10:00 24 champions | 12 Jan 12:00 Chelsea | 14 Jan 12:00 Championship by age | 17 Jan English Ballon d'Or | 20 Jan 12:00 how big is your club (free for City news) | 23 Jan brothers | 26 Jan 12:00 club names | 4 Feb cricket v rugby (day before the Six Nations)
+## SCHEDULED, PLAN OF 31 DEC 2026, 09:10 (owner's pattern: one club, one player, all clubs)
+| day | film | kind | state |
+|---|---|---|---|
+| 1 Jan 17:00 | Messi v Ronaldo | player | scheduled, old thumbnail still on |
+| 3 Jan 10:00 | Man City | club | pack sent, owner uploads tonight |
+| 5 Jan 12:00 | worst waste of money | all | scheduled |
+| 7 Jan 12:00 | Arsenal | club | pack sent; check table and rumours on 6 Jan night |
+| 10 Jan 10:00 | English Ballon d'Or winners | player | TO MAKE |
+| 12 Jan 12:00 | 24 champions | all | is on 9 Jan, move; old thumbnail |
+| 14 Jan 12:00 | Chelsea | club | TO FINISH |
+| 17 Jan 10:00 | football brothers (Bellingham) | player | TO MAKE |
+| 20 Jan 12:00 | Championship by age | all | pack sent |
+| 23 Jan | one club, chosen from the numbers of City and Arsenal | club | open |
+| 26 Jan | one player, chosen from the trend | player | open |
+| 28 Jan 12:00 | how big is your club | all | is on 20 Jan, move; old thumbnail |
+| 4 Feb 12:00 | cricket v rugby | all | TO MAKE |
+| 12 Feb 12:00 | club names | all | is on 26 Jan, move; old thumbnail |
 
 ## OLD SCHEDULE (all six re-cut packs were sent on Dec 29, evening; not public yet)
 | day | film | thumbnail |

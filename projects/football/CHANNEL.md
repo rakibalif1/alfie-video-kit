@@ -130,7 +130,7 @@ RULES from this, for every ranking film:
 
 
 ## ROOM BETWEEN FILMS (owner, Dec 31 2026)
-1. One film every two to three days, never two on one day. After a film about ALL clubs comes a film about one club, a player or a story, then all clubs again.
+1. One film every two to three days, never two on one day. Pattern (owner, 31 Dec): ONE CLUB, then ONE PLAYER, then ALL CLUBS, and again.
 2. New idea = one line in NEXT.md. It gets a date only when the last three films have their 48-hour numbers. News is the only exception.
 3. After 48 hours write down: impressions, click rate, average view time, new subscribers. Decide from these, not from taste. A title or thumbnail is changed after 48 hours at the earliest, one thing at a time.
 Evidence, 31 Dec: Field of Football made "Every Premier League Club Ranked By..." 15 times in 12 days: median 975 views, best 5,600 (one older hit 33,000). OffsideBlueprint mixes subjects, 15 films in 31 days: median 42,000. YouTube itself does not say that a channel's own films fight each other; it says early click rate comes from loyal viewers and impressions may stop when the film is shown wider (support.google.com/youtube/answer/16767369).
