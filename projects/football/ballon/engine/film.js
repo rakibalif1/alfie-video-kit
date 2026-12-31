@@ -29,7 +29,7 @@ line(7,1,'she',{'-':'she13','most':'she08','Third':'she04','Matthias':'sam06','o
 club2(8,7,'JUDE BELLINGHAM',917,0,'twenty/2');line(8,0,'bel',{'-':'bel19'});
 line(8,1,'bel',{'-':'bel20','European':'bel27','nine':'bel23','Rodri':'rod05','Rodri+.65':'vin03'},[['Y','European-.1','CHAMPION x 2','He-.1'],['V','nine-.1','RODRI',1170,'BELLINGHAM',917]]);
 line(8,2,'bel',{'-':'bel08'},[['T','eleventh-.1','2026: ONLY 11TH','But-.1'],['Y','plays-.1','STILL PLAYING']]);
-club2(9,6,'BOBBY MOORE',70,0,'seventy');line(9,0,'moo',{'-':'moo09','Nobody-.4':'moo13','without':'tro15'});
+club2(9,6,'BOBBY MOORE',70,0,'seventy');line(9,0,'moo',{'-':'moo09','Nobody-.4':'moo13','without':'mul05'});
 line(9,1,'moo',{'-':'mul07','Seventy/2':'moo06','defender':'moo04'},[['V','Seventy-.1','MÜLLER',77,'MOORE',70]]);
 line(9,2,'moo',{'-':'moo12','dressing':'cha13'},[['T','captain-.1','CAPTAIN OF THE WORLD','In-.1'],['T','fourth-.1','1966: ONLY FOURTH','The-.1'],['R','same-.1','SAME DRESSING ROOM']]);
 line(9,3,'x',{'-':'tro24','asked+.3':'cha20','subscribe':'tro12','One':'bk_fireworks','learned':'tro03','that/2+.9':'lam24'},[['R','subscribe-.1','SUBSCRIBE','One-.1'],['Y','One-.1','ONE POINT IS ENOUGH']]);
