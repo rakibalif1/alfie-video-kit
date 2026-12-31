@@ -7,6 +7,7 @@
 | Highest paying UK jobs without a degree 2027 (projects/jobs2027, for 3 Jan 12:00) | "World War video hooks" | DONE, pack sent 30 Dec |
 | Every way to buy a car, ranked (projects/buycar, SENT 30 Dec, replaces carfinance + carloan) | "UK driving and car finance / housing" | DONE, pack sent 30 Dec |
 | Car insurance in all 17 parts of the UK, ranked (projects/carinsurance3, replaces carinsurance2) | same chat | IN PRODUCTION: re-recorded for the new joke, music and ending rules |
+| Every type of British house, ranked by cold (projects/houses, work folder /home/user/houses; no upload day yet, after 4 Jan) | "Account skills and memory check" (owner 31 Dec: start now) | IN PRODUCTION since 31 Dec 00:45 UTC |
 | Then: universities, UK history, surnames under the shared rules | same chat | after the two car films |
 
 **UPLOAD ORDER APPROVED (owner, 30 Dec), always 12:00 UK:** 31 Dec parking, 1 Jan jobs2027, 2 Jan cities2027, 3 Jan buycar, 4 Jan parents2027. The dates in the table above are replaced by these. Jobs, buycar and parents2027 need the new sound (louder music, real laughs, joke pauses, no end boxes) and a NEW full pack the evening before their day.
