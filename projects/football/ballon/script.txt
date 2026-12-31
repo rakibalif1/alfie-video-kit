@@ -1,0 +1,53 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke, a laugh follows. B = storyteller (bf_isabella). DRAFT 1, 31 Dec 2026
+s0|B|story|Harry Kane won the Ballon d'Or by twenty-eight points. Another Englishman won it by one. One single point.
+s0|B|curious|Five Englishmen have won the golden ball. Ten more stood on the podium and went home without it. Here are all fifteen, from the biggest defeat to the biggest win. And number one is not Harry Kane.
+s1|B|clear|Number fifteen. Billy Wright, nineteen fifty-seven.
+s1|B|tell|He was second. That sounds close. The winner, Alfredo Di Stéfano, had seventy-two points. Billy had nineteen.
+s1|B|dry|That is not second place. That is a different postcode.[J]
+s1|B|warm|But Wright became the first footballer on earth with one hundred caps. And he married a pop star, forty years before Beckham did.
+s2|B|clear|Fourteen. Johnny Haynes of Fulham, third in nineteen sixty-one.
+s2|B|tell|That year the rule fell that no player could earn more than twenty pounds a week. Haynes went straight to one hundred. The first in England.
+s2|B|dry|Today, a hundred pounds buys a footballer about half a shoelace.[J]
+s3|B|clear|Thirteen and twelve belong together. Steven Gerrard and Frank Lampard, two thousand and five.
+s3|B|story|Gerrard had just lifted the European Cup after the miracle of Istanbul. Lampard had just won the league with Chelsea. The final count. Lampard, one hundred and forty-eight. Gerrard, one hundred and forty-two.
+s3|B|curious|Second and third in the whole world. So who beat them? Ronaldinho, with two hundred and twenty-five.
+s3|B|dry|England had the second and the third best player on earth, and still could not decide who should pass to whom.[J]
+s4|B|clear|Eleven. Jimmy Greaves, nineteen sixty-three.
+s4|B|tell|Tottenham win a European trophy, the first English club ever to do it, and Greaves scores twice in the final. He finishes third.
+s4|B|curious|The winner was Lev Yashin. A goalkeeper. In seventy years, the only goalkeeper who ever won.
+s5|B|clear|Ten. David Beckham, nineteen ninety-nine.
+s5|B|tell|Manchester United win everything. League, cup and Champions League. Two corners in the last minutes in Barcelona, both from the same right foot.
+s5|B|story|He gets one hundred and fifty-four points. Rivaldo gets two hundred and nineteen.
+s6|B|clear|Nine. Gary Lineker, nineteen eighty-six.
+s6|B|tell|Six goals at the World Cup, top scorer of the tournament, with one arm in plaster. He loses to Igor Belanov of Dynamo Kiev.
+s6|B|dry|If you are asking who, you now know exactly how Lineker felt.[J]
+s7|B|clear|Eight. Alan Shearer, nineteen ninety-six.
+s7|B|tell|Top scorer at the Euros. The most expensive player in the world. Third. In front of him, the closest finish of the nineties. Sammer beat the Brazilian Ronaldo by one point.
+s8|B|clear|Seven. Jude Bellingham, twenty twenty-four.
+s8|B|story|Spanish champion. European champion. Twenty-one years old. He had nine hundred and seventeen points, and he was third behind Rodri and Vinícius.
+s8|B|hopeful|He is the only one of the ten who can still change this list.
+s9|B|clear|Six. The closest of all the men who never won. Bobby Moore, nineteen seventy.
+s9|B|story|Seventy-seven points for Gerd Müller. Seventy for Moore. A defender, seven points away.
+s9|B|warm|By the way, nobody on this list ever asked for your vote. I do. If you are enjoying this, subscribe to Clubopedia. One point is enough. We have just learned that.[J]
+s10|B|curious|Now only winners are left. Five of them. And we start with the one point.
+s10|B|clear|Five. Bobby Charlton, nineteen sixty-six.
+s10|B|story|World champion. He scored both goals in the semi-final against Portugal. And the man who cried that night was Eusébio.
+s10|B|shock|Five months later they count the votes. Charlton, eighty-one. Eusébio, eighty.
+s10|B|tell|Charlton was second in the next year. And second again in the year after, this time behind his own team-mate, George Best.
+s11|B|clear|Four. Harry Kane, twenty twenty-six.
+s11|B|story|As a boy he was sent away on loan four times. Orient, Millwall, Norwich, Leicester. In twenty twenty-six he scored seventy-three goals in sixty-five matches.
+s11|B|tell|He got one thousand and fifty-five points. Kylian Mbappé, one thousand and twenty-seven. England had waited twenty-five years.
+s11|B|curious|So why only number four? Because we measure the gap. And three Englishmen won it more clearly.
+s12|B|clear|Three. Stanley Matthews, nineteen fifty-six. The very first winner.
+s12|B|story|Forty-seven points against forty-four. He was forty-one years old. Nobody that old has ever won it since.
+s12|B|dry|And then he played on until he was fifty. At fifty, I groan when I pick up a sock.[J]
+s13|B|clear|Two. Michael Owen, two thousand and one.
+s13|B|story|The cup final. Arsenal are winning, and seven minutes are left. Owen scores. Owen scores again. Then he flies to Munich, and scores three against Germany.
+s13|B|tell|Five trophies in one year. Thirty-six points ahead of Raúl. After him, England waited a quarter of a century.
+s14|B|clear|And number one.
+s14|B|story|A small forward from Doncaster leaves Liverpool as champion of Europe, for a cold harbour city in Germany. In nineteen seventy-seven he loses the golden ball by three points.
+s14|B|tell|The fans in Hamburg call him Mighty Mouse. In nineteen seventy-eight he wins it. In nineteen seventy-nine Hamburg are champions, and he wins it again.
+s14|B|shock|One hundred and eighteen points. The second had fifty-two. More than double.
+s14|B|warm|No other Englishman has won it twice. Kevin Keegan died in July twenty twenty-six. Three months later, Harry Kane held the same golden ball in London.
+s15|B|curious|So who is next? Bellingham? Or a boy who is still out on loan somewhere tonight? Write your name in the comments, and tell me what you want to see on this channel.
+s15|B|warm|Send this to the friend who still says that somebody was robbed. And subscribe to Clubopedia.
