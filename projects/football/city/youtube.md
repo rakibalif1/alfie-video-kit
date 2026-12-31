@@ -8,6 +8,8 @@ Other titles for a later test:
 # DESCRIPTION
 Manchester City ended 2026 second in the Premier League, with 35 points. Take away sixty points and they are last. We read the 958-page judgment, and explain it with a lemonade stand: what the judges say City did, what City answer, what could happen around 20 January, how Enzo Maresca's team plays, and the Haaland to Barcelona rumour.
 
+When does the answer come? The appeal hearing ended around 21 December and the rules give 30 days, so about 20 January. Some reporters expect it in early February.
+
 CHAPTERS
 {{CHAPTERS}}
 
