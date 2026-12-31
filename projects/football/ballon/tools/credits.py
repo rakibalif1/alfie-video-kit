@@ -6,8 +6,7 @@ P=[f[:-4] for f in os.listdir(H+'full/page/pics') if f[0]!='_']
 X=dict(l.split(':')[0].strip().split('=') for l in open(R+'tools/crops.txt') if '=' in l)
 for k in X:
     if X[k] in W:W[k]=W[X[k]]
-NL=['Voetbalwedstrijd Engeland-Nederland te Huddersfield, newsreel 1946','Public domain','Polygoon Hollands Nieuws / Beeld en Geluid','https://www.openbeelden.nl/media/1195714']
-O=dict(o_car1=NL,o_car2=NL,bk_victoria=['HM Queen Victoria, photograph 1861','CC BY 4.0','C. Clifford, Wellcome Collection','https://www.europeana.eu/item/9200579/asmrr3gk'],bk_victoria2=['Portrait of Queen Victoria, 1897','CC BY 4.0','Forestier, Wellcome Collection','https://wellcomecollection.org/works/znexzkyd'],bk_stairs2=['Grand Staircase, Library of Congress','Public domain','Library of Congress','https://www.loc.gov/photos/?q=grand+staircase'],bk_fall=['Restaurant Domtrappkällaren, Uppsala','CC0','Paul Sandberg, Upplandsmuseet','https://www.europeana.eu/item/91617/upmu_photo_PS04753'])
+O={}
 for k in P:
     if k in O:C[k]=O[k]
     elif k in B:C[k]=[os.path.basename(B[k][0]),'CC0',B[k][1],B[k][0]]

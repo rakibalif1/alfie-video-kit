@@ -40,3 +40,7 @@ pal09
 blk03 
 mat05
 don03
+bes02 tro07 tro02 tro31 tro32 tro38 tro01
+moo11 moo02
+rgo04 siv06 dis08 bel24 bel01 moo03 eus11 cha02 gre21 gre22 owe24 hsv04
+siv02 hbg05 hbg06

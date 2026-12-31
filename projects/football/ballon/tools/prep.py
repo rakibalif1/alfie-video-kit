@@ -11,6 +11,8 @@ for l in open(os.path.dirname(os.path.abspath(__file__))+'/crops.txt'):
     if m and m[2] in src:src[m[1]]=(src[m[2]][0],[float(x) for x in m[3].split(',')])
 PD={a:[float(v) for v in b.split(',')] for a,b in (l.split() for l in open(os.path.dirname(os.path.abspath(__file__))+'/pads.txt') if l.strip())}
 def pad(I,a,b):  # big face in a tall photo: the whole head on a soft wide background
+    if b>1:  # room under the chin for a card: the rest is a soft copy
+        J=I.crop((0,int(a*I.height),I.width,I.height));s=1080/((b-a)*I.height);J=J.resize((round(J.width*s),round(J.height*s)),Image.LANCZOS);B=ImageEnhance.Brightness(I.resize((1920,round(I.height*1920/I.width))).crop((0,0,1920,1080)).filter(ImageFilter.GaussianBlur(38))).enhance(.5);M=Image.new('L',J.size,0);M.paste(255,(40,0,J.width-40,J.height-60));B.paste(J,((1920-J.width)//2,0),M.filter(ImageFilter.GaussianBlur(22)));return B
     I=I.crop((0,int(a*I.height),I.width,int(b*I.height)));I=I.resize((round(1080*I.width/I.height),1080),Image.LANCZOS);r=1920/I.width;B=I.resize((1920,round(1080*r))).crop((0,round(540*r-540),1920,round(540*r-540)+1080)).filter(ImageFilter.GaussianBlur(38));B=ImageEnhance.Brightness(B).enhance(.55);M=Image.new('L',I.size,0);M.paste(255,(45,0,I.width-45,1080));B.paste(I,((1920-I.width)//2,0),M.filter(ImageFilter.GaussianBlur(20)));return B
 bad=set(open(os.path.dirname(os.path.abspath(__file__))+'/bad.txt').read().split());VW=dict(l.split() for l in open(os.path.dirname(os.path.abspath(__file__))+'/views.txt') if l.strip())
 P={};V={};PO={};NM=json.load(open(B+'names.json'))

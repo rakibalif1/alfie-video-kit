@@ -1,7 +1,7 @@
 // The golden night: midnight blue, gold plates, a golden ball with the points, and VOTES = two bars racing. Copy of champions/engine/lady.js
 // line(scene, line, club, {word:'picture'}, labels, {rum:'OUTLET'}): pictures named at a word come at that word, the gaps are filled from POOL[club], about one new picture every STEP seconds.
 const STEP=1.4,FIL={},SHORT=[],SEEN=new Set();
-const next=c=>{const q=POOL[c]||[];while(q.length){const k=q.shift();if(!SEEN.has(k)&&k in P){SEEN.add(k);return k}}if(c!='x'){SHORT.push(c);return null}const b=Object.keys(POOL).filter(z=>z!='x').sort((a,b)=>left(b)-left(a))[0];return left(b)?next(b):(SHORT.push(c),null)},left=c=>POOL[c].filter(k=>!SEEN.has(k)&&k in P).length;
+const next=c=>{const q=POOL[c]||[];while(q.length){const k=q.shift();if(!SEEN.has(k)&&k in P){SEEN.add(k);return k}}if(c!='x'){for(const z of({kee:['hbg','hsv'],owe:['mil','mul','rau']})[c]||[])if(left(z))return next(z);SHORT.push(c);return null}if(left('tro'))return next('tro');const b=Object.keys(POOL).filter(z=>z!='x').sort((a,b)=>left(b)-left(a))[0];return left(b)?next(b):(SHORT.push(c),null)},left=c=>POOL[c].filter(k=>!SEEN.has(k)&&k in P).length;
 const view=k=>k in V?V[k][0]:[.5,.4,1];
 /* one picture: slow move, and a jump closer half way through when it stays longer */
 const MOV=[[1,1.12,0,0],[1.14,1.02,0,0],[1.1,1.1,-.035,.035],[1.1,1.1,.035,-.035],[1.02,1.16,0,-.02]];
@@ -45,7 +45,7 @@ function panel(t,c){const k=out((t-c.te)/.35);if(k<=0||t>c.t1)return;X.save();X.
 /* birthday card at the start of a club: rank on a balloon, name, birth year */
 function card2(t,c){const a=c.t0+.05,b=c.te;if(t<a||t>b)return;const k=out(cl((t-a)/.34)),o=cl((b-t)/.2);X.save();X.globalAlpha=Math.min(cl((t-a)/.12),o);X.translate(0,(1-k)*460);X.fillStyle=WINE;X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;rr(50,628,1820,396,22);X.fill();X.shadowColor='transparent';X.strokeStyle=GOLD;X.lineWidth=5;rr(66,644,1788,364,14);X.stroke();plate(400,684,1080,284);[[428,712],[1452,712],[428,940],[1452,940]].forEach(q=>screw(...q));
  X.fillStyle=GOLD;F('Al',String(c.n).length>2?96:c.n>9?190:230);X.textAlign='center';X.fillText(c.n,235,String(c.n).length>2?860:c.n>9?892:908);const N=c.name.split(' '),two=TW(c.name,'LO',150)>980&&N.length>1;let z=two?128:170;const R=two?[N.slice(0,-1).join(' '),N[N.length-1]]:[c.name];while(Math.max(...R.map(q=>TW(q,'LO',z)))>980)z-=3;F('LO',z);R.forEach((q,i)=>{const y=two?808+i*122:826+z*.36;X.fillStyle='rgba(255,255,255,.95)';X.fillText(q,940,y+3);X.fillStyle=INK2;X.fillText(q,940,y)});X.restore();
- if(t>c.tb){const q=back(cl((t-c.tb)/.3),1.8);X.save();X.globalAlpha=o;badge(1660,800,1.12*q,c.yr);X.restore()}}
+ if(c.yr&&t>c.tb){const q=back(cl((t-c.tb)/.3),1.8);X.save();X.globalAlpha=o;badge(1660,800,1.12*q,c.yr);X.restore()}}
 function club2(i,n,name,yr,age,word,ln=0){const s='s'+i,q=s+'.'+ln,c={n,name,yr,age,t0:at(q)-.22,tb:yr?at(q+(word?':'+word:''))-.05:0};c.te=Math.max(endOf(q)+.12,c.t0+2.6);const L=LN.filter(q=>q.scene==s);c.t1=L[L.length-1].end+.5;CLUBS.push(c);CUES.push(['party',c.t0,0]);if(yr)CUES.push(['pop',c.tb,0])}
 function confetti(t,a,b){if(t<a||t>b)return;const u=t-a;for(let i=0;i<150;i++){const x=(rnd(i)*W+40*Math.sin(t*2+i)),y=-40-rnd(i+500)*900+u*(260+rnd(i+90)*220);if(y>H)continue;X.save();X.translate(x,y);X.rotate(t*3*(rnd(i+7)-.5)+i);X.scale(1,Math.cos(t*5+i));X.fillStyle=PAS[i%5];X.fillRect(-13,-8,26,16);X.restore()}}
 /* labels: cream card (N name, T fact), coral ticket (R), gold (Y) */
@@ -56,7 +56,7 @@ function count(t,r,v,p,q,s,end){const a=at(r);if(t<a||end!=null&&t>at(end))retur
 function line(i,j,club,W2={},A=[],o={}){const q='s'+i+'.'+j,l=LN.filter(z=>z.scene=='s'+i)[j],a=l.start-.12,prev=j==0?a-.1:a,all=LN.indexOf(l),nx=LN[all+1],b=nx?nx.start-(nx.scene!=l.scene?.22:.12):TL.dur;
  const an=Object.entries(W2).map(([w,k])=>[w=='-'?prev:at(q+':'+w)-.12,k]).filter(z=>(z[1] in P)||(console.log('NO PICTURE '+z[1]),0)).sort((x,y)=>x[0]-y[0]);an.forEach(z=>SEEN.add(z[1]));
  LATER[club=='x'?'push':'unshift'](()=>{const T=[...an];if(!T.length||T[0][0]>prev+.7)T.unshift([prev,null]);else T[0][0]=Math.min(T[0][0],prev);T.push([b]);
-  for(let n=0;n<T.length-1;n++){const[x,k]=T[n],y=T[n+1][0],m=j==0&&k&&club!='x'&&!o.multi||club=='x'?1:Math.max(1,Math.round((y-x)/(club=='x'?2.8:STEP)));for(let g=0;g<m;g++){const kk=g==0&&k?k:next(club);if(kk)add(x+(y-x)*g/m,kk,g==0&&j==0&&n==0?{tr:'door'}:{})}}});
+  for(let n=0;n<T.length-1;n++){const[x,k]=T[n],y=T[n+1][0],m=j==0&&k&&club!='x'&&!o.multi||club=='x'?1:Math.max(1,Math.round((y-x)/(club=='x'?2.8:o.s||STEP)));for(let g=0;g<m;g++){const kk=g==0&&k?k:next(club);if(kk)add(x+(y-x)*g/m,kk,g==0&&j==0&&n==0?{tr:'door'}:{})}}});
  if(o.src)over(a,b,t=>src(t,a,b,o.src));
  const D={N:(t,r,s,e)=>tick(t,r,s,960,955,fit(s,'B8',120,1640),{end:e}),T:(t,r,s,e)=>tick(t,r,s,960,945,fit(s,'B8',130,1640),{end:e}),Y:(t,r,s,e)=>tick(t,r,s,960,940,fit(s,'B8',150,1640),{end:e,bg:GOLD}),R:(t,r,s,e)=>tick(t,r,s,960,940,fit(s,'B8',150,1640),{end:e,bg:COR,c:'#fff'}),C:(t,r,v,p,z,s,e)=>count(t,r,v,p,z,s,e),V:(t,r,a,b,c,d,e)=>votes(t,r,a,b,c,d,e)};
  const R=r=>r==null?null:typeof r=='string'&&!/^s\d/.test(r)?q+':'+r:r;

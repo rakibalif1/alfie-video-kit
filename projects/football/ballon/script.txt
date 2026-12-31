@@ -29,15 +29,15 @@ s7|B|tell|Top scorer at the Euros. The most expensive player in the world. Third
 s8|B|clear|Seven. Jude Bellingham, twenty twenty-four.
 s8|B|story|Spanish champion. European champion. Twenty-one years old. He had nine hundred and seventeen points, and he was third behind Rodri and Vinícius.
 s8|B|tell|In twenty twenty-six he was only eleventh. But he is the only one of these ten who still plays. The only one who can still leave this half of the list.
-s9|B|clear|Six. The closest of all the men who never won. Bobby Moore, nineteen seventy.
-s9|B|story|Seventy-seven points for Gerd Müller. Seventy for Moore. A defender, seven points away.
+s9|B|clear|Number six. Bobby Moore, nineteen seventy. Nobody on this list came closer without winning.
+s9|B|story|Seventy-seven points for Gerd Müller. Seventy for Moore. A defender, and just seven points short.
 s9|B|curious|Moore had already been the captain of the world champions. In that golden year, he was only fourth. The man who beat him sat in the same dressing room. We meet him in a moment.
 s9|B|warm|By the way, nobody on this list ever asked for your vote. I do. If you are enjoying this, subscribe to Clubopedia. One point is enough. We have just learned that.[J]
 s10|B|curious|Now only winners are left. Five of them, sorted by how far ahead they were, in percent. Because points were small in the old days, and they are huge today.
 s10|B|clear|Five. Bobby Charlton, nineteen sixty-six.
 s10|B|story|World champion. He scored both goals in the semi-final against Portugal. And the man who cried that night was Eusébio.
 s10|B|surprised|Five months later they count the votes. Charlton, eighty-one. Eusébio, eighty.
-s10|B|tell|Charlton was second in the next year. And second again in the year after, this time behind his own team-mate, George Best.
+s10|B|tell|Charlton was second in the next year. And second again in the year after. This time George Best beat him. They played in the same team.
 s11|B|clear|Four. Harry Kane, twenty twenty-six.
 s11|B|story|As a boy he was sent away on loan four times. Orient, Millwall, Norwich, Leicester. In twenty twenty-six he scored seventy-three goals in sixty-five matches.
 s11|B|tell|He got one thousand and fifty-five points. Kylian Mbappé, one thousand and twenty-seven. England had waited twenty-five years.
