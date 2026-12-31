@@ -26,7 +26,7 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 10 Jan 10:00 | English Ballon d'Or winners | player | PACK SENT 31 Dec. Thumbnail: Kane in profile + real golden ball, strong blue, white "4TH?!", yellow "KANE: ONLY" |
 | 12 Jan 12:00 | 24 champions | all | is on 9 Jan, move; old thumbnail |
 | 14 Jan 12:00 | Chelsea | club | PACK SENT 31 Dec. Thumbnail: Todd Boehly, pink, two red hotels, "SAME OWNER?!" (B aerial photo with hotels, C green £262M) |
-| 17 Jan 10:00 | football brothers (Bellingham) | player | TO MAKE |
+| 17 Jan 10:00 | football brothers (Bellingham) | player | PACK SENT 31 Dec. Thumbnail A: Jude (red) and Jobe (blue) split, "62" / "0!"; B Jude on green "WHERE ARE THEY?"; C Iñaki and Nico Williams "BROTHERS but 2 countries". Re-check Jobe's caps on 16 Jan |
 | 20 Jan 12:00 | Championship by age | all | pack sent |
 | 23 Jan | one club, chosen from the numbers of City and Arsenal | club | open |
 | 26 Jan | one player, chosen from the trend | player | open |
