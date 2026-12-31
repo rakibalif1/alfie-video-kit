@@ -7,7 +7,7 @@ Other titles for a later test:
 
 # DESCRIPTION
 https://www.youtube.com/@Clubopedia?sub_confirmation=1
-Harry Kane won the Ballon d'Or by 28 points. Another Englishman won it by ONE. Five English players have won the golden ball and ten more stood on the podium without winning it. Here are all fifteen, from the heaviest defeat to the clearest win: Kevin Keegan, Michael Owen, Stanley Matthews, Harry Kane, Bobby Charlton, Bobby Moore, Jude Bellingham, Alan Shearer, Gary Lineker, David Beckham, Jimmy Greaves, Frank Lampard, Steven Gerrard, Johnny Haynes and Billy Wright.
+Harry Kane won the Ballon d'Or by 28 points. Another Englishman won it by ONE. Five English players have won the golden ball and ten more stood on the podium without winning it. Here are all fifteen, from the heaviest defeat to the clearest win.
 
 CHAPTERS
 {{CHAPTERS}}
