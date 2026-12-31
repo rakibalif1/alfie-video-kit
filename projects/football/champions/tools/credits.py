@@ -15,5 +15,5 @@ for k in P:
     else:print('NO CREDIT',k)
 json.dump(C,open(R+'credits.json','w'),indent=0,ensure_ascii=False);print(len(C),[k for k,v in C.items() if not v[2] or v[2]=='?'])
 U=set(json.load(open(R+'used.json')))  # pictures really shown (SHOTS of the page)
-C={k:v for k,v in C.items() if k in U};C['thumb_rashford']=['Marcus Rashford, England v Ghana 23 June 2026','CC BY-SA 4.0','Bryan Berlin / WikiPortraits','https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg']
+C={k:v for k,v in C.items() if k in U};C.update(json.load(open(R+'thumb_credits.json')))
 json.dump(C,open(R+'credits.json','w'),indent=0,ensure_ascii=False);print('shown',len(C))
