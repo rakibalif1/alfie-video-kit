@@ -3,7 +3,7 @@ import json,sys,subprocess,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt
 sys.path.insert(0,'/home/user/alfie-video-kit/tools')
 from laugh_track import make_laugh
-T=json.load(open('tl.json'));Q=json.load(open('cues.json'));E=[l for l in json.load(open('ep2.json'))['lines'] if l['text'][0]!='='];D=T['dur'];SR=48000;N=int(D*SR);MUS=float(sys.argv[1]) if len(sys.argv)>1 else -28;FXG=float(sys.argv[2]) if len(sys.argv)>2 else 1
+T=json.load(open('tl.json'));Q=json.load(open('cues.json'));E=[l for l in json.load(open('episode.json'))['lines'] if l['text'][0]!='='];D=T['dur'];SR=48000;N=int(D*SR);MUS=float(sys.argv[1]) if len(sys.argv)>1 else -24;FXG=float(sys.argv[2]) if len(sys.argv)>2 else 1;LAU=float(sys.argv[3]) if len(sys.argv)>3 else -5
 def load(p): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)
 vo=load('voice.wav')[:N];vo=np.pad(vo,((0,N-len(vo)),(0,0)));vr=np.sqrt((vo[np.abs(vo).max(1)>.02]**2).mean());rng=np.random.default_rng(3);st=lambda y:np.stack([y,y],1);hz=lambda n:440*2**((n-69)/12)
 def flt(y,a,b,o=2): return sosfilt(butter(o,[a,b],'band',fs=SR,output='sos'),y,axis=0)
@@ -45,12 +45,12 @@ for bi,(a,root,mi,ly) in enumerate(BL[:-1]):
     b=BL[bi+1][0];k=int(np.ceil(a/(B/4)));j=0
     while k*B/4<b-.05:
         t=k*B/4;bar=(j//16)%4;q=j%16;ch=(MIN if mi else MAJ)[bar];r=root+ch[0]
-        if 'b' in ly and q in(0,3,7,8,11,14): put(m,bass(r-12 if r>50 else r-0),t,.5 if q else .62)
+        if 'b' in ly and q in(0,3,7,8,11,14): put(m,bass(r-12 if r>50 else r-0),t,.3 if q else .38)
         if 'c' in ly and q in(4,12): put(m,clap(q),t,.42)
-        if 'c' in ly and q in(0,6,8,11): put(m,kick(),t,.75)
+        if 'c' in ly and q in(0,6,8,11): put(m,kick(),t,.45)
         if 'h' in ly and q%2==0: put(m,hat(q),t,.28 if q%4 else .16,.3)
-        if 'p' in ly and RIF[(q+bi*3)%16] is not None: put(m,pluck(root+24+ch[RIF[(q+bi*3)%16]]+(12 if (j//32)%2 and q in(6,14) else 0)),t,.26,.35*(-1)**q)
-        if 's' in ly and q in(4,10,13): put(m,stab(tuple(root+12+c for c in ch)),t,.15,-.2)
+        if 'p' in ly and RIF[(q+bi*3)%16] is not None: put(m,pluck(root+24+ch[RIF[(q+bi*3)%16]]+(12 if (j//32)%2 and q in(6,14) else 0)),t,.95,.35*(-1)**q)
+        if 's' in ly and q in(4,10,13): put(m,stab(tuple(root+12+c for c in ch)),t,.5,-.2)
         k+=1;j+=1
 m=sosfilt(butter(2,55,'high',fs=SR,output='sos'),m,axis=0)
 # effects from the page
@@ -75,14 +75,13 @@ def anvil():
     t=tt(1.3);return st(sum(a*np.sin(2*np.pi*f*t)*np.exp(-t*k) for f,a,k in((1260,1,5),(2690,.7,6),(4310,.5,9),(6100,.3,13)))*.4+flt(rng.normal(size=len(t)),1500,9000)*np.exp(-t*120)*.5)
 fx=np.zeros((N,2));n=0
 for t,k in Q:
-    x={'cut':click,'click':click,'slap':slap,'pop':pop,'flash':flash,'glitch':glitch,'ding':lambda:ding(88),'wipe':lambda:whoosh(.36,1),'strips':lambda:whoosh(.38,0),'circle':lambda:whoosh(.36,1,200,3200),'spin':lambda:whoosh(.34,0),'zoom':lambda:whoosh(.34,1,200,6500)}.get(k,lambda:whoosh(.3,n%2));put(fx,x(),t,{'ding':.28,'slap':.5,'click':.22,'pop':.3,'flash':.34,'glitch':.3}.get(k,.42),.35*(-1)**n);n+=1
-for i,l in enumerate(E):
-    if l['joke']:
-        y=make_laugh(1.5,seed=i+11,intensity=.55) if 'intensity' in make_laugh.__code__.co_varnames else make_laugh(1.5,seed=i+11)
-        y=np.asarray(y,float).reshape(-1) if np.asarray(y).ndim==1 else np.asarray(y,float).mean(1)
-        sr0=24000 if len(y)<1.5*30000 else SR;y=np.interp(np.arange(int(len(y)*SR/sr0))*sr0/SR,np.arange(len(y)),y);y*=vr*10**(-14/20)/np.sqrt((y**2).mean());put(fx,st(y),T['lines'][i]['end']-.05,1)
+    x={'cut':click,'click':click,'slap':slap,'pop':pop,'flash':flash,'glitch':glitch,'ding':lambda:ding(88),'wipe':lambda:whoosh(.36,1),'strips':lambda:whoosh(.38,0),'circle':lambda:whoosh(.36,1,200,3200),'spin':lambda:whoosh(.34,0),'zoom':lambda:whoosh(.34,1,200,6500)}.get(k,lambda:whoosh(.3,n%2));put(fx,x(),t,{'slap':.5,'click':.22,'pop':.3,'flash':.34,'glitch':.3}.get(k,.28 if k=='ding' else .42),.35*(-1)**n);n+=1
+# real recorded audience laughs (CC0) after every joke, never under words; 5 dB under the voice
+K='/home/user/alfie-video-kit/projects/studio_kit/sound/';lb=np.zeros((N,2))
+for t,k in T['laughs']:
+    y,_=sf.read(K+f'real_laugh_{k}.wav');y=y*vr*10**(LAU/20)/np.sqrt((y[:int(1.2*SR)]**2).mean());w=int(.011*SR);put(lb,np.stack([y,np.concatenate([np.zeros(w),y])[:len(y)]*.95],1),t)
 # levels: music MUS dB under the voice (plain average), light duck, short dips
 e=np.abs(vo).max(1);w=int(.08*SR);env=np.sqrt(np.convolve(e**2,np.ones(w)/w,'same'));sp=np.clip(env/(vr*.5),0,1);k=int(.25*SR);sp=np.convolve(sp,np.ones(k)/k,'same');g=1-.38*sp;m*=g[:,None]
 m*=vr*10**(MUS/20)/np.sqrt((m**2).mean());f=np.ones(N);f[-int(1.6*SR):]=np.linspace(1,0,int(1.6*SR));m*=f[:,None]
-mix=vo+m+fx*vr*2.1*FXG;pk=np.abs(mix).max();mix=np.tanh(mix*.9/max(pk,.9)*1.05);sf.write('mix.wav',mix.astype('float32'),SR)
-db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9);print('voice',round(20*np.log10(vr),1),'music all',round(db(m),1),'fx',round(db(fx*vr*2.1),1),'peak',round(pk,2),'dur',round(D,1))
+mix=vo+m+lb+fx*vr*2.1*FXG;pk=np.abs(mix).max();mix=np.tanh(mix*.9/max(pk,.9)*1.05);sf.write('mix.wav',mix.astype('float32'),SR)
+db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9);print('voice',round(20*np.log10(vr),1),'music all',round(db(m),1),'fx',round(db(fx*vr*2.1),1),'laughs',round(db(lb[np.abs(lb).max(1)>.002]),1),'music 300-5000 Hz',round(db(flt(m,300,5000)),1),'peak',round(pk,2),'dur',round(D,1))

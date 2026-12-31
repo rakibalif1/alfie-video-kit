@@ -1,8 +1,8 @@
 TITLE
-Every Way to Buy a Car in Britain, Ranked by What It Really Costs
+Every Way to Buy a Car in Britain 2027, Ranked by What It Really Costs
 
 DESCRIPTION
-The most expensive way to have a car costs five times more than the cheapest. PCP, hire purchase, bank loan, lease, cash, nearly new or a £5,000 banger: all nine ways, ranked by real cost per month.
+The most expensive way to have a car costs five times more than the cheapest. Buying a car in 2027? PCP, hire purchase, bank loan, lease, cash, nearly new or a £5,000 banger: all nine ways, ranked by real cost per month.
 
 Real cost = everything you pay over three years, minus what the car is worth at the end, divided by 36. Petrol, insurance, road tax and servicing are left out for all of them.
 
@@ -25,10 +25,10 @@ Finance & Leasing Association, FCA, MoneySavingExpert, Motorpoint, RAC, SMMT, go
 PICTURES
 {{CREDITS}}
 
-#CarFinance #PCP #UKCars
+#CarFinance2027 #PCP #UKCars
 
 TAGS
-pcp explained uk,car finance uk,pcp vs hp,car lease uk,buying a car uk,cheapest way to buy a car,hire purchase explained,car loan uk,should i buy a car on finance,used car buying tips uk,salary sacrifice car,bad credit car finance,pcp trap,car depreciation uk,car finance claim
+car finance 2027,pcp explained uk,car finance uk,pcp vs hp,car lease uk,buying a car uk,cheapest way to buy a car,hire purchase explained,car loan uk,should i buy a car on finance,used car buying tips uk,salary sacrifice car,bad credit car finance,car depreciation uk,car finance claim
 
 PINNED COMMENT
 Which number is yours, nine to one? And would you do it again? Tell us what you paid, somebody here is choosing a car right now.

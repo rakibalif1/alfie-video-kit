@@ -69,7 +69,7 @@ s13|joke|And listen to the engine cold. If the seller already warmed it up for y
 s14|curious|And number one? The cheapest way to have a car in Britain?
 s14|warm|Keep the one you have.
 s14|story|The average car here is almost ten years old. The worst is behind it. It has almost nothing left to lose.
-s14|clear|Say yours is worth £3,000. Say it halves. And give it that £650 repair, every single year. £96 a month.||Say yours is worth three thousand pounds. Say it halves. And give it that big repair, every single year. Ninety-six pounds a month.
+s14|clear|Say yours is worth £3,000. Say it halves. And give it that £650 repair, every single year. £96 a month.||Say yours is worth three thousand pounds. Say it halves. And give it that six hundred and fifty pound repair, every single year. Ninety-six pounds a month.
 s14|firm|So when the garage says £600, don't run to the showroom. That is less than two months of number eight.||So when the garage says six hundred pounds, don't run to the showroom. That is less than two months of number eight.
 s15|surprised|From number nine to number one: £411 a month. In three years, almost £15,000.||From number nine to number one: four hundred and eleven pounds a month. In three years, almost fifteen thousand pounds.
 s15|joke|So your old car may be ugly. It may smell of chips. But it could be the richest car in your street. [JOKE]

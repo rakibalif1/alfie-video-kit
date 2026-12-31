@@ -2,6 +2,7 @@
 import re,json,collections
 H='/home/user/buycar/';F=H+'full/';s=open(F+'page/spec.js').read()
 U=re.findall(r"S\(\d+,(?:null|'[^']*'),'(\w+)'",s)+re.findall(r"N\(.*?kd\([^)]*\),'(\w+)'",s)+re.findall(r"im\('(\w+)'",open('/home/user/alfie-video-kit/projects/buycar/thumbs.mjs').read())
+U=U+json.load(open(F+'shots.json'));U=[u for u in U if u!='britain']
 U=list(dict.fromkeys('fu_swan' if u=='fu_swanb' else u for u in U))
 W={a.strip():b.strip() for a,b in (l.replace('_',' ',0).split('|',1) for l in open(F+'want_all.txt') if '|' in l)};L=json.load(open(F+'lic.json'));C=json.load(open(F+'cc0used.json'));M={}
 A=[];G=collections.defaultdict(list);bad=[]

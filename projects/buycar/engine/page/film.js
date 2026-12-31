@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,p)=>a+(b-a)*p,out3=p=>1-Math.pow(1-cl(p),3),io=p=>{p=cl(p);return p*p*(3-2*p)},back=p=>{p=cl(p);const c=1.9;return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2)},rnd=n=>{const x=Math.sin(n*127.1+31.7)*43758.5453;return x-Math.floor(x)};
 const nz=w=>w.toLowerCase().replace(/[^a-z0-9]/g,'');
 function W(l,w){const L=TL.lines[l];if(w==null)return L.start;if(typeof w=='number')return L.start+w;let[q,n]=w.split('/'),o=0;n=+(n||1);q=nz(q);if(q=='end')return L.end+(w.includes('+')?0:0);for(const[a,x]of L.words)if(nz(x)==q&&++o==n)return a;(window.MISS=window.MISS||[]).push(l+':'+w);return L.start}
-let SH=[],NM=[],KS=[],DM=[],SFX=[];
+let RG=[],SH=[],NM=[],KS=[],DM=[],SFX=[];
 const TR=['whipL','zoom','flash','wipe','whipR','glitch','strips','whipU','circle','spin','flash','zoom'],TI={cut:0,whipL:1,whipR:2,whipU:3,zoom:4,flash:5,glitch:6,strips:7,wipe:8,spin:9,circle:10},TD={cut:0,whipL:.3,whipR:.3,whipU:.3,zoom:.34,flash:.26,glitch:.24,strips:.38,wipe:.36,spin:.34,circle:.36};
 // S(line, word, picture, options)
 function S(l,w,i,o={}){SH.push({t:W(l,w)+(o.d||0),i,o,l})}
@@ -10,7 +10,7 @@ function S(l,w,i,o={}){SH.push({t:W(l,w)+(o.d||0),i,o,l})}
 function N(l,w,rank,name,kind,face,who,o={}){const t=W(l,w)+(o.d||0);NM.push({t,rank,name,kind,o});if(face){SH.push({t,i:face,l,o:{x:.72,face:1,...o}});who&&KS.push({t:t+.18,who,l,end:'shot'})}}
 let XS=[];function X(l,w){XS.push(W(l,w))}
 function K(l,w,txt,c='y',o={}){KS.push({t:W(l,w)+(o.d||0),txt,c,o,l,dur:o.dur||1.3})}
-function D(l,w,l2,w2,f,o={}){DM.push({a:W(l,w)+(o.d||0),b:W(l2,w2)+(o.e||0),f})}
+function D(l,w,l2,w2,f,o={}){DM.push({a:W(l,w)+(o.d||0),b:W(l2,w2)+(o.e||0),f,full:o.full})}
 const VS=`#version 300 es
 in vec2 p;out vec2 v;void main(){v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0,1);}`;
 const FS=`#version 300 es
@@ -43,7 +43,10 @@ void main(){vec3 c=vec3(0);float p=P;float e=p<.5?4.*p*p*p:1.-pow(-2.*p+2.,3.)/2
 let gl,U={},TX={},use=0;
 function initGL(){gl=$('#gl').getContext('webgl2',{antialias:false,preserveDrawingBuffer:true});const pr=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(pr,h)}gl.linkProgram(pr);gl.useProgram(pr);
 const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);for(const n of['A','B','a0','a1','a2','b0','b1','b2','P','T','seed','ty'])U[n]=gl.getUniformLocation(pr,n);gl.uniform1i(U.A,0);gl.uniform1i(U.B,1)}
-function init(){SPEC();initGL();SH.sort((a,b)=>a.t-b.t);NM.sort((a,b)=>a.t-b.t);SH[0].t=0;
+// FILL(): long shots are cut at a word start and get an unused picture of the same region (POOL in spec.js); never while a label of that shot is up, never under a map or list
+function FILL(){SH.sort((a,b)=>a.t-b.t);const used=new Set(SH.map(s=>s.i)),add=[],need=[];SH.forEach((s,i)=>{const e=i+1<SH.length?SH[i+1].t:TL.dur,mx=s.o.hold?9:1.6;let a=s.t,cur=s;if(e-a<=mx||s.l>=TL.lines.length-1)return;const w=TL.lines.flatMap(l=>l.words.map(x=>x[0])).filter(t=>t>a+.68&&t<e-.6),busy=t=>KS.some(k=>k.t<t&&t<k.t+Math.min(k.dur,1.3))||RG.some(k=>k.t-.05<t&&t<k.t+Math.min(k.dur,1.5))||DM.some(d=>d.full&&t>d.a-.1&&t<d.b-.05);
+for(const pool of(POOL(s.l))){while(e-a>mx){const c=w.filter(t=>t>a+.68&&t<e-.6&&!busy(t));if(!c.length)break;const k=pool.find(k=>!used.has(k)&&PICS[k]);if(!k)break;const g=a+Math.min(1.35,(e-a)/2),t=c.reduce((p,x)=>Math.abs(x-g)<Math.abs(p-g)?x:p);used.add(k);if(cur&&[...KS,...RG].some(q=>q.t>=t-.02&&q.t<e)&&![...KS,...RG].some(q=>q.t<t-.02&&q.t>=a-.05)&&!DM.some(d=>d.full&&d.a<a+.5&&d.b>a+.5)){const o=cur.o;add.push({t,i:cur.i,o:{...o,tr:undefined},l:s.l});cur.i=k;cur.o={tr:o.tr};cur=add[add.length-1]}else{const n={t,i:k,o:{auto:1},l:s.l};add.push(n);cur=null}a=t}}if(e-a>mx&&!DM.some(d=>d.full&&d.a<a+1&&d.b>e-1))need.push(s.l+':'+(e-a).toFixed(1))});SH.push(...add);window.FILLED=[add.length,need.join(' ')]}
+function init(){SPEC();FILL();initGL();SH.sort((a,b)=>a.t-b.t);SH=SH.filter((x,i)=>!i||i+1>=SH.length||SH[i+1].t-x.t>=.45);NM.sort((a,b)=>a.t-b.t);SH[0].t=0;
 for(let i=1;i<SH.length-1;i++)if(SH[i].t-SH[i-1].t<.3&&!SH[i].o.burst)SH[i].t=SH[i-1].t+.3;
 let q=0,pv='';SH.forEach((s,i)=>{s.k=i;s.b=i+1<SH.length?SH[i+1].t:TL.dur;const P=PICS[s.i];if(!P){(window.NOPIC=window.NOPIC||[]).push(s.i);s.i=Object.keys(PICS)[i%5]}s.ar=PICS[s.i][0]/PICS[s.i][1];s.h=PICS[s.i][1];s.card=s.o.m?s.o.m=='c':s.ar<1.12||PICS[s.i][0]<700||s.o.face;let n=s.o.tr;if(!n){n=s.o.burst?'cut':TR[q++%TR.length]}s.tr=n;s.td=Math.min(TD[n],(i?s.t-SH[i-1].t:1)*.75,(s.b-s.t)*.75);if(i)SFX.push([s.t-s.td/2,n=='cut'?'click':n])});
 NM.forEach((n,i)=>{n.b=i+1<NM.length?NM[i+1].t:TL.dur;for(const x of XS)if(x>n.t+.3&&x<n.b)n.b=x;const s=SH.filter(s=>s.t>n.t+.35)[0];n.fly=n.o.hold?n.t+n.o.hold:Math.min(Math.max(s?s.t:n.t+1.6,n.t+.75),n.b-.35);SFX.push([n.t,'slap'])});
