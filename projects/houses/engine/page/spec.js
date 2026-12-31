@@ -42,13 +42,13 @@ A(22,'terrace42');K(22,'backtoback','BACK-TO-BACK','y',{s:210});A(23,'terrace02'
 Q(26,'6',['THE SEMI|67',"Britain's favourite"]);A(26,'semi64');A(27,'semi46');K(27,'3','1 IN 3 HOMES','y',{x:.66,s:190});K(27,'7','7 MILLION+','w',{x:.66,s:200});A(28,'semi01');K(28,'share','1 WALL SHARED','b',{s:170});
 A(29,'semi54');K(29,'bay','BAY WINDOW','w',{s:150,y:.3});A(30,'semi06');K(30,'paint','JUST PAINT','r',{s:220,ro:-5});A(31,'newb06');K(31,'4','4 MILLION HOMES','y',{s:190});A(32,'semi58');A(33,'semi67');K(33,'cold','CHECK THE BAY','b',{s:170,y:.7});S(34,'garden','semi05',{tr:'circle'});
 // detached
-Q(35,'5',['DET- ACHED|66.8','No neighbours touching']);A(35,'detached41');A(36,'detached07');K(36,'four','4 WALLS + ROOF','w',{x:.66,s:160});A(37,'detached29');K(37,'4','4 IN 100 COLD','r',{s:220});A(38,'detached46');A(39,'detached32');A(40,'detached10');K(40,'box','THE BOX ROOM','y',{s:200});A(41,'n_sash');K(41,'bedroom','"BEDROOM"','b',{s:220,ro:-4});
+Q(35,'5',['DETACHED|66.8','No neighbours touching']);A(35,'detached41');A(36,'detached07');K(36,'four','4 WALLS + ROOF','w',{x:.66,s:160});A(37,'detached29');K(37,'4','4 IN 100 COLD','r',{s:220});A(38,'detached46');A(39,'detached32');A(40,'detached10');K(40,'box','THE BOX ROOM','y',{s:200});A(41,'n_sash');K(41,'bedroom','"BEDROOM"','b',{s:220,ro:-4});
 // halfway
 X(42);A(42,'n_cup');K(42,'press','SUBSCRIBE','r',{s:240,ro:-3});A(43,'warm09');K(43,'1','#1 STILL COMING','y',{s:190});
 // end terrace
 Q(44,'4',['END TERRACE|65.8','One side in the wind']);A(44,'terrace50');A(45,'terrace55');K(45,'wall','AN EXTRA WALL','w',{s:180,x:.3});A(46,'terrace54');K(46,'cold','COLD PATCH?','b',{s:180});A(47,'terrace47');A(48,'warm01');K(48,'gap','LEAVE A GAP','y',{s:190});
 // bungalow
-Q(49,'3',['BUNGA- LOW|65',"Your nan's favourite"]);A(49,'bung16');A(50,'bung42');K(50,'bangla','"BANGLA"','y',{s:300});A(51,'bung45');K(51,'1869','1869','w',{s:300});A(52,'bung07');K(52,'roof','BIG ROOF','r',{s:230,y:.3});A(53,'bung13');K(53,'loft','LOFT INSULATION','b',{s:170});A(54,'bung19');A(55,'bits29');S(55,'why','door8');K(55,'stairs','NO STAIRS','w',{s:220});
+Q(49,'3',['BUNGALOW|65',"Your nan's favourite"]);A(49,'bung16');A(50,'bung42');K(50,'bangla','"BANGLA"','y',{s:300});A(51,'bung45');K(51,'1869','1869','w',{s:300});A(52,'bung07');K(52,'roof','BIG ROOF','r',{s:230,y:.3});A(53,'bung13');K(53,'loft','LOFT INSULATION','b',{s:170});A(54,'bung19');A(55,'bits29');S(55,'why','door8');K(55,'stairs','NO STAIRS','w',{s:220});
 // converted flat
 Q(56,'2',['CONVERTED FLAT|63.4','A big house, cut up']);A(56,'conv07');A(57,'conv01');K(57,'5','5 IN 100','r',{x:.66,s:260});A(58,'conv02');A(59,'conv13');K(59,'grand','VERY GRAND','y',{s:230,ro:-3});A(60,'conv19');K(60,'single','SINGLE GLASS','w',{s:180});A(61,'warm49');K(61,'curtains','THICK CURTAINS','b',{s:170});
 // number one
