@@ -16,7 +16,10 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 
 - Dec 29 evening, m5.mjs (big badges): Arsenal = Odegaard od1; mistakes = Pogba pg5; names = Rogers r34; money = giA, rg4, br27. These replace the m4 versions.
 
-## SCHEDULED (all six re-cut packs were sent on Dec 29, evening; not public yet)
+## SCHEDULED, NEW PLAN proposed 31 Dec 2026 (owner asked for room between films; replaces the table below as soon as the owner has moved them)
+31 Dec: nothing | 1 Jan 17:00 Messi v Ronaldo | 3 Jan 10:00 Man City | 5 Jan 12:00 worst waste of money (20 clubs) | 7 Jan 12:00 Arsenal (check table on 6 Jan night) | 9 Jan 10:00 24 champions | 12 Jan 12:00 Chelsea | 14 Jan 12:00 Championship by age | 17 Jan English Ballon d'Or | 20 Jan 12:00 how big is your club (free for City news) | 23 Jan brothers | 26 Jan 12:00 club names | 4 Feb cricket v rugby (day before the Six Nations)
+
+## OLD SCHEDULE (all six re-cut packs were sent on Dec 29, evening; not public yet)
 | day | film | thumbnail |
 |---|---|---|
 | 30 Dec 12:00 | going broke | green, British coins, Gibbs-White |

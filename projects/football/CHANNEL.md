@@ -127,3 +127,18 @@ RULES from this, for every ranking film:
 - The face on every thumbnail is a player or manager who is in the news NOW: controversial, on everybody's lips, still active. Never a retired player, also not for a history film. Check the news of the same week before choosing, and check that the person still plays and for which club.
 - The face must belong to a club that is in the film, so the promise stays true. All other face rules stay (not in the last five or next five thumbnails, free photo, sharp).
 - When a photo of an old hero is "not free" on Wikipedia, do not stop there: search cigarette cards, Dutch, Swedish, Argentine, Australian and New Zealand archives, Internet Archive, Europeana and Flickr Commons before giving up.
+
+
+## ROOM BETWEEN FILMS (owner, Dec 31 2026)
+1. One film every two to three days, never two on one day. After a film about ALL clubs comes a film about one club, a player or a story, then all clubs again.
+2. New idea = one line in NEXT.md. It gets a date only when the last three films have their 48-hour numbers. News is the only exception.
+3. After 48 hours write down: impressions, click rate, average view time, new subscribers. Decide from these, not from taste. A title or thumbnail is changed after 48 hours at the earliest, one thing at a time.
+Evidence, 31 Dec: Field of Football made "Every Premier League Club Ranked By..." 15 times in 12 days: median 975 views, best 5,600 (one older hit 33,000). OffsideBlueprint mixes subjects, 15 films in 31 days: median 42,000. YouTube itself does not say that a channel's own films fight each other; it says early click rate comes from loyal viewers and impressions may stop when the film is shown wider (support.google.com/youtube/answer/16767369).
+Going broke film: 1,056 after 7 hours, 1,379 after 19 hours, still 1,379 after 21 hours, 2 likes. Same subject by Rebod had 274,000 this month.
+
+## SUBSCRIBERS (Dec 31 2026)
+42 subscribers from about 36,000 views = about 1.2 per 1,000 views: normal (a blog guide says 0.5 to 2). The hit film asked only in its last lines.
+1. Ask once, right after the first big surprise (about one third in), with a reason: "your club is coming, subscribe so you do not miss it". Never announce a certain film.
+2. First line of every description and pinned comment: https://www.youtube.com/@Clubopedia?sub_confirmation=1
+3. Every film belongs to a playlist: "Every Club, Ranked" or "One Club, One Story".
+4. Target: 2 per 1,000 views. Compare films in Studio > Analytics > Audience.
