@@ -4,4 +4,9 @@
 - Found through: Shorts feed 42.3%, search 21.3%, channel pages 19.5%, notifications 7.4%, all other 9.5%. The home page is not listed, so it is at most 9.5% (Clubopedia: 93.6%).
 - 95.3% new viewers, 4.7% casual, under 0.1% regular. Watch time 65.8% phone, 28.8% computer, 4.0% TV (Clubopedia: 62% TV).
 - UK 12.2%, USA 6.3%, the rest not shown. Age and gender (100% women 25-34) rest on too few people: ignore them.
-- STILL UNKNOWN: impressions, click rate, retention graph. Without them we cannot say if the thumbnail or the missing offer on the home page is the bigger problem.
+- ADDED 31 Dec (owner's screenshots, long films only, 2 to 29 December): 1,288 thumbnail impressions (about 46 a day for ALL films together, 52% more than the 28 days before), click rate 7.3% (about 94 clicks), average view 1:02.
+- Top impressions: part-time jobs 175, pyramid 134, first 30 days 120, debt collector 112, World War 1 108.
+- MEANING: the click rate is fine (YouTube says half of all channels lie between 2% and 10%), but the sample is tiny and probably partly friends and subscribers. The two problems are (1) YouTube hardly shows the films, (2) viewers leave after one minute. So: broad subjects and the first 60 seconds come before thumbnail work.
+- Impressions jump to 120 to 250 on single days and fall back at once: YouTube tries a film, then stops. Likely, not proven: because of the short watch time.
+- TARGET for the new films: average view 3:00 or more, 1,000 impressions per film in the first week, click rate above 4% (it normally falls when strangers see the film).
+- STILL UNKNOWN: the retention graph of a single film (where exactly people leave).
