@@ -10,3 +10,4 @@ Older films: run projects/football/tools/channel_thumbs.sh OUT.jpg desithinkersu
 - Car insurance in 17 parts (31 Dec): A coloured map of the UK, road-sign rings £1,059 (red) and £517 (green), "CAR INSURANCE 2027?"; B crashed red car, huge white +12% with red edge, yellow bar "INSURANCE 2027"
 
 - Parking 2027, test set (31 Dec): A is live; D yellow tow truck, blue bar "WHERE'S MY CAR?", red £440!; E yellow tickets on a blue windscreen, red labels "DON'T PAY IT YET!"; F dusk street, orange "£1,000? AT YOUR OWN HOUSE", ring on a car. Maker: projects/parking2027/thumbs_more.mjs
+- Cities 2027 (31 Dec, for 2 January): A red London bus in gold light, huge mint "£6 LEFT?", white tag "LONDON, MINIMUM WAGE"; B Big Ben "LONDON 44TH" against blurred "NO. 1 ?"

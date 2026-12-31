@@ -6,7 +6,7 @@ function BAR(l,w,l2,w2,max,R,o={}){D(l,w,l2,w2,{make(e){this.r=R.map((x,i)=>{con
 const MINT='#23e6a5',CORAL='#ff5470',YEL='#ffd23f',L_='left:0;right:0;text-align:center;white-space:nowrap;';
 function SPEC(){
 window.MAPOFF=[[W(0),W(4)-.05],[W(12)-.05,W(13)-.05],[W(47)-.05,W(52)-.05],[W(59)-.05,1e9]];
-[4,12,13,17,25,33,40,47,52,59,61].forEach(l=>X(l,null));
+[4,11,12,13,15,17,25,31,33,38,40,46,47,52,58,59,61].forEach(l=>X(l,null));
 // ---------- hook
 S(0,null,'london4',{z:[1,1.14]});K(0,'highest','£53,000 A YEAR','b',{y:.4,s:180,dur:1.5});S(0,'and','xlon2',{tr:'whipL'});S(0,'money','coins1',{tr:'zoom',g:'dark'});
 D(0,'and',1,null,{make(e){this.a=el(e,'',`left:160px;top:330px;width:1600px;height:190px;border-radius:50px;background:${MINT};box-shadow:0 20px 50px rgba(0,0,0,.6);overflow:hidden`);this.b=el(this.a,'','left:0;top:0;bottom:0;background:'+CORAL);this.h=el(e,'YOUR MONTHLY PAY',L_+'top:190px;font:700 110px/1 Fred;text-shadow:0 6px 0 #000');this.r=el(e,'LANDLORD: 51%','left:210px;top:372px;font:700 100px/1.05 Fred;color:#0b1130;white-space:nowrap')},draw(e,p,q,t){const k=out3((t-W(0,'half'))/.7);this.b.style.width=51.4*k+'%';this.r.style.opacity=cl((t-W(0,'money'))/.15);this.a.style.transform=`scaleX(${out3(p/.3)})`}});

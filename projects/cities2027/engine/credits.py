@@ -17,7 +17,7 @@ for u in U:
         if not by or by in('?','Own work'):bad.append((u,t,li))
         G[li].append(re.split(r'[,(]| from | at ',by)[0].strip()[:32])
 open(H+'credits_all.txt','w').write('Picture credits: Best UK Cities 2027\nNumbers: Office for National Statistics, Annual Survey of Hours and Earnings 2026 (provisional), Table 7.7a, and Price Index of Private Rents, Open Government Licence v3.0\nMap: ONS Local Authority Districts, Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026\n\n'+'\n'.join(sorted(A))+'\n')
-t='Wikimedia Commons, Geograph photographers and Negative Space (CC0). Photographers:\n'+'\n'.join(k+': '+', '.join(sorted(set(v),key=str.lower)) for k,v in sorted(G.items()))
-t+='\nPhotos are cropped and coloured. Full list with links on request.'
+N=sorted({n[:20].strip() for v in G.values() for n in v},key=str.lower)
+t='Wikimedia Commons, Geograph and Negative Space (CC0). Photos CC BY / CC BY-SA, by: '+', '.join(N)+'. Cropped and coloured. Licence and link for every photo: ask in the comments.'
 open(H+'credits_short.txt','w').write(t);print(len(U),'pictures, short',len(t),'bad',bad);print({k:len(set(v)) for k,v in G.items()})
 print('check',[a for a in A if re.search(r'\bN[CD]\b|fair|GFDL',a)])

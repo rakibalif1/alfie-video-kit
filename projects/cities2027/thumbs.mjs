@@ -7,7 +7,7 @@ const TT={
 A:`<img src="${J('l_bus.jpg')}" style="width:1330px;left:-20px;top:-130px;filter:saturate(1.35) contrast(1.1)">
 <div style="left:836px;top:571px;width:66px;height:20px;background:#2a1206;border-radius:4px"></div><div style="left:0;width:820px;top:0;bottom:0;background:linear-gradient(90deg,rgba(20,6,0,.85) 40%,transparent)"></div>
 ${t(38,20,400,'£6','#23f0a8')}${t(38,420,190,'LEFT?')}
-<div style="left:36px;top:624px;height:78px;padding:0 24px;background:#fff;border-radius:12px;font:400 56px/80px A;color:#d3122a;white-space:nowrap">LONDON RENT 2027</div>`,
+<div style="left:36px;top:624px;height:78px;padding:0 24px;background:#fff;border-radius:12px;font:400 56px/80px A;color:#d3122a;white-space:nowrap">LONDON, MINIMUM WAGE</div>`,
 B:`<div style="left:0;top:0;width:632px;height:720px;overflow:hidden"><img src="${J('l_ben.jpg')}" style="height:760px;left:-190px;top:-20px;filter:saturate(1.3) contrast(1.08) brightness(1.1)"></div>
 <div style="left:648px;top:0;width:632px;height:720px;overflow:hidden"><img src="${J('aberde7.jpg')}" style="height:760px;left:-190px;top:-20px;filter:blur(20px) saturate(1.6) brightness(.8)"></div>
 <div style="left:632px;top:0;width:16px;height:720px;background:#fff"></div>
