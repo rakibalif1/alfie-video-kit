@@ -10,19 +10,19 @@ A train driver earns more than the typical barrister. A scaffolder earns more th
 
 CHAPTERS
 0:00 The wig or the train?
-0:29 28 to 26: Electrician, websites, prison officer
-0:59 What these numbers mean
-1:13 25 to 21: Data analyst to civil service
-1:53 20 to 16: Sales, lorry driver, TV
-2:38 15 to 12: Air con to firefighter
-3:19 The job that is missing
-3:50 11 to 7: Technician to track worker
-4:45 6 and 5: Crane driver, train guard
-5:14 4 and 3: Underwriter, police officer
-5:41 2: The room you never noticed
-6:03 1: Train driver
-6:44 A degree that costs you nothing
-7:05 Which one surprised you?
+0:30 28 to 26: Electrician, websites, prison officer
+1:01 What these numbers mean
+1:16 25 to 21: Data analyst to civil service
+2:00 20 to 16: Sales, lorry driver, TV
+2:47 15 to 12: Air con to firefighter
+3:30 The job that is missing
+4:01 11 to 7: Technician to track worker
+4:59 6 and 5: Crane driver, train guard
+5:33 4 and 3: Underwriter, police officer
+5:59 2: The room you never noticed
+6:21 1: Train driver
+7:04 A degree that costs you nothing
+7:26 Which one surprised you?
 
 THE 28 JOBS (typical full-time pay a year)
 28 Electrician £40,717, 27 Databases and websites £40,998, 26 Prison officer £41,015, 25 Data analyst £41,247, 24 Writers and translators £41,250, 23 Estimator £41,372, 22 Road worker £41,451, 21 Public services officer £41,535, 20 Business sales £41,694, 19 Lorry driver £41,735, 18 Maintenance fitter £41,943, 17 TV and theatre producer £41,984, 16 Telecoms engineer £41,989, 15 Air conditioning engineer £42,199, 14 Groundworker £42,381, 13 Electrical mechanic £44,785, 12 Firefighter £44,844, 11 Engineering technician £45,867, 10 Health and safety £48,105, 9 Scaffolder £48,764, 8 Aircraft mechanic £48,965, 7 Track worker £49,009, 6 Crane driver £49,106, 5 Train guard £49,395, 4 Insurance underwriter £51,226, 3 Police officer £52,569, 2 Railway signaller group £58,370, 1 Train driver £74,375
