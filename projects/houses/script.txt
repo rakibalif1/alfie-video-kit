@@ -1,0 +1,89 @@
+# scene|emotion|caption text||spoken text. [JOKE] = pause, then laugh. Storyteller T = bf_alice
+s0|firm|Your house is losing heat. Right now.
+s0|surprised|When it is freezing outside, a British home can lose 3 degrees in 5 hours. A German home? About 1.||When it is freezing outside, a British home can lose three degrees in five hours. A German home? About one.
+s0|curious|So which British house is the coldest? The one at number 1 is a house people pay extra to live in.||So which British house is the coldest? The one at number one is a house people pay extra to live in.
+s0|joke|Estate agents call it full of character. Character is the noise the window makes. [JOKE]
+s1|clear|We go from warmest to coldest, with the official energy rating. Number 9. The tower block.||We go from warmest to coldest, with the official energy rating. Number nine. The tower block.
+s1|surprised|Yes. The big grey tower is the warmest home on this list. It scores 73.||Yes. The big grey tower is the warmest home on this list. It scores seventy-three.
+s1|clear|Why? Flats share walls, floors and ceilings. Your neighbour downstairs is heating your feet.
+s1|joke|The one time a noisy neighbour is useful. [JOKE]
+s1|firm|But be fair. That rating is about heat, not about the lift. The lift is broken.
+s1|story|And a tower block has one more secret. Half of the fun is the smell of other people's dinner.
+s1|warm|So, if you live up high, you are doing fine. Put the kettle on and feel smug.
+s2|clear|Number 8. The small block of flats. 71.7.||Number eight. The small block of flats. Seventy-one point seven.
+s2|warm|Same trick. Fewer outside walls means less heat running away. A top floor flat with a thin roof is the chilly one.
+s2|curious|And the balcony? Why do so few British homes have one? Look out of the window.
+s2|joke|That is why. [JOKE]
+s2|clear|The weak spot of a small block is often the stairwell. A front door that bangs open all day.
+s2|story|Every time it opens, your building takes a big, cold breath in.
+s3|clear|Number 7. The mid terrace. 67.8. The house in the middle of the row.||Number seven. The mid terrace. Sixty-seven point eight. The house in the middle of the row.
+s3|story|Two neighbours, two shared walls. It is like being hugged by strangers, all winter.
+s3|clear|Terraces started in the late 1600s. After 1875, towns had to set rules for them, about space and drains.||Terraces started in the late sixteen hundreds. After eighteen seventy-five, towns had to set rules for them, about space and drains.
+s3|surprised|But here is the catch. More than 8 in every 100 mid terraces have damp. That is the worst figure on this list.||But here is the catch. More than eight in every hundred mid terraces have damp. That is the worst figure on this list.
+s3|warm|So dry your washing with a window open. A shirt on a radiator is a small rain cloud.
+s3|curious|And there is an even tighter terrace. The back-to-back. Houses joined on three sides.
+s3|story|One door, one front, and your neighbour behind the back wall. No back door. No back garden.
+s3|surprised|Most towns banned new ones by 1909. Leeds carried on building them into the 1930s.||Most towns banned new ones by nineteen oh nine. Leeds carried on building them into the nineteen thirties.
+s3|warm|Many are still lived in today, in Leeds and in Bradford.
+s4|clear|Number 6. The semi. 67. Half a house, and Britain's favourite.||Number six. The semi. Sixty-seven. Half a house, and Britain's favourite.
+s4|surprised|About 1 home in 3 in England is a semi. More than 7 million of them.||About one home in three in England is a semi. More than seven million of them.
+s4|story|One wall you share. Three walls you pay for.
+s4|curious|You know the one. Bay window, pebble dash, and sometimes fake Tudor beams on the top.
+s4|joke|The beams are just paint and wood. They hold up nothing except self-respect. [JOKE]
+s4|clear|Between the two world wars, about 4 million new homes went up. Many of them were semis like these.||Between the two world wars, about four million new homes went up. Many of them were semis like these.
+s4|story|A front garden, a back garden, a gate, and a bay window to watch the neighbours from.
+s4|warm|If your bay is cold, look at the floor and the windows. A bay sticks out, so it meets more weather.
+s4|story|And the front garden? A little strip that says: this is mine, please do not stand on it.
+s5|clear|Number 5. The detached house. 66.8. The one with no neighbours touching it.||Number five. The detached house. Sixty-six point eight. The one with no neighbours touching it.
+s5|surprised|That surprises people. The dream home loses heat through four walls, and a big roof.
+s5|firm|In the official survey, detached homes are more likely to be seriously cold than semis. About 4 in 100.||In the official survey, detached homes are more likely to be seriously cold than semis. About four in a hundred.
+s5|joke|You wanted privacy. The heat wanted privacy too. It left. [JOKE]
+s5|story|A detached house can have a room for everything. A study. A utility room. A spare room.
+s5|curious|And the box room. So small, you can touch both walls at once.
+s5|joke|Estate agents call it a bedroom. A very brave word. [JOKE]
+s6|clear|Halfway. If this film is warming you up, press subscribe. It costs less than the heating.
+s6|curious|And number 1 is still waiting. Think of a fireplace, a high ceiling, and very cold feet.||And number one is still waiting. Think of a fireplace, a high ceiling, and very cold feet.
+s7|clear|Number 4. The end terrace. 65.8. It looks like a terrace, but one side is out in the wind.||Number four. The end terrace. Sixty-five point eight. It looks like a terrace, but one side is out in the wind.
+s7|story|A whole extra wall of bricks, facing January. And the wind does not knock.
+s7|warm|If that is you, check that side first. Look for a cold patch, a damp corner, a gap around a pipe.
+s7|story|End terraces often have a side gate, and a little alley the wind loves.
+s7|warm|Some people put a bookcase on that outside wall. Leave a small gap, so damp cannot hide behind it.
+s8|clear|Number 3. The bungalow. 65. Your nan's favourite.||Number three. The bungalow. Sixty-five. Your nan's favourite.
+s8|surprised|The word comes from Bangla. It meant a house in the style of Bengal, in a much warmer place.
+s8|story|Britain took the idea, and put it by the cold sea. The first one here was in 1869.||Britain took the idea, and put it by the cold sea. The first one here was in eighteen sixty-nine.
+s8|clear|The problem: one floor, so a very big roof for the space you live in. Heat goes up, and the roof is right there.
+s8|warm|So a bungalow loves loft insulation more than any home on this list.
+s8|story|Bungalows also have one more thing. No stairs. So no landing to lose your heat into.
+s8|surprised|And no stairs to fall down, which is why so many people want one.
+s9|clear|Number 2. The converted flat. A big old house, cut into small homes. 63.4.||Number two. The converted flat. A big old house, cut into small homes. Sixty-three point four.
+s9|surprised|5 in every 100 have a serious cold hazard. That is the highest of any shape.||Five in every hundred have a serious cold hazard. That is the highest of any shape.
+s9|story|Tall ceilings, old windows, and a room that used to be someone's dining room.
+s9|joke|Now it is your bedroom, kitchen and office. Very grand. [JOKE]
+s9|clear|Look at your windows. A single sheet of glass lets heat out very fast.
+s9|warm|If you cannot change them, thick curtains help. Close them at night, open them for the sun.
+s10|curious|And number 1. It is not a shape at all. It is an age.||And number one. It is not a shape at all. It is an age.
+s10|surprised|Any home built before 1919 scores just 60. Terraced, semi or detached.||Any home built before nineteen nineteen scores just sixty. Terraced, semi or detached.
+s10|clear|Now watch the other ages. 1919 to 1944: 65. The 1950s and 60s: 67. The 1970s: 68.||Now watch the other ages. Nineteen nineteen to nineteen forty-four, sixty-five. The nineteen fifties and sixties, sixty-seven. The nineteen seventies, sixty-eight.
+s10|clear|The 1990s: 71. The 2000s: 76. And after 2013: 78. Every step newer, warmer.||The nineteen nineties, seventy-one. The two thousands, seventy-six. And after twenty thirteen, seventy-eight. Every step newer, warmer.
+s11|curious|Why are the old ones so cold? Walls. Most old houses have one solid wall of brick.
+s11|story|The cavity wall, two walls with a gap between, only became common in the 1920s.||The cavity wall, two walls with a gap between, only became common in the nineteen twenties.
+s11|surprised|And bricks used to be taxed. From 1784 to 1850, you paid by the thousand.||And bricks used to be taxed. From seventeen eighty-four to eighteen fifty, you paid by the thousand.
+s11|story|So were windows, from 1696 to 1851. Some owners just bricked them up. Look for a blank square.||So were windows, from sixteen ninety-six to eighteen fifty-one. Some owners just bricked them up. Look for a blank square.
+s11|joke|No window, no tax, no view. A very British solution. [JOKE]
+s11|curious|And before gas, most rooms were heated by a fire. Every chimney is a hole to the sky.
+s11|story|Some old homes still have one in every room, doing nothing but letting the warm air escape.
+s12|clear|Tudor, Georgian, Victorian, Edwardian? Gorgeous. And all four sit in that same cold group, before 1919.||Tudor, Georgian, Victorian, Edwardian? Gorgeous. And all four sit in that same cold group, before nineteen nineteen.
+s12|warm|Tudor: black beams and small windows. Georgian: tall, neat, everything in a straight line.
+s12|warm|Victorian: bay windows and decorated brick. Edwardian: wider halls, porches and more light.
+s12|curious|And that porch is not just for wellies. A second door traps the warm air when you come in.
+s12|story|The landing, at the top of the stairs, is where all your warm air goes to meet.
+s12|joke|A very popular room. Nobody has ever sat in it. [JOKE]
+s12|surprised|Now, a short detour. In Oxford, some students still sleep in a building from the 1300s.||Now, a short detour. In Oxford, some students still sleep in a building from the thirteen hundreds.
+s12|story|Merton College calls it Mob Quad. Seven hundred years of students, and seven hundred years of cold feet.
+s12|joke|You think your window is draughty? Theirs was built before glass was cheap. [JOKE]
+s13|firm|So what can you do tonight? There is a cold health alert across England until 4 January.||So what can you do tonight? There is a cold health alert across England until the fourth of January.
+s13|clear|Heat the room you use. Aim for at least 18 degrees, especially for older people.||Heat the room you use. Aim for at least eighteen degrees, especially for older people.
+s13|clear|Close the curtains at dusk. Stop the draught under the door. Keep the loft insulation in mind.
+s13|warm|And check on a neighbour who lives alone. A knock on the door is free.
+s14|curious|So, what is your house? Flat, terrace, semi, detached, or your nan's bungalow?
+s14|warm|Tell us in the comments how cold your coldest room gets. Share this with someone in a cold house, and subscribe.
