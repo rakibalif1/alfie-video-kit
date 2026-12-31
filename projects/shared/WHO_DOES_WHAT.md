@@ -6,7 +6,7 @@
 | **PRIORITY 3** UK cities 2027 (projects/cities2027/HANDOVER.md, due 2 Jan 12:00) | "World War video hooks" | IN PRODUCTION since 30 Dec 21:40 UTC (photos first) |
 | Highest paying UK jobs without a degree 2027 (projects/jobs2027, for 3 Jan 12:00) | "World War video hooks" | NEW SOUND VERSION IN PRODUCTION since 31 Dec 00:55 UTC (for 1 Jan), then cities |
 | Every way to buy a car, ranked (projects/buycar, SENT 30 Dec, replaces carfinance + carloan) | "UK driving and car finance / housing" | DONE, pack sent 30 Dec |
-| Car insurance in all 17 parts of the UK, ranked (projects/carinsurance3, replaces carinsurance2) | same chat | IN PRODUCTION: re-recorded for the new joke, music and ending rules |
+| Car insurance in all 17 parts of the UK, ranked (projects/carinsurance3, replaces carinsurance2) | same chat | DONE, pack sent 31 Dec 2026 |
 | Every type of British house, ranked by cold (projects/houses, work folder /home/user/houses; no upload day yet, after 4 Jan) | "Account skills and memory check" (owner 31 Dec: start now) | IN PRODUCTION since 31 Dec 00:45 UTC |
 | Then: universities, UK history, surnames under the shared rules | same chat | after the two car films |
 
