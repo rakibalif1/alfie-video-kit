@@ -25,7 +25,7 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 7 Jan 12:00 | Arsenal | club | pack sent; check table and rumours on 6 Jan night |
 | 10 Jan 10:00 | English Ballon d'Or winners | player | PACK SENT 31 Dec. Thumbnail: Kane in profile + real golden ball, strong blue, white "4TH?!", yellow "KANE: ONLY" |
 | 12 Jan 12:00 | 24 champions | all | is on 9 Jan, move; old thumbnail |
-| 14 Jan 12:00 | Chelsea | club | TO FINISH |
+| 14 Jan 12:00 | Chelsea | club | PACK SENT 31 Dec. Thumbnail: Todd Boehly, pink, two red hotels, "SAME OWNER?!" (B aerial photo with hotels, C green £262M) |
 | 17 Jan 10:00 | football brothers (Bellingham) | player | TO MAKE |
 | 20 Jan 12:00 | Championship by age | all | pack sent |
 | 23 Jan | one club, chosen from the numbers of City and Arsenal | club | open |

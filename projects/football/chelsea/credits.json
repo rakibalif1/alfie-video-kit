@@ -650,7 +650,7 @@
 "obk07": [
 "Old bicycles2.jpg",
 "CC BY-SA 1.0",
-"",
+"LoopZilla",
 "https://commons.wikimedia.org/wiki/File:Old_bicycles2.jpg"
 ],
 "obn03": [
@@ -770,7 +770,7 @@
 "ogp03": [
 "Das Prestel Architekturspiel.JPG",
 "CC BY-SA 3.0",
-"",
+"François Haffner",
 "https://commons.wikimedia.org/wiki/File:Das_Prestel_Architekturspiel.JPG"
 ],
 "ogp06": [
@@ -916,12 +916,6 @@
 "CC BY-SA 4.0",
 "Bryan Berlin",
 "https://commons.wikimedia.org/wiki/File:Reece_James_England_v_Ghana_23_June_2026-228.jpg"
-],
-"rjm03": [
-"Reece James England v Ghana 23 June 2026-248.jpg",
-"CC BY-SA 4.0",
-"Bryan Berlin",
-"https://commons.wikimedia.org/wiki/File:Reece_James_England_v_Ghana_23_June_2026-248.jpg"
 ],
 "rjm05": [
 "Reece James England v Ghana 23 June 2026-297.jpg",
@@ -1070,7 +1064,7 @@
 "stm30": [
 "Chelsea stand.jpg",
 "CC BY 2.0",
-"",
+"inkiboo",
 "https://commons.wikimedia.org/wiki/File:Chelsea_stand.jpg"
 ],
 "stm31": [
@@ -1120,6 +1114,12 @@
 "CC BY 2.0",
 "Erik Drost",
 "https://commons.wikimedia.org/wiki/File:Stamford_Bridge_(5987365532).jpg"
+],
+"stm54": [
+"Stamford Bridge 0066.JPG",
+"Public domain",
+"Wassssuuuup! at English Wikipedia",
+"https://commons.wikimedia.org/wiki/File:Stamford_Bridge_0066.JPG"
 ],
 "stm55": [
 "Stamford Bridge 1.jpg",
@@ -1348,5 +1348,11 @@
 "CC BY-SA 2.0",
 "Anthony Parkes",
 "https://commons.wikimedia.org/wiki/File:Stamford_Bridge_-_Home_of_Chelsea_FC_-_geograph.org.uk_-_5775784.jpg"
+],
+"tbo02": [
+"Todd Boehly at 2026 SXSW London 02.jpg",
+"CC BY-SA 4.0",
+"DavidPMaynard",
+"https://commons.wikimedia.org/wiki/File:Todd_Boehly_at_2026_SXSW_London_02.jpg"
 ]
 }
