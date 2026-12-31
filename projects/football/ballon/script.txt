@@ -12,7 +12,7 @@ s2|B|dry|Today, a hundred pounds buys a footballer about half a shoelace.[J]
 s3|B|clear|Thirteen and twelve belong together. Steven Gerrard and Frank Lampard, two thousand and five.
 s3|B|story|Gerrard had just lifted the European Cup after the miracle of Istanbul. Lampard had just won the league with Chelsea. The final count. Lampard, one hundred and forty-eight. Gerrard, one hundred and forty-two.
 s3|B|curious|Second and third in the whole world. So who beat them? Ronaldinho, with two hundred and twenty-five.
-s3|B|tell|Now do the maths. Put the two Englishmen together, and they beat him easily. Two hundred and ninety. They took the golden ball from each other.
+s3|B|tell|Now do the maths. Put the two Englishmen together, and they beat him easily. Two hundred and ninety. Maybe they took the golden ball from each other.
 s3|B|dry|England had the second and the third best player on earth, and still could not decide who should pass to whom.[J]
 s4|B|clear|Eleven. Jimmy Greaves, nineteen sixty-three.
 s4|B|tell|Tottenham win a European trophy, the first English club ever to do it, and Greaves scores twice in the final. He finishes third.
@@ -36,7 +36,7 @@ s9|B|warm|By the way, nobody on this list ever asked for your vote. I do. If you
 s10|B|curious|Now only winners are left. Five of them, sorted by how far ahead they were, in percent. Because points were small in the old days, and they are huge today.
 s10|B|clear|Five. Bobby Charlton, nineteen sixty-six.
 s10|B|story|World champion. He scored both goals in the semi-final against Portugal. And the man who cried that night was Eusébio.
-s10|B|shock|Five months later they count the votes. Charlton, eighty-one. Eusébio, eighty.
+s10|B|surprised|Five months later they count the votes. Charlton, eighty-one. Eusébio, eighty.
 s10|B|tell|Charlton was second in the next year. And second again in the year after, this time behind his own team-mate, George Best.
 s11|B|clear|Four. Harry Kane, twenty twenty-six.
 s11|B|story|As a boy he was sent away on loan four times. Orient, Millwall, Norwich, Leicester. In twenty twenty-six he scored seventy-three goals in sixty-five matches.
@@ -47,13 +47,13 @@ s12|B|story|Look who was behind him. Alfredo Di Stéfano. Raymond Kopa. Ferenc P
 s12|B|dry|And then he played on until he was fifty. At fifty, I groan when I pick up a sock.[J]
 s13|B|clear|Two. Michael Owen, two thousand and one.
 s13|B|story|The cup final. Arsenal are winning, and seven minutes are left. Owen scores. Owen scores again. Then he flies to Munich, and scores three against Germany.
-s13|B|shock|Germany one, England five.
+s13|B|surprised|Germany one, England five.
 s13|B|tell|Five trophies in one year. Thirty-six points ahead of Raúl. After him, England waited a quarter of a century.
 s14|B|clear|And number one.
 s14|B|story|A small forward from near Doncaster. In nineteen seventy-six he is fourth. Then he leaves Liverpool as champion of Europe, and goes to Hamburg, for a British record. Half a million pounds. In nineteen seventy-seven he is second. He misses the golden ball by three points.
 s14|B|tell|The fans in Hamburg call him Mighty Mouse. He even records a pop song, and it reaches the top ten in Germany. In nineteen seventy-eight he wins it. In nineteen seventy-nine Hamburg are champions, and he wins it again.
-s14|B|shock|One hundred and eighteen points. The second had fifty-two. More than double.
+s14|B|surprised|One hundred and eighteen points. The second had fifty-two. More than double.
 s14|B|warm|Fourth. Second. First. First. No other Englishman has won it twice.
-s14|B|quiet|Kevin Keegan died in July twenty twenty-six. He was seventy-five. Three months later, in London, Harry Kane lifted the golden ball. The first Englishman in twenty-five years. The mouse had kept the door open.
+s14|B|quiet|Kevin Keegan died in July twenty twenty-six. He was seventy-five. Three months later, in London, Harry Kane lifted the golden ball. The first Englishman in twenty-five years. Somebody had shown him that it can be done.
 s15|B|curious|So who is next? Bellingham? Or a boy who is still out on loan somewhere tonight? Write your name in the comments, and tell me what you want to see on this channel.
 s15|B|warm|Send this to the friend who still says that somebody was robbed. And subscribe to Clubopedia.
