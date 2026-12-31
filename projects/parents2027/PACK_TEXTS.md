@@ -10,18 +10,18 @@ CHAPTERS
 0:44 How this list is counted
 0:55 71 to 61: and India
 1:20 Mistake 1: money from nowhere
-1:43 59 to 43, and mistake 2
-2:14 38 to 29: the strangest one
-2:36 Mistake 3, and three myths
-3:14 28 to 20: Nigeria and Ghana
-3:30 What a no costs
-4:03 Mistake 4: two stories
-4:19 17 to 7: a coin in the air
-4:50 Mistake 5: 10 years
-5:06 Numbers 6, 5 and 4
-5:24 The top 3
-5:46 The closed door
-6:10 Refused? Do this
+1:45 59 to 43, and mistake 2
+2:16 38 to 29: the strangest one
+2:39 Mistake 3, and three myths
+3:18 28 to 20: Nigeria and Ghana
+3:34 What a no costs
+4:10 Mistake 4: two stories
+4:27 17 to 7: a coin in the air
+4:57 Mistake 5: 10 years
+5:13 Numbers 6, 5 and 4
+5:31 The top 3
+5:53 The closed door
+6:17 Refused? Do this
 
 OFFICIAL LINKS (free)
 Standard Visitor visa: https://www.gov.uk/standard-visitor
@@ -37,13 +37,13 @@ General information, December 2026. This is not legal advice. Always check GOV.U
 PICTURES
 Wikimedia Commons and Negative Space (CC0). Photographers:
 CC BY 1.0: Peter Astbury
-CC BY 2.0: Annabel Symington, Charles Barilleaux, Chris Gladis, Dennis Sylvester Hurd, dpu-ucl, Jim Kelly, John Pavelka, Jon Rawlinson, Julius Cruickshank, Ken Mayer, kungfujen, M Dreibelbis, Martijn.Munneke, Michael Ocampo, morebyless, Moyan Brenn, Nina R, Paul Balfe, philosophyfootball, Photo Dharma, red.raleigh, Reg Natarajan, Split the Kipper, Tim Reckmann, UK Home Office, William Warby, 總統府
+CC BY 2.0: Andreas Kollegger, Annabel Symington, Charles Barilleaux, Chris Gladis, Dennis Sylvester Hurd, dpu-ucl, Jim Kelly, John Pavelka, Jon Rawlinson, Julius Cruickshank, Ken Mayer, kungfujen, M Dreibelbis, Martijn.Munneke, Michael Ocampo, morebyless, Moyan Brenn, Nina R, Paul Balfe, philosophyfootball, Photo Dharma, R/DV/RS, red.raleigh, Reg Natarajan, Split the Kipper, Tim Reckmann, UK Home Office, William Warby, 總統府
 CC BY 3.0: Biswarup Ganguly, Daibo Taku, Edgar El, Editor5807, georama, giggel, Marc Ryckaert, Netaholic13, Paul Dober, Richard Townshend, Sailko, Sandra Jakobsson, seair21
-CC BY 4.0: Chris Booms, Gerd Eichmann, Globustut, Hasso Hohmann, Julian Herzog, Lynxano, Matt Brown, Philemon Niyomwungeli, UK Home Office, Vyacheslav Argenberg, روتانا مبارك
-CC BY-SA 2.0: Adam Jones, Andrew Abbott, Au Morandarte, Aubrey Morandarte, Bharath Kishore, Clay Gilliland, Dan Lundberg, David Martin, Hans Birger Nilsen, Harvey Barrison, Ian S, Jeremy Bolwell, Lewis Clarke, Luigi Rosa, N Chadwick, Neil Theasby, Noel Foster, Paul Hamilton, Peter Facey, Peter Trimming, Robin Sones, Rod Allday, Roger Cornfoot, Steph Gray, Stephen Craven, Stephen Richards
+CC BY 4.0: AIDEPCUL, Chris Booms, Gerd Eichmann, Globustut, Hasso Hohmann, Julian Herzog, Lynxano, Matt Brown, Philemon Niyomwungeli, UK Home Office, Vyacheslav Argenberg, روتانا مبارك
+CC BY-SA 2.0: Adam Jones, Andrew Abbott, Au Morandarte, Aubrey Morandarte, Bharath Kishore, Clay Gilliland, Dan Lundberg, David Martin, Hans Birger Nilsen, Harvey Barrison, Ian S, Jeremy Bolwell, Lewis Clarke, Luigi Rosa, N Chadwick, Neil Theasby, Noel Foster, Paul Hamilton, Peter Facey, Peter Trimming, Robin Sones, Rod Allday, Rod Waddington, Roger Cornfoot, Steph Gray, Stephen Craven, Stephen Richards
 CC BY-SA 2.5: Guido Sohne
-CC BY-SA 3.0: Ahmad Faiz Mustafa, Bartosh.s, Behniar, Bernard Gagnon, Berthold Werner, CEphoto, ClicksByMohammadOmer, Diego Delso, Dirk Ingo Franke, Don Ramey Logan, DXR, Editor5807, ermell, GC, Hussein Kefel, J.Ligero & I.Barrios, Jaffnaanna, Jakub Hałun, Jnpet, kallerna, KMJ, Lasse Fuss, Mtaylor848, Noble, Pudelek, Rjruiziii, Sunnya343, Thamizhpparithi Maari, Thomas Wolf, Vish Seshadri, White Writer, Wolfgang H. Wögerer, Михайло Пецкович
-CC BY-SA 4.0: Abd Alsattar Ardati, AbdusSobur, Acabashi, Aduragbemio Oladapo, AhmadElhan, ALA BOUCHOU, Amir Pashaei, Ansgar Wernst, Antonina Vyshnevska, Axmadyare, Benzita Abdelhadi, Bernard Gagnon, Bijay Chaurasia, Carsten Steger, CEphoto, Chelsea van de Wynckel, Chise95, Chris Light, commonsabhay, Crisco 1492, Dekanski, Diego Delso, DiscoA340, Diyar Muhammed, Dmitry Makeev, Dominic Nelson, Em-mustapha, FaarisAdam, Faj2323, Gannu03, GATETE Pacifique, Gbengenee, Gerd Eichmann, Gpkp, Gzzz, Hannes Grobe, Hansueli Krapf, ImSonyR9, Ivana Djokic 1, Jamie Leo Murray, Kabelleger / David Gubler, kallerna, KENECHI ADINNU, King of Hearts, Kohut Gyula, Koshkinhome, Kritzolina, Kulbahman, LilyPlant, Lokeswaran Kaliyappan, Marcin Konsek, Marco Gualazzini, Martin Schibbye, mattbuck, Matti Blume, Michael Barera, MoussaFernandez, Myrtoulina, Necip burak akpınar, Omoeko Media, Personigo, Photograph by Mike Peel, Rao Umair Khan, Rbrechko, S.M.M.Musabbir Uddin, Sagad~arwiki, Shokria81, SpeakingArch, Steffen Schmitz, Suyash Dwivedi, T.K. Naliaka, Tafsir207, Tanvir Rahat, Timothy Akolamazima, tsrbd, Vanmulondo, Yahya, Zakir350, Виктор Пинчук, Никонико962
+CC BY-SA 3.0: Ahmad Faiz Mustafa, Bartosh.s, Behniar, Bernard Gagnon, Berthold Werner, CEphoto, ClicksByMohammadOmer, Cpc chine, Diego Delso, Dirk Ingo Franke, Don Ramey Logan, DXR, Editor5807, ermell, GC, Hussein Kefel, J.Ligero & I.Barrios, Jaffnaanna, Jakub Hałun, Jnpet, kallerna, KMJ, Lasse Fuss, Mtaylor848, Noble, Prenn, Pudelek, Rjruiziii, Sunnya343, Thamizhpparithi Maari, Thomas Wolf, Vish Seshadri, White Writer, Wolfgang H. Wögerer, Михайло Пецкович
+CC BY-SA 4.0: Abd Alsattar Ardati, AbdusSobur, Acabashi, Admiral Rolland, Aduragbemio Oladapo, AhmadElhan, ALA BOUCHOU, Amir Pashaei, Ansgar Wernst, Antonina Vyshnevska, Axmadyare, Benzita Abdelhadi, Bernard Gagnon, Bijay Chaurasia, Carsten Steger, CEphoto, Chabe01, Chelsea van de Wynckel, Chise95, Chris Light, Clemens Stockner, commonsabhay, Crisco 1492, Dekanski, Diego Delso, DiscoA340, Diyar Muhammed, Dmitry Makeev, Dominic Nelson, Em-mustapha, FaarisAdam, Faj2323, Gannu03, GATETE Pacifique, Gbengenee, Gerd Eichmann, Gpkp, Gzzz, Hannes Grobe, Hansueli Krapf, Hodroj Houssein, ImSonyR9, Ivana Djokic 1, Jamie Leo Murray, Kabelleger / David Gubler, kallerna, KENECHI ADINNU, King of Hearts, Kohut Gyula, Koshkinhome, Kritzolina, Kulbahman, LilyPlant, Lokeswaran Kaliyappan, Louna Morin, MaNZ345, Marcin Konsek, Marco Gualazzini, Martin Schibbye, mattbuck, Matti Blume, Michael Barera, MikSed, Milan Bališin, MoussaFernandez, Myrtoulina, Necip burak akpınar, Omoeko Media, Personigo, Photograph by Mike Peel, Rao Umair Khan, Rbrechko, S.M.M.Musabbir Uddin, Sagad~arwiki, ShahzaibAkhan, Shokria81, SpeakingArch, Steffen Schmitz, Suyash Dwivedi, T.K. Naliaka, Tafsir207, Tanvir Rahat, Timothy Akolamazima, tsrbd, Vanmulondo, Yahya, Zakir350, Виктор Пинчук, Никонико962
 Photos are cropped and coloured. Every title and link: CREDITS file on request.
 
 #UKVisa #VisitorVisa #UKVisa2027

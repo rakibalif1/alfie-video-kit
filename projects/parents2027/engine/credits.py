@@ -4,6 +4,7 @@ H='/home/user/par/';F=H+'full/';s=open(F+'page/spec.js').read()
 TH=open('/home/user/alfie-video-kit/projects/parents2027/thumbs.mjs').read()
 U=re.findall(r"'(\w+?)(?:@[^']*)?'",s[s.index('function SPEC'):])+re.findall(r"(?:im|PP)\('(\w+)'",TH)
 W={a.strip():b.strip() for a,b in (l.replace('_',' ',0).split('|',1) for l in open(F+'want_all.txt') if '|' in l)};L=json.load(open(F+'lic.json'));C=json.load(open(F+'cc0used.json'));M={}
+U=U+json.load(open(F+'shots.json'))
 U=[u for u in dict.fromkeys(U) if u in {l.split('|')[0].strip() for l in open(F+'want_all.txt')} or u in C]
 A=[];G=collections.defaultdict(list);bad=[]
 W={k:v.replace('_',' ') for k,v in W.items()}
