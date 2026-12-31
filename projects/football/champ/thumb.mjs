@@ -7,5 +7,5 @@ const html=t=>`<style>@font-face{font-family:B;src:url(data:font/woff2;base64,${
 <img src="${img('wre.png')}" style="left:26px;top:96px;height:400px;transform:rotate(-5deg);filter:drop-shadow(0 0 5px #fff) drop-shadow(0 14px 22px #0009)"><img src="${img('sto.png')}" style="left:934px;top:120px;height:372px;transform:rotate(5deg);filter:drop-shadow(0 0 5px #fff) drop-shadow(0 14px 22px #0009)">
 <img src="${img('cut/rr33.png')}" style="left:75px;top:52px;width:1130px;filter:drop-shadow(0 0 4px #fff) drop-shadow(0 0 22px #fff8) contrast(1.06) brightness(1.1)">
 <div class=f style="background:linear-gradient(0deg,rgba(60,8,0,.95) 0 170px,transparent 330px)"></div>
-<div style="left:0;width:1280px;text-align:center;top:458px;font-size:240px;line-height:1;letter-spacing:-.01em;color:#fff6e4;text-shadow:0 10px 26px #000a">${t}</div>`;
+<div style="left:34px;top:500px;font-size:186px;line-height:1;letter-spacing:-.01em;color:#fff6e4;text-shadow:0 10px 26px #000a">${t}</div>`;
 const br=await chromium.launch(),p=await br.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});await p.setContent(html('WRONG AGE?'));await p.waitForTimeout(400);await p.screenshot({path:'best.jpg',type:'jpeg',quality:90});await br.close();

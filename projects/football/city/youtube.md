@@ -1,8 +1,7 @@
 # TITLE (recommended)
-Man City Could Be LAST by February: The 958-Page Judgment
+Man City Could Finish LAST: What the 958-Page Judgment Really Says
 
 Other titles for a later test:
-- Man City Are Second. By February They Could Be Last
 - Man City's 958-Page Judgment, Explained in 10 Minutes
 - What Happens to Man City (and Haaland) in January?
 
