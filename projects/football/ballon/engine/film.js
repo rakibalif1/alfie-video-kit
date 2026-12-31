@@ -15,7 +15,7 @@ line(3,2,'rgo',{'-':'lam04','So':'rgo05'},[['T','Second-.1','2ND AND 3RD','So-.1
 line(3,3,'ger',{'-':'ger15','Put':'lam22','Two/2':'ger12','Maybe':'lam23'},[['V','beat-.1','GERRARD + LAMPARD',290,'RONALDINHO',225,'Maybe-.1'],['R','took-.1','THEY ROBBED EACH OTHER ?']]);
 line(3,4,'ger',{'-':'ger14','could':'lam11'},[['R','pass-.1','WHO PASSES TO WHOM ?']]);
 club2(4,11,'JIMMY GREAVES',50,0,'sixty');line(4,0,'gre',{'-':'gre01'});
-line(4,1,'gre',{'-':'gre23','first':'cha14','Greaves':'gre07','He':'gre20'},[['Y','first-.1','THE FIRST ENGLISH CLUB','and-.1'],['T','third-.1','THIRD']]);
+line(4,1,'gre',{'-':'gre23','first':'cha14','Greaves':'gre07','He':'gre08'},[['Y','first-.1','THE FIRST ENGLISH CLUB','and-.1'],['T','third-.1','THIRD']]);
 line(4,2,'yas',{'-':'yas07','goalkeeper':'yas05','In':'yas04'},[['V','Yashin-.1','YASHIN',73,'GREAVES',50,'In-.1'],['R','only-.1','THE ONLY GOALKEEPER EVER']]);
 club2(5,10,'DAVID BECKHAM',154,0,'ninety');line(5,0,'bec',{'-':'bec31'});
 line(5,1,'bec',{'-':'bec10','cup':'bec11','corners':'bec06','right':'bec02'},[['Y','everything-.1','ALL THREE TROPHIES','Two-.1'],['T','corners-.1','A BECKHAM CORNER, 1999','both-.1']]);
@@ -55,5 +55,5 @@ line(14,2,'kee',{'-':'hbg10','Mighty':'kee13','He':'hbg11','pop':'kee10','wins':
 line(14,3,'rum',{'-':'rum03','second':'rum01'},[['V','eighteen-.1','KEEGAN',118,'RUMMENIGGE',52]]);
 club2(14,1,'KEVIN KEEGAN',118,0,'Fourth',4);line(14,4,'kee',{'-':'kee03','Second+.45':'kee01','First+.4':'kee22','twice':'blk04'},[],{s:2.8});
 line(14,5,'kee',{'-':'kee09','He':'kee11','Three':'pal07','Harry':'kan09','first':'kan14','Somebody':'kee23','can':'kee06'},[['T','Kevin-.1','KEVIN KEEGAN, 1951 TO 2026','Three-.1'],['Y','first-.1','FIRST IN 25 YEARS','Somebody-.1']],{s:2.8});
-line(15,0,'x',{'-':'bel06','Or':'bk_dust','loan':'ori01','Write':'bel21','tell':'lin13'},[['R','next-.1','WHO IS NEXT ?','Bellingham-.1'],['T','comments-.1','TELL ME IN THE COMMENTS']]);
+line(15,0,'x',{'-':'bel06','Or':'pus03','loan':'ori01','Write':'bel21','tell':'lin13'},[['R','next-.1','WHO IS NEXT ?','Bellingham-.1'],['T','comments-.1','TELL ME IN THE COMMENTS']]);
 line(15,1,'x',{'-':'bk_tablef','robbed':'tro08','subscribe':'tro37','Clubopedia+1':'kan24','Clubopedia+2.4':'tro18','Clubopedia+3.8':'bel25','Clubopedia+5.2':'tro05','Clubopedia+6.6':'kan15','Clubopedia+8':'tro30','Clubopedia+9.4':'tro06'},[['R','robbed-.1','ROBBED ?','And-.1'],['Y','subscribe-.1','SUBSCRIBE','Clubopedia+1.3']]);
