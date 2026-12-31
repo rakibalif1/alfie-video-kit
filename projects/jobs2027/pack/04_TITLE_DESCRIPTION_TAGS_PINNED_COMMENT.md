@@ -40,15 +40,15 @@ Checked in December 2026. General information, not career, visa or financial adv
 
 PICTURES
 Wikimedia Commons, Geograph photographers and Negative Space (CC0). Photographers:
-CC BY 2.0: btphotosbduk, Charles Nadeau, Duncan Harris, Garry Knight, Herry Lawford, jeffdjevdet, Jeremy Segrott, John Pannell, Jordanhill School D&T Dept, Kai Hendry, Ken Mist, kitmasterbloke, Matt Brown, MTA Capital Construction Mega Pr, neiljs, Seph, Shixart1985, Terry, Winky
-CC BY 2.5: No machine-readable author provi, Oxyman, oyxman
-CC BY 3.0: Marek Ślusarczyk, Ozo, Roger Carvell
-CC BY 4.0: APK, Celsoazevedo, Chlorosis, kitmasterbloke, User:HarJIT
-CC BY-SA 2.0: Andrew Dunn, Bill Booth, Christopher Hilton, Christopher Ware, Clive Warneford, D_M_D, David Howard, DS Pugh, Eric Jones, Freggs, Henry Spooner, James West, John Chorley, John M, Jonathan Wilkins, Joshua Brown, Karl and Ali, Kevin Page, Neil Owen, Phillip Perry, phogel, Richard Hoare, RichTea, Robert Scarth, Robin Stott, Robin Webster, Roger Cornfoot, roger geach, Rosemary Oakeshott, Southbanksteve, Stephen Craven, Stephen McKay, Steve Daniels, Steve F, Steve Partridge, Steven Birks, Thomas Nugent, West Midlands Police
+CC BY 2.0: 35mmMan, Ashley Van Haeften, btphotosbduk, Charles Nadeau, Duncan Harris, Elsie esq., Garry Knight, Graham Mitchell, Herry Lawford, Highways Agency, jeffdjevdet, Jeremy Segrott, John Pannell, Jordanhill School D&T Dept, Kai Hendry, Ken Mist, kitmasterbloke, Mark Kobayashi-Hillary, Matt Brown, MTA Capital Construction Mega Pr, neiljs, Seph, Shixart1985, SmoIchopper, Terry, Winky
+CC BY 2.5: Lloyd's of London, No machine-readable author provi, Oxyman, oyxman
+CC BY 3.0: Marek Ślusarczyk, Mikehume, Ozo, Roger Carvell, Virgin Trains East Coast
+CC BY 4.0: APK, Celsoazevedo, Chlorosis, kitmasterbloke, UK Home Office, User:HarJIT
+CC BY-SA 2.0: Andrew Dunn, Bill Booth, Chris Upson, Christopher Hilton, Christopher Ware, Clive Warneford, D_M_D, David Hawgood, David Howard, DS Pugh, E Gammie, Eric Jones, Freggs, Graham Robson, Henry Spooner, Jaggery, James Mitchell, James West, John Chorley, John M, Jonathan Thacker, Jonathan Wilkins, Joshua Brown, Karl and Ali, Kevin Page, Lars Plougmann, Neil Owen, Paul Harrop, Paul Holloway, Phillip Perry, phogel, Richard Hoare, Richard Law, Richard Webb, RichTea, Rob Hodgkins, Robert Lamb, Robert Scarth, Robin Stott, Robin Webster, Roger Cornfoot, roger geach, Rosemary Oakeshott, South Yorkshire Fire & Rescue, Southbanksteve, Stephen Craven, Stephen McKay, Steve Daniels, Steve F, Steve Partridge, Steven Birks, Thomas Nugent, West Midlands Police
 CC BY-SA 2.5: Mark Brouwer
-CC BY-SA 3.0: Alcook101, Atlantic Training LLC, Diliff, Dimitri Hon, ELRS&T, JamesF, Lobster1, mattbuck, Matthew Kimemia, Oxfordian Kissuth, Patrice78500, Photograph: Phychem, Rodhullandemu, Thamizhpparithi Maari, Zureks
+CC BY-SA 3.0: Alcook101, Atlantic Training LLC, derivative work: TimTay, Diliff, Dimitri Hon, ELRS&T, http://www.wyrdlight.com Author:, JamesF, Kkempton, Lobster1, Magnus Manske, mattbuck, Matthew Kimemia, Oxfordian Kissuth, Patrice78500, Photograph: Phychem, Rodhullandemu, Thamizhpparithi Maari, Zureks, Сергей Михель
 CC BY-SA 3.0 de: Túrelio
-CC BY-SA 4.0: Acabashi, Addshore, Ana Cordeiro Reis, Arcaist, Bread Bailey, Chris McKenna, Class 375601, Colin, Diliff, DoctorWhoEditor2, Foulger Rail Photos, G-13114, Gaspode the Wonder Dog 2, Geof Sheppard, Globalespresso, Goddaddy365, Jlasswell xoi, Joydeep Chakraborty, Leiem, Matt01273, Mauro Cateb, Mutney, No Swan So Fine, Partonez, Philafrenzy, Photograph by Mike Peel, Rodhullandemu, Rodw, Sebastiandoe5, Smiley.toerist, Southsea_Matt, Staffsfire, The joy of all things, The wub, Unodeaquí, Vysotsky, XxLuckyCxX
+CC BY-SA 4.0: Acabashi, Addshore, Ana Cordeiro Reis, Arcaist, Barry neeson, Bread Bailey, Chris McKenna, Class 375601, Colin, Dgriffs426, Diliff, DoctorWhoEditor2, Foulger Rail Photos, G-13114, Gaspode the Wonder Dog 2, Geof Sheppard, Globalespresso, Goddaddy365, Isaacgnjoroge, Jim262626, Jlasswell xoi, Joydeep Chakraborty, Leiem, Lestocq, Matt01273, Mauro Cateb, Mutney, No Swan So Fine, Partonez, PeterSkuce, Philafrenzy, Photograph by Mike Peel, Rodhullandemu, Rodw, Sebastiandoe5, Smiley.toerist, Southsea_Matt, Staffsfire, Tek monde, The joy of all things, The wub, Unodeaquí, Vysotsky, XxLuckyCxX
 Photos are cropped and coloured. Full list with links on request.
 
 #UKJobs #NoDegree #Salary
