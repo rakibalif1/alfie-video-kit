@@ -1,0 +1,6 @@
+import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');
+const F='/home/user/houses/full/',b=f=>fs.readFileSync(f).toString('base64');
+const html=`<style>@font-face{font-family:A;src:url(data:font/ttf;base64,${b(F+'page/f/anton.ttf')})}*{margin:0}body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:A}img,div{position:absolute}.t{line-height:1;white-space:nowrap;paint-order:stroke fill;-webkit-text-stroke:22px #04131c;filter:drop-shadow(0 10px 0 rgba(0,0,0,.5))}</style>
+<img src="data:image/jpeg;base64,${b(F+'page/pic/old24.jpg')}" style="left:0;top:-60px;width:1280px;filter:saturate(1.35) contrast(1.15) brightness(1.08)"><div style="inset:0;background:linear-gradient(0deg,rgba(3,16,30,.92),rgba(20,90,150,.18) 55%,rgba(3,16,30,.55))"></div>
+<div class=t style="left:44px;top:24px;font-size:150px;color:#fff">BUILT BEFORE 1919?</div><div class=t style="left:44px;top:430px;font-size:270px;color:#8fdcff">FREEZING!</div>`;
+process.chdir('/home/user/houses/thumbs');const br=await chromium.launch();const p=await br.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});await p.setContent(html);await p.evaluate(()=>document.fonts.ready.then(()=>1));await p.waitForTimeout(300);await p.screenshot({path:'C_built_before_1919.jpg',type:'jpeg',quality:92});await br.close();

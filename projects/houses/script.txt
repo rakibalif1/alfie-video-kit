@@ -17,13 +17,13 @@ s2|joke|That is why. [JOKE]
 s2|clear|The weak spot of a small block is often the stairwell. A front door that bangs open all day.
 s2|story|Every time it opens, your building takes a big, cold breath in.
 s3|clear|Number 7. The mid terrace. 67.8. The house in the middle of the row.||Number seven. The mid terrace. Sixty-seven point eight. The house in the middle of the row.
-s3|story|Two neighbours, two shared walls. It is like being hugged by strangers, all winter.
+s3|story|Two neighbours, two shared walls. All winter long, it is like being hugged by strangers.
 s3|clear|Terraces started in the late 1600s. After 1875, towns had to set rules for them, about space and drains.||Terraces started in the late sixteen hundreds. After eighteen seventy-five, towns had to set rules for them, about space and drains.
 s3|surprised|But here is the catch. More than 8 in every 100 mid terraces have damp. That is the worst figure on this list.||But here is the catch. More than eight in every hundred mid terraces have damp. That is the worst figure on this list.
 s3|warm|So dry your washing with a window open. A shirt on a radiator is a small rain cloud.
-s3|curious|And there is an even tighter terrace. The back-to-back. Houses joined on three sides.
+s3|curious|There is an even tighter terrace. The back-to-back. Houses joined on three sides.
 s3|story|One door, one front, and your neighbour behind the back wall. No back door. No back garden.
-s3|surprised|Most towns banned new ones by 1909. Leeds carried on building them into the 1930s.||Most towns banned new ones by nineteen oh nine. Leeds carried on building them into the nineteen thirties.
+s3|surprised|By 1909, most towns had banned new ones. But Leeds carried on building them into the 1930s.||By nineteen oh nine, most towns had banned new ones. But Leeds carried on building them into the nineteen thirties.
 s3|warm|Many are still lived in today, in Leeds and in Bradford.
 s4|clear|Number 6. The semi. 67. Half a house, and Britain's favourite.||Number six. The semi. Sixty-seven. Half a house, and Britain's favourite.
 s4|surprised|About 1 home in 3 in England is a semi. More than 7 million of them.||About one home in three in England is a semi. More than seven million of them.
@@ -36,14 +36,14 @@ s4|warm|If your bay is cold, look at the floor and the windows. A bay sticks out
 s4|story|And the front garden? A little strip that says: this is mine, please do not stand on it.
 s5|clear|Number 5. The detached house. 66.8. The one with no neighbours touching it.||Number five. The detached house. Sixty-six point eight. The one with no neighbours touching it.
 s5|surprised|That surprises people. The dream home loses heat through four walls, and a big roof.
-s5|firm|In the official survey, detached homes are more likely to be seriously cold than semis. About 4 in 100.||In the official survey, detached homes are more likely to be seriously cold than semis. About four in a hundred.
+s5|firm|In the official survey, detached homes are more likely to be seriously cold than semis. Roughly 4 out of every 100.||In the official survey, detached homes are more likely to be seriously cold than semis. Roughly four out of every hundred.
 s5|joke|You wanted privacy. The heat wanted privacy too. It left. [JOKE]
 s5|story|A detached house can have a room for everything. A study. A utility room. A spare room.
 s5|curious|And the box room. So small, you can touch both walls at once.
-s5|joke|Estate agents call it a bedroom. A very brave word. [JOKE]
+s5|joke|On the advert, it is a bedroom. What a brave word. [JOKE]
 s6|clear|Halfway. If this film is warming you up, press subscribe. It costs less than the heating.
 s6|curious|And number 1 is still waiting. Think of a fireplace, a high ceiling, and very cold feet.||And number one is still waiting. Think of a fireplace, a high ceiling, and very cold feet.
-s7|clear|Number 4. The end terrace. 65.8. It looks like a terrace, but one side is out in the wind.||Number four. The end terrace. Sixty-five point eight. It looks like a terrace, but one side is out in the wind.
+s7|clear|Now, number 4. The end terrace. 65.8. It looks like a terrace, but one side is out in the wind.||Now, number four. The end terrace. Sixty-five point eight. It looks like a terrace, but one side is out in the wind.
 s7|story|A whole extra wall of bricks, facing January. And the wind does not knock.
 s7|warm|If that is you, check that side first. Look for a cold patch, a damp corner, a gap around a pipe.
 s7|story|End terraces often have a side gate, and a little alley the wind loves.
@@ -68,7 +68,7 @@ s10|clear|The 1990s: 71. The 2000s: 76. And after 2013: 78. Every step newer, wa
 s11|curious|Why are the old ones so cold? Walls. Most old houses have one solid wall of brick.
 s11|story|The cavity wall, two walls with a gap between, only became common in the 1920s.||The cavity wall, two walls with a gap between, only became common in the nineteen twenties.
 s11|surprised|And bricks used to be taxed. From 1784 to 1850, you paid by the thousand.||And bricks used to be taxed. From seventeen eighty-four to eighteen fifty, you paid by the thousand.
-s11|story|So were windows, from 1696 to 1851. Some owners just bricked them up. Look for a blank square.||So were windows, from sixteen ninety-six to eighteen fifty-one. Some owners just bricked them up. Look for a blank square.
+s11|story|Windows were taxed too, from 1696 to 1851. Some owners just bricked them up. Look for a blank square.||Windows were taxed too, from sixteen ninety-six to eighteen fifty-one. Some owners just bricked them up. Look for a blank square.
 s11|joke|No window, no tax, no view. A very British solution. [JOKE]
 s11|curious|And before gas, most rooms were heated by a fire. Every chimney is a hole to the sky.
 s11|story|Some old homes still have one in every room, doing nothing but letting the warm air escape.
@@ -84,6 +84,6 @@ s12|joke|You think your window is draughty? Theirs was built before glass was ch
 s13|firm|So what can you do tonight? There is a cold health alert across England until 4 January.||So what can you do tonight? There is a cold health alert across England until the fourth of January.
 s13|clear|Heat the room you use. Aim for at least 18 degrees, especially for older people.||Heat the room you use. Aim for at least eighteen degrees, especially for older people.
 s13|clear|Close the curtains at dusk. Stop the draught under the door. Keep the loft insulation in mind.
-s13|warm|And check on a neighbour who lives alone. A knock on the door is free.
+s13|warm|Then check on a neighbour who lives alone. A knock on the door is free.
 s14|curious|So, what is your house? Flat, terrace, semi, detached, or your nan's bungalow?
 s14|warm|Tell us in the comments how cold your coldest room gets. Share this with someone in a cold house, and subscribe.
