@@ -15,7 +15,7 @@ CHAPTERS
 Did your club start with a cricket bat? Tell us in the comments, and tell us what you want to see on this channel. Send this to a friend who supports one of these clubs and subscribe to Clubopedia.
 
 HOW WE COUNT
-Years from the start of the cricket or rugby club to the start of football, as well as old records allow. Some first years are not certain, and historians do not always agree (Middlesbrough, Preston, Sheffield Wednesday, Crystal Palace). Eight clubs have a cricket story but no exact number, so they are not ranked.
+Years from the start of the cricket or rugby club to the start of football. Some first years are not certain, and historians do not always agree (Middlesbrough, Preston, Sheffield Wednesday, Crystal Palace). Eight clubs have no exact number, so they are not ranked.
 
 SOURCES
 Club history pages, Wikipedia club histories, englandsoldestfootballclubs.com, bradfordfc.org.uk, clarets-mad, The Beautiful History, blog.woolwicharsenal.co.uk
