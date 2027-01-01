@@ -1,3 +1,6 @@
+# TITLE (since 1 Jan 2027)
+What Happened to Football's Lost Stadiums?
+
 # TITLE (recommended)
 10 Lost Football Stadiums: What Stands There Now?
 

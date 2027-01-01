@@ -55,3 +55,4 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 
 - 1 Jan 2027 22 ORIGINAL CLUBS: new title and two 'ONLY 6' pictures (school/thumbs_v3.mjs: six badges; Bruno with six badges), test against the live three-face one. Click rate was 1.42% on 400 views. Check about 15 Jan.
 - 1 Jan 2027 later: owner's title 'Only 6 Premier League Clubs Never Left'; pictures now say '16 FELL' so they do not repeat the title. YouTube's 'NO DAYS MISSED' plane photo advised against.
+- 1 Jan 2027 LOST STADIUMS: title 'What Happened to Football's Lost Stadiums?', pictures '1966 RIGHT HERE' and 'PITCH TO GARDEN' (stadiums2/thumbs_v2.mjs; garden half is not the real Vetch garden). Before: 6,879 shown, 1.28% click rate.
