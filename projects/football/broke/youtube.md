@@ -1,4 +1,7 @@
-# TITLE (recommended)
+# TITLE (since 1 Jan 2027)
+Every Premier League Club Ranked by Risk of Going Broke (2026/27)
+
+First title, until 1 Jan:
 Which Premier League Club Is Closest to Going Broke? All 20 Ranked
 
 Other titles for a later test:
