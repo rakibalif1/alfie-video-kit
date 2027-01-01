@@ -1,4 +1,7 @@
-# TITLE (recommended)
+# TITLE (since 1 Jan 2027)
+22 Original Premier League Clubs: Who Never Left?
+
+First title (400 views, 1.42% click rate on 31 Dec):
 All 22 Original Premier League Clubs, Ranked: Who Never Left? (1992 to Now)
 
 Other titles for a later test:

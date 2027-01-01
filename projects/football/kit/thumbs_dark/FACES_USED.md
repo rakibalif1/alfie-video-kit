@@ -52,3 +52,5 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 
 - 1 Jan 2027 GOING BROKE, second change (owner asked, 1,400 views and flat): night podium, 1 in the middle with a glowing red ? shield, 3 Chelsea -£262M, 2 dark empty shield, WHO IS WORSE? (broke/thumb_v4.mjs; a flat green staircase before it was criticised as a rough bar chart). New title "Every Premier League Club Ranked by Risk of Going Broke (2026/27)". Reason: the old picture looked like a film about Chelsea only. Compare the views on 4 January; do not change again before.
 - 1 Jan 2027 evening: final GOING BROKE picture is the Blender 3D podium (2 left, 1 middle, Chelsea 3 right), WHO IS WORSE? (broke/thumb_v5.mjs + kit/blender/podium.py). The flat podium was not used.
+
+- 1 Jan 2027 22 ORIGINAL CLUBS: new title and two 'ONLY 6' pictures (school/thumbs_v3.mjs: six badges; Bruno with six badges), test against the live three-face one. Click rate was 1.42% on 400 views. Check about 15 Jan.
