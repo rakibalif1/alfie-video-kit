@@ -1,3 +1,6 @@
+# TITLE (since 1 Jan 2027)
+Every Premier League Club's Darkest Hour, Ranked
+
 # TITLE (recommended)
 Every Premier League Club at Its Lowest Point, Ranked (2026/27)
 
