@@ -1,0 +1,326 @@
+{
+ "location": "supermarket",
+ "tod": "day",
+ "crowd": "normal",
+ "gags": [
+  "clock",
+  "onion_trolley",
+  "reduced_sticker",
+  "wet_floor"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "basket",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 640
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 8,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 14,
+   "look": 44
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 20,
+   "look": "shopper"
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 57,
+   "x": 880,
+   "held": "basket"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 26
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "million"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 27
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 27,
+    "offset": 3.0
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 28
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "apprentices"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 30
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "payslip"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 26
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Pay"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "apprentices"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "First"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "minimum"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "ages"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "For money"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.6
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 26,
+    "text": "million"
+   },
+   "type": "search",
+   "x": 700,
+   "y": 90,
+   "text": "uk part time jobs for international students",
+   "until": {
+    "line": 27
+   }
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "minimum"
+   },
+   "type": "banner",
+   "x": 480,
+   "y": 70,
+   "text": "MINIMUM WAGE",
+   "until": {
+    "line": 28
+   }
+  },
+  {
+   "at": {
+    "line": 27,
+    "offset": 3.0
+   },
+   "type": "card",
+   "x": 160,
+   "y": 120,
+   "w": 240,
+   "text": "21 and over: £12.71",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 28,
+    "offset": 0.8
+   },
+   "type": "card",
+   "x": 160,
+   "y": 185,
+   "w": 240,
+   "text": "18 to 20: £10.85",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 28,
+    "offset": 2.4
+   },
+   "type": "card",
+   "x": 160,
+   "y": 250,
+   "w": 240,
+   "text": "Under 18: £8.00",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "apprentices"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 315,
+   "w": 240,
+   "text": "Apprentice: £8.00",
+   "shake": true,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "April"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 110,
+   "text": "CHANGES 1 APRIL",
+   "color": "#c4574f",
+   "until": {
+    "line": 29
+   }
+  },
+  {
+   "at": {
+    "line": 29
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Cafe, shop, warehouse",
+   "until": {
+    "line": 30
+   }
+  },
+  {
+   "at": {
+    "line": 30,
+    "text": "payslip"
+   },
+   "type": "banner",
+   "x": 480,
+   "y": 70,
+   "text": "NEXT: PAYSLIP",
+   "until": "end"
+  }
+ ]
+}

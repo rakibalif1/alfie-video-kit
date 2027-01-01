@@ -1,0 +1,2 @@
+# s2 THE 20-HOUR RULE v4. Pool: clock, campus, mmu, bigben, pounds, oxford, studwalk, bar. NO tokens/jars.
+Beats: 20 HOURS A WEEK ransom tiles + clock photo; GOV.UK glass card quote; HOLIDAYS = FULL-TIME sun + bigben; BELOW DEGREE: 10 HRS; NO WORK = NO WORK tape; £12.71 PER HOUR over pounds photo; £254.20 A WEEK counter counting up; week calendar Mon 4h Wed 4h Sat 12h filling to 20 with counter; Alfie 22 hours? red OVER THE LIMIT; COUNT YOUR HOURS. New photo every 2-3 s, sticker/pic every 1.5-2 s, ticker.

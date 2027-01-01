@@ -1,0 +1,77 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line (a laugh follows). M = the man from the museum
+s0|M|curious|On one side, a mouse. On the other side, a blue whale. And somewhere between them, your football club.
+s0|M|warm|Every fan says, we are a big club. So today, nobody is allowed to talk. We put all twenty Premier League clubs on a scale. And the scale only knows numbers.
+s0|M|clear|Five of them. Trophies. Seasons in the top division. People in the stadium. Money. And followers on the phone. The biggest club in each one gets twenty points. So a perfect giant has one hundred.
+s0|M|dry|And then, every club gets an animal of the right size. Some of you will be happy. Some of you will write me a letter.[J]
+s0|M|curious|And stay until the end. Because there, I take one thing off the scale, and suddenly, there is a new number one.[P0.6]
+s1|M|clear|Number twenty. The scale hardly moves. Eight points. Hull City is a mouse.
+s1|M|tell|No big trophy. And only six seasons in the top division, the fewest of all twenty. For the very first one, this club waited a hundred and four years.
+s1|M|dry|The nickname of Hull is, the Tigers. Nobody has told the mouse.[J]
+s2|M|clear|Number nineteen. Ten points. Bournemouth is a hedgehog. Small, but nobody likes to step on it.
+s2|M|tell|It has the smallest stadium in the league. About eleven thousand people come to a game. But in nineteen fifty-seven, Manchester United came for a cup game. And almost twenty-nine thousand people squeezed in, on the very same spot.
+s2|M|dry|If you dropped your sandwich that day, you never saw it again.[J]
+s3|M|clear|Number eighteen. Twelve points. Brentford is a squirrel. Small, quick, and very good at saving money.
+s3|M|tell|But once, it had terrible luck. In the season that ended in nineteen thirty, Brentford won every single home game in the league. Twenty-one out of twenty-one. And do you know what they got for it?
+s3|M|dry|Nothing. They finished second, and only the first team went up. A perfect year. Please try again.[J]
+s4|M|clear|Number seventeen. Fifteen points. Coventry is a hare. It was gone for twenty-five years, and suddenly, here it is again.
+s4|M|tell|One big cup, in nineteen eighty-seven. And one idea that came far too early. In nineteen sixty-five, the team played away, in Cardiff. So the club put giant screens on its own pitch, and more than ten thousand people came.
+s4|M|dry|Ten thousand people went to a football ground, to watch television.[J]
+s5|M|curious|And now it gets tight. The next four clubs are almost the same size. Between them, there is less than one point.
+s5|M|clear|Number sixteen. Eighteen points. Brighton is a goose.
+s5|M|tell|In nineteen ninety-seven, this club had lost its stadium, and played its home games in another town. One day, one thousand and twenty-five people came. Today, it is thirty-one thousand.
+s5|M|dry|They call themselves the Seagulls. And what is a goose? A seagull that ate everything.[J]
+s6|M|clear|Number fifteen. Ipswich is a fox. Not very big. But it has already stolen something from the giants.
+s6|M|tell|In nineteen sixty-two, Ipswich became champions of England. The whole team had cost about thirty thousand pounds. A few months before, Tottenham had paid more than three times as much, for one man.
+s6|M|curious|Remember this one man. He comes back at number five, and there is something very strange about his price.[P0.9]
+s7|M|clear|Number fourteen. Crystal Palace is a swan. Elegant, and suddenly quite dangerous.
+s7|M|tell|For more than a hundred years, no big trophy. And then, two in two years. The F A Cup in twenty twenty-five, and a European cup in twenty twenty-six.
+s7|M|dry|The nickname is, the Eagles. But an eagle weighs about five kilos. A swan weighs ten. So this is good news.[J]
+s8|M|clear|Number thirteen. Nineteen points. Fulham is a deer. Quiet, beautiful, and it lives next to a park.
+s8|M|tell|It has never won a big trophy. But in nineteen sixty-one, this quiet club did something crazy. It paid Johnny Haynes one hundred pounds a week. No footballer in Britain had ever earned so much.
+s8|M|dry|Today, some players earn that, while they are looking for their other shoe.[J]
+s9|M|clear|Number twelve. Twenty-five points. Leeds is a wolf. You hear it, long before you see it.
+s9|M|tell|Five big trophies, and friends in surprising places. In Scandinavia, there is a Leeds supporters' club with more than eight thousand members. Most of them live in Norway.
+s9|M|dry|So somewhere in the snow, on a dark Saturday, there is a man who is very angry about Leeds.[J]
+s10|M|clear|Number eleven. Twenty-nine points. Nottingham Forest. An animal from the forest. So of course, a stag.
+s10|M|tell|And the stag has a record that sounds like a mistake. Forest have won the English league once. And the European Cup, twice. No other club in Europe has won that cup more often than its own league.
+s10|M|dry|Imagine, you win the cooking prize of your street, once. And then the cooking prize of Europe, two times.[J]
+s11|M|curious|Ten clubs are left. Newcastle, Everton, Aston Villa. And the six giants. Two of them are so close together, that I had to look at the scale twice. If your club is still here, subscribe. It weighs nothing.[P0.7]
+s12|M|clear|Number ten. Thirty-two points. Sunderland. The nickname is, the Black Cats. And the scale says, this is a very big cat. A tiger.
+s12|M|tell|Six times champions of England. And in nineteen thirty-three, seventy-five thousand people came to one cup game here. On a Wednesday. And this tiger is still growing, because the money we counted is from the second division.
+s12|M|dry|So there is a real tiger in the Premier League. Please, nobody tell Hull.[J]
+s13|M|clear|Number nine. Forty-six points. Black and white, strong, and always a little nervous. Newcastle is a zebra.
+s13|M|tell|In nineteen ninety-six, this club broke the world record. Fifteen million pounds, for Alan Shearer. And where was he born? In Newcastle.
+s13|M|dry|The most expensive player on earth. And all he wanted was to go home.[J]
+s14|M|clear|Number eight. Forty-eight points. Everton is an old, strong horse.
+s14|M|story|And here is a surprise. On one of the five scales, nobody can beat this horse. Not Liverpool. Not Arsenal. Everton have played a hundred and twenty-four seasons in the top division. That is the record.
+s14|M|dry|In nineteen fifty-eight, they were the first in England to put heating under the grass. So the horse had warm feet, when most people had a cold bathroom.[J]
+s15|M|clear|Number seven. Fifty points. Exactly half a giant. Aston Villa is a giraffe. Very tall, because it has been growing since the first season of all.
+s15|M|tell|Twenty big trophies. The newest one is from May, twenty twenty-six. And in eighteen ninety-three, Villa paid a hundred pounds for one player. That was a record.
+s15|M|dry|A hundred pounds for the player. Today, that is the shirt.[J]
+s16|M|clear|Now, the six giants. Number six. Sixty-three point nine. Chelsea is a hippo. It looks calm. It is not calm.
+s16|M|tell|Twenty-six big trophies. That is eight more than the next club on this list. So why only number six? Because of the stadium. Fewer than forty thousand people fit in. Every other giant has more than fifty.
+s16|M|dry|In nineteen thirty-five, eighty-two thousand came to a game here. The hippo has grown. Only the bathtub got smaller.[J]
+s17|M|clear|Number five. Sixty-four point two. Three tenths more than Chelsea. That is almost nothing. Tottenham is a rhino.
+s17|M|story|And now, the strange price. In nineteen sixty-one, Tottenham bought Jimmy Greaves. And the club paid ninety-nine thousand, nine hundred and ninety-nine pounds.
+s17|M|dry|One pound was missing. Because nobody wanted him to be the first hundred thousand pound player. A rhino, with very good manners.[J]
+s18|M|clear|Number four. Yes, I know. Now come the letters. Arsenal. Seventy-seven point three. An elephant. Because an elephant never forgets. Especially not a whole season without a defeat.
+s18|M|tell|Thirty-one big trophies, and champions of England right now. No club has been in the top division for so long without a break. So what is missing? The other giants at the top have more followers. And Arsenal have never won the Champions League.
+s18|M|story|And there is one evening they would like to forget. In nineteen sixty-six, only four and a half thousand people came to a league game at Arsenal.
+s18|M|dry|There was a European final on television. Even the elephant stayed on the sofa.[J]
+s19|M|clear|Number three. Seventy-seven point five. Only two tenths more than Arsenal. Manchester City is an orca. Fast, clever, and these days, it is always hungry.
+s19|M|tell|But this orca was once a small fish. In nineteen sixty-five, only eight thousand people came to see City against Swindon. In the second division. Today, the club has a hundred and eighty million followers.
+s19|M|dry|There were eight thousand people that day. And I have already met fifty thousand who say, I was there.[J]
+s20|M|curious|Two are left. And you know exactly which two. But who is bigger?[P0.5]
+s20|M|clear|Number two. Eighty-nine points. Liverpool.
+s20|M|tell|Forty-seven big trophies, more than any other club in England. And more money than any other club, seven hundred and three million pounds in one year. Liverpool is a humpback whale. Because it is enormous. And because it is the only animal on this list that sings.
+s20|M|story|And Norway, again. Liverpool believe that they have almost eight hundred thousand fans there. That is one of seven people in the whole country.
+s20|M|dry|So when seven Norwegians are standing in a lift, one of them is humming You'll Never Walk Alone.[J]
+s21|M|clear|Number one. Ninety-four points. Manchester United. The blue whale. The biggest animal that has ever lived.
+s21|M|tell|Forty-four big trophies. The biggest crowd, almost seventy-four thousand. And two hundred and thirty-six million followers. That is more than three times all the people in Britain.
+s21|M|story|And the strangest thing is this. The biggest home crowd that United ever had in the league, eighty-three thousand people, was not at Old Trafford. In nineteen forty-eight, their own stadium was broken. So they played at the ground of Manchester City.
+s21|M|dry|The whale had its biggest party in the kitchen of the neighbour.[J]
+s22|M|curious|But wait. Something happens, when we take one thing off the scale. Take away the followers. Count only trophies, seasons, crowd and money. And look. Now, Liverpool is number one.
+s22|M|story|So who is the biggest club in England? It depends on one question. Does a telephone count?[P0.6]
+s23|M|warm|Twenty clubs, from a mouse to a whale. The scale can count cups, and people, and money. But it cannot weigh how much you love the mouse.
+s23|M|curious|So, is the scale right? Write your club and your animal in the comments, and tell us what you want to see next. Send this to a friend who supports a hedgehog. And subscribe to Clubopedia.
+s23|M|dry|And please, be nice to the letters department. It is only me.[J][P1.6]

@@ -1,0 +1,67 @@
+# scene|who|emotion|text on screen ([J] = laugh after it)||spoken text if different. Chelsea, the money board game. Numbers after 18 league matches (31 Dec 2026): RE-CHECK
+s1|C|curious|This football club owned two hotels, right beside its stadium.
+s1|C|clear|In 2023 it sold them. For 76 and a half million pounds.
+s1|C|curious|And who was the buyer? Another company, with the same owners.
+s1|C|joke|It is like selling your bicycle to your brother. You get the money. And tomorrow you ride it again.[J]
+s1|C|surprised|One year later, they sold their own women's team. For almost 200 million. Guess who bought it.
+s1|C|tell|This is Chelsea. And nobody in football plays the money game like they do.
+s1|C|curious|So how does this game work? Is it clever? And does it make the team any better?
+s2|C|warm|Let us open the box. Every board game has rules, and this one is simple.
+s2|C|clear|Clubs in the Premier League were not allowed to lose more than 105 million pounds in three years.
+s2|C|story|In 2022, new owners bought Chelsea. Two and a half billion pounds. They wanted new players, a lot of them, and very fast.
+s2|C|tense|But players cost money. So the losses grew. 90 million, in one year.
+s2|C|clear|Now the trick. If a club sells a building, that money counts. The loss gets smaller.
+s2|C|tell|The Premier League looked at the price of the hotels, and said: fine. It was allowed by the rules of the game.
+s2|C|surprised|Then came the women's team. And a loss turned into a profit of 128 million.||Then came the women's team. And a loss turned into a profit of one hundred twenty eight million pounds.
+s2|C|serious|But UEFA, the boss of European football, uses other rules. There, such a sale does not count. Chelsea had to pay a fine of 31 million euros.
+s2|C|joke|It is the oldest problem of every board game. At your friend's house, the rules are different.[J]
+s3|C|story|And the funny thing is: Chelsea were once the cheapest club in the shop.
+s3|C|clear|1982. The team is in the second division. The club has big debts. A man called Ken Bates buys everything.
+s3|C|surprised|The price: one pound.
+s3|C|joke|One pound. In a hotel in Chelsea today, that is not even the water in the little fridge.[J]
+s3|C|tell|21 years later, the debts were back, about 80 million pounds. And everything came down to one match.
+s3|C|tense|The 11th of May 2003. Chelsea against Liverpool. The prize: a place in the Champions League.
+s3|C|excited|Jesper Grønkjær goes past one man, and shoots. Two one.||Yesper Gronkyair goes past one man, and shoots. Two one.
+s3|C|proud|A few weeks later, Roman Abramovich bought the club. And the rich years began.
+s4|C|curious|Back to our game. The next trick is about time.
+s4|C|clear|When you buy a player, you do not write down the whole price in one year. You divide it by the years of his contract.
+s4|C|tell|So Chelsea thought: why five years? Why not eight and a half?
+s4|C|clear|Enzo Fernández cost 107 million pounds. In five years, that is 21 million a year. In eight and a half, less than 13.
+s4|C|serious|Then the rule was changed. Now you can divide by five years at most.
+s4|C|surprised|But the long contracts are still here. Cole Palmer has just signed a new one. Until 2034.
+s4|C|joke|2034! I do not even know what I will have for dinner.[J]||Twenty thirty-four! I do not even know what I will have for dinner.
+s5|C|curious|The third trick is very simple. Buy. Sell. Swap. And buy again.
+s5|C|clear|More than forty new players since 2022. More than one and a half billion pounds.
+s5|C|excited|Last summer: Morgan Rogers, from Aston Villa. 117 million, the most they ever paid.
+s5|C|surprised|And in the same summer, Enzo Fernández went to Manchester City. For 125 million.
+s5|C|tell|So they sold him for more than they paid. That is the part the critics often forget.
+s5|C|clear|And about fifteen others are out on loan, all over Europe.
+s5|C|joke|It is like a library. But with footballers. And please bring them back before summer.[J]
+s5|C|joke|One thing in this game costs nothing at all. The subscribe button. So please, buy it now, before the price goes up.[J]
+s6|C|curious|And the coach? In this game, the coach is the card that you change most often.
+s6|C|clear|Graham Potter. Mauricio Pochettino. Enzo Maresca. Liam Rosenior.||Graham Potter. Mauricio Pochetteeno. Enzo Mareska. Liam Roseneer.
+s6|C|surprised|Rosenior had a contract until 2032. He stayed 106 days.||Roseneer had a contract until 2032. He stayed a hundred and six days.
+s6|C|joke|Some yoghurts last longer.[J]||Some yogurts last longer.
+s6|C|proud|And now number five. Xabi Alonso. World champion as a player. And as a coach, he won the German league without one defeat.||And now number five. Shabby Alonso. World champion as a player. And as a coach, he won the German league without one defeat.
+s6|C|story|Here is what kind of man he is. In 2006 he played for Liverpool, and he scored from his own half. In the same year, he did it again.
+s6|C|joke|Afterwards he said the second one was better. The first ball had bounced a few times.[J]
+s7|C|curious|So what does his Chelsea look like? Three ideas.
+s7|C|clear|One. Three defenders at the back, and two men on the wings who run up and down the whole day.
+s7|C|clear|Two. With the ball, five players attack in one line. Palmer and Rogers play between the lines, and João Pedro waits in front of the goal.||Two. With the ball, five players attack in one line. Palmer and Rogers play between the lines, and Joe-ow Pedro waits in front of the goal.
+s7|C|tense|Three. When they lose the ball, they must win it back very quickly. Because behind them, there is a lot of space.
+s7|C|surprised|And that is why this team is so much fun. After 18 league matches, Chelsea had scored 37 goals. And let in 30.
+s7|C|joke|Almost four goals in every match. And more than half of them are even for Chelsea.[J]
+s7|C|tell|Three nil against Liverpool. Three three at Manchester City. But also one four at home against Leeds.
+s7|C|clear|At the end of December they were seventh. Four points behind the first four.
+s8|C|serious|Let us be fair to the owners. In 2025 Chelsea won the Conference League, and then the Club World Cup.
+s8|C|clear|And they say: we build for a long time. Young players, long contracts, one plan.
+s8|C|tense|But look at the season after the big sales. There was nothing left to sell to themselves. The loss: 262 million pounds. A record in the Premier League.
+s8|C|joke|So what comes next? The grass? The corner flags? I would take the bloody coffee machine.[J]
+s8|C|tell|And January? Sky Sports expects a quiet window. Alonso wants a defender.
+s8|C|clear|One name is Jarell Quansah. But Leverkusen want to keep him. In summer, perhaps, Alex Scott from Bournemouth, for 80 million or more. All of that is a rumour.
+s9|C|curious|So is it clever, or is it too clever?
+s9|C|serious|They found a gap in the rules, and it was allowed. But a hotel can only be sold once.
+s9|C|warm|A good team is different. You can not buy it from yourself.
+s9|C|curious|What do you think? A, clever business. Or B, that should never be allowed. Write it in the comments. And tell us what you want to see next.
+s9|C|warm|Subscribe, and send this to a friend who always wins at board games.
+s9|C|joke|And if you do not like the video, no problem. I will sell it to my brother.[J]

@@ -1,0 +1,134 @@
+[
+ {
+  "name": "A_12_to_27",
+  "photo": "canary",
+  "blur": 1.5,
+  "bgc": "linear-gradient(90deg,rgba(6,80,58,.85) 0%,rgba(6,80,58,.45) 48%,rgba(6,80,58,.05) 80%)",
+  "lift": 1.12,
+  "cut": [
+   [
+    "face_bigsmile",
+    490,
+    55,
+    690,
+    0
+   ]
+  ],
+  "text": [
+   [
+    "£12",
+    40,
+    15,
+    215,
+    "#FFFFFF",
+    -3
+   ],
+   [
+    "£27",
+    40,
+    245,
+    300,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "cross": [
+   25,
+   60,
+   330,
+   140
+  ],
+  "pill": [
+   "PER HOUR",
+   40,
+   575,
+   "#fff",
+   "#0b4d3a",
+   84
+  ]
+ },
+ {
+  "name": "B_sundays",
+  "photo": "hospital",
+  "blur": 1.5,
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,.85) 0%,rgba(10,24,80,.45) 48%,rgba(10,24,80,.05) 80%)",
+  "lift": 1.12,
+  "cut": [
+   [
+    "face_headphones",
+    560,
+    30,
+    700,
+    0
+   ]
+  ],
+  "text": [
+   [
+    "£23/HR",
+    35,
+    40,
+    235,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "SUNDAYS",
+    35,
+    300,
+    190,
+    "#FFFFFF",
+    -2
+   ]
+  ],
+  "pill": [
+   "WHICH JOB?",
+   40,
+   545,
+   "#fff",
+   "#D1201F",
+   84
+  ]
+ },
+ {
+  "name": "C_same_20_hours",
+  "photo": "barista",
+  "blur": 1.5,
+  "bgc": "linear-gradient(90deg,rgba(170,56,0,.85) 0%,rgba(170,56,0,.45) 48%,rgba(170,56,0,.05) 80%)",
+  "lift": 1.12,
+  "cut": [
+   [
+    "face_redman",
+    790,
+    -5,
+    900,
+    0
+   ]
+  ],
+  "text": [
+   [
+    "DOUBLE",
+    35,
+    40,
+    225,
+    "#FFD60A",
+    -3
+   ],
+   [
+    "THE PAY",
+    35,
+    280,
+    200,
+    "#FFFFFF",
+    -2
+   ]
+  ],
+  "pill": [
+   "SAME 20 HOURS",
+   40,
+   540,
+   "#fff",
+   "#D1201F",
+   84
+  ]
+ }
+]

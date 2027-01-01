@@ -1,0 +1,621 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "crowd": "normal",
+ "gags": [
+  "sock_lamp",
+  "cat_poster",
+  "laundry_pile"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "held": "phone",
+   "rest": "hold",
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 0
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 0,
+      "text": "lost"
+     },
+     "x": 400
+    },
+    {
+     "at": {
+      "line": 2,
+      "text": "cry"
+     },
+     "x": 300
+    },
+    {
+     "at": {
+      "line": 5,
+      "text": "refreshing"
+     },
+     "x": 440
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true,
+   "moves": [
+    {
+     "at": {
+      "line": 1,
+      "text": "Quiet"
+     },
+     "x": 600
+    },
+    {
+     "at": {
+      "line": 3,
+      "text": "road"
+     },
+     "x": 520
+    },
+    {
+     "at": {
+      "line": 4,
+      "text": "never"
+     },
+     "x": 680
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.5,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 8.0,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 14.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 20.0,
+   "look": 23
+  },
+  {
+   "kind": "stander",
+   "lane": "far",
+   "at": 0,
+   "look": 22,
+   "x": 890,
+   "held": "phone"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 0
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "lost"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 1
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "long"
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 2
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 3
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "Whether"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 4
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "stay"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 5
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 6
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "crime"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull",
+   "punch": true
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 0,
+    "text": "Zero"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "lost"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "gesture": "headhold",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "Day"
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "Quiet"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "long"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "refusal"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "cry"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "noodles"
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "road"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "all"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "all"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "stay"
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "never"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "refreshing"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "gesture": "shrug",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "email"
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.2
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "different"
+   },
+   "who": "alif",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "crime"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "road"
+   },
+   "who": "alif",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven",
+    "offset": 0.7
+   },
+   "who": "sam",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "different"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "refusal"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 3,
+    "text": "all"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 5,
+    "text": "email"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "crime",
+    "offset": 0.4
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "long"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "crime"
+   },
+   "who": "alif",
+   "gesture": "shrug"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 0
+   },
+   "type": "card",
+   "x": 600,
+   "y": 62,
+   "text": "Applied? What happens next?",
+   "w": 300,
+   "until": {
+    "line": 1,
+    "text": "Quiet"
+   }
+  },
+  {
+   "at": {
+    "line": 0
+   },
+   "type": "number",
+   "x": 290,
+   "y": 70,
+   "size": 42,
+   "from": 0,
+   "to": 41,
+   "comma": false,
+   "label": "refreshes",
+   "count": 2.2,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 0,
+    "text": "Zero"
+   },
+   "type": "letter",
+   "x": 850,
+   "y": 170,
+   "w": 200,
+   "h": 120,
+   "head": "INBOX",
+   "lines": [
+    "0 new emails"
+   ],
+   "rot": 3,
+   "until": {
+    "line": 1,
+    "text": "Quiet"
+   }
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "Quiet"
+   },
+   "type": "card",
+   "x": 640,
+   "y": 75,
+   "text": "Quiet is not lost",
+   "sub": "A long wait is not a refusal",
+   "w": 250,
+   "until": {
+    "line": 2
+   },
+   "pin": true
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "noodles"
+   },
+   "type": "note",
+   "x": 830,
+   "y": 130,
+   "text": "sad noodles",
+   "until": {
+    "line": 3
+   }
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven"
+   },
+   "type": "strip",
+   "x": 500,
+   "y": 90,
+   "style": "timeline",
+   "size": 20,
+   "bw": 44,
+   "items": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "step": 0.25,
+   "until": {
+    "line": 4,
+    "text": "one"
+   }
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "never"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 110,
+   "text": "ONE thing NOT to do",
+   "sub": "while you wait",
+   "w": 300,
+   "until": {
+    "line": 6
+   }
+  },
+  {
+   "at": {
+    "line": 6,
+    "text": "different"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 110,
+   "text": "A different crime",
+   "w": 300,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 4,
+    "text": "Seven"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 540,
+   "y": 300,
+   "x2": 320,
+   "y2": 300,
+   "dur": 0.7
+  }
+ ],
+ "pace": "fast"
+}

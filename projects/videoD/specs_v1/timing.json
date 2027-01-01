@@ -1,0 +1,627 @@
+{
+ "location": "campus_quad",
+ "tod": "day",
+ "weather": "clear",
+ "wind": true,
+ "crowd": "normal",
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 360,
+   "rest": "hip",
+   "moves": [
+    {
+     "at": {
+      "line": 16,
+      "text": "drama"
+     },
+     "x": 420
+    },
+    {
+     "at": {
+      "line": 17,
+      "text": "Not"
+     },
+     "x": 340
+    },
+    {
+     "at": {
+      "line": 20,
+      "text": "switching"
+     },
+     "x": 380
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 16
+    }
+   },
+   "held": "mug",
+   "moves": [
+    {
+     "at": {
+      "line": 18,
+      "text": "Student"
+     },
+     "x": 660
+    },
+    {
+     "at": {
+      "line": 19,
+      "text": "Skilled"
+     },
+     "x": 560
+    },
+    {
+     "at": {
+      "line": 21,
+      "text": "Every"
+     },
+     "x": 620
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1.0,
+   "look": "student_a"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 4.5,
+   "look": "student_b"
+  },
+  {
+   "kind": "walker",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 9.0,
+   "look": "shopper"
+  },
+  {
+   "kind": "walker",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 13.0,
+   "look": 17
+  },
+  {
+   "kind": "walker",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 17.0,
+   "look": "student_c"
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 6.0
+  },
+  {
+   "kind": "cyclist",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 15.0
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 16
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "drama"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 17
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "plot"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 18
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "Up"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "inside"
+   },
+   "shot": "ots",
+   "on": "alif",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 19
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Up"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 20
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 21
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Every"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "rules"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 16,
+    "text": "night"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "drama"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "flight"
+   },
+   "who": "alif",
+   "expr": "calm",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "plot"
+   },
+   "who": "alif",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "Not"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 1.4
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "Student"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "six"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "inside"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Skilled"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "three"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "already"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "switching"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "GOV.UK"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Every"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "rules"
+   },
+   "who": "alif",
+   "expr": "happy",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "apply"
+   },
+   "who": "sam",
+   "held": "form"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "plot"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Check"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Check",
+    "offset": 0.9
+   },
+   "who": "sam",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 16,
+    "text": "flight"
+   },
+   "who": "alif",
+   "held": "mug"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "plan"
+   },
+   "who": "sam",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "six"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "three"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "plan"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "rules"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 16
+   },
+   "type": "tag",
+   "x": 880,
+   "y": 40,
+   "text": "Stage 2 of 7",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 16
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "Stage 2: Time it",
+   "w": 300,
+   "until": {
+    "line": 17
+   }
+  },
+  {
+   "at": {
+    "line": 17,
+    "text": "plot"
+   },
+   "type": "stamp",
+   "x": 500,
+   "y": 95,
+   "text": "PLOT TWIST",
+   "size": 28,
+   "color": "#c4574f",
+   "until": {
+    "line": 18,
+    "text": "Student"
+   }
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "Student"
+   },
+   "type": "photo",
+   "src": "graduation_uk",
+   "credit": "Peter Evans, CC BY-SA 2.0",
+   "x": 150,
+   "y": 190,
+   "w": 250,
+   "rot": -3,
+   "until": {
+    "line": 18,
+    "text": "From"
+   }
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "outside"
+   },
+   "type": "tag",
+   "x": 520,
+   "y": 40,
+   "text": "FROM OUTSIDE THE UK",
+   "until": {
+    "line": 18,
+    "text": "From"
+   }
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "six"
+   },
+   "type": "calendar",
+   "x": 850,
+   "y": 170,
+   "step": 3.4,
+   "items": [
+    {
+     "month": "MONTHS",
+     "n": 6
+    },
+    {
+     "month": "MONTHS",
+     "n": 3
+    }
+   ],
+   "until": {
+    "line": 19,
+    "text": "before",
+    "offset": 1.5
+   }
+  },
+  {
+   "at": {
+    "line": 18,
+    "text": "From"
+   },
+   "type": "tag",
+   "x": 520,
+   "y": 40,
+   "text": "FROM INSIDE THE UK",
+   "until": {
+    "line": 19
+   }
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "Skilled"
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "SKILLED WORKER",
+   "sub": "and Health and Care Worker",
+   "w": 320,
+   "until": {
+    "line": 20
+   }
+  },
+  {
+   "at": {
+    "line": 20,
+    "text": "switching"
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "Switching jobs or visas?",
+   "w": 320,
+   "until": {
+    "line": 21
+   }
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Check"
+   },
+   "type": "card",
+   "x": 520,
+   "y": 95,
+   "text": "Check GOV.UK",
+   "sub": "Every route has rules",
+   "w": 320,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Check"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 600,
+   "y": 300,
+   "x2": 400,
+   "y2": 300,
+   "dur": 0.7
+  }
+ ],
+ "pace": "fast"
+}

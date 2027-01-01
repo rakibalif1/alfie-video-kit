@@ -1,0 +1,22 @@
+{
+ "hook": "tension",
+ "empires": "march",
+ "spark": "march",
+ "stuck": "tension",
+ "india": "hope",
+ "india_quay": "hope",
+ "khudadad": "tension",
+ "letters": "sad",
+ "world": "march",
+ "boats": "bright",
+ "carriers": "sad",
+ "turning": "tension",
+ "turning_quay": "march",
+ "eleven": "sad",
+ "eleven_bells": "hope",
+ "kept": "sad",
+ "taranto": "sad",
+ "cost": "sad",
+ "payoff": "anthem",
+ "outro": "anthem"
+}

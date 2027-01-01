@@ -1,0 +1,426 @@
+{
+ "location": "supermarket",
+ "tod": "day",
+ "crowd": "light",
+ "gags": [
+  "onion_trolley",
+  "reduced_sticker",
+  "wet_floor"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 360,
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 84
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 84,
+    "text": "Seven tips"
+   },
+   "shot": "close",
+   "on": {
+    "x": 850,
+    "y": 430,
+    "z": 2.6
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 85,
+    "text": "One"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 85,
+    "text": "£35"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 85,
+    "text": "catch"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 85,
+    "text": "£12"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 86
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 87,
+    "text": "Two"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 87,
+    "text": "Free"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 88
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 89,
+    "text": "Three"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 89,
+    "text": "0% overdraft"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 89,
+    "text": "40 percent"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 90,
+    "text": "Four"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 90,
+    "text": "£16,000"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 90,
+    "text": "glasses"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 91
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 85,
+    "text": "One"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 86,
+    "text": "overdraft"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 87,
+    "text": "Two"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 88,
+    "text": "romance"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 89,
+    "text": "Three"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 90,
+    "text": "Four"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 91,
+    "text": "teeth"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 84,
+    "text": "Broke-student"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 80,
+   "text": "BROKE-STUDENT SURVIVAL KIT",
+   "sub": "7 tips, no tears",
+   "w": 440,
+   "shake": true,
+   "until": {
+    "line": 85,
+    "text": "One"
+   }
+  },
+  {
+   "at": {
+    "line": 85,
+    "text": "One"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 300,
+   "size": 20,
+   "text": "1. 16-25 Railcard",
+   "sub": "£35 a year",
+   "until": {
+    "line": 87,
+    "text": "Two"
+   }
+  },
+  {
+   "at": {
+    "line": 85,
+    "text": "£12"
+   },
+   "type": "tag",
+   "x": 790,
+   "y": 200,
+   "text": "Catch: £12 min fare before 10",
+   "until": {
+    "line": 87,
+    "text": "Two"
+   }
+  },
+  {
+   "at": {
+    "line": 86,
+    "text": "overdraft"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 110,
+   "text": "Overdraft says thanks",
+   "until": {
+    "line": 87,
+    "text": "Two"
+   }
+  },
+  {
+   "at": {
+    "line": 87,
+    "text": "Two"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 300,
+   "size": 20,
+   "text": "2. UNiDAYS",
+   "sub": "FREE",
+   "subColor": "#2f8f55",
+   "until": {
+    "line": 89,
+    "text": "Three"
+   }
+  },
+  {
+   "at": {
+    "line": 87,
+    "text": "over 800"
+   },
+   "type": "number",
+   "x": 160,
+   "y": 100,
+   "from": 0,
+   "to": 800,
+   "suffix": "+",
+   "size": 56,
+   "label": "brands",
+   "until": {
+    "line": 89,
+    "text": "Three"
+   }
+  },
+  {
+   "at": {
+    "line": 88,
+    "text": "romance"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 215,
+   "text": "Free = romance",
+   "until": {
+    "line": 89,
+    "text": "Three"
+   }
+  },
+  {
+   "at": {
+    "line": 89,
+    "text": "Three"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 320,
+   "size": 20,
+   "text": "3. Biggest 0% overdraft",
+   "sub": "not the toaster",
+   "until": {
+    "line": 90,
+    "text": "Four"
+   }
+  },
+  {
+   "at": {
+    "line": 89,
+    "text": "40 percent"
+   },
+   "type": "number",
+   "x": 160,
+   "y": 100,
+   "from": 0,
+   "to": 40,
+   "suffix": "%",
+   "size": 60,
+   "label": "normal overdraft",
+   "until": {
+    "line": 90,
+    "text": "Four"
+   }
+  },
+  {
+   "at": {
+    "line": 90,
+    "text": "Four"
+   },
+   "type": "card",
+   "x": 790,
+   "y": 85,
+   "w": 320,
+   "size": 20,
+   "text": "4. NHS Low Income Scheme",
+   "sub": "£16,000 or less",
+   "until": {
+    "line": 91
+   }
+  },
+  {
+   "at": {
+    "line": 90,
+    "text": "prescriptions"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 100,
+   "text": "Prescriptions. Dental. Glasses.",
+   "until": {
+    "line": 91
+   }
+  },
+  {
+   "at": {
+    "line": 91,
+    "text": "teeth"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Teeth: no overdraft",
+   "until": "end"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke, a laugh follows. B = storyteller (bf_alice). 1 Jan 2027, for 4 Jan. No joke about JJ Gabriel: he is 16
+s0|B|story|New Year's Eve. Manchester United lose the most wanted sixteen-year-old in England. J.J. Gabriel is going to Real Madrid.||New Year's Eve. Manchester United lose the most wanted sixteen-year-old in England. Jay-Jay Gabriel is going to Real Madrid.
+s0|B|tense|And United fans have one big fear. That it happens again. Because this club has let go of players who came back to hurt them.
+s0|B|curious|One of them swore to haunt the manager. One came back for eighty-nine million pounds. And number one beat United in a Champions League final. Twice.
+s1|B|clear|Twelve players, ranked by how much it hurts. Number twelve. Ravel Morrison.||Twelve players, ranked by how much it hurts. Number twelve. Ravvel Morrison.
+s1|B|story|Sir Alex Ferguson said he was the best player he had seen at that age. The morning after his first match, the boy came to the office with a letter. To say thank you.
+s1|B|quiet|But life in Manchester was not easy for him. In 2012, Ferguson let him go to West Ham. His words: brilliant footballer. Needs to get away, and start a new life.||But life in Manchester was not easy for him. In twenty twelve, Ferguson let him go to West Ham. His words: brilliant footballer. Needs to get away, and start a new life.
+s1|B|dry|United put a clever line in the contract. Twenty-five thousand pounds for every match he plays. He is the only player who cost money each time the manager liked him.[J]
+s2|B|clear|Number eleven. Wilfried Zaha.||Number eleven. Wilfreed Zaha.
+s2|B|story|The last player Ferguson ever bought. Ten million pounds, rising to fifteen. Then Ferguson retired, and David Moyes came. Zaha played four matches.
+s2|B|tell|He went back to Crystal Palace for about three million. And in September 2020, he came to Old Trafford, and scored twice. Palace won three one.||He went back to Crystal Palace for about three million. And in September twenty twenty, he came to Old Trafford, and scored twice. Palace won three one.
+s2|B|dry|Three years later he came back with Galatasaray, and he scored again. Some people just cannot walk past their old office.[J]
+s3|B|clear|Number ten. Danny Welbeck.
+s3|B|story|A Manchester boy. At United since he was a child. In 2014, they sold him to Arsenal for sixteen million. Why? The manager, Louis van Gaal, said it openly. We let him go because of Falcao.||A Manchester boy. At United since he was a child. In twenty fourteen, they sold him to Arsenal for sixteen million. Why? The manager, Louis van Gaal, said it openly. We let him go because of Falcao.
+s3|B|tell|Radamel Falcao scored four goals that season. Four. And in March, Arsenal came to Old Trafford in the F.A. Cup. The winning goal? Danny Welbeck.||Radamel Falcao scored four goals that season. Four. And in March, Arsenal came to Old Trafford in the F-A Cup. The winning goal? Danny Welbeck.
+s3|B|proud|Today he is Brighton's record scorer in the Premier League.
+s4|B|clear|Number nine. Dean Henderson.
+s4|B|story|The goalkeeper came at fourteen, and waited. Loan after loan. In 2023, United sold him to Crystal Palace for fifteen million. Palace had never won a big trophy. Not one, in all their history.||The goalkeeper came at fourteen, and waited. Loan after loan. In twenty twenty-three, United sold him to Crystal Palace for fifteen million. Palace had never won a big trophy. Not one, in all their history.
+s4|B|surprised|Two years later, the F.A. Cup final against Manchester City. Penalty. And Henderson saves it. Palace win the cup.||Two years later, the F-A Cup final against Manchester City. Penalty. And Henderson saves it. Palace win the cup.
+s4|B|tell|A year after that, he was the captain, and lifted a European trophy.
+s5|B|clear|Number eight. Anthony Elanga.||Number eight. Anthony Ee-langa.
+s5|B|story|He came at twelve. In 2023 he was sold to Nottingham Forest for fifteen million. Two years later, Newcastle paid fifty-five.||He came at twelve. In twenty twenty-three he was sold to Nottingham Forest for fifteen million. Two years later, Newcastle paid fifty-five.
+s5|B|tell|But first, he had a date with United. He picked up the ball near his own goal, ran almost the whole pitch, and scored. Forest won one nil.
+s5|B|dry|The date was the first of April. The United fans waited a long time for somebody to shout, April Fool![J]
+s6|B|clear|Number seven. Álvaro Carreras. And this one sounds familiar.||Number seven. Alvaro Carreras. And this one sounds familiar.
+s6|B|story|In 2020, United took this teenager from Real Madrid. Yes. The other way round. He never played one match for the first team. In 2024, he went to Benfica for six million euros.||In twenty twenty, United took this teenager from Real Madrid. Yes. The other way round. He never played one match for the first team. In twenty twenty-four, he went to Benfica for six million euros.
+s6|B|surprised|One year later, Real Madrid bought him back. For fifty million. United could have taken him first, for about eighteen. They said no.
+s6|B|dry|So Real Madrid lost a boy for nothing, and paid fifty million to get him back. Even the kings of Europe lose their homework.[J]
+s7|B|clear|Number six. David Platt.
+s7|B|story|February, 1985. The manager, Ron Atkinson, gives a young midfielder a free transfer. Price, zero. He goes down to the Fourth Division, to Crewe.||February, nineteen eighty-five. The manager, Ron Atkinson, gives a young midfielder a free transfer. Price, zero. He goes down to the Fourth Division, to Crewe.
+s7|B|tense|Then Aston Villa want him. Then Bari. Then Juventus. Then Sampdoria. Then Arsenal. Five clubs paid for him. All together, about twenty-two million pounds.
+s7|B|proud|In the summer of 1990, he scored for England in the last minute against Belgium. Later he was the captain of England.||In the summer of nineteen ninety, he scored for England in the last minute against Belgium. Later he was the captain of England.
+s7|B|dry|Twenty-two million pounds, for a man who was free. Somebody in Manchester still does not like to open old files.[J]
+s8|B|clear|Before number five, one free transfer that is good for everybody. Subscribe to Clubopedia. It costs nothing, and we never sell you.
+s9|B|clear|Number five. Scott McTominay.||Number five. Scott Mack-Tominay.
+s9|B|story|More than twenty years at one club. He came as a little boy of five. In August 2024, United sold him to Napoli for about twenty-five million. Many fans were happy with that.||More than twenty years at one club. He came as a little boy of five. In August twenty twenty-four, United sold him to Napoli for about twenty-five million. Many fans were happy with that.
+s9|B|surprised|Nine months later, last day of the season. A flying volley. Napoli are champions of Italy. And the best player of the whole league is, Scott McTominay.||Nine months later, last day of the season. A flying volley. Napoli are champions of Italy. And the best player of the whole league is, Scott Mack-Tominay.
+s9|B|tell|In seven years at United, he scored nineteen league goals. In Italy, he had nineteen before his second season was over.
+s9|B|dry|In Naples they call him my brother. In Manchester, some people called him a taxi.[J]
+s10|B|clear|Number four. Peter Beardsley.||Number four. Peter Beerds-lee.
+s10|B|story|He came from Vancouver in 1982. He played one match. One. In the League Cup, against Bournemouth. And United sent him away.||He came from Vancouver in nineteen eighty-two. He played one match. One. In the League Cup, against Bournemouth. And United sent him away.
+s10|B|tell|Newcastle took him for a hundred and fifty thousand pounds. Five years later, the new United manager wanted him back. Alex Ferguson offered two million. Newcastle said, not even for three.
+s10|B|dry|Then they sold him to Liverpool. For one point nine.[J]
+s10|B|proud|It was a British record. And in 1990, Liverpool beat Manchester United four nil. Three of the goals were his.||It was a British record. And in nineteen ninety, Liverpool beat Manchester United four nil. Three of the goals were his.
+s11|B|clear|Number three. The man who swore to haunt them. Johnny Giles.||Number three. The man who swore to haunt them. Johnny Jiles.
+s11|B|story|1963. United have just won the F.A. Cup, with Giles in the team. But Matt Busby soon leaves him out. Giles asks to go. Leeds pay thirty-three thousand pounds.||Nineteen sixty-three. United have just won the F-A Cup, with Jiles in the team. But Matt Busby soon leaves him out. Jiles asks to go. Leeds pay thirty-three thousand pounds.
+s11|B|tense|At home, he says to his wife, I am going to haunt him.
+s11|B|tell|At Leeds he won the League Cup, the league, the F.A. Cup, and then the league again. In the spring of 1974, Leeds were champions of England. In the very same spring, Manchester United were relegated.||At Leeds he won the League Cup, the league, the F-A Cup, and then the league again. In the spring of nineteen seventy-four, Leeds were champions of England. In the very same spring, Manchester United were relegated.
+s11|B|dry|Most ghosts just move a chair.[J]
+s12|B|clear|Number two. Paul Pogba.
+s12|B|story|New Year's Eve, 2011. Fifteen years to the day before the J.J. Gabriel deal. United play Blackburn, and half the team is injured. Ferguson puts Rafael, a full-back, in midfield. And young Pogba sits on the bench.||New Year's Eve, twenty eleven. Fifteen years to the day before the Jay-Jay Gabriel deal. United play Blackburn, and half the team is injured. Ferguson puts Raffa-el, a full-back, in midfield. And young Pogba sits on the bench.
+s12|B|tell|That summer he went to Juventus. United got about eight hundred thousand pounds. He won the Italian league four times in four years. His teammate Andrea Pirlo could not believe that United had let him go.
+s12|B|surprised|In 2016, United wanted him back. Price? Eighty-nine million. The most expensive footballer in the world. And then, six years later, he left again. For nothing.||In twenty sixteen, United wanted him back. Price? Eighty-nine million. The most expensive footballer in the world. And then, six years later, he left again. For nothing.
+s12|B|dry|They let the same man go for free, more or less, twice. At some point you should lock the door.[J]
+s13|B|tense|So who can be worse than eighty-nine million? Number one.
+s13|B|clear|Gerard Piqué.||Gerard Pee-kay.
+s13|B|story|He came from Barcelona at seventeen. A shy boy in a dressing room of giants. One day his phone buzzed in his pocket. Roy Keane heard it. And Roy Keane exploded.||He came from Barcelona at seventeen. A shy boy in a dressing room of giants. One day his phone buzzed in his pocket. Roy Keen heard it. And Roy Keen exploded.
+s13|B|tell|In 2008, Rio Ferdinand and Nemanja Vidić were the best pair in Europe. Piqué wanted to play. So Ferguson let him go home to Barcelona. Five million pounds.||In two thousand and eight, Rio Ferdinand and Nemanya Viditch were the best pair in Europe. Pee-kay wanted to play. So Ferguson let him go home to Barcelona. Five million pounds.
+s13|B|tense|One year later. Rome. The Champions League final. Barcelona, two. Manchester United, nil. In the Barcelona defence, Gerard Piqué.||One year later. Rome. The Champions League final. Barcelona, two. Manchester United, nil. In the Barcelona defence, Gerard Pee-kay.
+s13|B|surprised|Two years after that. Wembley. The final again. Barcelona, three. Manchester United, one. In the Barcelona defence, again, Gerard Piqué.||Two years after that. Wembley. The final again. Barcelona, three. Manchester United, one. In the Barcelona defence, again, Gerard Pee-kay.
+s13|B|proud|World champion. European champion. More than thirty trophies with Barcelona. For five million pounds.
+s13|B|dry|Today, five million buys you a goalkeeper's left glove.[J]
+s14|B|warm|And J.J. Gabriel? He is sixteen. He asked to leave, and both clubs wish him well. Nobody knows if he will be on this list one day. For every Piqué, there are a hundred boys we never hear of again.||And Jay-Jay Gabriel? He is sixteen. He asked to leave, and United wish him well. Nobody knows if he will be on this list one day. For every Pee-kay, there are a hundred boys we never hear of again.
+s14|B|curious|Which one hurts you the most? Tell us in the comments, and tell us what you want to see next. Send this to a friend who still talks about Pogba. And subscribe to Clubopedia.

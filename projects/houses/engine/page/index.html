@@ -1,0 +1,24 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(f/anton.ttf)}@font-face{font-family:Bar;src:url(f/barlow.ttf);font-weight:700}@font-face{font-family:Arc;src:url(f/ArchivoBlack-Regular.ttf)}@font-face{font-family:Mark;src:url(f/marker.ttf)}@font-face{font-family:Ami;src:url(f/amiri.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#0b0b0d;color:#fff;position:relative;font-family:Bar;font-weight:700}
+canvas{position:absolute;left:0;top:0}#shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,6,8,.82),rgba(6,6,8,.28) 17%,transparent 30%,transparent 78%,rgba(6,6,8,.4))}
+#cap{position:absolute;left:120px;right:120px;bottom:44px;text-align:center;font-size:62px;line-height:1.06;letter-spacing:.3px;text-shadow:0 3px 0 #000,0 0 18px #000,0 0 6px #000}#cap b{color:#fff}#cap b.on{color:#8fdcff}#cap b.nx{color:rgba(255,255,255,.93)}
+#ticks{position:absolute;left:0;top:0;width:1920px;height:12px;display:flex;gap:3px}#ticks i{flex:1;background:rgba(255,255,255,.2)}#ticks i.d{background:#f2b63d}#ticks i.c{background:#c8442b}
+.bdg{position:absolute;left:0;top:0;width:900px;height:560px;background:linear-gradient(160deg,#17514c,#0c2f33);border:16px solid #f4ecdc;border-radius:26px;transform-origin:0 0;box-shadow:0 26px 60px rgba(0,0,0,.6);overflow:hidden}
+.pn{position:absolute;left:44px;top:40px;width:664px;height:448px;border:8px solid rgba(0,0,0,.28);box-shadow:inset 0 0 0 5px rgba(255,255,255,.08);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.pn s{text-decoration:none;font:700 46px/1 Bar;letter-spacing:12px;color:#f4ecdc;margin-bottom:26px}
+.pn div{font-family:Anton;line-height:1.02;text-align:center;color:#f2b63d;text-shadow:0 7px 0 rgba(0,0,0,.45);padding:0 18px}
+.th{position:absolute;right:58px;top:52px;width:74px;height:420px;background:#f4ecdc;border-radius:40px}.th i{position:absolute;left:20px;right:20px;bottom:40px;border-radius:20px;background:#c8442b}.th u{position:absolute;left:6px;bottom:6px;width:62px;height:62px;border-radius:50%;background:#c8442b}
+.th em{position:absolute;left:-30px;right:-30px;top:430px;text-align:center;font:400 58px/1 Anton;font-style:normal;color:#f4ecdc}
+#rk{position:absolute;left:372px;top:56px;font:400 120px/1 Arc;color:#f2b63d;text-shadow:0 5px 0 #000,0 0 24px rgba(0,0,0,.7);transform-origin:0 50%;white-space:nowrap}
+#kd{position:absolute;left:374px;top:196px;font-size:40px;line-height:1;background:#0b0b0d;color:#fff;padding:9px 18px 11px;border-radius:9px;white-space:nowrap;transform-origin:0 50%}#kd em{font-style:normal;color:#f2b63d}
+#big{position:absolute;font:400 430px/1 Anton;color:#f2b63d;-webkit-text-stroke:0;text-shadow:0 14px 0 #000,0 0 60px rgba(0,0,0,.6);white-space:nowrap;transform-origin:50% 50%}
+.k{position:absolute;white-space:nowrap;transform-origin:50% 50%;font:400 190px/1.04 Anton;text-align:center}.k.y{color:#f2b63d;text-shadow:0 8px 0 #000,0 0 44px rgba(0,0,0,.75)}.k.w{text-shadow:0 8px 0 #000,0 0 44px rgba(0,0,0,.75)}.k.r{background:#c8442b;padding:8px 42px 16px;box-shadow:0 18px 44px rgba(0,0,0,.5)}.k.b{background:#f2b63d;color:#111;padding:8px 42px 16px;box-shadow:0 18px 44px rgba(0,0,0,.5)}.k.m{font-family:Mark;font-weight:400;color:#fff;text-shadow:0 6px 0 #000,0 0 40px #000}.k.a{font-family:Ami;color:#f2b63d;text-shadow:0 0 60px #000,0 6px 0 #000;line-height:1.5}
+.k.g{color:transparent;-webkit-text-stroke:5px rgba(255,255,255,.85)}
+.who{position:absolute;right:70px;bottom:196px;font-size:50px;background:#fffdf6;color:#111;padding:7px 22px 10px;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.pan{position:absolute;overflow:hidden;background-size:cover;background-position:50% 30%;box-shadow:0 14px 40px rgba(0,0,0,.6);border:7px solid #fffdf6}
+#dom{position:absolute;inset:0}svg{position:absolute;left:0;top:0}
+.k.s{background:#134e4a;border:9px solid #fff;border-radius:30px;padding:10px 46px 20px;box-shadow:0 18px 44px rgba(0,0,0,.5)}.k.n{background:#fff;color:#c8102e;border:22px solid #c8102e;border-radius:50%;width:430px;height:430px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.row{position:absolute;left:0;right:0;display:flex;justify-content:space-between;font:400 74px/1 Anton;color:#111;padding:0 60px;white-space:nowrap}
+</style><body><canvas id=gl width=1920 height=1080></canvas><div id=shade></div><div id=dom></div><div id=ov></div><div id=ticks></div><div id=cap></div>
+<script src=time.js></script><script src=pics.js></script><script src=data.js></script><script src=film.js></script><script src=spec.js></script><script>init()</script>

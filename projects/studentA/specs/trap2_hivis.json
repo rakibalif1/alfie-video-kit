@@ -1,0 +1,326 @@
+{
+ "location": "high_street",
+ "tod": "day",
+ "crowd": "light",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 320
+  },
+  {
+   "key": "fake_officer",
+   "x": 640,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 22,
+     "text": "hi-vis"
+    }
+   }
+  },
+  {
+   "key": "alif",
+   "x": 520,
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 25,
+     "text": "Stop"
+    }
+   }
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 22
+   },
+   "shot": "close",
+   "on": {
+    "x": 640,
+    "y": 330,
+    "z": 3.2
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "Littering"
+   },
+   "shot": "close",
+   "on": "fake_officer",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "One hundred"
+   },
+   "shot": "close",
+   "on": {
+    "x": 640,
+    "y": 300,
+    "z": 3.6
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "right now"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Stop"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "photo ID"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "In England"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 26,
+    "text": "police community"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "written notice"
+   },
+   "shot": "close",
+   "on": {
+    "x": 560,
+    "y": 300,
+    "z": 3
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Nobody needs"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 28
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 23,
+    "text": "Littering"
+   },
+   "who": "fake_officer",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "crisp"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "Stop"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 28,
+    "text": "deposit"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 22,
+    "text": "Trap two"
+   },
+   "type": "card",
+   "x": 480,
+   "y": 80,
+   "text": "TRAP 2: THE HI-VIS",
+   "w": 360,
+   "shake": true,
+   "until": {
+    "line": 23,
+    "text": "Littering"
+   }
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "hi-vis"
+   },
+   "type": "tag",
+   "x": 790,
+   "y": 150,
+   "text": "Hi-vis is a vest, not a legal power.",
+   "until": {
+    "line": 23,
+    "text": "Littering"
+   }
+  },
+  {
+   "at": {
+    "line": 23,
+    "text": "One hundred"
+   },
+   "type": "number",
+   "x": 790,
+   "y": 90,
+   "prefix": "£",
+   "from": 0,
+   "to": 100,
+   "size": 70,
+   "until": {
+    "line": 24
+   }
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "One crisp"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 100,
+   "text": "Evidence: 1 crisp packet",
+   "until": {
+    "line": 25,
+    "text": "Stop"
+   }
+  },
+  {
+   "at": {
+    "line": 25,
+    "text": "photo ID"
+   },
+   "type": "list",
+   "x": 790,
+   "y": 110,
+   "size": 18,
+   "w": 330,
+   "title": "ASK FOR",
+   "items": [
+    {
+     "text": "1. Photo ID",
+     "mark": "tick",
+     "at": {
+      "line": 25,
+      "text": "photo ID"
+     }
+    },
+    {
+     "text": "2. Name of council or company",
+     "mark": "tick",
+     "at": {
+      "line": 25,
+      "text": "name of the council"
+     }
+    },
+    {
+     "text": "3. Written notice",
+     "mark": "tick",
+     "at": {
+      "line": 27,
+      "text": "written notice"
+     }
+    },
+    {
+     "text": "4. No cash",
+     "mark": "cross",
+     "at": {
+      "line": 27,
+      "text": "cash"
+     }
+    }
+   ],
+   "until": {
+    "line": 28
+   }
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "cash"
+   },
+   "type": "stamp",
+   "x": 150,
+   "y": 110,
+   "text": "£100 CASH?",
+   "color": "#c4574f",
+   "until": {
+    "line": 28
+   }
+  },
+  {
+   "at": {
+    "line": 27,
+    "text": "Nobody needs"
+   },
+   "type": "cross",
+   "x": 330,
+   "y": 110,
+   "size": 60,
+   "until": {
+    "line": 28
+   }
+  }
+ ]
+}

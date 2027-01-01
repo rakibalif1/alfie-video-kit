@@ -1,0 +1,308 @@
+{
+ "location": "campus_quad",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "normal",
+ "gags": [
+  "pigeons",
+  "frisbee",
+  "squirrel"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340
+  },
+  {
+   "key": "alif",
+   "x": 560
+  },
+  {
+   "key": "recruiter",
+   "x": 800,
+   "flip": true,
+   "enter": {
+    "from": "right",
+    "at": {
+     "line": 36,
+     "text": "But"
+    }
+   }
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 1
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 4
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 9
+  },
+  {
+   "kind": "walker",
+   "look": 12,
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "cyclist",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 6
+  },
+  {
+   "kind": "sitter",
+   "look": "student_b",
+   "x": 120,
+   "lane": "far"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 35
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "real"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 36
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 37
+   },
+   "shot": "wide",
+   "on": "recruiter",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "Our"
+   },
+   "shot": "medium",
+   "on": "recruiter",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 38
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 39
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "first"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 35
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 36,
+    "text": "future"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 36,
+    "text": "But"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "Hello"
+   },
+   "who": "recruiter",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "Hello"
+   },
+   "who": "sam",
+   "gesture": "wave"
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "internships"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "how"
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "Start"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "Book"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 35
+   },
+   "type": "banner",
+   "x": 300,
+   "y": 70,
+   "text": "Money job",
+   "until": {
+    "line": 36,
+    "text": "future"
+   }
+  },
+  {
+   "at": {
+    "line": 36,
+    "text": "future"
+   },
+   "type": "banner",
+   "x": 680,
+   "y": 70,
+   "text": "Career job",
+   "glow": true,
+   "until": {
+    "line": 37
+   }
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "Hello"
+   },
+   "type": "card",
+   "x": 160,
+   "y": 120,
+   "w": 280,
+   "text": "Careers service: free help",
+   "until": {
+    "line": 38
+   }
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "internships"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 200,
+   "text": "Work, internships, interviews",
+   "until": {
+    "line": 38
+   }
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "desk"
+   },
+   "type": "arrow",
+   "x": 560,
+   "y": 260,
+   "x2": 780,
+   "y2": 260,
+   "label": "That desk",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "first"
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 110,
+   "text": "BOOK IN FIRST TERM",
+   "color": "#c4574f",
+   "until": "end"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+# scene|who|emotion|text on screen || spoken spelling. H = one storyteller, a cook. [P1] = silence after the line. [J] = joke, gets a laugh.
+s1|H|curious|Three footballers. Three hundred and thirty-one million pounds.
+s1|H|tense|And after 17 matches, they had scored eleven league goals. All three together.||And after seventeen matches, they had scored eleven league goals. All three together.
+s1|H|clear|That is thirty million pounds for one goal.
+s1|H|dry|For that price, the ball should come home and cook dinner.[J]
+s1|H|clear|Alexander Isak. Florian Wirtz. Bradley Barcola. They all play for Liverpool.||Alexander Eesak. Florian Veerts. Bradley Barcola. They all play for Liverpool.
+s1|H|surprised|And on Boxing Day, Liverpool had 24 league goals. Hull City had 23.||And on Boxing Day, Liverpool had twenty-four league goals. Hull City had twenty-three.
+s1|H|tell|Last season Hull played in the second division. In the summer they signed seventeen players. All seventeen together cost less than half of these three.
+s1|H|curious|So what is wrong with Liverpool? One ingredient is missing. And it is not a striker.
+s2|H|warm|Welcome to the most expensive kitchen in England.
+s2|H|story|In Liverpool there is a famous dish. It is called scouse. A stew with meat, potatoes, carrots and onions. Cheap, and very good.
+s2|H|tell|The city loves it so much that the people are named after it. Scousers.
+s2|H|dry|They were lucky. The dish could have been called boiled cabbage.[J]
+s2|H|warm|And here is the rule of a good stew. Nobody asks what the meat cost. You taste it, and you ask: what is missing?
+s2|H|curious|Liverpool forgot this rule once. Then they remembered it, and won everything. I will show you both.
+s3|H|story|First, the cheap shopping. 1971. Liverpool buy a young man from Scunthorpe, in the fourth division. Kevin Keegan. 33 thousand pounds.||First, the cheap shopping. Nineteen seventy-one. Liverpool buy a young man from Scunthorpe, in the fourth division. Kevin Keegan. Thirty-three thousand pounds.
+s3|H|proud|With him they win the league three times. And then the European Cup.
+s3|H|dry|For the money they paid for Isak, you get 3,787 Keegans. But the team bus would be very full.[J]||For the money they paid for Eesak, you get more than three thousand seven hundred Keegans. But the team bus would be very full.[J]
+s3|H|tell|Then Keegan leaves for Germany. Now there is a hole. And Liverpool pay a British record for the man who fits in it. Kenny Dalglish. 440 thousand pounds.||Then Keegan leaves for Germany. Now there is a hole. And Liverpool pay a British record for the man who fits in it. Kenny Dalgleesh. Four hundred and forty thousand pounds.
+s3|H|proud|Six league titles. Three European Cups.
+s3|H|clear|So expensive is not the problem. Expensive is fine, if it fills the hole.
+s4|H|tense|And now the bad shopping. The 31st of January 2011. The last day of the window. The shops close at eleven at night.||And now the bad shopping. The thirty-first of January, twenty eleven. The last day of the window. The shops close at eleven at night.
+s4|H|story|Liverpool sell Fernando Torres to Chelsea for fifty million pounds. The bag is full of money. The clock is ticking.
+s4|H|clear|And they take two strikers home. Luis Suárez, for almost 23 million. And Andy Carroll, for 35 million.||And they take two strikers home. Luis Suarez, for almost twenty-three million. And Andy Carroll, for thirty-five million.
+s4|H|curious|Guess who everybody looked at. The expensive one.
+s4|H|clear|Andy Carroll played 44 league matches for Liverpool. He scored six goals.||Andy Carroll played forty-four league matches for Liverpool. He scored six goals.
+s4|H|excited|Luis Suárez scored 31 in one season.||Luis Suarez scored thirty-one in one season.
+s4|H|dry|Every supermarket knows this customer. He comes five minutes before closing time. He is hungry. And he buys the biggest thing in the shop.[J]
+s5|H|warm|And then came the best shopping of all. January 2018.||And then came the best shopping of all. January, twenty eighteen.
+s5|H|story|Barcelona want Philippe Coutinho, the artist of the team. For up to 142 million pounds.||Barcelona want Philippe Coutinho, the artist of the team. For up to one hundred and forty-two million pounds.
+s5|H|tense|Liverpool say yes. They sell the best cook in the kitchen.
+s5|H|curious|And what do they buy? Another artist? No. A defender, for 75 million. Virgil van Dijk.||And what do they buy? Another artist? No. A defender, for seventy-five million. Virgil van Dike.
+s5|H|clear|And a goalkeeper, for 67 million. Alisson Becker.||And a goalkeeper, for sixty-seven million. Alisson Becker.
+s5|H|surprised|Now count. 75 and 67. That is 142. Exactly one Coutinho.||Now count. Seventy-five and sixty-seven. That is one hundred and forty-two. Exactly one Coutinho.
+s5|H|dry|They sold the piano and bought a roof. Very boring. Until it rains.[J]
+s5|H|proud|In 2019, Liverpool were the champions of Europe. In 2020, the champions of England. For the first time in thirty years.||In twenty nineteen, Liverpool were the champions of Europe. In twenty twenty, the champions of England. For the first time in thirty years.
+s5|H|warm|So do not buy the most expensive ingredient. Buy the missing one.
+s5|H|dry|And here one ingredient is missing too. You. Subscribe to Clubopedia. It costs nothing. That is 125 million pounds less than Isak.[J]||And here one ingredient is missing too. You. Subscribe to Club-o-pedia. It costs nothing. That is one hundred and twenty-five million pounds less than Eesak.[J]
+s6|H|curious|Now let us taste the stew of today. The new cook is Andoni Iraola. He came from Bournemouth in the summer.||Now let us taste the stew of today. The new cook is Andoni Ee-ra-ola. He came from Bournemouth in the summer.
+s6|H|tell|His football is fast and wild. Win the ball high up the pitch. Then attack at once, before the other team has woken up.
+s6|H|dry|Every family with small children plays like this. Every morning, at ten to eight.[J]
+s6|H|story|And one big name is gone. Mohamed Salah. Nine years. He cost 37 million, and he paid it back with goals.||And one big name is gone. Mohamed Salah. Nine years. He cost thirty-seven million, and he paid it back with goals.
+s6|H|proud|But look at Florian Wirtz. In November he was the player of the month. Against Manchester United he made ten chances in one match. Four nil.||But look at Florian Veerts. In November he was the player of the month. Against Manchester United he made ten chances in one match. Four nil.
+s6|H|clear|And the defence is good. Only Brighton, Leeds and Arsenal had let in fewer goals.
+s6|H|curious|So the food is hot. The kitchen works. But nobody brings it to the table.
+s7|H|tense|Because look at Alexander Isak. In his last seven league matches he had chances for almost five goals.||Because look at Alexander Eesak. In his last seven league matches he had chances for almost five goals.
+s7|H|serious|He scored none.
+s7|H|story|On Boxing Day at Hull, after seven minutes, the ball came to him right in front of the goal. And he hit it straight at the goalkeeper.
+s7|H|warm|But be fair. This man scored 54 league goals for Newcastle in three seasons. You do not forget that.||But be fair. This man scored fifty-four league goals for Newcastle in three seasons. You do not forget that.
+s7|H|curious|Cristiano Ronaldo once explained it with a bottle. Goals are like ketchup, he said. You try and you try, and nothing comes.
+s7|H|excited|And then it all comes at once.
+s7|H|dry|Liverpool have the most expensive ketchup in British history. They only have to hit the bottle.[J]
+s7|H|clear|But here is the real problem. Behind Isak, nobody in the team had more than three league goals.||But here is the real problem. Behind Eesak, nobody in the team had more than three league goals.
+s7|H|surprised|Bradley Barcola had one. One goal, for 106 million pounds.||Bradley Barcola had one. One goal, for one hundred and six million pounds.
+s7|H|tell|And Hugo Ekitike, who scored 17 last season, is out until February at the earliest.||And Hugo Ekitikay, who scored seventeen last season, is out until February at the earliest.
+s8|H|curious|So, January is here. Buy another striker? Stop. Remember the stew. What is missing?
+s8|H|clear|Look here. In front of the defence. That is the place of Ryan Gravenberch. But he is injured, and nobody knows when he comes back.||Look here. In front of the defence. That is the place of Ryan Grahvenberg. But he is injured, and nobody knows when he comes back.
+s8|H|tell|A cook like Iraola needs a man there who wins the ball. Because every ball you win is one more chance for Isak.||A cook like Ee-ra-ola needs a man there who wins the ball. Because every ball you win is one more chance for Eesak.
+s8|H|curious|The newspapers have a name. Lamine Camara. He is 22, and he plays for Monaco. This is a rumour.||The newspapers have a name. Lameen Camara. He is twenty-two, and he plays for Monaco. This is a rumour.
+s8|H|story|In September he almost went to Chelsea, for 47 million. At the last minute, Monaco said no.||In September he almost went to Chelsea, for forty-seven million. At the last minute, Monaco said no.
+s8|H|dry|So he had to stay in Monaco. In the sun. By the sea. Poor man.[J]
+s8|H|clear|And the price? Less than half of one Barcola.
+s8|H|tense|And one more thing. Do not forget the roof. The contracts of Van Dijk and Alisson both end this summer.||And one more thing. Do not forget the roof. The contracts of Van Dike and Alisson both end this summer.
+s9|H|hopeful|So here is what I believe. Liverpool are not far away. After Boxing Day they were fourth.
+s9|H|clear|Two more goals, one at Everton and one at Hull, and they would have as many points as Manchester City in second place.
+s9|H|warm|The most expensive attack in the kitchen does not need more money. It needs salt. Salt is cheap, it is boring, and without it nothing tastes good.
+s9|H|curious|What would you buy? A striker, a midfielder, or nothing at all? Write it in the comments. And tell us what you want to see next.
+s9|H|warm|Subscribe, and send this to a friend who supports Liverpool.
+s9|H|dry|And if they invite you for scouse, please do not ask what the meat cost.[J]

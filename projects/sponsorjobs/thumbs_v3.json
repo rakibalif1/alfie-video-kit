@@ -1,0 +1,171 @@
+[
+ {
+  "name": "A_32jobs_visaoffice",
+  "photo": "homeoffice",
+  "blur": 1,
+  "bgc": "linear-gradient(90deg,rgba(150,10,20,0.8) 0%,rgba(150,10,20,0.38) 45%,rgba(150,10,20,.05) 75%)",
+  "cut": [
+   [
+    "face_meeting_c",
+    755,
+    0,
+    720,
+    0
+   ]
+  ],
+  "lift": 1.12,
+  "html": "<div style='position:absolute;left:500px;top:300px;width:250px;height:240px;border-radius:22px;background:#fff;border:7px solid #14213d;transform:rotate(5deg);box-shadow:0 14px 26px #0008;overflow:hidden;text-align:center;font-family:Arial;color:#14213d'><div style='background:#E11D2E;color:#fff;font-size:30px;font-weight:700;padding:10px'>JANUARY</div><div style='font-size:140px;font-weight:700;line-height:170px'>1</div></div>",
+  "text": [
+   [
+    "32 JOBS",
+    35,
+    25,
+    220,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "CUT",
+    45,
+    265,
+    270,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "IS YOURS SAFE?",
+   45,
+   565,
+   "#fff",
+   "#D1201F",
+   84
+  ]
+ },
+ {
+  "name": "B_28left_buildingsite",
+  "photo": "cranebuild",
+  "blur": 1,
+  "bgc": "linear-gradient(90deg,rgba(10,24,80,0.8) 0%,rgba(10,24,80,0.38) 45%,rgba(10,24,80,.05) 75%)",
+  "cut": [
+   [
+    "face_electric_c",
+    655,
+    -8,
+    735,
+    1
+   ]
+  ],
+  "lift": 1.15,
+  "text": [
+   [
+    "ONLY 28",
+    35,
+    25,
+    205,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "JOBS LEFT",
+    35,
+    255,
+    170,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "UK SPONSORSHIP 2027",
+   40,
+   560,
+   "#fff",
+   "#0c1c50",
+   70
+  ]
+ },
+ {
+  "name": "C_33400_graduation",
+  "photo": "gowns",
+  "blur": 2,
+  "bgc": "linear-gradient(90deg,rgba(6,80,58,0.8) 0%,rgba(6,80,58,0.38) 45%,rgba(6,80,58,.05) 75%)",
+  "cut": [
+   [
+    "face_grad_c",
+    575,
+    -6,
+    760,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "NEW GRADS NEED",
+    35,
+    30,
+    112,
+    "#FFFFFF",
+    -1
+   ],
+   [
+    "\u00a333,400",
+    35,
+    185,
+    225,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "UK WORK VISA 2027",
+   40,
+   545,
+   "#fff",
+   "#06503a",
+   76
+  ]
+ },
+ {
+  "name": "D_32jobs_airport",
+  "photo": "arrivals",
+  "blur": 1,
+  "bgc": "linear-gradient(90deg,rgba(52,16,110,0.8) 0%,rgba(52,16,110,0.38) 45%,rgba(52,16,110,.05) 75%)",
+  "cut": [
+   [
+    "face_laptophead_c",
+    690,
+    40,
+    690,
+    0
+   ]
+  ],
+  "lift": 1.12,
+  "text": [
+   [
+    "32 JOBS",
+    35,
+    40,
+    220,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "CUT",
+    45,
+    285,
+    270,
+    "#FFD60A",
+    -3
+   ]
+  ],
+  "pill": [
+   "FROM 1 JANUARY",
+   45,
+   575,
+   "#fff",
+   "#D1201F",
+   76
+  ]
+ }
+]

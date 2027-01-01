@@ -1,0 +1,68 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). B = one storyteller, the voice of the newspaper sample
+s0|B|tense|Every Premier League club has one season it would like to burn.
+s0|B|tell|Nine one, on ice. A table that starts at minus seventeen. And in nineteen ninety-eight, two clubs, side by side, almost at the bottom of the whole league. Today, both of them play in the Premier League.
+s0|B|curious|So we looked up the worst place that every club has ever finished. All twenty, from not so bad, to oh no. Your club is in here. Nobody escapes.
+s0|B|clear|One thing to know. English football is a building with floors. Level one is the Premier League today. Level four is the last floor of the league. Fall out of that one, and you are out.
+s1|B|tell|Number twenty. No club on our list fell less than this one. But look at the score. Eight nil.
+s1|B|story|Arsenal, December eighteen ninety-six. They lose at little Loughborough. It is still the heaviest league defeat in their history. Now the strange part. On the same day, Arsenal also win. Five nil. They had two matches, so they sent out two teams.
+s1|B|dry|That season they came tenth in level two, and never lower. And little Loughborough? They came to Arsenal again, in nineteen hundred. Arsenal won twelve nil. Somebody had not forgotten.
+s2|B|tell|Number nineteen lost by eight goals too. But on ice.
+s2|B|story|Liverpool, nineteen fifty-four, away at Birmingham City. The pitch is frozen. Liverpool lose nine one, and it is still their record defeat. They finish the season eleventh in level two.
+s2|B|warm|But seven weeks after the ice, the same team goes to Everton, one level higher. And wins, four nil. Nine years later, Liverpool are champions of England.
+s3|B|curious|Number eighteen once did something that nobody has done since.
+s3|B|story|Tottenham. In nineteen oh one, they won the F A Cup before they were even in the Football League. No club from outside the league has ever done it again.||Tottenham. In nineteen-oh-one, they won the F.A. Cup before they were even in the Football League. No club from outside the league has ever done it again.
+s3|B|dry|So the league should be easy, right? In nineteen thirty, they came twelfth. In level two. The manager had resigned in November. And then he stayed at the club, as the assistant secretary. Imagine that office.
+s4|B|curious|Number seventeen is four nil down at half time. In a cup semi-final. Would you go home?
+s4|B|story|Everton, nineteen fifty-three, against Bolton. They score once. Twice. Three times. And they lose, four three.
+s4|B|warm|In the league they lost eight two at Huddersfield, and came sixteenth in level two. One year later, they went up. And they have never gone down again. Not once, in more than seventy years.
+s5|B|tell|Number sixteen was sold for one pound. The whole club.
+s5|B|story|Chelsea, nineteen eighty-two. One year later, they are almost on floor three. Two matches left, away at Bolton. Nil nil. And then, minute seventy-two. Clive Walker scores.
+s5|B|tell|Chelsea came eighteenth in level two. We did the sum. Without that goal, they go down. Twenty-nine years later, they were champions of Europe.
+s6|B|curious|Now you. One of these two had the worse season. Newcastle, or Manchester United? Say it now.
+s6|B|story|Newcastle, nineteen ninety-two. They are falling, so Kevin Keegan comes to help. On the last day, at Leicester, they win with a late own goal. And the next season, they win their first eleven league matches.
+s6|B|story|Manchester United, nineteen thirty-four. The last day, away at Millwall. If United do not win, they are on floor three. They have even changed their shirts, to cherry and white hoops. United win, two nil. Millwall go down instead.
+s6|B|dry|So, who was worse? Newcastle, twentieth in level two. United, twentieth in level two. It is a draw. They share number fourteen.
+s7|B|tense|Now hold on to something. From here, every club has been down to floor three.
+s7|B|story|Number thirteen. December, nineteen ninety-eight. This club loses at York. In level three. On the other side of the same city, the neighbours are about to win three big trophies in one season.
+s7|B|tense|Yes. Manchester City. They finish third, and reach the play-off final. Ninety minutes are nearly over, and they are two nil down. Then they score. And they score again. City win on penalties.
+s7|B|warm|Thirteen years later, they are champions of England. With a goal in added time, of course.
+s8|B|tell|Number twelve was in level three. And it still knocked Manchester United out of a cup.
+s8|B|story|Aston Villa, nineteen seventy-one. They beat United in the semi-final of the League Cup, and play the final at Wembley. In the league, they come fourth. On floor three.
+s8|B|warm|Would you still buy a ticket? In Birmingham, they did. The next year, forty-eight thousand people came to one match. In level three. And eleven years after that low point, Villa were champions of Europe.
+s9|B|tense|Number eleven started the season with less than nothing. Minus fifteen points.
+s9|B|story|Leeds, two thousand and seven. Six years earlier, they had played in a Champions League semi-final. Now they have money problems, and they start level three at minus fifteen. So what do they do? They win their first seven matches.
+s9|B|tell|They came fifth. Without the punishment, it was second place, and straight up. With it, they had to go to the play-off final. And they lost, one nil.
+s10|B|curious|Number ten has a record that nobody wants.
+s10|B|story|Nottingham Forest. Champions of Europe, twice. And in two thousand and five, the first European champions who ever fell to the third level of their country. One Saturday they went to little Yeovil. And lost, three nil.||Nottingham Forest. Champions of Europe, twice. And in two thousand and five, the first European champions who ever fell to the third level of their country. One Saturday they went to little Yo-vill. And lost, three nil.
+s10|B|warm|They came seventh. But in twenty twenty-six, Forest were back in a European semi-final.
+s11|B|curious|Number nine did not even finish its worst season. Nobody did.
+s11|B|story|Sunderland, twenty twenty. In spring, football stops. So the final table is made with a calculator. Points per match. Sunderland are eighth, in level three.
+s11|B|tell|But one winter earlier, forty-six thousand people had come to see them there. For one match. In level three. And in twenty twenty-six, they came seventh in the Premier League.
+s12|B|curious|Number eight sounds like a film that nobody would believe.
+s12|B|story|Ipswich Town, nineteen fifty-two. Seventeenth in the south half of level three. Then a new manager comes. His name is Alf Ramsey.
+s12|B|excited|He takes them up. And up again. And in nineteen sixty-two, in their very first season on the top floor, Ipswich are champions of England. And four years after that, Ramsey wins the World Cup with England.
+s13|B|tense|Seven clubs left. And now it gets dark. Every one of them has been on the last floor.
+s13|B|story|Number seven. Coventry City. January, twenty eighteen. They are in level four, and a Premier League team comes to play them in the cup. Stoke City. Coventry win, two one.
+s13|B|warm|They came sixth, and won the play-off final at Wembley. It was their first promotion in fifty-one years. Eight years later, they are back in the Premier League.
+s14|B|curious|Number six won nine nil. In its worst season.
+s14|B|story|Crystal Palace, nineteen fifty-nine. Nine nil against Barrow. It is still their record league win. And they came eighth. In level four.
+s14|B|dry|A few years later, they had new floodlights, and wanted to show them. So they invited a team that you may know. Real Madrid. With Puskas, and Di Stefano. Palace lost, four three. And in twenty twenty-six, they won a European cup of their own.||A few years later, they had new floodlights, and wanted to show them. So they invited a team that you may know. Real Madrid. With Pushkash, and Dee Stefano. Palace lost, four three. And in twenty twenty-six, they won a European cup of their own.
+s15|B|tense|Number five. February, nineteen ninety-six. The team in place ninety-one, against the team in place ninety-two. The two worst teams in the whole league.
+s15|B|dry|Fulham were the better one. And they lost. Two one, at Torquay.
+s15|B|warm|They climbed to seventeenth in level four, and it is still their lowest finish. Fourteen years later, Fulham played in a European final.
+s16|B|curious|Number four sold a player to Manchester United in its worst season. A happy end for him?
+s16|B|dry|Brentford, nineteen seventy-three. They have been at the bottom of all ninety-two clubs. They sell Stewart Houston to United. And at the end of that season, United go down.
+s16|B|dry|Brentford came nineteenth in level four. But their old ground had something special. Four corners, and a pub on every one. In a season like that, it helps.
+s17|B|tense|Three clubs left. Number three starts at minus seventeen.
+s17|B|story|Bournemouth, two thousand and eight. Minus seventeen points, in level four. They need a hero, and they choose a manager who is only thirty-one. Eddie Howe.
+s17|B|tense|April. The last home match, against Grimsby. One one, ten minutes left. The ball falls to Steve Fletcher. He is thirty-six years old. And he scores. Bournemouth are safe.
+s17|B|warm|They came twenty-first. Six years later, they were in the Premier League, for the first time in their history.
+s18|B|curious|Two clubs left. Remember the beginning? Two clubs, side by side, in the same table.
+s18|B|story|Number two. Hull City, nineteen ninety-eight. Twenty-second of twenty-four, in level four. The owner was a former tennis star. So a few months later, the fans found the perfect way to complain.
+s18|B|dry|Tennis balls. They threw them onto the pitch, and the match had to wait. That same year, he sold the club.
+s19|B|tense|And number one. The lowest of them all. In December nineteen ninety-six, this club is last in the whole league. Eleven points behind. And its home has been sold.
+s19|B|story|Brighton. It goes to the last day, away at Hereford. The loser is out of the league. Brighton are one nil down. Then Robbie Reinelt scores. One one. They have the same points as Hereford. But Brighton have scored more goals.||Brighton. It goes to the last day, away at Hereford. The loser is out of the league. Brighton are one nil down. Then Robbie Rye-nelt scores. One one. They have the same points as Hereford. But Brighton have scored more goals.
+s19|B|quiet|Twenty-third in level four. And one year later? Twenty-third again. This time without a home. Their home matches were seventy miles away.
+s19|B|curious|Now look at that table once more. Twenty-second, Hull. Twenty-third, Brighton. Only one club was below them. Today, both are in the Premier League.
+s20|B|warm|So if your team had a terrible weekend, keep the newspaper. One day, you may want to show it to somebody.
+s20|B|warm|What is the worst match you ever saw your club play? Tell us in the comments, and tell us what you want to see next. Subscribe to Clubopedia. And share this with a friend whose team is having a bad year.||What is the worst match you ever saw your club play? Tell us in the comments, and tell us what you want to see next. Subscribe to Club-o-pedia. And share this with a friend whose team is having a bad year.

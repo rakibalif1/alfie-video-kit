@@ -1,0 +1,271 @@
+{
+ "location": "bedroom_laptop",
+ "tod": "night",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 360,
+   "rest": "clasp"
+  },
+  {
+   "key": "alif",
+   "x": 640
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 9
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 15
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 20
+  }
+ ],
+ "gags": [
+  "cat",
+  "plant",
+  "clock"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 19
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "But"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 20
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 21
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 22
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 23
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 24
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 19
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "approval"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 20
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 21
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 21,
+    "text": "Complex"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 22
+   },
+   "who": "sam",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 23
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "No"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "just"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 19
+   },
+   "type": "letter",
+   "x": 690,
+   "y": 110,
+   "head": "\"Exceptionally complex\"",
+   "lines": [
+    "Your case needs more time"
+   ],
+   "sub": "Email",
+   "until": {
+    "line": 20
+   }
+  },
+  {
+   "at": {
+    "line": 19,
+    "text": "refusal"
+   },
+   "type": "card",
+   "x": 800,
+   "y": 190,
+   "w": 300,
+   "text": "Not a refusal",
+   "sub": "Not an approval",
+   "until": {
+    "line": 20
+   }
+  },
+  {
+   "at": {
+    "line": 21
+   },
+   "type": "card",
+   "x": 650,
+   "y": 100,
+   "w": 340,
+   "text": "More checks",
+   "sub": "Takes longer",
+   "until": {
+    "line": 22
+   }
+  },
+  {
+   "at": {
+    "line": 22,
+    "text": "proof"
+   },
+   "type": "list",
+   "x": 700,
+   "y": 110,
+   "title": "Employer asked for",
+   "items": [
+    {
+     "text": "Proof of work",
+     "mark": "none"
+    },
+    {
+     "text": "Extra payment",
+     "mark": "none"
+    }
+   ],
+   "until": {
+    "line": 23
+   }
+  },
+  {
+   "at": {
+    "line": 24,
+    "text": "No"
+   },
+   "type": "stamp",
+   "x": 260,
+   "y": 120,
+   "text": "JUST ADMIN",
+   "color": "#4a8a6a",
+   "rot": -4,
+   "until": "end"
+  }
+ ]
+}

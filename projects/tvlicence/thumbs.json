@@ -1,0 +1,113 @@
+[
+ {
+  "name": "A_netflix",
+  "bgc": "linear-gradient(90deg,rgba(150,10,20,0.82) 0%,rgba(150,10,20,0.42) 45%,rgba(150,10,20,.05) 78%)",
+  "cut": [
+   [
+    "face_hands",
+    430,
+    30,
+    1000,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "ONLY",
+    40,
+    20,
+    170,
+    "#fff",
+    -2
+   ],
+   [
+    "NETFLIX?",
+    40,
+    195,
+    170,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "html": "<div style='position:absolute;left:60px;top:395px;width:400px;height:270px;background:#fff;border:7px solid #14213d;transform:rotate(-5deg);box-shadow:0 14px 26px #0007;font-family:Arial;box-sizing:border-box'><div style='background:#D1201F;color:#fff;font-size:38px;font-weight:700;padding:12px 20px'>WHICH BOX?</div><div style='margin:22px 20px;font-size:32px;font-weight:700;color:#14213d;line-height:58px'>&#9744; GUILTY<br>&#9744; NOT GUILTY</div></div>",
+  "photo": "smarttv",
+  "blur": 1.5
+ },
+ {
+  "name": "B_door",
+  "bgc": "linear-gradient(90deg,rgba(10,40,110,0.82) 0%,rgba(10,40,110,0.42) 45%,rgba(10,40,110,.05) 78%)",
+  "cut": [
+   [
+    "face_pink",
+    700,
+    20,
+    720,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "DON'T OPEN?",
+    40,
+    60,
+    175,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "TV LICENCE VISIT",
+   45,
+   300,
+   "#fff",
+   "#D1201F",
+   84
+  ],
+  "photo": "bluedoor",
+  "blur": 1.5
+ },
+ {
+  "name": "C_180",
+  "bgc": "linear-gradient(90deg,rgba(6,80,58,0.82) 0%,rgba(6,80,58,0.42) 45%,rgba(6,80,58,.05) 78%)",
+  "cut": [
+   [
+    "face_pillow",
+    560,
+    -6,
+    800,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "£180",
+    40,
+    30,
+    270,
+    "#fff",
+    -3
+   ],
+   [
+    "OR £0?",
+    40,
+    300,
+    190,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "pill": [
+   "TV LICENCE 2026",
+   45,
+   540,
+   "#fff",
+   "#D1201F",
+   74
+  ],
+  "photo": "tvremote",
+  "blur": 1.5
+ }
+]

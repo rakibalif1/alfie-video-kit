@@ -1,0 +1,66 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke, a laugh follows. B = storyteller (bf_alice). 31 Dec 2026
+s0|B|story|One brother has sixty-two caps for England. The other one has zero.
+s0|B|curious|In November, Jobe Bellingham sat on the England bench against Croatia. And again in Spain. His brother Jude played. Jobe never got on.
+s0|B|surprised|One single minute would have put them on this list. Fifteen famous pairs of brothers, ranked by the caps they won together. And number one has more than three hundred.
+s1|B|clear|Number fifteen. The Williams brothers. Sixty-seven caps.
+s1|B|story|Their parents crossed the Sahara on foot. The boys were born in Spain. Iñaki plays for Ghana. Nico plays for Spain.||Their parents crossed the Sahara on foot. The boys were born in Spain. Inyaki plays for Ghana. Nico plays for Spain.
+s1|B|tell|And in the World Cup final last summer, Nico made the pass for the only goal. One family, two countries, one world champion.
+s2|B|clear|Fourteen. The Boatengs. Ninety-one caps.
+s2|B|story|Twenty ten, in South Africa. Germany against Ghana. Jérôme plays for Germany. Kevin-Prince plays for Ghana. The first brothers ever to face each other at a World Cup.||Twenty ten, in South Africa. Germany against Ghana. Jerome plays for Germany. Kevin-Prince plays for Ghana. The first brothers ever to face each other at a World Cup.
+s2|B|surprised|And four years later, in Brazil, the draw did it to them again.
+s3|B|clear|Two pairs share number twelve, with one hundred and nine each. First, Sócrates and Raí of Brazil.||Two pairs share number twelve, with one hundred and nine each. First, Socrates and Rye-ee of Brazil.
+s3|B|tell|Sócrates was a captain of Brazil, and a real doctor. Their father loved Greek books. So he called his first three sons Sócrates, Sóstenes and Sófocles.||Socrates was a captain of Brazil, and a real doctor. Their father loved Greek books. So he called his first three sons Socrates, Sostenes and Sophocles.
+s3|B|dry|The sixth son is called Raí. By then, somebody had clearly hidden the books.[J]||The sixth son is called Rye-ee. By then, somebody had clearly hidden the books.[J]
+s3|B|tell|Sócrates never won the World Cup. His little brother did, in nineteen ninety-four.||Socrates never won the World Cup. His little brother did, in nineteen ninety-four.
+s4|B|clear|Also one hundred and nine. Ronald and Erwin Koeman.||Also one hundred and nine. Ronald and Erwin Cooman.
+s4|B|tell|They played for the Netherlands for the first time on the same day. Five years later, both were champions of Europe.
+s4|B|story|Then Ronald became a manager. He went to Southampton, and his assistant was Erwin. He went to Everton. Erwin. He took over the Netherlands. Erwin again.
+s4|B|dry|I would love to have seen those job interviews.[J]
+s5|B|clear|Eleven. Jack and Bobby Charlton. One hundred and forty-one caps.
+s5|B|story|Ashington, a mining village. Four brothers, and one bed for all of them. Two of those boys became champions of the world, on the same afternoon, in the same team.
+s5|B|curious|So why are they only eleventh? Because Jack got his first cap when he was almost thirty. Caps count matches. They do not count what you did with them. Is that fair? You tell me.
+s5|B|dry|After four in a bed, even Wembley must have felt roomy.[J]
+s6|B|clear|Ten. Gary and Phil Neville. One hundred and forty-four.
+s6|B|tell|These are the last two brothers who played together for England. That was in two thousand and seven. The Bellinghams could be the next.
+s6|B|story|In two thousand and six, Gary was the captain of Manchester United. Phil was the captain of Everton. Then they met in the league.
+s6|B|dry|And their father's name was Neville Neville. Somebody was in a hurry that day.[J]
+s7|B|clear|Nine. Niko and Robert Kovač. One hundred and sixty-seven, for Croatia.||Nine. Neeko and Robert Kovatch. One hundred and sixty-seven, for Croatia.
+s7|B|curious|Now look who Niko coaches today. Borussia Dortmund. And who plays there? Jobe Bellingham.||Now look who Neeko coaches today. Borussia Dortmund. And who plays there? Jobe Bellingham.
+s7|B|surprised|And his assistant coach is his brother Robert. So if anybody on earth knows how to be a footballer with a brother, Jobe is standing next to him every morning.
+s8|B|clear|Eight. Eden and Thorgan Hazard. One hundred and seventy-three caps for Belgium.||Eight. Eden and Torgan Hazard. One hundred and seventy-three caps for Belgium.
+s8|B|story|There was a training ground three metres from their house. The boys crawled in through a hole in the fence. Both of them came third at the World Cup.||There was a training ground three metres from their house. The boys crawled in through a small hole. Both of them came third at the World Cup.
+s8|B|tell|Their mother was a striker in the top women's league. She only stopped when she was three months pregnant with Eden.
+s8|B|dry|So Eden Hazard played first division football before he was born.[J]
+s9|B|clear|Seven. The de Boer twins, Frank and Ronald. One hundred and seventy-nine.||Seven. The de Boor twins, Frank and Ronald. One hundred and seventy-nine.
+s9|B|tell|Together at Ajax. Together at Barcelona. Together at Rangers. Together at two clubs in Qatar. And together for the Netherlands.||Together at Ayax. Together at Barcelona. Together at Rangers. Together at two clubs in Qatar. And together for the Netherlands.
+s9|B|dry|Most twins stop sharing a room at twelve. These two were still sharing a changing room after thirty.[J]
+s9|B|warm|By the way, number one is a pair of twins as well. If you have a brother or a sister, subscribe to Clubopedia before they do. You know how it feels to come second.[J]
+s10|B|clear|Number six. Granit and Taulant Xhaka. One hundred and eighty-three.||Number six. Graneet and Towlant Jacka. One hundred and eighty-three.
+s10|B|story|At Euro twenty sixteen, Granit plays for Switzerland, and Taulant plays for Albania. Against each other. And in the stands sits their mother.||At Euro twenty sixteen, Graneet plays for Switzerland, and Towlant plays for Albania. Against each other. And in the stands sits their mother.
+s10|B|warm|Her shirt had both flags on it. Granit won, one nil. He has one hundred and fifty-two caps now, and he plays for Sunderland.||Her shirt had both flags on it. Graneet won, by one goal to nil. He has one hundred and fifty-two caps now, and he plays for Sunderland.
+s11|B|clear|Five. The Ravelli twins of Sweden. One hundred and eighty-four.
+s11|B|story|World Cup quarter-final, nineteen ninety-four. Sweden against Romania, on penalties. Thomas Ravelli saves one. Then he saves another one. And Sweden are in the semi-final.
+s11|B|clear|Now, Thomas was the goalkeeper. One hundred and forty-three caps. Andreas was a midfielder. He ran and ran, and got forty-one.
+s11|B|dry|So if you want a long career, stand still and let your brother do the running.[J]
+s12|B|clear|Four. Michael and Brian Laudrup. One hundred and eighty-six, for Denmark.||Four. Michael and Brian Lowdrup. One hundred and eighty-six, for Denmark.
+s12|B|story|In nineteen ninety, both brothers walk out on the national team. They do not like the coach. Brian comes back. Michael does not. Then Denmark get a last-minute place at Euro ninety-two. Michael thinks they have no chance, and he stays on holiday.
+s12|B|surprised|Denmark win the whole bloody thing. With Brian. Without Michael.
+s12|B|dry|I hope the beach was nice.[J]
+s13|B|clear|Number three. Kolo and Yaya Touré. Two hundred and twenty-one.||Number three. Kolo and Yaya Tooray. Two hundred and twenty-one.
+s13|B|tell|Champions of England together, with Manchester City. Champions of Africa together, with Ivory Coast.
+s13|B|story|In twenty fourteen, Yaya's agent complained that nobody at the club had wished Yaya a happy birthday.
+s13|B|dry|Well, Kolo had moved to Liverpool the year before. Somebody has to keep the calendar.[J]
+s13|B|curious|And remember that African final. Ivory Coast won it on penalties, nine eight. And the team they beat had two brothers as well.
+s14|B|clear|Two. André and Jordan Ayew, of Ghana. Two hundred and forty-six.||Two. Andray and Jordan Ayoo, of Ghana. Two hundred and forty-six.
+s14|B|tell|Their father is Abedi Pele, three times the best player in Africa. André became the player with the most caps in the history of Ghana. One hundred and twenty.||Their father is Abaydee Pelay, three times the best player in Africa. Andray became the player with the most caps in the history of Ghana. One hundred and twenty.
+s14|B|surprised|And then somebody took the record away from him. His little brother. One hundred and twenty-six.
+s14|B|dry|I would not want to sit between them at dinner.[J]
+s15|B|clear|And number one. Three hundred and eight caps.
+s15|B|surprised|Take the Charltons. Double them. It is still not enough.
+s15|B|story|Hossam and Ibrahim Hassan. Twins from Cairo. Hossam was the striker, with one hundred and seventy-seven caps and sixty-nine goals. Ibrahim was the defender. One hundred and thirty-one.||Hossam and Ibraheem Hassan. Twins from Cairo. Hossam was the striker, with one hundred and seventy-seven caps and sixty-nine goals. Ibraheem was the defender. One hundred and thirty-one.
+s15|B|tell|They played together in Egypt, in Greece, in Switzerland and in the Emirates. At the World Cup in nineteen ninety, both of them played against England. England won by a single goal.
+s15|B|warm|And last summer, Hossam was the coach of Egypt, and Ibrahim was the director. Egypt won a World Cup match. For the first time in history.||And last summer, Hossam was the coach of Egypt, and Ibraheem was the director. Egypt won a World Cup match. For the first time in history.
+s16|B|curious|So how far away are the Bellinghams? Jude has sixty-two. Jobe has zero. To pass the Charltons, they need eighty more. To pass the Nevilles, eighty-three.
+s16|B|story|Jude is twenty-three. Jobe is twenty-one. They have time. But they need that first minute.
+s16|B|curious|Which brothers did I forget? Write their names in the comments, and tell me what you want to see on this channel.
+s16|B|warm|Send this to your brother or your sister. And subscribe to Clubopedia.

@@ -1,0 +1,17 @@
+// people for the looks: same hooks as the kit puppets (.hd .face fN fS fC fH fT .lid* .mth .arL .arR .bd .sw), so runtime.js animates them
+const K = '#1B1613', st = (w = 4) => `stroke="${K}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+export const person = (id, o) => {
+  const eye = (x, y, r = 1) => `<ellipse cx="${x}" cy="${y}" rx="${11 * r}" ry="${13 * r}" fill="#fff" ${st(2.5)}/><circle cx="${x + 1}" cy="${y + 1}" r="7" fill="${o.iris}"/><circle cx="${x + 1}" cy="${y + 1}" r="3.6" fill="${K}"/><circle cx="${x - 2}" cy="${y - 3}" r="2.6" fill="#fff"/>${o.lash ? `<path d="M${x - 12} ${y - 7} Q${x} ${y - 18} ${x + 13} ${y - 9}" ${st(4.5)} fill="none"/>` : ''}`;
+  const brow = (x, y, r = 0) => `<path d="M${x - 14} ${y} Q${x} ${y - 6} ${x + 14} ${y}" stroke="${o.hair}" stroke-width="${o.lash ? 5 : 7}" fill="none" stroke-linecap="round" transform="rotate(${r} ${x} ${y})"/>`;
+  const mouth = d => `<path d="${d}" stroke="${o.lip}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  const F = `<g class="face fN">${eye(124, 122)}${eye(176, 122)}${brow(124, 98)}${brow(176, 98)}${mouth('M134 156 Q150 167 166 156')}</g>
+<g class="face fS" style="opacity:0">${eye(124, 120, 1.15)}${eye(176, 120, 1.15)}${brow(124, 89, -8)}${brow(176, 89, 8)}<ellipse cx="150" cy="162" rx="9" ry="11" fill="#6A1B17" ${st(3)}/></g>
+<g class="face fC" style="opacity:0">${eye(124, 122)}${eye(176, 122)}${brow(124, 101)}${brow(176, 90, -13)}${mouth('M137 160 Q152 164 167 154')}</g>
+<g class="face fH" style="opacity:0"><path d="M110 126 Q124 106 138 126M162 126 Q176 106 190 126" ${st(5)} fill="none"/>${brow(124, 95, -5)}${brow(176, 95, 5)}<path d="M126 150 Q150 182 174 150 Z" fill="#fff" ${st(3.5)}/></g>
+<g class="face fT" style="opacity:0">${eye(127, 121)}${eye(181, 121)}${brow(126, 101, 5)}${brow(180, 93, -8)}${mouth('M138 160 Q150 155 164 161')}</g>
+<g opacity=".35"><ellipse cx="108" cy="146" rx="11" ry="6" fill="#E26D5A"/><ellipse cx="192" cy="146" rx="11" ry="6" fill="#E26D5A"/></g><path d="M149 130 q8 12 -2 15" ${st(3)} fill="none" opacity=".6"/>`;
+  const arm = s => { const L = s === 'L', a = L ? 'M92 226 Q52 274 66 338' : 'M208 226 Q248 274 234 338', hx = L ? 66 : 234; return `<g class="ar${s}"><path d="${a}" stroke="${K}" stroke-width="42" fill="none" stroke-linecap="round"/><path d="${a}" stroke="${o.top}" stroke-width="34" fill="none" stroke-linecap="round"/><circle cx="${hx}" cy="346" r="18" fill="${o.skin}" ${st()}/></g>`; };
+  const lids = `<ellipse class="lidL" cx="124" cy="121" rx="15" ry="16" fill="${o.skin}" style="opacity:0"/><ellipse class="lidR" cx="176" cy="121" rx="15" ry="16" fill="${o.skin}" style="opacity:0"/><path class="lidLn" d="M110 124 Q124 131 138 124" ${st()} fill="none" style="opacity:0"/><path class="lidRn" d="M162 124 Q176 131 190 124" ${st()} fill="none" style="opacity:0"/>`;
+  return `<div class="fig" id="${id}" style="left:${o.x}px;top:${o.y}px"><div class="sw" style="transform-origin:50% 70%"><svg viewBox="0 0 300 400" width="${300 * o.s}" height="${400 * o.s}" style="overflow:visible">
+<g class="bd">${o.body}</g>${arm('L')}${arm('R')}<g class="hd">${o.back}<rect x="133" y="172" width="34" height="42" rx="8" fill="${o.shade}" ${st()}/><ellipse cx="150" cy="124" rx="51" ry="58" fill="${o.skin}" ${st()}/>${o.front}${F}${lids}${o.over || ''}<ellipse class="mth" cx="150" cy="160" rx="12" ry="0" fill="#6A1B17" ${st(3)} style="opacity:0"/></g></svg></div></div>`;
+};

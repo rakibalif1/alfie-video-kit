@@ -1,0 +1,102 @@
+# scene|who|emotion|text on screen || spoken spelling (only when different). B = one storyteller. [P1] = silence after the line. Lines marked in sound.py J get a laugh.
+s1|B|curious|After sixteen matches this season, one team had the most shots in the whole Premier League. The most shots on target. And the most chances.
+s1|B|surprised|That team was Manchester United. And on Christmas Day, they were last. Number twenty out of twenty.
+s1|B|surprised|Turn the Premier League table upside down, and Manchester United are top.[P1.6]
+s1|B|tense|The last time they were bottom of the top division at Christmas was 1936. Ninety years ago.||The last time they were bottom of the top division at Christmas was nineteen thirty-six. Ninety years ago.
+s1|B|excited|But tonight they beat Nottingham Forest, two nil, and jumped from number twenty to number seventeen. Out of the relegation zone. And we believe this is only the start.
+s1|B|curious|You get four things now. A training plan that hurts. The players who fit it. The names for January. And a rescue in Spain that most people have forgotten.
+s2|B|proud|First, remember who we are talking about. Twenty league titles. No English club has more.
+s2|B|tell|On social media, only Real Madrid and Barcelona have more followers. The club itself says it has more than one billion fans and followers in the world.
+s2|B|dry|So when United lose, one person in eight has a bad Monday.[P1.6]
+s2|B|proud|Most of that glory came with one man. Sir Alex Ferguson. Twenty-six years. Thirty-eight trophies. Thirteen league titles.
+s2|B|serious|In 2013 he stopped. And since that day, United have never won the league again.||In twenty thirteen he stopped. And since that day, United have never won the league again.
+s2|B|tell|Many managers tried. For a lot of fans, the best of them was José Mourinho. The League Cup and the Europa League in his first season, and second place in the next.||Many managers tried. For a lot of fans, the best of them was Jozay Moreenyo. The League Cup and the Europa League in his first season, and second place in the next.
+s2|B|curious|And now the job belongs to a man who once took over a team in deep trouble, and saved it in ten matches. Keep that in your head.
+s3|B|story|First, how did this happen? Go back to May. Manchester United finish third, and everybody is smiling.
+s3|B|warm|Michael Carrick, who won the league here five times as a player, gets a two-year contract.
+s3|B|dry|First match of the season. Hull City two, Manchester United nil.
+s3|B|excited|Second match. Five goals against Ipswich, and three of them from the captain, Bruno Fernandes. Panic over.[P0.8]||Second match. Five goals against Ipswich, and three of them from the captain, Bruno Fernandez. Panic over.
+s3|B|dry|Panic not over. After that came eleven league matches without a single win.[P0.4]
+s3|B|tell|They drew four all with Aston Villa. They lost four nil at Liverpool. They lost four nil at home to Brentford.
+s3|B|dry|If four is your lucky number, it was a wonderful autumn.[P1.6]
+s3|B|serious|On the twelfth of November, Carrick lost his job. Six days later came Mauricio Pochettino.||On the twelfth of November, Carrick lost his job. Six days later came Mauricio Pochetteeno.
+s3|B|tell|He is the first United manager from outside Europe. He is also the first who lost five of his first six matches.
+s3|B|tense|Five days before Christmas, away at Arsenal. Fernandes scores twice. United still lose, three two.||Five days before Christmas, away at Arsenal. Fernandez scores twice. United still lose, three two.
+s3|B|tell|After that match, people asked Fernandes about going down. It won't happen to Manchester United, he said.||After that match, people asked Fernandez about going down. It won't happen to Manchester United, he said.
+s3|B|quiet|There is one small problem. It already did.[P0.8]
+s4|B|serious|The last time, in 1936, it ended badly. United went down.[P0.4]
+s4|B|curious|And who became the champions of England that same season?[P0.8]
+s4|B|dry|Manchester City. For the first time in their history.[P0.9]
+s4|B|surprised|One year later, in 1938, United came straight back up. And City went down.[P0.4]
+s4|B|surprised|The champions of England, relegated the very next season. It never happened before, and it has never happened again.
+s4|B|dry|I would love to tell you that United planned it.[P1.6]
+s4|B|excited|But that was ninety years ago. Look at the players of today, because this squad is far too good for last place.
+s4|B|proud|Bruno Fernandes. Last season he gave twenty-one assists. Nobody ever gave more in one Premier League season. And this season he already has eleven goals.
+s4|B|hopeful|Benjamin Šeško and Bryan Mbeumo. Eleven league goals each last season. This season, only a few. But good strikers do not forget how to score.||Benjamin Shesh-ko and Bryan Mbeumo. Eleven league goals each last season. This season, only a few. But good strikers do not forget how to score.
+s4|B|excited|Matheus Cunha. In November he scored twice in three minutes against Roma, and United won three two.
+s4|B|tell|Marcus Rashford. Last season, at Barcelona, he had a hand in twenty-five goals. Now he is home again.
+s4|B|tell|And a new midfield. Andrey Santos, Youri Tielemans and Carlos Baleba. The newspapers say the three cost about a hundred and fifty million pounds.
+s4|B|hopeful|And here is the good news. Šeško and Baleba are injured, but both should be back in January. That is like two new players, and nobody has to pay.||And here is the good news. Shesh-ko and Baleba are injured, but both should be back in January. That is like two new players, and nobody has to pay.
+s5|B|curious|So why should 2027 be different? Because of this man. And because of Spain, January 2009.||So why should twenty twenty-seven be different? Because of this man. And because of Spain, January two thousand and nine.
+s5|B|story|Espanyol, the small neighbour of Barcelona, are in the relegation zone. They give the job to Mauricio Pochettino. He has never been the head coach of a men's team before.||Espanyol, the small neighbour of Barcelona, are in the relegation zone. They give the job to Mauricio Pochetteeno. He has never been the head coach of a men's team before.
+s5|B|surprised|And before his first match, he walks twelve kilometres up to a monastery in the mountains, and asks for help.
+s5|B|dry|The mountain did not answer quickly.[P1.5]
+s5|B|tense|In March they are last. Eight points from safety. Only ten matches left.
+s5|B|excited|They win eight of those ten. And they finish tenth. Not seventeenth. Tenth.
+s5|B|hopeful|Now compare. Espanyol were eight points behind in March. At Christmas, United were only two points behind.[P0.4]
+s6|B|curious|How does he do it? With pain. And the players say so themselves.
+s6|B|tell|Danny Rose played for him at Tottenham. He said, I do suffer. But it is an enjoyable kind of suffering.
+s6|B|tense|There is one famous running test. Kyle Walker explained it. You run a hundred and forty-five metres in forty-five seconds. Then you run back, and it gets longer every time.
+s6|B|surprised|Walker says he only ever saw one player finish it. Dele Alli.
+s6|B|story|At Southampton, before the season, Pochettino and his players walked over hot coals. Real ones.||At Southampton, before the season, Pochetteeno and his players walked over hot coals. Real ones.
+s6|B|dry|After that, a cold evening in the rain feels like a holiday.[P1.5]
+s6|B|story|And on his desk he keeps a bowl of lemons. He believes they take the bad energy out of a room.
+s6|B|dry|At Old Trafford, he needed a whole truck.[P1.6]
+s6|B|tell|Now it is United's turn. Two training sessions on some days, and everybody together in the gym. The goalkeeper, Senne Lammens, called it a big shock.||Now it is United's turn. Two training sessions on some days, and everybody together in the gym. The goalkeeper, Senna Lammens, called it a big shock.
+s6|B|curious|But why so much running? Because without it, his football does not work. Look.
+s7|B|clear|Most teams lose the ball and run back. His teams lose the ball and hunt. All together, close to the other goal.
+s7|B|excited|Win it there, and you need two passes, not twenty. That is the whole secret.
+s7|B|tell|The full-backs run up and down the sides like wingers. And one free player stands behind the striker, and finds the space.
+s7|B|curious|So who fits? The Premier League's own website went through the squad. Kobbie Mainoo, because he stays calm when three men attack him.||So who fits? The Premier League's own website went through the squad. Kobby Mynoo, because he stays calm when three men attack him.
+s7|B|tell|Lisandro Martínez, because he defends by going forward. Bruno Fernandes, as the free man. Bryan Mbeumo and Matheus Cunha beside him.||Lee-sandro Marteenez, because he defends by going forward. Bruno Fernandez, as the free man. Bryan Em-bwaymo and Mattay-us Coon-ya beside him.
+s7|B|surprised|And Luke Shaw knows all of this already. He was eighteen when he played for Pochettino at Southampton.||And Luke Shaw knows all of this already. He was eighteen when he played for Pochetteeno at Southampton.
+s7|B|warm|Players do grow with this man. Harry Kane did extra sessions with him. Cole Palmer scored twenty-two league goals in one season.
+s8|B|excited|And now the numbers that give us hope. After sixteen matches, three hundred and six shots. Number one. Ninety-two on target. Number one. Two hundred and thirty-six chances. Number one.
+s8|B|surprised|No team that was relegated has ever shot this much. After fifteen matches, the old record was two hundred and forty-three. United had two hundred and ninety-one.
+s8|B|dry|They knock on the door three hundred times. They just forget to go in.[P1.6]
+s8|B|tell|Look at the Arsenal match. United's chances were worth two and a half goals. Arsenal's were worth one. And Arsenal scored three.
+s8|B|honest|To be fair, there is a second door, and that one is wide open. Thirty-five goals against. Only Crystal Palace let in more.
+s8|B|hopeful|But even the computer does not believe in the table. Before tonight, the numbers company Opta made United only the fifth favourite to go down.
+s8|B|curious|So he needs two things. A defender who closes the door, and a striker who walks through the other one. And the shop is about to open.
+s9|B|tell|The January window opens on the first. And Pochettino told Sky Sports what he wants. Warriors. Players that perform now.||The January window opens on the first. And Pochetteeno told Sky Sports what he wants. Warriors. Players that perform now.
+s9|B|honest|Careful now. Everything in this part is rumour. Nothing is signed. But these are the names in the newspapers.
+s9|B|tell|Jean-Philippe Mateta, the striker of Crystal Palace. The reporter Fabrizio Romano says he is keen to come. But he is injured for a few weeks, and Palace say he is not for sale.||Jon-Fileep Mateta, the striker of Crystal Palace. The reporter Fabritsio Romahno says he is keen to come. But he is injured for a few weeks, and Palace say he is not for sale.
+s9|B|surprised|Roberto Fernández. The Daily Mail calls him a leading target. And guess where he plays. Espanyol. Yes. That Espanyol.||Roberto Fernandez. The Daily Mail calls him a leading target. And guess where he plays. Espanyol. Yes. That Espanyol.
+s9|B|tell|Ivan Toney is on the list too. But he is in Saudi Arabia, and Romano says he is comfortable there, on a huge salary.||Ivan Toney is on the list too. But he is in Saudi Arabia, and Romahno says he is comfortable there, on a huge salary.
+s9|B|dry|I would also be comfortable there.[P1.6]
+s9|B|tell|For the defence, Sky Sports named Jarrad Branthwaite of Everton, and Calvin Bassey of Fulham. But this week Romano says that Bassey will probably stay.||For the defence, Sky Sports named Jarrad Branthwaite of Everton, and Calvin Bassey of Fulham. But this week Romahno says that Bassey will probably stay.
+s9|B|curious|The Daily Mail asked its readers what to buy first. A centre back won, just before a striker. What would you buy? Write it down now.
+s10|B|surprised|And here is the crazy part. The team that was last in England is still alive in the Champions League.
+s10|B|tell|They are twentieth, and the first twenty-four go through. Two matches are left. Bayern Munich at Old Trafford on the twentieth of January, and then Villarreal away.||They are twentieth, and the first twenty-four go through. Two matches are left. Byern Munich at Old Trafford on the twentieth of January, and then Veeya-ree-al away.
+s10|B|hopeful|One more win will probably be enough. So this season is not over. In Europe, it has hardly started.
+s11|B|curious|But can you really be last at Christmas, and stay up?
+s11|B|serious|Thirty-four Premier League seasons are finished. Thirty of the teams that were last at Christmas went down.
+s11|B|dry|If that was the weather forecast, you would build a boat.[P1.6]
+s11|B|hopeful|But four teams got away. And one of those stories is sitting in United's dressing room right now.
+s11|B|story|Wolves. On Christmas Day 2022 they were last, and on that same day they announced a new striker. His name was Matheus Cunha.
+s11|B|excited|Wolves climbed from last to thirteenth. And where does Cunha play today? Manchester United.||Wolves climbed from last to thirteenth. And where does Coon-ya play today? Manchester United.
+s11|B|hopeful|So one man in that dressing room has already done it.[P0.5]
+s11|B|surprised|And now the best number of all. All four of those teams had ten points at Christmas. United had eleven.[P0.5]
+s12|B|excited|So, tonight. Two days after Christmas, Old Trafford, and Nottingham Forest come to visit.
+s12|B|tense|Half time, nil nil. You could almost hear the whole stadium thinking about 1936.[P1.5]||Half time, nil nil. You could almost hear the whole stadium thinking about nineteen thirty-six.
+s12|B|excited|Two minutes after the break, Youri Tielemans scores. One nil.||Two minutes after the break, Yoori Teelemans scores. One nil.
+s12|B|excited|Four minutes later, Marcus Rashford shoots from far out. Two nil. His first goal for United in seven hundred and fifty-six days.
+s12|B|proud|And that is how it ends. Manchester United two, Nottingham Forest nil.
+s12|B|relieved|Fourteen points. From number twenty to number seventeen, in one evening. Manchester United are out of the relegation zone.
+s12|B|proud|A week ago, Pochettino said, we will not be in the relegation zone at the end of the season. Not everybody believed him.||A week ago, Pochetteeno said, we will not be in the relegation zone at the end of the season. Not everybody believed him.
+s12|B|excited|Here is what we say. The bad half of this season is over. The good half starts tonight. And in May, Manchester United will be in the top half of the table.
+s12|B|honest|The computer says they will finish seventeenth. They are seventeenth already. So, computer, have you ever eaten a lemon?[P1.6]
+s12|B|curious|Now it is your turn. Will Manchester United bounce back? Write yes or no in the comments. And in May, we will all come back and look.
+s12|B|dry|Manchester City fans may vote too. But be kind. You remember 1938.[P1.6]||Manchester City fans may vote too. But be kind. You remember nineteen thirty-eight.
+s12|B|warm|If you know a United fan, share this film. They need a friend this year.
+s12|B|kind|Subscribe to Clubopedia, and tell me what you want to see next.||Subscribe to Club-o-pedia, and tell me what you want to see next.

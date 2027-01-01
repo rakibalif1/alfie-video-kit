@@ -1,0 +1,36 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Bl;src:url(f/UnifrakturCook-Bold.ttf)}@font-face{font-family:Os;src:url(f/OldStandard-Regular.ttf)}@font-face{font-family:Os;font-weight:700;src:url(f/OldStandard-Bold.ttf)}@font-face{font-family:Ka;src:url(f/Kalam-Bold.ttf)}@font-face{font-family:Ab;src:url(f/AbrilFatface-Regular.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;background:#241a14}
+#tb{position:absolute;inset:-60px;background:url(pics/wood.jpg);background-size:cover;filter:brightness(.55)}
+.np{position:absolute;left:160px;top:-30px;width:1600px;height:2000px;background:#ece4d0;color:#1c1917;padding:44px 60px;box-shadow:0 40px 110px #000b;font-family:Os;transform-origin:50% 38%}
+.np:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0000 49.6%,#0002 50%,#fff3 50.5%,#0000 51%),radial-gradient(circle at 20% 90%,#a9813a33,#0000 45%);pointer-events:none}
+.mh{font:112px/1 Bl;text-align:center}.dl{display:flex;justify-content:space-between;border-top:5px double #1c1917;border-bottom:5px double #1c1917;padding:8px 6px;margin:12px 0 16px;font:700 27px Os}
+h1{font:170px/.98 Ab;text-align:center;letter-spacing:-2px;margin:8px 0 22px;white-space:nowrap}
+.ph{position:relative;width:1480px;height:832px;overflow:hidden;border:4px solid #1c1917}.ph i{position:absolute;inset:0;background-size:cover;background-position:center}
+.cols{columns:4;column-gap:34px;font:29px/1.28 Os;text-align:justify;margin-top:26px;column-rule:2px solid #1c191766}.cols b{font:700 36px Os}
+svg{position:absolute;left:0;top:0;overflow:visible;z-index:9}path{fill:none;stroke:#d3202a;stroke-linecap:round;stroke-linejoin:round;mix-blend-mode:multiply}
+#fl{position:absolute;inset:0;background-size:cover;background-position:center}
+#cap{position:absolute;left:70px;bottom:60px;font:92px/1 Ab;color:#fff;text-shadow:0 4px 24px #000c}
+</style><div id=tb></div><div id=st></div><div id=fl></div><div id=cap></div><script src=time.js></script><script src=lib.js></script><script>
+const TX=['The club got permission to leave London in two thousand and two. The new town is about ninety kilometres away. Many fans said that they would not go.','A new club was started by the fans. It held an open trial on Wimbledon Common. Anybody without a club could come and play.','The new team began on level nine of English football. From there, it is a long way up. The fans came to watch anyway.','Fourteen years later, the club played a final at Wembley. It won by two goals to nil, and went up to level three.'];
+const st=document.getElementById('st'),fl=document.getElementById('fl'),cap=document.getElementById('cap'),P=[];
+function paper(o){const e=el(st,'np',{},`<div class=mh>Clubopedia</div><div class=dl><span>${o.d}</span><span>The story of one football club</span><span>Page ${P.length+1}</span></div><h1 style="font-size:${o.fs||170}px">${o.h}</h1><div class=ph><i style="background-image:url(pics/ht_${o.p}.jpg);background-position:${o.pos||'center'}"></i><i class=c style="background-image:url(pics/${o.p}.jpg);background-position:${o.pos||'center'}"></i></div><div class=cols>${[0,1,2,3].map(i=>`<p><b>${TX[(i+P.length)%4].split(' ').slice(0,3).join(' ')}</b> ${TX[(i+P.length)%4].split(' ').slice(3).join(' ')}</p>`).join('')}</div><svg width=1600 height=2000>${(o.m||[]).map(q=>`<path d="${q[0]}" stroke-width=${q[2]||16} />`).join('')}${o.note?`<text x=800 y=900 text-anchor=middle transform="rotate(-7 800 900)" style="font:700 190px Ka;fill:#e0252f;stroke:#fff;stroke-width:14px;paint-order:stroke">Oh. You again.</text>`:''}</svg>`);
+ P.push({...o,e,c:e.querySelector('.c'),ph:e.querySelector('.ph'),pa:[...e.querySelectorAll('path')],tx:e.querySelector('text')})}
+{const a=at(0,'london'),mv=at(0,'permission'),no=at(0,'fans'),pk=at(1,'so'),two=at(1,'two'),nc=at(2,'their'),nine=at(2,'nine'),fy=at(2,'fourteen'),wem=at(2,'wembley'),th=at(2,'three'),gu=at(3,'and'),cb=at(3,'club');
+ const ul=(y,x0=150,x1=1450)=>`M${x0} ${y} C ${x0+300} ${y-14} ${x1-400} ${y+16} ${x1} ${y-6}`;
+ paper({t:-.4,h:'CLUB LEAVES LONDON',fs:142,p:'selhurst2',d:'London, 2002',m:[[ul(398,560,1500),mv+.2]],push:a+.15,pull:mv-.1});
+ paper({t:at(0,'another')-.35,h:'NEW HOME: 90 KM AWAY',fs:128,p:'milton',d:'Milton Keynes',pos:'60% 50%',m:[['M740 330 C 700 250 1540 230 1530 330 C 1520 430 730 440 748 322',at(0,'ninety')-.05]],push:at(0,'ninety')+.75});
+ paper({t:no-.15,h:'FANS SAY NO',fs:236,p:'milton',pos:'60% 50%',d:'London, 2002',m:[['M160 620 L1430 1290',at(0,'no')-.08,46],['M1430 620 L160 1290',at(0,'no')+.12,46]],push:no+3});
+ paper({t:pk+.05,h:'PLAYERS WANTED',fs:160,p:'common2',d:'Wimbledon Common',push:at(1,'park')-.05,pull:at(1,'who')-.1,m:[[ul(412),at(1,'who')+.1]]});
+ paper({t:two-.3,h:'230 TURN UP',fs:236,p:'park',d:'London, 2002',pos:'50% 70%',m:[['M150 370 C 130 210 620 210 610 360 C 600 510 140 510 160 350',two+.35,20]],push:at(1,'people')-.05});
+ paper({t:nc-.1,h:'BACK AT LEVEL NINE',fs:152,p:'afcwram',d:'The new club',pos:'50% 60%',m:[[ul(395,1050,1500),nine]],push:at(2,'club')+.05,pull:nine-.35});
+ paper({t:fy-.1,h:'UP TO LEVEL THREE',fs:158,p:'afcw16',d:'Wembley, 2016',m:[[ul(400,960,1500),th]],push:wem-.35,pull:th-.45});
+ paper({t:gu-.1,h:'GUESS WHO IS HERE?',fs:148,p:'milton',d:'Level three',pos:'60% 50%',m:[],push:cb-.05,late:cb-.05,pull:at(3,'moved')+.75,note:at(3,'moved')+1.05});}
+window.seek=t=>{let F=0,fp=null;P.forEach((p,i)=>{const k=out(pr(t,p.t,.5)),nx=P[i+1]?P[i+1].t:1e9;p.e.style.display=t<p.t?'none':'block';if(t<p.t)return;
+  let z=0;if(p.push){z=io(pr(t,p.push,.55));if(p.pull)z*=1-io(pr(t,p.pull,.45));if(t>nx+.5)z=0}
+  const age=t-p.t,s=mix(.25,1,k)*mix(1,1.37,z)*(1+.006*age),r=mix(-190*(i%2?1:-1),(i%2?1.6:-1.4),k)*(1-z);
+  p.e.style.zIndex=i;const pc=p.ph.offsetTop+416;p.e.style.transform=`translate(${(1-k)*(i%2?900:-900)}px,${z*(540-(-30+760+(pc-760)*s))+(1-k)*300}px) rotate(${r}deg) scale(${s})`;
+  p.c.style.opacity=p.late?(t<p.late?0:1):cl(z*1.6);p.ph.querySelector('i').style.opacity=p.late&&t<p.late?.0:1;
+  if(p.tx){const u=pr(t,p.note,.18);p.tx.style.opacity=u;p.tx.style.fontSize=mix(260,190,out(u))+'px'}p.pa.forEach((q,j)=>{const n=q.getTotalLength();q.style.strokeDasharray=n;q.style.strokeDashoffset=n*(1-io(pr(t,p.m[j][1],.4)));q.style.visibility=t<p.m[j][1]?'hidden':'visible'})});};
+window.CUES=P.flatMap(p=>[['paper',p.t+.28],...(p.m||[]).map(m=>['pen',m[1]]),...(p.push?[['whoosh',p.push]]:[]),...(p.note?[['pen',p.note-.1]]:[])]);
+</script>

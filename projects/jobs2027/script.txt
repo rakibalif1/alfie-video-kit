@@ -1,0 +1,68 @@
+# scene|emotion|text in captions||spoken spelling (only if different). [JOKE] = short laugh after it. One storyteller (T = bf_isabella)
+s0|story|This wig belongs to a barrister. Years of study. Typical pay: about £55,000 a year.||This wig belongs to a barrister. Years of study. Typical pay: about fifty-five thousand pounds a year.
+s0|surprised|And this seat? No degree needed. Typical pay: £74,000.||And this seat? No degree needed. Typical pay: seventy-four thousand pounds.
+s0|firm|These are not adverts. They are the official figures, for the whole country. And they get stranger.
+s0|sly|The man who puts up the scaffolding earns more than the architect who drew the building.
+s0|curious|So here are the best paid jobs in Britain that you can get without a degree. And number two earns more than a solicitor, while sitting in a room you have never noticed.
+s1|firm|Let's go. Number 28. The electrician. £40,717 a year.||Let's go. Number twenty-eight. The electrician. Forty thousand, seven hundred a year.
+s1|clear|That is almost exactly what the typical full-time worker in Britain earns. So from here on, every single job beats the typical wage.
+s1|clear|27. The people who look after databases and websites. £40,998. You can start with an apprenticeship.||Twenty-seven. The people who look after databases and websites. Forty-one thousand. You can start with an apprenticeship.
+s1|serious|26. Prison officer. £41,015. And they do not ask for any qualifications. Not one.||Twenty-six. Prison officer. Forty-one thousand. And they do not ask for any qualifications. Not one.
+s1|joke|You do all of your time in prison. But they let you go home for dinner. [JOKE]
+s2|clear|Quick rule. No bosses on this list. Only jobs where the government's careers service shows a way in without university.
+s2|clear|And typical means the person in the middle, who works full time and has had the job for over a year. Beginners start lower. We will be honest about that.
+s3|clear|25. Data analyst. 24. Writers and translators. Both, about £41,250.||Twenty-five. Data analyst. Twenty-four. Writers and translators. Both, about forty-one thousand, two hundred.
+s3|joke|So the number lover and the number hater are only three pounds apart. [JOKE]||So the number lover, and the number hater, are only three pounds apart.
+s3|clear|23. The estimator. £41,372. He looks at a broken roof, breathes in slowly, and tells you the price.||Twenty-three. The estimator. Forty-one thousand, four hundred. He looks at a broken roof, breathes in slowly, and tells you the price.
+s3|joke|The breathing is the expensive part. [JOKE]
+s3|firm|22. Road workers. £41,451. Rain, night shifts, and a million drivers who are angry with you.||Twenty-two. Road workers. Forty-one thousand, five hundred. Rain, night shifts, and a million drivers who are angry with you.
+s3|clear|21. Officers in the civil service and in councils. £41,535. Yes, a desk, a chair, and no rain.||Twenty-one. Officers in the civil service and in councils. Forty-one thousand, five hundred. Yes, a desk, a chair, and no rain.
+s4|clear|20. Selling to other companies. £41,694. No exam in the world can teach you this one. You just have to like phones.||Twenty. Selling to other companies. Forty-one thousand, seven hundred. No exam in the world can teach you this one. You just have to like phones.
+s4|firm|19. The lorry driver. £41,735. But look at the hours. Nearly 48 a week.||Nineteen. The lorry driver. Forty-one thousand, seven hundred. But look at the hours. Nearly forty-eight a week.
+s4|serious|Per hour, that is only about £17. Remember this trick. One job near the top is hiding the same thing.||Per hour, that is only about seventeen pounds. Remember this trick. One job near the top is hiding the same thing.
+s4|clear|18. The fitter, who keeps factory machines alive. £41,943.||Eighteen. The fitter, who keeps factory machines alive. Forty-one thousand, nine hundred.
+s4|excited|17. Producers in television and theatre. £41,984. You can start by carrying the cables.||Seventeen. Producers in television and theatre. Forty-two thousand. You can start by carrying the cables.
+s4|clear|16. The engineer who brings your internet back. £41,989.||Sixteen. The engineer who brings your internet back. Forty-two thousand.
+s4|joke|He says he will come between eight and six. He never says which month. [JOKE]
+s5|clear|15. Fridges and air conditioning. £42,199. Every supermarket, every hospital, every data centre needs this person.||Fifteen. Fridges and air conditioning. Forty-two thousand, two hundred. Every supermarket, every hospital, every data centre needs this person.
+s5|firm|14. The groundworker. £42,381. Before the house, before the road, somebody has to dig the hole. And the typical pay jumped 11% in one year.||Fourteen. The groundworker. Forty-two thousand, four hundred. Before the house, before the road, somebody has to dig the hole. And the typical pay jumped eleven percent in one year.
+s5|joke|Finally, a job where being in a hole is a good sign. [JOKE]
+s5|clear|13. The mechanic who repairs electric machines. £44,785.||Thirteen. The mechanic who repairs electric machines. Forty-four thousand, eight hundred.
+s5|warm|12. The firefighter. £44,844. Everybody else runs out of the building. They walk in.||Twelve. The firefighter. Forty-four thousand, eight hundred. Everybody else runs out of the building. They walk in.
+s5|clear|Two things you need: a fitness test, and a driving licence. Many services also want English and maths from school.
+s6|curious|Now, a job that is missing from this list. Because the official table has no number for it.
+s6|story|A dark room. Quiet voices. And thousands of people in the sky, who trust you completely. The air traffic controller.
+s6|excited|One real job advert, from the company that runs Britain's sky, offers £74,000 to £140,000.||One real job advert, from the company that runs Britain's sky, offers seventy-four thousand to a hundred and forty thousand pounds.
+s6|surprised|The door in? Good school exams, and a very strange aptitude test. They even pay you while you learn.
+s6|warm|If one of these jobs is for somebody you know, press subscribe, and send it to them. Now we go into the top eleven.
+s7|clear|11. The engineering technician. £45,867. The one who actually makes the engineer's idea work.||Eleven. The engineering technician. Forty-five thousand, nine hundred. The one who actually makes the engineer's idea work.
+s7|sly|10. Health and safety. £48,105. The person who says: please, do not stand on that chair.||Ten. Health and safety. Forty-eight thousand, one hundred. The person who says: please, do not stand on that chair.
+s7|joke|He was not invited to the party. But he has already checked the exits. [JOKE]
+s7|firm|9. The scaffolder. £48,764. The architect, after about seven years of training? Only £47,664.||Nine. The scaffolder. Forty-eight thousand, eight hundred. The architect, after about seven years of training? Only forty-seven thousand and seven hundred pounds.
+s7|clear|You can become a scaffolder with a two-year apprenticeship. You are paid from the first day. And your gym is free.
+s7|clear|8. The aircraft mechanic. £48,965. Every flight you ever took, somebody signed a paper first, to say that the plane is safe.||Eight. The aircraft mechanic. Forty-nine thousand. Every flight you ever took, somebody signed a paper first, to say that the plane is safe.
+s7|firm|7. The track worker. £49,009. At night, when the last train is gone, they walk out and repair the railway.||Seven. The track worker. Forty-nine thousand. At night, when the last train is gone, they walk out and repair the railway.
+s7|curious|Railway. Remember that word. It is about to come back. Again, and again.
+s8|excited|6. The crane driver. £49,106. The best view in the city.||Six. The crane driver. Forty-nine thousand, one hundred. The best view in the city.
+s8|serious|But here is the trick again. The typical week is almost 50 hours. Per hour, it is under £19.||But here is the trick again. The typical week is almost fifty hours. Per hour, it is under nineteen pounds.
+s8|joke|And the toilet is sixty metres down a ladder. So choose your coffee carefully. [JOKE]
+s8|surprised|5. The train guard. £49,395. The person who checks your ticket earns about the same as a secondary school teacher. The gap is £96.||Five. The train guard. Forty-nine thousand, four hundred. The person who checks your ticket earns about the same as a secondary school teacher. The gap is ninety-six pounds.
+s8|joke|And the guard is the only one of them who gets to shut the doors on people. [JOKE]
+s9|curious|4. The underwriter. £51,226. You have never met them. But they decided what your car insurance costs.||Four. The underwriter. Fifty-one thousand, two hundred. You have never met them. But they decided what your car insurance costs.
+s9|clear|You can start straight from school, with an apprenticeship at an insurance company.
+s9|firm|3. The police officer. £52,569. People think you need a degree now. You do not.||Three. The police officer. Fifty-two thousand, six hundred. People think you need a degree now. You do not.
+s9|clear|There is a two-year programme. You join, you train, and you are paid the whole time. You usually need one or two A levels, or something equal to that.||There is a two-year programme. You join, you train, and you are paid the whole time. You usually need one or two A-levels, or something equal to that.
+s10|story|Now number 2. The room you have never noticed. Every time your train stops in the middle of nowhere, somebody in that room has a reason.||Now, number two. The room you have never noticed. Every time your train stops in the middle of nowhere, somebody in that room has a reason.
+s10|excited|The railway signaller. With the people who move and guide the trains, £58,370. A solicitor? £57,197.||The railway signaller. With the people who move and guide the trains, fifty-eight thousand, four hundred. A solicitor? Fifty-seven thousand, two hundred.
+s10|firm|You need good English and maths. You do not need any experience. Network Rail teaches you the rest.
+s11|excited|And number 1. The railway again. The train driver. £74,375.||And number one. The railway again. The train driver. Seventy-four thousand and four hundred pounds.
+s11|surprised|That is more than £40 an hour, for a normal 36 hour week. More than the typical head teacher.||That is more than forty pounds an hour, for a normal thirty-six hour week. More than the typical head teacher.
+s11|excited|And there is something new. Since summer 2026, you can drive a train at 18. The old limit was 20.||And there is something new. Since summer twenty twenty-six, you can drive a train at eighteen. The old limit was twenty.
+s11|serious|So why is not everybody doing it? Because everybody is trying. One train company had 8 places. In two weeks, 5,000 people applied.||So why is not everybody doing it? Because everybody is trying. One train company had eight places. In two weeks, five thousand people applied.
+s11|clear|Then come the tests. Not maths. Attention. Can you watch the same boring thing for an hour, and still see the one mistake?
+s11|joke|Parents of small children: you are already qualified. [JOKE]||Parents of small children. You are already qualified.
+s12|hopeful|One more secret, for people who want both. A degree apprenticeship. You work, you get a wage, and the university fees are paid for you.
+s12|clear|Software developers earn £59,862. Most have a degree. But that is one of the doors where the degree can be free.||Software developers earn about sixty thousand. Most have a degree. But that is one of the doors where the degree can be free.
+s12|careful|And if you are here on a student visa: in term time, 20 hours a week is the limit for most degree students. So keep this list for later.||And if you are here on a student visa: in term time, twenty hours a week is the limit for most degree students. So keep this list for later.
+s13|warm|So which one surprised you? And what do you do, and is the number right? Tell us in the comments. The people who really do the job know best.
+s13|warm|Share this with somebody who thinks a degree is the only door. And subscribe, for more honest numbers about work and money.

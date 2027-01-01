@@ -1,0 +1,67 @@
+# scene|emotion|caption ([JOKE] = short soft laugh). One storyteller (T = bf_emma). Numbers: facts.md
+s0|firm|In 2027, your car insurance could jump by 12 percent. But your address matters far more.||In two thousand and twenty-seven, your car insurance could jump by twelve per cent. But your address matters far more.
+s0|curious|One British town pays £474 a year. Another place pays £1,281. Same country. Same rules. Same rain.||One British town pays four hundred and seventy-four pounds a year. Another place pays one thousand two hundred and eighty-one pounds. Same country. Same rules. Same rain.
+s0|excited|So we drove all 17 parts of the United Kingdom, from the cheapest to the dearest. And the one with the biggest shock is not London.||So we drove all seventeen parts of the United Kingdom, from the cheapest to the dearest. And the one with the biggest shock is not London.
+s1|firm|Number 17 is Central and North Wales, the cheapest place to own a car, with £517 a year.||Number seventeen is Central and North Wales, the cheapest place to own a car, with five hundred and seventeen pounds a year.
+s1|story|The town of Llandrindod Wells is the cheapest postcode in the country. It is the only one still under £500.||The town of Lan-drin-dod Wells is the cheapest postcode in the country. It is the only one still under five hundred pounds.
+s1|clear|One reason is simple. Here, police count one stolen vehicle a year for every 1,328 on the road. The lowest rate in England and Wales.||One reason is simple. Here, police count one stolen vehicle a year for every one thousand three hundred and twenty-eight on the road. The lowest rate in England and Wales.
+s1|joke|Thieves have nothing against Wales. But the getaway takes two hours, behind a tractor. [JOKE]
+s2|firm|Number 16 is the Scottish Borders, with £536.||Number sixteen is the Scottish Borders, with five hundred and thirty-six pounds.
+s2|story|Farmers, hills, empty roads. A farm boy called Jim Clark learned to drive here. He became world champion in Formula One, twice.
+s2|joke|He started on his father's farm. So be careful who you overtake. It may be a sheep farmer with talent. [JOKE]
+s3|firm|Number 15 is the South West, with £550. It is the cheapest corner of England.||Number fifteen is the South West, with five hundred and fifty pounds. It is the cheapest corner of England.
+s3|curious|And that is a small miracle, because this is where they keep the Magic Roundabout.
+s3|story|Swindon. Five small roundabouts around one big one. In the middle, you drive the wrong way round.
+s3|joke|It is quite safe. Everybody is far too frightened to go fast. [JOKE]
+s4|firm|Number 14 is the Highlands and Islands, with £551.||Number fourteen is the Highlands and Islands, with five hundred and fifty-one pounds.
+s4|surprised|And here is something most drivers never heard. On small Scottish islands like Coll, a car does not need an MOT test at all.
+s4|clear|The law says so, because no bridge connects them to the rest of Britain.
+s4|joke|There are cars out there held together by rust, rope and prayer. [JOKE]
+s5|firm|Number 13 is South Wales, with £558.||Number thirteen is South Wales, with five hundred and fifty-eight pounds.
+s5|curious|Remember the quiet north? In Blaenau Gwent, one vehicle in 196 is stolen every year. That is almost seven times more, in the same small country.||Remember the quiet north? In Bline-eye Gwent, one vehicle in one hundred and ninety-six is stolen every year. That is almost seven times more, in the same small country.
+s5|clear|So this is the first secret. An insurer does not only look at you. It looks at your street.
+s6|firm|Number 12 is east and north east Scotland, with £599.||Number twelve is east and north east Scotland, with five hundred and ninety-nine pounds.
+s6|story|This road is the highest main road in Britain. 670 metres up. In winter, they simply close it.||This road is the highest main road in Britain. Six hundred and seventy metres up. In winter, they simply close it.
+s6|joke|The cheapest accident is the one that cannot leave the garage. [JOKE]
+s7|firm|Number 11 is the North East of England, with £625. And now we need to talk about a calendar.||Number eleven is the North East of England, with six hundred and twenty-five pounds. And now we need to talk about a calendar.
+s7|surprised|Two neighbours want the same insurance. One looks four weeks early. One looks on the last day. The early one pays 53 percent less, on average.||Two neighbours want the same insurance. One looks four weeks early. One looks on the last day. The early one pays fifty-three per cent less, on average.
+s7|clear|So put it in your phone now. 28 days before your insurance ends. It is the best paid alarm clock of your life.||So put it in your phone now. Twenty-eight days before your insurance ends. It is the best paid alarm clock of your life.
+s8|firm|Number 10 is the South East, with £635. It is rich, green, and stuck on the M25.||Number ten is the South East, with six hundred and thirty-five pounds. It is rich, green, and stuck on the M twenty-five.
+s8|curious|You expect uninsured drivers in rough city streets. But number six on the national list is a postcode in Buckinghamshire. Country houses and horses.
+s8|joke|Perhaps the horse was driving. [JOKE]
+s9|firm|Number 9 is the East of England, with £652.||Number nine is the East of England, with six hundred and fifty-two pounds.
+s9|surprised|Number two on that same list is here. Thurrock, by the Dartford bridge.||Number two on that same list is here. Thurruck, by the Dartford bridge.
+s9|serious|Every four minutes, police in Britain take a car away, because nobody insured it. And when an uninsured driver hits you, all of us pay. It sits inside your bill.
+s10|firm|Number 8 is the East Midlands, with £672.||Number eight is the East Midlands, with six hundred and seventy-two pounds.
+s10|story|The fastest drivers on earth race here every summer, at Silverstone. And your job matters too.
+s10|surprised|Listen to this. A mechanic pays £1,380 on average. A mechanical engineer pays £659. A few letters, and £721.||Listen to this. A mechanic pays one thousand three hundred and eighty pounds on average. A mechanical engineer pays six hundred and fifty-nine pounds. A few letters, and seven hundred and twenty-one pounds.
+s10|serious|Never lie about your job. A lie can kill the whole insurance. But if two honest names fit, try both.
+s10|joke|If this just saved you money, subscribe. It is free, and it costs the same in every postcode. [JOKE]
+s11|firm|Number 7 is Central Scotland, with £688.||Number seven is Central Scotland, with six hundred and eighty-eight pounds.
+s11|clear|Glasgow and Edinburgh. More cars, more bumps. And here the price went up this year. Not as much as in number two. Wait for that one.
+s12|firm|Number 6 is Yorkshire and the Humber, with £717.||Number six is Yorkshire and the Humber, with seven hundred and seventeen pounds.
+s12|surprised|Britain's worst address for uninsured driving is in Hull. And of the 30 worst postcodes in England for fake insurance claims, five are in Bradford.||Britain's worst address for uninsured driving is in Hull. And of the thirty worst postcodes in England for fake insurance claims, five are in Bradford.
+s12|serious|It is called crash for cash. The car in front brakes hard, for no reason. You hit it. And suddenly four people have a painful neck.
+s12|warm|Does that car look odd? Then leave a gap. A big one.
+s13|firm|Number 5 is the North West, with £718. That is one single pound more than Yorkshire.||Number five is the North West, with seven hundred and eighteen pounds. That is one single pound more than Yorkshire.
+s13|joke|500 years after the War of the Roses, Lancashire beats Yorkshire again. By one pound. [JOKE]||Five hundred years after the War of the Roses, Lancashire beats Yorkshire again. By one pound.
+s13|clear|But here is good news. Prices here fell by £46 in a year. So if your renewal went up, somebody is hoping that you do not check.||But here is good news. Prices here fell by forty-six pounds in a year. So if your renewal went up, somebody is hoping that you do not check.
+s13|firm|Half of the drivers in a new survey were sent a higher price. Those who checked and moved saved £80 on average.||Half of the drivers in a new survey were sent a higher price. Those who checked and moved saved eighty pounds on average.
+s14|firm|Number 4 is the West Midlands, with £781.||Number four is the West Midlands, with seven hundred and eighty-one pounds.
+s14|story|Birmingham built Britain's cars. And now it loses them. Of those 30 worst postcodes for fake claims, 13 are in Birmingham.||Birmingham built Britain's cars. And now it loses them. Of those thirty worst postcodes for fake claims, thirteen are in Birmingham.
+s14|serious|If your car starts without a key in your hand, put the key in a metal box at night. Thieves can catch its signal through your front door.
+s15|firm|The top three. And from here, it hurts.
+s15|firm|Number 3 is Outer London, with £905.||Number three is Outer London, with nine hundred and five pounds.
+s15|curious|The worst place in Britain for fake claims is not in a dark film. It is Dagenham. The town where Ford built almost eleven million vehicles.
+s16|excited|And now the shock. Number 2 is Northern Ireland, with £1,059.||And now the shock. Number two is Northern Ireland, with one thousand and fifty-nine pounds.
+s16|surprised|Almost everywhere, insurance got cheaper this year. Here, it jumped by £209. In one year!||Almost everywhere, insurance got cheaper this year. Here, it jumped by two hundred and nine pounds. In one year!
+s16|clear|Four of the ten worst postcodes for uninsured driving are here. And England and Wales have fixed prices for a sore neck. Northern Ireland does not. So a claim can cost much more.
+s16|story|Now look at the map. Drive from Belfast to Dublin, and nobody even stops you. But cross the water to Wales, and insurance costs half.
+s17|warm|The experts at EY expect 12 percent more in 2027. So before number one, do three things tonight. Set the alarm for 28 days before. Check your job title. And never say yes to the first renewal.||The experts at EY expect twelve per cent more in two thousand and twenty-seven. So before number one, do three things tonight. Set the alarm for twenty-eight days before. Check your job title. And never say yes to the first renewal.
+s17|firm|And number one is Inner London, with £1,079 a year.||And number one is Inner London, with one thousand and seventy-nine pounds a year.
+s17|serious|It is only £20 more than Northern Ireland. The dearest postcode of all is in the middle, in the West End. It pays £1,281.||It is only twenty pounds more than Northern Ireland. The dearest postcode of all is in the middle, in the West End. It pays one thousand two hundred and eighty-one pounds.
+s17|story|And what do you get for the dearest insurance in the country? The slowest capital city on earth. About ten miles an hour.
+s17|joke|A chicken can run at nine. [JOKE]
+s18|clear|From the cheapest postcode to the dearest, the difference is £807, every single year. And these are averages, so your own price can be very different.||From the cheapest postcode to the dearest, the difference is eight hundred and seven pounds, every single year. And these are averages, so your own price can be very different.
+s19|curious|So which part are you from, and what do you pay? Write it below. Let us see who really pays the most.
+s19|warm|Subscribe if you are new here, and send this to a friend who pays too much.

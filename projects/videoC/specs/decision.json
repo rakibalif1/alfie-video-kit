@@ -1,0 +1,286 @@
+{
+ "location": "kitchen",
+ "tod": "day",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "phone",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 9
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 16
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 24
+  }
+ ],
+ "gags": [
+  "cat",
+  "kettle",
+  "toaster"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 39
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "Approved"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 41
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "Work"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 42
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 43
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 39
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 39,
+    "text": "email"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "Approved"
+   },
+   "who": "sam",
+   "expr": "excited",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "Work"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "public"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "eVisa"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 42
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.6
+  },
+  {
+   "at": {
+    "line": 43
+   },
+   "who": "alif",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 43
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 39,
+    "text": "email"
+   },
+   "type": "letter",
+   "head": "Home Office",
+   "lines": [
+    "Your application",
+    "has been decided"
+   ],
+   "x": 700,
+   "y": 90,
+   "until": {
+    "line": 40
+   }
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "Approved"
+   },
+   "type": "stamp",
+   "text": "APPROVED",
+   "color": "#2e8b57",
+   "x": 720,
+   "y": 120,
+   "until": {
+    "line": 41
+   }
+  },
+  {
+   "at": {
+    "line": 40,
+    "text": "Permission"
+   },
+   "type": "card",
+   "text": "Five years",
+   "sub": "Permission granted",
+   "x": 740,
+   "y": 80,
+   "w": 260,
+   "until": {
+    "line": 41
+   }
+  },
+  {
+   "at": {
+    "line": 41,
+    "text": "Work"
+   },
+   "type": "list",
+   "title": "Conditions",
+   "x": 760,
+   "y": 110,
+   "w": 330,
+   "size": 17,
+   "until": {
+    "line": 42
+   },
+   "items": [
+    {
+     "text": "Work for your sponsor",
+     "mark": "tick",
+     "at": {
+      "line": 41,
+      "text": "Work"
+     }
+    },
+    {
+     "text": "No public funds",
+     "mark": "cross",
+     "at": {
+      "line": 41,
+      "text": "public"
+     }
+    },
+    {
+     "text": "Digital eVisa, not a card",
+     "mark": "tick",
+     "at": {
+      "line": 41,
+      "text": "eVisa"
+     }
+    }
+   ]
+  },
+  {
+   "at": {
+    "line": 42,
+    "text": "checked"
+   },
+   "type": "tick",
+   "x": 700,
+   "y": 130,
+   "until": {
+    "line": 43
+   }
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "location": "campus_quad",
+ "gags": [
+  "pigeons",
+  "squirrel",
+  "frisbee"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "held": "letter",
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 620
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 0,
+    "text": "panicking"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.4
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "Ask your university"
+   },
+   "who": "alif",
+   "gesture": "point"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 1,
+    "text": "nine hundred"
+   },
+   "type": "letter",
+   "x": 130,
+   "y": 235,
+   "w": 230,
+   "h": 250,
+   "head": "CITY COUNCIL",
+   "lines": [
+    "COUNCIL TAX BILL",
+    "Amount due:"
+   ],
+   "sub": "\u00a3900",
+   "shake": true,
+   "until": {
+    "line": 2,
+    "text": "Relax"
+   }
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "nine hundred"
+   },
+   "type": "stamp",
+   "x": 140,
+   "y": 392,
+   "text": "DUE NOW",
+   "color": "#c4574f",
+   "until": {
+    "line": 2,
+    "text": "Relax"
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "exempt"
+   },
+   "type": "card",
+   "x": 760,
+   "y": 85,
+   "text": "FULL-TIME STUDENT",
+   "sub": "= EXEMPT",
+   "subColor": "#2f8f55",
+   "until": "end",
+   "mark": "tick",
+   "markAt": {
+    "line": 2,
+    "text": "exempt",
+    "offset": 0.7
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "Ask your university"
+   },
+   "type": "note",
+   "x": 400,
+   "y": 85,
+   "text": "Ask your university for a council tax letter",
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "nine hundred"
+   },
+   "type": "price",
+   "x": 790,
+   "y": 330,
+   "text": "\u00a3900",
+   "strikeAt": {
+    "line": 2,
+    "text": "exempt"
+   },
+   "until": {
+    "line": 2,
+    "text": "Ask"
+   }
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "exempt",
+    "offset": -0.2
+   },
+   "type": "meme",
+   "x": 480,
+   "y": 160,
+   "text": "STUDENTS: USUALLY EXEMPT",
+   "on": "alif",
+   "until": {
+    "line": 2,
+    "text": "Ask"
+   }
+  }
+ ],
+ "pace": "fast",
+ "camera": [
+  {
+   "at": 0,
+   "shot": "wide",
+   "move": "push"
+  },
+  {
+   "at": 2.2,
+   "shot": "medium",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 1,
+    "word": 0
+   },
+   "shot": "close",
+   "on": "sam",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "nine hundred"
+   },
+   "punch": 0.2
+  },
+  {
+   "at": {
+    "line": 1,
+    "text": "pounds",
+    "offset": 0.15
+   },
+   "freeze": 0.7,
+   "caption": "NINE HUNDRED?!",
+   "on": "sam",
+   "scratch": true
+  },
+  {
+   "at": {
+    "line": 2,
+    "word": 0
+   },
+   "shot": "medium",
+   "move": "cut",
+   "punch": true
+  },
+  {
+   "at": {
+    "line": 2,
+    "text": "Ask your university"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  }
+ ]
+}

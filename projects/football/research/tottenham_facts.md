@@ -1,0 +1,13 @@
+# Tottenham film: facts (28 Dec 2026, before Brighton at home on Tue 29 Dec). RE-CHECK all season numbers
+CONCEPT: "Tottenham Have the Ball More Than Anyone. So Why Can't They Score?" Look = car navigation (satnav): map, blue route line, turn arrows, "recalculating". Claim: the longest, prettiest drive in England that never arrives. Storyteller = the navigation voice (female, not used in the last two films).
+SEASON [Wikipedia season page, 26 Dec; To The Lane And Back 28 Dec]: 17 matches, 6 won 5 drawn 6 lost, 18 goals, 23 points, 11th; 4 points behind 6th (Leeds). Bottom after 5 games, "worst start ever" [Wikipedia De Zerbi page: ONE SOURCE, check].
+- Results: Brentford 3-0, Newcastle h 0-2, Forest 0-0, Everton 0-0, Villa h 2-3, Man Utd 1-1, Coventry 3-1, CHELSEA away 2-0, Palace 2-0, Leeds 0-1, Ipswich 2-0, Sunderland 2-0, Fulham 1-1, Arsenal 1-1, HULL 2-0 (own goal of the goalkeeper Kinsky, 10 min), Liverpool 2-1, Bournemouth 1-0 (Maddison 12).
+- Top scorer James Maddison 5 (midfielder). Solanke 2 league goals, Marmoush 1. Defender Van Hecke 2. Fourteen different scorers (all cups).
+- Possession 64.2 % after 12 matches = highest in the league, City 63.7, Brighton 60.7; 79 % v Palace, 76 % at Sunderland, 69 % at Chelsea (red cards of the opponents helped) [Dongqiudi after The New York Times/Athletic]. Expected goals: 14th in attack, 2nd best in defence. NEW NUMBER needed after 17-18 matches.
+- De Zerbi changed the first eleven most of all coaches: 52 changes after 15 matches, never the same team twice [AOL/football.london 15 Dec].
+- Liverpool 19 Dec: Solanke alone before the goalkeeper in the first minute: wide; last minutes from close range: over [two sources].
+MONEY: summer 2026 £311.5m: Tonali 92.5, Mateus Fernandes 85, Savio 75 (+10), Van Hecke 52, Tosin 7; free Robertson, Senesi, Dubravka; loans Marmoush (must buy for £60m next summer), Mudryk. Sold Romero, Vuskovic, Spence (£148.5m).
+COACH: De Zerbi came 31 March 2026 (after Frank sacked in February, then Tudor). Saved the club on the LAST DAY 1-0 v Everton: "biggest achievement of my career". Gallagher: "thank God the new gaffer came in". Sassuolo, Shakhtar, Brighton (first European season in their history), Marseille 2nd. "I live for football 24 hours a day." Do not use: Greenwood, war, referee rows.
+STYLE: short passes from the goalkeeper on purpose to invite the opponent, then through the middle to the wide man; full of the ball; few shots.
+JANUARY (rumours only): striker wanted (Varela Monza 12 goals, Matanovic, Ebnoutalib, Pavlidis), De Zerbi: must be "smart"; Richarlison to Trabzonspor; window 1 Jan to 1 Feb.
+CHECK: Brighton 29 Dec, City 3 Jan, Fulham 6 Jan. Upload about 16 January.

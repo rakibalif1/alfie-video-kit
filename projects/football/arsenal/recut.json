@@ -1,0 +1,51 @@
+{
+ "dir": "/home/user/ars",
+ "title": "Arsenal Won the League. Now the Part They Haven't Done Since 1935",
+ "order": [
+  [
+   0,
+   4
+  ],
+  [
+   6,
+   66
+  ]
+ ],
+ "end": [
+  67,
+  68
+ ],
+ "ptr": "/home/user/ptr/ars/take1.wav",
+ "ptr_text": "And how big is Arsenal, really? You can watch that film now. It is right here, on your screen.",
+ "next": "/home/user/upload_two/SIZE_3_THUMBNAIL.jpg",
+ "signs": [
+  [
+   "-",
+   "HOLD OR BREAK?"
+  ],
+  [
+   "write",
+   "TELL US IN THE COMMENTS"
+  ],
+  [
+   "subscribe",
+   "SUBSCRIBE: CLUBOPEDIA"
+  ],
+  [
+   "send",
+   "SEND IT TO A FRIEND"
+  ]
+ ],
+ "colour": "200,16,30",
+ "chapters": {
+  "0": "Why are the fans nervous?",
+  "6": "1935: the one time it worked",
+  "12": "The shelf of broken crowns",
+  "20": "Alan Smith, Ian Wright and Wenger",
+  "26": "Kluivert, the Invincibles and the pizza",
+  "37": "Four reasons why a crown breaks",
+  "42": "Arteta's Arsenal: the new plan and the crack",
+  "54": "The neighbours, Nusa and January",
+  "64": "Will number eleven hold?"
+ }
+}

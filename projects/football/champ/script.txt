@@ -1,0 +1,80 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke line, a laugh follows. A = the aunt who knows everybody's real age (bf_emma)
+s0|A|story|One of these clubs began in a jam factory. One began because a cricket club was short of money. And one has a birthday on its papers that historians say is wrong. By five years.
+s0|A|tell|These are all twenty-four Championship clubs, from the baby to the oldest. And at the very top, two of them want the same crown.
+s1|A|clear|Number twenty-four. The baby. Swansea City. Born in nineteen twelve.
+s1|A|tell|Swansea was rugby country, so football came late. And the first pitch was made of cinders, the burnt bits from a fire. The players wore knee pads.
+s1|A|dry|Today they play on perfect grass. And some of them still roll over four times.[J]
+s2|A|clear|Number twenty-three. Charlton Athletic. Nineteen oh five.||Number twenty-three. Charlton Athletic. Nineteen-oh-five.
+s2|A|warm|Started by teenagers, from one street next to the river Thames. After the games, a local fish seller gave them haddock and chips. And that, people say, is why Charlton are called the Addicks.
+s2|A|dry|Other clubs are lions. Or wolves. Charlton are somebody's supper.[J]
+s3|A|clear|Number twenty-two. Norwich City. Nineteen oh two. Founded in a café.||Number twenty-two. Norwich City. Nineteen-oh-two. Founded in a cafay.
+s3|A|tell|Norwich was famous for breeding canaries. One early chairman kept them himself. So the team became the Canaries, and put on yellow.
+s3|A|curious|And their song, On the Ball City, is probably older than the club. The fans were singing before there was a team to sing about.
+s4|A|clear|Number twenty-one. Cardiff City. Eighteen ninety-nine.
+s4|A|tell|A few cricketers met at the house of an artist, Bartley Wilson. They wanted to stay fit in the winter. Later they asked to be called Cardiff City. The answer was no. You are not good enough.
+s4|A|warm|They got the name in the end. And in nineteen twenty-seven they beat Arsenal, and took the FA Cup out of England. No other club has ever done that.||They got the name in the end. And in nineteen twenty-seven they beat Arsenal, and took the F-A Cup out of England. No other club has ever done that.
+s5|A|clear|Number twenty. Portsmouth. Eighteen ninety-eight.
+s5|A|tell|They had a company, and a man who made beer as the chairman. What they did not have, was a pitch. Or any players.
+s5|A|curious|You often hear that their first goalkeeper was Arthur Conan Doyle, the man who invented Sherlock Holmes. He did play in goal, under a false name. But for a different, older Portsmouth club.
+s5|A|dry|So the great detective is solved. He was at the wrong club.[J]
+s6|A|clear|Number nineteen. West Ham United. Eighteen ninety-five.
+s6|A|tell|A football team for the men of a shipyard, the Thames Ironworks. That is why there are two hammers on the badge. They are the tools of the men who built the ships.
+s6|A|curious|Their most famous ship, the Warrior, still floats today. You can visit her. In Portsmouth.
+s7|A|clear|Number eighteen. Bristol City. Eighteen ninety-four.
+s7|A|tell|Next to their first ground there was a hill. Hundreds of people stood on it, and watched for free. So the club put up enormous sheets, to block the view. And then they sold adverts on the sheets.
+s7|A|dry|You could not see the football, but you could see the adverts. Bristol City had invented television.[J]
+s8|A|clear|Number seventeen. Sheffield United. Eighteen eighty-nine.
+s8|A|tell|Bramall Lane was a cricket ground. One day in March, it was used for an FA Cup semi-final, and more than twenty-two thousand people paid to come in. Six days later, the cricket club had a football team.||Bramall Lane was a cricket ground. One day in March, it was used for an F-A Cup semi-final, and more than twenty-two thousand people paid to come in. Six days later, the cricket club had a football team.
+s8|A|dry|Some people fall in love at first sight. Sheffield United fell in love at the cash desk.[J]
+s9|A|clear|Number sixteen. Southampton. November, eighteen eighty-five.
+s9|A|tell|Young men from Saint Mary's Church. That is why they are called the Saints. Nearly a hundred years later, those Saints signed one of the best footballers in Europe. Kevin Keegan.
+s10|A|clear|Number fifteen. Millwall. Also eighteen eighty-five, but seven weeks older.
+s10|A|tell|Here is our jam factory. Morton's, on the Isle of Dogs in London. Many of the workers came down from Scotland. The club secretary was seventeen years old, and his father had the pub.
+s10|A|dry|They started with jam. And today their fans sing, no one likes us, we don't care. It did not stay sweet for long.[J]
+s11|A|clear|Number fourteen. Lincoln City. Eighteen eighty-four.
+s11|A|tell|They won their first match nine goals to one. They are called the Imps, after a little stone devil in Lincoln Cathedral. The legend says he was so badly behaved that an angel turned him to stone.
+s11|A|warm|In nineteen eighty-seven, Lincoln fell out of the Football League. And look at them now. One division below the very top.
+s12|A|clear|Number thirteen. Derby County. The same year. But their first match was three weeks earlier.
+s12|A|tell|This is the cricket club that needed money. They wanted to call the team Derbyshire County. The local football bosses said the name was too long. And in the first match, they lost six nil.
+s12|A|warm|It got better. In nineteen seventy-two, a young manager called Brian Clough made them champions of England.||It got better. In nineteen seventy-two, a young manager called Brian Cluff made them champions of England.
+s13|A|clear|Number twelve. Burnley. May, eighteen eighty-two.
+s13|A|tell|They were a rugby team. One evening they held a vote, and chose football. A year later they were paying players, which was against the rules. So Burnley helped to change the rules.
+s14|A|clear|Number eleven. Queens Park Rangers. The same year. But nobody wrote down the day, so these two could swap places.
+s14|A|tell|Two groups of local boys joined together. And then they could not find a home. QPR have played at nearly twenty different grounds. No club in the league has moved more.||Two groups of local boys joined together. And then they could not find a home. Q P R have played at nearly twenty different grounds. No club in the league has moved more.
+s14|A|dry|Their first supporters did not need a ticket. They needed a map.[J]
+s14|A|warm|We are half-way, so one small request. If you like the stories behind the clubs, subscribe to Clubopedia. And stay, because the fight for the crown is close.||We are half-way, so one small request. If you like the stories behind the clubs, subscribe to Club-oh-pedia. And stay, because the fight for the crown is close.
+s15|A|clear|Number ten. Watford. Eighteen eighty-one. They began as Watford Rovers.
+s15|A|tell|Almost a hundred years later, they were in the bottom division, and a fan became the chairman. His name was Elton John. Six years after he brought in Graham Taylor, Watford finished second in England.
+s15|A|dry|Most chairmen can only sing when they are winning.[J]
+s16|A|clear|Number nine. Preston North End. Eighteen eighty.
+s16|A|careful|Now, careful. Preston were a cricket club already in eighteen sixty-three. But here we count the football. And they only chose football in May, eighteen eighty.
+s16|A|surprised|Nine years later they won the league and the cup, in one season, and nobody beat them. People called them the Invincibles.
+s17|A|clear|Number eight. West Bromwich Albion. Eighteen seventy-eight.||Number eight. West Brommitch Albion. Eighteen seventy-eight.
+s17|A|tell|Workers from a factory that made springs. The story goes that nobody in West Bromwich sold a football. So they had to walk to the next town to buy one.||Workers from a factory that made springs. The story goes that nobody in West Brommitch sold a football. So they had to walk to the next town to buy one.
+s17|A|dry|So their very first away day was a shopping trip.[J]
+s18|A|clear|Number seven. Wolverhampton Wanderers. Eighteen seventy-seven.
+s18|A|tell|A headmaster was so pleased with his pupils that he gave them a football. Two of the boys, John Baynton and Jack Brodie, turned that present into a club. And Jack Brodie grew up to play for England.
+s18|A|dry|My teacher gave me a sticker. I still have it.[J]
+s19|A|clear|Number six. Middlesbrough. Eighteen seventy-six. A hundred and fifty years old this season.
+s19|A|tell|The legend says it was all decided at a tripe supper. Tripe is a cow's stomach. But the club's own historian found out that it never happened. It was cricket players, in a gym behind a hotel.
+s19|A|dry|I have eaten tripe. I also tell people it never happened.[J]
+s20|A|clear|Number five. Blackburn Rovers. November, eighteen seventy-five.
+s20|A|tell|Two old school friends called a meeting in a hotel. Eleven years later, their club had won the FA Cup three times in a row.||Two old school friends called a meeting in a hotel. Eleven years later, their club had won the F-A Cup three times in a row.
+s21|A|clear|Number four. Birmingham City. Two months older.
+s21|A|tell|Cricketers from a church, on a piece of empty land. Their first name was Small Heath Alliance. Today, one of the owners is Tom Brady, the most famous American footballer in the world.
+s21|A|dry|A man who won seven Super Bowls with his hands. Somebody will explain it to him.[J]
+s22|A|clear|Number three. Bolton Wanderers. Eighteen seventy-four.
+s22|A|tell|They began as a church team, called Christ Church. Then they had an argument with the vicar, and they walked out. No church, and no home. So they called themselves the Wanderers.
+s22|A|warm|In nineteen twenty-three they found a very good place to play. They won the first final ever held at Wembley.
+s23|A|quiet|Two clubs left. One crown. And one very strange birthday.
+s23|A|clear|Number two. Stoke City.
+s23|A|tell|Stoke say eighteen sixty-three. If that is true, they are the oldest club in this league. But then historians went looking for the proof.
+s23|A|careful|They searched the old newspapers, and before eighteen sixty-eight they found nothing. No team, and no match. The date eighteen sixty-three comes from a book that was printed about forty years later.
+s23|A|tell|What they did find, was a young railway man called Henry Almond. In October eighteen sixty-eight he was the captain in the first match, and he scored the first goal.
+s23|A|dry|Stoke's greatest player, Stanley Matthews, played until he was fifty. So in Stoke, nobody worries about an extra five years.[J]
+s24|A|excited|Which means number one. The oldest club in the Championship. Wrexham!||Which means number one. The oldest club in the Championship. Rexum!
+s24|A|story|October, eighteen sixty-four. Some cricketers sit in a pub called the Turf, and they want something to do in the winter. Two and a half weeks later, they play their first match, against ten men from the fire brigade.
+s24|A|curious|And Wrexham had the wrong birthday too. For years their badge said eighteen seventy-three. Then somebody found older papers. So Stoke may have to get younger, but Wrexham got older.||And Rexum had the wrong birthday too. For years their badge said eighteen seventy-three. Then somebody found older papers. So Stoke may have to get younger, but Rexum got older.
+s24|A|warm|And that pub is still there, right next to the stadium. In September, the club's owners, Ryan Reynolds and Rob Mac, agreed to buy it. After a hundred and sixty-two years, the club is getting its own birthplace.
+s25|A|curious|So who gets your crown? Stoke, or Wrexham? Write it in the comments, and send this to a friend who supports one of them. And if you want more stories like this, subscribe.||So who gets your crown? Stoke, or Rexum? Write it in the comments, and send this to a friend who supports one of them. And if you want more stories like this, subscribe.
+s25|A|warm|And the oldest club in the Premier League? One of them says it is forty-four years older than the football bosses will admit. You can watch that film now. It is right here, on your screen.

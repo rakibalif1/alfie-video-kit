@@ -1,0 +1,90 @@
+# scene|voice|emotion|text (what the voice says after || if different). Version 2 (Dec 28 2026): a strict lady judge, one crime, one punchline, no template speech
+s0|T|story|Arsenal paid pickpockets to rob their own players. Liverpool tried to own the word Liverpool. And Manchester United once lost a game, and blamed the shirt.
+s0|T|firm|Order in the court! All twenty Premier League clubs are on trial today. The charge is, everybody hates you.
+s0|T|tell|I did not choose the order. YouGov asked people in Britain, which clubs do you dislike? Number twenty is the least hated. Number one is disliked by every third person.
+s0|T|dry|You hear the evidence. I give the punishment. And if I say something bad about your club, please remember, I am the one with the hammer.[J]
+s1|T|clear|Number twenty. Brighton. Only eight percent dislike them.
+s1|T|tell|Their crime? They are not a football club. They are a shop. They sold Moisés Caicedo to Chelsea. The price? Up to a hundred and fifteen million pounds. A British record.||Their crime? They are not a football club. They are a shop. They sold Moises Kai-saydo to Chelsea. The price? Up to one hundred and fifteen million pounds. A British record.
+s1|T|dry|The punishment. After every game, the players must ask the fans, do you need a bag?[J]
+s2|T|clear|Number nineteen. Brentford. Nine percent.
+s2|T|tell|Their owner made his money in football betting. So this club knows everything about chances. And they needed ten attempts, to go up through the play-offs. Ten.
+s2|T|dry|The punishment. A new calculator. The old one is clearly broken.[J]
+s3|T|clear|Number eighteen. Hull City. Ten percent.
+s3|T|story|Last season they finished sixth, in the division below. Then Southampton were thrown out of the play-offs, for spying. And while everybody was shouting at Southampton, Hull won the final.
+s3|T|dry|Everybody looked at the thief. And Hull walked out with the television.[J]
+s4|T|clear|Number seventeen. Bournemouth. Also ten percent.
+s4|T|tell|Red and black stripes. They copied them from AC Milan. Now look at the stadium. Milan has room for seventy-five thousand people. Bournemouth has room for twelve thousand.
+s4|T|dry|You order AC Milan on the internet. And this is what comes in the post.[J]
+s5|T|clear|Number sixteen. Newcastle United. Twelve percent.
+s5|T|story|January, nineteen ninety-six. They are twelve points in front. By April, it is gone. And their manager, Kevin Keegan, shouts on live television. I will love it, if we beat them. Love it!
+s5|T|dry|Manchester United won the league. He did not love it.[J]
+s6|T|clear|Number fifteen. Nottingham Forest. Twelve percent.
+s6|T|tell|In one single summer, they bought and borrowed twenty-one new players. And this July, they got their fifth manager in twelve months.
+s6|T|dry|The punishment. From today, everybody in this club wears a name badge.[J]
+s7|T|clear|Number fourteen. Ipswich Town. Twelve percent.
+s7|T|tell|Their crime is the number seventeen. It belongs to Ed Sheeran. Yes, the singer. He owns a small part of the club, and he got a real squad number.
+s7|T|dry|He misses every single training. And the excuse is always the same. World tour.[J]
+s8|T|clear|Number thirteen. Coventry City. Thirteen percent.
+s8|T|story|The last day of the season, nineteen seventy-seven. Coventry start late, so another game finishes first. Sunderland have lost. And Coventry's boss, Jimmy Hill, puts that result on the big scoreboard.
+s8|T|curious|Now both teams on the pitch know, if nobody scores again, both of them are safe.
+s8|T|dry|And nobody scored again. Twenty-two men, and suddenly, they are all very good friends.[J]
+s9|T|clear|Number twelve. Fulham. Fourteen percent.
+s9|T|tell|A betting website read more than a million comments from football fans. And the fans with the fewest bad words were from Fulham.
+s9|T|dry|When the referee makes a mistake, they do not shout. They write him a letter. Dear Sir.[J]
+s10|T|clear|Number eleven. Sunderland. Fourteen percent.
+s10|T|story|Two thousand and nine, against Liverpool. A fan throws a red beach ball on the pitch. Darren Bent shoots. The ball hits the beach ball, and flies into the goal. And the goal counts!
+s10|T|dry|And who threw it? A Liverpool fan. Best pass of the season.[J]
+s11|T|curious|Ten clubs are done. And look who is still waiting outside. Arsenal. Liverpool. Chelsea. Tottenham. Both clubs from Manchester. One of them is disliked by every third person in the country. If you want to see who it is, subscribe. It is free. And in this court, that is rare.
+s12|T|clear|Number ten. Crystal Palace. Seventeen percent.
+s12|T|tell|In nineteen seventy-three, they took a new nickname. The Eagles. Other clubs would buy a costume. Palace got a real eagle. For years, it flew through the stadium before the match.
+s12|T|dry|The pigeons gave this club one star.[J]
+s13|T|clear|Number nine. Everton. Seventeen percent.
+s13|T|story|Their crime? They made Liverpool. In eighteen ninety-two, Everton played at Anfield. They had a fight with the landlord, and they moved out. So now the landlord had a stadium, and no team. And he started one. Liverpool.
+s13|T|dry|More than a hundred and thirty years later, Everton are still paying for that argument.[J]
+s14|T|clear|Number eight. Leeds United. Eighteen percent.
+s14|T|tell|In twenty nineteen, their manager, Marcelo Bielsa, sent a man to watch another team train, in secret. The fine was two hundred thousand pounds.
+s14|T|story|But the bigger crime is a song. In nineteen seventy-five, Leeds lost the European final against Bayern Munich. The fans say the referee robbed them. And to this day, they sing, champions of Europe.
+s14|T|dry|It is more than fifty years now. And nobody wants to be the one who tells them.[J]
+s15|T|clear|Number seven. Liverpool. Twenty percent.
+s15|T|tell|In twenty nineteen, the club wanted to make the word Liverpool its own trademark, for football products. The office said no. Because Liverpool is a city.
+s15|T|dry|Half a million people live there. They were already using the word.[J]
+s15|T|story|And nineteen ninety-six. The cup final, against Manchester United. Robbie Fowler and his team walk out in cream white suits. And they lose.
+s15|T|dry|They looked like eleven waiters. So Manchester United ordered the cup.[J]
+s15|T|surprised|And now, the strange part. In the same survey, Liverpool are also the most liked club of all twenty.
+s16|T|clear|Number six. Aston Villa. Twenty-two percent.
+s16|T|tell|For years, one word stood on their badge. Prepared. In twenty sixteen, they took it off. And in the same season, they were relegated.
+s16|T|dry|At least the badge was honest.[J]
+s16|T|story|And their most famous fan? The prime minister, David Cameron. One day, he gave a speech, and he asked everybody to support, West Ham.
+s16|T|dry|The punishment. Ninety minutes in the middle of the Villa fans. In a West Ham scarf.[J]
+s17|T|firm|The top five. Silence, please. Number five. Chelsea. Twenty-five percent.
+s17|T|tell|For years, their fans threw celery at football games. Yes. The vegetable. In two thousand and seven, the club had enough. Throw celery, and you can be banned.
+s17|T|dry|Imagine that at home. Dad, why can't you go to the football any more? Salad.[J]
+s17|T|tell|And then, the money. Chelsea sold two hotels, and later their own women's team, to companies with the same owners. And a big loss became a profit, of a hundred and twenty-eight million pounds. The rules of the league allowed it.
+s17|T|dry|Try it tonight. Sell your sofa to your wife. The sofa stays where it is. But now, you are a businessman.[J]
+s18|T|clear|Number four. Arsenal, the champions. Also twenty-five percent.
+s18|T|story|Nineteen nineteen. Arsenal are in the second division, and they did not finish high enough to go up. So there is a vote. Eighteen votes for Arsenal. Eight for Tottenham. Arsenal go up. And they have never gone down again.
+s18|T|dry|It is more than a hundred years ago. And somewhere, a Tottenham fan is still counting the votes.[J]
+s18|T|tell|And in twenty twenty-four, it was reported that their manager, Mikel Arteta, hired professional pickpockets. At dinner, they secretly robbed his own players. The lesson was, stay awake.
+s18|T|dry|Phones gone. Wallets gone. Normally at Arsenal, that is the job of the ticket office.[J]
+s19|T|clear|Number three. Tottenham Hotspur. Twenty-six percent.
+s19|T|story|Two thousand and six, the last day of the season. Tottenham are fourth, in front of Arsenal. But in the morning, about ten players are sick. They lose, and Arsenal take their place. And everybody blames the lasagne.||Two thousand and six, the last day of the season. Tottenham are fourth, in front of Arsenal. But in the morning, about ten players are sick. They lose, and Arsenal take their place. And everybody blames the lasagna.
+s19|T|tell|Then came the test results. It was a virus. The lasagne was innocent.
+s19|T|dry|Twenty years later, still nobody has said sorry to the lasagne.[J]||Twenty years later, still nobody has said sorry to the lasagna.
+s19|T|story|And in twenty twenty-four, Tottenham played against Manchester City. A defeat would hurt Arsenal. City scored. And some Tottenham fans cheered.
+s19|T|dry|Other fans want to be happy. Tottenham fans just want Arsenal to be sad.[J]
+s20|T|clear|Number two. Manchester City. Twenty-eight percent.
+s20|T|story|In twenty twenty-one, City win a big European night, six three. But the stadium is not full. So the manager, Pep Guardiola, asks for more people at the next game. And a man from the supporters' club answers. He should stick to coaching.
+s20|T|dry|The man wins six three. And he gets a complaint.[J]
+s20|T|tell|And their famous dance, with the back to the pitch? It comes from the fans of a Polish club. Lech Poznan.
+s20|T|dry|At Manchester City, even the dance is a foreign signing.[J]
+s20|T|serious|There is also a big case about money. That one is real, and it is not finished. So this judge says nothing.
+s21|T|tense|And number one. Thirty-four percent. Every third person in the country. Manchester United.
+s21|T|story|Nineteen ninety-six, at Southampton, in new grey shirts. At half time, they are three nil down. And the manager, Alex Ferguson, says, the players cannot see each other. So they go inside, and they come back in blue and white.
+s21|T|dry|And they still lost. But now, they could see it.[J]
+s21|T|tell|And that is not all. This club has had an official noodle partner. And an official tractor partner.
+s21|T|dry|Noodles, and a tractor. That is not a football club. That is a very strange holiday.[J]
+s21|T|curious|But look at one more number. Ninety-four percent of the people know this club. Brentford, only sixty-four. And nobody hates a club they have never heard of.
+s21|T|warm|So if everybody hates your club, congratulations. Your club matters.
+s22|T|curious|Now, you are the jury. Which club is guilty, and which one is innocent? Write it in the comments. And tell us what you want to see next.
+s22|T|warm|Send this to a friend who supports number one. And subscribe to Clubopedia.
+s22|T|dry|The court is closed. And whoever threw that celery. I can still see you.[J]

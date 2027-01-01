@@ -1,0 +1,54 @@
+{
+ "narrator": "Z",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb"
+  ]
+ },
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "You landed in Britain with a driving licence in your bag. And a clock just started ticking.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "For twelve months, you can drive here. After that, your insurance may not cover you.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If you're from India, Pakistan, Bangladesh or Nigeria, this video is especially for you.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "So which rule is yours? It depends on one thing. Where your licence comes from.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "This video is for Great Britain. England, Scotland and Wales. Northern Ireland has separate rules.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "There are three groups. Blue, green and red.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Blue. A licence from the European Union or European Economic Area. You can drive until you turn seventy, if you were under sixty-seven when you became a resident. Swapping it is optional.",
+   "scene": 7
+  }
+ ]
+}

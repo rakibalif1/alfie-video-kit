@@ -1,0 +1,2 @@
+window.SPVAR = '';
+buildSceneI("s06_kwame_in_burma_kohima", {"set": "kohima_hill", "cast": [], "gags": [], "cam": [{"l": 0, "shot": "wide", "dur": 0.01}, {"l": 0, "shot": "pan", "dur": 1.0, "dt": 0.4, "len": 10}], "beats": [{"l": 0, "dt": 0.6, "t": "card", "x": 840, "y": 170, "w": 640, "h": 116, "html": "Kohima and Imphal<br><span style=\"font-size:22px\">8 March to 18 July 1944</span>", "size": 32, "bg": "#f4efe0", "until": 0}], "mocap": true});

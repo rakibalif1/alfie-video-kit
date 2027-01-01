@@ -1,0 +1,2 @@
+/home/user/ww2p1video ww2_part1_simplified_3D_ghibli_threejs_chatterbox_full.mp4
+/home/user/ww2p2video ww2_part2_simplified_3D_ghibli_threejs_chatterbox_full.mp4

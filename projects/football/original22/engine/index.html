@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:PS;src:url(fonts/press-start-2p-latin-400-normal.woff2)}@font-face{font-family:PX;font-weight:400;src:url(fonts/pixelify-sans-latin-400-normal.woff2)}@font-face{font-family:PX;font-weight:700;src:url(fonts/pixelify-sans-latin-700-normal.woff2)}
+@font-face{font-family:VT;src:url(fonts/vt323-latin-400-normal.woff2)}
+*{margin:0}body{width:1920px;height:1080px;overflow:hidden;background:#14121f}canvas{position:absolute;inset:0}</style><canvas id=c width=1920 height=1080></canvas>
+<script src=time.js></script><script src=logo.js></script><script>
+(async()=>{await Promise.all(['40px PS','400 40px PX','700 40px PX','40px VT'].map(f=>document.fonts.load(f)));for(const f of['data.js','pix.js','run.js','spec.js','film.js'])await new Promise((r,j)=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=j;document.body.append(s)})})();
+window.seek=async t=>{const me=window.seek;while(window.seek===me)await new Promise(r=>setTimeout(r,30));return window.seek(t)};
+</script>

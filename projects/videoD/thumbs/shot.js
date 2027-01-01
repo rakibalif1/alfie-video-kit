@@ -1,0 +1,2 @@
+const pw=require('/opt/node-tools/node_modules/playwright');(async()=>{const b=await pw.chromium.launch({executablePath:'/opt/pw-browsers/chromium'});const p=await b.newPage({viewport:{width:1280,height:720}});
+for(const k of ['1','2','3']){await p.goto('file:///home/user/videoD/thumbs/t.html?k='+k);await p.waitForTimeout(400);await p.screenshot({path:`/home/user/videoD/thumbs/thumb${k}.jpg`,type:'jpeg',quality:92});}await b.close();})();

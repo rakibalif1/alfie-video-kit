@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(Bangers-Regular.ttf)}@font-face{font-family:K;src:url(baloo.ttf);font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;background:#14213D;font-family:K}
+.bg{position:absolute;background-size:cover;background-position:center}
+.t{position:absolute;font-family:B;line-height:.9;color:#F4EDE1;-webkit-text-stroke:12px #14213D;paint-order:stroke fill;text-shadow:9px 9px 0 #14213D;letter-spacing:2px}
+.pill{position:absolute;font-weight:800;padding:8px 26px;border:7px solid #14213D;border-radius:16px;box-shadow:8px 8px 0 #14213D;font-size:46px}
+.tape{position:absolute;width:150px;height:44px;background:rgba(242,165,65,.85);transform:rotate(-8deg)}
+.card{position:absolute;border:12px solid #F4EDE1;box-shadow:12px 12px 0 #14213D;background-size:cover;background-position:center}
+</style></head><body><div id="c"></div><script>
+const k=new URLSearchParams(location.search).get('k'),c=document.getElementById('c');
+if(k==='A'){c.innerHTML=`
+<div class="bg" style="inset:0;background:#D1495B"></div>
+<div class="card" style="left:620px;top:70px;width:600px;height:530px;background-image:url(hook_stamp.jpg);transform:rotate(4deg)"></div>
+<div class="tape" style="left:860px;top:40px"></div>
+<div class="card" style="left:500px;top:300px;width:240px;height:320px;background-image:url(clock.jpg);transform:rotate(-6deg);border-color:#F2A541"></div>
+<div class="t" style="left:30px;top:30px;font-size:250px;color:#F2A541">12</div>
+<div class="t" style="left:30px;top:260px;font-size:200px">MONTHS</div>
+<div class="pill" style="left:36px;top:520px;background:#F2A541;color:#14213D;transform:rotate(-3deg);font-size:54px">THEN YOU CAN'T DRIVE?</div>`;}
+if(k==='B'){c.innerHTML=`
+<div class="bg" style="inset:0;background-image:url(dubai_sky.jpg);filter:saturate(1.5) brightness(1.35) contrast(1.15)"></div>
+<div class="bg" style="inset:0;background:linear-gradient(90deg,rgba(20,33,61,.9) 0%,rgba(20,33,61,.45) 50%,rgba(20,33,61,0) 75%)"></div>
+<div class="t" style="left:40px;top:40px;font-size:230px;color:#F2A541">UAE</div>
+<div class="t" style="left:40px;top:250px;font-size:170px">= NO TEST?</div>
+<div class="pill" style="left:44px;top:480px;background:#2A9D8F;color:#fff;font-size:56px">✔ SWAP FOR A UK LICENCE</div>
+<div class="pill" style="left:44px;top:575px;background:#D1495B;color:#fff;font-size:50px;transform:rotate(-2deg)">INDIA · PAKISTAN · BD ✘</div>`;}
+if(k==='C'){c.innerHTML=`
+<div class="bg" style="inset:0;background-image:url(crash_airbags.jpg);filter:saturate(1.2) contrast(1.1)"></div>
+<div class="bg" style="inset:0;background:linear-gradient(180deg,rgba(209,73,91,.75),rgba(20,33,61,.35))"></div>
+<div class="t" style="left:40px;top:30px;font-size:210px;color:#F2A541">NOT</div>
+<div class="t" style="left:40px;top:230px;font-size:210px">COVERED?</div>
+<div class="pill" style="left:44px;top:480px;background:#F4EDE1;color:#14213D;font-size:54px">12 MONTHS ON A FOREIGN LICENCE</div>
+<div class="card" style="right:40px;top:40px;width:300px;height:210px;background-image:url(lplate_car.jpg);transform:rotate(5deg)"></div>`;}
+document.fonts.ready.then(()=>setTimeout(()=>window.DONE=1,500));
+</script></body></html>

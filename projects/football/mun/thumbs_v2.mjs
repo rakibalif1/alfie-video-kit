@@ -1,0 +1,11 @@
+// node thumbs_v2.mjs : Christmas 2026 table, United last, "1936 AGAIN?"
+import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');
+const b=f=>fs.readFileSync(f).toString('base64'),T='/home/user/thumbs31/';
+const row=(y,p,n,pts,hi)=>`<div style="left:70px;top:${y}px;width:820px;height:100px;background:${hi?'#d90f2a':'#f2e9d8'};color:${hi?'#fff':'#241a14'};font:68px/100px AN;box-shadow:0 8px 14px #000a"><div style="left:28px">${p}</div><div style="left:150px">${n}</div><div style="right:28px">${pts}</div></div>`;
+const H=`<style>@font-face{font-family:AN;src:url(data:font/woff2;base64,${b(T+'Anton.woff2')})}*{margin:0}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#14040a;font-family:AN}div,img{position:absolute;white-space:nowrap}.t{line-height:1;color:#fff;filter:drop-shadow(0 10px 8px #000c)}</style>
+<img src="data:image/jpeg;base64,${b('/home/user/che/raw/stm38.jpg')}" style="width:1280px;height:720px;object-fit:cover;filter:blur(7px) grayscale(1) brightness(.6)"><div style="left:0;top:0;width:1280px;height:720px;background:#b00a22;mix-blend-mode:multiply"></div>
+<div class=t style="left:0;width:1280px;text-align:center;top:-6px;font-size:190px">1936 <span style="color:#FFD21F">AGAIN?</span></div>
+<div style="left:70px;top:232px;width:820px;height:64px;background:#14040a;color:#fff;font:44px/64px AN;text-align:center;letter-spacing:.08em">CHRISTMAS DAY 2026</div>`
++row(304,17,'FULHAM',13)+row(408,18,'IPSWICH',13)+row(512,19,'CRYSTAL PALACE',12)+row(616,20,'MAN UNITED',11,1)
++`<img src="data:image/png;base64,${b(T+'mu.png')}" style="left:985px;top:235px;height:230px;filter:drop-shadow(0 8px 16px #000c)"><svg style="position:absolute;left:890px;top:520px" width="130" height="190" viewBox="0 0 130 190"><path d="M35 0h60v105h35L65 190 0 105h35z" fill="#ff1f36" stroke="#fff" stroke-width="7"/></svg>`;
+const br=await chromium.launch(),p=await br.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});await p.setContent(H);await p.evaluate(()=>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode()))));await p.waitForTimeout(300);await p.screenshot({path:'/home/user/final/MUN/MAN_UNITED_RELEGATION_THUMBNAIL_1936.jpg',type:'jpeg',quality:92});await br.close();

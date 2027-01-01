@@ -1,0 +1,10 @@
+// node thumbs_v2.mjs : two pictures for the lost stadiums film: 1966 on a quiet street, and pitch to garden
+import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');
+const S='/home/user/stadiums2/',O=S+'th2/',b=f=>fs.readFileSync(f).toString('base64'),u=f=>`url(data:image/jpeg;base64,${b(fs.realpathSync(S+f))})`;
+const css=`<style>@font-face{font-family:A;src:url(data:font/woff2;base64,${b('/home/user/alfie-video-kit/projects/football/kit/fonts/alfa.woff2')})}*{margin:0}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#000;font-family:A}div{position:absolute}.f{inset:0}.t{white-space:nowrap;line-height:1;color:#fff;-webkit-text-stroke:18px #14060a;paint-order:stroke fill;filter:drop-shadow(0 8px 0 #0009)}.y{color:#FFD21F}</style>`;
+const wash='<div class=f style="background:linear-gradient(0deg,rgba(150,6,28,.95),rgba(150,6,28,.6) 22%,rgba(150,6,28,0) 52%)"></div>';
+const T={
+A_1966_right_here:`<div class=f style="background:${u('thumbs/raw/goal.jpg')} center/cover;filter:contrast(1.1) saturate(1.15)"></div>${wash}<div class=t style="left:44px;top:356px;font-size:180px">1966</div><div class="t y" style="left:44px;top:548px;font-size:124px">RIGHT HERE</div>`,
+B_pitch_to_garden:`<div class=f style="right:50%;background:${u('full/page/pics/vetch2.jpg')} 55% 65%/cover;filter:contrast(1.12) saturate(1.25)"></div><div class=f style="left:50%;background:${u('full/page/pics/veg_beds.jpg')} 50% 75%/cover;filter:contrast(1.1) saturate(1.3) brightness(1.15)"></div>${wash}<div style="left:634px;top:0;width:12px;height:720px;background:#fff"></div><div class=t style="left:40px;top:392px;font-size:132px">PITCH TO</div><div class="t y" style="left:40px;top:536px;font-size:144px">GARDEN</div>`};
+fs.mkdirSync(O,{recursive:true});const br=await chromium.launch(),p=await br.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});
+for(const k in T){await p.setContent(css+T[k]);await p.evaluate(()=>document.fonts.ready.then(()=>1));await p.waitForTimeout(500);await p.screenshot({path:O+k+'.jpg',type:'jpeg',quality:92})}await br.close();

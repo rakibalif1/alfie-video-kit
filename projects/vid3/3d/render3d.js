@@ -1,0 +1,12 @@
+// node render3d.js <outdir>: serves ./ and the kit's node_modules, captures frames with headless Chromium (swiftshader WebGL), pipes to ffmpeg
+const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process'), pw = require('playwright');
+const ROOT = __dirname, NM = '/home/user/alfie-video-kit', OUT = path.resolve(process.argv[2] || 'out'); fs.mkdirSync(OUT, { recursive: true });
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.wav': 'audio/wav' };
+const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]), f = u.startsWith('/node_modules/') ? path.join(NM, u) : path.join(ROOT, u === '/' ? 'index.html' : u); fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); }).listen(0, '127.0.0.1', async () => {
+  const b = await pw.chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  const p = await b.newPage({ viewport: { width: 1280, height: 720 } }); p.on('pageerror', (e) => console.log('ERR', e.message)); await p.goto(`http://127.0.0.1:${srv.address().port}/`); await p.waitForFunction('window.READY===true', null, { timeout: 120000 });
+  const fps = await p.evaluate('window.fps'), dur = await p.evaluate('window.dur'), N = Math.ceil(dur * fps), snaps = (process.env.SNAPS || '').split(',').filter(Boolean).map(Number);
+  if (snaps.length) { let k = 0; for (const t of snaps) { await p.evaluate(`window.renderAt(${t})`); await p.screenshot({ path: path.join(OUT, `snap_${t}.png`) }); } await b.close(); srv.close(); return; }
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', path.join(OUT, 'silent.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
+  for (let i = 0; i < N; i++) { await p.evaluate(`window.renderAt(${i / fps})`); const buf = await p.screenshot({ type: 'jpeg', quality: 92 }); if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r)); if (i % 60 === 0) console.log('frame', i, '/', N); }
+  ff.stdin.end(); await new Promise((r) => ff.on('close', r)); await b.close(); srv.close(); console.log('done'); });

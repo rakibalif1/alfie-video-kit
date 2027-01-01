@@ -1,0 +1,330 @@
+{
+ "location": "post_box_doorstep",
+ "tod": "day",
+ "crowd": "none",
+ "gags": [
+  "letterbox_pigeon",
+  "doormat",
+  "cat_window"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330,
+   "rest": "clasp"
+  },
+  {
+   "key": "alif",
+   "x": 620,
+   "held": "letter",
+   "rest": "hold"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 71
+   },
+   "shot": "close",
+   "on": {
+    "x": 480,
+    "y": 420,
+    "z": 3
+   },
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 71,
+    "text": "Two warnings"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 71,
+    "text": "court judgment"
+   },
+   "shot": "close",
+   "on": {
+    "x": 620,
+    "y": 320,
+    "z": 3.2
+   },
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 72,
+    "text": "Breathing Space"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 72,
+    "text": "60 days"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 73
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 74,
+    "text": "Unpaid NHS"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 75,
+    "text": "And leaving"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 76
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 77,
+    "text": "YOUR MOVE"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 71,
+    "text": "Never ignore"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 71,
+    "text": "Two warnings"
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 73,
+    "text": "Will debt"
+   },
+   "who": "sam",
+   "gesture": "headhold"
+  },
+  {
+   "at": {
+    "line": 74,
+    "text": "Unpaid NHS"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 76,
+    "text": "Ghosting"
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 77,
+    "text": "YOUR MOVE"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 71,
+    "text": "Two warnings"
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 120,
+   "text": "COURT",
+   "color": "#c4574f",
+   "size": 48,
+   "until": {
+    "line": 72
+   }
+  },
+  {
+   "at": {
+    "line": 71,
+    "text": "Never ignore"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 90,
+   "text": "COURT LETTER = REPLY BY THE DEADLINE",
+   "sub": "CCJ risk",
+   "subColor": "#c4574f",
+   "color": "#ffd9d4",
+   "w": 340,
+   "shake": true,
+   "until": {
+    "line": 72
+   }
+  },
+  {
+   "at": {
+    "line": 72,
+    "text": "Breathing Space"
+   },
+   "type": "tag",
+   "x": 770,
+   "y": 100,
+   "text": "Breathing Space: England and Wales. Ask an adviser if it applies to you.",
+   "until": {
+    "line": 73
+   }
+  },
+  {
+   "at": {
+    "line": 72,
+    "text": "60 days"
+   },
+   "type": "number",
+   "x": 160,
+   "y": 100,
+   "from": 0,
+   "to": 60,
+   "size": 70,
+   "suffix": " days",
+   "until": {
+    "line": 73
+   }
+  },
+  {
+   "at": {
+    "line": 74,
+    "text": "Unpaid NHS"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 90,
+   "text": "Unpaid NHS charges can hit a visa. Other debts: ask an adviser.",
+   "w": 340,
+   "size": 20,
+   "until": {
+    "line": 75
+   }
+  },
+  {
+   "at": {
+    "line": 74,
+    "text": "two months"
+   },
+   "type": "stamp",
+   "x": 160,
+   "y": 140,
+   "text": "VISA RISK",
+   "color": "#c4574f",
+   "until": {
+    "line": 75
+   }
+  },
+  {
+   "at": {
+    "line": 75,
+    "text": "leaving the UK"
+   },
+   "type": "note",
+   "x": 770,
+   "y": 100,
+   "text": "Debt has a passport too.",
+   "until": {
+    "line": 76
+   }
+  },
+  {
+   "at": {
+    "line": 76,
+    "text": "Ghosting"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "Ghosting works on people, not on debt.",
+   "until": {
+    "line": 77
+   }
+  },
+  {
+   "at": {
+    "line": 77,
+    "text": "YOUR MOVE"
+   },
+   "type": "list",
+   "x": 770,
+   "y": 130,
+   "size": 17,
+   "w": 380,
+   "title": "YOUR MOVE",
+   "items": [
+    {
+     "text": "1. Door shut, nothing signed, nothing paid.",
+     "mark": "tick",
+     "at": {
+      "line": 77,
+      "text": "Door shut"
+     }
+    },
+    {
+     "text": "2. Writing only, proof, log.",
+     "mark": "tick",
+     "at": {
+      "line": 77,
+      "text": "Writing only"
+     }
+    },
+    {
+     "text": "3. Free advice today. Answer court letters.",
+     "mark": "tick",
+     "at": {
+      "line": 77,
+      "text": "Free advice"
+     }
+    }
+   ],
+   "until": "end"
+  }
+ ]
+}

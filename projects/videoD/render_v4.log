@@ -1,0 +1,22 @@
+audio: (re)started 20:30
+audio: running TONE CHECK {'voice_rms_dbfs': -21.1, 'music_peak_d
+render: (re)started 20:32
+render:  scenes done: 0
+render: running 
+render: frame 240 / 985 47s scenes done: 0
+render: running 
+render: frame 600 / 985 106s scenes done: 0
+render: running 
+render: frame 600 / 940 169s scenes done: 1
+render: running 
+render: frame 720 / 940 213s scenes done: 2
+render: running 
+render: frame 120 / 754 21s scenes done: 3
+render: running 
+render: frame 120 / 720 31s scenes done: 4
+render: running 
+render: frame 240 / 720 68s scenes done: 5
+render: running 
+render: frame 480 / 720 140s scenes done: 6
+render: running 
+render: frame 360 / 587 91s scenes done: 8

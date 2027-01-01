@@ -1,0 +1,79 @@
+# scene|who|emotion|text || spoken spelling. [J] = joke, a laugh follows. B = storyteller (bf_emma). 1 Jan 2027
+s0|B|story|One English club has been the champion of rugby. And the same club has won the F.A. Cup.||One English club has been the champion of rugby. And the same club has won the F-A Cup.
+s0|B|curious|Arsenal came out of a cricket team. So did Manchester City. So did Tottenham. Twenty-four clubs, and all of them started in the wrong sport.
+s0|B|dry|We ranked them by how long it took them to notice.[J]
+s0|B|tense|Number one needed almost half a century. And there is a second fight in here. Cricket against rugby. Which one lost more clubs to football? Keep an eye on the scoreboard.
+s1|B|clear|Number sixteen. Wrexham. One year.
+s1|B|story|October, eighteen sixty-four. The cricketers have their last dinner of the summer, in a pub called the Turf. Their secretary stands up. He says, there is nothing to do in this town in winter. So this week, I will buy a football.
+s1|B|dry|He also wanted to try a game called knur and spell. Ryan Reynolds had a lucky escape.[J]||He also wanted to try a game called nurr and spell. Ryan Reynolds had a lucky escape.[J]
+s2|B|clear|Also one year. Aston Villa.
+s2|B|tell|The oldest match we could find for Aston Villa is from June, eighteen seventy-three. And it is a cricket match. The football came the year after.
+s2|B|clear|And Everton. One year.
+s2|B|story|A new minister comes to a chapel in Liverpool. He starts a cricket team for the boys. Then comes the winter. So, football. Without that winter, there is no Everton. And without Everton, there is no Liverpool F.C.||A new minister comes to a chapel in Liverpool. He starts a cricket team for the boys. Then comes the winter. So, football. Without that winter, there is no Everton. And without Everton, there is no Liverpool F-C.
+s2|B|dry|So two of the biggest clubs in England exist, because of English weather.[J]
+s3|B|clear|Number thirteen. Tottenham. Two years.
+s3|B|story|The Hotspur cricket club was two years old, when its boys wanted a winter game. The cricketers gave them a little money. They bought wood for the goals. One of the dads built them, and painted them blue and white.
+s3|B|tell|There was no crossbar. They used a piece of tape.
+s3|B|dry|And only then did they remember that they also needed a ball.[J]
+s4|B|clear|Also two years. Burnley. And here comes rugby.
+s4|B|story|Burnley Rovers played rugby. In May, eighteen eighty-two, they meet in a hotel, and they vote. Football wins. One point for rugby on our board.
+s4|B|surprised|And guess who gave them a new home. The cricket club. Come and play next to us, they said. Here are sixty-five pounds to help you.
+s4|B|tell|Two years later, the cricketers complained. The footballers never cleaned the dressing room. They are still neighbours today. One side of the ground is called the Cricket Field Stand.
+s4|B|dry|We do not know if anybody has cleaned it since.[J]
+s5|B|clear|Now a quick one. Eight clubs came from cricket too, but nobody wrote down when the cricket began. So they get no number.
+s5|B|tell|Arsenal. A cricket team from a weapons factory called Dial Square. In eighteen eighty-six, the cricketers started a football team, only for themselves. A few weeks later, the whole factory wanted to play.
+s5|B|tell|Newcastle United. Cricketers from Byker. Birmingham City. Cricketers from a church. Cardiff City. Cricketers again. Grimsby Town. Cricketers, in a pub.
+s5|B|tell|Wolves. Half of them came from a cricket club called the Wanderers. That is where the name is from. Fulham. The oldest report about them is a cricket match.
+s5|B|story|And Chesterfield. There, cricket and football shared one ground. Then the two clubs fell out. And in eighteen eighty-one, the football club had no home, and had to close.
+s5|B|dry|Out. By the cricketers. Of course.[J]
+s6|B|clear|Number eleven. Crystal Palace. Four years.
+s6|B|careful|Careful, this one is a fight. The Crystal Palace had a cricket club in eighteen fifty-seven. Four years later, some of its players started a football team.
+s6|B|tell|Today's club says, that was us. Many historians say, no, that was another Palace, and yours began in nineteen oh five. We told that story before, and we are still reading the comments.[J]
+s7|B|clear|Number ten. Manchester City. Five years.
+s7|B|story|Gorton, a poor part of Manchester. On the streets, gangs of young men fight each other, hundreds at a time. The church wants to give them something better. First cricket. Then, in eighteen eighty, football.
+s7|B|tell|They borrowed the field of another cricket club. After one season, the cricketers threw them out. They had destroyed the grass.
+s7|B|dry|It was the first time that somebody complained about Manchester City. It was not the last.[J]
+s7|B|warm|If your club is still to come, subscribe to Clubopedia now. It takes one second. Crewe Alexandra needed eleven years.[J]
+s8|B|clear|Number nine. Leyton Orient. Seven years.
+s8|B|story|They were the Glyn Cricket Club. Then the Eagle Cricket Club. Then one player, who worked for a shipping company, said, why don't we take the name of my company? The Orient line. And in the same meeting, they started playing football.||They were the Glin Cricket Club. Then the Eagle Cricket Club. Then one player, who worked for a shipping company, said, why don't we take the name of my company? The Orient line. And in the same meeting, they started playing football.
+s8|B|dry|That must be the best employee that company ever had.[J]
+s9|B|clear|Eight. Crewe Alexandra. Eleven years.
+s9|B|tell|Railway workers, who played cricket. And they were named after a princess, Alexandra of Denmark. Later the football club began to pay its players. And the boss of the railway hated that.
+s9|B|surprised|The company said, professional footballers will not get a job here. And Crewe was a railway town.
+s10|B|clear|Seven. Derby County. Fourteen years.
+s10|B|tell|Derbyshire's cricket club needed money. So it started a football team. It gave the team its own colours. Brown, yellow, and light blue. Luckily, there are no colour photos.[J]
+s10|B|story|They lost the first match, six nil. They lost the first cup match, seven nil. But look at the badge. That ram? That is the ram of the cricket club. He is still there.
+s11|B|clear|Six. Preston North End. Fifteen years.
+s11|B|story|Preston tried everything. Cricket. No money in it. Lacrosse. Rounders. Then one winter of rugby. The rugby club in the same town was far too good for them.
+s11|B|tell|In eighteen seventy-eight they try football. They lose. In eighteen eighty-one they play Blackburn, and lose again. Ten nil.
+s11|B|surprised|And then, eighteen eighty-nine. Preston are the first champions of England. Not one defeat in the league. They win the cup as well.
+s11|B|warm|So if you are bad at four sports, please try the fifth.[J]
+s12|B|clear|Number five. Middlesbrough. Twenty-one years.
+s12|B|tell|The cricket club was twenty-one years old, when its players started a football team, to stay fit in the winter. Later the footballers moved into the cricket ground, as guests. And about eleven years after that, the cricketers moved out.
+s12|B|dry|Be careful who you let sleep on your sofa.[J]
+s13|B|clear|Number four. Here is the club from the beginning. Bradford City. Twenty-three years. Of rugby.
+s13|B|story|Their name was Manningham. In eighteen ninety-six, they were the champions. The very first champions of what we now call rugby league.
+s13|B|tell|Seven years later, they were broke. In the summer, they even held an archery contest, to save the club. It worked. For one more year.
+s13|B|surprised|Then football came and asked. And Bradford City got a place in the Football League, before they had played one single match.
+s13|B|story|They kept the rugby ground. They kept the rugby colours. And in nineteen eleven, they won the F.A. Cup.||They kept the rugby ground. They kept the rugby colours. And in nineteen eleven, they won the F-A Cup.
+s13|B|dry|Champions in one sport, and cup winners in the next one. I can't even finish one hobby.[J]
+s14|B|clear|Number three. Sheffield United. Thirty-five years.
+s14|B|tell|Bramall Lane opened for cricket, in eighteen fifty-five. The football team came in eighteen eighty-nine. And the cricketers did not leave. They stayed until nineteen seventy-three.||Bramall Lane opened for cricket, in eighteen fifty-five. The football team came in eighteen eighty-nine. And the cricketers did not leave. They stayed until nineteen seventy-three.
+s14|B|surprised|So for more than eighty years, the stadium had only three sides. On the fourth side, there was a cricket field. First division football, and next to it, a man in white, waiting for a ball.
+s14|B|dry|If you kicked the ball over the line there, you needed a bicycle.[J]
+s15|B|tense|Two are left. One comes from rugby. One comes from cricket. And only three years are between them.
+s15|B|clear|Number two. Forty-four years of rugby. Bradford Park Avenue.
+s15|B|story|Yes, Bradford again. This club played rugby from eighteen sixty-three. It won the big cups. Then it looked across the city, where Bradford City had changed to football, and had thousands of new fans.
+s15|B|tense|April, nineteen oh seven. The members meet, and they vote. The answer is clear. We want rugby. So the club's lawyers say, the vote does not count.
+s15|B|dry|That was the first time that somebody in football asked for a second look.[J]
+s15|B|serious|In May, the club goes to football. The fans of rugby call it the Great Betrayal. They leave, and they start again with nothing. Well, not with nothing. The old club gives them the shirts, the balls and the goalposts.
+s15|B|tell|And look what happened. The football club lost its place in the league in nineteen seventy, and plays far below it today. And those rugby fans? Their club became the Bradford Bulls. Champions of the world, three times.
+s16|B|tense|And number one. Forty-seven years.
+s16|B|story|Sheffield, around eighteen twenty. Six men who work with their hands have one free day in the week. On that day, they play cricket. So they call their club, the Wednesday.
+s16|B|surprised|Forty-seven years later, they want to keep the players together in the winter. And so, in a hotel, on a Wednesday, they start a football club.
+s16|B|tell|Their goalkeeper, George Ulyett, had played cricket for England, in the first Test match ever. And their newest winter idea became four times champion of England.||Their goalkeeper, George You-lit, had played cricket for England, in the first Test match ever. And their new winter idea became four times champion of England.
+s16|B|quiet|And the cricket club, the one that started it all? It ran out of money, and closed, about a hundred years ago. The football club still has its name. Sheffield Wednesday.
+s17|B|clear|So here is the final score. Rugby lost three clubs. Cricket lost twenty-one.
+s17|B|dry|Cricket did not lose to football. It gave birth to it, and then it had to pay for the shoes.[J]
+s17|B|warm|Is your club missing? Do you know a story that we don't? Tell us in the comments. And send this to a friend who likes cricket. They need it today.[J]
+s17|B|warm|Subscribe to Clubopedia, and tell us which story you want to see next.

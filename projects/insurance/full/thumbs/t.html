@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(Bangers-Regular.ttf)}@font-face{font-family:K;src:url(baloo.ttf);font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;background:#14213D;font-family:K}
+.bg{position:absolute;background-size:cover;background-position:center}
+.t{position:absolute;font-family:B;line-height:.9;color:#F4EDE1;-webkit-text-stroke:12px #14213D;paint-order:stroke fill;text-shadow:9px 9px 0 #14213D;letter-spacing:2px}
+.pill{position:absolute;font-weight:800;padding:8px 26px;border:7px solid #14213D;border-radius:16px;box-shadow:8px 8px 0 #14213D;font-size:46px}
+.card{position:absolute;border:12px solid #F4EDE1;box-shadow:12px 12px 0 #14213D;background-size:cover;background-position:center}
+.sam{position:absolute;width:560px;left:700px;top:140px;filter:drop-shadow(0 0 0 #000)}
+.warn{position:absolute;width:150px;height:150px;border-radius:50%;background:#D1495B;border:10px solid #F4EDE1;box-shadow:8px 8px 0 #14213D;color:#F4EDE1;font-family:B;font-size:120px;text-align:center;line-height:128px}
+</style></head><body><div id="c"></div><script>
+const k=new URLSearchParams(location.search).get('k'),c=document.getElementById('c');
+const S='<img class="sam" src="sam_surprised.png">';
+if(k==='A'){c.innerHTML=`
+<div class="bg" style="inset:0;background:#D1495B"></div>
+<div class="card" style="left:560px;top:330px;width:300px;height:230px;background-image:url(police.jpg);transform:rotate(-5deg)"></div>
+${S}
+<div class="t" style="left:30px;top:20px;font-size:215px;color:#F2A541">£300</div>
+<div class="t" style="left:30px;top:225px;font-size:150px">+ 6 POINTS</div>
+<div class="pill" style="left:36px;top:430px;background:#F4EDE1;color:#14213D;transform:rotate(-2deg)">AND YOU PAID FOR INSURANCE</div>
+<div class="warn" style="left:470px;top:560px;background:#14213D">!</div>`;}
+if(k==='B'){c.innerHTML=`
+<div class="bg" style="inset:0;background:#14213D"></div>
+<div class="bg" style="inset:0;background:radial-gradient(circle at 80% 50%,#3A6EA5,#14213D 70%)"></div>
+${S}
+<div class="t" style="left:30px;top:20px;font-size:190px">INSURED</div>
+<div class="t" style="left:30px;top:200px;font-size:190px;color:#F2A541">= NOT</div>
+<div class="t" style="left:30px;top:380px;font-size:190px;color:#D1495B;-webkit-text-stroke:12px #F4EDE1;text-shadow:9px 9px 0 #000">COVERED?</div>
+<div class="warn" style="left:600px;top:40px">✘</div>`;}
+if(k==='C'){c.innerHTML=`
+<div class="bg" style="inset:0;background-image:url(titanic.jpg);filter:saturate(1.2) contrast(1.1)"></div>
+<div class="bg" style="inset:0;background:linear-gradient(180deg,rgba(209,73,91,.8),rgba(20,33,61,.55))"></div>
+${S}
+<div class="t" style="left:40px;top:20px;font-size:210px">DON'T</div>
+<div class="t" style="left:40px;top:220px;font-size:210px;color:#F2A541">DO THIS</div>
+<div class="pill" style="left:44px;top:450px;background:#F4EDE1;color:#14213D;font-size:50px">3 TRICKS THAT VOID YOUR COVER</div>
+<div class="warn" style="left:540px;top:560px">!</div>`;}
+document.fonts.ready.then(()=>setTimeout(()=>window.DONE=1,600));
+</script></body></html>

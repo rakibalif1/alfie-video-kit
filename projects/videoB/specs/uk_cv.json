@@ -1,0 +1,338 @@
+{
+ "location": "student_house",
+ "tod": "day",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 280,
+   "rest": "hold"
+  },
+  {
+   "key": "alif",
+   "x": 500
+  }
+ ],
+ "gags": [
+  {
+   "name": "notes",
+   "x": 150,
+   "y": 250
+  },
+  {
+   "name": "cat",
+   "x": 850,
+   "y": 270
+  },
+  {
+   "name": "plant",
+   "x": 60,
+   "y": 260
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 47
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "photo"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 48
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 49
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Add"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Change"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "Then"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 47
+   },
+   "who": "sam",
+   "expr": "worried",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 48
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Leave"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "headings"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "clear"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Change"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "Change"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 50,
+    "text": "LinkedIn"
+   },
+   "who": "sam",
+   "expr": "cheer",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "careers"
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.0
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 47,
+    "text": "Mine"
+   },
+   "type": "card",
+   "x": 400,
+   "y": 100,
+   "text": "Photo + date of birth?",
+   "sub": "Oops",
+   "shake": true,
+   "until": {
+    "line": 48,
+    "text": "Leave"
+   },
+   "w": 320
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Use"
+   },
+   "type": "doc",
+   "x": 740,
+   "y": 265,
+   "title": "CV",
+   "lines": [
+    [
+     "Name",
+     "Alif"
+    ],
+    [
+     "Intro",
+     "Short summary"
+    ],
+    [
+     "Education",
+     "Degree, dates"
+    ],
+    [
+     "Work history",
+     "Newest first"
+    ],
+    [
+     "Placements",
+     "Volunteering"
+    ]
+   ],
+   "callouts": [
+    {
+     "ax": 1,
+     "ay": 0.3,
+     "dx": 180,
+     "dy": -100,
+     "text": "LinkedIn link at top",
+     "wrap": 12
+    },
+    {
+     "ax": 1,
+     "ay": 0.6,
+     "dx": 180,
+     "dy": -10,
+     "text": "Font size 11+",
+     "wrap": 12
+    }
+   ],
+   "until": "end",
+   "w": 240,
+   "h": 200,
+   "size": 13
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Leave"
+   },
+   "type": "list",
+   "style": "stack",
+   "x": 240,
+   "y": 110,
+   "w": 320,
+   "items": [
+    {
+     "text": "Age",
+     "mark": "cross",
+     "at": {
+      "line": 48,
+      "text": "age"
+     }
+    },
+    {
+     "text": "Date of birth",
+     "mark": "cross",
+     "at": {
+      "line": 48,
+      "text": "date"
+     }
+    },
+    {
+     "text": "Marital status",
+     "mark": "cross",
+     "at": {
+      "line": 48,
+      "text": "marital"
+     }
+    },
+    {
+     "text": "Nationality",
+     "mark": "cross",
+     "at": {
+      "line": 48,
+      "text": "nationality"
+     }
+    }
+   ],
+   "until": {
+    "line": 49
+   }
+  },
+  {
+   "at": {
+    "line": 51,
+    "text": "careers"
+   },
+   "type": "stamp",
+   "x": 300,
+   "y": 120,
+   "text": "CAREERS SERVICE",
+   "color": "#2a8a4a",
+   "rot": -6,
+   "until": "end"
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 13
+  },
+  {
+   "kind": "stander",
+   "look": "student_a",
+   "x": 900,
+   "lane": "far"
+  }
+ ]
+}

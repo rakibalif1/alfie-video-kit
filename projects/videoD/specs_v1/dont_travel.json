@@ -1,0 +1,520 @@
+{
+ "location": "supermarket",
+ "tod": "day",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 340,
+   "held": "basket",
+   "enter": {
+    "from": "left",
+    "at": {
+     "line": 44
+    }
+   },
+   "moves": [
+    {
+     "at": {
+      "line": 47,
+      "text": "Withdrawn"
+     },
+     "x": 240
+    },
+    {
+     "at": {
+      "line": 49,
+      "text": "pretending"
+     },
+     "x": 270
+    }
+   ]
+  },
+  {
+   "key": "alif",
+   "x": 620,
+   "moves": [
+    {
+     "at": {
+      "line": 45,
+      "text": "don't"
+     },
+     "x": 560
+    },
+    {
+     "at": {
+      "line": 48,
+      "text": "Not"
+     },
+     "x": 450
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 2
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 7
+  },
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 12
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 18
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 24
+  }
+ ],
+ "gags": [
+  "onion_trolley",
+  "reduced_sticker",
+  "wet_floor"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 44
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "crane"
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "Cheaper"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 45
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "don't"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 46
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 47
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "cut",
+   "whip": true
+  },
+  {
+   "at": {
+    "line": 48
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "crisps"
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 49
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "pretending"
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "don't"
+   },
+   "punch": true,
+   "on": "sam",
+   "shot": "medium",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Not"
+   },
+   "punch": true,
+   "on": "sam",
+   "shot": "medium",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "letters"
+   },
+   "punch": true,
+   "on": "sam",
+   "shot": "medium",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 44
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "Cheaper"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "Here's"
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "don't"
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2.2
+  },
+  {
+   "at": {
+    "line": 46,
+    "text": "withdrawn"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 47
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.8
+  },
+  {
+   "at": {
+    "line": 48
+   },
+   "who": "alif",
+   "expr": "sly",
+   "dur": 1.6
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "crisps"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "watch"
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "emails"
+   },
+   "who": "sam",
+   "expr": "calm",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "packed"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "Here's"
+   },
+   "who": "alif",
+   "held": "tablet"
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "leave"
+   },
+   "who": "sam",
+   "gesture": "think"
+  },
+  {
+   "at": {
+    "line": 46,
+    "text": "withdrawn"
+   },
+   "who": "sam",
+   "gesture": "facepalm"
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "Withdrawn"
+   },
+   "who": "sam",
+   "gesture": "panic"
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "crisps"
+   },
+   "who": "sam",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 48,
+    "text": "Not"
+   },
+   "who": "alif",
+   "gesture": "stop"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "watch"
+   },
+   "who": "alif",
+   "held": "letter"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "pretending"
+   },
+   "who": "sam",
+   "gesture": "fist"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Home"
+   },
+   "who": "alif",
+   "held": "none"
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "Home"
+   },
+   "who": "sam",
+   "held": "letter"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 44
+   },
+   "type": "tag",
+   "text": "Stage 6 of 7",
+   "x": 860,
+   "y": 40,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 44,
+    "text": "packed"
+   },
+   "type": "card",
+   "text": "Suitcase packed",
+   "sub": "for cheaper crisps",
+   "x": 740,
+   "y": 110,
+   "w": 240,
+   "until": {
+    "line": 45,
+    "text": "here's"
+   }
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "don't"
+   },
+   "type": "card",
+   "text": "The one thing: don't travel",
+   "x": 720,
+   "y": 100,
+   "w": 300,
+   "until": {
+    "line": 46,
+    "text": "withdrawn"
+   }
+  },
+  {
+   "at": {
+    "line": 45,
+    "text": "leave"
+   },
+   "type": "cross",
+   "x": 800,
+   "y": 190,
+   "until": {
+    "line": 46,
+    "text": "Or"
+   }
+  },
+  {
+   "at": {
+    "line": 46,
+    "text": "withdrawn"
+   },
+   "type": "stamp",
+   "text": "WITHDRAWN",
+   "color": "#c4574f",
+   "x": 760,
+   "y": 130,
+   "until": {
+    "line": 47
+   }
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "Withdrawn"
+   },
+   "type": "photo",
+   "src": "post_box_uk",
+   "credit": "Dunkaist, CC BY-SA 4.0",
+   "x": 850,
+   "y": 190,
+   "w": 220,
+   "rot": -3,
+   "until": {
+    "line": 48
+   }
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "emails"
+   },
+   "type": "letter",
+   "head": "Home Office?",
+   "lines": [
+    "Click here now",
+    "(it is not)"
+   ],
+   "x": 740,
+   "y": 100,
+   "until": "end"
+  },
+  {
+   "at": {
+    "line": 47,
+    "text": "crisps"
+   },
+   "type": "throw",
+   "item": "crisp",
+   "x": 260,
+   "y": 300,
+   "x2": 120,
+   "y2": 340,
+   "dur": 0.7
+  },
+  {
+   "at": {
+    "line": 49,
+    "text": "pretending"
+   },
+   "type": "throw",
+   "item": "letter",
+   "x": 450,
+   "y": 300,
+   "x2": 280,
+   "y2": 310,
+   "dur": 0.7
+  }
+ ],
+ "pace": "fast"
+}

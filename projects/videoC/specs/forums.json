@@ -1,0 +1,303 @@
+{
+ "location": "student_house",
+ "tod": "golden",
+ "weather": "clear",
+ "crowd": "normal",
+ "cast": [
+  {
+   "key": "sam",
+   "x": 350,
+   "rest": "clasp"
+  },
+  {
+   "key": "alif",
+   "x": 640
+  }
+ ],
+ "extras": [
+  {
+   "kind": "walker",
+   "look": "student_a",
+   "lane": "far",
+   "from": -60,
+   "to": 1000,
+   "at": 3
+  },
+  {
+   "kind": "walker",
+   "look": "student_b",
+   "lane": "mid",
+   "from": 1000,
+   "to": -60,
+   "at": 10
+  },
+  {
+   "kind": "walker",
+   "look": "shopper",
+   "lane": "far",
+   "from": 1000,
+   "to": -60,
+   "at": 17
+  },
+  {
+   "kind": "walker",
+   "look": "student_c",
+   "lane": "mid",
+   "from": -60,
+   "to": 1000,
+   "at": 24
+  }
+ ],
+ "gags": [
+  "cat",
+  "plant",
+  "clock"
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 33
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "Everyone"
+   },
+   "shot": "single",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 34
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 36
+   },
+   "shot": "wide",
+   "on": "alif",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 37
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 38
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 33
+   },
+   "who": "sam",
+   "expr": "sly",
+   "dur": 2.5
+  },
+  {
+   "at": {
+    "line": 33,
+    "text": "Everyone"
+   },
+   "who": "sam",
+   "gesture": "shrug"
+  },
+  {
+   "at": {
+    "line": 34
+   },
+   "who": "alif",
+   "gesture": "explain"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "That"
+   },
+   "who": "sam",
+   "expr": "surprised",
+   "dur": 1.5
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "who": "sam",
+   "expr": "thinking",
+   "dur": 2
+  },
+  {
+   "at": {
+    "line": 36
+   },
+   "who": "alif",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 36
+   },
+   "who": "sam",
+   "gesture": "nod"
+  },
+  {
+   "at": {
+    "line": 37
+   },
+   "who": "sam",
+   "expr": "happy",
+   "dur": 2.5
+  },
+  {
+   "at": {
+    "line": 38
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "Smart"
+   },
+   "who": "sam",
+   "expr": "relieved",
+   "dur": 2.5
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 33
+   },
+   "type": "chat",
+   "x": 720,
+   "y": 110,
+   "items": [
+    {
+     "from": "sid",
+     "name": "Forum",
+     "text": "Two weeks!",
+     "at": {
+      "line": 33,
+      "text": "Two"
+     }
+    },
+    {
+     "from": "me",
+     "name": "Forum",
+     "text": "Six months!",
+     "at": {
+      "line": 33,
+      "text": "Six"
+     }
+    },
+    {
+     "from": "sid",
+     "name": "Forum",
+     "text": "Ten months!",
+     "at": {
+      "line": 33,
+      "text": "Ten"
+     }
+    }
+   ],
+   "until": {
+    "line": 34
+   }
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "online"
+   },
+   "type": "card",
+   "x": 300,
+   "y": 110,
+   "w": 340,
+   "text": "Posts are not statistics",
+   "sub": "No official data",
+   "until": {
+    "line": 35
+   }
+  },
+  {
+   "at": {
+    "line": 36
+   },
+   "type": "list",
+   "x": 720,
+   "y": 100,
+   "title": "What I control",
+   "items": [
+    {
+     "text": "Good records",
+     "mark": "tick",
+     "at": {
+      "line": 36,
+      "text": "Good"
+     }
+    },
+    {
+     "text": "Honest answers",
+     "mark": "tick",
+     "at": {
+      "line": 36,
+      "text": "honest"
+     }
+    },
+    {
+     "text": "Patience",
+     "mark": "tick",
+     "at": {
+      "line": 36,
+      "text": "patience"
+     }
+    }
+   ],
+   "until": {
+    "line": 37
+   }
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "registered"
+   },
+   "type": "card",
+   "x": 650,
+   "y": 100,
+   "w": 380,
+   "text": "Check on GOV.UK",
+   "sub": "Registered adviser",
+   "until": "end"
+  }
+ ]
+}

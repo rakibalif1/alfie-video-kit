@@ -1,0 +1,889 @@
+{
+ "title": "3 Money Traps That Hit New Students in the UK",
+ "narrator": "N",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb",
+   -1.0
+  ],
+  "A": [
+   "bm_lewis",
+   1.05,
+   "en-gb"
+  ],
+  "S": [
+   "am_puck",
+   1.1,
+   "en-us"
+  ],
+  "X": [
+   "am_michael",
+   1.0,
+   "en-us",
+   -1.0
+  ],
+  "F": [
+   "bm_george",
+   1.0,
+   "en-gb"
+  ],
+  "D": [
+   "bm_daniel",
+   1.0,
+   "en-gb"
+  ],
+  "O": [
+   "bf_emma",
+   1.0,
+   "en-gb"
+  ],
+  "U": [
+   "af_sarah",
+   1.0,
+   "en-us"
+  ]
+ },
+ "emo": {
+  "calm": [
+   1.0,
+   0,
+   1,
+   0.35
+  ],
+  "cheer": [
+   1.04,
+   0.2,
+   1,
+   0.3
+  ],
+  "excited": [
+   1.05,
+   0.3,
+   1.02,
+   0.28
+  ],
+  "surprised": [
+   1.03,
+   0.3,
+   1,
+   0.35
+  ],
+  "worried": [
+   0.98,
+   0.1,
+   1,
+   0.35
+  ],
+  "sad": [
+   0.94,
+   -0.3,
+   0.96,
+   0.45
+  ],
+  "angry": [
+   1.02,
+   -0.3,
+   1.05,
+   0.35
+  ],
+  "sly": [
+   0.97,
+   -0.2,
+   1,
+   0.3
+  ],
+  "hush": [
+   0.95,
+   -0.3,
+   0.94,
+   0.4
+  ],
+  "panic": [
+   1.06,
+   0.4,
+   1.04,
+   0.28
+  ],
+  "story": [
+   0.97,
+   -0.1,
+   1,
+   0.45
+  ]
+ },
+ "pace": {
+  "scene_lead": 0.7,
+  "short_gap": 0.2,
+  "short_lead": 0.0,
+  "q_gap": 0.15,
+  "ell_gap": 0.2
+ },
+ "chain": "highpass=f=65,equalizer=f=150:t=q:w=1:g=4.5,equalizer=f=3000:t=q:w=1.2:g=0.4,equalizer=f=7500:t=q:w=1:g=-3.5,acompressor=threshold=-26dB:ratio=3.5:attack=10:release=350:makeup=6,aecho=0.9:0.5:34|80:0.09|0.05,alimiter=limit=0.95",
+ "month": "December 2026",
+ "badge": true,
+ "locations": {
+  "hook_door": "post_box_doorstep",
+  "trap1_rules": "lecture_hall",
+  "certificate_house": "kitchen",
+  "trap2_hivis": "high_street",
+  "real_officer": "council_office",
+  "sorry_myth": "park",
+  "trap3_knock": "post_box_doorstep",
+  "debt_sketch_1_3": "post_box_doorstep",
+  "debt_steps_4_6": "student_house",
+  "debt_steps_7_8": "bedroom_laptop",
+  "debt_court_visa": "post_box_doorstep",
+  "trap4_benefits": "bus_stop",
+  "kit_part1": "supermarket",
+  "kit_part2": "supermarket",
+  "recap": "campus_quad"
+ },
+ "checks": {},
+ "next": "Next: student work hours and finding a career job",
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Monday, 8 a.m. Sam opens the door. A council tax letter in one hand, a text in the other.",
+   "scene": "hook_door",
+   "say": "Monday, 8 a.m. Sam opens the door. A council tax letter in one hand, a text in the other."
+  },
+  {
+   "who": "X",
+   "emotion": "sly",
+   "text": "Pay me today. I will get you Universal Credit.",
+   "scene": "hook_door",
+   "say": "Pay me today. I will get you Universal Credit."
+  },
+  {
+   "who": "F",
+   "emotion": "angry",
+   "text": "You dropped a crisp packet. One hundred pounds. Cash. Now.",
+   "scene": "hook_door",
+   "say": "You dropped a crisp packet. One hundred pounds. Cash. Now."
+  },
+  {
+   "who": "D",
+   "emotion": "calm",
+   "text": "Good morning! Just a quick word about your account.",
+   "scene": "hook_door",
+   "say": "Good morning! Just a quick word about your account."
+  },
+  {
+   "who": "S",
+   "emotion": "panic",
+   "text": "It is eight in the morning!",
+   "scene": "hook_door",
+   "say": "It is eight in the morning!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Stop. Do not pay anyone yet. By the end you will know exactly what to do about each of these.",
+   "scene": "hook_door",
+   "say": "Stop. Do not pay anyone yet. By the end you will know exactly what to do about each of these."
+  },
+  {
+   "who": "N",
+   "emotion": "hush",
+   "text": "Trap one. The bill. Everything here is as of December 2026, and it is general information, not legal advice.",
+   "scene": "trap1_rules",
+   "say": "Trap one. The bill. Everything here is as of December 2026, and it is general information, not legal advice."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Households where everyone is a full-time student do not have to pay council tax.",
+   "scene": "trap1_rules",
+   "say": "Households where everyone is a full-time student do not have to pay council tax."
+  },
+  {
+   "who": "S",
+   "emotion": "surprised",
+   "text": "Everyone? Even me?",
+   "scene": "trap1_rules",
+   "say": "Everyone? Even me?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "If your course lasts a year or more and takes 21 hours of study a week, you usually count. The charity UKCISA adds a third test: at least 24 weeks a year.",
+   "scene": "trap1_rules",
+   "say": "If your course lasts a year or more and takes 21 hours of study a week, you usually count. The charity U K C I S A adds a third test: at least 24 weeks a year."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "A Student visa alone is not enough. And you must apply. It does not arrive by itself.",
+   "scene": "trap1_rules",
+   "say": "A Student visa alone is not enough. And you must apply. It does not arrive by itself."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "So if the council forgets me, I save money.",
+   "scene": "trap1_rules",
+   "say": "So if the council forgets me, I save money."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "If a discount arrives by mistake, tell the council. Otherwise you could get a fine and repay it.",
+   "scene": "trap1_rules",
+   "say": "If a discount arrives by mistake, tell the council. Otherwise you could get a fine and repay it."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The council never forgets. It just takes its time.",
+   "scene": "trap1_rules",
+   "say": "The council never forgets. It just takes its time."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "Where do I get proof?",
+   "scene": "certificate_house",
+   "say": "Where do I get proof?"
+  },
+  {
+   "who": "U",
+   "emotion": "cheer",
+   "text": "A council tax certificate. Free. Ask in good time, because we can refuse if it is more than a year after your course ends.",
+   "scene": "certificate_house",
+   "say": "A council tax certificate. Free. Ask in good time, because we can refuse if it is more than a year after your course ends."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "And my housemate Dan works. He is not a student.",
+   "scene": "certificate_house",
+   "say": "And my housemate Dan works. He is not a student."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Then the house gets a bill, but students are not counted as adults. Only the non-students are liable, even on a joint tenancy.",
+   "scene": "certificate_house",
+   "say": "Then the house gets a bill, but students are not counted as adults. Only the non-students are liable, even on a joint tenancy."
+  },
+  {
+   "who": "S",
+   "emotion": "panic",
+   "text": "A bill arrived anyway!",
+   "scene": "certificate_house",
+   "say": "A bill arrived anyway!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Ring the council straight away. Say you are not liable, the home should be exempt, or the amount is wrong. They have two months to decide. Then a tribunal. Never ignore it.",
+   "scene": "certificate_house",
+   "say": "Ring the council straight away. Say you are not liable, the home should be exempt, or the amount is wrong. They have two months to decide. Then a tribunal. Never ignore it."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Council tax. The only subscription that ends in a tribunal.",
+   "scene": "certificate_house",
+   "say": "Council tax. The only subscription that ends in a tribunal."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "YOUR MOVE. One. Get the free certificate from your university. Two. Send it to your council and apply, bill or no bill. Three. If a bill lands, ring the council that day.",
+   "scene": "certificate_house",
+   "say": "YOUR MOVE. One. Get the free certificate from your university. Two. Send it to your council and apply, bill or no bill. Three. If a bill lands, ring the council that day."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Trap two. The man in hi-vis.",
+   "scene": "trap2_hivis",
+   "say": "Trap two. The man in hi-vis."
+  },
+  {
+   "who": "F",
+   "emotion": "angry",
+   "text": "Littering! One hundred pounds! Cash or bank transfer, right now!",
+   "scene": "trap2_hivis",
+   "say": "Littering! One hundred pounds! Cash or bank transfer, right now!"
+  },
+  {
+   "who": "S",
+   "emotion": "panic",
+   "text": "It was one crisp! One!",
+   "scene": "trap2_hivis",
+   "say": "It was one crisp! One!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Stop. Ask for photo ID and the name of the council or company.",
+   "scene": "trap2_hivis",
+   "say": "Stop. Ask for photo ID and the name of the council or company."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "In England, litter fines come from officers authorised in writing by the council, or its contractor. Some police community support officers can too.",
+   "scene": "trap2_hivis",
+   "say": "In England, litter fines come from officers authorised in writing by the council, or its contractor. Some police community support officers can too."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "You get a written notice and at least 14 days to pay, through the council. Nobody needs your cash in the street.",
+   "scene": "trap2_hivis",
+   "say": "You get a written notice and at least 14 days to pay, through the council. Nobody needs your cash in the street."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "So my crisp is not a deposit on a house.",
+   "scene": "trap2_hivis",
+   "say": "So my crisp is not a deposit on a house."
+  },
+  {
+   "who": "O",
+   "emotion": "calm",
+   "text": "Here is my ID. Here is the written notice. Pay on the council website or phone line.",
+   "scene": "real_officer",
+   "say": "Here is my ID. Here is the written notice. Pay on the council website or phone line."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "In England the fixed penalty can be anything from £65 to £500, and each council sets its own figure. Check yours.",
+   "scene": "real_officer",
+   "say": "In England the fixed penalty can be anything from £65 to £500, and each council sets its own figure. Check yours."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "A real officer can ask your name and address. In England and Wales, refusing is an offence. Give it.",
+   "scene": "real_officer",
+   "say": "A real officer can ask your name and address. In England and Wales, refusing is an offence. Give it."
+  },
+  {
+   "who": "A",
+   "emotion": "worried",
+   "text": "Fakes are real. Councils in Brighton and Bridgend have warned about people taking cash.",
+   "scene": "real_officer",
+   "say": "Fakes are real. Councils in Brighton and Bridgend have warned about people taking cash."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Rushed and pressured is a red flag. Paying a real fixed penalty is not a criminal record, but ignoring it can end in court.",
+   "scene": "real_officer",
+   "say": "Rushed and pressured is a red flag. Paying a real fixed penalty is not a criminal record, but ignoring it can end in court."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "My mate says say sorry, pick it up, bin it, and you can never be fined.",
+   "scene": "sorry_myth",
+   "say": "My mate says say sorry, pick it up, bin it, and you can never be fined."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Many people say that. Officers do have discretion, and it may get you a warning. But it is not a legal guarantee. The offence is dropping it and leaving it.",
+   "scene": "sorry_myth",
+   "say": "Many people say that. Officers do have discretion, and it may get you a warning. But it is not a legal guarantee. The offence is dropping it and leaving it."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Best plan. Do not drop it at all.",
+   "scene": "sorry_myth",
+   "say": "Best plan. Do not drop it at all."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "The crisp packet is recycled. Sam's dignity is not.",
+   "scene": "sorry_myth",
+   "say": "The crisp packet is recycled. Sam's dignity is not."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "YOUR MOVE. One. Ask for photo ID and the council's name. Two. Take the written notice. Pay only through the council, never cash or a transfer in the street. Three. Ring 101 to check. If you paid, tell your bank, then Report Fraud, 0300 123 2040.",
+   "scene": "sorry_myth",
+   "say": "YOUR MOVE. One. Ask for photo ID and the council's name. Two. Take the written notice. Pay only through the council, never cash or a transfer in the street. Three. Ring one oh one to check. If you paid, tell your bank, then Report Fraud, 0300 123 2040."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Trap three. The knock.",
+   "scene": "trap3_knock",
+   "say": "Trap three. The knock."
+  },
+  {
+   "who": "D",
+   "emotion": "calm",
+   "text": "Only two minutes. Could I step inside?",
+   "scene": "trap3_knock",
+   "say": "Only two minutes. Could I step inside?"
+  },
+  {
+   "who": "S",
+   "emotion": "hush",
+   "text": "He is so polite. That is scarier.",
+   "scene": "trap3_knock",
+   "say": "He is so polite. That is scarier."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Polite is the job. A debt collector has no special legal powers. He can knock, even without notice. But he cannot take your things or force you to pay.",
+   "scene": "trap3_knock",
+   "say": "Polite is the job. A debt collector has no special legal powers. He can knock, even without notice. But he cannot take your things or force you to pay."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "A bailiff, or enforcement agent, is different. They normally come after a court order or a legal process. They can take control of goods and sell them.",
+   "scene": "trap3_knock",
+   "say": "A bailiff, or enforcement agent, is different. They normally come after a court order or a legal process. They can take control of goods and sell them."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "A credit card firm cannot send one straight away. It needs a court judgment first.",
+   "scene": "trap3_knock",
+   "say": "A credit card firm cannot send one straight away. It needs a court judgment first."
+  },
+  {
+   "who": "S",
+   "emotion": "panic",
+   "text": "So which one is at my door?",
+   "scene": "trap3_knock",
+   "say": "So which one is at my door?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "You ask. Eight steps. Shorter than your visa form.",
+   "scene": "trap3_knock",
+   "say": "You ask. Eight steps. Shorter than your visa form."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Take one. The wrong way.",
+   "scene": "debt_sketch_1_3",
+   "say": "Take one. The wrong way."
+  },
+  {
+   "who": "D",
+   "emotion": "calm",
+   "text": "Morning! Mind if I pop in? Cash today would be lovely.",
+   "scene": "debt_sketch_1_3",
+   "say": "Morning! Mind if I pop in? Cash today would be lovely."
+  },
+  {
+   "who": "S",
+   "emotion": "cheer",
+   "text": "Come in! Tea? Where do I sign?",
+   "scene": "debt_sketch_1_3",
+   "say": "Come in! Tea? Where do I sign?"
+  },
+  {
+   "who": "A",
+   "emotion": "worried",
+   "text": "Cut. Everything Sam just did is wrong.",
+   "scene": "debt_sketch_1_3",
+   "say": "Cut. Everything Sam just did is wrong."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Take two.",
+   "scene": "debt_sketch_1_3",
+   "say": "Take two."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step one. You do not have to let them in. Talk through the door, or do not answer.",
+   "scene": "debt_sketch_1_3",
+   "say": "Step one. You do not have to let them in. Talk through the door, or do not answer."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "For credit-card, council tax or county court debts, nobody can force their way into your home. Bailiffs may only try between 6am and 9pm. Forced entry is only for unpaid magistrates' court fines and tax debts.",
+   "scene": "debt_sketch_1_3",
+   "say": "For credit-card, council tax or county court debts, nobody can force their way into your home. Bailiffs may only try between six a m and nine p m. Forced entry is only for unpaid magistrates' court fines and tax debts."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step two. Ask for their name, company and ID. A real bailiff must show a badge or certificate and give a head-office number. Not a bailiff? Tell a collector to leave. They have to go.",
+   "scene": "debt_sketch_1_3",
+   "say": "Step two. Ask for their name, company and ID. A real bailiff must show a badge or certificate and give a head-office number. Not a bailiff? Tell a collector to leave. They have to go."
+  },
+  {
+   "who": "S",
+   "emotion": "hush",
+   "text": "Hello. Who are you, and which company?",
+   "scene": "debt_sketch_1_3",
+   "say": "Hello. Who are you, and which company?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step three. Ask who the creditor is, how much, and for proof in writing. Fake debt demands exist, so check it is really yours.",
+   "scene": "debt_sketch_1_3",
+   "say": "Step three. Ask who the creditor is, how much, and for proof in writing. Fake debt demands exist, so check it is really yours."
+  },
+  {
+   "who": "D",
+   "emotion": "sly",
+   "text": "Pay me now. Cash, vouchers, transfer, anything. Sign here, too.",
+   "scene": "debt_steps_4_6",
+   "say": "Pay me now. Cash, vouchers, transfer, anything. Sign here, too."
+  },
+  {
+   "who": "S",
+   "emotion": "panic",
+   "text": "What do I do?",
+   "scene": "debt_steps_4_6",
+   "say": "What do I do?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step four. Do not agree, sign or pay at the door. Pay the creditor directly, never a collector on the doorstep, and keep a receipt.",
+   "scene": "debt_steps_4_6",
+   "say": "Step four. Do not agree, sign or pay at the door. Pay the creditor directly, never a collector on the doorstep, and keep a receipt."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Cash, vouchers or a transfer to a stranger is a scam signal. Odd payment methods and pressure are classic warning signs.",
+   "scene": "debt_steps_4_6",
+   "say": "Cash, vouchers or a transfer to a stranger is a scam signal. Odd payment methods and pressure are classic warning signs."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step five. Say it: please contact me in writing or by email only, and say which hours suit you. FCA rules cover reasonable requests about how and when you are contacted.",
+   "scene": "debt_steps_4_6",
+   "say": "Step five. Say it: please contact me in writing or by email only, and say which hours suit you. F C A rules cover reasonable requests about how and when you are contacted."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step six. Keep a log. Date, time, name, company, what they said. A practical tip, not a rule, but it helps if you ever complain.",
+   "scene": "debt_steps_4_6",
+   "say": "Step six. Keep a log. Date, time, name, company, what they said. A practical tip, not a rule, but it helps if you ever complain."
+  },
+  {
+   "who": "S",
+   "emotion": "cheer",
+   "text": "My notes app finally has a job.",
+   "scene": "debt_steps_4_6",
+   "say": "My notes app finally has a job."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "What if he keeps coming back and gets nasty?",
+   "scene": "debt_steps_7_8",
+   "say": "What if he keeps coming back and gets nasty?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step seven. Know your limits. No threats, no scenes, no visits to your workplace, no telling your housemates. Pretending to be a bailiff is a crime.",
+   "scene": "debt_steps_7_8",
+   "say": "Step seven. Know your limits. No threats, no scenes, no visits to your workplace, no telling your housemates. Pretending to be a bailiff is a crime."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "FCA rules for lenders and collectors also say no harassment, no pressure, no lies about their powers. The Protection from Harassment Act 1997 covers repeated conduct that alarms or distresses you. Firm chasing alone usually is not harassment. Threats can be.",
+   "scene": "debt_steps_7_8",
+   "say": "F C A rules for lenders and collectors also say no harassment, no pressure, no lies about their powers. The Protection from Harassment Act 1997 covers repeated conduct that alarms or distresses you. Firm chasing alone usually is not harassment. Threats can be."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Complain to the firm first, then the Financial Ombudsman Service. Physically threatened? Call 999.",
+   "scene": "debt_steps_7_8",
+   "say": "Complain to the firm first, then the Financial Ombudsman Service. Physically threatened? Call nine nine nine."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "And step eight is not moving to Mars?",
+   "scene": "debt_steps_7_8",
+   "say": "And step eight is not moving to Mars?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Step eight. Offer a small payment you can afford, from a real budget. Ask for time. Do not be pushed into more.",
+   "scene": "debt_steps_7_8",
+   "say": "Step eight. Offer a small payment you can afford, from a real budget. Ask for time. Do not be pushed into more."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Get free advice first. StepChange, Citizens Advice, MoneyHelper, National Debtline. Never pay a company for it. For an old debt, ask an adviser before you pay or admit anything.",
+   "scene": "debt_steps_7_8",
+   "say": "Get free advice first. Step Change, Citizens Advice, Money Helper, National Debtline. Never pay a company for it. For an old debt, ask an adviser before you pay or admit anything."
+  },
+  {
+   "who": "A",
+   "emotion": "worried",
+   "text": "Two warnings. Never ignore a court letter. If it is a claim form, reply by the deadline and get advice at once. Ignoring it can lead to a court judgment, a CCJ.",
+   "scene": "debt_court_visa",
+   "say": "Two warnings. Never ignore a court letter. If it is a claim form, reply by the deadline and get advice at once. Ignoring it can lead to a court judgment, a C C J."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "And Breathing Space. If you live in England or Wales, it can give up to 60 days with no enforcement action and no contact about the debts it covers. You apply through a debt adviser. Ask an adviser if it applies to you.",
+   "scene": "debt_court_visa",
+   "say": "And Breathing Space. If you live in England or Wales, it can give up to 60 days with no enforcement action and no contact about the debts it covers. You apply through a debt adviser. Ask an adviser if it applies to you."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "Will debt wreck my visa?",
+   "scene": "debt_court_visa",
+   "say": "Will debt wreck my visa?"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Unpaid NHS charges can. An NHS bill unpaid after two months may be added to your immigration record. For any other debt, ask a regulated immigration adviser or your university advice team.",
+   "scene": "debt_court_visa",
+   "say": "Unpaid N H S charges can. An N H S bill unpaid after two months may be added to your immigration record. For any other debt, ask a regulated immigration adviser or your university advice team."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "And leaving the UK does not cancel a debt.",
+   "scene": "debt_court_visa",
+   "say": "And leaving the U K does not cancel a debt."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Ghosting works on people. Not on debt.",
+   "scene": "debt_court_visa",
+   "say": "Ghosting works on people. Not on debt."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "YOUR MOVE. One. Door shut, nothing signed, nothing paid. Two. Writing only, ask for proof, keep your log. Three. Free advice today, and answer every court letter.",
+   "scene": "debt_court_visa",
+   "say": "YOUR MOVE. One. Door shut, nothing signed, nothing paid. Two. Writing only, ask for proof, keep your log. Three. Free advice today, and answer every court letter."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Trap four, short. Sid is back.",
+   "scene": "trap4_benefits",
+   "say": "Trap four, short. Sid is back."
+  },
+  {
+   "who": "X",
+   "emotion": "sly",
+   "text": "Fee first. Bank login second. Universal Credit tomorrow.",
+   "scene": "trap4_benefits",
+   "say": "Fee first. Bank login second. Universal Credit tomorrow."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "A Student visa carries a ban on claiming public funds. Universal Credit is on that list. And UC rules say full-time students usually cannot claim anyway.",
+   "scene": "trap4_benefits",
+   "say": "A Student visa carries a ban on claiming public funds. Universal Credit is on that list. And UC rules say full-time students usually cannot claim anyway."
+  },
+  {
+   "who": "A",
+   "emotion": "angry",
+   "text": "So an agent selling you a benefit is selling you air.",
+   "scene": "trap4_benefits",
+   "say": "So an agent selling you a benefit is selling you air."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "YOUR MOVE. One. No fee, no bank login, no share code to a stranger. Two. Forward scam texts to 7726 and emails to report@phishing.gov.uk. Three. Before any benefit, ask your university international advice team.",
+   "scene": "trap4_benefits",
+   "say": "YOUR MOVE. One. No fee, no bank login, no share code to a stranger. Two. Forward scam texts to 7726 and emails to report@phishing.gov.uk. Three. Before any benefit, ask your university international advice team."
+  },
+  {
+   "who": "S",
+   "emotion": "cheer",
+   "text": "Sid has left the chat.",
+   "scene": "trap4_benefits",
+   "say": "Sid has left the chat."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Broke-student survival kit. Seven tips, no tears. Mostly.",
+   "scene": "kit_part1",
+   "say": "Broke-student survival kit. Seven tips, no tears. Mostly."
+  },
+  {
+   "who": "A",
+   "emotion": "cheer",
+   "text": "One. The 16-25 Railcard. £35 a year, a third off most fares. The catch is a £12 minimum fare on weekday mornings before ten.",
+   "scene": "kit_part1",
+   "say": "One. The 16-25 Rail card. £35 a year, a third off most fares. The catch is a £12 minimum fare on weekday mornings before ten."
+  },
+  {
+   "who": "S",
+   "emotion": "sly",
+   "text": "A third off. My overdraft says thank you.",
+   "scene": "kit_part1",
+   "say": "A third off. My overdraft says thank you."
+  },
+  {
+   "who": "A",
+   "emotion": "cheer",
+   "text": "Two. UNiDAYS. Free, with over 800 brands. Sign up before you buy anything.",
+   "scene": "kit_part1",
+   "say": "Two. Uni Days. Free, with over 800 brands. Sign up before you buy anything."
+  },
+  {
+   "who": "S",
+   "emotion": "cheer",
+   "text": "Free is the only romance I can afford.",
+   "scene": "kit_part1",
+   "say": "Free is the only romance I can afford."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Three. A student bank account. Pick the biggest 0% overdraft, not the free toaster. Normal overdrafts run around 40 percent.",
+   "scene": "kit_part1",
+   "say": "Three. A student bank account. Pick the biggest 0% overdraft, not the free toaster. Normal overdrafts run around 40 percent."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Four. The NHS Low Income Scheme. Full-time students aged 19 and over can apply, with savings of £16,000 or less. It can help with prescriptions, dental and glasses.",
+   "scene": "kit_part1",
+   "say": "Four. The N H S Low Income Scheme. Full-time students aged 19 and over can apply, with savings of £16,000 or less. It can help with prescriptions, dental and glasses."
+  },
+  {
+   "who": "S",
+   "emotion": "worried",
+   "text": "My teeth have no overdraft.",
+   "scene": "kit_part1",
+   "say": "My teeth have no overdraft."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Five. The TV licence. £180 a year from April 2026. You need one for live TV or BBC iPlayer. The fine can be up to £1,000.",
+   "scene": "kit_part2",
+   "say": "Five. The TV licence. £180 a year from April 2026. You need one for live TV or BBC iPlayer. The fine can be up to £1,000."
+  },
+  {
+   "who": "S",
+   "emotion": "panic",
+   "text": "I only watch YouTube!",
+   "scene": "kit_part2",
+   "say": "I only watch YouTube!"
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "On-demand only is outside the rule, as I read it. Check the official page.",
+   "scene": "kit_part2",
+   "say": "On-demand only is outside the rule, as I read it. Check the official page."
+  },
+  {
+   "who": "A",
+   "emotion": "cheer",
+   "text": "Six. Hardship funds. Kent's international fund pays up to £1,000 a year. Every university differs, so ask student advice before you sell your textbooks and your dignity.",
+   "scene": "kit_part2",
+   "say": "Six. Hardship funds. Kent's international fund pays up to £1,000 a year. Every university differs, so ask student advice before you sell your textbooks and your dignity."
+  },
+  {
+   "who": "A",
+   "emotion": "cheer",
+   "text": "Seven. Aldi or Lidl. In Which?'s October basket, Aldi was £154.34 and Tesco with Clubcard £181.77. About £27 cheaper.",
+   "scene": "kit_part2",
+   "say": "Seven. Aldi or Lidl. In Which?'s October basket, Aldi was £154.34 and Tesco with Clubcard £181.77. About £27 cheaper."
+  },
+  {
+   "who": "S",
+   "emotion": "excited",
+   "text": "Same rice, fewer tears.",
+   "scene": "kit_part2",
+   "say": "Same rice, fewer tears."
+  },
+  {
+   "who": "N",
+   "emotion": "story",
+   "text": "Sam sits down. The certificate is in his hand. Sid is blocked. The door stays shut.",
+   "scene": "recap",
+   "say": "Sam sits down. The certificate is in his hand. Sid is blocked. The door stays shut."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Four moves. One. Council tax: get the certificate and apply.",
+   "scene": "recap",
+   "say": "Four moves. One. Council tax: get the certificate and apply."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Two. Hi-vis: ask for ID, take the written notice, no cash in the street.",
+   "scene": "recap",
+   "say": "Two. Hi-vis: ask for ID, take the written notice, no cash in the street."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Three. Debt collector: door shut, nothing signed, writing only, proof, free advice.",
+   "scene": "recap",
+   "say": "Three. Debt collector: door shut, nothing signed, writing only, proof, free advice."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Four. Benefit agent: no fee, no bank login, report it.",
+   "scene": "recap",
+   "say": "Four. Benefit agent: no fee, no bank login, report it."
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Rules change. Check GOV.UK, your council and your university. This is general information, not legal advice.",
+   "scene": "recap",
+   "say": "Rules change. Check gov dot U K, your council and your university. This is general information, not legal advice."
+  },
+  {
+   "who": "S",
+   "emotion": "cheer",
+   "text": "Today I only fear the electricity meter.",
+   "scene": "recap",
+   "say": "Today I only fear the electricity meter."
+  },
+  {
+   "who": "N",
+   "emotion": "cheer",
+   "text": "Next time. How many hours you can work on a Student visa, and how to find a career job.",
+   "scene": "recap",
+   "say": "Next time. How many hours you can work on a Student visa, and how to find a career job."
+  }
+ ]
+}

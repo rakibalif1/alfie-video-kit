@@ -1,0 +1,330 @@
+1
+00:00:00,250 --> 00:00:03,885
+Your plastic visa card has expired.
+Your visa has not.
+
+2
+00:00:04,135 --> 00:00:08,278
+Your proof of status is online now,
+and it takes about ten minutes to
+
+3
+00:00:08,278 --> 00:00:12,301
+set up. Here are the five steps, then
+the three mistakes that break
+
+4
+00:00:12,301 --> 00:00:12,481
+it.
+
+5
+00:00:12,731 --> 00:00:17,258
+First, what is an eVisa? It is a
+digital record of who you are, your
+
+6
+00:00:17,258 --> 00:00:21,519
+immigration status, and what you are
+allowed to do, like work or
+
+7
+00:00:21,519 --> 00:00:21,918
+study.
+
+8
+00:00:22,168 --> 00:00:26,844
+It replaced the plastic BRP card. All
+BRPs have now expired.
+
+9
+00:00:27,094 --> 00:00:31,540
+If your visa has a sticker in your
+passport, that stays valid until it
+
+10
+00:00:31,540 --> 00:00:34,335
+runs out. And setting up your eVisa is
+free.
+
+11
+00:00:34,585 --> 00:00:37,672
+Always start from gov.uk/evisa.
+
+12
+00:00:37,922 --> 00:00:41,189
+Step one. Check you do not already
+have an account.
+
+13
+00:00:41,439 --> 00:00:45,588
+You may have one if you used the UK
+Immigration ID Check app, made an
+
+14
+00:00:45,588 --> 00:00:49,556
+account in your visa application, or
+applied for the EU Settlement
+
+15
+00:00:49,556 --> 00:00:53,404
+Scheme. Try signing in at the view
+your immigration status page.
+
+16
+00:00:53,654 --> 00:00:57,061
+If you get in, stop. Do not make a
+second account.
+
+17
+00:00:57,311 --> 00:01:00,931
+Each person needs their own, including
+your partner and your children.
+
+18
+00:01:01,181 --> 00:01:03,661
+Step two. Get three things ready.
+
+19
+00:01:03,911 --> 00:01:07,597
+A phone number and an email address
+that you can use every time you
+
+20
+00:01:07,597 --> 00:01:09,192
+sign in. Your valid passport.
+
+21
+00:01:09,442 --> 00:01:14,993
+And one of these: the GWF number or
+UAN from your visa application. If
+
+22
+00:01:14,993 --> 00:01:20,227
+you have neither, use your expired BRP
+number, with your passport.
+
+23
+00:01:20,727 --> 00:01:25,626
+Step three. Create your UKVI account
+from the link on gov.uk.
+
+24
+00:01:25,876 --> 00:01:30,014
+Then confirm who you are. This usually
+takes a smartphone app that
+
+25
+00:01:30,014 --> 00:01:32,145
+scans your passport and your face.
+
+26
+00:01:32,395 --> 00:01:36,496
+If you cannot use a smartphone, or
+have no valid passport, there are
+
+27
+00:01:36,496 --> 00:01:40,115
+other ways. When it is done, link the
+account to your eVisa.
+
+28
+00:01:40,365 --> 00:01:44,158
+You cannot see your eVisa until you
+link it. Access is usually
+
+29
+00:01:44,158 --> 00:01:47,155
+instant, but it can take up to twenty-
+four hours.
+
+30
+00:01:47,405 --> 00:01:49,578
+Step four. Check your details.
+
+31
+00:01:49,828 --> 00:01:51,477
+Name. Date of birth.
+
+32
+00:01:51,727 --> 00:01:53,387
+Nationality. Your photo.
+
+33
+00:01:53,637 --> 00:01:57,830
+And that your status and conditions
+are right. If something changes,
+
+34
+00:01:57,830 --> 00:02:01,777
+like a new passport, a new phone or an
+address, update it on the
+
+35
+00:02:01,777 --> 00:02:03,504
+update your details service.
+
+36
+00:02:03,754 --> 00:02:08,035
+If something is wrong, report it on
+the report an error page. The Home
+
+37
+00:02:08,035 --> 00:02:11,215
+Office aims to fix most errors in five
+working days.
+
+38
+00:02:11,715 --> 00:02:13,690
+Step five. Get a share code.
+
+39
+00:02:13,940 --> 00:02:17,833
+This is how you prove your status to
+an employer, a landlord, or at
+
+40
+00:02:17,833 --> 00:02:21,377
+the airport if you are asked. A share
+code lasts ninety days.
+
+41
+00:02:21,627 --> 00:02:25,893
+You can use it again and again until
+it runs out, and you can make a
+
+42
+00:02:25,893 --> 00:02:30,285
+new one any time. You give the person
+the code and your date of birth.
+
+43
+00:02:30,535 --> 00:02:34,337
+They do not see your whole eVisa. You
+choose how to prove it, so an
+
+44
+00:02:34,337 --> 00:02:37,629
+employer cannot refuse you for
+choosing documents instead.
+
+45
+00:02:37,879 --> 00:02:41,140
+Travelling. Add your current passport
+to your account first.
+
+46
+00:02:41,390 --> 00:02:45,286
+Your details must match the
+information the airline sends. If they
+do
+
+47
+00:02:45,286 --> 00:02:47,601
+not, the airline can refuse to board
+you.
+
+48
+00:02:47,851 --> 00:02:52,255
+Carry your passport. If you are asked
+for more proof, show your share
+
+49
+00:02:52,255 --> 00:02:52,574
+code.
+
+50
+00:02:52,824 --> 00:02:57,249
+If the airline cannot check, ask them
+to contact the Border Force
+
+51
+00:02:57,249 --> 00:03:00,517
+carrier support hub. And an ETA is not
+an eVisa.
+
+52
+00:03:00,767 --> 00:03:03,092
+An ETA is for visitors.
+
+53
+00:03:03,592 --> 00:03:05,145
+Three mistakes. One.
+
+54
+00:03:05,395 --> 00:03:08,702
+Making a second account. Sign in
+first, always.
+
+55
+00:03:08,952 --> 00:03:12,990
+Two. A passport that is out of date,
+or details that do not match your
+
+56
+00:03:12,990 --> 00:03:13,451
+account.
+
+57
+00:03:13,701 --> 00:03:16,115
+Update them before you fly. Three.
+
+58
+00:03:16,365 --> 00:03:20,228
+Forgetting your family. A partner and
+each child need an account.
+
+59
+00:03:20,478 --> 00:03:24,577
+You can set up an account for a child,
+or for someone you have power
+
+60
+00:03:24,577 --> 00:03:28,494
+of attorney for. If your eVisa is
+missing, wait up to twenty-four
+
+61
+00:03:28,494 --> 00:03:31,086
+hours after linking, then report the
+error.
+
+62
+00:03:31,336 --> 00:03:33,947
+Lost your phone? Use the account
+recovery page.
+
+63
+00:03:34,197 --> 00:03:36,193
+So, five steps. Check.
+
+64
+00:03:36,443 --> 00:03:37,810
+Gather. Create.
+
+65
+00:03:38,060 --> 00:03:40,233
+Check your details. Get a share code.
+
+66
+00:03:40,483 --> 00:03:45,696
+Only use links from gov.uk/evisa.
+Setting up is free.
+
+67
+00:03:45,946 --> 00:03:50,415
+This is general information as of
+December twenty twenty-six, not
+
+68
+00:03:50,415 --> 00:03:52,271
+legal advice. Rules change.
+
+69
+00:03:52,521 --> 00:03:58,019
+Check gov.uk, or a regulated adviser,
+for your own case. Subscribe for
+
+70
+00:03:58,019 --> 00:04:01,161
+more UK guides for students and
+workers.

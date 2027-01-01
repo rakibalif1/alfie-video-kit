@@ -1,0 +1,21 @@
+club,value,source1,source2,note
+Arsenal,31,https://en.wikipedia.org/wiki/List_of_football_clubs_in_England_by_competitive_honours_won,,14 league 14 FA 2 LC 1 CWC
+Aston Villa,20,same,,7 7 5 1 EC (Europa League 2026 = +1 counted: see rank.py)
+Bournemouth,0,same,,
+Brentford,0,same,,
+Brighton,0,same,,
+Chelsea,26,same,,6 8 5 / 2 CL 2 EL 1 CONF 2 CWC
+Coventry City,1,same,,FA Cup 1987
+Crystal Palace,2,same,,FA Cup 2025 + Conference League 2026
+Everton,15,same,,9 5 0 1 CWC
+Fulham,0,same,,
+Hull City,0,same,,
+Ipswich Town,3,same,,1 1 0 1 UEFA
+Leeds United,5,same,,3 1 1 (2 Fairs Cups not counted)
+Liverpool,47,same,,20 8 10 6 3
+Manchester City,29,same,,10 8 9 1 1
+Manchester United,44,same,,20 13 6 3 1 1
+Newcastle United,11,same,,4 6 1 (Fairs Cup not counted)
+Nottingham Forest,9,same,,1 2 4 2
+Sunderland,8,same,,6 2
+Tottenham Hotspur,18,same,,2 8 4 3 1 (Fairs not)

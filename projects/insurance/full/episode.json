@@ -1,0 +1,407 @@
+{
+ "narrator": "N",
+ "voices": {
+  "N": [
+   "bf_isabella",
+   1.0,
+   "en-gb"
+  ],
+  "A": [
+   "bf_isabella",
+   1.0,
+   "en-gb"
+  ],
+  "S": [
+   "am_adam",
+   1.0,
+   "en-us"
+  ]
+ },
+ "lines": [
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Three hundred pounds and six points.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "That's the penalty for driving with no insurance.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "But you can pay for insurance... and still get nothing back.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "In this video, five legal ways to lower your quote. And three tricks that can void your cover.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One of them is probably in your feed right now.",
+   "scene": 1
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Meet Aisha. She moved from Karachi to the you-kay for her masters.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "She has a clean licence and five years of careful driving.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "She gets her first you-kay quote. And stares.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Her classmate, same age, same car, sees a much lower number.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Aisha thinks: it must be a mistake.",
+   "scene": 2
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "Sam, is the quote wrong? Why is it so high?",
+   "scene": 2
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Good question, Alfie. It's not wrong. It's how insurers think.",
+   "scene": 2
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Here's the simple reason.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Insurers price risk. And they measure risk with history.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "In the you-kay, that means you-kay driving history and a you-kay no-claims record.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Newcomers often have neither. Insurers say that makes you harder to price, so the quote goes up.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Not because you're a bad driver. Because you're an unknown.",
+   "scene": 3
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "So Sam, my cousin says just give a cheaper address. Problem solved?",
+   "scene": 3
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "We'll get to that. First, the legal fixes.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Remember one rule. A cheap quote only helps if it pays out.",
+   "scene": 3
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Five legal fixes. Each one gets a tick.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One. Compare, widely. Use comparison sites, and also check insurers and brokers that don't appear on them. Some sell only direct. Compare the cover, not just the price.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Once you buy, there's usually a short cooling-off period. Check yours.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Two. Never auto-renew without checking. Comparison data suggests the cheapest window is a few weeks before renewal, not the last day. There's no guarantee. But set a phone reminder a few weeks ahead.",
+   "scene": 4
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "Sam, what if I just let it renew? It's easier.",
+   "scene": 4
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Easier, Alfie, but your price may not be the best one. Check first.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Three. Pay annually if you can. Monthly is usually dearer. Check the A P R in your quote.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If you can't, that's fine. Just know the cost.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Four. Tell the truth, precisely. Real mileage. Where the car sleeps at night. Your excess.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "And check the car's insurance group before you buy the car. Insurers say it affects your price.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Honest details also protect you at claim time.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Five. Ask two questions. First: do you accept my overseas no-claims record? Some insurers do, some don't, and you may need a letter.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Second: would a black box policy suit me? Telematics can help some drivers and not others. Ask about the rules before you sign.",
+   "scene": 4
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "Sam, my cousin says overseas no-claims never counts.",
+   "scene": 4
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Not never, Alfie. It's up to each insurer. So ask, and get it in writing.",
+   "scene": 4
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Now the three that void your cover. Each one gets a cross.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One. Fronting. A parent is named as the main driver. But you do the driving. On paper, cheaper. In law, that's a false statement to the insurer. Insurers and police warn it can be fraud.",
+   "scene": 5,
+   "joke": true
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "If the cover is void, you may be driving uninsured. That may mean three hundred pounds and six points, or a court, an unlimited fine, and even a ban.",
+   "scene": 5
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "But Sam, my uncle is a named driver on my car. Is that fronting?",
+   "scene": 5
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "No, Alfie. A named driver is fine if they really aren't the main driver. Be honest about who drives most.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Two. The cheaper job title or postcode. Say you're a student when you're a delivery driver. Or use a friend's address because it's cheaper. Insurers call that misrepresentation.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The law says you must take reasonable care to answer truthfully. If it's deliberate or reckless, the insurer can refuse all claims, and keep your premium.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "You paid, and you get nothing back.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Even careless mistakes can cut your payout.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Three. Ghost brokers. A stranger on social media offers cover at a price that seems too good.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The F C A has warned young drivers about fake insurance sold on social media.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The policy may not exist.",
+   "scene": 5
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "Sam, what if the price is way lower than everyone else's?",
+   "scene": 5
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "Then ask why, Alfie. Real cover has real costs.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "So buy from a firm you can find on the F C A register, and never pay a stranger by private bank transfer.",
+   "scene": 5
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Back to Aisha. She compares widely, tells the truth, and buys from a regulated firm. Her quote is still not tiny. But it's real, and it pays out.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One more link. In the last video, we talked about the twelve-month clock on a foreign licence.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Tell your insurer which licence you hold, and the date you became resident. Insurers decide what licences they accept, so ask them in writing.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Then tell them again when you swap or pass a you-kay test.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "And remember: pass a you-kay test, and the new driver rule starts. Six points in two years, and your licence is cancelled.",
+   "scene": 6
+  },
+  {
+   "who": "S",
+   "emotion": "story",
+   "text": "So Sam, does my cover just stop at twelve months?",
+   "scene": 6
+  },
+  {
+   "who": "A",
+   "emotion": "calm",
+   "text": "I can't promise that, Alfie. No official source says so. Ask your insurer, and keep the reply.",
+   "scene": 6
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Quick recap. Five legal fixes.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "One, compare widely. Two, don't auto-renew blindly. Three, pay annually if you can. Four, give true details. Five, ask about overseas no-claims and black boxes.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Three crosses. Fronting. Wrong job or postcode. Ghost brokers.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "The cheapest quote is only cheap if it pays out.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Today, do three things. Get quotes from at least three places. Write your true details on one page. And set a reminder before your renewal.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Always check gov dot you-kay and the F C A for your own case. This is general information, not financial or legal advice.",
+   "scene": 7
+  },
+  {
+   "who": "N",
+   "emotion": "calm",
+   "text": "Subscribe to Desi Thinkers you-kay for more guides like this.",
+   "scene": 7
+  }
+ ]
+}

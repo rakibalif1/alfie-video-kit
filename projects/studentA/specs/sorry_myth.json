@@ -1,0 +1,280 @@
+{
+ "location": "park",
+ "tod": "day",
+ "crowd": "light",
+ "gags": [
+  "squirrel",
+  "crisp_packet",
+  "duck"
+ ],
+ "cast": [
+  {
+   "key": "sam",
+   "x": 330
+  },
+  {
+   "key": "alif",
+   "x": 640,
+   "rest": "crossed"
+  }
+ ],
+ "camera": [
+  {
+   "at": {
+    "line": 34
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pull"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "say sorry"
+   },
+   "shot": "close",
+   "on": "sam",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "never be fined"
+   },
+   "shot": "medium",
+   "on": "sam",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "shot": "single",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "discretion"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "not a legal guarantee"
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "push"
+  },
+  {
+   "at": {
+    "line": 36
+   },
+   "shot": "close",
+   "on": "alif",
+   "move": "cut"
+  },
+  {
+   "at": {
+    "line": 37
+   },
+   "shot": "wide",
+   "on": "sam",
+   "move": "pan"
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "YOUR MOVE"
+   },
+   "shot": "medium",
+   "on": "alif",
+   "move": "cut"
+  }
+ ],
+ "acts": [
+  {
+   "at": {
+    "line": 34,
+    "text": "say sorry"
+   },
+   "who": "sam",
+   "gesture": "big"
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "pick it up"
+   },
+   "who": "sam",
+   "gesture": "present"
+  },
+  {
+   "at": {
+    "line": 35
+   },
+   "who": "alif",
+   "expr": "neutral",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 36,
+    "text": "Best plan"
+   },
+   "who": "alif",
+   "gesture": "point"
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "dignity"
+   },
+   "who": "sam",
+   "expr": "sad",
+   "dur": 2.0
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "YOUR MOVE"
+   },
+   "who": "alif",
+   "gesture": "present"
+  }
+ ],
+ "beats": [
+  {
+   "at": {
+    "line": 34,
+    "text": "say sorry"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 90,
+   "w": 360,
+   "size": 20,
+   "text": "SAY SORRY, PICK IT UP = NEVER FINED?",
+   "shake": true,
+   "until": {
+    "line": 35,
+    "text": "Many people"
+   }
+  },
+  {
+   "at": {
+    "line": 34,
+    "text": "never be fined"
+   },
+   "type": "stamp",
+   "x": 780,
+   "y": 175,
+   "text": "MYTH?",
+   "color": "#c4574f",
+   "rot": -12,
+   "until": {
+    "line": 35,
+    "text": "Many people"
+   }
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "warning"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 90,
+   "w": 360,
+   "size": 22,
+   "text": "MAYBE A WARNING. NOT A GUARANTEE.",
+   "until": {
+    "line": 36
+   }
+  },
+  {
+   "at": {
+    "line": 35,
+    "text": "dropping it"
+   },
+   "type": "tag",
+   "x": 160,
+   "y": 110,
+   "text": "The offence: dropping it + leaving it",
+   "until": {
+    "line": 36
+   }
+  },
+  {
+   "at": {
+    "line": 36,
+    "text": "Do not drop it"
+   },
+   "type": "card",
+   "x": 770,
+   "y": 90,
+   "w": 260,
+   "text": "Bins are free.",
+   "until": {
+    "line": 37
+   }
+  },
+  {
+   "at": {
+    "line": 37,
+    "text": "crisp packet"
+   },
+   "type": "tag",
+   "x": 480,
+   "y": 70,
+   "text": "RIP crisp packet. Recycled.",
+   "until": {
+    "line": 38
+   }
+  },
+  {
+   "at": {
+    "line": 38,
+    "text": "YOUR MOVE"
+   },
+   "type": "list",
+   "x": 770,
+   "y": 130,
+   "size": 16,
+   "w": 400,
+   "title": "YOUR MOVE",
+   "items": [
+    {
+     "text": "1. Ask for photo ID + council name.",
+     "mark": "tick",
+     "at": {
+      "line": 38,
+      "text": "One"
+     }
+    },
+    {
+     "text": "2. Written notice only. No cash.",
+     "mark": "tick",
+     "at": {
+      "line": 38,
+      "text": "Two"
+     }
+    },
+    {
+     "text": "3. Ring 101. Paid? Bank, then Report Fraud.",
+     "mark": "tick",
+     "at": {
+      "line": 38,
+      "text": "Three"
+     }
+    }
+   ],
+   "until": "end"
+  }
+ ]
+}

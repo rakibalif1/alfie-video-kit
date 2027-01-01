@@ -1,0 +1,78 @@
+{
+ "dir": "/home/user/mistakes",
+ "title": "Every Premier League Club's Most Expensive Mistake, Ranked (2026/27)",
+ "order": [
+  [
+   0,
+   2
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   9,
+   38
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   39,
+   71
+  ]
+ ],
+ "end": 72,
+ "ptr": "/home/user/ptr/mistakes/take1.wav",
+ "ptr_text": "And which club is closest to going broke? You can watch that film now. It is right here, on your screen.",
+ "next": "/home/user/upload_two/MONEY_3_THUMBNAIL.jpg",
+ "signs": [
+  [
+   "-",
+   "WHICH ONE WAS THE WORST?"
+  ],
+  [
+   "write",
+   "TELL ME IN THE COMMENTS"
+  ],
+  [
+   "send",
+   "SEND IT TO A FRIEND"
+  ],
+  [
+   "subscribe",
+   "SUBSCRIBE: CLUBOPEDIA"
+  ]
+ ],
+ "colour": "225,0,27",
+ "chapters": {
+  "0": "The returns desk",
+  "6": "20: Brentford",
+  "10": "19: Ipswich Town",
+  "13": "18: Newcastle United",
+  "16": "17: Hull City",
+  "19": "16: Sunderland",
+  "22": "15: Brighton",
+  "25": "14: Bournemouth",
+  "28": "13: Leeds United",
+  "31": "12: Aston Villa",
+  "34": "11: Nottingham Forest",
+  "37": "The oldest complaint in the world",
+  "40": "10: Liverpool",
+  "43": "9: Crystal Palace",
+  "46": "8: Fulham",
+  "49": "7: Everton",
+  "52": "6: Manchester City",
+  "55": "5: Coventry City",
+  "58": "4: Tottenham Hotspur",
+  "61": "3: Arsenal",
+  "64": "2: Chelsea",
+  "67": "1: Manchester United",
+  "71": "All 20 receipts"
+ }
+}

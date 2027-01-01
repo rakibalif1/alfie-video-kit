@@ -1,0 +1,70 @@
+0	hook	N	story	Thirty-five hours a week. That is what the warehouse just offered Sam.
+1	hook	S	excited	Thirty-five! That is real money! I am saying yes right now.
+2	hook	N	hush	But Sam's visa has a limit. And Sam does not know it.
+3	hook	A	calm	Sam. Wait. Do not press send.
+4	hook	N	story	By the end, you will know the limit. You will know how to prove your right to work and what your first payslip must show. And you will learn how to find a job that helps your career, not just any job.
+5	hook	S	worried	Is thirty-five wrong?
+6	hook	A	calm	Let us find out.
+7	the_limit	A	calm	Here is the rule for uk student visa working hours. In term time, at degree level, you can usually work up to 20 hours a week.
+8	the_limit	S	panic	Twenty? He said thirty-five!
+9	the_limit	A	calm	The limit is for each week. A week is any seven days starting Monday.
+10	the_limit	S	worried	How many hours can international students work in UK on a lower course?
+11	the_limit	A	calm	Below degree level it is usually 10 hours. Some courses and sponsors allow no work.
+12	the_limit	A	calm	So look at your eVisa. If it says "No work", do not work.
+13	holidays_and_bans	S	sly	What about holidays?
+14	holidays_and_bans	A	cheer	Outside term time, full-time work is allowed. That includes official vacations.
+15	holidays_and_bans	A	calm	Your university tells you the term dates. Ask if you are unsure.
+16	holidays_and_bans	A	calm	Some work is banned. Self-employment. Being a professional sportsperson or an entertainer. And a job that fills a permanent full-time vacancy.
+17	holidays_and_bans	S	surprised	So my little business selling trainers?
+18	holidays_and_bans	A	calm	Not on a Student visa.
+19	holidays_and_bans	S	calm	So the warehouse. In term time, I ask for 20 hours or fewer. In the vacation, full-time may be fine.
+20	holidays_and_bans	A	cheer	Exactly. Always check your own visa.
+21	share_code	A	calm	Before day one, the employer must check your right to work.
+22	share_code	A	calm	You can prove it with a share code from your online UKVI account.
+23	share_code	A	calm	The code starts with W and lasts 90 days. The employer also needs your term dates.
+24	share_code	S	worried	And my National Insurance number? I do not have one yet.
+25	share_code	A	calm	You can usually start work before you have one, if you can prove your right to work. Then apply online.
+26	minimum_wage	S	cheer	I typed "uk part time jobs for international students" and got a million results.
+27	minimum_wage	A	calm	Pay matters, so know the minimum. As of December 2026, the National Minimum Wage is £12.71 an hour at 21 and over.
+28	minimum_wage	A	calm	It is £10.85 for ages 18 to 20, and £8.00 under 18 and for apprentices. The rates change every 1 April.
+29	minimum_wage	S	sly	So a cafe, a shop, a warehouse. All fine.
+30	minimum_wage	A	calm	For money, yes. For your career? That comes next. First, your payslip.
+31	first_payslip	A	calm	On your first day, you may fill in a starter checklist if you have no P45.
+32	first_payslip	A	calm	Your payslip must show your tax code, gross pay, deductions and net pay.
+33	first_payslip	S	surprised	Gross is bigger than net!
+34	first_payslip	A	calm	Yes. Tax and other deductions come out. Now compare your tax code with the one in your HMRC online account. If they differ, tell your employer.
+35	real_prize	N	story	Now the real prize.
+36	real_prize	A	calm	A warehouse job pays the bills. But your 20 hours can also build your future.
+37	real_prize	C	cheer	Hello! Our careers service helps you find work and internships. We help with applications and interviews too.
+38	real_prize	S	excited	And how do I find a job in UK as an international student?
+39	real_prize	A	calm	Start with that desk. Book an appointment in your first term, not your last.
+40	internships_placements	A	calm	Three paths. First, a placement. It can be paid, and even full-time in term time, if it is assessed and part of your course.
+41	internships_placements	A	calm	It can be at most one third of your course. At degree level with a good-record sponsor, up to half.
+42	internships_placements	S	worried	And a normal paid internship?
+43	internships_placements	A	calm	It counts as a placement only if it meets those conditions. Otherwise, the normal weekly limits apply.
+44	internships_placements	A	calm	Third, volunteering. It is unpaid, but UKCISA says to check it against your limits.
+45	internships_placements	S	calm	So I ask the international advice team before I say yes.
+46	internships_placements	A	cheer	Every time.
+47	uk_cv	S	panic	How to write uk cv? Mine has my photo and my date of birth!
+48	uk_cv	A	calm	Leave out your age, date of birth, marital status and nationality.
+49	uk_cv	A	calm	Use a clear font, size 11 or more. Use headings and bullets. Add a short intro, your education, and your work history, newest first. Include placements and volunteering.
+50	uk_cv	A	calm	Change the CV for each job. Put your contact details and your LinkedIn link at the top.
+51	uk_cv	A	cheer	Then ask the careers service to read it.
+52	graduate_window	A	calm	Now the Graduate visa window. As of December 2026, it is 2 years if you apply on or before 31 December 2026. It is 18 months if you apply from 1 January 2027.
+53	graduate_window	A	calm	PhD students get 3 years. You apply from inside the UK, while you still hold a Student visa.
+54	graduate_window	A	calm	You can work in most jobs, be self-employed, and look for work. But it cannot be extended.
+55	graduate_window	S	worried	So the clock is ticking.
+56	graduate_window	A	calm	Use it on purpose. Build experience that fits your career. From Graduate you can switch to another route, such as Skilled Worker.
+57	job_scams	X	sly	Psst. Pay me a small fee. I will get you a job with sponsorship.
+58	job_scams	S	worried	Sponsorship! Should I?
+59	job_scams	A	calm	No. Job agencies and websites should not ask you to pay for help applying for or getting work.
+60	job_scams	A	calm	Watch for fake "DBS check" fees. Many roles need none. A basic check costs £21.50.
+61	job_scams	A	calm	Before you pay anyone for sponsorship, check GOV.UK and ask your university.
+62	job_scams	A	calm	Forward scam emails to report@phishing.gov.uk. Forward texts to 7726.
+63	recap	S	cheer	I replied. Twenty hours in term time, more in the holidays.
+64	recap	A	calm	Recap. The limit is per week. Check your eVisa, your share code and your term dates.
+65	recap	A	calm	Check your pay against the minimum wage. Check your first payslip.
+66	recap	A	calm	Then use the careers service, a placement, and a UK-style CV to find a job that helps your career.
+67	recap	A	calm	These rules can change. Always check GOV.UK and your university's international advice team.
+68	recap	S	sly	Anything else, Alif?
+69	recap	N	story	Next time: do students really not pay council tax? And what if the bill arrives anyway?

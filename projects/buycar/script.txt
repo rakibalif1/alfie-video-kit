@@ -1,0 +1,77 @@
+# scene|emotion|caption||spoken spelling (only if different). [JOKE] = short soft laugh. One storyteller (T = bf_alice). Numbers: facts.md
+s0|firm|Almost nine in ten new cars that ordinary people buy in Britain are on finance.
+s0|sly|So that shiny car next door? It probably belongs to a bank.
+s0|curious|There are nine normal ways to get a car in Britain in 2027. The dearest one costs you five times more, every single month, than the cheapest.||There are nine normal ways to get a car in Britain in twenty twenty-seven. The dearest one costs you five times more, every single month, than the cheapest.
+s0|excited|And the cheapest way? No car dealer will ever put it on a poster.
+s1|firm|Number nine. The worst of all. Bad credit car finance.
+s1|story|Everybody said no to you. Then one website says yes. At 29.9 percent.||Everybody said no to you. Then one website says yes. At twenty-nine point nine percent.
+s1|clear|You take a new car for £20,000. You pay £2,000 today. And then £730 a month, for three years.||You take a new car for twenty thousand pounds. You pay two thousand today. And then seven hundred and thirty pounds a month, for three years.
+s1|surprised|Add it all up. You paid more than £28,000, for a £20,000 car.||Add it all up. You paid more than twenty-eight thousand pounds, for a twenty thousand pound car.
+s2|clear|So here is how we count. Everything you pay in three years, minus what the car is worth at the end.
+s2|clear|And a new car loses about half its value in three years. So £10,000 is left. Not advice, just honest maths.||And a new car loses about half its value in three years. So ten thousand pounds is left. Not advice, just honest maths.
+s2|firm|The real cost of number nine: £507 a month.||The real cost of number nine: five hundred and seven pounds a month.
+s2|joke|That is before petrol. Before insurance. And before the little tree that smells of pine. [JOKE]
+s2|warm|The way out: pay every bill on time, register to vote if you can, and ask for a soft search. That one does not hurt your score.
+s3|firm|Number eight. The one with the beautiful adverts. PCP.||Number eight. The one with the beautiful adverts. P C P.
+s3|curious|Only £353 a month. For the very same car. So why is it number eight?||Only three hundred and fifty-three pounds a month. For the very same car. So why is it number eight?
+s3|serious|Because you are not buying the car. You are paying for the part that melts away. And at the end, one last bill is waiting. £8,000.||Because you are not buying the car. You are paying for the part that melts away. And at the end, one last bill is waiting. Eight thousand pounds.
+s3|story|Don't have it? Then the car goes back. You have paid almost £15,000. And you are standing at a bus stop.||Don't have it? Then the car goes back. You have paid almost fifteen thousand pounds. And you are standing at a bus stop.
+s3|joke|It is a lovely bus stop. You could have bought it. [JOKE]
+s3|firm|The real cost, if you hand it back: £409 a month.||The real cost, if you hand it back: four hundred and nine pounds a month.
+s4|curious|And there is a trap in the middle. After 18 months, life changes. A baby. A new job. A plane ticket. You want out.||And there is a trap in the middle. After eighteen months, life changes. A baby. A new job. A plane ticket. You want out.
+s4|clear|The law gives you a door. Pay half, and you may give the car back.
+s4|surprised|But half of what? Half of everything! The interest. And that last £8,000 too.||But half of what? Half of everything! The interest. And that last eight thousand pounds too.
+s4|serious|So in month 18, the door costs you another £3,000. You only reach half in month 27.||So in month eighteen, the door costs you another three thousand pounds. You only reach half in month twenty-seven.
+s4|firm|One question before you sign: in which month do I reach half? Watch the salesman's face.
+s4|warm|And at the end, check the price first. If the car is worth more than that last bill, the extra money can be yours. Don't just hand over the keys.
+s5|firm|Number seven. Hire purchase. The grandfather of car finance.
+s5|clear|No monster at the end. £554 a month. And after the last payment, the car is yours.||No monster at the end. Five hundred and fifty-four pounds a month. And after the last payment, the car is yours.
+s5|serious|But only after the last one. Sell it earlier, without asking the lender, and it is a crime.
+s5|firm|The real cost: £332 a month.||The real cost: three hundred and thirty-two pounds a month.
+s5|curious|One exception. A real zero percent deal. Then it costs the same as cash. But ask what the price is without it. Sometimes the discount pays for the zero.
+s6|excited|Now stop. Did you have car finance between 2007 and 2024? Then this part may be worth real money.||Now stop. Did you have car finance between two thousand and seven and twenty twenty-four? Then this part may be worth real money.
+s6|story|Many dealers earned a hidden commission when they gave you a loan. And many drivers were never told.||Many dealers earned a hidden commission when they gave you a loan. And many drivers were never told.
+s6|serious|In December, the regulator dropped its big payout plan. The headlines said: it's over.||In December, the regulator dropped its big payout plan. The headlines said: it's over.
+s6|clear|It is not over. You can still complain to your lender. It costs nothing. And if they say no, the Ombudsman is free too.
+s6|sly|Or you pay a claims company up to 36 percent. For sending the same letter.||Or you pay a claims company up to thirty-six percent. For sending the same letter.
+s7|firm|Number six. A normal bank loan. Now you walk in like a person with cash.
+s7|clear|The best advertised rate this winter is 6.1 percent. That is £547 a month. Real cost: £325.||The best advertised rate this winter is six point one percent. That is five hundred and forty-seven pounds a month. Real cost: three hundred and twenty-five.
+s7|curious|Only £7 better than hire purchase? Yes. But this car is yours on day one. Sell it on Tuesday, and nobody can stop you.||Only seven pounds better than hire purchase? Yes. But this car is yours on day one. Sell it on Tuesday, and nobody can stop you.
+s7|sly|Small print: only about half of the people who are accepted have to get the rate on the poster.||Small print: only about half of the people who are accepted have to get the rate on the poster.
+s8|joke|Quick one. If this film saves you a single payment, subscribe. It costs less than number nine. [JOKE]
+s9|firm|Number five. The dream. A brand new car, paid in cash.
+s9|excited|No bank. No interest. No letters. You drive away, and the seat still smells of plastic.
+s9|surprised|And it still costs £278 a month. Because the car is melting.||And it still costs two hundred and seventy-eight pounds a month. Because the car is melting.
+s9|story|In the first year it loses about £5,000. That is £14 a day. Also on Sunday. Also in the garage, doing nothing.||In the first year it loses about five thousand pounds. That is fourteen pounds a day. Also on Sunday. Also in the garage, doing nothing.
+s9|joke|Like a very expensive cat. [JOKE]
+s9|clear|One trick here. Pay a small part by credit card. If the car costs more than £100, and not more than £30,000, the card company may have to help when something goes wrong.||One trick here. Pay a small part by credit card. If the car costs more than a hundred pounds, and not more than thirty thousand pounds, the card company may have to help when something goes wrong.
+s9|sly|And don't shout, I'm paying cash! Dealers can earn money on finance. So agree the price first. Then tell them how you pay.
+s10|firm|Number four. And now cash gets beaten. By renting. The lease.
+s10|clear|About £2,000 at the start, then £220 a month. Real cost: £269.||About two thousand pounds at the start, then two hundred and twenty a month. Real cost: two hundred and sixty-nine.
+s10|curious|You never own it. Never. But when something melts this fast, why own it?
+s10|serious|The catch: a limit on your miles. And if you leave early, they often want half of all the payments that are left.
+s11|excited|There is also a secret door. It is not in the ranking, because your boss needs the key.
+s11|clear|Salary sacrifice. An electric car, paid from your wages before tax.
+s11|surprised|One real example from December: a £33,500 car, for £320 a month. With servicing.||One real example from December: a car worth thirty-three thousand five hundred pounds, for three hundred and twenty pounds a month. With servicing.
+s11|careful|The catch: on paper, you now earn less. That can touch your pension, and your mortgage. But ask at work. It is one email.||The catch: on paper, you now earn less. That can touch your pension, and your mortgage. But ask at work. It is one email.
+s12|curious|Now the top three. Look what they have in common. Not one of them is new.
+s12|firm|Number three. The car that is one year old.
+s12|excited|Same car. Same shine. But now it costs £15,000. Somebody else paid the first £5,000 for you.||Same car. Same shine. But now it costs fifteen thousand pounds. Somebody else paid the first five thousand for you.
+s12|joke|Find that person. Say thank you. [JOKE]
+s12|firm|Pay it from savings, add one big repair, and the real cost is £199 a month.||Pay it from savings, add one big repair, and the real cost is a hundred and ninety-nine pounds a month.
+s13|firm|Number two. The old car for £5,000. Not pretty. Very clever.||Number two. The old car for five thousand pounds. Not pretty. Very clever.
+s13|story|It already lost its money, long before it met you. Say it loses half again. And say it breaks every year, with an average bill of £650.||It already lost its money, long before it met you. Say it loses half again. And say it breaks every year, with an average bill of six hundred and fifty pounds.
+s13|surprised|And still, only £124 a month. A quarter of number nine.||And still, only a hundred and twenty-four pounds a month. A quarter of number nine.
+s13|clear|Before you pay, three checks. The MOT history, free on GOV.UK. The log book. And a history check, for up to £20. It shows if somebody still owes money on it.||Before you pay, three checks. The M O T history, free on the government website. The log book. And a history check, for up to twenty pounds. It shows if somebody still owes money on it.
+s13|serious|Then type the number plate into the clean air checker. In London, the wrong old car costs £12.50 for every day you drive it.||Then type the number plate into the clean air checker. In London, the wrong old car costs twelve pounds fifty for every day you drive it.
+s13|joke|Buy from a dealer, and you get 30 days to send back a faulty car. Buy from a man in a car park, and you get his first name. [JOKE]||Buy from a dealer, and you get thirty days to send back a faulty car. Buy from a man in a car park, and you get his first name.
+s13|joke|And listen to the engine cold. If the seller already warmed it up for you, that was not kindness. [JOKE]
+s14|curious|And number one? The cheapest way to have a car in Britain?
+s14|warm|Keep the one you have.
+s14|story|The average car here is almost ten years old. The worst is behind it. It has almost nothing left to lose.
+s14|clear|Say yours is worth £3,000. Say it halves. And give it that £650 repair, every single year. £96 a month.||Say yours is worth three thousand pounds. Say it halves. And give it that six hundred and fifty pound repair, every single year. Ninety-six pounds a month.
+s14|firm|So when the garage says £600, don't run to the showroom. That is less than two months of number eight.||So when the garage says six hundred pounds, don't run to the showroom. That is less than two months of number eight.
+s15|surprised|From number nine to number one: £411 a month. In three years, almost £15,000.||From number nine to number one: four hundred and eleven pounds a month. In three years, almost fifteen thousand pounds.
+s15|joke|So your old car may be ugly. It may smell of chips. But it could be the richest car in your street. [JOKE]
+s15|warm|Which number is yours? Write it below, and tell me what I should rank next.
+s15|warm|Subscribe, and send this to a friend who is looking at a new car tonight.

@@ -1,0 +1,13 @@
+// B version for the A/B test of "most expensive mistake": bright stadium, three faces, big badges, loss of each club
+import fs from 'fs';import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');const b=f=>fs.readFileSync(f).toString('base64'),img=f=>`data:image/${f.endsWith('png')?'png':'jpeg'};base64,${b(f)}`;
+const css=`<style>@font-face{font-family:I;src:url(data:font/woff2;base64,${b('Inter900.woff2')})}@font-face{font-family:A;src:url(data:font/woff2;base64,${b('Anton.woff2')})}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#eee;font-family:A}.f{position:absolute;inset:0}</style>`;
+const H={pg5:[.49,.47],lu1:[.515,.47],pe1b:[.487,.385]};
+const p=(n,hx,top,hw,br)=>{const[c,f]=H[n],W=hw/f;return `<img src="${img(`cut/${n}_x.png`)}" style="position:absolute;left:${hx-c*W}px;top:${top}px;width:${W}px;filter:contrast(1.08) saturate(1.05) brightness(${br}) drop-shadow(0 0 5px #fff) drop-shadow(0 0 4px #fff) drop-shadow(0 8px 16px #0009)">`};
+const club=(f,x,h,t)=>`<img src="${img(f)}" style="position:absolute;left:${x-205}px;top:${680-h}px;height:${h}px;filter:drop-shadow(0 0 4px #fff) drop-shadow(0 5px 12px #000a)"><div style="position:absolute;left:${x-12}px;top:548px;background:#e0101f;color:#fff;font-size:76px;line-height:1;padding:8px 14px 12px;box-shadow:0 8px 18px #0008">-£${t}M</div>`;
+const T=`<img class=f src="${img('bg_n2.jpg')}" style="width:1280px;height:720px;object-fit:cover;filter:grayscale(1) brightness(1.5) contrast(.9)"><div class=f style="background:linear-gradient(180deg,rgba(255,255,255,.93),rgba(255,255,255,.72) 45%,rgba(230,235,240,.35))"></div>
+${p('lu1',215,200,243,1.12)}${p('pe1b',1062,202,226,1.12)}${p('pg5',640,192,246,1.22)}
+<div style="position:absolute;left:0;top:14px;width:1280px;display:flex;justify-content:center;gap:26px;font-size:176px;line-height:1.12;white-space:nowrap" id=t><span style="color:#0c0c0e">£233 MILLION</span><span style="color:#e0101f">GONE</span></div>
+<div style="position:absolute;left:0;top:616px;width:1280px;height:104px;background:#0c0c0e"></div>${club('che.png',215,150,72)}${club('mu.png',640,150,89)}${club('ars.png',1062,156,72)}`;
+const br=await chromium.launch(),pg=await br.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});await pg.setContent(css+T);
+await pg.evaluate(()=>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode()))).then(()=>{let z=176;while([...t.children].reduce((a,e)=>a+e.offsetWidth,26)>1236){z-=2;t.style.fontSize=z+'px'}}));
+await pg.screenshot({path:'mis_AB.jpg',type:'jpeg',quality:92});await br.close();

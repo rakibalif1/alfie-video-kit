@@ -1,0 +1,11 @@
+# 60-second test of the new direction: one storyteller, chalk on real photos
+s0|K|tell|Somewhere on this street, North Korea knocked Italy out of the World Cup.
+s0|K|dry|I know. It looks like the most exciting thing that ever happens here is bin day.
+s1|K|warm|But give me a piece of chalk, and watch the road.
+s2|K|tell|This was Ayresome Park, the home of Middlesbrough. In July, nineteen sixty-six, Italy came here, twice champions of the world, to play a team that had never been to a World Cup before. || This was Airsum Park, the home of Middlesbruh. In July, nineteen sixty-six, Italy came here, twice champions of the world, to play a team that had never been to a World Cup before.
+s2|K|dry|You can guess how that was supposed to go.
+s3|K|tense|Forty-two minutes gone. The ball drops to a man called Pak Doo-ik, and he hits it. || Forty-two minutes gone. The ball drops to a man called Pack Dooick, and he hits it.
+s4|K|dry|One nil. Italy are out. And when their plane lands, the fans are waiting at the airport. They have brought tomatoes.
+s5|K|warm|The stadium is long gone. But an artist took the old plan of the pitch, laid it over these houses, and marked the exact spot.
+s6|K|tell|So today, in somebody's front garden, you can still find the marks of a football boot.
+s6|K|dry|Which means that somebody in Middlesbrough has to mow the lawn around a World Cup goal. || Which means that somebody in Middlesbruh has to mow the lawn around a World Cup goal.

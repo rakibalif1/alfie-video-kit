@@ -1,0 +1,10 @@
+bk_bench6 .5,.75,1
+bk_benches .75,.95,1.1
+eng07 .5,.75,1
+bk_walk .5,.7,1
+bk_mirrors .5,.35,1
+bk_castle .5,.35,1
+neu01 .5,.5,1
+tou01 .5,.6,1
+joa02 .55,.3,1
+erw05 .5,.15,1

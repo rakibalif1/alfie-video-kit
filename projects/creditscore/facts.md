@@ -1,0 +1,13 @@
+# Facts (checked 24 Dec 2026)
+- Lenders do not see the app score; each lender scores you itself (Experian "Each lender scores you in their own way"; MoneySavingExpert, updated 19 Nov 2026).
+- No history = no score, not a low one (MSE).
+- Scales: Experian 0-1,250 (experian.co.uk/consumer/1250-score.html; old 0-999 still in some bank apps); Equifax 0-1,000; TransUnion 0-710 moving to 0-999, late Sep 2026 to June 2027 (Resolver, Sept 2026; TransUnion's own pages refuse automated reading).
+- Register to vote (GOV.UK): England/NI British, Irish, Commonwealth with permission, plus some EU; Scotland/Wales anyone with permission. About 5 minutes, NI number not essential. Experian: registering improves your score; if not eligible add a note.
+- HSBC UK overseas history (hsbc.co.uk/international/credit-cards-apply): Brazil, Canada, Mexico, Nigeria, Philippines, Spain, Switzerland, Kenya, Dominican Republic; free. India was in the 2023 press release, not on the page now.
+- Credit builder card: about 35% APR, spend about £50 a month, repay in full, signs after about 6 months, more after a year; use about 25% of limit; never withdraw cash; some cards need a year at a UK address and £3,000-£5,000 income (MSE Sept/Nov 2026).
+- Rent reporting: ClearScore free, Canopy free to Experian (MSE). Late rent can show.
+- Pay later: mostly not in the score number, can appear on the report; regulated since 15 July 2026 with affordability checks where lender and shop are different (FCA; MSE).
+- Defaults 6 years; applications 1 year; Experian: no more than one application every three months.
+- Joint bank account links two people; living together does not. Salary, savings, parking fines not on the report (MSE).
+- FCA statement Nov 2025: little evidence credit builder products help most people; £2.50 to £25 a month. That review did NOT cover low limit credit cards or rent reporting.
+- Loan example is our own calculation: £10,000, 60 months, 6.5% APR = £1,687 interest, 20% APR = £5,358.

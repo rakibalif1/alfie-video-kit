@@ -1,0 +1,120 @@
+[
+ {
+  "name": "A_2_are_traps",
+  "bgc": "linear-gradient(90deg,rgba(10,24,90,0.8) 0%,rgba(10,24,90,0.4) 45%,rgba(10,24,90,.05) 78%)",
+  "cut": [
+   [
+    "face_boss",
+    500,
+    15,
+    800,
+    0
+   ]
+  ],
+  "lift": 1.15,
+  "text": [
+   [
+    "2 ARE",
+    40,
+    40,
+    230,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "TRAPS",
+    40,
+    300,
+    230,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "photo": "bokehred",
+  "blur": 1.5,
+  "pill": [
+   "WHICH ONES?",
+   40,
+   545,
+   "#D1201F",
+   "#fff",
+   86
+  ]
+ },
+ {
+  "name": "B_11000_or_bill",
+  "bgc": "linear-gradient(90deg,rgba(0,95,70,0.8) 0%,rgba(0,95,70,0.4) 45%,rgba(0,95,70,.05) 78%)",
+  "cut": [
+   [
+    "face_laugh",
+    520,
+    40,
+    690,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "\u00a311,000",
+    40,
+    40,
+    200,
+    "#FFD60A",
+    -2
+   ],
+   [
+    "OR A BILL?",
+    40,
+    275,
+    150,
+    "#FFFFFF",
+    -2
+   ]
+  ],
+  "photo": "planeland",
+  "blur": 1.5,
+  "pill": [
+   "SAME CAR",
+   40,
+   545,
+   "#0B7A4B",
+   "#fff",
+   90
+  ]
+ },
+ {
+  "name": "C_dont_sign",
+  "bgc": "linear-gradient(90deg,rgba(170,70,0,0.8) 0%,rgba(170,70,0,0.4) 45%,rgba(170,70,0,.05) 78%)",
+  "cut": [
+   [
+    "face_laptophead_c",
+    600,
+    60,
+    930,
+    0
+   ]
+  ],
+  "lift": 1.1,
+  "text": [
+   [
+    "DON'T",
+    40,
+    40,
+    230,
+    "#FFFFFF",
+    -2
+   ],
+   [
+    "SIGN YET",
+    40,
+    300,
+    185,
+    "#FFD60A",
+    -2
+   ]
+  ],
+  "photo": "dealer2",
+  "blur": 1.5
+ }
+]
