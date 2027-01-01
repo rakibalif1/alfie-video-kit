@@ -1,5 +1,5 @@
 # TITLE (since 1 Jan 2027)
-Messi vs Ronaldo: 6-0 Down, Then Ronaldo Woke Up
+Messi vs Ronaldo: The 6-0 Comeback
 
 First title (1 Jan, 2 views after 4 hours):
 Messi vs Ronaldo: It's 6-0. So Why Won't Ronaldo Fans Give Up?
@@ -39,3 +39,5 @@ messi vs ronaldo, ronaldo vs messi, messi, cristiano ronaldo, lionel messi, goat
 
 # PINNED COMMENT
 Round 13 is yours 🥊 One name only: Messi or Ronaldo? And who had the better teammates? Do the goals in Saudi Arabia and Miami count, yes or no?
+
+Thumbnail photos (1 Jan): Cristiano Ronaldo by Jahrenvisuals (CC BY 4.0) and Chris Deahr (CC BY 2.0), Wikimedia Commons, edited. Add this line to the description.
