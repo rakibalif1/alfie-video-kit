@@ -21,6 +21,7 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 |---|---|---|---|
 | 1 Jan 17:00 | Messi v Ronaldo | player | scheduled, old thumbnail still on |
 | 3 Jan 10:00 | Man City | club | pack sent, owner uploads tonight |
+| 4 Jan 17:00 | 12 players United let go (JJ Gabriel) | player/club, timely | PACK SENT 1 Jan. Thumbnail A: JJ Gabriel + boarding pass, orange, GONE AT 16!; B McTominay, red, SOLD FOR £25M?! CHAMPION!; C Pique, green, £5M?! BEAT THEM TWICE! |
 | 5 Jan 12:00 | worst waste of money | all | scheduled |
 | 7 Jan 12:00 | Arsenal | club | pack sent; check table and rumours on 6 Jan night |
 | 10 Jan 10:00 | English Ballon d'Or winners | player | PACK SENT 31 Dec. Thumbnail: Kane in profile + real golden ball, strong blue, white "4TH?!", yellow "KANE: ONLY" |
