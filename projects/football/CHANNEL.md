@@ -149,3 +149,6 @@ Shape: about 7,000 impressions in the first 8 hours, then YouTube doubled them t
 Opening: the uploaded cut (recut.json) already puts the first club before the rules, so the rules are NOT the proven reason why people left. Wait for the retention graph (about 1 January). Thumbnail: a question without a fact, small badges, a Forest player most people do not know.
 Next: new thumbnail (kit/thumbs_dark/m12_broke.mjs: Chelsea badge, -262M, in one year). Compare impressions and click rate 48 hours after the swap.
 TARGET for every film: click rate 4% or more, 45% or more watched.
+
+## SHORTS (owner, 1 Jan 2027): allowed again on Clubopedia
+- Claude cuts them from the film masters, with title, description and three hashtags. First set: age ranking (United dog, Chelsea dog, oldest club). The master already has captions burned in: never add a second set. Keep the full width (the score box sits at the edge).
