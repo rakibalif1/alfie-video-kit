@@ -7,7 +7,7 @@ Other titles for a later test:
 
 # DESCRIPTION
 https://www.youtube.com/@Clubopedia?sub_confirmation=1
-Bradford City won the rugby championship and then the FA Cup. Arsenal, Manchester City, Tottenham, Everton and Aston Villa all have cricket in the family. Here are 24 English and Welsh football clubs that began in the wrong sport, ranked by how many years they waited before football. Number one waited almost half a century.
+Bradford City won the rugby championship and then the FA Cup. Arsenal, Manchester City, Tottenham, Everton and Aston Villa all have cricket in the family. Here are 24 football clubs that began in the wrong sport, ranked by how many years they waited before football. Number one waited almost half a century.
 
 CHAPTERS
 {{CHAPTERS}}
@@ -15,7 +15,7 @@ CHAPTERS
 Did your club start with a cricket bat? Tell us in the comments, and tell us what you want to see on this channel. Send this to a friend who supports one of these clubs and subscribe to Clubopedia.
 
 HOW WE COUNT
-Years from the start of the cricket or rugby club to the start of football, as well as old records allow. Some first years are not certain, and clubs and historians do not always agree (for example Middlesbrough, Preston, Sheffield Wednesday and the link between the two Crystal Palace clubs). Eight clubs have a cricket story but no exact number, so they are not ranked. This is not a list of every club that began this way.
+Years from the start of the cricket or rugby club to the start of football, as well as old records allow. Some first years are not certain, and historians do not always agree (Middlesbrough, Preston, Sheffield Wednesday, Crystal Palace). Eight clubs have a cricket story but no exact number, so they are not ranked.
 
 SOURCES
 Club history pages, Wikipedia club histories, englandsoldestfootballclubs.com, bradfordfc.org.uk, clarets-mad, The Beautiful History, blog.woolwicharsenal.co.uk

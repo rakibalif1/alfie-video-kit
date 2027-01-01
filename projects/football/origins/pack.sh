@@ -4,7 +4,7 @@ cd /home/user/ori; F=full/final; N=clubs_wrong_sport_ranked_scoreboard_canvas_ch
 python3 - <<'P'
 import json,re
 R='/home/user/alfie-video-kit/projects/football/origins/';D='/home/user/ori/';C=json.load(open(R+'credits.json'));L={};full=[]
-cut=lambda x,n=11:(lambda y:y if len(y)<=n else y[:n].rsplit(' ',1)[0].rstrip(' ,-('))(re.sub(r'\s*\(\d+\)|_',' ',x).strip())
+cut=lambda x,n=8:(lambda y:y if len(y)<=n else y[:n].rsplit(' ',1)[0].rstrip(' ,-('))(re.sub(r'\s*\(\d+\)|_',' ',x).strip())
 for k,v in sorted(C.items()):
     T,lic,by,pg=(v+['','',''])[:4];lic=re.sub('Public domain mark','Public domain',lic);full.append(f"{k} | {T} | {lic} | {by} | {pg}\n")
     if not lic.startswith(('CC BY','GFDL')): continue
