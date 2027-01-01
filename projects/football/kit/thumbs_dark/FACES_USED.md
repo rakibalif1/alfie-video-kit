@@ -31,7 +31,7 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 | 23 Jan | one club, chosen from the numbers of City and Arsenal | club | open |
 | 26 Jan | one player, chosen from the trend | player | open |
 | 28 Jan 12:00 | how big is your club | all | is on 20 Jan, move; old thumbnail |
-| 4 Feb 12:00 | cricket v rugby | all | TO MAKE |
+| 4 Feb 12:00 | 24 clubs that started in the wrong sport | all | MADE 1 Jan. Thumbnail A: four badges (Arsenal, City, Tottenham, Everton) on green, red block, CRICKET CLUBS?!; B Saliba + big cricket ball on yellow, WRONG SPORT?!; C Bradford split orange/blue, SAME CLUB! |
 | 12 Feb 12:00 | club names | all | is on 26 Jan, move; old thumbnail |
 
 ## OLD SCHEDULE (all six re-cut packs were sent on Dec 29, evening; not public yet)
