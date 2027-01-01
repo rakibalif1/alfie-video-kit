@@ -1,5 +1,5 @@
 # TITLE (since 1 Jan 2027)
-22 Original Premier League Clubs: Who Never Left?
+Only 6 Premier League Clubs Never Left (owner, 1 Jan)
 
 First title (400 views, 1.42% click rate on 31 Dec):
 All 22 Original Premier League Clubs, Ranked: Who Never Left? (1992 to Now)

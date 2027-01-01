@@ -54,3 +54,4 @@ Final versions of Dec 29 evening (m3.mjs, all sharp at 2560 px; the older soft o
 - 1 Jan 2027 evening: final GOING BROKE picture is the Blender 3D podium (2 left, 1 middle, Chelsea 3 right), WHO IS WORSE? (broke/thumb_v5.mjs + kit/blender/podium.py). The flat podium was not used.
 
 - 1 Jan 2027 22 ORIGINAL CLUBS: new title and two 'ONLY 6' pictures (school/thumbs_v3.mjs: six badges; Bruno with six badges), test against the live three-face one. Click rate was 1.42% on 400 views. Check about 15 Jan.
+- 1 Jan 2027 later: owner's title 'Only 6 Premier League Clubs Never Left'; pictures now say '16 FELL' so they do not repeat the title. YouTube's 'NO DAYS MISSED' plane photo advised against.
