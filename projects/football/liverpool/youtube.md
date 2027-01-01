@@ -1,3 +1,6 @@
+# TITLE (since 1 Jan 2027)
+Liverpool's £331M Problem (It's Not Isak)
+
 # TITLE (recommended)
 Liverpool's £331 Million Attack Scores Like Hull City. Here's Why
 
