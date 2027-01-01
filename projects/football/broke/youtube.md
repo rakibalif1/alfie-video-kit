@@ -22,7 +22,7 @@ HOW THE FIVE BELLS WORK (our own test, not an official one)
 GOOD TO KNOW
 Most numbers come from the 2024/25 accounts, the last season we could compare for all clubs. Coventry, Leeds and Sunderland were in the Championship then. No club here is said to be closing: a bell is a warning. Player sales can turn a loss into a profit from one year to the next. Manchester City deny the findings against them and are appealing. Rumours are only rumours: they were reported on 29 December 2026 by the outlets shown on screen.
 
-Thumbnail photos: Morgan Gibbs-White by Sebalston (CC0), coins by Olgierd (CC BY 2.0, edited). Stamford Bridge at night by Валерий Дед (CC BY 3.0, edited).
+Thumbnail photo: Stamford Bridge at night by Валерий Дед (CC BY 3.0, edited).
 
 SOURCES
 Club accounts at Companies House, compared by https://theorangeledger.com
