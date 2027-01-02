@@ -76,3 +76,6 @@ Proposed order (one film every three to four days, not two a day). Not confirmed
 4. **Sun 7 Feb: England and Scotland at every World Cup, ranked by heartbreak.** A pure 2026 recap is too late: last month tiny median 142. Year: "When MOCKING Messi cost England EVERYTHING" 2.0 M from 5,860 subscribers. Facts: England lost the semi-final 2-1 to Argentina (15 July), Scotland out in the group stage, Republic of Ireland, Northern Ireland and Wales lost in the play-offs in March 2026.
 5. **FC 27 career mode: NO for now.** Tiny median 272, needs real recorded play, and our viewers are mostly men over 55 on TV. Possible test in February with photos only: every FIFA cover star, where are they now.
 One-club films (Tottenham) go to the back: Liverpool 55, Man United 323, Lazio 373 views.
+
+## PAUSE (owner, 2 Jan 2027)
+- Do not start any new video automatically. Keep the finished files. The owner posts fewer videos now, to give each more time for views; plan the next dates together in the chat.
