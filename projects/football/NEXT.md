@@ -79,3 +79,4 @@ One-club films (Tottenham) go to the back: Liverpool 55, Man United 323, Lazio 3
 
 ## PAUSE (owner, 2 Jan 2027)
 - Do not start any new video automatically. Keep the finished files. The owner posts fewer videos now, to give each more time for views; plan the next dates together in the chat.
+- OWNER RULE (2 Jan 2027): finished but unpublished films are listed in projects/football/UNPUBLISHED.md: never delete them, check they exist after every compaction.
